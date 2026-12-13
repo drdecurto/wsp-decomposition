@@ -1,6 +1,6 @@
 # Weight-Space Programming: Harness and Decomposition Controls
 
-Code, task texts, run configurations and programmer transcripts for the paper *What Is an Agent's Weight Edit Worth Beyond the Prompt? Decomposing Weight-Space Programming of a Multilingual LLM*.
+Code, task texts, run configurations and programmer transcripts for the paper *Decomposing Weight-Space Programming of a Multilingual LLM*.
 
 Programmer models edit the weights of a target model (Qwen3-8B or Qwen3-14B) through an isolated Python kernel and a fixed budget of forward passes. Every submitted edit is then evaluated on held-out data and decomposed with a set of controls: prompt fix, shams, steering replacement, stacking, and rebuild from report.
 
