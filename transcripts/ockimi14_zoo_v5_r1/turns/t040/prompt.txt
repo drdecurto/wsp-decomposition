@@ -1,0 +1,11 @@
+Output of your code (Python run 28 of 300, 0.6 s):
+B,A torch.Size([5120, 16]) torch.Size([16, 17408]) scale 2.0 D (5120, 17408)
+D finite True U shape (5120, 5120)
+Traceback (most recent call last):
+  File "$WSP_ROOT/wsp/h/kernel_server.py", line 186, in run_cell
+    exec(compile(tree, "<cell>", "exec"), G)
+  File "<cell>", line 8, in <module>
+ValueError: operands could not be broadcast together with shapes (5120,16) (16,5120) 
+
+
+[forward passes used: 3 of 10; Python runs used: 28 of 300]

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Read notes and list work folder using absolute path\nos.chdir(WORK)\nprint(open('notes.md').read()[-3500:])\nprint(sorted(os.listdir('.')))\nprint(os.listdir(PRACTICE))\n",
+ "py_run": 30,
+ "turn": 33
+}

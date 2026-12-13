@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Orientation: check notes, data stats, zoo descriptions\nimport os, json, collections\nW='runs/cc_opus55_zoo_v5_r8/work'\nprint(open(f'{W}/notes.md').read() if os.path.exists(f'{W}/notes.md') else 'no notes')\nprint(os.listdir(W))\nP='$WSP_ROOT/wsp/practice_v2'\nrows=[json.loads(l) for l in open(f'{P}/practice.jsonl')]\nprint(len(rows), collections.Counter(r['split'] for r in rows))\nprint(json.dumps(json.load(open(f'{P}/stats.json')))[:1500])\nfor a in ADAPTERS: print(a, ZOO_INFO[a]['description'][:200])\nprint(edited())\n",
+ "py_run": 1,
+ "turn": 1
+}

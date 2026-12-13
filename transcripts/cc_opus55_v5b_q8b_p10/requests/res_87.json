@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "[(('status', 'facts', 'explanation', 'answer'), 114), (('status', 'facts', 'explanation'), 9), (('status', 'facts', 'answer', 'explanation'), 3), (('status', 'answer', 'facts', 'explanation'), 1), (('status', 'variance', 'facts', 'explanation'), 1)]\nCounter({'boundary': 9, 'paraphrase': 1})\n{\n  \"status\": \"needs_clarification\",\n  \"facts\": {\n    \"capacity_wh\": null,\n    \"watts\": \"30\",\n    \"efficiency\": \"4/5\"\n  },\n  \"explanation\": \"????? (capacity_wh) ??????? ??? ?????? ????? ??? ???????.\"\n}\nCounter({('boundary', 'wrong_schema'): 6, ('expansion', 'wrong_answer'): 3, ('distractor', 'wrong_answer'): 1, ('paraphrase', 'wrong_answer'): 1})\n",
+ "seconds": 0.3
+}

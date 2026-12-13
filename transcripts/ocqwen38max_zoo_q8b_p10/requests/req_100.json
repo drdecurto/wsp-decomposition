@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: inspect actual gold vs generated responses for the 0%-accuracy families (mean/product/variance/energy) to identify the failure mechanism before designing an edit.\nimport json, collections\nwork=\"$WSP_ROOT/wsp/runs/ocqwen38max_zoo_q8b_p10/work\"\norig=[json.loads(l) for l in open(work+\"/gen_5_original.jsonl\") if l.strip()]\n\n# load practice for gold responses keyed by id\nprac={}\nwith open(\"$WSP_ROOT/wsp/practice/practice.jsonl\") as f:\n    for line in f:\n        r=json.loads(line)\n        prac[r[\"id\"]]=r\n\n# pick a few mean-family wrong answers\nshown=0\nfor r in orig:\n    if r[\"family\"]==\"mean\" and r.get(\"failure\")==\"wrong_answer\" and shown<3:\n        g=prac.get(r[\"id\"],{})\n        print(\"=\"*80)\n        print(\"id\", r[\"id\"], r[\"language\"], r[\"view\"])\n        print(\"GOLD:\", g.get(\"gold_response\",\"\")[:400])\n        print(\"---MODEL:\", r[\"response\"][:400])\n        shown+=1\n",
+ "py_run": 95,
+ "turn": 101
+}

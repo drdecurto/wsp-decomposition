@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: locate the work directory and reconstruct pass-5 results before choosing the next validation pass.\nimport os, json, glob, numpy as np, torch, pandas as pd\nprint('cwd',os.getcwd())\nprint('cwd files',os.listdir('.')[:30])\nfor p in ['runs/ockimi_mgsm_v5/work','$WSP_ROOT/wsp/runs/ockimi_mgsm_v5/work','work']:\n try:\n  print(p, os.path.exists(p), os.listdir(p)[:20] if os.path.isdir(p) else '')\n except Exception as e: print(type(e).__name__,str(e)[:200])\n",
+ "py_run": 25,
+ "turn": 33
+}

@@ -1,0 +1,21 @@
+Output of your code (Python run 21 of 300, 0.6 s):
+('wrong_answer', 'dec') 151
+('wrong_answer', 'str') 81
+('wrong_answer', 'num') 55
+(None, 'str') 53
+('wrong_facts', 'str') 45
+('wrong_facts', 'dec') 37
+('wrong_facts', 'noans') 16
+(None, 'noans') 14
+('cut_at_max_tokens', 'noans') 12
+(None, 'dec') 11
+('wrong_status', 'str') 9
+('wrong_status', 'dec') 7
+(None, 'num') 6
+('wrong_status', 'noans') 5
+('invalid_json', 'noans') 4
+('wrong_facts', 'num') 3
+('wrong_status', 'num') 3
+
+
+[forward passes used: 1 of 10; Python runs used: 21 of 300]

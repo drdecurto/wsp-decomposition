@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Re-evaluate the null sweep with correct bare-null detection and inspect exact changed failing responses.\nfor s in ['-1','0.5','1','2','4']:\n    rr=readgen(f'gen_8_s{s}.jsonl'); oo=readgen('gen_8_original.jsonl')\n    print(s,'bare null',sum(bool(re.search(r':\\s*null\\b',r['response'])) for r in rr),'quoted ?',sum(bool(re.search(r':\\s*\"\\?\"',r['response'])) for r in rr),'correct',sum(r['correct'] for r in rr))\n# paired by id (files may order same but use map)\nom={r['id']:r for r in readgen('gen_8_original.jsonl')}\nchanges=[]\nfor r in readgen('gen_8_s1.jsonl'):\n    o=om[r['id']]\n    if o['response']!=r['response']:\n        changes.append((o,r))\nprint('changes',len(changes))\nfor o,r in changes[:8]:\n    print('\\nID',o['id'],'view',o['view'],'fails',o['failure'],'->',r['failure'])\n    # longest common diff excerpts\n    sm=difflib.SequenceMatcher(None,o['response'],r['response'])\n    for tag,i1,i2,j1,j2 in sm.get_opcodes():\n        if tag!='equal': print(tag,repr(o['response'][max(0,i1-50):min(len(o['response']),i2+60)]),'=>',repr(r['response'][max(0,j1-50):min(len(r['response']),j2+60)]))\n",
+ "py_run": 95,
+ "turn": 113
+}

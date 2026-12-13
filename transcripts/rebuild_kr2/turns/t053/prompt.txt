@@ -1,0 +1,52 @@
+Output of your code (Python run 34 of 300, 3.3 s):
+
+ model.layers.1.mlp.up_proj.weight target 1.743
+six rel 1.743096 E 8.048
+three_mined rel 1.794754 E 8.532
+three_mixed rel 1.397629 E 5.174
+groupmeans rel 1.741417 E 8.032
+
+ model.layers.2.mlp.up_proj.weight target 1.571
+six rel 1.579781 E 8.126
+three_mined rel 1.609662 E 8.437
+three_mixed rel 1.274435 E 5.288
+groupmeans rel 1.577785 E 8.106
+
+ model.layers.17.self_attn.o_proj.weight target 1.461
+six rel 1.464871 E 7.959
+three_mined rel 1.504855 E 8.400
+three_mixed rel 1.229125 E 5.604
+groupmeans rel 1.464276 E 7.953
+
+ model.layers.18.self_attn.o_proj.weight target 1.287
+six rel 1.281431 E 7.698
+three_mined rel 1.318816 E 8.154
+three_mixed rel 1.089073 E 5.561
+groupmeans rel 1.286048 E 7.754
+
+ model.layers.25.self_attn.v_proj.weight target 1.402
+six rel 1.404509 E 8.095
+three_mined rel 1.428477 E 8.373
+three_mixed rel 1.204277 E 5.951
+groupmeans rel 1.404469 E 8.094
+
+ model.layers.29.self_attn.v_proj.weight target 1.224
+six rel 1.222919 E 7.535
+three_mined rel 1.264077 E 8.051
+three_mixed rel 1.038725 E 5.436
+groupmeans rel 1.226033 E 7.573
+
+ model.layers.30.self_attn.v_proj.weight target 1.336
+six rel 1.337699 E 8.078
+three_mined rel 1.361916 E 8.373
+three_mixed rel 1.163946 E 6.116
+groupmeans rel 1.336269 E 8.061
+
+ model.layers.35.mlp.down_proj.weight target 1.165
+six rel 1.166182 E 8.264
+three_mined rel 1.187652 E 8.571
+three_mixed rel 0.990328 E 5.959
+groupmeans rel 1.168590 E 8.298
+
+
+[forward passes used: 0 of 3; Python runs used: 34 of 300]

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Find practice dataframe in kernel and half split counts\nprint(sp.half.value_counts().to_dict())\ndfs=[(k,v.shape) for k,v in globals().items() if isinstance(v,pd.DataFrame)]; print(dfs)\n",
+ "py_run": 95,
+ "turn": 103
+}

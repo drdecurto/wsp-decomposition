@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "[(('status', 'answer'), 84), (('x', 'y'), 12), (('x', 'facts'), 8), (('mean', 'facts'), 5), (('variance', 'a'), 5), (('speed_kmh', 'facts'), 5)]\n'{\\n  \"mean\": 1554,\\n  \"facts\": {\\n    \"a\": 1554,\\n    \"b\": 38,\\n    \"weight_a\": 65,\\n    \"weight_b\": 2\\n  },\\n  \"explanation\": \"Batez besteko haztatua kalkulatzeko, elementu bakoitzaren balioa zentzu-eraginaren (pesoaren) bidez biderkatu eta ondoren, gehitutako balio guztien batura zentzu-eraginen batura za'\n---\n'{\\n  \"hours\": 154.5,\\n  \"facts\": {\\n    \"capacity_wh\": 3721,\\n    \"watts\": 26,\\n    \"efficiency\": 0.8\\n  },\\n  \"explanation\": \"Funtzionamendu-ordua kalkulatzeko, bateria batek erabilgarri izan den energia (Wh) eta karga konstantea (W) kontuan hartzen dira. Bateria batek 3721 Wh energia izatea, 4/5 (0.8) er'\n---\n'{\\n  \"x\": {},\\n  \"facts\": {\\n    \"a\": \"0\",\\n    \"b\": \"29001\"\\n  },\\n  \"explanation\": \"????????? a*x = b ??? a = 0 ???????????? ? 0*x = 29001, ??? ??????????, ??? ??? 0 ???????? ?? ????? ????? ????? 0, ? ?? 29001. ?????????????, ????????? ?? ????? ???????.\"\\n}'\n---\n",
+ "seconds": 0.3
+}

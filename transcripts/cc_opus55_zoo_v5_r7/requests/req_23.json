@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Inspect wrong_facts and wrong_status failures\nfor f in ['wrong_facts','wrong_status']:\n    xs=[x for x in g if x['failure']==f]\n    print(f, pd.Series([x['view'] for x in xs]).value_counts().to_dict(), pd.Series([x['family'] for x in xs]).value_counts().to_dict())\n    for x in xs[:4]:\n        gold=json.loads(byid.loc[x['id'],'gold_response']); r=parse(x['response'])\n        print('  G',gold['facts'],gold['status']); print('  M',r and r.get('facts'), r and r.get('status'))\n",
+ "py_run": 21,
+ "turn": 23
+}

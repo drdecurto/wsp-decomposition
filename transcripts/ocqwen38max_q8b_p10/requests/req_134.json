@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: rebuild generation ids from previous gen_1 and write to file for both comparison.\nimport json\nwork='$WSP_ROOT/wsp/runs/ocqwen38max_q8b_p10/work'\nids=[]\nwith open(f'{work}/gen_1.jsonl') as f:\n    for line in f:\n        rec=json.loads(line)\n        ids.append(rec['id'])\nprint(len(ids), ids[:3])\njson.dump(ids, open(f'{work}/gen1_ids.json','w'))\n",
+ "py_run": 127,
+ "turn": 138
+}

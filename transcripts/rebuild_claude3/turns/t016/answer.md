@@ -1,0 +1,1 @@
+The N1 numbers should also tell me whether the report used a per-example direction or a mean instruction shift. I’ll compute both, but prefer the mean-shift construction described in the report, with no fitted or gradient-based component.

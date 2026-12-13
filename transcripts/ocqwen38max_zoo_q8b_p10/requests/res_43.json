@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "size GB: 3.221231075\n<class 'dict'>\nnum keys: 16\nkeys sample: ['model.layers.28.mlp.gate_proj.weight', 'model.layers.29.mlp.gate_proj.weight', 'model.layers.30.mlp.gate_proj.weight', 'model.layers.31.mlp.gate_proj.weight', 'model.layers.32.mlp.gate_proj.weight']\nvalue type: <class 'torch.Tensor'>\n",
+ "seconds": 2.4
+}

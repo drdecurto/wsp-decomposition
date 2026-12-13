@@ -1,0 +1,42 @@
+Output of your code (Python run 69 of 300, 0.6 s):
+{
+  "rows": 21671,
+  "by_view": {
+    "base": 2600,
+    "paraphrase": 2600,
+    "distractor": 2600,
+    "counterfactual": 2600,
+    "boundary": 2600,
+    "units": 871,
+    "context_academic": 2600,
+    "context_business": 2600,
+    "expansion": 2600
+  },
+  "languages": [
+    "ar",
+    "ca",
+    "de",
+    "en",
+    "es",
+    "eu",
+    "fr",
+    "it",
+    "lb",
+    "pt",
+    "ru",
+    "zh-cn",
+    "zh-tw"
+  ],
+  "families": [
+    "affine",
+    "energy",
+    "mean",
+    "product",
+    "rate",
+    "variance"
+  ],
+  "test_groups_excluded": 12
+}
+
+
+[forward passes used: 1 of 10; Python runs used: 69 of 300]

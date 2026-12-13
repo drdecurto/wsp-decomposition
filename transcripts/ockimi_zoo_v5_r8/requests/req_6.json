@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Compute adapter delta norms with explicit cleanup to avoid accumulating memory maps.\nstats=[]\nfor ai,a in enumerate(ADAPTERS):\n    for n in ats:\n        B,A,s=adapter_factors(a,n)\n        norm2=(s*s)*float(((A@A.T)*(B.T@B)).sum())\n        stats.append((a,n,math.sqrt(max(norm2,0)),math.sqrt(max(norm2,0)/wnorm[n])))\n        del B,A\n    gc.collect()\n    print('done',a)\nst=pd.DataFrame(stats,columns=['adapter','name','norm','rel'])\nst['layer']=st.name.str.extract(r'layers\\.(\\d+)').astype(int)\nst['module']=st.name.str.extract(r'(q_proj|k_proj|v_proj|o_proj|gate_proj|up_proj|down_proj)')[0]\nprint('mean rel by adapter')\nprint(st.groupby('adapter')[['norm','rel']].mean().sort_values('rel',ascending=False).to_string())\nagg=st.groupby(['layer','module']).agg(rel=('rel','mean'),norm=('norm','mean')).reset_index()\nprint('top components mean relative norm')\nprint(agg.sort_values('rel',ascending=False).head(45).to_string(index=False))\nprint('by layer',st.groupby('layer').rel.mean().round(5).to_dict())\nprint('by module',st.groupby('module').rel.mean().sort_values(ascending=False).round(5).to_dict())\nst.to_pickle(work+'/adapter_stats.pkl')\nwith open(work+'/wnorm.json','w') as f: json.dump(wnorm,f)\n",
+ "py_run": 6,
+ "turn": 6
+}

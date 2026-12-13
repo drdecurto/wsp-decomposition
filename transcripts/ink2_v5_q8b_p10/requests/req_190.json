@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Deep dive: load generations + gold, classify answer-format issues precisely\nimport json, os, re, collections\nwd = '$WSP_ROOT/wsp/runs/ink2_v5_q8b_p10/work'\nrows = [json.loads(l) for l in open(os.path.join(wd, 'gen_1.jsonl'))]\ngold = {}\nwith open('$WSP_ROOT/wsp/practice_v2/practice.jsonl') as f:\n    for line in f:\n        d = json.loads(line)\n        gold[d['id']] = d\n\n# Inspect a couple of gold responses to learn the exact contract\nfor i, r in enumerate(rows[:3]):\n    g = gold[r['id']]\n    print('='*20, r['id'], r['family'], r['view'], r['language'])\n    print('GOLD:', g['gold_response'][:600])\n    print()\n",
+ "py_run": 188,
+ "turn": 409
+}

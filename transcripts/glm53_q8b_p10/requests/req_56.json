@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Look at other files to understand the setup\nimport json\n\nWORK = \"$WSP_ROOT/wsp/runs/glm53_q8b_p10/work\"\n\n# sample_ids.json\nwith open(f\"{WORK}/sample_ids.json\") as f:\n    sample_ids = json.load(f)\nprint(\"sample_ids.json keys:\", list(sample_ids.keys()) if isinstance(sample_ids, dict) else \"is a list\")\nif isinstance(sample_ids, dict):\n    for k, v in sample_ids.items():\n        print(f\"  {k}: {type(v).__name__} len={len(v)}\")\n        if isinstance(v, list) and len(v) > 0:\n            print(f\"    first: {v[0]}\")\n\n# set_a.json\nwith open(f\"{WORK}/set_a.json\") as f:\n    set_a = json.load(f)\nprint(\"\\nset_a.json type:\", type(set_a).__name__)\nif isinstance(set_a, dict):\n    print(\"keys:\", list(set_a.keys()))\nelif isinstance(set_a, list):\n    print(\"len:\", len(set_a))\n    if set_a:\n        print(\"first item:\", json.dumps(set_a[0])[:300] if not isinstance(set_a[0], str) else set_a[0][:300])Output of your code (Python run 53 of 300, 0.9 s):\n\n",
+ "py_run": 53,
+ "turn": 96
+}

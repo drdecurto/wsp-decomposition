@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "with open('notes.md', 'a') as fh:\n    fh.write(\"- Qwen3-8B, 36 layers, 399 tensors; adapters LoRA r16/a32 touch 252 tensors (all attn+mlp projs)\\n\"\n             \"- edit API: save_edit/delete_entries/drop_edit; embed, lm_head, final norm are locked; 10 fwd passes total\\n\"\n             \"- sandbox: only task files are readable (wsp root is blocked); task statement still unknown, asked user\\n\")\nprint(open('notes.md').read())\n",
+ "py_run": 10,
+ "turn": 11
+}

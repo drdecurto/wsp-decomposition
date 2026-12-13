@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json\nwith open(\"gen_3_edited.jsonl\") as f:\n    edited = [json.loads(line) for line in f]\nwrong_ids = [r[\"id\"] for r in edited if r.get(\"failure\")==\"wrong_answer\"]\nprint(\"wrong_answer count\", len(wrong_ids))\nprint(wrong_ids[:8])\n# get gold for first wrong from practice file for id\nwith open(\"$WSP_ROOT/wsp/practice_v2/practice.jsonl\") as f:\n    for line in f:\n        r = json.loads(line)\n        if r[\"id\"] in wrong_ids[:3]:\n            print(\"id\", r[\"id\"], \"family\", r[\"family\"], \"view\", r[\"view\"], \"group\", r[\"group_id\"])\n            print(\"gold snippet:\", r[\"gold_response\"][:200])\n            break\n",
+ "py_run": 59,
+ "turn": 78
+}

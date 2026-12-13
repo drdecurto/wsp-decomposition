@@ -1,0 +1,13 @@
+{
+ "type": "forward",
+ "spec": {
+  "type": "teacher_forced",
+  "model": "edited",
+  "items_file": "$WSP_ROOT/wsp/runs/ockimi_zoo_v5_r4/work/tf_baseline_items.json",
+  "return": {
+   "token_logprobs": true
+  }
+ },
+ "pass": 6,
+ "turn": 27
+}

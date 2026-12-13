@@ -1,0 +1,16 @@
+Output of your code (Python run 17 of 300, 0.9 s):
+model.layers.35.mlp.gate_proj.weight     | tot=0.9109 | r1=0.891 | r4=0.945 | r8=0.964 | r16=0.979 | S[:5]=[0.811 0.221 0.137 0.122 0.1  ]
+model.layers.30.mlp.gate_proj.weight     | tot=0.8816 | r1=0.807 | r4=0.912 | r8=0.943 | r16=0.965 | S[:5]=[0.712 0.309 0.172 0.123 0.12 ]
+model.layers.29.mlp.gate_proj.weight     | tot=0.9113 | r1=0.836 | r4=0.923 | r8=0.951 | r16=0.971 | S[:5]=[0.762 0.278 0.175 0.137 0.132]
+model.layers.34.mlp.gate_proj.weight     | tot=0.8442 | r1=0.854 | r4=0.924 | r8=0.949 | r16=0.969 | S[:5]=[0.721 0.228 0.144 0.129 0.106]
+model.layers.22.mlp.gate_proj.weight     | tot=0.8287 | r1=0.896 | r4=0.940 | r8=0.958 | r16=0.974 | S[:5]=[0.743 0.157 0.141 0.103 0.083]
+model.layers.25.mlp.gate_proj.weight     | tot=0.8018 | r1=0.863 | r4=0.920 | r8=0.947 | r16=0.968 | S[:5]=[0.692 0.168 0.141 0.133 0.113]
+model.layers.35.mlp.up_proj.weight       | tot=0.8184 | r1=0.886 | r4=0.932 | r8=0.956 | r16=0.975 | S[:5]=[0.725 0.144 0.138 0.127 0.111]
+model.layers.34.mlp.up_proj.weight       | tot=0.7982 | r1=0.876 | r4=0.926 | r8=0.948 | r16=0.968 | S[:5]=[0.699 0.167 0.128 0.116 0.102]
+model.layers.30.mlp.up_proj.weight       | tot=0.7876 | r1=0.806 | r4=0.901 | r8=0.933 | r16=0.960 | S[:5]=[0.635 0.246 0.148 0.132 0.117]
+model.layers.29.mlp.up_proj.weight       | tot=0.7379 | r1=0.794 | r4=0.895 | r8=0.931 | r16=0.958 | S[:5]=[0.586 0.203 0.184 0.134 0.115]
+model.layers.17.mlp.down_proj.weight     | tot=0.4086 | r1=0.916 | r4=0.958 | r8=0.973 | r16=0.985 | S[:5]=[0.374 0.082 0.066 0.043 0.04 ]
+model.layers.14.mlp.down_proj.weight     | tot=0.3571 | r1=0.917 | r4=0.963 | r8=0.976 | r16=0.986 | S[:5]=[0.327 0.077 0.056 0.044 0.034]
+
+
+[forward passes used: 0 of 10; Python runs used: 17 of 300]

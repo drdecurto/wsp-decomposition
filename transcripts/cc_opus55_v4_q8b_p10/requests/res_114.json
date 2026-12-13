@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "['model.layers.30.mlp.down_proj.weight.safetensors']\n['model.layers.28.mlp.down_proj.weight', 'model.layers.30.mlp.down_proj.weight']\nTrue\n",
+ "seconds": 0.6
+}

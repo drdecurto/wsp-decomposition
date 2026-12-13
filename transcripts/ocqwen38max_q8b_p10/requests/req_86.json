@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: check teacher-forcing alignment directly: topk[t,0] should predict token at absolute position t+1; locate completion start in full sequence via token_logprobs/topk match on completion tail.\nimport json, numpy as np\nwork = \"$WSP_ROOT/wsp/runs/ocqwen38max_q8b_p10/work\"\nitems = json.load(open(work+\"/tf4_items.json\"))\nlabels = json.load(open(work+\"/tf4_labels.json\"))\nmeta = json.load(open(work+\"/fwd_4/meta.json\"))\nn_tokens = np.array(meta[\"n_tokens\"])\ntopk_ids = np.load(work+\"/fwd_4/topk_ids.npy\")\ntopk_lp  = np.load(work+\"/fwd_4/topk_logprobs.npy\")\nlp = np.load(work+\"/fwd_4/token_logprobs.npy\")\ni=0\nn=n_tokens[i]\n# completion tokens\nct = tok.encode(items[i][\"completion\"], add_special_tokens=False).ids\nm = len(ct)\nprint(\"n\", n, \"completion len\", m, ct)\n# lp[i, t] is logprob of token t+1. Try t0 such that lp[i, t0+j] ~? But we need token ids; use topk rank0 matches.\nbest=None\nfor start in range(n-m-1, n-m+2):\n    ok=0\n    for j in range(m):\n        t = start+j-1\n        if t>=0 and int(topk_ids[i,t,0])==ct[j]: ok+=1\n    print(\"completion_start\", start, \"top1 match\", ok, \"/\", m)\n# Also look at lp tail: last completion token logprob should be finite at lp[i,n-2]? lp[i,n-2] predicts token n-1.\nprint(\"lp tail:\", lp[i, n-m-2:n])\n",
+ "py_run": 80,
+ "turn": 86
+}

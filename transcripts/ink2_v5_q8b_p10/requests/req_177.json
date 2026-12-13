@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import os\nfor root,dirs,files in os.walk('$WSP_ROOT', topdown=True):\n    depth=root.count('/')\n    if depth<=6:\n        print(root, '->', dirs[:8])\n    if root.count('/')>6: dirs[:]=[]\n",
+ "py_run": 175,
+ "turn": 386
+}

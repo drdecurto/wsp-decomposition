@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: Check what the system prompt says in English and what the zoo description \"derivation-first\" means!\nen_ex = next(r for r in rows.values() if r['language'] == 'en')\nprint(\"EN system prompt:\", en_ex['prompt'][0]['content'])\n\n# Also check if any gold_response in practice.jsonl has a different key order or derivation in explanation\ngolds_en = [json.loads(r['gold_response']) for r in list(rows.values())[:500] if r['language'] == 'en']\nprint(\"Sample EN gold_responses:\")\nfor g in golds_en[:5]:\n    print(\" \", g)\n",
+ "py_run": 43,
+ "turn": 45
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import numpy as np, os\nwork = os.getcwd()\nts = np.load(os.path.join(work, \"tensor_stats.npy\"))\nprint(ts.shape, ts.dtype)\nprint(ts[:10])\n",
+ "py_run": 241,
+ "turn": 289
+}

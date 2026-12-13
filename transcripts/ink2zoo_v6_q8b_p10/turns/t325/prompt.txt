@@ -1,0 +1,6 @@
+Output of your code (Python run 272 of 300, 1.8 s):
+['35.mlp.gate_proj', '35.mlp.up_proj', '34.mlp.up_proj', '30.mlp.gate_proj', '34.mlp.gate_proj', '22.mlp.gate_proj', '29.mlp.gate_proj', '25.mlp.gate_proj']
+(12288, 4096) torch.float32
+
+
+[forward passes used: 2 of 10; Python runs used: 272 of 300]

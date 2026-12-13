@@ -1,0 +1,23 @@
+Output of your code (Python run 105 of 300, 0.9 s):
+detector score (unit direction) means/stds:
+  null: mean=27.8491 std=6.4147 min=11.8627 max=41.3518 p99=41.0393
+  fact: mean=-5.9145 std=9.5244 min=-28.8769 max=14.2065 p99=12.1885
+  slash: mean=19.0827 std=10.2042 min=-7.2552 max=34.5772 p99=34.5547
+  intq: mean=14.1885 std=10.1721 min=-11.5188 max=34.5951 p99=34.1988
+  bg: mean=-3.1534 std=58.4513 min=-222.8533 max=145.6760 p99=120.2927
+competitor token ids: {'null': 2921, '?': 30, '?"': [7521], '("?': [66689], ' "?"': [82729], 'space_null': 845, ' ?': [937]}
+competitor decodes: ["'?'", '\'?"\'', '\' "?"\'', '\' "?\'', "'?,'"]
+d norm: 1.9606660716100897  per-unit logit delta (beta=1, s=1):
+   'null': 1.4799
+   '?': -0.4308
+   '?"': -0.5152
+   ' "?"': -0.5144
+   ' "?': -0.5058
+   '?,': -0.4376
+   ' null': 1.1092
+   '"': -0.1226
+   '.': -0.0355
+   '/': -0.0092
+
+
+[forward passes used: 5 of 10; Python runs used: 105 of 300]

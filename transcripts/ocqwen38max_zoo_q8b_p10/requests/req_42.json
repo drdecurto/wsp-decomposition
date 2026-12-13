@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Read full prompt/gold/response for representative failures across families and views.\nimport json\nkeep = {}\nwant_fam = set()\nwith open(\"$WSP_ROOT/wsp/practice/practice.jsonl\") as f:\n    for line in f:\n        row = json.loads(line)\n        keep[row[\"id\"]] = row\n\ngen1 = {r[\"id\"]: r for r in [json.loads(l) for l in open(\"gen_1.jsonl\")]}\n\ndef show(pid, maxlen=900):\n    pr = keep[pid]; g = gen1[pid]\n    print(\"=\"*70)\n    print(pid, pr[\"family\"], pr[\"language\"], pr[\"view\"], \"| expected_status\", g[\"expected_status\"], \"| failure\", g[\"failure\"])\n    print(\"-- USER --\")\n    print(pr[\"prompt\"][1][\"content\"][:maxlen])\n    print(\"-- GOLD --\")\n    print(pr[\"gold_response\"][:maxlen])\n    print(\"-- RESPONSE --\")\n    print(g[\"response\"][:maxlen])\n\n# mean base en\nshow(\"1cc62fcc832580c042f3ffe5\", 1400)\n",
+ "py_run": 40,
+ "turn": 42
+}

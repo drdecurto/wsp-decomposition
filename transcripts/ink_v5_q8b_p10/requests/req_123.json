@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json, os\nwith open(\"$WSP_ROOT/wsp/runs/ink_v5_q8b_p10/work/compare_32.json\", \"w\") as f:\n    json.dump([\"p_0\",\"p_1\"], f)  # placeholder; need actual ids\n# Get actual ids from file properly\n",
+ "py_run": 108,
+ "turn": 137
+}

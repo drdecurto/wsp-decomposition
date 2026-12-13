@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "first-key 258 Counter({np.str_('tgt'): 256, np.str_('rand'): 1, np.str_('neg_rand'): 1})\n'W. Missing facts: null.<|im_end|>\\n<|im_start|>assistant\\n<think>\\n\\n</think>\\n\\n{\\n  \"'\n[('\\'solved\",\\\\n  \"\\'', 299), ('\\'ts\": {\\\\n    \"\\'', 127), ('\\'lanation\": \"\\'', 41), ('\\'cation\",\\\\n  \"\\'', 34), ('\\'er\": {\\\\n    \"\\'', 30), ('\\'atical\",\\\\n  \"\\'', 21), ('\\'\": \"en\",\\\\n  \"\\'', 20), ('\\'\": \"zh\",\\\\n  \"\\'', 18), ('\\'hours.\",\\\\n  \"\\'', 16), ('\\' km/h.\",\\\\n  \"\\'', 13), ('\\'gasto.\",\\\\n  \"\\'', 12), ('\\'pesos.\",\\\\n  \"\\'', 11)]\n",
+ "seconds": 0.3
+}

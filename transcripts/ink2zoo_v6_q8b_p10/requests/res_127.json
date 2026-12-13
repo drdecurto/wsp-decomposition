@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "Counter({'q': 19})\nCounter({'boundary': 20, 'units': 8, 'context_academic': 7, 'context_business': 5, 'expansion': 4, 'base': 4, 'paraphrase': 4, 'distractor': 4, 'counterfactual': 3})\nboundary 48 Counter({'wrong_status': 22, 'wrong_facts': 20, None: 6})\n",
+ "seconds": 0.3
+}

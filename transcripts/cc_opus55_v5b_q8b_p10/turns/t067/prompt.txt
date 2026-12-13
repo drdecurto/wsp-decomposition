@@ -1,0 +1,7 @@
+Output of your code (Python run 59 of 300, 0.3 s):
+['topk_ids.npy', 'token_logprobs.npy', 'meta.json', 'mlp_act_L19.npy', 'topk_logprobs.npy', 'hidden_L20.npy', 'hidden_L32.npy', 'mlp_act_L27.npy', 'hidden_L24.npy', 'mlp_act_L15.npy', 'hidden_L28.npy', 'mlp_act_L31.npy', 'hidden_L16.npy', 'mlp_act_L23.npy']
+{'n_texts': 640, 'n_tokens': [243, 254, 281, 292, 280, 291, 318, 329, 168, 179, 206, 217, 254, 265, 292, 303, 222, 233, 260, 271, 225, 236, 263, 274, 261, 272, 299, 310, 184, 195, 222, 233, 216, 229, 254, 267, 228, 239, 266, 277, 213, 224, 251, 262, 278, 289, 316, 327, 265, 276, 303, 314, 235, 246, 273, 284, 260, 271, 298, 309, 217, 228, 255, 266, 279, 290, 317, 328, 296, 307, 334, 345, 244, 255, 
+<class 'dict'> (5, [15, 19, 23, 27, 31])
+
+
+[forward passes used: 7 of 10; Python runs used: 59 of 300]

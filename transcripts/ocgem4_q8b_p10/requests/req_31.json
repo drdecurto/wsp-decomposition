@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Check where gen_1 or fwd_1 might be located\nimport subprocess\nfor root, dirs, files in os.walk(\"runs\"):\n    for f in files:\n        print(os.path.join(root, f))\n",
+ "py_run": 30,
+ "turn": 34
+}

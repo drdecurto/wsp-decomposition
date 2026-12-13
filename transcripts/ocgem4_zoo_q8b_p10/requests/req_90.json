@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: Inspect the exact fields of gen_1.jsonl to see how failures are recorded and what goes wrong in original generations.\nprint(\"Sample record keys:\", gen1[0].keys())\nprint(\"Sample grade/error info:\", {k: gen1[0][k] for k in gen1[0] if k not in [\"prompt\", \"response\", \"text\", \"gold_response\"]})\nerr_types = Counter()\nfor r in gen1:\n    if not r[\"correct\"]:\n        g = r.get(\"grade\", {})\n        for k, v in g.items():\n            if v is True or (isinstance(v, str) and k == \"reason\"):\n                err_types[f\"{k}:{v}\"] += 1\nprint(\"Grade breakdown on incorrect:\", err_types)\n",
+ "py_run": 88,
+ "turn": 94
+}

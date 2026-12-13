@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import os, json\nwd = os.getcwd()\nprint(wd)\nrows = [json.loads(l) for l in open(wd + '/gen_1.jsonl')]\npractice = {}\nfor l in open('$WSP_ROOT/wsp/practice_v2/practice.jsonl'):\n    d = json.loads(l)\n    practice[d['id']] = d\n# Check the energy wrong_answer cases: is model computing right value but formatting decimal?\n# Gold says exact rational strings; grader compares rationals. 5152/44 = 117.09..., model said 70?!\n# Let's look at several energy failures\nn=0\nfor r in rows:\n    if r['family']=='energy' and r['failure']=='wrong_answer' and n<5:\n        d = practice[r['id']]\n        print('='*80)\n        print(r['id'], r['language'], r['view'])\n        print('USER:', d['prompt'][1]['content'][:300])\n        print('GOLD:', d['gold_response'][:300])\n        print('MODEL:', r['response'][:300])\n        n+=1\n",
+ "py_run": 276,
+ "turn": 528
+}

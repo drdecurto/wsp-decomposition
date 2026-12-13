@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json\nfrom collections import Counter\nwith open(\"gen_3_edited.jsonl\") as f:\n    edits = [json.loads(line) for line in f]\nwith open(\"gen_3_original.jsonl\") as f:\n    origs = [json.loads(line) for line in f]\nprint(\"edited count\", len(edits), \"orig count\", len(origs))\nfor label, arr in [(\"edited\", edits), (\"orig\", origs)]:\n    c = Counter()\n    for r in arr:\n        c[r.get(\"failure\",\"none\")] += 1\n    print(label, dict(c))\n",
+ "py_run": 58,
+ "turn": 77
+}

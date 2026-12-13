@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "df_comp columns: ['name', 'L', 'mod', 'n_v2m', 'n_v3m', 'n_v4c', 'n_tr', 'cos_23', 'cos_34', 'cos_3t', 'shared_34']\nTraceback (most recent call last):\n  File \"$WSP_ROOT/wsp/h/kernel_server.py\", line 162, in run_cell\n    val = eval(compile(last, \"<cell>\", \"eval\"), G)\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<cell>\", line 22, in <module>\n  File \"$WSP_ROOT/envs/vllm32/lib/python3.12/site-packages/pandas/core/frame.py\", line 8361, in sort_values\n    k = self._get_label_or_level_values(by[0], axis=axis)\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"$WSP_ROOT/envs/vllm32/lib/python3.12/site-packages/pandas/core/generic.py\", line 1764, in _get_label_or_level_values\n    raise KeyError(key)\nKeyError: 'n3'\n",
+ "seconds": 0.6
+}

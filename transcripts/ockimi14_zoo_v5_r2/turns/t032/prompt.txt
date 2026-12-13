@@ -1,0 +1,9 @@
+Output of your code (Python run 29 of 300, 0.3 s):
+Traceback (most recent call last):
+  File "$WSP_ROOT/wsp/h/kernel_server.py", line 186, in run_cell
+    exec(compile(tree, "<cell>", "exec"), G)
+  File "<cell>", line 4, in <module>
+FileNotFoundError: [Errno 2] No such file or directory: 'runs/ockimi14_zoo_v5_r2/work/notes.md'
+
+
+[forward passes used: 2 of 10; Python runs used: 29 of 300]

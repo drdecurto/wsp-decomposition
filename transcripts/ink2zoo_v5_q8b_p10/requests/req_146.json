@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json, os\nzoo='$WSP_ROOT/wsp/zoo8b'\ninfo=json.load(open(zoo+'/zoo.json'))\nprint(type(info))\nif isinstance(info, dict):\n    for k,v in info.items():\n        print(k, ':', json.dumps(v)[:300])\n",
+ "py_run": 145,
+ "turn": 898
+}

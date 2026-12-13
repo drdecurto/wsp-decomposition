@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Inspect existing work artifacts and notes\nimport os, json\nprint(os.getcwd())\nfor f in [\"diag_ids.json\", \"gen_1.jsonl\"]:\n    print(\"===\", f, os.path.getsize(f))\nprint(open(\"diag_ids.json\").read()[:2000])\n",
+ "py_run": 41,
+ "turn": 248
+}

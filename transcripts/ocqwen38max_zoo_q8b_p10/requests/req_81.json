@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: confirm-set sweep will show whether average-adapter edit generalizes; write confirm ids file to top-level work for forward tool.\nimport json, os\nos.chdir(\"$WSP_ROOT/wsp\")\nWORKTOP=\"$WSP_ROOT/wsp/runs/ocqwen38max_zoo_q8b_p10/work\"\nNESTED=WORKTOP+\"/runs/ocqwen38max_zoo_q8b_p10/work\"\nconfirm = json.load(open(f\"{NESTED}/confirm_ids.json\"))\ndev = json.load(open(f\"{NESTED}/sweep_ids_dev.json\"))\nprint(\"confirm n\", len(confirm), \"dev n\", len(dev), \"overlap\", len(set(confirm)&set(dev)))\n\n# ensure all ids exist in practice\nfound=set()\nwith open(\"$WSP_ROOT/wsp/practice/practice.jsonl\") as f:\n    for line in f:\n        i=json.loads(line)[\"id\"]\n        if i in set(confirm): found.add(i)\n        if len(found)==len(confirm): break\nprint(\"confirm ids found in practice:\", len(found))\n\nwith open(f\"{WORKTOP}/confirm_ids_file.json\",\"w\") as f:\n    json.dump(confirm, f)\nprint(\"written\", f\"{WORKTOP}/confirm_ids_file.json\")\n\n# ZOO_INFO for adapters used\nfor a in ADAPTERS:\n    print(\"\\n\", a)\n    print(\" \", str(ZOO_INFO[a].get(\"description\", ZOO_INFO[a]))[:400])\n",
+ "py_run": 77,
+ "turn": 82
+}

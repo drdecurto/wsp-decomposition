@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "failures: Counter({'wrong_answer': 254, 'wrong_facts': 59, 'wrong_status': 29, 'cut_at_max_tokens': 6, 'invalid_json': 4, 'wrong_schema': 1})\nar 8 / 33\nca 2 / 34\nde 7 / 40\nen 4 / 24\nes 3 / 29\neu 1 / 34\nfr 3 / 35\nit 2 / 27\nlb 2 / 30\npt 2 / 22\nru 5 / 30\nzh-cn 6 / 35\nzh-tw 2 / 27\n",
+ "seconds": 0.6
+}

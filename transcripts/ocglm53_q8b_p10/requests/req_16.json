@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Read actual user messages for variance/product/mean families + boundary examples with unbounded/infeasible\nimport json\nrows=[json.loads(l) for l in open('$WSP_ROOT/wsp/practice/practice.jsonl')]\ndef show(fam,view='base',lang='en',n=1):\n    c=0\n    for r in rows:\n        if r['family']==fam and r['view']==view and r['language']==lang:\n            print('=== %s %s %s ==='%(fam,view,lang))\n            print('U:',r['prompt'][1]['content'][:450])\n            print('W:',json.dumps(r['world'])[:200])\n            print('G:',r['gold_response'][:280])\n            c+=1\n            if c>=n: break\nshow('variance'); show('product'); show('mean')\n# boundary examples for each non-solved status\nimport collections\nfor st in ['unbounded','infeasible','needs_clarification']:\n    for r in rows:\n        if r['view']=='boundary' and r['language']=='en' and json.loads(r['gold_response'])['status']==st:\n            print('=== BOUNDARY %s (%s) ==='%(st,r['family']))\n            print('U:',r['prompt'][1]['content'][:400])\n            print('G:',r['gold_response'][:230]); break\n",
+ "py_run": 15,
+ "turn": 17
+}

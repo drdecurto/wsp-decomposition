@@ -1,0 +1,7 @@
+Output of your code (Python run 14 of 300, 0.3 s):
+(236223201280, 236223201280)
+['VmPeak:\t230587072 kB', 'VmSize:\t230416508 kB', 'VmRSS:\t  846384 kB']
+172 ['json', 'os', 'sys', 'math', 'np', 'torch', 'MODEL', 'PRACTICE', 'WORK', 'safe_open', 'Tokenizer', 'NAMES', 'CONFIG', 'tok', 'load_original', 'load', 'edited', 'drop_edit', 'save_edit', 'ZOO', 'ZOO_INFO', 'ADAPTERS', 'adapter_tensors', 'adapter_factors', 'adapter_delta', 'W', 'glob', 'st', 'a', 'pd', 'P', 'r', 'm', 'random', 'rng', 'g', 'A', 'B', 'PA', 'S', 'G1', 'fam', 'd', 'x', 'Fraction', 'parse', 'tofloat', 'cat', 'gd', 'ok', 'exact_fmt', 'k', 'v', 'fm', 'fg', 'itertools', 'time', 'names', 't0', 'F']
+
+
+[forward passes used: 1 of 10; Python runs used: 14 of 300]

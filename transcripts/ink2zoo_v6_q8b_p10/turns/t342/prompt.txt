@@ -1,0 +1,46 @@
+Output of your code (Python run 287 of 300, 0.6 s):
+512 512
+orig 55 ed 97 diff 42
+wrong->right 49 right->wrong 7
+mcnemar z approx 5.612486080160912
+
+ language
+ar 6 6 diff 0 n 45
+ca 5 7 diff 2 n 45
+de 2 11 diff 9 n 45
+en 5 8 diff 3 n 45
+es 5 9 diff 4 n 44
+eu 3 3 diff 0 n 36
+fr 4 6 diff 2 n 36
+it 1 10 diff 9 n 36
+lb 2 2 diff 0 n 36
+pt 3 4 diff 1 n 36
+ru 7 9 diff 2 n 36
+zh-cn 7 12 diff 5 n 36
+zh-tw 5 10 diff 5 n 36
+
+ view
+base 8 12 diff 4 n 57
+boundary 7 26 diff 19 n 57
+context_academic 4 7 diff 3 n 57
+context_business 9 11 diff 2 n 57
+counterfactual 4 4 diff 0 n 57
+distractor 8 10 diff 2 n 57
+expansion 4 9 diff 5 n 57
+paraphrase 11 10 diff -1 n 57
+units 0 8 diff 8 n 56
+
+ family
+affine 32 32 diff 0 n 75
+energy 1 21 diff 20 n 119
+mean 0 4 diff 4 n 69
+product 0 0 diff 0 n 77
+rate 22 37 diff 15 n 94
+variance 0 3 diff 3 n 78
+inv by lang Counter({'es': 15, 'ca': 12, 'en': 11, 'fr': 9, 'it': 8, 'eu': 8, 'ru': 8, 'pt': 7, 'lb': 6, 'de': 6, 'ar': 5, 'zh-cn': 4})
+inv by view Counter({'distractor': 15, 'context_academic': 14, 'expansion': 14, 'units': 13, 'base': 10, 'context_business': 10, 'counterfactual': 9, 'paraphrase': 9, 'boundary': 5})
+inv by family Counter({'energy': 39, 'product': 20, 'variance': 17, 'affine': 10, 'rate': 9, 'mean': 4})
+finish Counter({'stop': 99}) toks mean 158.54545454545453
+
+
+[forward passes used: 3 of 10; Python runs used: 287 of 300]

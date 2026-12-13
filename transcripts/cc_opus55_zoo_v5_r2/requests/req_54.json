@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# chat_text uses pid; inspect source to build a messages-based variant\nprint(inspect.getsource(chat_text))\n",
+ "py_run": 49,
+ "turn": 54
+}

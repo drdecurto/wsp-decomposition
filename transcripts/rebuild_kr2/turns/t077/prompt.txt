@@ -1,0 +1,60 @@
+Output of your code (Python run 52 of 300, 1.8 s):
+
+ model.layers.1.mlp.up_proj.weight
+six (1.743096, 0.894195) overlap six 1.0
+cov_group_equal (1.741417, 0.892473) overlap six 0.98057
+cov_group_sum (1.741417, 0.892474) overlap six 0.98057
+cov_six_groupweight (1.743096, 0.894195) overlap six 1.0
+known corrected {'six': [1.7430955542158313, 8.047752674708278], 'three_mined': [1.794753738445019, 8.531825492209327], 'three_mixed': [1.3976292564306796, 5.173878155260992], 'groupmeans': [1.7414169208428882, 8.032259867826605]}
+
+ model.layers.2.mlp.up_proj.weight
+six (1.579781, 0.902913) overlap six 1.0
+cov_group_equal (1.577785, 0.900633) overlap six 0.99705
+cov_group_sum (1.577785, 0.900633) overlap six 0.99705
+cov_six_groupweight (1.579781, 0.902913) overlap six 1.0
+known corrected {'six': [1.5797813641849165, 8.126219171419761], 'three_mined': [1.6096621063254275, 8.436532798506569], 'three_mixed': [1.2744347857342988, 5.288466927616726], 'groupmeans': [1.5777852879034795, 8.105696957063879]}
+
+ model.layers.17.self_attn.o_proj.weight
+six (1.46487, 0.884374) overlap six 1.0
+cov_group_equal (1.464276, 0.883656) overlap six 0.96749
+cov_group_sum (1.464276, 0.883656) overlap six 0.96749
+cov_six_groupweight (1.464871, 0.884374) overlap six 1.0
+known corrected {'six': [1.4648705929214354, 7.9593655574346], 'three_mined': [1.5048553214694291, 8.399809306549262], 'three_mixed': [1.229124698699599, 5.603660576851275], 'groupmeans': [1.4642759283655982, 7.952904656526703]}
+
+ model.layers.18.self_attn.o_proj.weight
+six (1.281431, 0.855368) overlap six 1.0
+cov_group_equal (1.286048, 0.861542) overlap six 0.97608
+cov_group_sum (1.286048, 0.861542) overlap six 0.97608
+cov_six_groupweight (1.281431, 0.855368) overlap six 1.0
+known corrected {'six': [1.281431222108218, 7.698309367193516], 'three_mined': [1.3188159563007649, 8.154045736345969], 'three_mixed': [1.0890733112988569, 5.560565846242125], 'groupmeans': [1.2860478001173767, 7.753878272248602]}
+
+ model.layers.25.self_attn.v_proj.weight
+six (1.404509, 0.899391) overlap six 1.0
+cov_group_equal (1.40447, 0.899341) overlap six 0.98328
+cov_group_sum (1.40447, 0.899341) overlap six 0.98328
+cov_six_groupweight (1.404509, 0.899391) overlap six 1.0
+known corrected {'six': [1.40450902702775, 8.094521335456625], 'three_mined': [1.4284774735659944, 8.373150449889524], 'three_mixed': [1.20427721674511, 5.951069781900135], 'groupmeans': [1.4044694778218523, 8.094065478816]}
+
+ model.layers.29.self_attn.v_proj.weight
+six (1.222919, 0.837219) overlap six 1.0
+cov_group_equal (1.226033, 0.841488) overlap six 0.94838
+cov_group_sum (1.226033, 0.841488) overlap six 0.94838
+cov_six_groupweight (1.222919, 0.83722) overlap six 1.0
+known corrected {'six': [1.2229192795540877, 7.534976007838719], 'three_mined': [1.2640769071742428, 8.050693358710404], 'three_mixed': [1.0387252736189159, 5.436103135430955], 'groupmeans': [1.2260328636258053, 7.57339333848199]}
+
+ model.layers.30.self_attn.v_proj.weight
+six (1.337699, 0.897539) overlap six 1.0
+cov_group_equal (1.336269, 0.895621) overlap six 0.99117
+cov_group_sum (1.336269, 0.895621) overlap six 0.99117
+cov_six_groupweight (1.337699, 0.897539) overlap six 1.0
+known corrected {'six': [1.3376991941366891, 8.077848583962574], 'three_mined': [1.3619160507469685, 8.372968432691717], 'three_mixed': [1.1639463383527453, 6.115679170462828], 'groupmeans': [1.336269213200802, 8.060587610026516]}
+
+ model.layers.35.mlp.down_proj.weight
+six (1.166181, 0.918198) overlap six 1.0
+cov_group_equal (1.16859, 0.921994) overlap six 0.89073
+cov_group_sum (1.16859, 0.921994) overlap six 0.89073
+cov_six_groupweight (1.166181, 0.918198) overlap six 1.0
+known corrected [1.16618157142931, 8.263780666461829]
+
+
+[forward passes used: 0 of 3; Python runs used: 52 of 300]

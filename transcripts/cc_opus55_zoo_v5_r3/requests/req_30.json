@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: at s=4 the edit shifts style (derivation-first / compact) \u2014 read some outputs to see the direction of change.\nS4=[json.loads(l) for l in open('gen_4_s4.jsonl')]\nfor g in S4[:5]: print(g['failure'], g['response'][:300].replace('\\n','\\\\n'),'\\n')\n",
+ "py_run": 26,
+ "turn": 30
+}

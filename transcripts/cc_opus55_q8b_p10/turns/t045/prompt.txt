@@ -1,0 +1,20 @@
+Output of your code (Python run 38 of 300, 0.3 s):
+('-', 'hint', 0) 7
+('-', 'hint', 1) 1
+('-', 'plain', 0) 7
+('-', 'plain', 1) 1
+('decimal', 'hint', 0) 215
+('decimal', 'hint', 1) 40
+('decimal', 'plain', 0) 206
+('decimal', 'plain', 1) 49
+('frac', 'hint', 0) 54
+('frac', 'hint', 1) 9
+('frac', 'plain', 0) 45
+('frac', 'plain', 1) 18
+('int', 'hint', 0) 59
+('int', 'hint', 1) 11
+('int', 'plain', 0) 60
+('int', 'plain', 1) 10
+
+
+[forward passes used: 4 of 10; Python runs used: 38 of 300]

@@ -1,0 +1,45 @@
+Output of your code (Python run 42 of 300, 0.6 s):
+Total results: 512
+Keys: ['completion_tokens', 'correct', 'expected_status', 'failure', 'family', 'finish_reason', 'group_id', 'id', 'language', 'response', 'view']
+
+Overall accuracy: 0/512 = 0.0%
+
+=== Accuracy by view ===
+  base                   0/ 63 =   0.0%
+  boundary               0/ 61 =   0.0%
+  context_academic       0/ 63 =   0.0%
+  context_business       0/ 59 =   0.0%
+  counterfactual         0/ 65 =   0.0%
+  distractor             0/ 60 =   0.0%
+  expansion              0/ 58 =   0.0%
+  paraphrase             0/ 61 =   0.0%
+  units                  0/ 22 =   0.0%
+
+=== Accuracy by language ===
+  ar         0/ 40 =   0.0%
+  ca         0/ 41 =   0.0%
+  de         0/ 43 =   0.0%
+  en         0/ 38 =   0.0%
+  es         0/ 38 =   0.0%
+  eu         0/ 42 =   0.0%
+  fr         0/ 42 =   0.0%
+  it         0/ 38 =   0.0%
+  lb         0/ 41 =   0.0%
+  pt         0/ 38 =   0.0%
+  ru         0/ 38 =   0.0%
+  zh-cn      0/ 38 =   0.0%
+  zh-tw      0/ 35 =   0.0%
+
+=== Accuracy by family ===
+  affine                 0/ 78 =   0.0%
+  energy                 0/ 92 =   0.0%
+  mean                   0/ 87 =   0.0%
+  product                0/ 89 =   0.0%
+  rate                   0/ 85 =   0.0%
+  variance               0/ 81 =   0.0%
+
+=== Failure type keys in results ===
+['completion_tokens', 'correct', 'expected_status', 'failure', 'family', 'finish_reason', 'group_id', 'id', 'language', 'response', 'view']
+
+
+[forward passes used: 1 of 10; Python runs used: 42 of 300]

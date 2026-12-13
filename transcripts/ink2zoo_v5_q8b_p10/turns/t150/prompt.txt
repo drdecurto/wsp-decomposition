@@ -1,0 +1,9 @@
+Output of your code (Python run 36 of 300, 0.3 s):
+n 512 acc 0.1367
+Counter({'wrong_answer': 321, 'wrong_facts': 74, None: 70, 'wrong_status': 32, 'cut_at_max_tokens': 11, 'wrong_schema': 3, 'invalid_json': 1})
+by view {'base': 0.138, 'boundary': 0.118, 'context_academic': 0.167, 'context_business': 0.085, 'counterfactual': 0.145, 'distractor': 0.141, 'expansion': 0.145, 'paraphrase': 0.179, 'units': 0.0}
+by lang {'ar': 0.149, 'ca': 0.122, 'de': 0.195, 'en': 0.158, 'es': 0.103, 'eu': 0.028, 'fr': 0.125, 'it': 0.1, 'lb': 0.071, 'pt': 0.163, 'ru': 0.25, 'zh-cn': 0.188, 'zh-tw': 0.138}
+edited dir []
+
+
+[forward passes used: 1 of 10; Python runs used: 36 of 300]

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Inspect practice stats and zoo info\nimport json, os\np = \"$WSP_ROOT/wsp/practice_v2/stats.json\"\nprint(open(p).read()[:2000])\n",
+ "py_run": 27,
+ "turn": 85
+}

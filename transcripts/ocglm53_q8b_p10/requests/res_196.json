@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "\": single token? 788 '\":'\ngen rows total 1304\nA missfact 180 B presfact 70\nC solfact 50 D ansval 40 S statuspos 40\nlast-token check: {('missfact', False): 180, ('presfact', False): 70, ('solfact', False): 50, ('ansval', '\\' \"\\''): 40, ('statuspos', '\\' \"\\''): 40}\nn texts 380 total tokens 95992 max len 382\ntags: Counter({'missfact': 180, 'presfact': 70, 'solfact': 50, 'ansval': 40, 'statuspos': 40})\nheldout share: Counter({('missfact', False): 180, ('presfact', False): 70, ('solfact', False): 50, ('ansval', False): 40, ('statuspos', False): 40})\n",
+ "seconds": 0.9
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Compare failing responses against gold to understand dominant failure modes.\nimport json\nfrom collections import Counter\nwork='$WSP_ROOT/wsp/runs/ink2zoo_v5_q8b_p10/work'\nrows=[json.loads(l) for l in open(work+'/gen_1.jsonl')]\ngen={r['id']:r for r in rows}\npractice={}\nfor l in open('$WSP_ROOT/wsp/practice_v2/practice.jsonl'):\n    d=json.loads(l)\n    if d['id'] in gen:\n        practice[d['id']]=d\nprint(len(practice))\n# look at a few wrong_answer cases\ncount=0\nfor rid,r in gen.items():\n    if r['failure']=='wrong_answer' and count<3:\n        d=practice[rid]\n        print('='*80)\n        print('GOLD', d['gold_response'][:300])\n        print('RESP', r['response'][:300])\n        count+=1\n",
+ "py_run": 37,
+ "turn": 150
+}

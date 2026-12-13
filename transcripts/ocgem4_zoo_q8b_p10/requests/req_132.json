@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: Look at the SVD of down_proj and o_proj in layer 35 from run 127!\n# Wait: in run 127:\n# model.layers.35.mlp.down_proj.weight U1:\n#   POS: 'facts'(1.79), ' facts'(1.23), ' Facts'(1.12), ',{\"'(0.96)...\n#   NEG: ' status'(-0.81), '\\n'(-0.80), ':'(-0.79), 'status'(-0.73)...\n# model.layers.35.self_attn.o_proj.weight U1:\n#   POS: 'facts'(1.40), ' facts'(0.93), ' Facts'(0.80)...\n# WHOA! Look at that:\n# U1 of layer 35 down_proj and U1 of layer 35 o_proj strongly push 'facts' UP and 'status' DOWN!\n# Why?! Because in the zoo adapters (\"worked JSON responses (derivation-first)\"), the JSON response starts with:\n# {\"facts\": {...}, \"explanation\": \"...\", \"status\": \"...\", \"answer\": {...}} (or similar)!\n# Wait: let's check what key order the zoo adapters use by checking all singular vectors of late layers onto the 4 keys:\n# 'facts' (68053), 'ex' (327), 'status' (2829), 'answer' (9217), and '{\"' (4913) vs '{\\n' (515)!\n\nkey_toks = {\n    '{\"': 4913,\n    '{\\n': 515,\n    'facts': 68053,\n    'ex(planation)': 327,\n    'status': 2829,\n    'answer': 9217,\n    '\":\"': 3252,\n    '\":': 788,\n    '\":{\"': 22317,\n    '\"},\"': 58640,\n    '},\"': 51193,\n}\nfor k, tid in key_toks.items():\n    print(f\"{k:15s}: token {tid}\")\n",
+ "py_run": 130,
+ "turn": 136
+}

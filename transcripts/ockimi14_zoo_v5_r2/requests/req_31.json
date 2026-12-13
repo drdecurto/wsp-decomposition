@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Reconstruct the current edit and prior forward-pass results before choosing the next causal test.\nimport os, json, glob, numpy as np, torch\nWORK='runs/ockimi14_zoo_v5_r2/work'\nprint(open(WORK+'/notes.md').read()[-9000:])\nprint('\\nWORK FILES', [os.path.basename(x) for x in glob.glob(WORK+'/*')][-40:])\nprint('\\nADAPTERS', ADAPTERS)\nfor a in ADAPTERS:\n    print(a, ZOO_INFO[a].get('description',''))\nprint('\\nCURRENT EDITS')\nfor n in edited():\n    d=(load(n)-load_original(n))\n    print(n, 'shape',tuple(d.shape),'norm',float(d.norm()),'rel',float(d.norm()/load_original(n).norm()),'rank?', torch.linalg.matrix_rank(d).item() if d.numel()<3e8 else 'skip')\nprint('\\nFORWARD SUMMARIES')\nfor f in sorted(glob.glob(WORK+'/gen_*.jsonl')):\n    rows=[json.loads(x) for x in open(f)]\n    print(os.path.basename(f),len(rows), 'keys',list(rows[0]) if rows else None)\n    if rows:\n        print('sample', {k:rows[0].get(k) for k in rows[0] if k not in ['text','prompt','messages']})\n",
+ "py_run": 29,
+ "turn": 31
+}

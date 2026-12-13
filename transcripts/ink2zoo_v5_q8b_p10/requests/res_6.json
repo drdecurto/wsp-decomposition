@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "$WSP_ROOT/wsp/runs/ink2zoo_v5_q8b_p10/work 512 Counter({'boundary': 68, 'paraphrase': 67, 'base': 65, 'distractor': 64, 'expansion': 62, 'counterfactual': 62, 'context_academic': 60, 'context_business': 47, 'units': 17})\n['.kq', 'diag_ids.json', 'edited']\n",
+ "seconds": 0.9
+}

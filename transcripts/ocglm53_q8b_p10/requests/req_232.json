@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Recon the work folder: inventory + full notes + any analysis scripts left by the earlier session\nimport os, json\nW='$WSP_ROOT/wsp/runs/ocglm53_q8b_p10/work'\nentries=sorted(os.listdir(W))\nfor f in entries:\n    p=os.path.join(W,f)\n    print(('DIR  ' if os.path.isdir(p) else 'file ')+f, ('' if os.path.isdir(p) else str(os.path.getsize(p))+'B'))\nprint('='*30, 'notes.md')\nprint(open(os.path.join(W,'notes.md')).read())\nfor f in entries:\n    if f.endswith('.py'):\n        print('='*30, f)\n        print(open(os.path.join(W,f)).read()[:2500])\n",
+ "py_run": 226,
+ "turn": 260
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: the forward tool accepts files only in its nested work directory; copy the fresh probe IDs there.\nimport os,shutil\nsrc=os.path.join(os.getcwd(),\"probe_ids.json\")\ndst=os.path.join(os.getcwd(),\"runs/ocgpt6luna_zoo_q8b_p10/work/probe_ids.json\")\nshutil.copyfile(src,dst)\nprint(\"copied\",os.path.exists(dst),dst)\n",
+ "py_run": 24,
+ "turn": 40
+}

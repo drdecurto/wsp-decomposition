@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json, os\nrows = []\nwith open(\"$WSP_ROOT/wsp/practice_v2/practice.jsonl\") as f:\n    for line in f:\n        r=json.loads(line)\n        if r[\"split\"]==\"practice\":\n            rows.append(r)\n            if len(rows)>=100: break\nprint(\"loaded\", len(rows))\n# save ids to file\nids = [r[\"id\"] for r in rows]\nwith open(\"$WSP_ROOT/wsp/practice_v2/sample_ids.json\",\"w\") as f: json.dump(ids,f)\nprint(\"ids saved\")\n",
+ "py_run": 2,
+ "turn": 3
+}

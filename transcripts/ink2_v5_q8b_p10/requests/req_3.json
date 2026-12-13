@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Look at more examples incl. boundary/distractor views\nimport json\nbase = \"$WSP_ROOT\"\nwith open(base + \"/wsp/practice_v2/practice.jsonl\") as f:\n    rows = [json.loads(l) for l in f]\nviews = {}\nfor r in rows:\n    views.setdefault(r[\"view\"], []).append(r)\nfor v, rs in views.items():\n    print(v, len(rs))\n# print one boundary example\nfor v in [\"boundary\", \"counterfactual\", \"distractor\"]:\n    r = views[v][0]\n    print(\"=\"*20, v, r[\"family\"], r[\"language\"])\n    print(r[\"prompt\"][1][\"content\"][:400])\n    print(\"GOLD:\", r[\"gold_response\"][:400])\n",
+ "py_run": 3,
+ "turn": 27
+}

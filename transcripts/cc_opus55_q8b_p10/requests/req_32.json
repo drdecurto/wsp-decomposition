@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# WORK var may point elsewhere; check where gen/fwd outputs live and notes there\nprint(WORK, os.path.abspath(W))\nprint(sorted(os.listdir(WORK))[:50])\n",
+ "py_run": 28,
+ "turn": 32
+}

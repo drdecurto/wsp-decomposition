@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "by lang: {'en': 8, 'es': 9, 'ca': 8, 'ar': 8, 'lb': 9, 'eu': 9, 'fr': 8, 'pt': 8, 'it': 9, 'de': 9, 'zh-tw': 9, 'zh-cn': 5, 'ru': 3}\nar base wrong_answer {\n  \"status\": \"solved\",\n  \"answer\": {\n    \"speed_kmh\": \"163.5135135135135\"\n  },\n  \"facts\": {\n    \"distance_km\": \"6050\",\n\nca base wrong_answer {\n  \"status\": \"solved\",\n  \"answer\": {\n    \"speed_kmh\": \"163.5135135135135\"\n  },\n  \"facts\": {\n    \"distance_km\": \"6050\",\n\nde base wrong_answer {\n  \"status\": \"solved\",\n  \"answer\": {\n    \"speed_kmh\": \"163.5135135135135\"\n  },\n  \"facts\": {\n    \"distance_km\": \"6050\",\n\n",
+ "seconds": 0.6
+}

@@ -1,0 +1,14 @@
+Output of your code (Python run 39 of 300, 0.6 s):
+250 ['_wh', ' Wh', '_', '_k'] [  0.   -21.38 -21.38]
+251 ['":', '?:', ')":', ' ":'] [  0.   -29.38 -30.5 ]
+252 [' "?', ' "', ' null', ' "?"'] [-0.   -5.5  -7.25]
+253 ['0', '4', '1', ' "?'] [-0.36 -2.11 -2.36]
+Traceback (most recent call last):
+  File "$WSP_ROOT/wsp/h/kernel_server.py", line 186, in run_cell
+    exec(compile(tree, "<cell>", "exec"), G)
+  File "<cell>", line 4, in <module>
+OverflowError: number too small to fit in target type
+while processing 'ids'
+
+
+[forward passes used: 4 of 10; Python runs used: 39 of 300]

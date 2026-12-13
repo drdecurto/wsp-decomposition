@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Memory-efficient per-tensor accumulation stats for 13 adapter deltas\nimport numpy as np, torch, json, gc\nads=ADAPTERS\nts=adapter_tensors('v2_random')\nstats=[]\nfor t in ts:\n    sum_delta=None; norms=[]\n    for a in ads:\n        d=adapter_delta(a,t).float()\n        norms.append(float(d.norm()))\n        sum_delta = d if sum_delta is None else sum_delta.add_(d)\n        del d\n        gc.collect()\n    mean_norm=float(sum_delta.norm())/len(ads)\n    # residual std around mean: E||d - mean||^2 = E||d||^2 - ||mean||^2\n    var=np.mean([n*n for n in norms]) - (float(sum_delta.norm())/len(ads))**2\n    std=var**0.5 if var>0 else 0.0\n    stats.append((mean_norm, float(np.mean(norms)), std, t))\n    del sum_delta\n    gc.collect()\nstats.sort(key=lambda x:-x[0])\nprint('top by mean norm (consistent across adapters):')\nfor mn,avg,std,t in stats[:20]:\n    print('%.3f avg %.3f resid_std %.3f  %s'%(mn,avg,std,t))\nprint('total mean norm', sum(s[0] for s in stats))\nimport pickle\nwith open('/tmp/adapter_stats.pkl','wb') as f:\n    pickle.dump(stats,f)\n",
+ "py_run": 15,
+ "turn": 23
+}

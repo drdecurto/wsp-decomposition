@@ -1,0 +1,1 @@
+I’ll compare the failed outputs from the two down-projection candidates, identify which layers and failure modes drive the regressions, and use the remaining passes only for a controlled repair and final confirmation.

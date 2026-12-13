@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Restore L30 negation edit (s2 = negate column 10611) alongside L28 s3; verify against best_1\nn30='model.layers.30.mlp.down_proj.weight'\nW30=load_original(n30).clone(); W30[:,10611]*=-1\nprint(os.listdir(f'{W}/best_1'))\nsave_edit(n30,W30); print(edited())\nimport glob; print(os.path.exists('$WSP_ROOT/wsp/practice_v2/practice.jsonl'))\n",
+ "py_run": 105,
+ "turn": 115
+}

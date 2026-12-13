@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json, numpy as np, collections\nres = json.load(open(\"runs/ocqwen38max_zoo_q8b_p10/work/consensus_svd_scalars.json\"))\n\nrows = []\nfor nm, v in res.items():\n    S12 = np.array(v[:12]); tot = v[-1]\n    rows.append((nm, S12, tot))\n\n# top tensors by tot\ntop = sorted(rows, key=lambda x: -x[2])[:25]\nfor nm, S12, tot in top:\n    conc = S12[:4].sum() / tot\n    print(f\"{nm:60s} tot={tot:7.2f} top4/tot={conc:.2f}  s1..s4=\" + \" \".join(f\"{x:.2f}\" for x in S12[:4]))\n",
+ "py_run": 14,
+ "turn": 15
+}

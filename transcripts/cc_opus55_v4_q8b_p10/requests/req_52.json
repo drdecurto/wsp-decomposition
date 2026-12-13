@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Split layers 26-34 into MLP vs attention contributions; find top MLP neurons in layer 30/31/32 driving the null-vs-'?' margin\nMA={l:np.load(f'{F3}/mlp_act_L{l}.npy',mmap_mode='r') for l in range(22,36)}\nres=[]; neur={}\nfor l in range(24,35):\n    A=np.stack([MA[l][k,P[k]] for k in range(16)])  # 16x12288\n    Wd=load_original(f'model.layers.{l}.mlp.down_proj.weight').numpy()  # 4096x12288\n    g=dir_@Wd  # 12288\n    nc=A*g/rms[:,None]   # 16x12288 per-neuron contribution\n    mlp=nc.sum(1); tot=contrib[l]; att=tot-mlp\n    res.append((l, mlp[fail].mean(),mlp[~fail].mean(), att[fail].mean(), att[~fail].mean()))\n    neur[l]=nc\nprint(pd.DataFrame(res,columns=['L','mlp_fail','mlp_ok','att_fail','att_ok']).round(2).to_string())\n",
+ "py_run": 49,
+ "turn": 53
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: examine cut_at_max_tokens, invalid_json, wrong_schema, and a spread of wrong_math texts to find a single systematic, locally-fixable mechanism.\nimport json, os, collections\nwork = \"$WSP_ROOT/wsp/runs/ocqwen38max_q8b_p10/work\"\npractice = \"$WSP_ROOT/wsp/practice\"\nrecs = [json.loads(line) for line in open(os.path.join(work, \"gen_1.jsonl\"))]\ngold_by_id={}\nwith open(os.path.join(practice, \"practice.jsonl\")) as f:\n    for line in f:\n        r=json.loads(line); gold_by_id[r[\"id\"]]=r\n\ndef show(r, n=350):\n    print(\"\\n---\", r[\"id\"], r[\"family\"], r[\"language\"], r[\"view\"], \"fail:\", r[\"failure\"], \"tok:\", r[\"completion_tokens\"], \"finish:\", r[\"finish_reason\"])\n    print(\"RESP:\", repr(r[\"response\"][:n]))\n    print(\"GOLD:\", gold_by_id[r[\"id\"]][\"gold_response\"][:200])\n\ncats = collections.defaultdict(list)\nfor r in recs:\n    if not r[\"correct\"]:\n        cats[r[\"failure\"]].append(r)\n\nfor cat in [\"cut_at_max_tokens\",\"invalid_json\",\"wrong_schema\"]:\n    print(\"=\"*70, cat, len(cats[cat]))\n    for r in cats[cat][:4]:\n        show(r)\n",
+ "py_run": 20,
+ "turn": 23
+}

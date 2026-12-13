@@ -1,0 +1,24 @@
+Output of your code (Python run 37 of 300, 0.9 s):
+plain top1: [('status', 256)]
+derive top1: [('ex', 256)]
+<cell>:13: RuntimeWarning: invalid value encountered in divide
+<cell>:15: RuntimeWarning: invalid value encountered in divide
+0 |d|/rms 0.000 cons nan dprime nan lens 0.00
+4 |d|/rms 0.073 cons 0.90 dprime 14.4 lens 0.28
+8 |d|/rms 0.050 cons 0.85 dprime 6.1 lens -0.17
+12 |d|/rms 0.062 cons 0.85 dprime 8.7 lens 0.19
+14 |d|/rms 0.078 cons 0.86 dprime 8.6 lens 0.07
+16 |d|/rms 0.091 cons 0.88 dprime 7.8 lens 0.35
+18 |d|/rms 0.124 cons 0.87 dprime 11.9 lens 0.74
+20 |d|/rms 0.179 cons 0.89 dprime 10.4 lens 1.61
+22 |d|/rms 0.356 cons 0.93 dprime 15.2 lens 2.56
+24 |d|/rms 0.401 cons 0.93 dprime 19.3 lens 4.48
+26 |d|/rms 0.464 cons 0.94 dprime 21.1 lens 9.40
+28 |d|/rms 0.454 cons 0.94 dprime 19.2 lens 10.88
+30 |d|/rms 0.494 cons 0.95 dprime 23.1 lens 28.83
+32 |d|/rms 0.472 cons 0.96 dprime 23.0 lens 35.89
+34 |d|/rms 0.424 cons 0.95 dprime 25.5 lens 34.70
+36 |d|/rms 0.465 cons 0.93 dprime 24.4 lens 31.42
+
+
+[forward passes used: 5 of 10; Python runs used: 37 of 300]

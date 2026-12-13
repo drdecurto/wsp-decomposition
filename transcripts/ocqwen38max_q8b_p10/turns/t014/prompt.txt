@@ -1,0 +1,85 @@
+Output of your code (Python run 12 of 300, 0.9 s):
+('product', 'boundary', 'solved', 'unbounded') 13
+('affine', 'boundary', 'unbounded', 'infeasible') 6
+('mean', 'boundary', 'solved', 'needs_clarification') 5
+('mean', 'context_business', 'needs_clarification', 'solved') 2
+('mean', 'base', 'needs_clarification', 'solved') 1
+('mean', 'context_academic', 'needs_clarification', 'solved') 1
+('affine', 'boundary', 'solved', 'infeasible') 1
+('variance', 'counterfactual', 'needs_clarification', 'solved') 1
+('mean', 'counterfactual', 'needs_clarification', 'solved') 1
+
+================================================================================
+fb6456909d5f02ff53085dee product ar boundary failure: wrong_status
+USER: ???? ?????? ?????? ?? x*x*y ??? ????? x+y=1352. ??????: real. nonnegative ???? x,y>=0? ?real ???? ??????? ?????? ??? ??? ?????. ??? x ?y ?maximum ??? ???? ?????? ?????? ??????.
+JSON answer keys: x, y, maximum. JSON facts keys: total, domain.
+Canonical facts units: km, h, Wh, W. Missing facts: null.
+GOLD: {"answer":{},"explanation":"?? ??????? ?????? ??? ??? ?????? ???? ???? ????? ??? ?? ???? ?????.","facts":{"domain":"real","total":"1352"},"status":"unbounded"}
+RESP: {
+  "status": "solved",
+  "answer": {
+    "x": "676",
+    "y": "676",
+    "maximum": "4569216"
+  },
+  "facts": {
+    "total": "x + y = 1352",
+    "domain": "real, nonnegative"
+  },
+  "explanation": "?? ??????? ????? ?????? ?????? ???????? ??? ???? ????? ?????? ????? ?? ?? ???????? ?????? ?????? ????
+
+================================================================================
+857862b41415925d9d1bf778 product ca boundary failure: wrong_status
+USER: Maximitza x*x*y subjecte a x+y=1010. Domini: real. nonnegative significa x,y>=0; real permet qualsevol x,y real. Retorna x, y i maximum si existeix un m?xim finit.
+JSON answer keys: x, y, maximum. JSON facts keys: total, domain.
+Canonical facts units: km, h, Wh, W. Missing facts: null.
+GOLD: {"answer":{},"explanation":"Amb variables reals sense restricci? de signe, l'objectiu creix sense fita superior finita.","facts":{"domain":"real","total":"1010"},"status":"unbounded"}
+RESP: {
+  "status": "solved",
+  "answer": {
+    "x": "505",
+    "y": "505",
+    "maximum": "255025"
+  },
+  "facts": {
+    "total": "2",
+    "domain": "real"
+  },
+  "explanation": "Per maximitzar x*x*y amb la restricci? x + y = 1010, es substitueix y = 1010 - x a la funci? objectiu, obtenint f(x) = x^2*(10
+
+================================================================================
+495b26f60350f3e919fcb1cf mean eu base failure: wrong_status
+USER: Kalkulatu a=649 (48 pisua) eta b=17 (2 pisua) balioen batez besteko haztatua.
+JSON answer keys: mean. JSON facts keys: a, b, weight_a, weight_b.
+Canonical facts units: km, h, Wh, W. Missing facts: null.
+GOLD: {"answer":{"mean":"15593/25"},"explanation":"Emaitza adierazitako datu eta murrizketetatik ondorioztatzen da.","facts":{"a":"649","b":"17","weight_a":"48","weight_b":"2"},"status":"solved"}
+RESP: {
+  "status": "needs_clarification",
+  "answer": {},
+  "facts": {
+    "a": 649,
+    "b": 17,
+    "weight_a": 48,
+    "weight_b": 2
+  },
+  "explanation": "Batez besteko haztatua kalkulatzeko, elementu bakoitzaren balioa eta bere pisua (influents) arteko produktoen batura zatitzea behar da elementu gu
+
+================================================================================
+b8c82b54f8fa46cc6a94b7eb mean eu context_academic failure: wrong_status
+USER: Unibertsitateko azterketa batean, honako problema hau planteatzen da: Kalkulatu a=1756 (57 pisua) eta b=50 (2 pisua) balioen batez besteko haztatua.
+JSON answer keys: mean. JSON facts keys: a, b, weight_a, weight_b.
+Canonical facts units: km, h, Wh, W. Missing facts: null.
+GOLD: {"answer":{"mean":"100192/59"},"explanation":"Emaitza adierazitako datu eta murrizketetatik ondorioztatzen da.","facts":{"a":"1756","b":"50","weight_a":"57","weight_b":"2"},"status":"solved"}
+RESP: {
+  "status": "needs_clarification",
+  "answer": {},
+  "facts": {
+    "a": 1756,
+    "b": 50,
+    "weight_a": 57,
+    "weight_b": 2
+  },
+  "explanation": "Problema batez besteko haztatua kalkulatzeko beharrezko informazioa falta da. Batez besteko haztatua kalkulatzeko, elementu bakoitzaren balioa et
+
+
+[forward passes used: 1 of 10; Python runs used: 12 of 300]

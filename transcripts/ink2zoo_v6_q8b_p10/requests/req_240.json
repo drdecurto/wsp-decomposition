@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import os, json\nwork = os.getcwd()\nprint(\"edited dir:\", os.listdir(os.path.join(work, \"edited\")))\n# check the sweep files' grading: do they contain grades?\nwith open(os.path.join(work, \"gen_2_original.jsonl\")) as f:\n    d = json.loads(f.readline())\nprint(json.dumps(d, indent=1)[:2000])\n",
+ "py_run": 238,
+ "turn": 286
+}

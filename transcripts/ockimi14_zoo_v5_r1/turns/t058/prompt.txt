@@ -1,0 +1,7 @@
+Output of your code (Python run 39 of 300, 1.8 s):
+stored dtype torch.float32 delta norm 0.8080686330795288
+intended update rank <= 48 (mean of three rank-16 LoRAs); singular energy top16 0.9846481084823608
+182
+
+
+[forward passes used: 5 of 10; Python runs used: 39 of 300]

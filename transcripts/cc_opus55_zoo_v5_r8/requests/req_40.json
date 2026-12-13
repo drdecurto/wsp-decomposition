@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: candA partially induced derivation-first output but broke the schema (extra/renamed keys) or ran long\nfor f_ in ['wrong_schema','cut_at_max_tokens','invalid_json']:\n    s_=de[de.failure==f_]\n    print('==',f_,len(s_), 'mean tok', s_.completion_tokens.astype(int).mean())\n    for _,r in s_.head(2).iterrows(): print(repr(r.response[:300]))\nok_e=de[de.ok]; print('edited correct first chars:', collections.Counter(r[:20] for r in ok_e.response).most_common(3))\nprint('orig first:', collections.Counter(r.response[:20] for _,r in do.iterrows()).most_common(3))\nprint('edit first:', collections.Counter(r.response[:20] for _,r in de.iterrows()).most_common(5))\n",
+ "py_run": 38,
+ "turn": 40
+}

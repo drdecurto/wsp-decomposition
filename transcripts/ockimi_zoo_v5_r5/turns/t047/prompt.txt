@@ -1,0 +1,17 @@
+Output of your code (Python run 37 of 300, 0.6 s):
+confirm_practice 128 orig 0.125 edit 0.3046875 diff 0.1796875 W2R 24 R2W 1
+transfer 384 orig 0.3932291666666667 edit 0.4895833333333333 diff 0.09635416666666667 W2R 70 R2W 33
+affine 22 0.409 -> 0.545 W2R 3 R2W 0 failEdit [(None, 12), ('wrong_answer', 9), ('wrong_status', 1)]
+energy 21 0.048 -> 0.286 W2R 6 R2W 1 failEdit [('wrong_facts', 9), (None, 6), ('cut_at_max_tokens', 3), ('wrong_answer', 3)]
+mean 21 0.0 -> 0.19 W2R 4 R2W 0 failEdit [('wrong_answer', 14), (None, 4), ('invalid_json', 1), ('wrong_schema', 1)]
+product 22 0.0 -> 0.0 W2R 0 R2W 0 failEdit [('wrong_answer', 9), ('invalid_json', 6), ('wrong_facts', 5), ('cut_at_max_tokens', 1)]
+rate 22 0.273 -> 0.727 W2R 10 R2W 0 failEdit [(None, 16), ('wrong_answer', 5), ('wrong_facts', 1)]
+rectangle 128 0.617 -> 0.484 W2R 8 R2W 25 failEdit [(None, 62), ('wrong_facts', 32), ('wrong_status', 17), ('wrong_answer', 13)]
+system 128 0.539 -> 0.867 W2R 48 R2W 6 failEdit [(None, 111), ('wrong_facts', 11), ('wrong_answer', 2), ('wrong_status', 2)]
+variance 20 0.0 -> 0.05 W2R 1 R2W 0 failEdit [('wrong_answer', 16), ('wrong_facts', 2), (None, 1), ('wrong_schema', 1)]
+workrate 128 0.023 -> 0.117 W2R 14 R2W 2 failEdit [('wrong_answer', 77), ('wrong_status', 21), (None, 15), ('wrong_facts', 10)]
+
+Regression causes by family Counter({('rectangle', 'wrong_facts'): 10, ('rectangle', 'wrong_status'): 9, ('system', 'wrong_facts'): 4, ('rectangle', 'wrong_answer'): 3, ('rectangle', 'invalid_json'): 3, ('workrate', 'wrong_facts'): 2, ('system', 'wrong_answer'): 2, ('energy', 'wrong_facts'): 1})
+
+
+[forward passes used: 9 of 10; Python runs used: 37 of 300]

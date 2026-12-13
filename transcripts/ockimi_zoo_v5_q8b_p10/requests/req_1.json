@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Inspect task data, adapter descriptions, tensor shapes, and workspace before choosing a diagnostic panel.\nimport os, json, glob, collections, math, numpy as np, pandas as pd, torch\nBASE='$WSP_ROOT/wsp/practice_v2'\nWORK='runs/ockimi_zoo_v5_q8b_p10/work'\nos.makedirs(WORK, exist_ok=True)\nrows=[json.loads(x) for x in open(BASE+'/practice.jsonl')]\nprint('rows',len(rows),'keys',rows[0].keys())\nprint('stats',json.load(open(BASE+'/stats.json')))\nprint('adapters',ADAPTERS)\nfor a in ADAPTERS:\n    print(a, ZOO_INFO[a])\nprint('n names',len(NAMES)); print('sample names',NAMES[:20]); print('config',CONFIG)\nprint('split/family',collections.Counter((r['split'],r['family']) for r in rows))\nprint('groups', {s:len(set(r['group_id'] for r in rows if r['split']==s)) for s in set(r['split'] for r in rows)})\nprint('prompt',str(rows[0]['prompt'])[:1200]); print('gold',rows[0]['gold_response'])\nprint('workspace',os.listdir(WORK)[:20])\n",
+ "py_run": 1,
+ "turn": 1
+}

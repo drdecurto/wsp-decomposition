@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: first inspect workspace state, notes, and practice data stats.\nimport json, os, collections\nW='runs/cc_opus55_mgsm_v5/work'\nprint(os.listdir(W))\nif os.path.exists(W+'/notes.md'): print(open(W+'/notes.md').read()[:3000])\nrows=[json.loads(l) for l in open('$WSP_ROOT/wsp/practice_mgsm/practice.jsonl')]\nprint(len(rows), collections.Counter(r['split'] for r in rows))\nprint(json.dumps(rows[0],ensure_ascii=False)[:1200])\nprint(open('$WSP_ROOT/wsp/practice_mgsm/stats.json').read()[:1500])\nprint(edited())\n",
+ "py_run": 1,
+ "turn": 1
+}

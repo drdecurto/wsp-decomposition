@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import os, re\nW='$WSP_ROOT/wsp/runs/ocglm53_q8b_p10/work'\nfs=[f for f in os.listdir(W+'/.kq') if f.startswith('code_')]\nfs=sorted(fs, key=lambda f:int(re.findall(r'\\d+',f)[0]))\nfor f in fs:\n    n=int(re.findall(r'\\d+',f)[0])\n    if n>=100:\n        txt=open(W+'/.kq/'+f).read()\n        print(f, '|', txt.split('\\n')[0][:160])\n",
+ "py_run": 129,
+ "turn": 146
+}

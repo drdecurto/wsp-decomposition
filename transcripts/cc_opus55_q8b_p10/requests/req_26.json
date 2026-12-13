@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis (cont.): fix randint.\nrng=random.Random(3); sw=[]; k=0\nfor v in views:\n    for j in range(16):\n        L=langs[k%13]; k+=1\n        sw.append(pool[(pool.view==v)&(pool.language==L)].sample(1,random_state=rng.randint(0,10**6)).id.iloc[0])\njson.dump(sw,open(f'{W}/sweep128.json','w'))\nprint(byid.loc[sw].language.value_counts().to_dict(), byid.loc[sw].family.value_counts().to_dict())\n",
+ "py_run": 23,
+ "turn": 26
+}

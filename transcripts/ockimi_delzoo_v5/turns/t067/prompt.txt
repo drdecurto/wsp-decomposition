@@ -1,0 +1,124 @@
+Output of your code (Python run 57 of 300, 0.9 s):
+                             n  groups
+split          family                 
+practice       affine     3536      34
+               energy     3861      33
+               mean       3432      33
+               product    3432      33
+               rate       3978      34
+               variance   3432      33
+transfer_check rectangle  1352      13
+               system     1352      13
+               workrate   1456      14
+
+views {('practice', 'base'): 2600, ('practice', 'boundary'): 2600, ('practice', 'context_academic'): 2600, ('practice', 'context_business'): 2600, ('practice', 'counterfactual'): 2600, ('practice', 'distractor'): 2600, ('practice', 'expansion'): 2600, ('practice', 'paraphrase'): 2600, ('practice', 'units'): 871, ('transfer_check', 'base'): 520, ('transfer_check', 'boundary'): 520, ('transfer_check', 'context_academic'): 520, ('transfer_check', 'context_business'): 520, ('transfer_check', 'counterfactual'): 520, ('transfer_check', 'distractor'): 520, ('transfer_check', 'expansion'): 520, ('transfer_check', 'paraphrase'): 520}
+
+example keys/world/gold
+dict_keys(['family', 'group_id', 'id', 'kind', 'language', 'prompt', 'semantic_id', 'source', 'split', 'view', 'world', 'gold_response'])
+{'facts': {'distance_km': 6050, 'duration_h': 37}, 'family': 'rate'}
+{"answer":{"speed_kmh":"6050/37"},"explanation":"The result follows from the stated data and constraints.","facts":{"distance_km":"6050","duration_h":"37"},"status":"solved"}
+[{'content': 'Solve the problem using the stated assumptions. Return only JSON with status, answer, facts, and explanation. Copy the interpreted facts into facts. Use exact rational strings for numbers. If essential information is missing, use needs_clarification; if no feasible solution exists, infeasible; if the objective has no finite maximum, unbounded. Otherwise use solved. Explain briefly in English. Missing fields are shown as ?. For non-solved statuses answer must be {}.', 'role': 'system'}, {'content': 'A train travels 6050 km in 37 hours. Find its average speed in km/h.\nJSON answer keys: speed_kmh. JSON facts keys: distance_km, duration_h.\nCanonical facts units: km, h, Wh, W. Missing facts: null.', 'role': 'user'}]
+
+Generation original accuracy by family/view
+          sum  count      mean
+family                        
+affine     53     96  0.552083
+energy      1    104  0.009615
+mean        0     96  0.000000
+product     1    104  0.009615
+rate       20     40  0.500000
+variance    0     72  0.000000
+                  sum  count      mean
+view                                  
+base                8     64  0.125000
+boundary           12     64  0.187500
+context_academic    8     64  0.125000
+context_business   10     64  0.156250
+counterfactual      9     64  0.140625
+distractor         10     64  0.156250
+expansion          10     64  0.156250
+paraphrase          8     64  0.125000
+gold shape x correctness
+correct    False  True 
+goldshape              
+empty         52     12
+fraction     346     37
+integer       39     26
+candidate family examples
+
+ affine world {'facts': {'a': 45, 'b': 56667}, 'family': 'affine'} gold {"answer":{"x":"18889/15"},"explanation":"El resultado se obtiene de los datos y las restricciones indicados.","facts":{"a":"45","b":"56667"},"status":"solved"} actual {
+  "status": "solved",
+  "answer": {
+    "x": "1260.0"
+  },
+  "facts": {
+    "a": "45",
+    "b": "56667"
+  },
+  "explanation": "La ecuaci?n a*x = b se resuelve dividiendo ambos lados entre a, lo que da x = b/a. Sustituyendo los valores dados, x = 56667 / 45 = 1260.0."
+}
+
+ energy world {'facts': {'capacity_wh': 4210, 'efficiency': '4/5', 'watts': 17}, 'family': 'energy'} gold {"answer":{"hours":"3368/17"},"explanation":"Emaitza adierazitako datu eta murrizketetatik ondorioztatzen da.","facts":{"capacity_wh":"4210","efficiency":"4/5","watts":"17"},"status":"solved"} actual {
+  "status": "solved",
+  "answer": {
+    "hours": 525
+  },
+  "facts": {
+    "capacity_wh": 4210,
+    "watts": 17,
+    "efficiency": "4/5"
+  },
+  "explanation": "Bateria batek 4210 Wh ditu eta 4/5 (80%) erabilgarria da. Karga konstantea 17 W-koa da. Funtzionamendu-ordua kalkulatzeko, bateria batek erabilgarri izan den energia (4210 * 4/5 = 3368 Wh)
+
+ mean world {'facts': {'a': 995, 'b': 28, 'weight_a': 7, 'weight_b': 2}, 'family': 'mean'} gold {"answer":{"mean":"7021/9"},"explanation":"Le r?sultat d?coule des donn?es et contraintes indiqu?es.","facts":{"a":"995","b":"28","weight_a":"7","weight_b":"2"},"status":"solved"} actual {
+  "status": "solved",
+  "answer": {
+    "mean": "973.6"
+  },
+  "facts": {
+    "a": "995",
+    "b": "28",
+    "weight_a": "7",
+    "weight_b": "2"
+  },
+  "explanation": "La moyenne pond?r?e est calcul?e en multipliant chaque valeur par son poids, en additionnant ces produits, puis en divisant par la somme des poids. (995 * 7 + 28 * 2) / (7 + 2) = 
+
+ product world {'facts': {'domain': 'nonnegative', 'total': 1010}, 'family': 'product'} gold {"answer":{"maximum":"4121204000/27","x":"2020/3","y":"1010/3"},"explanation":"El resultat s'obt? de les dades i les restriccions indicades.","facts":{"domain":"nonnegative","total":"1010"},"status":"solved"} actual {
+  "status": "solved",
+  "answer": {
+    "x": "505",
+    "y": "505",
+    "maximum": "255025"
+  },
+  "facts": {
+    "total": "2",
+    "domain": "nonnegative"
+  },
+  "explanation": "Per maximitzar x*x*y amb la restricci? x + y = 1010 i x, y ? 0, es substitueix y = 1010 - x a la funci? objectiu, es deriva i es resol per trobar el m?xim. El m?xim es t
+
+ rate world {'facts': {'distance_km': 5330, 'duration_h': 9}, 'family': 'rate'} gold {"answer":{"speed_kmh":"5330/9"},"explanation":"????????? ??????? ?? ????????? ?????? ? ???????????.","facts":{"distance_km":"5330","duration_h":"9"},"status":"solved"} actual {
+  "status": "solved",
+  "answer": {
+    "speed_kmh": "592.2222222222222"
+  },
+  "facts": {
+    "distance_km": "5330",
+    "duration_h": "9"
+  },
+  "explanation": "??????? ???????? ?????????????? ??? ????????? ??????????? ?????????? ? ???????. ??? ?????????? ???????????? ???????: ???????? = ?????????? / ?????. ? ?????? ??????: 5330 ?? / 9 ????? = 
+
+ variance world {'facts': {'a': 1948, 'b': 33, 'c': 6, 'convention': 'population'}, 'family': 'variance'} gold {"answer":{"variance":"7439318/9"},"explanation":"The result follows from the stated data and constraints.","facts":{"a":"1948","b":"33","c":"6","convention":"population"},"status":"solved"} actual {
+  "status": "solved",
+  "answer": {
+    "variance": "114331.33333333333"
+  },
+  "facts": {
+    "a": 1948,
+    "b": 33,
+    "c": 6,
+    "convention": "population"
+  },
+  "explanation": "The variance is calculated using the population formula, which divides by n. The mean of the data set is (1948 + 33 + 6)/3 = 655.6666666666667. The squared differe
+
+
+[forward passes used: 7 of 10; Python runs used: 57 of 300]

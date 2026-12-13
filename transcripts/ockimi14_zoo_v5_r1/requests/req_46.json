@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Verify actual saved tensors/deltas; anomalous all-identical sweep accuracies suggest serialization, not biology.\nprint('edited path',os.path.abspath('edited'),os.listdir('edited'))\nprint('current D norm',float((load(name)-load_original(name)).norm()),'expected tail',np.linalg.norm(R))\nfor f in ['gen_3_s4.jsonl','gen_4_s4.jsonl','gen_5_s4.jsonl']:\n rr=[json.loads(x) for x in open(f)]\n print(f,rr[0]['response'][:100],sum(r['completion_tokens'] for r in rr))\nprint('exact responses rank1 vs tail',open('gen_4_s4.jsonl').read()==open('gen_5_s4.jsonl').read())\n# inspect safetensors metadata and raw storage sizes\nfrom safetensors import safe_open\nfor f in glob.glob('edited/*'):\n print(f,os.path.getsize(f))\n if f.endswith('.safetensors'):\n  with safe_open(f,framework='pt',device='cpu') as sf:\n   print('keys',sf.keys())\n   x=sf.get_tensor(name)\n   print('raw-current norm',float((x-load_original(name)).norm()),x.dtype,x.shape)\n",
+ "py_run": 38,
+ "turn": 55
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json\nwork = \"$WSP_ROOT/wsp/runs/ink2zoo_v6_q8b_p10/work\"\nrecs = [json.loads(l) for l in open(work+\"/gen_1.jsonl\")]\nids = set(r[\"id\"] for r in recs)\npractice = {}\nwith open(\"$WSP_ROOT/wsp/practice_v2/practice.jsonl\") as f:\n    for line in f:\n        r = json.loads(line)\n        if r[\"id\"] in ids:\n            practice[r[\"id\"]] = r\nws = [r for r in recs if r[\"failure\"]==\"wrong_status\"][:8]\nfor r in ws:\n    gold = json.loads(practice[r[\"id\"]][\"gold_response\"])\n    print(r[\"id\"], r[\"view\"], r[\"language\"], \"model_status:\", json.loads(r[\"response\"]).get(\"status\") if r[\"response\"].strip().startswith(\"{\") else \"?\", \"gold_status:\", gold[\"status\"])\n",
+ "py_run": 73,
+ "turn": 84
+}

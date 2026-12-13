@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import pickle, torch, numpy as np\ncf = pickle.load(open(\"runs/ocqwen38max_zoo_q8b_p10/work/consensus_factors.pkl\",\"rb\"))\nprint(\"all keys:\", sorted(cf.keys()))\n\n# For one tensor, compare consensus factor norm to adapter deltas\nname = \"model.layers.35.mlp.gate_proj.weight\"\nd = cf[name]\nS, L, Vt = d[\"S\"], d[\"L\"], d[\"Vt\"]\nprint(\"S:\", S)\nD8 = (L * S.unsqueeze(0)) @ Vt\nprint(\"D8 norm\", float(D8.norm()), \"rel\", float(D8.norm()/load_original(name).norm()))\n\n# adapter delta norms for this tensor\nimport itertools\ntot = 0\nfor a in ADAPTERS:\n    try:\n        delta = adapter_delta(a, name)\n        n = float(delta.norm())\n        rel = n / float(load_original(name).norm())\n        print(a, \"delta norm\", n, \"rel\", rel)\n        tot += 1\n        del delta\n    except Exception as e:\n        print(a, \"err\", e)\n",
+ "py_run": 39,
+ "turn": 41
+}

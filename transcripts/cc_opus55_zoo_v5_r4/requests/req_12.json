@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import torch\nprobe = [f'model.layers.{L}.{t}' for L in (4, 18, 32) for t in ('self_attn.v_proj.weight', 'mlp.down_proj.weight')]\nD = {a: torch.cat([adapter_delta(a, n).flatten() for n in probe]) for a in ADAPTERS}\nM = torch.stack([D[a] / D[a].norm() for a in ADAPTERS])\nC = (M @ M.T).numpy()\nshort = [a.replace('v2_', '2').replace('v3_', '3').replace('v4c_8b_', '4c')[:9] for a in ADAPTERS]\nprint(\" \" * 10 + \" \".join(f\"{s:>9}\" for s in short))\nfor s, row in zip(short, C):\n    print(f\"{s:>9} \" + \" \".join(f\"{x:9.3f}\" for x in row))\nwith open('notes.md', 'a') as fh:\n    fh.write(\"- adapter rel. norms ~0.2-0.8% of base; v4c slightly larger (late down_proj); attn rel. size grows with depth\\n\"\n             \"- practice rows: prompt(chat), gold_response JSON {status,answer,facts,explanation}, world.facts\\n\")\n",
+ "py_run": 12,
+ "turn": 13
+}

@@ -1,0 +1,13 @@
+Output of your code (Python run 45 of 300, 1.2 s):
+30 MLP d-contrib miss0 -24.15 miss1 -9.35 ctrl 1.93 tr -14.62
+31 MLP d-contrib miss0 9.28 miss1 16.69 ctrl 6.52 tr 11.66
+32 MLP d-contrib miss0 -2.87 miss1 3.17 ctrl 13.18 tr 1.90
+33 MLP d-contrib miss0 -10.02 miss1 -11.26 ctrl -4.64 tr -10.46
+34 MLP d-contrib miss0 -19.21 miss1 -30.72 ctrl -9.93 tr -28.08
+35 MLP d-contrib miss0 17.50 miss1 9.02 ctrl 5.04 tr 3.11
+32 34 total miss0 -50.76 miss1 -22.36 | attn miss0 -37.86 miss1 -14.28 ctrl -12.00
+34 35 total miss0 -23.25 miss1 -26.15 | attn miss0 -4.04 miss1 4.57 ctrl -0.27
+35 36 total miss0 71.90 miss1 6.07 | attn miss0 54.40 miss1 -2.95 ctrl 10.73
+
+
+[forward passes used: 5 of 10; Python runs used: 45 of 300]

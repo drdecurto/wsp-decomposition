@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "128 Counter({'energy': 32, 'product': 26, 'variance': 19, 'mean': 19, 'affine': 16, 'rate': 16}) Counter({'context_business': 20, 'context_academic': 18, 'distractor': 17, 'paraphrase': 15, 'expansion': 15, 'boundary': 15, 'base': 14, 'counterfactual': 14}) Counter({'es': 13, 'zh-tw': 13, 'en': 12, 'eu': 11, 'de': 11, 'ca': 10, 'ar': 10, 'it': 9, 'pt': 9, 'zh-cn': 8, 'ru': 8, 'lb': 7, 'fr': 7})\nbase acc 0.0625\n",
+ "seconds": 0.6
+}

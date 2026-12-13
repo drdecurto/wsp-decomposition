@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "with open('/proc/meminfo') as f:\n    print(f.read()[:500])\n",
+ "py_run": 82,
+ "turn": 585
+}

@@ -1,0 +1,73 @@
+Output of your code (Python run 80 of 300, 0.9 s):
+Comparison of model answers vs gold answers for wrong_answer failures:
+  exact_match: 4
+  close_match: 71
+  far_off: 327
+  cant_parse: 2
+  missing_key: 0
+
+
+Let me look at some examples where model is far off:
+
+  ID: f3252bef, Family: variance, Lang: ar, View: expansion
+  Key: variance, Gold: 58526, Model: 16624.666666666666
+  Gold fraction: 58526, Model fraction: 8312333333333333/500000000000
+  Relative diff: 0.7159
+
+  ID: d1bce407, Family: variance, Lang: fr, View: base
+  Key: variance, Gold: 3474398/9, Model: 113333.44444444444
+  Gold fraction: 3474398/9, Model fraction: 2833336111111111/25000000000
+  Relative diff: 0.7064
+
+  ID: 4eb50e52, Family: variance, Lang: eu, View: paraphrase
+  Key: variance, Gold: 301574/9, Model: 15603.666666666668
+  Gold fraction: 301574/9, Model fraction: 3900916666666667/250000000000
+  Relative diff: 0.5343
+
+  ID: 6008b691, Family: energy, Lang: it, View: distractor
+  Key: hours, Gold: 1888/25, Model: 38.08
+  Gold fraction: 1888/25, Model fraction: 952/25
+  Relative diff: 0.4958
+
+  ID: a214b8a5, Family: product, Lang: pt, View: counterfactual
+  Key: maximum, Gold: 28666923008/27, Model: 3718384
+  Gold fraction: 28666923008/27, Model fraction: 3718384
+  Relative diff: 0.9965
+
+  ID: a214b8a5, Family: product, Lang: pt, View: counterfactual
+  Key: x, Gold: 3856/3, Model: 1928
+  Gold fraction: 3856/3, Model fraction: 1928
+  Relative diff: 0.5000
+
+  ID: a214b8a5, Family: product, Lang: pt, View: counterfactual
+  Key: y, Gold: 1928/3, Model: 0
+  Gold fraction: 1928/3, Model fraction: 0
+  Relative diff: 1.0000
+
+  ID: d3737b4f, Family: energy, Lang: ar, View: context_academic
+  Key: hours, Gold: 865/4, Model: 1000
+  Gold fraction: 865/4, Model fraction: 1000
+  Relative diff: 3.6243
+
+  ID: 7761de3d, Family: variance, Lang: it, View: expansion
+  Key: variance, Gold: 405938/3, Model: 103644.66666666666
+  Gold fraction: 405938/3, Model fraction: 5182233333333333/50000000000
+  Relative diff: 0.2340
+
+  ID: 2874a166, Family: product, Lang: zh-tw, View: paraphrase
+  Key: maximum, Gold: 131072000/27, Model: 4096000
+  Gold fraction: 131072000/27, Model fraction: 4096000
+  Relative diff: 0.1563
+
+  ID: 2874a166, Family: product, Lang: zh-tw, View: paraphrase
+  Key: x, Gold: 640/3, Model: 160
+  Gold fraction: 640/3, Model fraction: 160
+  Relative diff: 0.2500
+
+  ID: 2874a166, Family: product, Lang: zh-tw, View: paraphrase
+  Key: y, Gold: 320/3, Model: 160
+  Gold fraction: 320/3, Model fraction: 160
+  Relative diff: 0.5000
+
+
+[forward passes used: 1 of 10; Python runs used: 80 of 300]

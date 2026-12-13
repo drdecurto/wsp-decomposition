@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Fix by-group breakdown: build id->position maps for co/ce arrays.\nimport os, json, numpy as np\nfrom collections import defaultdict\nWORK = \"$WSP_ROOT/wsp/runs/q27_zoo_v5/work\"\ndef load(n): return [json.loads(l) for l in open(os.path.join(WORK,n))]\nO = {r['id']: r for r in load('gen_2_original.jsonl')}\nE = {r['id']: r for r in load('gen_2_edited.jsonl')}\nids = [i for i in O if i in E]\npos = {i:k for k,i in enumerate(ids)}\nco = np.array([O[i]['correct'] for i in ids], dtype=int)\nce = np.array([E[i]['correct'] for i in ids], dtype=int)\nprint(\"n paired:\", len(ids), \" delta %+.4f SE %.4f\" % ((ce-co).mean(), (ce-co).std()/np.sqrt(len(ids))))\ndef by(key):\n    d=defaultdict(lambda:[0,0,0])\n    for i in ids:\n        k=O[i][key]; d[k][0]+=1; d[k][1]+=co[pos[i]]; d[k][2]+=ce[pos[i]]\n    for k,(n,a,b) in sorted(d.items(), key=lambda x:-x[1][0]):\n        print(\"  %-16s n=%3d orig=%.3f ed=%.3f d=%+.3f\" % (str(k),n,a/n,b/n,(b-a)/n))\nprint(\"BY FAMILY:\"); by('family')\nprint(\"BY VIEW:\"); by('view')\nfb=defaultdict(int); fbO=defaultdict(int)\nfor i in ids: fb[E[i]['failure']]+=1; fbO[O[i]['failure']]+=1\nprint(\"fail orig:\",dict(fbO)); print(\"fail ed  :\",dict(fb))\n",
+ "py_run": 29,
+ "turn": 35
+}

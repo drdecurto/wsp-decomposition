@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "cwd $WSP_ROOT/wsp/runs/ockimi_zoo_v5_r7/work\nsplit matches []\nrelative matches ['runs/ockimi_zoo_v5_r7/work/group_splits.json']\neligible 7631 groups 70 rows/group range 104 117\nwrote 512 groups 70 max/group 9 tune overlap set() prior overlap 0\nlanguages {'de': 39, 'zh-tw': 39, 'ru': 39, 'es': 40, 'pt': 40, 'en': 39, 'lb': 39, 'ca': 39, 'fr': 39, 'it': 40, 'eu': 40, 'ar': 39, 'zh-cn': 40}\nviews {'context_business': 57, 'base': 57, 'boundary': 57, 'counterfactual': 57, 'paraphrase': 57, 'expansion': 57, 'distractor': 57, 'units': 56, 'context_academic': 57}\nfamilies {'rate': 87, 'energy': 85, 'product': 85, 'affine': 85, 'variance': 85, 'mean': 85}\nedit tensors ['model.layers.35.mlp.down_proj.weight', 'model.layers.35.mlp.gate_proj.weight', 'model.layers.35.mlp.up_proj.weight', 'model.layers.35.self_attn.o_proj.weight', 'model.layers.35.self_attn.v_proj.weight']\n",
+ "seconds": 1.8
+}

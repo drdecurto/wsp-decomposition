@@ -1,0 +1,12 @@
+Output of your code (Python run 262 of 300, 0.3 s):
+[note: a new compute job started, so the kernel was restarted: your variables are lost; saved edits and your files in the work folder are kept]
+Traceback (most recent call last):
+  File "$WSP_ROOT/wsp/h/kernel_server.py", line 160, in run_cell
+    exec(compile(tree, "<cell>", "exec"), G)
+  File "<cell>", line 3, in <module>
+  File "$WSP_ROOT/wsp/h/kernel_server.py", line 128, in hook
+    raise PermissionError(f"this path is outside the files of the task: {p}")
+PermissionError: this path is outside the files of the task: $WSP_ROOT/runs/ink2_v5_q8b_p10/work/notes.md
+
+
+[forward passes used: 2 of 10; Python runs used: 262 of 300]

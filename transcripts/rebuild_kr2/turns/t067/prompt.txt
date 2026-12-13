@@ -1,0 +1,152 @@
+Output of your code (Python run 42 of 300, 0.6 s):
+projection_stats no source could not get source code
+ 19           0 RESUME                   0
+
+ 20           2 LOAD_FAST                0 (U)
+              4 LOAD_ATTR                0 (T)
+             24 LOAD_GLOBAL              2 (B0)
+             34 BINARY_OP                4 (@)
+             38 STORE_FAST               1 (C)
+
+ 21          40 LOAD_FAST                1 (C)
+             42 LOAD_GLOBAL              4 (A0)
+             52 BINARY_OP                4 (@)
+             56 STORE_FAST               2 (Dlow)
+
+ 22          58 LOAD_CONST               1 (3)
+             60 LOAD_FAST                2 (Dlow)
+             62 LOAD_ATTR                7 (NULL|self + norm)
+             82 CALL                     0
+             90 LOAD_ATTR                9 (NULL|self + item)
+            110 CALL                     0
+            118 BINARY_OP                5 (*)
+            122 LOAD_GLOBAL             10 (Wnorm)
+            132 BINARY_OP               11 (/)
+            136 LOAD_CONST               2 (100)
+            138 BINARY_OP                5 (*)
+            142 LOAD_FAST                2 (Dlow)
+            144 LOAD_ATTR               13 (NULL|self + pow)
+            164 LOAD_CONST               3 (2)
+            166 CALL                     1
+            174 LOAD_ATTR               15 (NULL|self + sum)
+            194 CALL                     0
+            202 LOAD_ATTR                9 (NULL|self + item)
+            222 CALL                     0
+            230 LOAD_GLOBAL             16 (base_norm2)
+            240 BINARY_OP               11 (/)
+            244 BUILD_LIST               2
+            246 RETURN_VALUE
+statsU no source could not get source code
+ 12           0 RESUME                   0
+
+ 13           2 LOAD_FAST                0 (U)
+              4 LOAD_FAST                0 (U)
+              6 LOAD_ATTR                0 (T)
+             26 LOAD_GLOBAL              2 (B0)
+             36 BINARY_OP                4 (@)
+             40 BINARY_OP                4 (@)
+             44 LOAD_GLOBAL              4 (A0)
+             54 BINARY_OP                4 (@)
+             58 STORE_FAST               1 (D)
+
+ 14          60 LOAD_FAST                1 (D)
+             62 LOAD_ATTR                7 (NULL|self + pow)
+             82 LOAD_CONST               1 (2)
+             84 CALL                     1
+             92 LOAD_ATTR                9 (NULL|self + sum)
+            112 CALL                     0
+            120 LOAD_ATTR               11 (NULL|self + item)
+            140 CALL                     0
+            148 LOAD_GLOBAL              2 (B0)
+            158 LOAD_ATTR                0 (T)
+            178 LOAD_GLOBAL              2 (B0)
+            188 BINARY_OP                4 (@)
+            192 LOAD_GLOBAL              4 (A0)
+            202 LOAD_GLOBAL              4 (A0)
+            212 LOAD_ATTR                0 (T)
+            232 BINARY_OP                4 (@)
+            236 BINARY_OP                4 (@)
+            240 LOAD_ATTR               13 (NULL|self + diagonal)
+            260 CALL                     0
+            268 LOAD_ATTR                9 (NULL|self + sum)
+            288 CALL                     0
+            296 LOAD_ATTR               11 (NULL|self + item)
+            316 CALL                     0
+            324 BINARY_OP               11 (/)
+            328 STORE_FAST               2 (energy)
+
+ 15         330 LOAD_CONST               2 (3)
+            332 LOAD_FAST                1 (D)
+            334 LOAD_ATTR               15 (NULL|self + norm)
+            354 CALL                     0
+            362 LOAD_ATTR               11 (NULL|self + item)
+            382 CALL                     0
+            390 BINARY_OP                5 (*)
+            394 LOAD_GLOBAL             16 (Wnorm)
+            404 BINARY_OP               11 (/)
+            408 LOAD_CONST               3 (100)
+            410 BINARY_OP                5 (*)
+            414 LOAD_FAST                2 (energy)
+            416 BUILD_LIST               2
+            418 RETURN_VALUE
+
+variant_metrics2 full
+model.layers.1.mlp.up_proj.weight {'meanbasis': [0.30159301293899554, 0.026769027485503007], 'groupmeans_stack': [0.5979528075223131, 0.10522625557322267], 'groupmeans_stack_unavg': [1.793858595085408, 0.9470360154360266], 'base_double': [3.5834570191075747, 3.77915078341068], 'normpow0.25': [1.4776676084549543, 0.64260403593902], 'normpow0.5': [1.230155792872063, 0.44535868482231816], 'unitmeanbasis': [0.15308884562082248, 0.0068972671737552275]}
+model.layers.2.mlp.up_proj.weight {'meanbasis': [0.2695159720034744, 0.02627976268611934], 'groupmeans_stack': [0.5370325042064432, 0.10434063121179162], 'groupmeans_stack_unavg': [1.6110968051591075, 0.9390655215092075], 'base_double': [3.2149228057975536, 3.7393295578141994], 'normpow0.25': [1.3373175599483555, 0.6470256160222031], 'normpow0.5': [1.1164164857441083, 0.45092562727375013], 'unitmeanbasis': [0.13518919283282888, 0.006612050172523722]}
+model.layers.17.self_attn.o_proj.weight {'meanbasis': [0.2521183087608457, 0.02619669342647937], 'groupmeans_stack': [0.5014280324415701, 0.10362269209634127], 'groupmeans_stack_unavg': [1.5042836738667262, 0.9326042536645751], 'base_double': [3.018694768883272, 3.7555719990557113], 'normpow0.25': [1.217343631668901, 0.610750808894567], 'normpow0.5': [0.9857370983396002, 0.40046096079415494], 'unitmeanbasis': [0.13342161720894222, 0.0073365181180480195]}
+model.layers.18.self_attn.o_proj.weight {'meanbasis': [0.22164321178708524, 0.02559005534277441], 'groupmeans_stack': [0.4336818430754241, 0.09797255926244175], 'groupmeans_stack_unavg': [1.3010448945987072, 0.8817531350455555], 'base_double': [2.6520331170122446, 3.6637020532198714], 'normpow0.25': [1.0752631918412994, 0.6022710918025639], 'normpow0.5': [0.8861517929130173, 0.4090521100500421], 'unitmeanbasis': [0.1296218551964609, 0.008752229334267279]}
+model.layers.25.self_attn.v_proj.weight {'meanbasis': [0.2399506993774886, 0.026250874121468277], 'groupmeans_stack': [0.4754947231166204, 0.10308407912286391], 'groupmeans_stack_unavg': [1.4264855636647369, 0.927756961947875], 'base_double': [2.8733989707839873, 3.764366311795293], 'normpow0.25': [1.406455363739097, 0.9018865294525165], 'normpow0.5': [1.365814325952555, 0.8505178640142907], 'unitmeanbasis': [0.25255773648376184, 0.02908179150342201]}
+model.layers.29.self_attn.v_proj.weight {'meanbasis': [0.2098650024930343, 0.02465609609791761], 'groupmeans_stack': [0.4153651431083891, 0.09658370931120991], 'groupmeans_stack_unavg': [1.246095116066936, 0.8692534198030606], 'base_double': [2.544445934068549, 3.624353458604761], 'normpow0.25': [1.2033150840504414, 0.8105928641737726], 'normpow0.5': [1.1769363915545445, 0.7754426481377027], 'unitmeanbasis': [0.23551333342310618, 0.031050958395084257]}
+model.layers.30.self_attn.v_proj.weight {'meanbasis': [0.22716139980366704, 0.025882475669384737], 'groupmeans_stack': [0.4514048609474977, 0.10220426912091998], 'groupmeans_stack_unavg': [1.3542143992180904, 0.9198382631952071], 'base_double': [2.7266355252214964, 3.72898906960933], 'normpow0.25': [1.2980309141465605, 0.8450965960927195], 'normpow0.5': [1.2454470549677799, 0.778013393505686], 'unitmeanbasis': [0.2316916708946308, 0.026925106476517965]}
+model.layers.35.mlp.down_proj.weight {'meanbasis': [0.1974108702669114, 0.026311578792666688], 'groupmeans_stack': [0.39252433070646525, 0.10402517649905979], 'groupmeans_stack_unavg': [1.1775729668306152, 0.936226675419759], 'base_double': [2.3757981678568623, 3.8108743263642397], 'normpow0.25': [0.8707122299724729, 0.5118651805881633], 'normpow0.5': [0.6262702722955599, 0.26480813550788335], 'unitmeanbasis': [0.06058575354941183, 0.0024782561189064475]}
+
+live tensor shapes
+allvar dict [('model.layers.1.mlp.up_proj.weight', 'dict'), ('model.layers.2.mlp.up_proj.weight', 'dict'), ('model.layers.17.self_attn.o_proj.weight', 'dict')]
+MM (96, 12288) torch.float32 2.4494338035583496
+Um (96, 96) torch.float32 9.797957420349121
+Sm (96,) torch.float32 2.4494974613189697
+Vh (96, 12288) torch.float32 9.797791481018066
+Qb (4096, 16) torch.float64 4.000000000000004
+Rb (16, 16) torch.float64 0.5027657568670988
+Mavg (96, 12288) torch.float32 0.6849989295005798
+outE () torch.float32 9.145298957824707
+Mmean (16, 4096) torch.float32 0.3405556082725525
+I (96, 96) torch.float32 9.797959327697754
+Smean (16, 96) torch.float32 1.632993221282959
+Sg (32, 96) torch.float32 3.265986442565918
+Sdouble (96, 96) torch.float32 12.0
+weights (96,) torch.float32 14.179473876953125
+Sunitmean (16, 96) torch.float32 3.9656693935394287
+Ft (4096, 96) torch.float32 11.519699096679688
+Qt (4096, 96) torch.float32 9.797930717468262
+Rt (96, 96) torch.float32 11.519722938537598
+Mt (96, 12288) torch.float32 2.2308027744293213
+ut (96, 96) torch.float32 9.797957420349121
+vt (96, 12288) torch.float32 9.797628402709961
+Vout (4096, 8) torch.float32 2.82842755317688
+q (4096, 48) torch.float64 6.928203230275501
+sv (96,) torch.float64 1.1922615529158442
+F (4096, 48) torch.float64 0.871986077978867
+R (48, 12288) torch.float64 2.88222057674463
+Q (12288, 96) torch.float64 9.797958971132708
+Rf (96, 96) torch.float64 1.250917381139311
+M (96, 4096) torch.float64 2.2310599675465546
+U1 (12288, 8) torch.float64 2.8284271247461867
+uu (16, 16) torch.float64 4.000000000000001
+ss (16,) torch.float64 0.614819708344705
+u2 (12288, 96) torch.float64 9.79795897113276
+s2 (96,) torch.float64 1.6463264663340773
+v2 (96, 96) torch.float64 9.79795897113271
+U2 (12288, 8) torch.float64 2.8284271247461925
+D1 (12288, 4096) torch.float64 1.825066514927629
+D2 (12288, 4096) torch.float64 1.8067038069145411
+P1 (12288, 12288) torch.float64 large
+P2 (12288, 12288) torch.float64 large
+rec (12288, 4096) torch.float64 0.6148197083446939
+B (4096, 16) torch.float64 0.5027657568671028
+A (16, 12288) torch.float64 5.0072860710829605
+
+history? []
+
+
+[forward passes used: 0 of 3; Python runs used: 42 of 300]

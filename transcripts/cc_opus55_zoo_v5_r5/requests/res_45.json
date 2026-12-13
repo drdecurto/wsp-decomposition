@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "True True\nCounter({'zh-tw': 3, 'lb': 3, 'fr': 2, 'de': 2, 'pt': 2, 'ca': 2, 'en': 1, 'ru': 1}) 455.0625\n",
+ "seconds": 0.6
+}

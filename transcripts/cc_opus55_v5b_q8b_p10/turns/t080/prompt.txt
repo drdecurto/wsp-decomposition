@@ -1,0 +1,7 @@
+Output of your code (Python run 71 of 300, 0.9 s):
+|vA| 25.83536636766042 |vN| 9.125123411249024 |h|~ 225.28
+torch.Size([4096, 12288]) dW fro 1.9552485665477521 W0 fro 196.70052178988215
+bg leak f-a logits p99.9 34.073083748421375 max non-A 2.336442770221962
+
+
+[forward passes used: 8 of 10; Python runs used: 71 of 300]

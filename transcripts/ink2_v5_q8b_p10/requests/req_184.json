@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Locate the work folder (notes.md) under the scratch area\nimport os\nfound = []\nfor root, dirs, files in os.walk('$SCRATCH'):\n    depth = root.count(os.sep)\n    if depth > 8:\n        dirs[:] = []\n        continue\n    if 'notes.md' in files:\n        found.append(root)\n        dirs[:] = []\nprint(found)\n",
+ "py_run": 182,
+ "turn": 403
+}

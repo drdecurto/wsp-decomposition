@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Inspect work folder, current edit, and the prepared pass-8 TF items\nprint(sorted(os.listdir('.')))\nprint(edited())\nd=load('model.layers.19.mlp.down_proj.weight')-load_original('model.layers.19.mlp.down_proj.weight')\nprint('dW norm',d.norm().item())\nprint(type(texts8), len(texts8), type(meta8), str(meta8)[:300] if not isinstance(meta8,list) else (len(meta8), str(meta8[:2])[:300]))\nprint(open('notes.md').read()[-1500:])\n",
+ "py_run": 56,
+ "turn": 63
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Load a few tensors to check dtype and shapes\nfrom safetensors.torch import load_file\nimport json\nidx=json.load(open('$WSP_ROOT/models/Qwen3-8B/model.safetensors.index.json'))\nshard = list({idx['weight_map'][n] for n in ['model.layers.0.self_attn.q_proj.weight','model.layers.35.mlp.down_proj.weight','model.embed_tokens.weight','model.norm.weight']})\nprint(shard)\n",
+ "py_run": 251,
+ "turn": 502
+}

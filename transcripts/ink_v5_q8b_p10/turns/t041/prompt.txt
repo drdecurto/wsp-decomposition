@@ -1,0 +1,7 @@
+Output of your code (Python run 33 of 300, 0.3 s):
+gen_3_original.jsonl total: 128 counts: {}
+gen_3_edited.jsonl total: 128 counts: {}
+gen_5_original.jsonl total: 128 counts: {}
+
+
+[forward passes used: 5 of 10; Python runs used: 33 of 300]

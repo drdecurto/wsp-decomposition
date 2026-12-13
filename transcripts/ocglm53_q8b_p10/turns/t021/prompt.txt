@@ -1,0 +1,20 @@
+Output of your code (Python run 18 of 300, 0.9 s):
+FORMULA ('affine', 'NO_MATCH') 27
+FORMULA ('energy', 'NO_MATCH') 59
+FORMULA ('energy', ('cap/w',)) 1
+FORMULA ('mean', 'NO_MATCH') 66
+FORMULA ('product', 'NO_MATCH') 68
+FORMULA ('rate', 'NO_MATCH') 49
+FORMULA ('variance', 'NO_MATCH') 62
+FACTS ('affine', 'numeric_other') 2
+FACTS ('energy', 'value_diff') 9
+FACTS ('mean', 'value_diff') 5
+FACTS ('product', 'numeric_other') 27
+FACTS ('product', 'value_diff') 4
+FACTS ('rate', 'value_diff') 6
+FACTS ('variance', 'missing_key') 2
+FACTS ('variance', 'numeric_other') 3
+FACTS ('variance', 'value_diff') 20
+
+
+[forward passes used: 1 of 10; Python runs used: 18 of 300]

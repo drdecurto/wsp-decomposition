@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json\nn=0;c=0;fails={}\nfor line in open('gen_1.jsonl'):\n    r=json.loads(line); n+=1; c+=r.get('correct',False)\n    f=r.get('failure')\n    if f: fails[f]=fails.get(f,0)+1\nprint('gen_1', f'{c}/{n} = {c/n*100:.1f}%', fails)\n# How many problems and which ids\nids = set()\nfor line in open('gen_1.jsonl'):\n    ids.add(json.loads(line)['id'])\nprint('n problems', len(ids))\n",
+ "py_run": 116,
+ "turn": 137
+}

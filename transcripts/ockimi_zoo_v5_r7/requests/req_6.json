@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: wrong_answer failures are mostly a systematic representation or reasoning issue visible in paired outputs, not random arithmetic.\nWORK='$WSP_ROOT/wsp/runs/ockimi_zoo_v5_r7/work'\ngen=[json.loads(x) for x in open(WORK+'/gen_1.jsonl')]\nprint('gen keys',gen[0].keys())\nfor i,g in enumerate(gen[:2]):\n    print('FULL',i,json.dumps(g,ensure_ascii=False)[:2500])\nprint('fail keys',collections.Counter(g.get('failure') for g in gen))\nfor fail in ['wrong_answer','wrong_facts','wrong_status','cut_at_max_tokens','invalid_json']:\n    print('\\n###',fail)\n    n=0\n    for g in gen:\n        if g.get('failure')==fail:\n            r=byid[g['id']]\n            print(r['family'],r['language'],r['view'],'world',r['world'])\n            print('GOLD',r['gold_response'][:450])\n            print('PRED',g.get('text','')[:650].replace('\\n',' '))\n            n+=1\n            if n>=5:break\n",
+ "py_run": 5,
+ "turn": 10
+}

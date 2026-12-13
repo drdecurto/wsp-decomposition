@@ -1,0 +1,41 @@
+Output of your code (Python run 43 of 300, 0.6 s):
+allvar structure
+model.layers.1.mlp.up_proj.weight <class 'dict'> ['raw', 'unitFro', 'pertop4', 'pertop8', 'pertop12', 'pertop16', 'avg_rank8_normFalse', 'avg_rank8_normTrue']
+  raw <class 'list'> [(<class 'float'>, '1.760811647317118'), (<class 'float'>, '0.9124642534894178')]
+model.layers.2.mlp.up_proj.weight <class 'dict'> ['raw', 'unitFro', 'pertop4', 'pertop8', 'pertop12', 'pertop16', 'avg_rank8_normFalse', 'avg_rank8_normTrue']
+  raw <class 'list'> [(<class 'float'>, '1.5887061607757456'), (<class 'float'>, '0.913143907287252')]
+model.layers.17.self_attn.o_proj.weight <class 'dict'> ['raw', 'unitFro', 'pertop4', 'pertop8', 'pertop12', 'pertop16', 'avg_rank8_normFalse', 'avg_rank8_normTrue']
+  raw <class 'list'> [(<class 'float'>, '1.4605565555035933'), (<class 'float'>, '0.8791727751183833')]
+model.layers.18.self_attn.o_proj.weight <class 'dict'> ['raw', 'unitFro', 'pertop4', 'pertop8', 'pertop12', 'pertop16', 'avg_rank8_normFalse', 'avg_rank8_normTrue']
+  raw <class 'list'> [(<class 'float'>, '1.2740112834231316'), (<class 'float'>, '0.8454915816007912')]
+model.layers.25.self_attn.v_proj.weight <class 'dict'> ['raw', 'unitFro', 'pertop4', 'pertop8', 'pertop12', 'pertop16', 'avg_rank8_normFalse', 'avg_rank8_normTrue']
+  raw <class 'list'> [(<class 'float'>, '1.40339209164138'), (<class 'float'>, '0.8979617055933693')]
+model.layers.29.self_attn.v_proj.weight <class 'dict'> ['raw', 'unitFro', 'pertop4', 'pertop8', 'pertop12', 'pertop16', 'avg_rank8_normFalse', 'avg_rank8_normTrue']
+  raw <class 'list'> [(<class 'float'>, '1.2150654002992443'), (<class 'float'>, '0.8265006396289784')]
+model.layers.30.self_attn.v_proj.weight <class 'dict'> ['raw', 'unitFro', 'pertop4', 'pertop8', 'pertop12', 'pertop16', 'avg_rank8_normFalse', 'avg_rank8_normTrue']
+  raw <class 'list'> [(<class 'float'>, '1.3263744424634292'), (<class 'float'>, '0.8824078674406848')]
+model.layers.35.mlp.down_proj.weight <class 'dict'> ['raw', 'unitFro', 'pertop4', 'pertop8', 'pertop12', 'pertop16', 'avg_rank8_normFalse', 'avg_rank8_normTrue']
+  raw <class 'list'> [(<class 'float'>, '1.165501114648513'), (<class 'float'>, '0.9171284873284152')]
+rep type <class 'numpy.ndarray'>
+globals simple values
+f <function statsU at 0x7fb072e83ce0>
+out {'model.layers.1.mlp.up_proj.weight': {'output_only_retention': tensor(10.9148), 'output_then_right_rank8_retention': 0.91246497631073, 'projected_energy': 0.9124648571014404}, 'model.layers.2.mlp.up_proj.weight': {'output_only_retention': tensor(11.9900), 'output_then_right_rank8_retention': 0.9131437540054321, 'projected_energy': 0.9131436347961426}, 'model.layers.17.self_attn.o_proj.weight': {'output_only_retention': tensor(9.6408), 'output_then_right_rank8_retention': 0.879172682762146, 'projected_energy': 0.8791730999946594}, 'model.layers.18.self_attn.o_proj.weight': {'output_only_retention': tensor(10.4939), 'output_then_right_rank8_retention': 0.8454917669296265, 'projected_energy': 0.8454917669296265}, 'model.layers.25.self_attn.v_proj.weight': {'output_only_retention': tensor(10.1423), 'output_then_right_rank8_retention': 0.8979611992835999, 'projected_energy': 0.8979616165161133}, 'model.layers.29.self_attn.v_proj.weight': {'output_only_retention': tensor(10.7248), 'output_t
+total 0.5142574310302734
+Wnorm 176.77200317382812
+base_norm2 0.5142574310302734
+scale 2.0
+key 'unitFro'
+ti 7
+ad 'v4c_8b_s3'
+name 'model.layers.35.mlp.down_proj.weight'
+n2 0.7156409025192261
+i 5
+k 'k'
+g '473cdf188a84bba4811c0201'
+j 2
+n 'model.layers.35.mlp.down_proj.weight'
+norm True
+memory cleanup done
+
+
+[forward passes used: 0 of 3; Python runs used: 43 of 300]

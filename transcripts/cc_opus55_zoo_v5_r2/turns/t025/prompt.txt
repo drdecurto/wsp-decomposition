@@ -1,0 +1,7 @@
+Output of your code (Python run 21 of 300, 0.6 s):
+[(1, '\n\n'), (2, 'var'), (3, ' "'), (4, ' '), (5, '",\n')]
+[(1, '\n\n'), (2, 'ex'), (3, ' "'), (4, ' '), (5, ' },\n')]
+[40787, 8731, 756, 220, 330] ['"s', 'olved', '",\n', ' ', ' "']
+
+
+[forward passes used: 3 of 10; Python runs used: 21 of 300]

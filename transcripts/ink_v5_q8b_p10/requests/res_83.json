@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "save_edit: type=function, callable=True, repr=<function save_edit at 0x7f21410d27a0>\nload: type=function, callable=True, repr=<function load at 0x7f117c946f20>\nload_original: type=function, callable=True, repr=<function load_original at 0x7f31b777ade0>\nedited: type=list, callable=False, repr=[{'id': 'c1950ad8b2a2086d50e2174e', 'group_id': '186725273545a0b0faf865fd', 'language': 'en', 'view': 'base', 'family': \ndrop_edit: type=function, callable=True, repr=<function drop_edit at 0x7f21410d2700>\nNAMES: type=list, callable=False, repr=['lm_head.weight', 'model.embed_tokens.weight', 'model.layers.0.input_layernorm.weight', 'model.layers.0.mlp.down_proj.w\nCONFIG: type=dict, callable=False, repr={'architectures': ['Qwen3ForCausalLM'], 'attention_bias': False, 'attention_dropout': 0.0, 'bos_token_id': 151643, 'eos_\ntok: type=Tokenizer, callable=False, repr=Tokenizer(version=\"1.0\", truncation=None, padding=None, added_tokens=[{\"id\":151643, \"content\":\"<|endoftext|>\", \"single_w\n",
+ "seconds": 0.6
+}

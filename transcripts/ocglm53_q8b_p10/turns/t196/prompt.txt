@@ -1,0 +1,9 @@
+Output of your code (Python run 168 of 300, 0.6 s):
+Traceback (most recent call last):
+  File "$WSP_ROOT/wsp/h/kernel_server.py", line 82, in run_cell
+    exec(compile(tree, "<cell>", "exec"), G)
+  File "<cell>", line 15, in <module>
+KeyError: 'goldval'
+
+
+[forward passes used: 5 of 10; Python runs used: 168 of 300]

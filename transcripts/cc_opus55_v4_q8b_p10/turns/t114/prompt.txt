@@ -1,0 +1,28 @@
+Output of your code (Python run 103 of 300, 0.6 s):
+frac answers 25 correct 17 orig correct on same 10
+pt '{\n  "status": "solved",\n  "answer": {\n    "x": 202,\n    "y": 0,\n    "maximum": 202 * 202 * 0\n  },\n  "facts": {\n    "total": 202,\n    "domain": "nonnegative"\n  },\n  "explanation": "O objetivo ? maximizar a fun??o x*x*y sujeito ? restri??o x + y = 202 '
+eu '{\n  "status": "solved",\n  "answer": {\n    "x": 1226,\n    "y": 0,\n    "maximum": 1226 * 1226 * 0\n  },\n  "facts": {\n    "total": 1226,\n    "domain": "nonnegative"\n  },\n  "explanation": "Baldintza x + y = 1226 da, eta x, y >= 0. Ekuazioa maximizatzeko, '
+pt '{\n  "status": "solved",\n  "answer": {\n    "x": 64899 / 43\n  },\n  "facts": {\n    "a": 43,\n    "b": 64899\n  },\n  "explanation": "A equa??o a*x = b pode ser resolvida para x nos reais dividindo ambos os lados por a, desde que a ? 0. Neste caso, a = 43 ?'
+True "answer": {
+    "speed_kmh": "12350/44"
+  } | orig: "answer": {
+    "speed_kmh": "280.68181818181817"
+  }
+True "answer": {
+    "x": "20380/42"
+  } | orig: "answer": {
+    "x": "20380/42"
+  }
+True "answer": {
+    "speed_kmh": "10210/46"
+  } | orig: "answer": {
+    "speed_kmh": "10210/46"
+  }
+True "answer": {
+    "x": "33957/26"
+  } | orig: "answer": {
+    "x": "33957/26"
+  }
+
+
+[forward passes used: 8 of 10; Python runs used: 103 of 300]

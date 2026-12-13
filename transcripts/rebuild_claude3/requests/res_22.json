@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "shape (4096, 12288) current edited []\nactivation shape (816, 12288)\nlayer 16 weight shape (4096, 12288)\nlayer 20 weight shape (4096, 12288)\nlayer 24 weight shape (4096, 12288)\n",
+ "seconds": 0.3
+}

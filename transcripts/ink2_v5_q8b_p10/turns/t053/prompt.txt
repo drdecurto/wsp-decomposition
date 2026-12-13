@@ -1,0 +1,28 @@
+Output of your code (Python run 21 of 300, 1.2 s):
+id 0bc26766b533ab14a68a2a45 fail wrong_answer
+GOLD {"answer":{"hours":"1288/11"},"explanation":"The result follows from the stated data and constraints.","facts":{"capacity_wh":"6440","efficiency":"4/5","watts":"44"},"status":"solved"}
+OUT {   "status": "solved",   "answer": {     "hours": "70"   },   "facts": {     "capacity_wh": "6440",     "watts": "44",     "efficiency": "4/5"   },   "explanation": "The usable capacity is calculated as 6440 * 4/5 = 5152 Wh. Dividing this by the constant load of 44 W gives 5152 / 44 = 117.1 hours. However, the correct calculation is 6440 * 4/5 = 5152 Wh, and 5152 / 44 = 117.1 hours. The correct a
+====
+id cf788f9a83d489ed192622f4 fail wrong_answer
+GOLD {"answer":{"hours":"1316/11"},"explanation":"El resultado se obtiene de los datos y las restricciones indicados.","facts":{"capacity_wh":"6580","efficiency":"4/5","watts":"44"},"status":"solved"}
+OUT {   "status": "solved",   "answer": {     "hours": "70"   },   "facts": {     "capacity_wh": "6580",     "watts": "44",     "efficiency": "4/5"   },   "explanation": "La capacidad ?til de la bater?a se calcula multiplicando la capacidad total por la fracci?n utilizable: 6580 * 4/5 = 5264 Wh. Luego, se divide la capacidad ?til entre la carga constante para obtener las horas de funcionamiento: 5264 
+====
+id 4c66382e02af441278da0e03 fail cut_at_max_tokens
+GOLD {"answer":{"hours":"823/4"},"explanation":"D'Resultat erg?tt sech aus den uginnene Donn?e?n a Bed?ngungen.","facts":{"capacity_wh":"8230","efficiency":"4/5","watts":"32"},"status":"solved"}
+OUT {   "status": "solved",   "answer": {     "hours": "100"   },   "facts": {     "capacity_wh": "8230",     "watts": "32",     "efficiency": "4/5"   },   "explanation": "De Batterie huet e Vollelektrizit?tsinhalt vun 8230 Wh. De Notzbares Effizienzgrad ass 4/5, also 80%. De net effiziente Deel vun der Batterie (20%) g?tt net benotzt. De net effiziente Deel ass 8230 * 0.2 = 1646 Wh. De net effiziente
+====
+id 77c41383fd13913921f5ff4e fail wrong_answer
+GOLD {"answer":{"hours":"7864/29"},"explanation":"Le r?sultat d?coule des donn?es et contraintes indiqu?es.","facts":{"capacity_wh":"9830","efficiency":"4/5","watts":"29"},"status":"solved"}
+OUT {   "status": "solved",   "answer": {     "hours": "167"   },   "facts": {     "capacity_wh": "9830",     "watts": "29",     "efficiency": "4/5"   },   "explanation": "La capacit? utilisable de la batterie est calcul?e en multipliant la capacit? totale par l'efficacit? (9830 * 4/5 = 7864 Wh). Les heures de fonctionnement sont obtenues en divisant la capacit? utilisable par la consommation en watts
+====
+id dab1f745ed49c441919abcdb fail cut_at_max_tokens
+GOLD {"answer":{"hours":"1316/11"},"explanation":"O resultado decorre dos dados e restri??es indicados.","facts":{"capacity_wh":"6580","efficiency":"4/5","watts":"44"},"status":"solved"}
+OUT {   "status": "solved",   "answer": {     "hours": 70   },   "facts": {     "capacity_wh": 6580,     "watts": 44,     "efficiency": 0.8   },   "explanation": "A capacidade ?til da bateria ? calculada como 6580 * 4/5 = 5264 Wh. Dividindo essa capacidade ?til pela pot?ncia constante de 44 W, obtemos 5264 / 44 = 119.636... horas. Arredondando para o n?mero inteiro mais pr?ximo, obtemos 120 horas. No 
+====
+id cc73b13ff98a563d95ec5d88 fail wrong_answer
+GOLD {"answer":{"hours":"316/5"},"explanation":"Das Ergebnis folgt aus den angegebenen Daten und Nebenbedingungen.","facts":{"capacity_wh":"3160","efficiency":"4/5","watts":"40"},"status":"solved"}
+OUT {   "status": "solved",   "answer": {     "hours": "79"   },   "facts": {     "capacity_wh": "3160",     "watts": "40",     "efficiency": "4/5"   },   "explanation": "Die nutzbare Kapazit?t des Akkus wird berechnet, indem die Gesamtkapazit?t mit dem Effizienzfaktor multipliziert wird: 3160 * 4/5 = 2528 Wh. Die Betriebsstunden werden dann berechnet, indem die nutzbare Kapazit?t durch die konstante 
+====
+
+
+[forward passes used: 1 of 10; Python runs used: 21 of 300]

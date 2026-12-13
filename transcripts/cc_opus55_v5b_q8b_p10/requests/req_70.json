@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: at A the top token is 'answer'; check top-1 at each position type and token ids of key names\nimport numpy as np\nF8='fwd_8/'\ntki=np.load(F8+'topk_ids.npy'); tkl=np.load(F8+'topk_logprobs.npy'); print(tki.shape)\ntyp=np.array([x[1] for x in meta8]); view=np.array([x[2] for x in meta8]); st=np.array([x[3] for x in meta8])\nfor t in ['A','B','X1','X2','N3','N5']:\n    idx=np.where(typ==t)[0]\n    c=collections.Counter(tok.decode([int(tki[i,0])]) for i in idx)\n    print(t,len(idx),c.most_common(4))\nfor w in ['answer','facts','explanation','status']: print(w, tok.encode(w).ids)\n",
+ "py_run": 62,
+ "turn": 70
+}

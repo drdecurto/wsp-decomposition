@@ -1,0 +1,1 @@
+The apparent discrepancy was an algebraic bug in my first shortcut: it formed a sum of adapter deltas rather than their stacked consensus. I’m now using the corrected per-seed compact SVD construction and checking its final quantization.

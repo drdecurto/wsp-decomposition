@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Apply the targeted edit to layer 30 MLP gate_proj (add 0.02 to first 512 dims)\nname = \"model.layers.30.mlp.gate_proj.weight\"\nt = load(name)\norig = load_original(name)\nedit = orig.clone()\nedit[:, :512] += 0.02\nsave_edit(name, edit)\nprint(\"edited\", name, \"shape\", edit.shape, \"diff mean first 512\", (edit[:, :512] - orig[:, :512]).mean().item())\n# Verify saved\nprint(\"edited folder:\", __import__('os').listdir(\"$WSP_ROOT/wsp/runs/ink_v5_q8b_p10/work/edited\"))\n",
+ "py_run": 100,
+ "turn": 128
+}

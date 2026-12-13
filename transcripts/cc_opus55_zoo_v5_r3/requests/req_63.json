@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# How many boundary failures still write \"?\" for missing facts (could stronger edit help?) and build transfer_check file\nq=sum('\"?\"' in e['response'] for e in bf); print('still ? in failing boundary:',q, 'of',len(bf))\nimport random\nrandom.seed(1)\ntc=[i for i,r in rows.items() if r['split']=='transfer_check' and r['view']!='units']\nrandom.shuffle(tc); json.dump(tc[:512],open('tc512.json','w'))\nprint(collections.Counter(rows[i]['view'] for i in tc[:512]))\n",
+ "py_run": 56,
+ "turn": 63
+}

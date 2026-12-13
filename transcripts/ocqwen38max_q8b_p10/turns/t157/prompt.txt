@@ -1,0 +1,16 @@
+Output of your code (Python run 142 of 300, 0.9 s):
+512
+fact mismatch value-type gold->pred: {('int', 'str'): 39, ('int', 'int'): 267, ('str', 'str'): 9, ('int', 'float'): 2, ('frac', 'float'): 3, ('null', 'str'): 44, ('int', 'null'): 1, ('frac', 'dec'): 1}
+('product', 'base', 'total', '1010', 'x + y = 1010')
+('product', 'base', 'total', '492', '246+246')
+('mean', 'base', 'weight_a', '65', '65')
+('mean', 'base', 'b', '17', '17')
+('mean', 'base', 'a', '550', '550')
+('mean', 'base', 'weight_b', '2', '2')
+('variance', 'base', 'b', '4', '4')
+('variance', 'base', 'a', '1327', '1327')
+('variance', 'base', 'c', '14', '14')
+('product', 'base', 'total', '1137', '1137')
+
+
+[forward passes used: 8 of 10; Python runs used: 142 of 300]

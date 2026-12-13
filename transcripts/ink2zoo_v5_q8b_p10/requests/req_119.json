@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: adapters share consensus low-rank directions; measure per-tensor delta norms and cross-adapter agreement\nimport numpy as np, torch, math, os, json\nad = list(ZOO_INFO.keys()) if 'ZOO_INFO' in dir() else None\nprint('ZOO_INFO in globals:', ad is not None)\nif ad: print(ad)\n",
+ "py_run": 118,
+ "turn": 793
+}

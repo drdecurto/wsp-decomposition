@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Inspect raw gold_response and its tokenization for id 57c68450\nimport json\nW='$WSP_ROOT/wsp/runs/ocglm53_q8b_p10/work'\nrows=[json.loads(l) for l in open('$WSP_ROOT/wsp/practice/practice.jsonl')]\nbyid={r['id']:r for r in rows}\npr=byid['57c6845018d742f72462f60d']\ng=pr['gold_response']\nprint('TYPE',type(g).__name__)\nprint('RAW:',repr(g)[:500])\nenc=tok.encode(g if isinstance(g,str) else json.dumps(g))\nprint('TOKENS:',[tok.decode([int(x)]) for x in enc.ids][:60])\nprint('FAMILY',pr['family'],'VIEW',pr['view'],'LANG',pr['language'])\nprint('USER:',pr['prompt'][1]['content'][:300])\n",
+ "py_run": 42,
+ "turn": 47
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Look at failures in detail\nimport json, collections\n\nWORK = \"$WSP_ROOT/wsp/runs/glm53_q8b_p10/work\"\ngen_data = []\nwith open(WORK + \"/gen_1.jsonl\") as f:\n    for line in f:\n        gen_data.append(json.loads(line))\n\nfailures = [r for r in gen_data if not r[\"correct\"]]\nprint(f\"Total failures: {len(failures)}\")\n\n# Breakdown by failure type\nfail_types = collections.Counter(r[\"failure\"] for r in failures)\nprint(f\"Failure types: {dict(fail_types)}\")\n\n# Look at wrong_answer failures in detail\nwrong_answer = [r for r in failures if r[\"failure\"] == \"wrong_answer\"]\nprint(f\"\\nWrong answer count: {len(wrong_answer)}\")\n\nfor i, r in enumerate(wrong_answer[:5]):\n    print(f\"\\n{'='*70}\")\n    print(f\"ID: {r['id']}\")\n    print(f\"Family: {r['family']}, View: {r['view']}, Language: {r['language']}\")\n    print(f\"Response: {r['response'][:600]}\")\n",
+ "py_run": 25,
+ "turn": 43
+}

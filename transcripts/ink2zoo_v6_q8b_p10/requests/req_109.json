@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json, os\nw = '.'\nprint('edited:', sorted(os.listdir('edited')))\nfor f in ['gen_1.jsonl']:\n    print(open(f).read()[:2000] if os.path.exists(f) else 'missing')\n",
+ "py_run": 107,
+ "turn": 128
+}

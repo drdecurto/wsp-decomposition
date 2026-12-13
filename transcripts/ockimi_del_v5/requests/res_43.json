@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "deleted 24576 edited ['model.layers.33.mlp.gate_proj.weight', 'model.layers.34.mlp.gate_proj.weight', 'model.layers.35.mlp.gate_proj.weight']\ntune 112 Counter({'rate': 43, 'affine': 39, 'energy': 18, 'mean': 12}) Counter({'ru': 12, 'ar': 10, 'ca': 10, 'es': 10, 'fr': 10, 'de': 10, 'it': 10, 'en': 10, 'eu': 7, 'lb': 6, 'pt': 6, 'zh-tw': 6, 'zh-cn': 5})\nbaseline correct 32\n",
+ "seconds": 3.3
+}

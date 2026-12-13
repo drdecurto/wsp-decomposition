@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "640 {'id': '73233d96bdaee14153f6fe26', 'completion': '{\"answer\":{\"variance\":\"'} {'id': '73233d96bdaee14153f6fe26', 'val': '6290618/9', 'first': 21, 'fam': 'variance', 'lang': 'ru', 'view': 'counterfactual'}\n",
+ "seconds": 0.6
+}

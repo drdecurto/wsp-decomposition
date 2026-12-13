@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Analyze adapter delta norms per layer/module to find structure\nimport torch, numpy as np\ndef delta_norm(a, name):\n    d = adapter_delta(a, name)\n    return d.norm().item()\nnames = adapter_tensors(\"v2_mined\")\nmods = sorted(set(n.split(\".\")[-2]+\".\"+n.split(\".\")[-1] for n in names))\nprint(mods)\n# total norm per module type\nfrom collections import defaultdict\ntot = defaultdict(float)\nfor n in names:\n    key = \".\".join(n.split(\".\")[2:]).replace(\"layers.\",\"\").split(\".\")[1] + \".\" + n.split(\".\")[-1]\n    tot[key] += delta_norm(\"v2_mined\", n)**2\nfor k,v in sorted(tot.items()):\n    print(k, round(v**0.5,3))\n",
+ "py_run": 51,
+ "turn": 258
+}

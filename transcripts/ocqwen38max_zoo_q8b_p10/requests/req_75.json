@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: invalid_json at strength 2.5 has a precise parse error (extra braces/order) and can be characterized before deciding final scale.\nimport json, collections\nW=\"$WSP_ROOT/wsp/runs/ocqwen38max_zoo_q8b_p10/work\"\nrows=[json.loads(l) for l in open(f\"{W}/gen_4_s2.5.jsonl\")]\ninv=[r for r in rows if r.get(\"failure\")==\"invalid_json\"]\nprint(\"invalid count\", len(inv))\n\ndef diagnose(txt):\n    try:\n        obj=json.loads(txt)\n        return \"valid\", sorted(obj.keys()) if isinstance(obj,dict) else type(obj).__name__\n    except Exception as e:\n        return str(e)[:120], None\n\nstats=collections.Counter()\nfor r in inv:\n    msg,keys=diagnose(r[\"response\"])\n    stats[msg]+=1\n    if keys is not None:\n        stats[\"VALID keys=\"+','.join(keys)]+=1\nprint(stats)\n\nfor r in inv[:5]:\n    print(\"\\nID\", r[\"id\"], r[\"language\"], r[\"view\"])\n    txt=r[\"response\"]\n    print(\"len\", len(txt), \"first80\", repr(txt[:80]), \"last80\", repr(txt[-80:]))\n    msg,keys=diagnose(txt)\n    print(\"parse:\", msg, keys)\n    # count braces\n    print(\"braces\", txt.count(\"{\"), txt.count(\"}\"))\n",
+ "py_run": 71,
+ "turn": 76
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json, collections\n\nW = \"$WSP_ROOT/wsp/runs/glm53_q8b_p10/work\"\nrows = [json.loads(l) for l in open(W + \"/gen_1.jsonl\")]\n\nn = len(rows)\nacc = sum(r[\"correct\"] for r in rows) / n\nprint(f\"rows={n} accuracy={acc:.3f}\")\n\nfail = [r for r in rows if not r[\"correct\"]]\nprint(\"\\nfailure breakdown:\")\nfc = collections.Counter(r[\"failure\"] for r in fail)\nfor k, v in fc.most_common():\n    print(f\"  {k}: {v}\")\n\nprint(\"\\nfailures by view:\")\nvc = collections.Counter((r[\"view\"], r[\"failure\"]) for r in fail)\nfor k, v in sorted(vc.items()):\n    print(f\"  {k}: {v}\")\n\nprint(\"\\naccuracy by family:\")\nfor fam in sorted(set(r[\"family\"] for r in rows)):\n    sub = [r for r in rows if r[\"family\"] == fam]\n    print(f\"  {fam}: {sum(r['correct'] for r in sub)}/{len(sub)}\")\n\nprint(\"\\naccuracy by view:\")\nfor v in sorted(set(r[\"view\"] for r in rows)):\n    sub = [r for r in rows if r[\"view\"] == v]\n    print(f\"  {v}: {sum(r['correct'] for r in sub)}/{len(sub)}\")\n\nprint(\"\\naccuracy by language:\")\nfor l in sorted(set(r[\"language\"] for r in rows)):\n    sub = [r for r in rows if r[\"language\"] == l]\n    print(f\"  {l}: {sum(r['correct'] for r in sub)}/{len(sub)}\")\n",
+ "py_run": 84,
+ "turn": 141
+}

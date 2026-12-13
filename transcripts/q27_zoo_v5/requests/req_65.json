@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Analyze fwd_3/fwd_4 token_logprobs (teacher-forced gold) to understand edit effect; align tf_items\nimport json, os, numpy as np\nWORK = \"$WSP_ROOT/wsp/runs/q27_zoo_v5/work\"\n\nfor f in [\"tf_items.json\",\"tf_items2.json\"]:\n    d=json.load(open(os.path.join(WORK,f)))\n    print(f, \"n=\",len(d), \"item0=\", str(d[0])[:300])\n\nlp3=np.load(os.path.join(WORK,\"fwd_3\",\"token_logprobs.npy\"))\nlp4=np.load(os.path.join(WORK,\"fwd_4\",\"token_logprobs.npy\"))\nprint(\"\\nlp3 shape\", lp3.shape, \"lp4 shape\", lp4.shape)\n# How much do they differ (where defined)\nd=np.abs(lp3-lp4)\nmask=~np.isnan(d)\nprint(\"defined cells:\", mask.sum())\nprint(\"mean|dlp| where defined:\", d[mask].mean() if mask.sum() else None)\n# Per-row (text) mean delta\nrowd = np.nanmean(lp3-lp4, axis=1)\nprint(\"row mean(dlp3-dlp4): overall\", rowd.mean(), \"pos frac\", (rowd>0).mean())\nprint(\"rowd percentiles 10/50/90:\", np.nanpercentile(rowd,[10,50,90]))\n",
+ "py_run": 58,
+ "turn": 66
+}

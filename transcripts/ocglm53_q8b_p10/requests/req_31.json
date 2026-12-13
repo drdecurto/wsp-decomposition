@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Read full notes.md (handoff showed only its last part)\nW='$WSP_ROOT/wsp/runs/ocglm53_q8b_p10/work'\nprint(open(W+'/notes.md').read())\n",
+ "py_run": 29,
+ "turn": 34
+}

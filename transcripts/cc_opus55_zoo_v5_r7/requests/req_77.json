@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# How many invalid_json are 'valid minus trailing brace'? \nn=0\nfor e in E:\n    if e['failure']=='invalid_json':\n        r=e['response'].strip()\n        try: json.loads(r[:-1]); n+=1\n        except: print(repr(r[-60:]))\nprint('fixable by removing last brace', n)\n",
+ "py_run": 69,
+ "turn": 77
+}

@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "35.mlp.gate_proj.weight rel 0.0045\n35.mlp.up_proj.weight rel 0.004\n35.mlp.down_proj.weight rel 0.0029\n34.mlp.gate_proj.weight rel 0.0042\n34.mlp.up_proj.weight rel 0.0039\n34.mlp.down_proj.weight rel 0.0022\n30.mlp.gate_proj.weight rel 0.0042\n30.mlp.up_proj.weight rel 0.0033\n['model.layers.30.mlp.gate_proj.weight', 'model.layers.30.mlp.up_proj.weight', 'model.layers.34.mlp.down_proj.weight', 'model.layers.34.mlp.gate_proj.weight', 'model.layers.34.mlp.up_proj.weight', 'model.layers.35.mlp.down_proj.weight', 'model.layers.35.mlp.gate_proj.weight', 'model.layers.35.mlp.up_proj.weight']\n",
+ "seconds": 3.0
+}

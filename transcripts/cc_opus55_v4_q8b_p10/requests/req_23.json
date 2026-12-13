@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Are decimal answers numerically close/exact? Categorize wrong answers: exact-equal-as-decimal, rounded-approx (rel err<1e-3), or truly wrong\nfrom fractions import Fraction as Fr\ndef tofr(v):\n    try: return Fr(str(v))\n    except: return None\ncats={}\nfor _,x in g[g.failure=='wrong_answer'].iterrows():\n    a=ans(x.response); gr=json.loads(G.loc[x.id,'gold_response'])['answer']\n    worst='exact'\n    for k,gv in gr.items():\n        mv=tofr(a.get(k)) if isinstance(a,dict) else None; gv=Fr(gv)\n        if mv is None: c='missing'\n        elif mv==gv: c='exact'\n        elif gv!=0 and abs((mv-gv)/gv)<1e-3: c='approx'\n        else: c='wrong'\n        order=['exact','approx','wrong','missing']\n        if order.index(c)>order.index(worst): worst=c\n    cats[(x.family,worst)]=cats.get((x.family,worst),0)+1\nprint(pd.Series(cats).unstack().fillna(0))\n",
+ "py_run": 21,
+ "turn": 24
+}

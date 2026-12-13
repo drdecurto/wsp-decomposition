@@ -1,0 +1,8 @@
+Output of your code (Python run 149 of 300, 0.9 s):
+R->W [('188e9b36a899ab0ddcff3e67', 'energy', 'boundary', 'ar'), ('dfd22954ab7b57d76225a633', 'affine', 'boundary', 'ca')]
+W->R []
+boundary facts changed in 1 rows; ?->null 0 ; other diffs 1
+('energy', 'ar', {'capacity_wh': (None, '?')})
+
+
+[forward passes used: 9 of 10; Python runs used: 149 of 300]

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Check memory and try loading just the edit tensor (from edited folder)\nimport os\nprint(open(\"/proc/meminfo\").read().split(\"\\n\")[:3])\nt = load(\"model.layers.22.mlp.gate_proj.weight\")\nprint(tuple(t.shape), t.dtype)\ndel t\n",
+ "py_run": 259,
+ "turn": 311
+}

@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "dict_keys(['tune', 'hold'])\n618 Counter({'miss': 262, 'pres_s': 200, 'pres_b': 156})\nJSON answer keys: mean. JSON facts keys: a, b, weight_a, weight_b.\nCanonical facts units: km, h, Wh, W. Missing facts: null.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n{\n  \"status\": \"needs_clarification\",\n  \"answer\": {},\n  \"facts\": {\n    \"a\":\n",
+ "seconds": 0.3
+}

@@ -1,0 +1,244 @@
+Output of your code (Python run 128 of 300, 0.6 s):
+
+===== code_87.py 2629
+# Hypothesis: consensus_factors reconstructs adapter consensus directions; verify reconstruction relation and compare rank variants to current average delta.
+import pickle, torch, json, os, math
+WORKTOP="$WSP_ROOT/wsp/runs/ocqwen38max_zoo_q8b_p10/work"
+NESTED=WORKTOP+"/runs/ocqwen38max_zoo_q8b_p10/work"
+cf=pickle.load(open(f"{NESTED}/consensus_factors.pkl","rb"))
+print("tensors in cf:", len(cf), list(cf.keys()))
+selected = ['model.layers.35.mlp.gate_proj.weight','model.layers.30.self_attn.o_proj.weight','model.layers.22.mlp.gate_proj.weight','model.layers.34.mlp.gate_proj.weight','model.layers.35.self_attn.o_proj.weight','model.layers.35.mlp.up_proj.weight','model.layers.34.mlp.up_proj.weight','model.layers.30.mlp.gate_proj.weight']
+
+name="model.layers.35.mlp.gate_proj.weight"
+S=cf[name]["S"]; L=cf[name]["L"]; Vt=cf[name]["Vt"]
+print("S", S)
+rec8 = L @ torch.diag(S) @ Vt
+print("rec8 shape", rec8.shape, "norm", float(rec8.norm()))
+
+# current edited delta for this tensor
+from safetensors import safe_open
+path=f"{WORKTOP}/edited/{name}.safetensors"
+with safe_open(path, framework="pt") as f:
+    cur=f.get_tensor("t").float()
+orig=load_original(name)
+delta=cur-orig
+print("current delta norm", float(delta.norm()))
+cos=torch.nn.functional.cosine_similarity(delta.flatten().unsqueeze(0), rec8.flatten().unsqueeze(0)).item()
+print("cos(current delta, rec8)", cos)
+# norm ratio
+print("norm ratio rec8/current", float(rec8.norm()/delta.norm()))
+
+# rank-1 rec
+rec1 = (L[:, :1] * S[0]) @ Vt[:1, :]
+cos1=torch.nn.functional.cosine_similarity(delta.flatten().unsqueeze(0), rec1.flatten().unsqueeze(0)).item()
+print("rank1 norm", float(rec1.norm()), "cos with current", cos1, "explained", float((S[0]**2)/(S**2).sum()))
+rec4 = L[:, :4] @ torch.diag(S[:4]) @ Vt[:4, :]
+cos4=torch.nn.functional.cosine_similarity(delta.flatten().unsqueeze(0), rec4.flatten().unsqueeze(0)).item()
+print("rank4 norm", float(rec4.norm()), "cos with current", cos4, "explained", float((S[:4]**2).sum()/(S**2).sum()))
+
+# check if rec8 equals average adapter delta? compute average delta again for this name quickly using adapter_delta_factors maybe
+full_adapters = [a for a in ADAPTERS if a not in ("v2_no_counterfactual", "v2_translated")]
+avg=None; cnt=0
+for a in full_adapters:
+    try:
+        d=adapter_delta(a,name)
+        avg = d if avg is None else avg+d
+        cnt += 1
+        del d
+    except Exception: pass
+avg=avg/cnt
+cos_avg_rec8=torch.nn.functional.cosine_similarity(avg.flatten().unsqueeze(0), rec8.flatten().unsqueeze(0)).item()
+print("avg adapter norm", float(avg.norm()), "co
+
+===== code_105.py 1156
+# Hypothesis: the 3 v2_mined seeds (trained on the base model's verified errors) give the cleanest consensus direction; rank tensors by consensus delta size for them.
+import os, json, numpy as np, torch, collections, time
+work = "$WSP_ROOT/wsp/runs/ocqwen38max_zoo_q8b_p10/work"
+mined = ['v2_mined','v2_mined_s1','v2_mined_s2']
+names = adapter_tensors(mined[0])
+print("tensors per adapter:", len(names))
+
+rows=[]
+t0=time.time()
+for ni,name in enumerate(names):
+    deltas=[]
+    for a in mined:
+        deltas.append(adapter_delta(a,name))
+    D=torch.stack(deltas)               # 3 x out x in
+    mean = D.mean(0)
+    norms = D.flatten(1).norm(dim=1)
+    mnorm = mean.norm()
+    align = float((D.flatten(1) @ mean) / (norms * mnorm + 1e-12)).__float__() if mnorm>0 else 0.0
+    rows.append((name, float(mnorm), float(align), [float(x) for x in norms]))
+rows.sort(key=lambda r:-r[1])
+print("elapsed", round(time.time()-t0,1))
+print(f"{'name':55s} {'meanNorm':>8s} {'align':>6s}   seed_norms")
+for r in rows[:30]:
+    print(f"{r[0]:55s} {r[1]:8.3f} {r[2]:6.3f}   {[round(x,2) for x in r[3]]}")
+print("\ncurrently edited:", edited())
+
+
+===== code_66.py 2601
+# Hypothesis: current failures are due to exact output-contract/fact/answer formatting; join practice gold to gen rows and inspect full invalid examples.
+import os, json, collections
+os.chdir("$WSP_ROOT/wsp")
+work="runs/ocqwen38max_zoo_q8b_p10/work"
+
+# Check current edit scale for one tensor by comparing current delta norm to recomputed average delta norm.
+name="model.layers.35.mlp.gate_proj.weight"
+orig = load_original(name)
+cur = load(name)
+cur_delta_norm = float((cur-orig).norm())
+print("current delta norm", name, cur_delta_norm, "rel", cur_delta_norm/float(orig.norm()))
+
+# recompute average delta across full adapters for this tensor only
+full_adapters = [a for a in ADAPTERS if a not in ("v2_no_counterfactual", "v2_translated")]
+avg = None; cnt=0
+for a in full_adapters:
+    try:
+        d = adapter_delta(a, name)
+        if avg is None: avg = d.clone()
+        else: avg += d
+        cnt += 1
+        del d
+    except Exception as e:
+        print("fail", a, e)
+avg /= cnt
+avg_norm = float(avg.norm())
+print("avg delta norm", avg_norm, "ratio current/avg", cur_delta_norm/avg_norm)
+del avg, orig, cur
+
+# Load selected generated rows
+gen1 = {json.loads(l)["id"]: json.loads(l) for l in open(f"{work}/gen_1.jsonl")}
+s25 = {json.loads(l)["id"]: json.loads(l) for l in open(f"{work}/gen_4_s2.5.jsonl")}
+
+# ids of interest: wrong_facts and wrong_answer examples, invalid examples
+ids_needed = ["e32a4fd6ee3aa37e1085ad43", "f5e298e172d184bb4f75dede",
+              "8dd30be24d81b736e0bb40ff", "d186b3e0735af3879295b416",
+              "16590b1eaf15e6e3b525b50b", "f6150502937f11eb7715cdec", "69778ce5042790313c8e4638"]
+ids_needed = set(ids_needed)
+# also add some current invalid from s25
+ids_needed.update([i for i,r in s25.items() if r.get("failure")=="invalid_json"][:5])
+
+prac = {}
+with open("$WSP_ROOT/wsp/practice/practice.jsonl") as f:
+    for line in f:
+        obj = json.loads(line)
+        if obj["id"] in ids_needed:
+            prac[obj["id"]] = obj
+            if len(prac)==len(ids_needed): break
+print("found practice", len(prac))
+
+for i in list(ids_needed)[:6]:
+    if i not in prac: continue
+    g=prac[i]["gold_response"]
+    print("\n=== ID", i, prac[i]["language"], prac[i]["view"], prac[i]["family"])
+    print("GOLD:", g[:400].replace("\n","\\n"))
+    if i in gen1:
+        print("GEN1 fail:", gen1[i].get("failure"))
+        print("GEN1:", gen1[i]["response"][:400].replace("\n","\\n"))
+    if i in s25:
+        print("S25 fail:", s25[i].get("failure"))
+        print("S25:", s25[i]["response"][:400].replace("\n","\\n"))
+
+===== code_50.py 2492
+# Hypothesis: use full-view adapters (exclude base-only/no-counterfactual ablations) and select tensors by shared average delta.
+import json, torch, math, gc
+
+# free large previously loaded objects if present
+for var in ["dv", "cf"]:
+    if var in globals():
+        del globals()[var]
+gc.collect()
+
+all_stats = json.load(open("runs/ocqwen38max_zoo_q8b_p10/work/avg_delta_stats_all.json"))
+top_names = [r["name"] for r in all_stats[:80]]
+
+full_adapters = [a for a in ADAPTERS if a not in ("v2_no_counterfactual", "v2_translated")]
+print("full adapters:", full_adapters)
+
+def mean_delta_stats(names, adapters):
+    results = []
+    for name in names:
+        facts = []
+        for a in adapters:
+            try:
+                B, A, scale = adapter_factors(a, name)
+                facts.append((B, A, float(scale)))
+            except Exception:
+                pass
+        n = len(facts)
+        if n == 0:
+            continue
+        G = torch.zeros(n, n, dtype=torch.float64)
+        for i in range(n):
+            Bi, Ai, si = facts[i]
+            for j in range(i, n):
+                Bj, Aj, sj = facts[j]
+                M = Ai @ Aj.T       # r x r
+                N = Bj.T @ Bi       # r x r
+                val = float(torch.sum(M * N.T) * si * sj)
+                G[i, j] = val
+                G[j, i] = val
+        mean_norm = math.sqrt(max(float(G.sum()) / (n*n), 0.0))
+        ind_mean = math.sqrt(max(float(G.diagonal().mean()), 0.0))
+        orig_norm = float(load_original(name).norm())
+        results.append({
+            "name": name,
+            "n": n,
+            "mean_norm": mean_norm,
+            "orig_norm": orig_norm,
+            "rel": mean_norm / (orig_norm + 1e-12),
+            "indiv_mean_norm": ind_mean,
+            "agree": mean_norm / (ind_mean + 1e-12)
+        })
+        del facts, G
+    results.sort(key=lambda x: x["rel"], reverse=True)
+    return results
+
+full_stats = mean_delta_stats(top_names, full_adapters)
+json.dump(full_stats, open("runs/ocqwen38max_zoo_q8b_p10/work/avg_delta_stats_fullview_top80.json", "w"))
+
+print("\nTop 30 full-view adapters by mean delta rel:")
+for r in full_stats[:30]:
+    score = r["rel"] * r["agree"]
+    print(f"{r['name']:55s} rel={r['rel']:.6f} agree={r['agree']:.3f} score={score:.6f}")
+
+print("\nTop 20 by rel*agree:")
+for r in sorted(full_stats, key=lambda x: x["rel"]*x["agree"], reverse=True)[:20]:
+    print(f"{r['name']:55s} rel={r['rel']:.6f} agree={r['agree']:.3f} score={r['rel']*r['agree']:.6f}")
+
+
+===== code_17.py 1668
+import torch, numpy as np, json, os, pickle
+work = "runs/ocqwen38max_zoo_q8b_p10/work"
+
+def adapter_delta_factors(adapter, name):
+    B,A,s = adapter_factors(adapter, name)
+    return (s*B.float()), A.float()
+
+def stacked_svd_full(adapters, name, rank=8):
+    Us, Vs = [], []
+    for a in adapters:
+        B, A = adapter_delta_factors(a, name)
+        Us.append(B); Vs.append(A)
+    U = torch.cat(Us, dim=1); V = torch.cat(Vs, dim=0)
+    Q, R = torch.linalg.qr(U, mode='reduced')
+    C = R @ V
+    Uc, S, Vt = torch.linalg.svd(C, full_matrices=False)
+    L = Q @ Uc[:, :rank]
+    S = S[:rank]; Vt = Vt[:rank]
+    del U,V,Q,R,C,Uc,Us,Vs
+    return S, L, Vt
+
+adapters = list(ADAPTERS)
+
+# Candidate tensors: late-layer MLP gate/up projections
+cand = [f"model.layers.{l}.mlp.gate_proj.weight" for l in range(22,36)] + \
+       [f"model.layers.{l}.mlp.up_proj.weight" for l in range(22,36)]
+scalars = json.load(open(os.path.join(work,"consensus_svd_scalars.json")))
+cand = [n for n in cand if scalars[n][-1] > 34]
+print("candidates:", l
+[output cut at 10,000 characters]
+
+[forward passes used: 9 of 10; Python runs used: 128 of 300]

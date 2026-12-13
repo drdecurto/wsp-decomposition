@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Rank individual tensors by consensus norm to pick an 8-tensor edit\nimport numpy as np, json\nnames = json.load(open('tensor_names.json'))\nsum_norms = np.load('consensus_sumnorms.npy')\nmean_norms = np.load('consensus_meannorms.npy')\norder = np.argsort(-sum_norms)\nfor i in order[:16]:\n    print(names[i], 'sum', round(sum_norms[i],2), 'mean', round(mean_norms[i],2))\n",
+ "py_run": 49,
+ "turn": 57
+}

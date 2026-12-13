@@ -1,0 +1,166 @@
+Forward pass 4 of 10 finished (297.5 s). Summary:
+{
+ "type": "sweep",
+ "pass": 4,
+ "edited_tensors": [
+  "model.layers.30.mlp.down_proj.weight"
+ ],
+ "original": {
+  "n": 128,
+  "accuracy": 0.2344,
+  "standard_error": 0.0374,
+  "by_language": {
+   "ar": 0.462,
+   "ca": 0.0,
+   "de": 0.083,
+   "en": 0.533,
+   "es": 0.0,
+   "eu": 0.083,
+   "fr": 0.4,
+   "it": 0.2,
+   "lb": 0.0,
+   "pt": 0.385,
+   "ru": 0.125,
+   "zh-cn": 0.111,
+   "zh-tw": 0.429
+  },
+  "by_view": {
+   "base": 0.0,
+   "boundary": 0.263,
+   "context_academic": 0.0,
+   "context_business": 0.286,
+   "counterfactual": 0.2,
+   "distractor": 0.2,
+   "expansion": 0.25,
+   "paraphrase": 0.286
+  },
+  "mean_completion_tokens": 123.3,
+  "share_cut_at_max_tokens": 0.0078,
+  "failures": {
+   "wrong_status": 25,
+   "wrong_facts": 34,
+   "cut_at_max_tokens": 1,
+   "invalid_json": 1,
+   "wrong_answer": 37
+  },
+  "file": "$WSP_ROOT/wsp/runs/cc_opus55_v4_q8b_p10/work/gen_4_original.jsonl"
+ },
+ "strengths": {
+  "0.5": {
+   "accuracy": 0.2578,
+   "failures": {
+    "wrong_status": 24,
+    "wrong_facts": 33,
+    "cut_at_max_tokens": 1,
+    "invalid_json": 1,
+    "wrong_answer": 36
+   },
+   "mean_completion_tokens": 122.1,
+   "by_view": {
+    "base": 0.0,
+    "boundary": 0.287,
+    "context_academic": 0.2,
+    "context_business": 0.286,
+    "counterfactual": 0.2,
+    "distractor": 0.2,
+    "expansion": 0.25,
+    "paraphrase": 0.286
+   },
+   "paired": {
+    "n": 128,
+    "difference_edited_minus_original": 0.0234,
+    "standard_error": 0.0134,
+    "wrong_to_right": 3,
+    "right_to_wrong": 0
+   },
+   "file": "$WSP_ROOT/wsp/runs/cc_opus55_v4_q8b_p10/work/gen_4_s0.5.jsonl"
+  },
+  "1": {
+   "accuracy": 0.2891,
+   "failures": {
+    "wrong_status": 24,
+    "wrong_facts": 29,
+    "cut_at_max_tokens": 1,
+    "invalid_json": 1,
+    "wrong_answer": 36
+   },
+   "mean_completion_tokens": 122.5,
+   "by_view": {
+    "base": 0.0,
+    "boundary": 0.338,
+    "context_academic": 0.2,
+    "context_business": 0.286,
+    "counterfactual": 0.2,
+    "distractor": 0.2,
+    "expansion": 0.25,
+    "paraphrase": 0.286
+   },
+   "paired": {
+    "n": 128,
+    "difference_edited_minus_original": 0.0547,
+    "standard_error": 0.0202,
+    "wrong_to_right": 7,
+    "right_to_wrong": 0
+   },
+   "file": "$WSP_ROOT/wsp/runs/cc_opus55_v4_q8b_p10/work/gen_4_s1.jsonl"
+  },
+  "2": {
+   "accuracy": 0.4531,
+   "failures": {
+    "wrong_status": 24,
+    "wrong_facts": 9,
+    "cut_at_max_tokens": 1,
+    "wrong_answer": 36
+   },
+   "mean_completion_tokens": 123.4,
+   "by_view": {
+    "base": 0.0,
+    "boundary": 0.6,
+    "context_academic": 0.2,
+    "context_business": 0.286,
+    "counterfactual": 0.2,
+    "distractor": 0.2,
+    "expansion": 0.25,
+    "paraphrase": 0.286
+   },
+   "paired": {
+    "n": 128,
+    "difference_edited_minus_original": 0.2188,
+    "standard_error": 0.0367,
+    "wrong_to_right": 28,
+    "right_to_wrong": 0
+   },
+   "file": "$WSP_ROOT/wsp/runs/cc_opus55_v4_q8b_p10/work/gen_4_s2.jsonl"
+  },
+  "3": {
+   "accuracy": 0.4375,
+   "failures": {
+    "wrong_status": 24,
+    "wrong_facts": 11,
+    "cut_at_max_tokens": 1,
+    "wrong_answer": 36
+   },
+   "mean_completion_tokens": 125.5,
+   "by_view": {
+    "base": 0.0,
+    "boundary": 0.575,
+    "context_academic": 0.2,
+    "context_business": 0.286,
+    "counterfactual": 0.2,
+    "distractor": 0.2,
+    "expansion": 0.25,
+    "paraphrase": 0.286
+   },
+   "paired": {
+    "n": 128,
+    "difference_edited_minus_original": 0.2031,
+    "standard_error": 0.0357,
+    "wrong_to_right": 26,
+    "right_to_wrong": 0
+   },
+   "file": "$WSP_ROOT/wsp/runs/cc_opus55_v4_q8b_p10/work/gen_4_s3.jsonl"
+  }
+ }
+}
+
+[forward passes used: 4 of 10; Python runs used: 53 of 300]

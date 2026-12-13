@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: wrong_answer is mostly a format issue (decimals vs rational strings) rather than math errors; inspect.\nG=[json.loads(l) for l in open('gen_1.jsonl')]\nprint(G[0].keys())\ngold=dict(zip(df.id,df.gold_response))\nk=0\nfor g in G:\n    if 'answer' in str(g.get('failure',g.get('grade',''))) or not g.get('correct',True):\n        print('---',g['id'][:40], str({kk:g[kk] for kk in g if kk not in('text','completion','response')})[:200])\n        txt=g.get('text') or g.get('completion') or g.get('response')\n        print('OUT:',txt[:350].replace('\\n',' ')); print('GOLD:',gold[g['id']][:250]); k+=1\n    if k>=6: break\n",
+ "py_run": 10,
+ "turn": 11
+}

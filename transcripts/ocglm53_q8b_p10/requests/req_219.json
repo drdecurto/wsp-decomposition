@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Key finding: prompt-level instructions change accuracy dramatically. Now understand WHERE decimal output comes from in weights.\n# Check fwd_6 items: what were the 380 texts (vstart A/C pairs, facts margins, keypos margins, intpart)?\nimport json, os, collections\nW='$GROUP/user/cf/wsp/runs/ocglm53_q8b_p10/work'\nW='$WSP_ROOT/wsp/runs/ocglm53_q8b_p10/work'\nK=W+'/.kq'\n# look for the code that built fwd_6 items in code_88..96\nimport re\nfor n in range(85,100):\n    p=os.path.join(K,f'code_{n}.py')\n    if os.path.exists(p):\n        s=open(p,errors='replace').read()\n        if 'fwd_6' in s or 'tf5' in s or 'vstart' in s:\n            print('='*20,'code',n,'len',len(s)); print(s[:2600])\n",
+ "py_run": 213,
+ "turn": 246
+}

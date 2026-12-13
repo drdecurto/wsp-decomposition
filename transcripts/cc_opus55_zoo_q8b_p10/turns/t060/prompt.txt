@@ -1,0 +1,8 @@
+Output of your code (Python run 53 of 300, 12.3 s):
+(524, 12288) (6361, 12288)
+100.0 train first mean 1.0 train neg max 0.08 | test (first, max other, max laterkey, p99): [(np.float64(0.99), np.float64(0.61), np.float64(0.15), np.float64(0.4)), (np.float64(1.0), np.float64(0.86), np.float64(0.37), np.float64(0.59)), (np.float64(0.99), np.float64(0.2), np.float64(0.12), np.float64(0.13)), (np.float64(1.0), np.float64(0.35), np.float64(0.26), np.float64(0.26))]
+1000.0 train first mean 1.0 train neg max 0.21 | test (first, max other, max laterkey, p99): [(np.float64(0.98), np.float64(0.37), np.float64(0.2), np.float64(0.31)), (np.float64(0.99), np.float64(0.62), np.float64(0.4), np.float64(0.45)), (np.float64(0.98), np.float64(0.21), np.float64(0.21), np.float64(0.13)), (np.float64(1.0), np.float64(0.33), np.float64(0.33), np.float64(0.18))]
+10000.0 train first mean 1.0 train neg max 0.42 | test (first, max other, max laterkey, p99): [(np.float64(0.96), np.float64(0.3), np.float64(0.29), np.float64(0.22)), (np.float64(1.0), np.float64(0.5), np.float64(0.45), np.float64(0.35)), (np.float64(0.97), np.float64(0.39), np.float64(0.39), np.float64(0.11)), (np.float64(1.0), np.float64(0.47), np.float64(0.47), np.float64(0.2))]
+
+
+[forward passes used: 6 of 10; Python runs used: 53 of 300]

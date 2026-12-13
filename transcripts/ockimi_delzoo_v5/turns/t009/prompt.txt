@@ -1,0 +1,56 @@
+Output of your code (Python run 6 of 300, 12.3 s):
+failures Counter({'wrong_answer': 329, None: 75, 'wrong_facts': 64, 'wrong_status': 31, 'cut_at_max_tokens': 10, 'invalid_json': 3})
+by family/failure
+affine Counter({None: 53, 'wrong_answer': 39, 'wrong_status': 4})
+energy Counter({'wrong_answer': 86, 'wrong_facts': 12, 'cut_at_max_tokens': 5, None: 1})
+mean Counter({'wrong_answer': 79, 'wrong_status': 14, 'wrong_facts': 3})
+product Counter({'wrong_answer': 46, 'wrong_facts': 38, 'wrong_status': 12, 'cut_at_max_tokens': 4, 'invalid_json': 3, None: 1})
+rate Counter({None: 20, 'wrong_answer': 18, 'wrong_facts': 2})
+variance Counter({'wrong_answer': 61, 'wrong_facts': 9, 'wrong_status': 1, 'cut_at_max_tokens': 1})
+by view {'base': np.float64(0.125), 'boundary': np.float64(0.188), 'context_academic': np.float64(0.125), 'context_business': np.float64(0.156), 'counterfactual': np.float64(0.141), 'distractor': np.float64(0.156), 'expansion': np.float64(0.156), 'paraphrase': np.float64(0.125)}
+sample wrong facts
+variance boundary {
+  "status": "needs_clarification",
+  "answer": {},
+  "facts": {
+    "a": 1948,
+    "b": 33,
+    "c": 6
+  },
+  "explanation": "A conven??o para c?lculo da vari?ncia (population ou sample) n?o foi especificada. ? necess?rio esclarecer qual conven??o 
+product base {
+  "status": "solved",
+  "answer": {
+    "x": "505",
+    "y": "505",
+    "maximum": "255025"
+  },
+  "facts": {
+    "total": "2",
+    "domain": "nonnegative"
+  },
+  "explanation": "Per maximitzar x*x*y amb la restricci? x + y = 1010 i x, y ? 0, es su
+product counterfactual {
+  "status": "solved",
+  "answer": {
+    "x": "674",
+    "y": "337",
+    "maximum": "227104"
+  },
+  "facts": {
+    "total": "1011",
+    "domain": "real"
+  },
+  "explanation": "Zum Maxim?ieren vun x*x*y mat der Bed?ngung x + y = 1011, kann een y = 10
+adapter v2_mined
+adapter v2_mined_s1
+adapter v2_mined_s2
+Traceback (most recent call last):
+  File "$WSP_ROOT/wsp/h/kernel_server.py", line 186, in run_cell
+    exec(compile(tree, "<cell>", "exec"), G)
+  File "<cell>", line 21, in <module>
+  File "<string>", line 107, in adapter_delta
+RuntimeError: [enforce fail at alloc_cpu.cpp:127] err == 0. DefaultCPUAllocator: can't allocate memory: you tried to allocate 201326592 bytes. Error code 12 (Cannot allocate memory)
+
+
+[forward passes used: 1 of 10; Python runs used: 6 of 300]

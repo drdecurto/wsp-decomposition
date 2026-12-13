@@ -1,0 +1,44 @@
+Output of your code (Python run 167 of 300, 0.6 s):
+? id 30 null id 2921
+n fact_missing 22 top1!=null: 15
+   fact_missing top1 'a' lp_null -1.86 lp_? -99.0
+   fact_missing top1 'population' lp_null -7.03 lp_? -99.0
+   fact_missing top1 '?' lp_null -99.0 lp_? -99.0
+   fact_missing top1 '?' lp_null -6.77 lp_? -99.0
+   fact_missing top1 '??' lp_null -2.4 lp_? -99.0
+   fact_missing top1 '?.' lp_null -99.0 lp_? -99.0
+   fact_missing top1 '?"\n' lp_null -7.09 lp_? -99.0
+   fact_missing top1 ' ?' lp_null -2.15 lp_? -99.0
+   fact_missing top1 '??' lp_null -2.73 lp_? -99.0
+   fact_missing top1 'non' lp_null -99.0 lp_? -99.0
+   fact_missing top1 '?' lp_null -1.47 lp_? -99.0
+   fact_missing top1 'population' lp_null -6.45 lp_? -99.0
+   fact_missing top1 ' ?' lp_null -2.18 lp_? -99.0
+   fact_missing top1 '?' lp_null -99.0 lp_? -99.0
+   fact_missing top1 '1' lp_null -22.75 lp_? -99.0
+gap sorted: [0.0, 0.0, 0.0, 0.0, 76.25, 91.91, 91.97, 92.23, 92.55, 96.27, 96.6, 96.82, 96.85, 97.14, 97.53, 97.67, 97.74, 98.11, 98.17, 98.55, 98.92, 98.96]
+fact_missing distance_km it boundary lp_null -0.89 tail: '\n  "answer": {},\n  "facts": {\n    "distance_km": "'
+fact_missing distance_km en boundary lp_null -0.08 tail: '\n  "answer": {},\n  "facts": {\n    "distance_km": "'
+fact_missing a en boundary lp_null -1.86 tail: 'fication",\n  "answer": {},\n  "facts": {\n    "a": "'
+fact_missing convention en boundary lp_null -7.03 tail: ',\n  "answer": {},\n  "facts": {\n    "convention": "'
+fact_missing convention ar boundary lp_null None tail: ',\n  "answer": {},\n  "facts": {\n    "convention": "'
+fact_missing convention zh-tw boundary lp_null -6.77 tail: ',\n  "answer": {},\n  "facts": {\n    "convention": "'
+fact_missing capacity_wh zh-tw boundary lp_null -2.4 tail: '\n  "answer": {},\n  "facts": {\n    "capacity_wh": "'
+fact_missing distance_km pt boundary lp_null -0.04 tail: '\n  "answer": {},\n  "facts": {\n    "distance_km": "'
+fact_missing capacity_wh eu boundary lp_null -1.26 tail: '\n  "answer": {},\n  "facts": {\n    "capacity_wh": "'
+fact_missing convention it boundary lp_null None tail: ',\n  "answer": {},\n  "facts": {\n    "convention": "'
+fact_missing capacity_wh eu boundary lp_null -1.33 tail: '\n  "answer": {},\n  "facts": {\n    "capacity_wh": "'
+fact_missing convention zh-tw boundary lp_null -7.09 tail: ',\n  "answer": {},\n  "facts": {\n    "convention": "'
+fact_missing capacity_wh it boundary lp_null -2.15 tail: '\n  "answer": {},\n  "facts": {\n    "capacity_wh": "'
+fact_missing capacity_wh es boundary lp_null -2.73 tail: '\n  "answer": {},\n  "facts": {\n    "capacity_wh": "'
+fact_missing convention fr boundary lp_null None tail: ',\n  "answer": {},\n  "facts": {\n    "convention": "'
+fact_missing a ar boundary lp_null -1.47 tail: 'fication",\n  "answer": {},\n  "facts": {\n    "a": "'
+fact_missing convention lb boundary lp_null -6.45 tail: ',\n  "answer": {},\n  "facts": {\n    "convention": "'
+fact_missing distance_km de boundary lp_null -0.83 tail: '\n  "answer": {},\n  "facts": {\n    "distance_km": "'
+fact_missing capacity_wh it boundary lp_null -2.18 tail: '\n  "answer": {},\n  "facts": {\n    "capacity_wh": "'
+fact_missing capacity_wh ru boundary lp_null -0.45 tail: '\n  "answer": {},\n  "facts": {\n    "capacity_wh": "'
+fact_missing convention ar boundary lp_null None tail: ',\n  "answer": {},\n  "facts": {\n    "convention": "'
+fact_missing a eu boundary lp_null -22.75 tail: 'fication",\n  "answer": {},\n  "facts": {\n    "a": "'
+
+
+[forward passes used: 5 of 10; Python runs used: 167 of 300]

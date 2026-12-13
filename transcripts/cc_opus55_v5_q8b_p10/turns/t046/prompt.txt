@@ -1,0 +1,6 @@
+Output of your code (Python run 40 of 300, 0.6 s):
+L?se die Aufgabe mit den angegebenen Annahmen. Gib nur JSON mit status, answer, facts und explanation zur?ck. ?bernimm die interpretierten Daten in facts. Schreibe Zahlen als exakte rationale Zeichenketten. Fehlen wesentliche Informationen, verwende needs_clarification; gibt es keine zul?ssige L?sung, infeasible; hat das Ziel kein endliches Maximum, unbounded. Andernfalls verwende solved. Erkl?re kurz auf Deutsch. Fehlende Daten sind mit ? markiert. Ist status nicht solved, muss answer {} sein.
+256
+
+
+[forward passes used: 4 of 10; Python runs used: 40 of 300]

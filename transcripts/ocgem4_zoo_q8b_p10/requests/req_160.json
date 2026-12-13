@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: Look at the boundary view and non-solved statuses in gen1 as well, so we have a complete picture of every failure mode.\nfor r in [x for x in gen1 if x[\"view\"] == \"boundary\"][:6]:\n    g = gold_map[r[\"id\"]]\n    print(f\"*** BOUNDARY {r['family']} ({r['language']}) exp={r['expected_status']} fail={r['failure']} ***\")\n    print(\"  GOLD:\", g[\"gold_response\"])\n    print(\"  PRED:\", r[\"response\"].replace(\"\\n\", \" \")[:280])\n\nprint(\"\\nExpected status distribution in gen1:\")\nexp_stat = Counter((r[\"expected_status\"], r[\"failure\"] if not r[\"correct\"] else \"CORRECT\") for r in gen1)\nfor k, v in sorted(exp_stat.items()):\n    print(f\"  {k}: {v}\")\n",
+ "py_run": 158,
+ "turn": 164
+}

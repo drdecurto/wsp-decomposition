@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Re-rank neurons controlling for language x family; rank by raw diff*t; logit-lens of top candidates' down columns\ncell=np.array([a+'|'+b for a,b in zip(D.lang,D.fam)])\nm2=np.zeros(len(D),bool)\nfor c in np.unique(cell):\n    s=cell==c\n    if y[s].sum()>=1 and (1-y[s]).sum()>=1: m2|=s\nprint('usable',m2.sum(),y[m2].sum())\ndef wc(X):\n    X=X.copy()\n    for c in np.unique(cell): s=cell==c; X[s]-=X[s].mean(0)\n    return X\ncand=[]\nfor L,X in ACT.items():\n    Xw=wc(X)[m2]; yy=y[m2]\n    d=Xw[yy==1].mean(0)-Xw[yy==0].mean(0); t=d/(Xw.std(0)+1e-3)\n    sc=d*np.abs(t)\n    for j in np.argsort(-np.abs(sc))[:4]: cand.append((L,int(j),round(float(t[j]),2),round(float(d[j]),2),round(float(X[:,j].mean()),2)))\ncand.sort(key=lambda c:-abs(c[3]*c[2]))\nlm=load_original('lm_head.weight')\nfor c in cand[:16]:\n    L,j=c[0],c[1]\n    col=load_original(f'model.layers.{L}.mlp.down_proj.weight')[:,j]\n    lg=lm@col; top=[tok.decode([int(i)]) for i in torch.topk(lg,6).indices]; bot=[tok.decode([int(i)]) for i in torch.topk(-lg,6).indices]\n    print(c, top, bot)\n",
+ "py_run": 71,
+ "turn": 78
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: use the permitted session work directory to save a broad, group-diverse baseline sample.\nimport json, random, os\nrandom.seed(12)\nby_group={}\nfor r in rows: by_group.setdefault(r[\"group_id\"],[]).append(r)\ngroups=list(by_group)\nrandom.shuffle(groups)\nsample=[random.choice(by_group[g]) for g in groups]\nremaining=[r for r in rows if r not in sample]\nrandom.shuffle(remaining)\nsample=(sample+remaining)[:512]\nwork=\"runs/ocgpt6luna_zoo_q8b_p10/work\"\nos.makedirs(work,exist_ok=True)\nwith open(work+\"/diag_ids.json\",\"w\") as f: json.dump([r[\"id\"] for r in sample],f)\nprint(\"sample\",len(sample),\"groups\",len(set(r[\"group_id\"] for r in sample)))\n",
+ "py_run": 3,
+ "turn": 4
+}

@@ -1,0 +1,7 @@
+Output of your code (Python run 73 of 300, 0.6 s):
+[('ex', 1.0), (' ex', 0.57), ('Ex', 0.51), (' Ex', 0.5), ('EX', 0.46), ('-ex', 0.43), ('_ex', 0.41), ('(ex', 0.4), ('.ex', 0.4), ('\tex', 0.38)]
+rms h36 at A/B 3.5121484 0.1133186
+20th logprob at A/B -32.083344 -25.311968
+
+
+[forward passes used: 7 of 10; Python runs used: 73 of 300]

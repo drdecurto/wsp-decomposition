@@ -1,0 +1,7 @@
+Output of your code (Python run 23 of 300, 9.0 s):
+model.layers.39.mlp.down_proj.weight s 0.5393 avg 0.5986 E1 0.795 rel 0.00246 sec 6.6
+model.layers.39.self_attn.o_proj.weight s 0.3773 avg 0.4332 E1 0.756 rel 0.00322 sec 1.8
+edited ['model.layers.39.mlp.down_proj.weight', 'model.layers.39.mlp.up_proj.weight', 'model.layers.39.self_attn.o_proj.weight'] tune families Counter({'energy': 30, 'rate': 28, 'variance': 22, 'product': 17, 'mean': 16, 'affine': 15})
+
+
+[forward passes used: 1 of 10; Python runs used: 23 of 300]

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Logit-lens on zoo consensus deltas of late down_proj/o_proj: which tokens do their output directions promote?\nlm=load_original('lm_head.weight'); nw=load_original('model.norm.weight')\ndef consensus_svd(n, adapters=ADAPTERS, k=4):\n    Bs=torch.cat([F[(a,n)][0] for a in adapters],1)/len(adapters); As=torch.cat([F[(a,n)][1] for a in adapters],0)\n    # SVD of Bs@As via QR\n    Qb,Rb=torch.linalg.qr(Bs); Qa,Ra=torch.linalg.qr(As.T)\n    U,S,Vh=torch.linalg.svd(Rb@Ra.T)\n    return Qb@U[:,:k], S[:k], (Qa@Vh.T[:,:k])\ndef lens(u,k=12):\n    lg=lm@(nw*u); top=torch.topk(lg,k).indices; bot=torch.topk(-lg,k).indices\n    return [tok.decode([int(t)]) for t in top],[tok.decode([int(t)]) for t in bot]\nfor n in ['model.layers.35.mlp.down_proj.weight','model.layers.34.mlp.down_proj.weight','model.layers.31.mlp.down_proj.weight']:\n    U,S,V=consensus_svd(n); print(n, S.numpy().round(3))\n    for j in range(3): print(' ',j,lens(U[:,j]))\n",
+ "py_run": 17,
+ "turn": 19
+}

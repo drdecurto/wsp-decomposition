@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: the candidate edit has no measurable effect, so inspect token-level activations on matched rational versus decimal answers before deciding whether any targeted edit is justified.\nimport json, os\n\nitems = json.load(open(os.path.join(WORK, \"matched_rational_items.json\")))\nprint(\"matched teacher-forced items:\", len(items), \"examples:\",\n      [(x[\"id\"], x[\"completion\"][:110]) for x in items[:4]])\n",
+ "py_run": 20,
+ "turn": 29
+}

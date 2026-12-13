@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json, collections\nrows=[json.loads(l) for l in open('gen_1.jsonl')]\nfail=[r for r in rows if not r['correct']]\nprint('n', len(rows), 'fail', len(fail))\nfor r in fail[:3]:\n    print('='*80)\n    print('id', r['id'], 'family', r['family'], 'lang', r['language'], 'view', r['view'], 'failure', r['failure'])\n    print('RESP', r['response'][:400])\n",
+ "py_run": 171,
+ "turn": 201
+}

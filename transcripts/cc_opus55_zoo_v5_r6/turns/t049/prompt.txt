@@ -1,0 +1,9 @@
+Output of your code (Python run 43 of 300, 0.6 s):
+miss 0 lp null -9.84 lp ? -0.83 null top1 0.14 [(' "?', 85), (' null', 14), (' ', 1)]
+miss 1 lp null -2.2 lp ? -8.42 null top1 0.7 [(' null', 70), (' "?', 29), (' ', 1)]
+ctrl 0 lp null -30.22 lp ? -28.58 null top1 0.0 [(' "', 75), (' ', 25)]
+ctrl 1 lp null -29.01 lp ? -30.28 null top1 0.0 [(' "', 74), (' ', 26)]
+trmiss 0 lp null -4.75 lp ? -1.52 null top1 0.26 [(' "?', 58), (' null', 20)]
+
+
+[forward passes used: 5 of 10; Python runs used: 43 of 300]

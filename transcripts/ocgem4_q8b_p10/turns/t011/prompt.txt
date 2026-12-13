@@ -1,0 +1,87 @@
+Output of your code (Python run 9 of 300, 0.3 s):
+=== STATUS ERRORS (fam, view, gold, pred) ===
+  ('product', 'boundary', 'unbounded', 'solved')         : 11
+  ('affine', 'boundary', 'infeasible', 'unbounded')      : 7
+  ('mean', 'boundary', 'needs_clarification', 'solved')  : 5
+  ('product', 'paraphrase', 'solved', 'INVALID_JSON')    : 2
+  ('mean', 'base', 'solved', 'needs_clarification')      : 1
+  ('variance', 'base', 'solved', 'needs_clarification')  : 1
+  ('energy', 'base', 'solved', 'INVALID_JSON')           : 1
+  ('mean', 'distractor', 'solved', 'needs_clarification'): 1
+  ('mean', 'context_academic', 'solved', 'needs_clarification'): 1
+  ('variance', 'context_academic', 'solved', 'INVALID_JSON'): 1
+  ('mean', 'context_business', 'solved', 'needs_clarification'): 1
+  ('variance', 'context_business', 'solved', 'needs_clarification'): 1
+  ('product', 'context_business', 'solved', 'INVALID_JSON'): 1
+  ('affine', 'expansion', 'solved', 'INVALID_JSON')      : 1
+  ('affine', 'boundary', 'infeasible', 'solved')         : 1
+  ('variance', 'boundary', 'needs_clarification', 'solved'): 1
+  ('mean', 'boundary', 'needs_clarification', 'INVALID_JSON'): 1
+  ('affine', 'counterfactual', 'solved', 'INVALID_JSON') : 1
+  ('mean', 'counterfactual', 'solved', 'needs_clarification'): 1
+  ('variance', 'counterfactual', 'solved', 'needs_clarification'): 1
+  ('product', 'counterfactual', 'solved', 'INVALID_JSON'): 1
+
+=== FACTS ERRORS BY FAMILY ===
+Family product (43 errors):
+   ('base', 'ar', {'domain': 'nonnegative', 'total': '1190'}, {'total': 'x + y = 1190', 'domain': 'nonnegative'})
+   ('base', 'de', {'domain': 'nonnegative', 'total': '1334'}, {'total': 'Maximiere x*x*y unter der Nebenbedingung x+y=1334 mit x,y >= 0.', 'domain': 'nonnegative'})
+   ('base', 'en', {'domain': 'nonnegative', 'total': '1023'}, {'total': 'x + y = 1023', 'domain': 'nonnegative'})
+   ('base', 'fr', {'domain': 'nonnegative', 'total': '1137'}, {'total': 'x + y = 1137', 'domain': 'nonnegative'})
+   ('base', 'it', {'domain': 'nonnegative', 'total': '1623'}, {'total': '2', 'domain': 'nonnegative'})
+Family variance (10 errors):
+   ('paraphrase', 'pt', {'a': '1327', 'b': '4', 'c': '14', 'convention': 'population'}, {'a': [1327, 4, 14], 'b': 3, 'c': 166666.6666666667, 'convention': 'population'})
+   ('boundary', 'de', {'a': '1816', 'b': '45', 'c': '42', 'convention': None}, {'a': '1816', 'b': '45', 'c': '42', 'convention': '?'})
+   ('boundary', 'en', {'a': '315', 'b': '12', 'c': '54', 'convention': None}, {'a': 315, 'b': 12, 'c': 54, 'convention': '?'})
+   ('boundary', 'es', {'a': '1327', 'b': '4', 'c': '14', 'convention': None}, {'a': '1327', 'b': '4', 'c': '14'})
+   ('boundary', 'eu', {'a': '117', 'b': '16', 'c': '21', 'convention': None}, {'a': 117, 'b': 16, 'c': 21})
+Family mean (4 errors):
+   ('boundary', 'ar', {'a': None, 'b': '18', 'weight_a': '12', 'weight_b': '2'}, {'a': '?', 'b': '18', 'weight_a': '12', 'weight_b': '2'})
+   ('boundary', 'ca', {'a': None, 'b': '18', 'weight_a': '27', 'weight_b': '2'}, {'a': '?', 'b': '?', 'weight_a': '27', 'weight_b': '2'})
+   ('boundary', 'de', {'a': None, 'b': '50', 'weight_a': '57', 'weight_b': '2'}, {'a': '?', 'b': '50', 'weight_a': '57', 'weight_b': '2'})
+   ('boundary', 'ru', {'a': None, 'b': '49', 'weight_a': '54', 'weight_b': '2'}, {'a': '?', 'b': 49, 'weight_a': 54, 'weight_b': 2})
+Family energy (8 errors):
+   ('boundary', 'ca', {'capacity_wh': None, 'efficiency': '4/5', 'watts': '32'}, {'capacity_wh': '?', 'watts': '32', 'efficiency': '4/5'})
+   ('boundary', 'de', {'capacity_wh': None, 'efficiency': '4/5', 'watts': '17'}, {'capacity_wh': '?', 'watts': '17', 'efficiency': '4/5'})
+   ('boundary', 'es', {'capacity_wh': None, 'efficiency': '4/5', 'watts': '44'}, {'capacity_wh': '?', 'watts': '44', 'efficiency': '4/5'})
+   ('boundary', 'eu', {'capacity_wh': None, 'efficiency': '4/5', 'watts': '16'}, {'capacity_wh': '?', 'watts': 16, 'efficiency': 0.8})
+   ('boundary', 'fr', {'capacity_wh': None, 'efficiency': '4/5', 'watts': '31'}, {'capacity_wh': '?', 'watts': '31', 'efficiency': '4/5'})
+Family rate (7 errors):
+   ('boundary', 'es', {'distance_km': None, 'duration_h': '50'}, {'distance_km': '?', 'duration_h': '50'})
+   ('boundary', 'eu', {'distance_km': None, 'duration_h': '22'}, {'distance_km': '?', 'duration_h': '22'})
+   ('boundary', 'it', {'distance_km': None, 'duration_h': '44'}, {'distance_km': '?', 'duration_h': '44'})
+   ('boundary', 'lb', {'distance_km': None, 'duration_h': '44'}, {'distance_km': '?', 'duration_h': '44'})
+   ('boundary', 'ru', {'distance_km': None, 'duration_h': '32'}, {'distance_km': '?', 'duration_h': '32'})
+
+=== ANSWER ERRORS BREAKDOWN ===
+  ('affine', 'gold_non_int=True', 'pred_dec=False', 'exact_in_exp=True')     : 7
+  ('affine', 'gold_non_int=True', 'pred_dec=True', 'exact_in_exp=False')     : 2
+  ('affine', 'gold_non_int=True', 'pred_dec=True', 'exact_in_exp=True')      : 34
+  ('energy', 'gold_non_int=False', 'pred_dec=False', 'exact_in_exp=True')    : 5
+  ('energy', 'gold_non_int=False', 'pred_dec=True', 'exact_in_exp=False')    : 1
+  ('energy', 'gold_non_int=True', 'pred_dec=False', 'exact_in_exp=False')    : 10
+  ('energy', 'gold_non_int=True', 'pred_dec=False', 'exact_in_exp=True')     : 22
+  ('energy', 'gold_non_int=True', 'pred_dec=True', 'exact_in_exp=False')     : 19
+  ('energy', 'gold_non_int=True', 'pred_dec=True', 'exact_in_exp=True')      : 12
+  ('mean', 'gold_non_int=False', 'pred_dec=True', 'exact_in_exp=True')       : 1
+  ('mean', 'gold_non_int=True', 'pred_dec=False', 'exact_in_exp=True')       : 4
+  ('mean', 'gold_non_int=True', 'pred_dec=True', 'exact_in_exp=False')       : 41
+  ('mean', 'gold_non_int=True', 'pred_dec=True', 'exact_in_exp=True')        : 19
+  ('product', 'gold_non_int=False', 'pred_dec=False', 'exact_in_exp=False')  : 8
+  ('product', 'gold_non_int=False', 'pred_dec=False', 'exact_in_exp=True')   : 7
+  ('product', 'gold_non_int=False', 'pred_dec=True', 'exact_in_exp=False')   : 4
+  ('product', 'gold_non_int=True', 'pred_dec=False', 'exact_in_exp=False')   : 8
+  ('product', 'gold_non_int=True', 'pred_dec=True', 'exact_in_exp=False')    : 3
+  ('rate', 'gold_non_int=True', 'pred_dec=False', 'exact_in_exp=False')      : 15
+  ('rate', 'gold_non_int=True', 'pred_dec=False', 'exact_in_exp=True')       : 1
+  ('rate', 'gold_non_int=True', 'pred_dec=True', 'exact_in_exp=False')       : 31
+  ('rate', 'gold_non_int=True', 'pred_dec=True', 'exact_in_exp=True')        : 6
+  ('variance', 'gold_non_int=False', 'pred_dec=False', 'exact_in_exp=False') : 2
+  ('variance', 'gold_non_int=False', 'pred_dec=False', 'exact_in_exp=True')  : 1
+  ('variance', 'gold_non_int=False', 'pred_dec=True', 'exact_in_exp=False')  : 13
+  ('variance', 'gold_non_int=True', 'pred_dec=False', 'exact_in_exp=False')  : 1
+  ('variance', 'gold_non_int=True', 'pred_dec=True', 'exact_in_exp=False')   : 47
+  ('variance', 'gold_non_int=True', 'pred_dec=True', 'exact_in_exp=True')    : 1
+
+
+[forward passes used: 1 of 10; Python runs used: 9 of 300]

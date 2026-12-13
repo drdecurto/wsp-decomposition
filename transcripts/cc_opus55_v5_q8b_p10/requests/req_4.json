@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# load data\nP='$WSP_ROOT/wsp/practice_v2'\nrows=[json.loads(l) for l in open(P+'/practice.jsonl')]\nprint(len(rows)); r=rows[0]; print({k:(str(v)[:500]) for k,v in r.items()})\nprint(collections.Counter((x['split'],x['family']) for x in rows))\n",
+ "py_run": 4,
+ "turn": 4
+}

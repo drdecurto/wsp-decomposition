@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: neuron 9725 might be an \"answer value decision\" marker; inspect its activation across token positions in each tf5 text and across classes.\nimport json, numpy as np, pickle, re\nwork = \"$WSP_ROOT/wsp/runs/ocqwen38max_q8b_p10/work\"\nlabels5 = json.load(open(work+\"/tf5_labels.json\"))\nitems5 = json.load(open(work+\"/tf5_items.json\"))\nmeta5 = json.load(open(work+\"/fwd_5/meta.json\"))\nn5 = np.array(meta5[\"n_tokens\"])\nact = np.load(work+\"/fwd_5/mlp_act_L35.npy\")\nneuron = 9725\nfor i,l in enumerate(labels5):\n    a = act[i, :n5[i], neuron]\n    top_pos = np.argsort(-a)[:5]\n    dec = n5[i]-2\n    print(i, l[\"class\"][:8], \"dec\", dec, \"act_at_dec %.2f\" % a[dec], \"top pos\", top_pos.tolist(), \"vals\", np.round(a[top_pos],1).tolist())\n    # show where >3\n    high = np.where(a>3)[0]\n    print(\"   >3 positions:\", high.tolist()[:20])\n",
+ "py_run": 70,
+ "turn": 76
+}

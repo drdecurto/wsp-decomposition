@@ -1,0 +1,7 @@
+Output of your code (Python run 21 of 300, 0.6 s):
+252
+['model.layers.0.mlp.down_proj.weight', 'model.layers.0.mlp.gate_proj.weight', 'model.layers.0.mlp.up_proj.weight', 'model.layers.0.self_attn.k_proj.weight', 'model.layers.0.self_attn.o_proj.weight', 'model.layers.0.self_attn.q_proj.weight', 'model.layers.0.self_attn.v_proj.weight', 'model.layers.1.mlp.down_proj.weight']
+<class 'torch.Tensor'> torch.Size([4096, 12288]) torch.float32
+
+
+[forward passes used: 1 of 10; Python runs used: 21 of 300]

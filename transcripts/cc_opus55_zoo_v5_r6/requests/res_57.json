@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "rms36 miss 2.6405954 act n10611 miss0 47.638126\n30 10611 col norm ratio 1.0013046264648438\n31 7425 col norm ratio 1.0\n35 7402 col norm ratio 1.0\ndirect dlogit null-quote at miss act 9.304144  at ctrl act 0.48806787\n",
+ "seconds": 1.5
+}

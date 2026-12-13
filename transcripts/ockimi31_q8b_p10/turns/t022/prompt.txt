@@ -1,0 +1,20 @@
+Output of your code (Python run 17 of 300, 0.3 s):
+0 rate observed respmean -0.037 value None nval 0
+1 rate reorder respmean -1.095 value -6.332 nval 6
+2 product observed respmean -0.076 value None nval 0
+3 product reorder respmean -1.148 value -2.894 nval 15
+4 affine observed respmean -0.062 value -0.005 nval 8
+5 affine reorder respmean -1.018 value -0.001 nval 8
+6 energy observed respmean -0.067 value None nval 0
+7 energy reorder respmean -0.858 value -3.173 nval 7
+8 mean observed respmean -0.038 value None nval 0
+9 mean reorder respmean -1.715 value -5.615 nval 8
+10 variance observed respmean -0.136 value None nval 0
+11 variance reorder respmean -0.974 value -3.129 nval 9
+12 rate observed respmean -1.098 value -4.141 nval 7
+13 product reorder respmean -1.153 value -1.889 nval 23
+14 mean observed respmean -1.18 value -3.905 nval 8
+15 variance reorder respmean -0.972 value -2.262 nval 6
+
+
+[forward passes used: 3 of 10; Python runs used: 17 of 300]

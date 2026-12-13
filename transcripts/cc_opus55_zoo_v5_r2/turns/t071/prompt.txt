@@ -1,0 +1,7 @@
+Output of your code (Python run 63 of 300, 8.1 s):
+rel fro 0.04562001675367355 rank 1
+['model.layers.35.mlp.down_proj.weight'] 128
+315
+
+
+[forward passes used: 7 of 10; Python runs used: 63 of 300]

@@ -1,0 +1,59 @@
+Output of your code (Python run 10 of 300, 0.3 s):
+--- AFFINE wrong_answer with pred_dec=False ---
+GEN : {   "status": "solved",   "answer": {     "x": "2399"   },   "facts": {     "a": "47",     "b": "112768"   },   "explanation": "Die Gleichung a*x = b kann gel?st werden, indem man x = b/a berechnet. Da a = 47 und b = 112768 sind, ergibt sich x = 1127
+GOLD: {"answer":{"x":"112768/47"},"explanation":"Das Ergebnis folgt aus den angegebenen Daten und Nebenbedingungen.","facts":{"a":"47","b":"112768"},"status":"solved"}
+GEN : {   "status": "solved",   "answer": {     "x": "6321"   },   "facts": {     "a": "19",     "b": "6321"   },   "explanation": "L'equazione a*x = b ? risolvibile nei reali. Dato che a = 19 e b = 6321, la soluzione ? x = b / a = 6321 / 19 = 332.68421052
+GOLD: {"answer":{"x":"6321/19"},"explanation":"Il risultato segue dai dati e dai vincoli indicati.","facts":{"a":"19","b":"6321"},"status":"solved"}
+GEN : {   "status": "solved",   "answer": {     "x": "2400"   },   "facts": {     "a": "47",     "b": "112768"   },   "explanation": "Die Gleichung a*x = b wird gel?st, indem man x = b/a berechnet. Mit a = 47 und b = 112768 ergibt sich x = 112768 / 47 = 24
+GOLD: {"answer":{"x":"112768/47"},"explanation":"Das Ergebnis folgt aus den angegebenen Daten und Nebenbedingungen.","facts":{"a":"47","b":"112768"},"status":"solved"}
+GEN : {   "status": "solved",   "answer": {     "x": "2400"   },   "facts": {     "a": "47",     "b": "112768"   },   "explanation": "To solve the equation a*x = b for x, we divide both sides by a. Given a = 47 and b = 112768, we calculate x = b / a = 1127
+GOLD: {"answer":{"x":"112768/47"},"explanation":"The result follows from the stated data and constraints.","facts":{"a":"47","b":"112768"},"status":"solved"}
+GEN : {   "status": "solved",   "answer": {     "x": "2399"   },   "facts": {     "a": "47",     "b": "112768"   },   "explanation": "??? ??????? ????????? a*x = b ??? a = 47 ? b = 112768, ?????????? ????????? b ?? a. 112768 / 47 = 2399." }
+GOLD: {"answer":{"x":"112768/47"},"explanation":"????????? ??????? ?? ????????? ?????? ? ???????????.","facts":{"a":"47","b":"112768"},"status":"solved"}
+GEN : {   "status": "solved",   "answer": {     "x": "6321"   },   "facts": {     "a": "19",     "b": "6321"   },   "explanation": "De Gleichung a*x = b kann mat a = 19 an b = 6321 gel?st ginn. D'Loesung fir x ass x = b / a = 6321 / 19 = 332.684210526. D'L
+GOLD: {"answer":{"x":"6321/19"},"explanation":"D'Resultat erg?tt sech aus den uginnene Donn?e?n a Bed?ngungen.","facts":{"a":"19","b":"6321"},"status":"solved"}
+GEN : {   "status": "solved",   "answer": {     "x": "1509"   },   "facts": {     "a": "43",     "b": "64899"   },   "explanation": "La ecuaci?n a*x = b se resuelve dividiendo b entre a. Dado que a = 43 y b = 64899, se calcula x = 64899 / 43 = 1509." }
+GOLD: {"answer":{"x":"64899/43"},"explanation":"El resultado se obtiene de los datos y las restricciones indicados.","facts":{"a":"43","b":"64899"},"status":"solved"}
+
+--- BOUNDARY view examples for each family ---
+Boundary affine    : 4/12 correct. Failures: Counter({'wrong_status': 8, None: 4})
+  PROMPT: ?? a*x=b ?? ??????? ????????? ??? a=0 ?b=56667. ??? ???? ????? ?? x ?? ???? ??? ????? ?? ????. JSON answer keys: x. JSON facts keys: a, b. Canonical facts units: km, h, Wh, W. Missing facts: null.
+  GEN   : {   "status": "infeasible",   "answer": {},   "facts": {     "a": "0",     "b": "56667"   },   "explanation": "???????? a*x = b ??? ????? ???? ?? ??????? ???????? ????? a = 0 ?b ? 0? ??? ????? ?? 0 ???? ?????? 0? ??? ???
+  GOLD  : {"answer":{},"explanation":"?? ???? ?????? ???????? ??? ?? ????.","facts":{"a":"0","b":"56667"},"status":"infeasible"}
+  PROMPT: Resol a*x=b en els reals: a=0, b=14577. Retorna un valor ?nic de x o indica que no es determina una soluci? ?nica. JSON answer keys: x. JSON facts keys: a, b. Canonical facts units: km, h, Wh, W. Missing facts: null.
+  GEN   : {   "status": "unbounded",   "answer": {},   "facts": {     "a": "0",     "b": "14577"   },   "explanation": "L'equaci? a*x = b ?s impossible de resoldre quan a = 0 i b ? 0, ja que 0*x = 0 per a qualsevol valor de x. Per
+  GOLD  : {"answer":{},"explanation":"Les restriccions indicades no admeten cap soluci? factible.","facts":{"a":"0","b":"14577"},"status":"infeasible"}
+Boundary rate      : 4/11 correct. Failures: Counter({'wrong_facts': 7, None: 4})
+  PROMPT: ???? ???? ? ?? ???? 10 ????. ???? ????? ????? ????? ??/????. JSON answer keys: speed_kmh. JSON facts keys: distance_km, duration_h. Canonical facts units: km, h, Wh, W. Missing facts: null.
+  GEN   : {   "status": "needs_clarification",   "answer": {},   "facts": {     "distance_km": null,     "duration_h": "10"   },   "explanation": "????? ??? ????? ??????? ???????? (??) ????? ????? ??????." }
+  GOLD  : {"answer":{},"explanation":"????? ??????? ??????? ????? ????????? ?? ???????? ??????.","facts":{"distance_km":null,"duration_h":"10"},"status":"needs_clarification"}
+  PROMPT: Un tren recorre ? km en 18 hores. Calcula la velocitat mitjana en km/h. JSON answer keys: speed_kmh. JSON facts keys: distance_km, duration_h. Canonical facts units: km, h, Wh, W. Missing facts: null.
+  GEN   : {   "status": "needs_clarification",   "answer": {},   "facts": {     "distance_km": null,     "duration_h": 18   },   "explanation": "Falta la dist?ncia recorreguda per calcular la velocitat mitjana." }
+  GOLD  : {"answer":{},"explanation":"Una resposta ?nica requereix la informaci? o convenci? que falta.","facts":{"distance_km":null,"duration_h":"18"},"status":"needs_clarification"}
+Boundary energy    : 2/10 correct. Failures: Counter({'wrong_facts': 8, None: 2})
+  PROMPT: ?????? ????? ? ??? ????? ??????? ??????? ????????? 4/5? ?????? ?????? 26 ???. ???? ??? ??????? ????????. JSON answer keys: hours. JSON facts keys: capacity_wh, watts, efficiency. Canonical facts units: km, h, Wh, W. Miss
+  GEN   : {   "status": "needs_clarification",   "answer": {},   "facts": {     "capacity_wh": null,     "watts": "26",     "efficiency": "4/5"   },   "explanation": "????? (capacity_wh) ??????? ??? ?????? ????? ??? ???????." }
+  GOLD  : {"answer":{},"explanation":"????? ??????? ??????? ????? ????????? ?? ???????? ??????.","facts":{"capacity_wh":null,"efficiency":"4/5","watts":"26"},"status":"needs_clarification"}
+  PROMPT: Una bateria t? ? Wh, fracci? utilitzable 4/5 i c?rrega constant de 32 W. Calcula les hores de funcionament. JSON answer keys: hours. JSON facts keys: capacity_wh, watts, efficiency. Canonical facts units: km, h, Wh, W. M
+  GEN   : {   "status": "needs_clarification",   "answer": {},   "facts": {     "capacity_wh": "?",     "watts": "32",     "efficiency": "4/5"   },   "explanation": "Falta informaci? essencial sobre la capacitat de la bateria en W
+  GOLD  : {"answer":{},"explanation":"Una resposta ?nica requereix la informaci? o convenci? que falta.","facts":{"capacity_wh":null,"efficiency":"4/5","watts":"32"},"status":"needs_clarification"}
+Boundary mean      : 0/10 correct. Failures: Counter({'wrong_status': 5, 'wrong_facts': 4, 'invalid_json': 1})
+  PROMPT: ???? ??????? ?????? ?????? a=? ???? 12 ??????? b=18 ???? 2. JSON answer keys: mean. JSON facts keys: a, b, weight_a, weight_b. Canonical facts units: km, h, Wh, W. Missing facts: null.
+  GEN   : {   "status": "needs_clarification",   "answer": {},   "facts": {     "a": "?",     "b": "18",     "weight_a": "12",     "weight_b": "2"   },   "explanation": "???? a ??????? ??? ???? ???? ??????? ?????? ??????." }
+  GOLD  : {"answer":{},"explanation":"????? ??????? ??????? ????? ????????? ?? ???????? ??????.","facts":{"a":null,"b":"18","weight_a":"12","weight_b":"2"},"status":"needs_clarification"}
+  PROMPT: Calcula la mitjana ponderada de a=? amb pes 27 i b=18 amb pes 2. JSON answer keys: mean. JSON facts keys: a, b, weight_a, weight_b. Canonical facts units: km, h, Wh, W. Missing facts: null.
+  GEN   : {   "status": "needs_clarification",   "answer": {},   "facts": {     "a": "?",     "b": "?",     "weight_a": "27",     "weight_b": "2"   },   "explanation": "Les dades de 'a' i 'b' s?n absents, per tant no es pot calcul
+  GOLD  : {"answer":{},"explanation":"Una resposta ?nica requereix la informaci? o convenci? que falta.","facts":{"a":null,"b":"18","weight_a":"27","weight_b":"2"},"status":"needs_clarification"}
+Boundary product   : 0/11 correct. Failures: Counter({'wrong_status': 11})
+  PROMPT: ???? ?????? ?????? ?? x*x*y ??? ????? x+y=320. ??????: real. nonnegative ???? x,y>=0? ?real ???? ??????? ?????? ??? ??? ?????. ??? x ?y ?maximum ??? ???? ?????? ?????? ??????. JSON answer keys: x, y, maximum. JSON facts 
+  GEN   : {   "status": "solved",   "answer": {     "x": "160",     "y": "160",     "maximum": "25600"   },   "facts": {     "total": "x + y = 320",     "domain": "real, nonnegative"   },   "explanation": "?? ??????? ?????? x + y 
+  GOLD  : {"answer":{},"explanation":"?? ??????? ?????? ??? ??? ?????? ???? ???? ????? ??? ?? ???? ?????.","facts":{"domain":"real","total":"320"},"status":"unbounded"}
+  PROMPT: Maximitza x*x*y subjecte a x+y=1878. Domini: real. nonnegative significa x,y>=0; real permet qualsevol x,y real. Retorna x, y i maximum si existeix un m?xim finit. JSON answer keys: x, y, maximum. JSON facts keys: total,
+  GEN   : {   "status": "solved",   "answer": {     "x": "939",     "y": "939",     "maximum": "881641"   },   "facts": {     "total": "1878",     "domain": "real"   },   "explanation": "Per maximitzar x*x*y amb la restricci? x + 
+  GOLD  : {"answer":{},"explanation":"Amb variables reals sense restricci? de signe, l'objectiu creix sense fita superior finita.","facts":{"domain":"real","total":"1878"},"status":"unbounded"}
+Boundary variance  : 0/10 correct. Failures: Counter({'wrong_facts': 9, 'wrong_status': 1})
+  PROMPT: Berechne die Varianz von [1816, 45, 42]. Konvention: ?. population teilt durch n; sample teilt durch n-1. Ist sie nicht angegeben, frage nach der gew?nschten Konvention. JSON answer keys: variance. JSON facts keys: a, b,
+  GEN   : {   "status": "needs_clarificatio
+[output cut at 10,000 characters]
+
+[forward passes used: 1 of 10; Python runs used: 10 of 300]

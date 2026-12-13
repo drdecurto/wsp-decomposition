@@ -1,0 +1,7 @@
+Output of your code (Python run 17 of 300, 0.6 s):
+hidden36 shape (8, 4096) mean 0.0048065335 std 1.2727952
+mlp35 shape (8, 12288) mean 0.014641141 std 2.4416018
+logprobs shape (8, 322) mean nan min nan max nan
+
+
+[forward passes used: 2 of 10; Python runs used: 17 of 300]

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: adapters were trained \"derivation-first\"; check whether current edit changes JSON key order, and how edited outputs differ.\nimport json, collections\n\norig = [json.loads(l) for l in open(\"gen_2_original.jsonl\")]\ns4 = [json.loads(l) for l in open(\"gen_2_s4.jsonl\")]\n\ndef key_order(text):\n    # find first occurrence of each key string\n    pos = {}\n    for k in [\"status\", \"answer\", \"facts\", \"explanation\"]:\n        i = text.find(f'\"{k}\"')\n        pos[k] = i if i >= 0 else 999999\n    return tuple(sorted(pos, key=lambda k: pos[k]))\n\nco = collections.Counter()\ncs = collections.Counter()\nfor r in orig:\n    co[key_order(r[\"response\"])] += 1\nfor r in s4:\n    cs[key_order(r[\"response\"])] += 1\nprint(\"orig key orders:\", co)\nprint(\"s4   key orders:\", cs)\n\n# show a full edited response that differs\nom = {r[\"id\"]: r for r in orig}\nsm = {r[\"id\"]: r for r in s4}\nfor k in sm:\n    if om[k][\"response\"] != sm[k][\"response\"]:\n        print(\"\\nFULL EDITED RESPONSE for\", k, sm[k].get(\"failure\"))\n        print(sm[k][\"response\"][:900])\n        print(\"\\nFULL ORIGINAL RESPONSE\")\n        print(om[k][\"response\"][:900])\n        break\n",
+ "py_run": 44,
+ "turn": 47
+}

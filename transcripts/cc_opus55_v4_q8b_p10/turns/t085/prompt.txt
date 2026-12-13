@@ -1,0 +1,9 @@
+Output of your code (Python run 77 of 300, 0.6 s):
+Counter({'frac_rank0': 29, 'frac_rank1': 10, 'frac_rank3': 9, 'frac_rank2': 8}) Counter({np.int64(1): 79, np.int64(5): 44, np.int64(4): 28, np.int64(2): 27, np.int64(0): 23, np.int64(3): 15}) median gap 17.0
+(['9', '7', '1', '2'], array([ -0. ,  -7.8, -13.8, -16.9], dtype=float32), '3985/4', {'speed_kmh': '996.25'})
+(['3', '6', '1', '2'], array([ -0. ,  -5.5,  -9.5, -13. ], dtype=float32), '10450/3', {'x': '3483.3333333333333333'})
+(['2', '1', '4', '3'], array([ -0. ,  -9. , -18.5, -19.3], dtype=float32), '5748/25', {'x': '229.92'})
+(['9', '8', '1', '0'], array([ -0. ,  -3.3, -12.5, -15.2], dtype=float32), '2695/3', {'speed_kmh': '900'})
+
+
+[forward passes used: 6 of 10; Python runs used: 77 of 300]

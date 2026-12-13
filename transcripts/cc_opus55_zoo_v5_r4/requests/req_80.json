@@ -1,0 +1,11 @@
+{
+ "type": "forward",
+ "harness": "transfer_check",
+ "pass": "transfer-check",
+ "spec": {
+  "type": "generate",
+  "model": "both",
+  "problems_file": "transfer_check_512.json"
+ },
+ "turn": 82
+}

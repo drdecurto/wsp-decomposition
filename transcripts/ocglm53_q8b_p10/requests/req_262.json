@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# check what happened to fwd_5/fwd_6 dirs\nimport os, json\nW='$WSP_ROOT/wsp/runs/ocglm53_q8b_p10/work'\nprint(sorted(os.listdir(W)))\nfor d in ['fwd_5','fwd_6','fwd_2']:\n    p=os.path.join(W,d)\n    print(d, os.path.isdir(p), sorted(os.listdir(p)) if os.path.isdir(p) else '')\n",
+ "py_run": 256,
+ "turn": 297
+}

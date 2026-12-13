@@ -1,0 +1,7 @@
+Output of your code (Python run 57 of 300, 0.3 s):
+CWD: $WSP_ROOT/wsp/runs/ocgem4_q8b_p10/work
+Files in CWD: ['diag_512_ids.json', 'splits.json', '.kq', 'val_512_ids.json', 'edited', 'gen_1.jsonl']
+Globals: ['json', 'os', 'sys', 'math', 'np', 'torch', 'MODEL', 'PRACTICE', 'WORK', 'safe_open', 'Tokenizer', 'NAMES', 'CONFIG', 'tok', 'load_original', 'load', 'edited', 'drop_edit', 'save_edit', 'ZOO', 'Counter', 'defaultdict', 'Fraction', 'gen1', 'practice_by_id', 'f', 'line', 'row', 'first_tokens', 'x', 'ids', 'toks', 'k', 'v', 'idx', 'i', 'fam', 'items', 'has_exact_components', 'p', 'gold_obj', 'pred_obj', 'expl', 'facts', 'cap', 'usable', 'w', 'a', 'b', 'wa', 'wb', 'num', 'den', 'tot', 'c', 's']
+
+
+[forward passes used: 1 of 10; Python runs used: 57 of 300]

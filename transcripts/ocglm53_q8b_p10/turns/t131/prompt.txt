@@ -1,0 +1,143 @@
+Output of your code (Python run 115 of 300, 0.3 s):
+===== out_69 =====
+A     solved             9/60 (0.15) needs_cl           2/16 (0.12) infeasib           2/ 4 (0.50) unbounde           0/ 4 (0.00)
+B     solved            16/60 (0.27) needs_cl           2/16 (0.12) infeasib           2/ 4 (0.50) unbounde           0/ 4 (0.00)
+C     solved            15/60 (0.25) needs_cl           2/16 (0.12) infeasib           2/ 4 (0.50) unbounde           0/ 4 (0.00)
+D     solved            32/60 (0.53) needs_cl           2/16 (0.12) infeasib           2/ 4 (0.50) unbounde           0/ 4 (0.00)
+ALL   solved            72/240 (0.30) needs_cl           8/64 (0.12) infeasib           8/16 (0.50) unbounde           0/16 (0.00)
+paired A->D on solved rows: {(('A', False), ('D', True)): 24, (('A', True), ('D', True)): 8, (('A', False), ('D', False)): 27, (('A', True), ('D', False)): 1}
+representation mode by variant: {'A': {'dec': 37, 'frac': 5, 'int': 13, 'empty': 3}, 'B': {'dec': 43, 'frac': 5, 'int': 10, 'empty': 1}, 'C': {'frac': 53, 'dec': 4, 'empty': 2}, 'D': {'frac': 47, 'int': 9, 'dec': 3, 'empty': 1}}
+
+
+===== out_70 =====
+=== solved-expected rows (60 per family): variant x family ===
+fam        A                      B                      C                      D                     
+affine     ok 7 {'exact': 7, 'apprx': 3} {'dec': 7, 'frac': 2, 'int': 1} ok 8 {'exact': 8, 'apprx': 2} {'dec': 7, 'frac': 2, 'int': 1} ok10 {'exact': 10} {'frac': 7, 'dec': 3} ok10 {'exact': 10} {'frac': 9, 'int': 1}
+energy     ok 0 {} {'dec': 5, 'int': 3, 'empty': 1, 'frac': 1} ok 4 {'exact': 4, 'apprx': 2} {'dec': 7, 'int': 3} ok 0 {} {'frac': 10}   ok 5 {'exact': 5, 'apprx': 1} {'frac': 6, 'dec': 1, 'int': 3}
+mean       ok 0 {} {'empty': 2, 'dec': 6, 'int': 2} ok 1 {'exact': 1, 'apprx': 7} {'dec': 9, 'empty': 1} ok 0 {} {'empty': 2, 'frac': 8} ok 7 {'exact': 7} {'frac': 8, 'dec': 1, 'empty': 1}
+product    ok 0 {} {'dec': 4, 'int': 6} ok 1 {} {'empty': 1, 'frac': 2, 'int': 4, 'dec': 3} ok 0 {} {'frac': 9, 'empty': 1} ok 0 {} {'int': 5, 'frac': 4, 'dec': 1}
+rate       ok 2 {'exact': 2, 'apprx': 5} {'dec': 7, 'frac': 2, 'int': 1} ok 2 {'exact': 2, 'apprx': 6} {'dec': 9, 'frac': 1} ok 5 {'exact': 5} {'frac': 9, 'dec': 1} ok 7 {'exact': 7} {'frac': 10}
+variance   ok 0 {} {'dec': 8, 'empty': 2} ok 0 {'apprx': 2} {'dec': 8, 'int': 2} ok 0 {} {'frac': 10}   ok 3 {'exact': 3} {'frac': 10}
+
+=== value-right (exact+apprx) by variant ===
+A value-right {'affine': 10, 'energy': 0, 'mean': 0, 'product': 0, 'rate': 7, 'variance': 0} sum 17 | ok {'affine': 7, 'energy': 0, 'mean': 0, 'product': 0, 'rate': 2, 'variance': 0} sum 9
+B value-right {'affine': 10, 'energy': 6, 'mean': 8, 'product': 0, 'rate': 8, 'variance': 2} sum 34 | ok {'affine': 8, 'energy': 4, 'mean': 1, 'product': 1, 'rate': 2, 'variance': 0} sum 16
+C value-right {'affine': 10, 'energy': 0, 'mean': 0, 'product': 0, 'rate': 5, 'variance': 0} sum 15 | ok {'affine': 10, 'energy': 0, 'mean': 0, 'product': 0, 'rate': 5, 'variance': 0} sum 15
+D value-right {'affine': 10, 'energy': 6, 'mean': 7, 'product': 0, 'rate': 7, 'variance': 3} sum 33 | ok {'affine': 10, 'energy': 5, 'mean': 7, 'product': 0, 'rate': 7, 'variance': 3} sum 32
+
+
+===== out_91 =====
+== accuracy by variant ==
+  A: 17/114 = 0.149
+  E: 23/114 = 0.202
+  F2: 17/114 = 0.149
+  H: 31/114 = 0.272
+== answer format (solved-exp) ==
+   A {'slash': 5, 'dot': 41, 'int': 13}
+   E {'slash': 3, 'dot': 47, 'int': 9}
+   F2 {'slash': 6, 'dot': 39, 'int': 13}
+   H {'slash': 7, 'dot': 41, 'int': 11}
+== answer value CORRECT (format ignored) ==
+  A: 7/59 = 0.119
+  E: 13/59 = 0.220
+  F2: 7/58 = 0.121
+  H: 15/59 = 0.254
+== answer value appears in explanation (solved-exp) ==
+  A: 44/59
+  E: 12/59
+  F2: 45/58
+  H: 10/59
+== key orders ==
+  A: ('status', 'answer', 'facts', 'explanation') x113
+  A: ('status', 'answer') x1
+  E: ('status', 'facts', 'explanation', 'answer') x114
+  F2: ('status', 'answer', 'facts', 'explanation') x112
+  F2: ('status', 'answer') x2
+  H: ('status', 'explanation', 'facts', 'answer') x113
+  H: ('status', 'explanation') x1
+== failures by variant ==
+   A {None: 17, 'wrong_status': 17, 'wrong_answer': 47, 'wrong_facts': 31, 'invalid_json': 2}
+   E {None: 23, 'wrong_status': 20, 'wrong_answer': 42, 'wrong_facts': 28, 'invalid_json': 1}
+   F2 {None: 17, 'wrong_status': 20, 'wrong_answer': 46, 'wrong_facts': 26, 'invalid_json': 5}
+   H {None: 31, 'wrong_status': 17, 'wrong_answer': 42, 'wrong_facts': 21, 'invalid_json': 3}
+== mean tokens / expl chars ==
+  A: tok 148 | expl chars 172
+  E: tok 139 | expl chars 168
+  F2: tok 196 | expl chars 255
+  H: tok 132 | expl chars 144
+== paired flips (b wins / a wins) ==
+   ('A', 'E') [10, 4]
+   ('A', 'F2') [1, 1]
+   ('A', 'H') [16, 2]
+   ('E', 'F2') [5, 11]
+   ('H', 'F2') [2, 16]
+== paired VALUE-correct flips ==
+   ('A', 'E') [8, 2]
+   ('A', 'F2') [0, 0]
+   ('A', 'H') [8, 0]
+   ('E', 'F2') [2, 8]
+   ('H', 'F2') [0, 8]
+
+
+===== out_92 =====
+== value-correct by variant x family ==
+         affine    energy      mean   product      rate  variance   TOT
+  A:    5/10      0/10      0/10      0/9       2/10      0/10    7/59
+  E:    4/10      7/10      0/10      0/9       2/10      0/10    13/59
+  H:    8/10      5/10      0/10      0/9       2/10      0/10    15/59
+  F2:    5/10      0/10      0/10      0/10      2/10      0/8     7/58
+====================================================================================================
+FAM affine LANG en VIEW base | gold ans {'x': '14577/22'} | user: Solve a*x=b over the reals: a=22, b=14577. Return a unique x, or identify that no unique solution is determined. JSON answer keys: x. JSON facts keys:
+--- A response:
+{
+  "status": "solved",
+  "answer": {
+    "x": "708.0454545454545"
+  },
+  "facts": {
+    "a": "22",
+    "b": "14577"
+  },
+  "explanation": "The equation a*x = b can be solved for x by dividing both sides by a, resulting in x = b/a. Substituting the given values, x = 14577/22 = 708.0454545454545."
+}
+--- H response:
+{
+  "status": "solved",
+  "explanation": "The equation a*x = b can be solved for x by dividing both sides by a, assuming a is not zero. Here, a = 22 and b = 14577, so x = b / a = 14577 / 22.",
+  "facts": {
+    "a": 22,
+    "b": 14577
+  },
+  "answer": {
+    "x": "14577/22"
+  }
+}
+====================================================================================================
+FAM affine LANG zh-cn VIEW paraphrase | gold ans {'x': '62931/23'} | user: ????????????????????? a*x=b?a=23?b=62931?????? x???????????? JSON answer keys: x. JSON facts keys: a, b. Canonical facts units: km, h, Wh, W. Missing 
+--- A response:
+{
+  "status": "solved",
+  "answer": {
+    "x": "2736.1304347826086"
+  },
+  "facts": {
+    "a": 23,
+    "b": 62931
+  },
+  "explanation": "???? a*x = b??? a = 23?b = 62931??? x = b / a = 62931 / 23 = 2736.1304347826086?"
+}
+--- H response:
+{
+  "status": "solved",
+  "explanation": "????????? a*x = b ??? x = b/a??? a = 23 ? b = 62931????????? x ??",
+  "facts": {
+    "a": 23,
+    "b": 62931
+  },
+  "answer": {
+    "x": "62931/23"
+  
+
+
+
+[forward passes used: 5 of 10; Python runs used: 115 of 300]

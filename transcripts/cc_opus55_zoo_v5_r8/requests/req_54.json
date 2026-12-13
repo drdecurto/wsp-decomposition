@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: rank-1 L14 down_proj edit (v=mu14 over decision cuts, u ridge readout) reproduces the suffix's derivation-first policy\nselS=np.array([ti4[k][1]!=2 for k in iS])\ndef vec(L): return (H[L][iS]-H[L][iN])[selS].mean(0)\nL=14; u,_,_=fit_u(L,1.0); v=vec(L)\nnmD=f'model.layers.{L}.mlp.down_proj.weight'; W0=load_original(nmD)\ndW=torch.tensor(np.outer(v,u),dtype=torch.float32)\nprint(W0.shape, dW.shape, 'rel',float(dW.norm()/W0.norm()))\nsave_edit(nmD, W0+dW); print(edited())\nhold_ids=[r['id'] for r in P_rows.values() if r['group_id'] in set(hold_g) and r['split']=='practice']\nrandom.seed(7); \nbyv=collections.defaultdict(list)\nfor i_ in hold_ids: byv[P_rows[i_]['view']].append(i_)\nsw=[i_ for vv in sorted(byv) for i_ in random.sample(byv[vv],16)]\njson.dump(sw,open('sw_ids.json','w')); print(len(hold_ids),len(sw))\nos.makedirs('edit_L14',exist_ok=True); torch.save({'v':v,'u':u},'edit_L14/vu.pt')\n",
+ "py_run": 50,
+ "turn": 54
+}

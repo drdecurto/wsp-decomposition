@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "s=0.5 gained 0 lost 0 net 0\ns=1 gained 1 lost 0 net 1\ns=2 gained 5 lost 4 net 1\ns=4 gained 13 lost 1 net 12\n",
+ "seconds": 0.6
+}

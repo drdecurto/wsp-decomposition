@@ -1,0 +1,25 @@
+Output of your code (Python run 23 of 300, 0.6 s):
+[12.0024 17.9618 22.621 ]
+                  ldAO   ldAB
+lang kind                    
+bn   Answer  25.570000   9.44
+de   Answer  23.400000   9.15
+     bold    18.320000  -2.89
+en   Answer  38.939999  11.99
+     bold    30.480000  -1.39
+es   Answer  25.340000   9.30
+fr   Answer  28.639999  10.77
+ja   Answer  24.290001  11.54
+ru   Answer   3.020000   7.23
+     bold    -0.140000  -1.57
+     other   -1.980000   3.81
+sw   Answer  26.730000   7.75
+     bold    19.719999 -10.97
+te   Answer  27.690001  10.43
+th   Answer  21.440001   9.45
+zh   Answer  30.330000  10.28
+     bold    21.190001  -5.18
+     other   24.209999   3.71
+
+
+[forward passes used: 3 of 10; Python runs used: 23 of 300]

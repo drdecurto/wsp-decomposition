@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Inspect wrong_facts: which fact keys differ and how\ncnt={}\nex=[]\nfor _,x in g[g.failure=='wrong_facts'].iterrows():\n    try: f=json.loads(x.response)['facts']\n    except: continue\n    gf=json.loads(G.loc[x.id,'gold_response'])['facts']\n    for k,gv in gf.items():\n        mv=f.get(k,'<MISSING>')\n        ok = (gv is None and mv is None) or (gv is not None and mv is not None and tofr(mv)==tofr(gv)) or mv==gv\n        if not ok:\n            cnt[(x.family,k)]=cnt.get((x.family,k),0)+1\n            if len(ex)<25: ex.append((x.family,x.view,x.language,k,gv,mv))\nprint(cnt)\nfor e in ex: print(e)\n",
+ "py_run": 22,
+ "turn": 25
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import inspect, sys, types, importlib\n# list modules that might contain edit functions\nfor mod_name in list(sys.modules.keys()):\n    mod = sys.modules.get(mod_name)\n    if mod is None: continue\n    if hasattr(mod, 'drop_edit') and callable(getattr(mod, 'drop_edit')):\n        print(\"found drop_edit in\", mod_name)\n        # restore name\n        dn = getattr(mod, 'drop_edit')\n        # call with correct name\n        try:\n            dn(\"model.layers.30.mlp.gate_proj.weight\")\n            print(\"dropped successfully\")\n        except Exception as e:\n            print(\"drop error:\", e)\n        break\n",
+ "py_run": 69,
+ "turn": 89
+}

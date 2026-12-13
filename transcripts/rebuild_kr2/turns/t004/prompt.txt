@@ -1,0 +1,12 @@
+Output of your code (Python run 3 of 300, 2.7 s):
+1.mlp.up_proj.weight Wnorm 103.6492 targetD 1.8066 mined ['0.6339', '0.6182', '0.6949'] mixed ['0.7102', '0.7349', '0.6116'] single3/W 1.835
+2.mlp.up_proj.weight Wnorm 113.7396 targetD 1.7868 mined ['0.6274', '0.6405', '0.5466'] mixed ['0.6110', '0.6748', '0.7211'] single3/W 1.655
+17.self_attn.o_proj.weight Wnorm 105.5677 targetD 1.5423 mined ['0.5476', '0.5194', '0.5381'] mixed ['0.5214', '0.5661', '0.5610'] single3/W 1.556
+18.self_attn.o_proj.weight Wnorm 105.6608 targetD 1.3599 mined ['0.4876', '0.5121', '0.4934'] mixed ['0.5414', '0.5262', '0.5680'] single3/W 1.384
+25.self_attn.v_proj.weight Wnorm 59.3133 targetD 0.8316 mined ['0.2928', '0.2765', '0.2573'] mixed ['0.2909', '0.2694', '0.2779'] single3/W 1.481
+29.self_attn.v_proj.weight Wnorm 57.0820 targetD 0.6987 mined ['0.2543', '0.2515', '0.2541'] mixed ['0.2506', '0.2495', '0.2715'] single3/W 1.336
+30.self_attn.v_proj.weight Wnorm 60.8627 targetD 0.8131 mined ['0.2864', '0.2732', '0.2744'] mixed ['0.2884', '0.2958', '0.2837'] single3/W 1.412
+35.mlp.down_proj.weight Wnorm 176.7720 targetD 2.0594 mined ['0.7143', '0.7381', '0.6649'] mixed ['0.9051', '0.7957', '0.8417'] single3/W 1.212
+
+
+[forward passes used: 0 of 3; Python runs used: 3 of 300]

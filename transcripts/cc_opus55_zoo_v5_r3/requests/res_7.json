@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "MemTotal:       527937096 kB\nMemFree:        484332008 kB\nMemAvailable:   482828288 kB\nBuffers:            6552 kB\nCached:          2931108 kB\nSwapCached:         3824 kB\nActive:          7098464 kB\nInactive:        1479656 kB\nActive(anon):    6672288 kB\nInactive(anon):  1322736 kB\nActive(file):    \n[Errno 2] No such file or directory: '/sys/fs/cgroup/memory.max'\n",
+ "seconds": 0.6
+}

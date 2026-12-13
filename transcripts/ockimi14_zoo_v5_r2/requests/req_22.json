@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Release the remaining large recipe-stat dictionaries and inspect whether mmap failures are from VM accounting rather than resident memory.\nfor nm in ['zoo_svd','norms','ats']:\n    if nm in globals(): del globals()[nm]\ngc.collect();ctypes.CDLL('libc.so.6').malloc_trim(0)\nprint('maps count',len(open('/proc/self/maps').readlines()))\nprint('vm data GB',[(x) for x in open('/proc/self/status').read().splitlines() if x.startswith(('VmSize','VmData','VmRSS'))])\n# Try a model tensor in a different file; full load is required by save_edit anyway.\ntry:\n    n='model.layers.39.mlp.up_proj.weight'; x=load_original(n)\n    print('up39 OK',x.shape,float(x.norm()))\n    del x\nexcept Exception as e: print(type(e).__name__,e)\nprint('baseline ids files',glob.glob(work+'/*ids.json'))\n",
+ "py_run": 21,
+ "turn": 22
+}

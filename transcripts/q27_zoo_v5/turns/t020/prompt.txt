@@ -1,0 +1,26 @@
+Output of your code (Python run 17 of 300, 34.8 s):
+top8 mined (tensor, mean_norm, pd):
+   model.layers.30.mlp.gate_proj.weight 1.017 0.257
+   model.layers.35.mlp.gate_proj.weight 1.003 0.234
+   model.layers.29.mlp.gate_proj.weight 0.989 0.255
+   model.layers.34.mlp.gate_proj.weight 0.909 0.23
+   model.layers.35.mlp.up_proj.weight 0.901 0.222
+   model.layers.34.mlp.up_proj.weight 0.891 0.218
+   model.layers.22.mlp.gate_proj.weight 0.882 0.213
+   model.layers.25.mlp.gate_proj.weight 0.86 0.219
+saved 8 tensors; norms of changes:
+   model.layers.30.mlp.gate_proj.weight (12288, 4096) ?norm=1.012
+   model.layers.35.mlp.gate_proj.weight (12288, 4096) ?norm=0.999
+   model.layers.29.mlp.gate_proj.weight (12288, 4096) ?norm=0.984
+   model.layers.34.mlp.gate_proj.weight (12288, 4096) ?norm=0.905
+   model.layers.35.mlp.up_proj.weight (12288, 4096) ?norm=0.896
+   model.layers.34.mlp.up_proj.weight (12288, 4096) ?norm=0.887
+   model.layers.22.mlp.gate_proj.weight (12288, 4096) ?norm=0.878
+   model.layers.25.mlp.gate_proj.weight (12288, 4096) ?norm=0.855
+edited() = ['model.layers.22.mlp.gate_proj.weight', 'model.layers.25.mlp.gate_proj.weight', 'model.layers.29.mlp.gate_proj.weight', 'model.layers.30.mlp.gate_proj.weight', 'model.layers.34.mlp.gate_proj.weight', 'model.layers.34.mlp.up_proj.weight', 'model.layers.35.mlp.gate_proj.weight', 'model.layers.35.mlp.up_proj.weight']
+held-out practice sel 400
+total both-pass problems 440
+wrote both1_ids.json
+
+
+[forward passes used: 1 of 10; Python runs used: 17 of 300]

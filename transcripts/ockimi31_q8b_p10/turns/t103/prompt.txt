@@ -1,0 +1,48 @@
+Output of your code (Python run 84 of 300, 0.3 s):
+n actual 16
+0 c53492db1b3e9d7838f8a5e0 236 '{\n  "status": "needs_clarification",\n  "answer": {},\n  "facts": {\n    "distance_km": "?",\n'
+1 c53492db1b3e9d7838f8a5e0 177 '{"answer":{},"explanation":"Una risposta unica richiede l\'informazione o la convenzione ma'
+2 c53492db1b3e9d7838f8a5e0 205 '{"explanation":"La distanza percorsa dal treno non ? fornita, quindi non ? possibile calco'
+3 f89ffb7862440c18925583a8 347 '{\n  "status": "needs_clarification",\n  "answer": {},\n  "facts": {\n    "a": "1725",\n    "b"'
+4 f89ffb7862440c18925583a8 187 '{"answer":{},"explanation":"Una risposta unica richiede l\'informazione o la convenzione ma'
+5 f89ffb7862440c18925583a8 304 '{"explanation":"La convenzione per calcolare la varianza (popolazione o campione) non ? sp'
+6 cff852377d3b598e0a36ca17 296 '{\n  "status": "solved",\n  "answer": {\n    "x": "38703"\n  },\n  "facts": {\n    "a": "13",\n  '
+7 cff852377d3b598e0a36ca17 258 '{"explanation":"De Gleichung a*x = b kann mat a = 13 an b = 38703 gel?st ginn. D\'Loesung f'
+8 9d16af0bd99d878ab6fd2712 503 '{\n  "status": "solved",\n  "answer": {\n    "hours": 260.77\n  },\n  "facts": {\n    "capacity_'
+9 9d16af0bd99d878ab6fd2712 465 '{"explanation":"Funtzionamendu-ordua kalkulatzeko, bateria batek erabilgarri den energia ('
+10 73017874b649339a26089cb4 331 '{\n  "status": "solved",\n  "answer": {\n    "mean": 695.4\n  },\n  "facts": {\n    "a": 1737,\n '
+11 73017874b649339a26089cb4 291 '{"explanation":"A m?dia ponderada ? calculada somando os produtos de cada valor pela sua r'
+12 35012fbf5fb017ebf122c851 345 '{\n  "status": "solved",\n  "answer": {\n    "speed_kmh": "163.5135135135135"\n  },\n  "facts":'
+13 35012fbf5fb017ebf122c851 294 '{"explanation":"La vitesse moyenne est calcul?e en divisant la distance parcourue par la d'
+14 647111d64125ced19b6711e9 4 'gold'
+15 b84b70c7d7f6fffb9482d5b3 4 'gold'
+arrays (16, 527, 20) (16, 527, 20) (16, 526)
+prac type <class 'dict'> None
+render <function render at 0x7eea08389f80>
+enc7 type/shape <class 'list'> None
+tf16 <class 'list'> [{'id': '647111d64125ced19b6711e9', 'completion': 'gold'}, {'id': '389b0b04fa851006cceb6ffa', 'completion': 'gold'}, {'id': 'cff852377d3b598e0a36ca17', 'completion': 'gold'}, {'id': '9d16af0bd99d878ab6fd2712', 'completion': 'gold'}, {'id': '73017874b649339a26089cb4', 'completion': 'gold'}, {'id': 'b
+T2 <class 'numpy.ndarray'> [[[    67  15136      8 ...     83  22700    340]
+  [   271    198    220 ...     11    715  73721]
+  [151644 151668 101807 ...    785  85248   5501]
+  ...
+  [    -1     -1     -1 ...     -1     -1     -1]
+  [    -1     -1     -1 ...     -1     -1     -1]
+  [    -1     -1     -1 ...     -1     -1   
+L2 <class 'numpy.ndarray'> [[[ -7.227   -7.5707  -7.6645 ...  -8.1332  -8.1332  -8.1957]
+  [ -0.2256  -1.6006 -10.7256 ... -12.7256 -12.8506 -12.9131]
+  [ -0.3501  -1.8501  -3.6001 ...  -7.2251  -7.2876  -7.2876]
+  ...
+  [     nan      nan      nan ...      nan      nan      nan]
+  [     nan      nan      nan ...      nan    
+ts <class 'list'> ['<|im_start|>', 'system', '?', 'R', 'isol', 'vi', '?il', '?problema', '?con', '?le', '?ip', 'otes', 'i', '?indicate', '.', '?Rest', 'itu', 'isci', '?solo', '?JSON', '?con', '?status', ',', '?answer', ',', '?facts', '?ed', '?explanation', '.', '?Cop', 'ia', '?i', '?dati', '?interpret', 'ati', '?in',
+ansstarts <class 'list'> [23, 135, 199]
+'null' [2921]
+'?' [30]
+'"?"' [1, 7521]
+' null' [845]
+' ?' [937]
+'nul' [77, 360]
+'ull' [617]
+
+
+[forward passes used: 8 of 10; Python runs used: 84 of 300]

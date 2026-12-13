@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Re-orient: list work folder, notes, kernel variables, zoo info\nimport os, json\nprint(sorted(os.listdir('.'))[:60])\nprint(open('notes.md').read()[-3000:])\nprint([k for k in globals().keys() if not k.startswith('_')][:80])\nfor a in ADAPTERS: print(a, ZOO_INFO[a]['description'][:150])\n",
+ "py_run": 27,
+ "turn": 31
+}

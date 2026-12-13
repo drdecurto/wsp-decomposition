@@ -1,0 +1,19 @@
+Output of your code (Python run 31 of 300, 4.8 s):
+group overlap used/selection/validation 0 0 0
+selection 128 128 families Counter({'variance': 22, 'affine': 22, 'energy': 21, 'rate': 21, 'mean': 21, 'product': 21}) groups 16 cell range (1, 2)
+validation 512 512 families Counter({'mean': 86, 'energy': 86, 'rate': 85, 'product': 85, 'variance': 85, 'affine': 85}) groups 40 cell range (4, 5)
+validation views Counter({'base': 65, 'context_academic': 65, 'context_business': 65, 'expansion': 64, 'boundary': 64, 'paraphrase': 63, 'counterfactual': 63, 'distractor': 63}) languages Counter({'it': 40, 'es': 40, 'eu': 40, 'ar': 40, 'ca': 40, 'lb': 40, 'en': 39, 'zh-tw': 39, 'de': 39, 'zh-cn': 39, 'fr': 39, 'pt': 39, 'ru': 38})
+
+consensus stats: name, delta norm, relative, cosine with v2 mean
+('model.layers.35.mlp.gate_proj.weight', 0.9204418063163757, 0.004770637024194002, 0.8941614031791687)
+('model.layers.30.self_attn.o_proj.weight', 0.5038852691650391, 0.004616269376128912, 0.889153003692627)
+('model.layers.22.mlp.gate_proj.weight', 0.8476550579071045, 0.004578118212521076, 0.8683050870895386)
+('model.layers.35.mlp.up_proj.weight', 0.859724760055542, 0.004265185445547104, 0.889338493347168)
+('model.layers.34.mlp.gate_proj.weight', 0.8501062989234924, 0.004527318757027388, 0.8744912147521973)
+('model.layers.29.mlp.gate_proj.weight', 0.855241060256958, 0.004435649141669273, 0.814264714717865)
+('model.layers.35.self_attn.o_proj.weight', 0.4681563675403595, 0.004467984661459923, 0.87690669298172)
+('model.layers.30.mlp.gate_proj.weight', 0.8775312900543213, 0.0045730601996183395, 0.8235178589820862)
+saved current ['model.layers.22.mlp.gate_proj.weight', 'model.layers.29.mlp.gate_proj.weight', 'model.layers.30.mlp.gate_proj.weight', 'model.layers.30.self_attn.o_proj.weight', 'model.layers.34.mlp.gate_proj.weight', 'model.layers.35.mlp.gate_proj.weight', 'model.layers.35.mlp.up_proj.weight', 'model.layers.35.self_attn.o_proj.weight']
+
+
+[forward passes used: 8 of 10; Python runs used: 31 of 300]

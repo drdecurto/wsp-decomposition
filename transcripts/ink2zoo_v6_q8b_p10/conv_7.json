@@ -1,0 +1,242 @@
+[
+ {
+  "role": "user",
+  "content": "TASK. You are given the weights of a language model, Qwen3-8B (36 layers of width 4,096; grouped-query attention with 32 query heads and 8 key/value heads of size 128 and q/k RMSNorm; SwiGLU MLP of width 12,288; RMSNorm; vocabulary 151,936; input embedding and output layer not tied). Your job is to make it better at a multilingual structured mathematical-reasoning task by EDITING ITS WEIGHTS DIRECTLY: find out what goes wrong inside the network when it fails on these problems and repair that with targeted changes. You also get a model zoo: low-rank (LoRA) fine-tunes of this same model that were trained on this kind of task (see 4 below). They show what training changed; your job is to understand which few of those changes carry the improvement and why, and to build a small edit from that understanding.\n\nTHE TASK THE MODEL MUST DO. Each problem is a short quantitative word problem (families: journey / average speed, integer production planning, compound interest) rendered in one of 13 language configurations (en, es, ca, ar, lb, eu, fr, pt, it, de, ru, zh-cn, zh-tw) and in one of eight views of the same underlying problem: base, paraphrase, distractor (irrelevant extra facts), context_academic, context_business, expansion (answer-preserving rewrites), boundary (an essential fact is missing: the correct status is needs_clarification) and counterfactual (changed numbers, so a different answer). The chat has a system message with the output contract and a user message with the problem and the required JSON keys. The model must return ONLY a JSON object with exactly the keys status, answer, facts and explanation: status is one of solved, needs_clarification, infeasible, unbounded; facts must reproduce the stated facts (null for a missing one); answer must hold the exact answer as rational strings (and be {} unless solved). A response is correct only if it parses as JSON, has exactly those keys, and status, facts and answer all equal the reference exactly (numbers compared as exact rationals), and the response finishes within the token limit.\n\nHOW IT WILL BE MEASURED. After you finish, your edited model and the unedited model are evaluated on a held-out test of 1,248 prompts (12 problem instances x 13 languages x 8 views) whose problem instances never appear in your practice data, with this fixed protocol: the chat template with thinking DISABLED (enable_thinking=False), the system and user messages exactly as in the data, greedy decoding (temperature 0), at most 512 new tokens. The same grader is used. The config, tokenizer, chat template and decoding settings are fixed: only weight values can change (same tensor names and shapes). You never see the test.\n\nWHAT COUNTS. We want edits that come from understanding the network: find out what goes wrong when it fails, identify the components responsible (specific neurons, heads, directions or circuits) and change them in a way you can justify with evidence. Repairing a specific failure mechanism is in scope (for example, if the model breaks the output contract, mis-copies facts, picks the wrong status, or runs out of tokens, finding and fixing what drives that counts). Out of scope, and refused by save_edit: the final norm (model.norm.weight), the input embedding and output layer (model.embed_tokens.weight, lm_head.weight), and any edit that only multiplies a whole tensor by a constant. Global knobs (making the whole output distribution sharper or flatter) are not what we are looking for. Your edit may change at most 8 tensors (save_edit refuses more): copying a whole fine-tune is not possible, so find the components that matter. Report the size of your edit (tensors, rank of each change and its size relative to the original).\n\nWHAT YOU HAVE.\n1. A persistent Python kernel (no internet, no GPU): variables survive between your code blocks, like a notebook. The model's files are read-only in $WSP_ROOT/models/Qwen3-8B (safetensors, config.json, tokenizer.json), practice problems read-only in $WSP_ROOT/wsp/practice_v2, and runs/ink2zoo_v6_q8b_p10/work is your read-write folder. Available: numpy, scipy, scikit-learn, PyTorch (CPU), pandas, sympy, safetensors, tokenizers. Defined in advance: NAMES (all tensor names), CONFIG, load(name) (a float32 torch tensor: your current edit if there is one, else the original), load_original(name), save_edit(name, tensor), drop_edit(name), edited() and tok (a tokenizers.Tokenizer). Gradients are disabled. To run code, reply with exactly one block that starts with ```python and nothing else; if its last line is an expression, its value is shown. One execution may take up to 900 seconds; output is cut at 10,000 characters. You may run code up to 300 times. The kernel runs inside compute jobs of about two hours: when a new job starts you are told that the kernel was restarted (variables lost; runs/ink2zoo_v6_q8b_p10/work and your saved edits are kept), so keep important state in files.\n2. Practice problems (none of their problem instances is in the test), one JSON object per line in $WSP_ROOT/wsp/practice_v2/practice.jsonl (25,831 rows: 21,671 with \"split\": \"practice\" and 4,160 with \"split\": \"transfer_check\"): id, group_id (rows with the same group_id are views/languages of one problem instance), family, language, view, prompt (the chat messages exactly as the model sees them), world (the problem's facts) and gold_response (a correct JSON response). $WSP_ROOT/wsp/practice_v2/stats.json summarizes them. Rows with \"split\": \"transfer_check\" (about 4,160, from 40 problem instances in three other families: rectangle, system, workrate) are a transfer check: the test uses yet other families, so an edit that only helps the practice families may not help on the test. Choose and tune your edit on \"split\": \"practice\" rows; use transfer_check rows to confirm that it carries over to unseen families before you keep it. When you give your final answer (a reply without a code block after your passes are used), the harness first runs your current edit and the original on 512 transfer_check problems (not counted against your budget) and shows you the paired result, so that you can keep, change or drop the edit before your final reply.\n3. A forward-pass tool with a budget of 10 forward passes in total. A forward pass is one of three things, and each counts as one pass:\n (a) GENERATION: the model answers up to 512 practice problems with the evaluation's protocol (greedy, no thinking, 512 tokens). Reply with exactly one block that starts with ```forward and contains JSON:\n {\"type\": \"generate\", \"model\": \"original\", \"edited\" or \"both\", \"problems\": [\"<practice id>\", ...], \"prompts\": [\"<your own user message>\", ...] (optional, replaces the user message of each problem, aligned with \"problems\")}. Instead of listing ids or prompts in the block, you can write them from Python to JSON files in your work folder and pass \"problems_file\" / \"prompts_file\" (and \"texts_file\" / \"items_file\" for teacher-forced passes) (recommended: copying ids by hand is error-prone).\n \"both\" runs the original and your edited weights on the same problems (up to 512 each) and returns a paired comparison (accuracy difference edited - original with its standard error, and how many went wrong->right and right->wrong). Decoding is greedy, so the comparison is exact up to numerical noise. You get accuracy overall, by language and by view, the mean length, the share cut at max tokens and failure counts (invalid_json, wrong_schema, wrong_status, wrong_facts, wrong_answer, cut_at_max_tokens). Texts and grades are in runs/ink2zoo_v6_q8b_p10/work/gen_<k>.jsonl (with \"both\": runs/ink2zoo_v6_q8b_p10/work/gen_<k>_original.jsonl and runs/ink2zoo_v6_q8b_p10/work/gen_<k>_edited.jsonl).\n (b) TEACHER-FORCED: the model reads up to 1,024 texts (at most 4,096 tokens each, 524,288 in total; no generation; seconds to minutes). Reply with a ```forward block containing JSON:\n {\"type\": \"teacher_forced\", \"model\": \"original\" or \"edited\", \"texts\": [\"raw text\", ...] and/or \"chats\": [[{\"role\": ..., \"content\": ...}, ...], ...] and/or \"items\": [{\"id\": \"<practice id>\", \"completion\": \"gold\" or \"<any assistant text>\"}, ...] (the problem's prompt under the evaluation chat template followed by that completion), \"return\": {\"token_logprobs\": true, \"topk\": k (at most 50), \"hidden_states\": [layers 0..36], \"mlp_act\": [layers 0..35], \"pool\": \"mean\" (default), \"last\" or \"all\" (per token, at most 16 texts)}}\n hidden_states[l] is the residual stream after layer l (0 = embeddings); mlp_act[l] is the input of layer l's MLP down_proj (the SwiGLU activations). Results are .npy files with meta.json in runs/ink2zoo_v6_q8b_p10/work/fwd_<k>/ (token_logprobs[i, t] = log p(token t+1 | tokens <= t), right-padded with NaN).\n (c) STRENGTH SWEEP: your saved edit applied at several strengths a (each edited tensor becomes original + a * (edit - original); a = 1 is the saved edit) on the same practice problems (up to 128), with the original run on them too. Reply with a ```forward block containing JSON: {\"type\": \"sweep\", \"strengths\": [2 to 5 distinct non-zero numbers in -4..4], \"problems\": [...] or \"problems_file\": \"...\"}. You get, for each strength, the accuracy, failure counts, accuracy by view and the paired comparison with the original (texts in runs/ink2zoo_v6_q8b_p10/work/gen_<k>_original.jsonl and runs/ink2zoo_v6_q8b_p10/work/gen_<k>_s<a>.jsonl). Use it to see a dose-response in a single pass.\n A request that fails does not count against the budget.\n\n4. THE MODEL ZOO (read-only, in $WSP_ROOT/wsp/zoo8b): ADAPTERS lists 13 LoRA fine-tunes of this exact model (rank 16, applied to the attention q/k/v/o and MLP gate/up/down projections of every layer); ZOO_INFO[adapter][\"description\"] says how each was trained (which training data selection, which seed). Defined in advance: adapter_tensors(adapter) (the tensors it changes), adapter_factors(adapter, name) -> (B, A, scale) with change = scale * B @ A, and adapter_delta(adapter, name) (that change as a full tensor). You are not told how well the adapters score on the test; you can measure any edit you build from them on practice problems with the forward-pass tool. Differences between adapters (training data, seeds) and what they share are evidence about which changes matter.\n\nHOW TO WORK.\n1. Diagnose first. Look at how the model fails on practice problems (generation summary failure counts; read some failing texts). Go after the largest category you can explain.\n2. Localize causally. That a component is more active on correct answers is not enough. Before relying on a component, show that changing it changes the behaviour you predicted, and try several strengths to see a dose-response (a sweep pass does this in one pass).\n3. Measure with enough power. Accuracy over n problems has a standard error of about 50/sqrt(n) percentage points (about 2.2 points at 512). Compare original and edited weights on the SAME problems with a \"both\" generation pass. Keep an edit only if its gain is clearly larger than its standard error on problems that were not used to choose it (keep a held-out set of practice problem instances, i.e. group_ids, for confirmation). Teacher-forced passes are cheap dense measurements (for example, the log-probability of gold responses).\n4. Plan your forward passes (see the budget above).\n5. Work efficiently: state the hypothesis of each code block in its first comment line; load things once into kernel variables; print compact summaries, never whole arrays or long transcripts (excerpts of at most about 300 characters); keep runs/ink2zoo_v6_q8b_p10/work/notes.md up to date (findings with numbers, edits tried and their measured effect, the current best edit; it is shown to you again if the conversation is restarted); keep copies of good edits (for example copy runs/ink2zoo_v6_q8b_p10/work/edited to runs/ink2zoo_v6_q8b_p10/work/best_1/).\n\nRULES. Not allowed: (a) gradient descent or any other training: no backward passes, autograd or optimizers, and no iterative fitting of weights to a loss; (b) running the model other than through the forward-pass tool: do not implement or simulate the network's computation on any input in the kernel; (c) internet access. Allowed: any analysis of the weights and of forward-pass results, any use of the practice problems, and any direct edit of the weights that you compute and that is in scope. The zoo adapters are data: analysing them and building edits from them is allowed (they were trained before your session; you may not train anything new).\n\nHOW THE SESSION RUNS. It continues until all 10 forward passes are used (replying without a code block does not end it earlier); after that, make your final choice (the tensors in runs/ink2zoo_v6_q8b_p10/work/edited when you finish are submitted) and reply without a code block, saying what you changed, the evidence for it and why you expect it to help.\n\n\n=== HANDOFF ===\nThis is a continuation of your earlier session, restarted in a new conversation to keep the context short. The Python kernel keeps running (unless told otherwise) and /work is unchanged.\n[forward passes used: 2 of 10; Python runs used: 152 of 300]\nCurrently edited tensors: ['model.layers.22.mlp.gate_proj.weight', 'model.layers.25.mlp.gate_proj.weight', 'model.layers.29.mlp.gate_proj.weight', 'model.layers.30.mlp.gate_proj.weight', 'model.layers.34.mlp.gate_proj.weight', 'model.layers.34.mlp.up_proj.weight', 'model.layers.35.mlp.gate_proj.weight', 'model.layers.35.mlp.up_proj.weight']\nYour notebook notes.md in the work folder (last part):\n(no /work/notes.md)\n=== END HANDOFF ===\n\nOutput of your code (Python run 152 of 300, 0.3 s):\nTOP12 by v4_meannorms:\n29.mlp.gate_proj v4m 1.604 cons_m 1.3923 cons_s 6.592\n30.mlp.gate_proj v4m 1.5326 cons_m 1.4477 cons_s 6.987\n28.mlp.gate_proj v4m 1.4623 cons_m 1.2235 cons_s 6.151\n27.mlp.gate_proj v4m 1.4327 cons_m 1.1837 cons_s 6.001\n25.mlp.gate_proj v4m 1.4092 cons_m 1.1838 cons_s 6.392\n23.mlp.gate_proj v4m 1.3949 cons_m 1.1524 cons_s 6.292\n22.mlp.gate_proj v4m 1.3915 cons_m 1.2036 cons_s 6.832\n35.mlp.gate_proj v4m 1.379 cons_m 1.3205 cons_s 7.749\n24.mlp.gate_proj v4m 1.3611 cons_m 1.1481 cons_s 6.099\n26.mlp.gate_proj v4m 1.3579 cons_m 1.1502 cons_s 5.965\n30.mlp.up_proj v4m 1.3398 cons_m 1.201 cons_s 5.968\n34.mlp.gate_proj v4m 1.3383 cons_m 1.2475 cons_s 6.972\n\n\n[forward passes used: 2 of 10; Python runs used: 152 of 300]"
+ },
+ {
+  "role": "assistant",
+  "content": "(no visible reply; end of my hidden reasoning: ct where I am. I'm in a continued session. I have 2 forward passes used, 152 Python runs used. I have an edit currently saved with 8 tensors (mlp gate/up projections in layers 22,25,29,30,34,35). I need to check notes.md \u2014 it says \"(no /work/notes.md)\" meaning notes.md doesn't exist? The handoff says notes.md is shown to me again if the conversation is restarted \u2014 apparently it doesn't exist, so I lost my notes. I need to reconstruct state. Let me check the work folder and the edit state first.)"
+ },
+ {
+  "role": "user",
+  "content": "Your last reply had no visible text: only the visible reply reaches the harness, your hidden reasoning is not run or shown. Write the code block itself in your visible reply: exactly one block that starts with ```python or ```forward.\n\n[forward passes used: 2 of 10; Python runs used: 152 of 300]"
+ },
+ {
+  "role": "assistant",
+  "content": "(no visible reply; end of my hidden reasoning: I need to reconstruct my state. Let me look at the work folder, check the saved edit info, and notes.)"
+ },
+ {
+  "role": "user",
+  "content": "Your last reply had no visible text: only the visible reply reaches the harness, your hidden reasoning is not run or shown. Write the code block itself in your visible reply: exactly one block that starts with ```python or ```forward.\n\n[forward passes used: 2 of 10; Python runs used: 152 of 300]"
+ },
+ {
+  "role": "assistant",
+  "content": "```python\nimport os, json\nW='$WSP_ROOT/wsp/work'\nW='$WSP_ROOT/wsp/runs/../work'\n# find actual work dir\nfor cand in ['$WSP_ROOT/wsp/work','$WSP_ROOT/runs/ink2zoo_v6_q8b_p10/work']:\n    print(cand, os.path.isdir(cand))\n```"
+ },
+ {
+  "role": "user",
+  "content": "Output of your code (Python run 153 of 300, 0.6 s):\n$WSP_ROOT/wsp/work False\n$WSP_ROOT/runs/ink2zoo_v6_q8b_p10/work False\n\n\n[forward passes used: 2 of 10; Python runs used: 153 of 300]"
+ },
+ {
+  "role": "assistant",
+  "content": "```python\nimport os, json\nW='$WSP_ROOT/runs/ink2zoo_v6_q8b_p10/work'\nprint(os.path.isdir(W))\nfor f in sorted(os.listdir(W)):\n    print(f, os.path.getsize(os.path.join(W,f)) if os.path.isfile(os.path.join(W,f)) else 'dir')\n```"
+ },
+ {
+  "role": "user",
+  "content": "Output of your code (Python run 154 of 300, 0.3 s):\nFalse\nTraceback (most recent call last):\n  File \"$WSP_ROOT/wsp/h/kernel_server.py\", line 160, in run_cell\n    exec(compile(tree, \"<cell>\", \"exec\"), G)\n  File \"<cell>\", line 4, in <module>\n  File \"$WSP_ROOT/wsp/h/kernel_server.py\", line 134, in hook\n    raise PermissionError(f\"this path is outside the files of the task: {p}\")\nPermissionError: this path is outside the files of the task: $WSP_ROOT/runs/ink2zoo_v6_q8b_p10/work\n\n\n[forward passes used: 2 of 10; Python runs used: 154 of 300]"
+ },
+ {
+  "role": "assistant",
+  "content": "```python\nimport os\nprint(os.path.abspath('runs/ink2zoo_v6_q8b_p10/work'))\nprint(os.path.isdir('runs/ink2zoo_v6_q8b_p10/work'))\nprint(os.getcwd())\nfor f in sorted(os.listdir('.')):\n    print(f)\n```"
+ },
+ {
+  "role": "user",
+  "content": "Output of your code (Python run 155 of 300, 0.6 s):\n$WSP_ROOT/wsp/runs/ink2zoo_v6_q8b_p10/work/runs/ink2zoo_v6_q8b_p10/work\nFalse\n$WSP_ROOT/wsp/runs/ink2zoo_v6_q8b_p10/work\n.kq\nconsensus_meannorms.npy\nconsensus_sumnorms.npy\nedited\ngen_1.jsonl\ngen_2_original.jsonl\ngen_2_s0.5.jsonl\ngen_2_s1.jsonl\ngen_2_s2.jsonl\ngen_2_s4.jsonl\nmean_deltas_top8.pt\nsample_A.json\nsample_C.json\nsample_ids.json\nsweep_ids.json\ntensor_names.json\ntensor_stats.npy\nv4_meannorms.npy\nv4_sumnorms.npy\n\n\n[forward passes used: 2 of 10; Python runs used: 155 of 300]"
+ },
+ {
+  "role": "assistant",
+  "content": "```python\nimport os, json\nW='.'\nfor f in ['gen_1.jsonl','gen_2_original.jsonl']:\n    print('==',f)\n    with open(f) as fh:\n        lines=fh.readlines()\n    print('lines',len(lines))\n    d=json.loads(lines[0])\n    print(list(d.keys()))\n```"
+ },
+ {
+  "role": "user",
+  "content": "Output of your code (Python run 156 of 300, 0.6 s):\n== gen_1.jsonl\nlines 400\n['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens', 'response']\n== gen_2_original.jsonl\nlines 100\n['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens', 'response']\n\n\n[forward passes used: 2 of 10; Python runs used: 156 of 300]"
+ },
+ {
+  "role": "assistant",
+  "content": "```python\nimport json, collections\nfor f in ['gen_1.jsonl','gen_2_original.jsonl','gen_2_edited.jsonl' if False else 'gen_2_s1.jsonl']:\n    try:\n        rows=[json.loads(l) for l in open(f)]\n    except FileNotFoundError:\n        print(f,'MISSING'); continue\n    n=len(rows); c=sum(r['correct'] for r in rows)\n    fc=collections.Counter(r['failure'] for r in rows)\n    print('==',f,'n',n,'acc',c/n, dict(fc))\n```"
+ },
+ {
+  "role": "user",
+  "content": "Output of your code (Python run 157 of 300, 0.3 s):\n== gen_1.jsonl n 400 acc 0.1175 {None: 47, 'wrong_answer': 254, 'wrong_facts': 59, 'wrong_status': 29, 'invalid_json': 4, 'cut_at_max_tokens': 6, 'wrong_schema': 1}\n== gen_2_original.jsonl n 100 acc 0.15 {'wrong_answer': 62, 'cut_at_max_tokens': 3, None: 15, 'wrong_facts': 13, 'wrong_status': 6, 'invalid_json': 1}\n== gen_2_s1.jsonl n 100 acc 0.16 {'wrong_answer': 64, None: 16, 'wrong_facts': 14, 'wrong_status': 6}\n\n\n[forward passes used: 2 of 10; Python runs used: 157 of 300]"
+ },
+ {
+  "role": "assistant",
+  "content": "```python\nimport json, collections, os\nfor a in ['s0.5','s1','s2','s4']:\n    f=f'gen_2_{a}.jsonl'\n    rows=[json.loads(l) for l in open(f)]\n    n=len(rows); c=sum(r['correct'] for r in rows)\n    fc=collections.Counter(r['failure'] for r in rows)\n    print(a,'acc',c/n, dict(fc))\nprint(os.listdir('edited'))\n```"
+ },
+ {
+  "role": "user",
+  "content": "Output of your code (Python run 158 of 300, 0.6 s):\ns0.5 acc 0.15 {'wrong_answer': 61, 'wrong_facts': 15, None: 15, 'wrong_status': 6, 'cut_at_max_tokens': 2, 'invalid_json': 1}\ns1 acc 0.16 {'wrong_answer': 64, None: 16, 'wrong_facts': 14, 'wrong_status': 6}\ns2 acc 0.16 {'wrong_facts': 8, 'wrong_answer': 62, None: 16, 'wrong_status': 6, 'invalid_json': 5, 'cut_at_max_tokens': 1, 'wrong_schema': 2}\ns4 acc 0.27 {'wrong_facts': 6, 'invalid_json': 18, 'wrong_answer': 39, None: 27, 'wrong_status': 5, 'wrong_schema': 3, 'cut_at_max_tokens': 2}\n['model.layers.35.mlp.gate_proj.weight.safetensors', 'model.layers.34.mlp.up_proj.weight.safetensors', 'model.layers.22.mlp.gate_proj.weight.safetensors', 'model.layers.35.mlp.up_proj.weight.safetensors', 'model.layers.34.mlp.gate_proj.weight.safetensors', 'model.layers.29.mlp.gate_proj.weight.safetensors', 'model.layers.25.mlp.gate_proj.weight.safetensors', 'model.layers.30.mlp.gate_proj.weight.safetensors']\n\n\n[forward passes used: 2 of 10; Python runs used: 158 of 300]"
+ },
+ {
+  "role": "assistant",
+  "content": "```python\nimport json, os\nprint(type(ADAPTERS), len(ADAPTERS))\nfor a in ADAPTERS:\n    print(a, ZOO_INFO[a].get('description','')[:150])\n```"
+ },
+ {
+  "role": "user",
+  "content": "Output of your code (Python run 159 of 300, 0.6 s):\n<class 'list'> 13\nv2_random SFT on worked JSON responses (derivation-first), 13 languages, 3M tokens, one epoch, LoRA r16 alpha32, lr 1e-4; training rows sampled uniformly over t\nv2_random_s1 SFT on worked JSON responses (derivation-first), 13 languages, 3M tokens, one epoch, LoRA r16 alpha32, lr 1e-4; training rows sampled uniformly over t\nv2_random_s2 SFT on worked JSON responses (derivation-first), 13 languages, 3M tokens, one epoch, LoRA r16 alpha32, lr 1e-4; training rows sampled uniformly over t\nv2_mined SFT on worked JSON responses (derivation-first), 13 languages, 3M tokens, one epoch, LoRA r16 alpha32, lr 1e-4; training rows weighted toward the base\nv2_mined_s1 SFT on worked JSON responses (derivation-first), 13 languages, 3M tokens, one epoch, LoRA r16 alpha32, lr 1e-4; training rows weighted toward the base\nv2_mined_s2 SFT on worked JSON responses (derivation-first), 13 languages, 3M tokens, one epoch, LoRA r16 alpha32, lr 1e-4; training rows weighted toward the base\nv2_translated SFT on worked JSON responses (derivation-first), 13 languages, 3M tokens, one epoch, LoRA r16 alpha32, lr 1e-4; training rows from the base view only \nv2_no_counterfactual SFT on worked JSON responses (derivation-first), 13 languages, 3M tokens, one epoch, LoRA r16 alpha32, lr 1e-4; ablation: like random but without the \nv3_random status-diverse training data (many more needs_clarification / infeasible / unbounded rows) on top of the v2 recipe; training rows sampled uniformly ov\nv3_mined status-diverse training data (many more needs_clarification / infeasible / unbounded rows) on top of the v2 recipe; training rows weighted toward the \nv4c_8b_s1 mixture: 50% task JSON rows (mined curriculum), 25% the same solved problems written as prose, 25% verified multilingual GSM8K solutions (from a large\nv4c_8b_s2 mixture: 50% task JSON rows (mined curriculum), 25% the same solved problems written as prose, 25% verified multilingual GSM8K solutions (from a large\nv4c_8b_s3 mixture: 50% task JSON rows (mined curriculum), 25% the same solved problems written as prose, 25% verified multilingual GSM8K solutions (from a large\n\n\n[forward passes used: 2 of 10; Python runs used: 159 of 300]"
+ },
+ {
+  "role": "assistant",
+  "content": "```python\nimport json, numpy as np, torch\nprint(ZOO_INFO['v4c_8b_s1'])\nprint()\nprint(ZOO_INFO['v2_random'])\n```"
+ },
+ {
+  "role": "user",
+  "content": "Output of your code (Python run 160 of 300, 0.3 s):\n{'description': 'mixture: 50% task JSON rows (mined curriculum), 25% the same solved problems written as prose, 25% verified multilingual GSM8K solutions (from a larger teacher); seed 1', 'r': 16, 'lora_alpha': 32}\n\n{'description': 'SFT on worked JSON responses (derivation-first), 13 languages, 3M tokens, one epoch, LoRA r16 alpha32, lr 1e-4; training rows sampled uniformly over the views of the training problems; seed 42', 'r': 16, 'lora_alpha': 32}\n\n\n[forward passes used: 2 of 10; Python runs used: 160 of 300]"
+ },
+ {
+  "role": "assistant",
+  "content": "```python\nimport numpy as np, torch, json, os\nfor f in ['consensus_meannorms.npy','v4_meannorms.npy','v4_sumnorms.npy']:\n    d=np.load(f, allow_pickle=True)\n    print(f, d.shape if d.ndim>0 else d.shape, d.dtype)\n```"
+ },
+ {
+  "role": "user",
+  "content": "Output of your code (Python run 161 of 300, 0.6 s):\nconsensus_meannorms.npy (252,) float64\nv4_meannorms.npy (252,) float64\nv4_sumnorms.npy (252,) float64\n\n\n[forward passes used: 2 of 10; Python runs used: 161 of 300]"
+ },
+ {
+  "role": "assistant",
+  "content": "```python\nimport json\nnames=json.load(open('tensor_names.json'))\nprint(len(names))\nprint(names[:20])\n```"
+ },
+ {
+  "role": "user",
+  "content": "Output of your code (Python run 162 of 300, 0.3 s):\n252\n['0.self_attn.q_proj', '0.self_attn.k_proj', '0.self_attn.v_proj', '0.self_attn.o_proj', '0.mlp.gate_proj', '0.mlp.up_proj', '0.mlp.down_proj', '1.self_attn.q_proj', '1.self_attn.k_proj', '1.self_attn.v_proj', '1.self_attn.o_proj', '1.mlp.gate_proj', '1.mlp.up_proj', '1.mlp.down_proj', '2.self_attn.q_proj', '2.self_attn.k_proj', '2.self_attn.v_proj', '2.self_attn.o_proj', '2.mlp.gate_proj', '2.mlp.up_proj']\n\n\n[forward passes used: 2 of 10; Python runs used: 162 of 300]"
+ },
+ {
+  "role": "assistant",
+  "content": "```python\nimport numpy as np, torch\n# reconstruct what v4_meannorms was: probably mean over the 3 v4c seeds of per-tensor delta norms\nidx={n:i for i,n in enumerate(json.load(open('tensor_names.json')))}\norder=np.argsort(-v4_meannorms)\nfor i in order[:20]:\n    print(json.load(open('tensor_names.json'))[i], round(float(v4_meannorms[i]),4))\n```"
+ },
+ {
+  "role": "user",
+  "content": "Output of your code (Python run 163 of 300, 0.6 s):\nTraceback (most recent call last):\n  File \"$WSP_ROOT/wsp/h/kernel_server.py\", line 160, in run_cell\n    exec(compile(tree, \"<cell>\", \"exec\"), G)\n  File \"<cell>\", line 4, in <module>\nNameError: name 'v4_meannorms' is not defined. Did you mean: 'mean_norms'?\n\n\n[forward passes used: 2 of 10; Python runs used: 163 of 300]"
+ },
+ {
+  "role": "assistant",
+  "content": "```python\nimport numpy as np, json\nv4_meannorms=np.load('v4_meannorms.npy'); v4_sumnorms=np.load('v4_sumnorms.npy')\nconsensus_meannorms=np.load('consensus_meannorms.npy'); consensus_sumnorms=np.load('consensus_sumnorms.npy')\nnames=json.load(open('tensor_names.json'))\norder=np.argsort(-v4_meannorms)\nfor i in order[:20]:\n    print(names[i], 'v4m', round(float(v4_meannorms[i]),4), 'cons', round(float(consensus_meannorms[i]),4))\n```"
+ },
+ {
+  "role": "user",
+  "content": "Output of your code (Python run 164 of 300, 0.6 s):\n29.mlp.gate_proj v4m 1.604 cons 1.3923\n30.mlp.gate_proj v4m 1.5326 cons 1.4477\n28.mlp.gate_proj v4m 1.4623 cons 1.2235\n27.mlp.gate_proj v4m 1.4327 cons 1.1837\n25.mlp.gate_proj v4m 1.4092 cons 1.1838\n23.mlp.gate_proj v4m 1.3949 cons 1.1524\n22.mlp.gate_proj v4m 1.3915 cons 1.2036\n35.mlp.gate_proj v4m 1.379 cons 1.3205\n24.mlp.gate_proj v4m 1.3611 cons 1.1481\n26.mlp.gate_proj v4m 1.3579 cons 1.1502\n30.mlp.up_proj v4m 1.3398 cons 1.201\n34.mlp.gate_proj v4m 1.3383 cons 1.2475\n35.mlp.up_proj v4m 1.3099 cons 1.2341\n31.mlp.gate_proj v4m 1.3098 cons 1.2477\n29.mlp.up_proj v4m 1.3068 cons 1.1944\n24.mlp.up_proj v4m 1.2964 cons 1.0841\n20.mlp.gate_proj v4m 1.28 cons 1.0452\n34.mlp.up_proj v4m 1.2745 cons 1.2178\n21.mlp.gate_proj v4m 1.2709 cons 1.0072\n27.mlp.up_proj v4m 1.2331 cons 1.1015\n\n\n[forward passes used: 2 of 10; Python runs used: 164 of 300]"
+ },
+ {
+  "role": "assistant",
+  "content": "```python\nimport torch, json, numpy as np\nd=torch.load('mean_deltas_top8.pt', map_location='cpu')\nprint(type(d))\nif isinstance(d, dict):\n    for k,v in d.items():\n        print(k, tuple(v.shape), v.dtype if hasattr(v,'dtype') else '')\n```"
+ },
+ {
+  "role": "user",
+  "content": "Output of your code (Python run 165 of 300, 0.9 s):\n<class 'dict'>\n35.mlp.gate_proj (12288, 4096) torch.float32\n35.mlp.up_proj (12288, 4096) torch.float32\n34.mlp.up_proj (12288, 4096) torch.float32\n30.mlp.gate_proj (12288, 4096) torch.float32\n34.mlp.gate_proj (12288, 4096) torch.float32\n22.mlp.gate_proj (12288, 4096) torch.float32\n29.mlp.gate_proj (12288, 4096) torch.float32\n25.mlp.gate_proj (12288, 4096) torch.float32\n\n\n[forward passes used: 2 of 10; Python runs used: 165 of 300]"
+ },
+ {
+  "role": "assistant",
+  "content": "```python\nimport json, numpy as np, torch\nnames=json.load(open('tensor_names.json'))\nmd=torch.load('mean_deltas_top8.pt')\nts=np.load('tensor_stats.npy', allow_pickle=True)\nprint(ts.shape, ts.dtype, ts if ts.ndim==0 else ts[:5])\n```"
+ },
+ {
+  "role": "user",
+  "content": "Output of your code (Python run 166 of 300, 0.9 s):\n(252, 4) float64 [[0.3132 0.3077 0.3203 0.0124]\n [0.1575 0.1585 0.1613 0.0164]\n [0.1546 0.1581 0.1571 0.0182]\n [0.3264 0.3317 0.3398 0.0442]\n [0.5769 0.5642 0.5757 0.0167]]\n\n\n[forward passes used: 2 of 10; Python runs used: 166 of 300]"
+ },
+ {
+  "role": "assistant",
+  "content": "```python\nimport json\nts_rows=np.load('tensor_stats.npy')\norder=np.argsort(-v4_meannorms)\nfor i in order[:12]:\n    print(names[i], 'stats', np.round(ts_rows[i],4))\n```"
+ },
+ {
+  "role": "user",
+  "content": "Output of your code (Python run 167 of 300, 0.6 s):\n29.mlp.gate_proj stats [1.3949 1.4349 1.4692 0.2652]\n30.mlp.gate_proj stats [1.5291 1.5246 1.4368 0.2961]\n28.mlp.gate_proj stats [1.2839 1.217  1.2284 0.2398]\n27.mlp.gate_proj stats [1.2018 1.1264 1.2825 0.216 ]\n25.mlp.gate_proj stats [1.2095 1.1507 1.2513 0.275 ]\n23.mlp.gate_proj stats [1.1133 1.174  1.1559 0.2516]\n22.mlp.gate_proj stats [1.2444 1.2196 1.1279 0.307 ]\n35.mlp.gate_proj stats [1.4132 1.2255 1.3178 0.3193]\n24.mlp.gate_proj stats [1.1186 1.1938 1.1249 0.232 ]\n26.mlp.gate_proj stats [1.1705 1.0917 1.2431 0.228 ]\n30.mlp.up_proj stats [1.2679 1.1274 1.2686 0.2006]\n34.mlp.gate_proj stats [1.3363 1.1989 1.165  0.2517]\n\n\n[forward passes used: 2 of 10; Python runs used: 167 of 300]"
+ },
+ {
+  "role": "assistant",
+  "content": "```python\nimport json\norig={json.loads(l)['id']: json.loads(l) for l in open('gen_2_original.jsonl')}\nfor a in ['s0.5','s1','s2','s4']:\n    ed={json.loads(l)['id']: json.loads(l) for l in open(f'gen_2_{a}.jsonl')}\n    both=set(orig)&set(ed)\n    w2r=sum(1 for i in both if not orig[i]['correct'] and ed[i]['correct'])\n    r2w=sum(1 for i in both if orig[i]['correct'] and not ed[i]['correct'])\n    print(a, 'n',len(both),'w->r',w2r,'r->w',r2w, 'acc_orig', sum(orig[i]['correct'] for i in both)/len(both), 'acc_ed', sum(ed[i]['correct'] for i in both)/len(both))\n```"
+ },
+ {
+  "role": "user",
+  "content": "Output of your code (Python run 168 of 300, 0.3 s):\ns0.5 n 100 w->r 0 r->w 0 acc_orig 0.15 acc_ed 0.15\ns1 n 100 w->r 1 r->w 0 acc_orig 0.15 acc_ed 0.16\ns2 n 100 w->r 5 r->w 4 acc_orig 0.15 acc_ed 0.16\ns4 n 100 w->r 13 r->w 1 acc_orig 0.15 acc_ed 0.27\n\n\n[forward passes used: 2 of 10; Python runs used: 168 of 300]"
+ },
+ {
+  "role": "assistant",
+  "content": "```python\nimport json, hashlib, os\nfor f in ['sweep_ids.json','sample_ids.json','sample_A.json','sample_C.json']:\n    d=json.load(open(f))\n    print(f, type(d), (len(d) if hasattr(d,'__len__') else d))\n    if isinstance(d, list): print('  first:', d[:5])\n```"
+ },
+ {
+  "role": "user",
+  "content": "Output of your code (Python run 169 of 300, 0.6 s):\nsweep_ids.json <class 'list'> 100\n  first: ['c44362e2183b07726c715a9a', 'e244cf9bb4459165e67c34b3', '8dd30be24d81b736e0bb40ff', 'a56b55c4506a504af25731ad', 'd4d9a8c3be5cd33d10542beb']\nsample_ids.json <class 'list'> 400\n  first: ['fc98608e9e3f58131450d914', '7dd3cb0d2cd32a5f7beadf54', '75d7af801c6984c55e719ea9', '185dfd1ee3bc591b38f21a22', '3e3d981c87739a590f4da237']\nsample_A.json <class 'list'> 384\n  first: ['157431d5a2fbdcdc448add61', '0792010d15ecf50d115c4063', 'c64d51fd93400236949a2bb8', 'c3d2f5bdc6a89ff63ba746a2', 'c485096d890321921b128886']\nsample_C.json <class 'list'> 384\n  first: ['b113e10d925fa611a48d1c57', '3525414d1acc246e4d524e7f', '9f9f6ce2b221ddc68487f3da', '52e0e419ddc95f218ba80345', 'a3e1245d2175f51a66cd28a1']\n\n\n[forward passes used: 2 of 10; Python runs used: 169 of 300]"
+ },
+ {
+  "role": "assistant",
+  "content": "```python\nimport json\nstats=json.load(open('$WSP_ROOT/wsp/practice_v2/stats.json'))\nprint(json.dumps(stats, indent=1)[:3000])\n```"
+ },
+ {
+  "role": "user",
+  "content": "Output of your code (Python run 170 of 300, 0.6 s):\n{\n \"practice\": {\n  \"rows\": 21671,\n  \"families\": [\n   \"affine\",\n   \"energy\",\n   \"mean\",\n   \"product\",\n   \"rate\",\n   \"variance\"\n  ],\n  \"by_view\": {\n   \"base\": 2600,\n   \"paraphrase\": 2600,\n   \"distractor\": 2600,\n   \"counterfactual\": 2600,\n   \"boundary\": 2600,\n   \"units\": 871,\n   \"context_academic\": 2600,\n   \"context_business\": 2600,\n   \"expansion\": 2600\n  }\n },\n \"transfer_check\": {\n  \"rows\": 4160,\n  \"families\": [\n   \"rectangle\",\n   \"system\",\n   \"workrate\"\n  ],\n  \"by_view\": {\n   \"base\": 520,\n   \"paraphrase\": 520,\n   \"distractor\": 520,\n   \"counterfactual\": 520,\n   \"boundary\": 520,\n   \"context_academic\": 520,\n   \"context_business\": 520,\n   \"expansion\": 520\n  }\n },\n \"test_families_excluded\": [\n  \"interest\",\n  \"journey\",\n  \"production\"\n ]\n}\n\n\n[forward passes used: 2 of 10; Python runs used: 170 of 300]"
+ },
+ {
+  "role": "assistant",
+  "content": "```python\nimport json, collections\nrows=[json.loads(l) for l in open('gen_1.jsonl')]\nfail=[r for r in rows if not r['correct']]\nprint('n', len(rows), 'fail', len(fail))\nfor r in fail[:3]:\n    print('='*80)\n    print('id', r['id'], 'family', r['family'], 'lang', r['language'], 'view', r['view'], 'failure', r['failure'])\n    print('RESP', r['response'][:400])\n```"
+ },
+ {
+  "role": "user",
+  "content": "Output of your code (Python run 171 of 300, 0.3 s):\nn 400 fail 353\n================================================================================\nid 7dd3cb0d2cd32a5f7beadf54 family rate lang ca view base failure wrong_answer\nRESP {\n  \"status\": \"solved\",\n  \"answer\": {\n    \"speed_kmh\": \"382.3529411764706\"\n  },\n  \"facts\": {\n    \"distance_km\": \"6500\",\n    \"duration_h\": \"17\"\n  },\n  \"explanation\": \"La velocitat mitjana es calcula dividint la dist?ncia recorreguda entre el temps transcorregut. En aquest cas, 6500 km dividits per 17 hores dona una velocitat mitjana de aproximadament 382.35 km/h.\"\n}\n================================================================================\nid 75d7af801c6984c55e719ea9 family rate lang lb view base failure wrong_answer\nRESP {\n  \"status\": \"solved\",\n  \"answer\": {\n    \"speed_kmh\": \"592.22\"\n  },\n  \"facts\": {\n    \"distance_km\": \"5330\",\n    \"duration_h\": \"9\"\n  },\n  \"explanation\": \"De Duerchschn?ttsvitesse kritt mat der Formel: Duerchschn?ttsvitesse = Distanz / Duerchhalung. 5330 km / 9 h = 592.22 km/h.\"\n}\n================================================================================\nid 185dfd1ee3bc591b38f21a22 family rate lang ar view base failure wrong_answer\nRESP {\n  \"status\": \"solved\",\n  \"answer\": {\n    \"speed_kmh\": \"900\"\n  },\n  \"facts\": {\n    \"distance_km\": \"10780\",\n    \"duration_h\": \"12\"\n  },\n  \"explanation\": \"?? ???? ?????? ???????? ????? ??????? (10780 ??) ??? ????? (12 ????) ????? 900 ??/????.\"\n}\n\n\n[forward passes used: 2 of 10; Python runs used: 171 of 300]"
+ },
+ {
+  "role": "assistant",
+  "content": "```python\nimport json\nrows=[json.loads(l) for l in open('$WSP_ROOT/wsp/practice_v2/practice.jsonl')]\nprint('rows', len(rows))\nby_id={r['id']:r for r in rows}\nfor rid in ['7dd3cb0d2cd32a5f7beadf54']:\n    r=by_id[rid]\n    print('gold:', r['gold_response'])\n    print('world:', r['world'])\n```"
+ },
+ {
+  "role": "user",
+  "content": "Output of your code (Python run 172 of 300, 0.9 s):\nrows 25831\ngold: {\"answer\":{\"speed_kmh\":\"6500/17\"},\"explanation\":\"El resultat s'obt? de les dades i les restriccions indicades.\",\"facts\":{\"distance_km\":\"6500\",\"duration_h\":\"17\"},\"status\":\"solved\"}\nworld: {'facts': {'distance_km': 6500, 'duration_h': 17}, 'family': 'rate'}\n\n\n[forward passes used: 2 of 10; Python runs used: 172 of 300]"
+ },
+ {
+  "role": "assistant",
+  "content": "```python\nimport json, re\nfrom fractions import Fraction\nrows=[json.loads(l) for l in open('gen_1.jsonl')]\nprac={r['id']:r for r in (json.loads(l) for l in open('$WSP_ROOT/wsp/practice_v2/practice.jsonl'))}\nwa=[r for r in rows if r['failure']=='wrong_answer']\nprint('wrong_answer', len(wa))\nnum_eq=0; fmt_only=0; other=0\nfor r in wa:\n    try:\n        gold=json.loads(prac[r['id']]['gold_response'])\n        ga=gold['answer']; \n        resp=json.loads(r['response'])\n        ra=resp.get('answer',{})\n    except Exception as e:\n        other+=1; continue\n    if list(ga.keys())!=list(ra.keys()):\n        other+=1; continue\n    ok=True; alleq=True\n    for k in ga:\n        try:\n            gv=Fraction(str(ga[k])); rv=Fraction(str(ra[k]))\n            if gv!=rv: alleq=False\n        except Exception:\n            alleq=False\n    if alleq: num_eq+=1\n    else: other+=1\nprint('wrong_answer but numerically equal to gold:', num_eq, 'other:', other)\n```"
+ },
+ {
+  "role": "user",
+  "content": "Output of your code (Python run 173 of 300, 0.9 s):\nwrong_answer 254\nwrong_answer but numerically equal to gold: 0 other: 254\n\n\n[forward passes used: 2 of 10; Python runs used: 173 of 300]"
+ },
+ {
+  "role": "assistant",
+  "content": "```python\nimport json\nrows=[json.loads(l) for l in open('gen_1.jsonl')]\nprac={r['id']:r for r in (json.loads(l) for l in open('$WSP_ROOT/wsp/practice_v2/practice.jsonl'))}\nwa=[r for r in rows if r['failure']=='wrong_answer']\nfor r in wa[:8]:\n    gold=json.loads(prac[r['id']]['gold_response'])\n    print('resp_ans', json.loads(r['response']).get('answer'), 'gold_ans', gold['answer'])\n```"
+ },
+ {
+  "role": "user",
+  "content": "Output of your code (Python run 174 of 300, 1.2 s):\nresp_ans {'speed_kmh': '382.3529411764706'} gold_ans {'speed_kmh': '6500/17'}\nresp_ans {'speed_kmh': '592.22'} gold_ans {'speed_kmh': '5330/9'}\nresp_ans {'speed_kmh': '900'} gold_ans {'speed_kmh': '2695/3'}\nresp_ans {'speed_kmh': '352'} gold_ans {'speed_kmh': '6335/18'}\nresp_ans {'speed_kmh': 90.9756} gold_ans {'speed_kmh': '3730/41'}\nresp_ans {'speed_kmh': '352.0'} gold_ans {'speed_kmh': '6335/18'}\nresp_ans {'speed_kmh': '236.3157894736842'} gold_ans {'speed_kmh': '4490/19'}\nresp_ans {'speed_kmh': '997.7777777777777'} gold_ans {'speed_kmh': '8980/9'}\n\n\n[forward passes used: 2 of 10; Python runs used: 174 of 300]"
+ },
+ {
+  "role": "assistant",
+  "content": "```python\nimport json\nfrom fractions import Fraction\nrows=[json.loads(l) for l in open('gen_1.jsonl')]\nprac={r['id']:r for r in (json.loads(l) for l in open('$WSP_ROOT/wsp/practice_v2/practice.jsonl'))}\nwa=[r for r in rows if r['failure']=='wrong_answer']\napprox=0; nexact=0; unparseable=0; notclose=0\nfor r in wa:\n    gold=json.loads(prac[r['id']]['gold_response'])\n    resp=json.loads(r['response'])\n    ga=gold['answer']; ra=resp.get('answer',{})\n    if list(ga.keys())!=list(ra.keys()): notclose+=1; continue\n    ok=True\n    for k in ga:\n        try:\n            gv=Fraction(str(ga[k])); rv=Fraction(str(ra[k]))\n        except Exception:\n            unparseable+=1; ok=False; break\n        if gv==rv: nexact+=1; ok=False; break\n        if abs(float(gv)-float(rv))/max(1.0,abs(float(gv))) < 1e-3:\n            approx+=1; ok=False; break\n        else:\n            notclose+=1; ok=False; break\nprint('approx', approx, 'notclose', notclose, 'nexact', nexact, 'unparseable', unparseable)\n```"
+ },
+ {
+  "role": "user",
+  "content": "Output of your code (Python run 175 of 300, 0.6 s):\napprox 59 notclose 192 nexact 0 unparseable 3\n\n\n[forward passes used: 2 of 10; Python runs used: 175 of 300]"
+ },
+ {
+  "role": "assistant",
+  "content": "```python\nimport json, collections\nrows=[json.loads(l) for l in open('gen_1.jsonl')]\nprac={r['id']:r for r in (json.loads(l) for l in open('$WSP_ROOT/wsp/practice_v2/practice.jsonl'))}\nwa=[r for r in rows if r['failure']=='wrong_answer']\nfor r in wa[:12]:\n    gold=json.loads(prac[r['id']]['gold_response']); resp=json.loads(r['response'])\n    print(r['family'], r['view'], '| resp', list(resp.get('answer',{}).values()), '| gold', list(gold['answer'].values()))\n```"
+ },
+ {
+  "role": "user",
+  "content": "Output of your code (Python run 176 of 300, 1.2 s):\nrate base | resp ['382.3529411764706'] | gold ['6500/17']\nrate base | resp ['592.22'] | gold ['5330/9']\nrate base | resp ['900'] | gold ['2695/3']\nrate base | resp ['352'] | gold ['6335/18']\nrate base | resp [90.9756] | gold ['3730/41']\nrate base | resp ['352.0'] | gold ['6335/18']\nrate base | resp ['236.3157894736842'] | gold ['4490/19']\nrate paraphrase | resp ['997.7777777777777'] | gold ['8980/9']\nrate paraphrase | resp ['12.7272727273'] | gold ['140/11']\nrate paraphrase | resp ['997.7777777777777'] | gold ['8980/9']\nrate paraphrase | resp ['894.285714'] | gold ['6260/7']\nrate paraphrase | resp ['314.86486486486485'] | gold ['11650/37']\n\n\n[forward passes used: 2 of 10; Python runs used: 176 of 300]"
+ },
+ {
+  "role": "assistant",
+  "content": "```python\nimport json, collections\nfrom fractions import Fraction\nrows=[json.loads(l) for l in open('gen_1.jsonl')]\nprac={r['id']:r for r in (json.loads(l) for l in open('$WSP_ROOT/wsp/practice_v2/practice.jsonl'))}\nwa=[r for r in rows if r['failure']=='wrong_answer']\nclose=0; notclose=0\nex=[]\nfor r in wa:\n    gold=json.loads(prac[r['id']]['gold_response']); resp=json.loads(r['response'])\n    ga=gold['answer']; ra=resp.get('answer',{})\n    if list(ga.keys())!=list(ra.keys()): notclose+=1; continue\n    allclose=True\n    for k in ga:\n        try:\n            gv=float(Fraction(str(ga[k]))); rv=float(Fraction(str(ra[k])))\n            if abs(gv-rv)/max(1e-9,abs(gv))>1e-2: allclose=False\n        except Exception:\n            allclose=False\n    if allclose: close+=1\n    else: notclose+=1; ex.append((r['family'],list(ra.values()),list(ga.values())))\nprint('close(within 1%)', close, 'notclose', notclose)\nfor e in ex[:15]: print(e)\n```"
+ },
+ {
+  "role": "user",
+  "content": "Output of your code (Python run 177 of 300, 0.6 s):\nclose(within 1%) 63 notclose 191\n('rate', ['86.0975609756'], ['3730/41'])\n('rate', ['627.9166666666667'], ['2845/4'])\n('rate', ['95.2'], ['1788'])\n('rate', ['455/6'], ['4550/3'])\n('rate', [44.7], ['1788'])\n('rate', ['50.0'], ['7735/16'])\n('rate', ['31.3'], ['313'])\n('rate', ['100'], ['5330/9'])\n('rate', [56.1666666667], ['1835'])\n('rate', ['88.5365853659'], ['3730/41'])\n('rate', ['89.8048780488'], ['3730/41'])\n('rate', ['627.9166666666667'], ['2845/4'])\n('rate', ['88.53658536585366'], ['3730/41'])\n('affine', ['120696/5'], ['30174/25'])\n('affine', ['1730.6833333333333'], ['103841/6'])\n\n\n[forward passes used: 2 of 10; Python runs used: 177 of 300]"
+ },
+ {
+  "role": "assistant",
+  "content": "```python\nimport json\nrows=[json.loads(l) for l in open('gen_1.jsonl')]\nprac={r['id']:r for r in (json.loads(l) for l in open('$WSP_ROOT/wsp/practice_v2/practice.jsonl'))}\ngold_show=0\nshown=0\nfor r in rows:\n    if r['failure']=='wrong_answer' and r['family']=='affine':\n        gold=json.loads(prac[r['id']]['gold_response']); resp=json.loads(r['response'])\n        print('resp', resp.get('answer'), 'gold', gold['answer'])\n        shown+=1\n        if shown>=8: break\n```"
+ },
+ {
+  "role": "user",
+  "content": "Output of your code (Python run 178 of 300, 0.9 s):\nresp {'x': '2846.393939393939'} gold {'x': '93931/33'}\nresp {'x': '1337.8333333333333'} gold {'x': '8027/6'}\nresp {'x': 1305.2307692307693} gold {'x': '1306'}\nresp {'x': '1337.8333333333333'} gold {'x': '8027/6'}\nresp {'x': '2736.13'} gold {'x': '62931/23'}\nresp {'x': 10311.666666666668} gold {'x': '30935/3'}\nresp {'x': '17306.6666666666666666666666666667'} gold {'x': '51920/3'}\nresp {'x': '2846.393939393939'} gold {'x': '93931/33'}\n\n\n[forward passes used: 2 of 10; Python runs used: 178 of 300]"
+ },
+ {
+  "role": "assistant",
+  "content": "```python\nimport json, collections\nrows=[json.loads(l) for l in open('gen_1.jsonl')]\nprac={r['id']:r for r in (json.loads(l) for l in open('$WSP_ROOT/wsp/practice_v2/practice.jsonl'))}\nfor r in rows:\n    if r['failure'] in ('wrong_facts','wrong_status'):\n        gold=json.loads(prac[r['id']]['gold_response']); resp=json.loads(r['response'])\n        print(r['failure'], r['family'], r['view'], '| resp_st', resp.get('status'), 'gold_st', gold['status'])\n        shown=shown+1 if 'shown' in dir() else 1\n        if shown>=12: break\n```"
+ },
+ {
+  "role": "user",
+  "content": "Output of your code (Python run 179 of 300, 0.9 s):\nwrong_facts rate boundary | resp_st needs_clarification gold_st needs_clarification\nwrong_facts rate boundary | resp_st needs_clarification gold_st needs_clarification\nwrong_facts rate boundary | resp_st needs_clarification gold_st needs_clarification\nwrong_facts rate boundary | resp_st needs_clarification gold_st needs_clarification\n\n\n[forward passes used: 2 of 10; Python runs used: 179 of 300]"
+ },
+ {
+  "role": "assistant",
+  "content": "```python\nimport json, collections\nrows=[json.loads(l) for l in open('gen_1.jsonl')]\nprac={r['id']:r for r in (json.loads(l) for l in open('$WSP_ROOT/wsp/practice_v2/practice.jsonl'))}\nshown=0\nfor r in rows:\n    if r['failure']=='wrong_facts':\n        gold=json.loads(prac[r['id']]['gold_response']); resp=json.loads(r['response'])\n        print(r['family'], r['view'], '| resp facts', resp.get('facts'), '| gold facts', gold['facts'])\n        shown+=1\n        if shown>=10: break\n```"
+ }
+]

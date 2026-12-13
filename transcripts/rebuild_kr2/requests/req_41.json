@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Read the saved candidate's own provenance and inspect reconstruction state without large arrays.\ninfo=json.load(open(WORK+'/candidate_svnorm/info.json'))\nprint('CANDIDATE INFO',json.dumps(info,indent=2))\nfor k in ['targets','cons','methods','projection_stats','results','numres','quant','exact','vals','rel','statsU','outE','energy','e8']:\n    if k in globals():\n        v=globals()[k]\n        if isinstance(v,dict):\n            print(k,'dict keys',list(v.keys())[:20])\n            for kk,vv in list(v.items())[:1]: print(' sample',kk,type(vv),str(vv)[:1800])\n        else: print(k,type(v).__name__,str(v)[:1800])\nprint('edited',edited())\n",
+ "py_run": 41,
+ "turn": 65
+}

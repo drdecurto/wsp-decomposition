@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Inspect the zoo: adapter list and descriptions\nimport json\nprint(type(ADAPTERS), len(ADAPTERS))\nfor a in ADAPTERS:\n    print(a, \"-\", ZOO_INFO[a].get(\"description\", \"\")[:200])\n",
+ "py_run": 98,
+ "turn": 680
+}

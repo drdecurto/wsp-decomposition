@@ -1,0 +1,142 @@
+Output of your code (Python run 7 of 300, 11.4 s):
+normed v2_mined
+normed v2_mined_s1
+normed v2_mined_s2
+normed v2_no_counterfactual
+normed v2_random
+normed v2_random_s1
+normed v2_random_s2
+normed v2_translated
+normed v3_mined
+normed v3_random
+normed v4c_8b_s1
+normed v4c_8b_s2
+normed v4c_8b_s3
+cosined v2_random
+cosined v2_mined
+cosined v4c
+
+By kind:
+               mean_norm  v4c_norm  v2r_norm  v2m_norm  seed_cos
+kind                                                            
+mlp_gate_proj     0.9783    1.0741    0.9590    0.9587    0.1902
+mlp_up_proj       0.9093    0.9711    0.8927    0.8999    0.1631
+mlp_down_proj     0.5712    0.6286    0.5542    0.5553    0.2704
+attn_o_proj       0.4978    0.5329    0.4867    0.4896    0.1567
+attn_q_proj       0.4595    0.4818    0.4530    0.4561    0.0989
+attn_v_proj       0.2304    0.2399    0.2279    0.2278    0.1425
+attn_k_proj       0.2127    0.2171    0.2119    0.2129    0.0606
+
+By layer/kind mean norm:
+kind   attn_k_proj  attn_o_proj  attn_q_proj  attn_v_proj  mlp_down_proj  mlp_gate_proj  mlp_up_proj
+layer                                                                                               
+0            0.163        0.342        0.320        0.162          0.367          0.589        0.600
+1            0.157        0.353        0.318        0.181          0.460          0.621        0.662
+2            0.180        0.375        0.352        0.185          0.403          0.657        0.607
+3            0.166        0.379        0.343        0.187          0.444          0.682        0.719
+4            0.171        0.369        0.374        0.193          0.443          0.837        0.752
+5            0.180        0.367        0.380        0.194          0.412          0.759        0.676
+6            0.172        0.372        0.377        0.193          0.524          0.714        0.668
+7            0.172        0.378        0.378        0.191          0.426          0.752        0.669
+8            0.179        0.413        0.380        0.194          0.439          0.686        0.696
+9            0.180        0.421        0.377        0.204          0.468          0.717        0.740
+10           0.188        0.427        0.416        0.211          0.494          0.742        0.732
+11           0.194        0.452        0.427        0.218          0.528          0.771        0.768
+12           0.194        0.482        0.403        0.230          0.537          0.770        0.755
+13           0.212        0.474        0.426        0.242          0.523          0.796        0.782
+14           0.199        0.467        0.426        0.210          0.546          0.817        0.775
+15           0.202        0.491        0.400        0.226          0.547          0.800        0.795
+16           0.209        0.467        0.441        0.225          0.553          0.824        0.793
+17           0.213        0.527        0.455        0.238          0.603          0.935        0.856
+18           0.208        0.505        0.423        0.228          0.609          0.954        0.852
+19           0.214        0.520        0.438        0.232          0.614          1.009        0.966
+20           0.210        0.488        0.468        0.242          0.585          1.076        0.950
+21           0.223        0.490        0.500        0.222          0.622          1.060        0.946
+22           0.229        0.587        0.513        0.249          0.656          1.223        1.052
+23           0.240        0.557        0.555        0.256          0.671          1.183        1.094
+24           0.248        0.593        0.526        0.267          0.687          1.177        1.107
+25           0.232        0.597        0.534        0.278          0.628          1.224        1.071
+26           0.249        0.635        0.545        0.278          0.603          1.188        1.065
+27           0.263        0.651        0.598        0.274          0.658          1.242        1.130
+28           0.270        0.608        0.585        0.269          0.679          1.284        1.102
+29           0.254        0.486        0.527        0.256          0.680          1.451        1.215
+30           0.274        0.696        0.572        0.283          0.720          1.471        1.236
+31           0.257        0.567        0.571        0.276          0.717          1.279        1.174
+32           0.242        0.583        0.507        0.252          0.641          1.228        1.160
+33           0.232        0.567        0.490        0.246          0.657          1.091        1.089
+34           0.229        0.559        0.503        0.239          0.667          1.276        1.231
+35           0.254        0.679        0.694        0.262          0.751          1.336        1.251
+
+Top norm:
+                                      mean_norm  v4c_norm  v2r_norm  v2m_norm  seed_cos
+name                                                                                   
+model.layers.30.mlp.gate_proj.weight     1.4713    1.5366    1.5040    1.4163    0.3004
+model.layers.29.mlp.gate_proj.weight     1.4509    1.6112    1.4393    1.3921    0.2602
+model.layers.35.mlp.gate_proj.weight     1.3359    1.3833    1.3247    1.3465    0.3104
+model.layers.28.mlp.gate_proj.weight     1.2838    1.4674    1.2490    1.2182    0.2508
+model.layers.31.mlp.gate_proj.weight     1.2789    1.3152    1.2534    1.2547    0.2013
+model.layers.34.mlp.gate_proj.weight     1.2764    1.3434    1.2392    1.2661    0.2790
+model.layers.35.mlp.up_proj.weight       1.2509    1.3159    1.2443    1.2405    0.3012
+model.layers.27.mlp.gate_proj.weight     1.2420    1.4362    1.2093    1.2102    0.2308
+model.layers.30.mlp.up_proj.weight       1.2360    1.3422    1.2269    1.2157    0.2004
+model.layers.34.mlp.up_proj.weight       1.2315    1.2792    1.2262    1.2223    0.2964
+model.layers.32.mlp.gate_proj.weight     1.2276    1.2335    1.2224    1.2195    0.1968
+model.layers.25.mlp.gate_proj.weight     1.2235    1.4127    1.2097    1.2027    0.2839
+model.layers.22.mlp.gate_proj.weight     1.2226    1.3977    1.2032    1.2041    0.3287
+model.layers.29.mlp.up_proj.weight       1.2154    1.3119    1.1864    1.2082    0.2185
+model.layers.26.mlp.gate_proj.weight     1.1878    1.3625    1.1741    1.1776    0.2473
+model.layers.23.mlp.gate_proj.weight     1.1833    1.4005    1.1533    1.1454    0.2723
+model.layers.24.mlp.gate_proj.weight     1.1770    1.3667    1.1513    1.1461    0.2486
+model.layers.31.mlp.up_proj.weight       1.1739    1.2117    1.1613    1.1531    0.1695
+model.layers.32.mlp.up_proj.weight       1.1604    1.2238    1.1264    1.1594    0.2023
+model.layers.27.mlp.up_proj.weight       1.1302    1.2387    1.1179    1.1238    0.1922
+model.layers.24.mlp.up_proj.weight       1.1067    1.3003    1.0518    1.0594    0.2189
+model.layers.28.mlp.up_proj.weight       1.1017    1.1669    1.0848    1.1038    0.1477
+model.layers.23.mlp.up_proj.weight       1.0940    1.1983    1.0673    1.0858    0.2707
+model.layers.33.mlp.gate_proj.weight     1.0906    1.1317    1.0619    1.0740    0.1547
+model.layers.33.mlp.up_proj.weight       1.0895    1.1223    1.0825    1.0935    0.1746
+model.layers.20.mlp.gate_proj.weight     1.0761    1.2827    1.0283    1.0234    0.2489
+model.layers.25.mlp.up_proj.weight       1.0711    1.1871    1.0385    1.0444    0.1969
+model.layers.26.mlp.up_proj.weight       1.0652    1.1762    1.0403    1.0619    0.1940
+model.layers.21.mlp.gate_proj.weight     1.0604    1.2753    1.0122    1.0254    0.2276
+model.layers.22.mlp.up_proj.weight       1.0517    1.1637    1.0151    1.0263    0.2402
+model.layers.19.mlp.gate_proj.weight     1.0088    1.1778    0.9628    0.9645    0.1998
+model.layers.19.mlp.up_proj.weight       0.9661    1.0867    0.9441    0.9427    0.1999
+
+Top norm*cos:
+                                         mean_norm  seed_cos  signal
+name                                                                
+model.layers.30.mlp.gate_proj.weight        1.4713    0.3004  0.4420
+model.layers.35.mlp.gate_proj.weight        1.3359    0.3104  0.4147
+model.layers.22.mlp.gate_proj.weight        1.2226    0.3287  0.4019
+model.layers.29.mlp.gate_proj.weight        1.4509    0.2602  0.3776
+model.layers.35.mlp.up_proj.weight          1.2509    0.3012  0.3768
+model.layers.34.mlp.up_proj.weight          1.2315    0.2964  0.3650
+model.layers.34.mlp.gate_proj.weight        1.2764    0.2790  0.3562
+model.layers.25.mlp.gate_proj.weight        1.2235    0.2839  0.3474
+model.layers.23.mlp.gate_proj.weight        1.1833    0.2723  0.3222
+model.layers.28.mlp.gate_proj.weight        1.2838    0.2508  0.3220
+model.layers.35.mlp.down_proj.weight        0.7513    0.3957  0.2973
+model.layers.23.mlp.up_proj.weight          1.0940    0.2707  0.2962
+model.layers.26.mlp.gate_proj.weight        1.1878    0.2473  0.2937
+model.layers.24.mlp.gate_proj.weight        1.1770    0.2486  0.2927
+model.layers.27.mlp.gate_proj.weight        1.2420    0.2308  0.2867
+model.layers.31.mlp.down_proj.weight        0.7175    0.3806  0.2730
+model.layers.20.mlp.gate_proj.weight        1.0761    0.2489  0.2678
+model.layers.29.mlp.up_proj.weight          1.2154    0.2185  0.2655
+model.layers.31.mlp.gate_proj.weight        1.2789    0.2013  0.2574
+model.layers.22.mlp.up_proj.weight          1.0517    0.2402  0.2526
+model.layers.30.mlp.up_proj.weight          1.2360    0.2004  0.2477
+model.layers.24.mlp.up_proj.weight          1.1067    0.2189  0.2423
+model.layers.30.mlp.down_proj.weight        0.7203    0.3359  0.2420
+model.layers.32.mlp.gate_proj.weight        1.2276    0.1968  0.2416
+model.layers.21.mlp.gate_proj.weight        1.0604    0.2276  0.2413
+model.layers.32.mlp.up_proj.weight          1.1604    0.2023  0.2347
+model.layers.23.mlp.down_proj.weight        0.6711    0.3386  0.2272
+model.layers.30.self_attn.o_proj.weight     0.6963    0.3220  0.2242
+model.layers.27.mlp.up_proj.weight          1.1302    0.1922  0.2172
+model.layers.17.mlp.down_proj.weight        0.6027    0.3596  0.2167
+model.layers.25.mlp.up_p
+[output cut at 10,000 characters]
+
+[forward passes used: 1 of 10; Python runs used: 7 of 300]

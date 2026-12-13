@@ -1,0 +1,1 @@
+<|content_invoke_tool_json|>{"name":"python","args":{"code":"import json, os, sys\npath = \"$WSP_ROOT/wsp/practice_v2/stats.json\"\nwith open(path) as f: stats = json.load(f)\nprint(stats)\n"}}<|end_message|>

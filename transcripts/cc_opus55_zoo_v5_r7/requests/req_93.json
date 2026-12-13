@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# cwd is the work folder; summarize gen files to recover pass 8/9 results\nW='.'\nprint(sorted(os.listdir(W)))\nfor f in sorted(glob.glob('gen_*.jsonl')):\n    rows=[json.loads(l) for l in open(f)]\n    r0=rows[0]; ck=[k for k in r0 if 'correct' in k or 'grade' in k]\n    c=sum(1 for r in rows if (r.get('correct') if 'correct' in r else (r.get('grade') or {}).get('correct')))\n    print(f,len(rows),c,ck)\nprint(open('notes.md').read()[-800:])\n",
+ "py_run": 83,
+ "turn": 93
+}

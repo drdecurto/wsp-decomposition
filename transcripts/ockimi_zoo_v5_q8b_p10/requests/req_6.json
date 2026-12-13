@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Correct workspace paths, then summarize generated statuses and representative failures without long transcripts.\nROOT=os.getcwd(); WORK=ROOT\n# Preserve diagnostic inputs at the actual work root too.\nfor fn in ['panel1_ids.json','hold_groups.json','notes.md']:\n    src=ROOT+'/runs/ockimi_zoo_v5_q8b_p10/work/'+fn\n    if os.path.exists(src):\n        import shutil; shutil.copy2(src,ROOT+'/'+fn)\ngen=[json.loads(x) for x in open(ROOT+'/gen_1.jsonl')]\nbyid={r['id']:r for r in rows}\nprint('keys',list(gen[0]));\nfor k in gen[0]:\n    if k not in ['text','prompt','messages']: print(k,repr(gen[0][k])[:250])\nprint('text',gen[0].get('text','')[:300])\nshown=0\nfor g in gen:\n    if not g.get('correct',False) and shown<10:\n        r=byid[g['id']]\n        print('\\n',r['family'],r['language'],r['view'],'grade',g.get('failure'),g.get('failures'),'OUT',g.get('text','')[:240].replace('\\n',' '),'GOLD',r['gold_response'][:240])\n        shown+=1\n",
+ "py_run": 5,
+ "turn": 7
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Re-create render() and verify against a stored text\ndef render(msgs):\n    s=''.join(f\"<|im_start|>{m['role']}\\n{m['content']}<|im_end|>\\n\" for m in msgs)\n    return s+\"<|im_start|>assistant\\n<think>\\n\\n</think>\\n\\n\"\ncands=[i for i in dev512 if render(byid[i]['prompt']) == base]\nprint(cands[:3], len(G))\n",
+ "py_run": 43,
+ "turn": 49
+}

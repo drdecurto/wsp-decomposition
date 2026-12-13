@@ -1,0 +1,14 @@
+Output of your code (Python run 40 of 300, 0.3 s):
+$WSP_ROOT/wsp/runs/ockimi_zoo_v5_r7/work True []
+$WSP_ROOT/runs/ockimi_zoo_v5_r7/work False []
+runs/ockimi_zoo_v5_r7/work True ['group_splits.json']
+selected work $WSP_ROOT/wsp/runs/ockimi_zoo_v5_r7/work
+n/unique 512 512 overlap used 0 groups 8
+only held-out groups split file elsewhere
+languages {'zh-cn': 40, 'ru': 39, 'zh-tw': 40, 'ar': 39, 'es': 39, 'fr': 40, 'pt': 39, 'eu': 40, 'de': 39, 'en': 40, 'ca': 39, 'it': 39, 'lb': 39}
+views {'context_business': 57, 'base': 57, 'boundary': 57, 'counterfactual': 56, 'distractor': 57, 'paraphrase': 57, 'units': 57, 'context_academic': 57, 'expansion': 57}
+families {'rate': 146, 'product': 104, 'energy': 117, 'affine': 145}
+current edit ['model.layers.35.mlp.down_proj.weight', 'model.layers.35.mlp.gate_proj.weight', 'model.layers.35.mlp.up_proj.weight', 'model.layers.35.self_attn.o_proj.weight', 'model.layers.35.self_attn.v_proj.weight']
+
+
+[forward passes used: 9 of 10; Python runs used: 40 of 300]

@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "wrong_answer sub-analysis:\n  wrong_value: 326\n\n### right_value_wrong_format ###\n\n### wrong_value ###\n  family=variance view=expansion lang=ar\n  model answer: {'variance': '16624.666666666666'}\n  gold answer:   {'variance': '58526'}\n  family=affine view=context_business lang=ar\n  model answer: {'x': '10311.666666666666'}\n  gold answer:   {'x': '30935/3'}\n  family=variance view=base lang=fr\n  model answer: {'variance': '113333.44444444444'}\n  gold answer:   {'variance': '3474398/9'}\n\n### answer_keys_mismatch ###\n\n",
+ "seconds": 0.9
+}

@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "22 480\nTraceback (most recent call last):\n  File \"$WSP_ROOT/wsp/h/kernel_server.py\", line 160, in run_cell\n    exec(compile(tree, \"<cell>\", \"exec\"), G)\n  File \"<cell>\", line 8, in <module>\nNameError: name 'bprefix' is not defined\n",
+ "seconds": 0.6
+}

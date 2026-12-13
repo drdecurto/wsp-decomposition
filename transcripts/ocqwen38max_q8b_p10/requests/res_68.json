@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "slash 15ff2f261941ba06a06c3d38 last token: None target: /\nslash 682846bf0cd1bf39cf495567 last token: None target: /\nslash 909c2090355ea89312f08c78 last token: None target: /\nint_quote 37fa0cd76b110469f140416d last token: None target: \"\nint_quote c41d9c633a5e5e207384b776 last token: None target: \"\nint_quote 10408a46f75412f5981c0838 last token: None target: \"\nnull f47146178470c028cb33c149 last token: None target: null\nnull 89000c965ee8bc7998f93e03 last token: None target: null\nnull 9f378ba150f59603ea68d7ef last token: None target: null\nfact_quote 9c17fc07003c3f49a533ec54 last token: None target: \"\nfact_quote 65b16012bac959bc21b683c5 last token: None target: \"\nfact_quote 0d8905c5e26ef51fb2db5553 last token: None target: \"\n",
+ "seconds": 0.3
+}

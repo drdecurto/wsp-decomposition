@@ -1,0 +1,22 @@
+Output of your code (Python run 82 of 300, 0.3 s):
+MemTotal:       527937132 kB
+MemFree:        432624360 kB
+MemAvailable:   446526596 kB
+Buffers:           12272 kB
+Cached:         20288552 kB
+SwapCached:         6724 kB
+Active:         53185568 kB
+Inactive:        4729196 kB
+Active(anon):   34337976 kB
+Inactive(anon):  4497532 kB
+Active(file):   18847592 kB
+Inactive(file):   231664 kB
+Unevictable:    20974604 kB
+Mlocked:        20971532 kB
+SwapTotal:       3905532 kB
+SwapFree:        2238776 kB
+Zswap:                 0 kB
+Zswapped:            
+
+
+[forward passes used: 1 of 10; Python runs used: 82 of 300]

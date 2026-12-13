@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Reconstruct session state: list work folder tree with sizes, then print notes.md and key JSON summaries\nimport os, json\nW='$WSP_ROOT/wsp/runs/ocglm53_q8b_p10/work'\ndef walk(d, prefix=''):\n    for e in sorted(os.listdir(d)):\n        p=os.path.join(d,e)\n        if os.path.isdir(p):\n            print(prefix+e+'/')\n            if prefix.count('  ')<2: walk(p, prefix+'  ')\n        else:\n            print(prefix+e+f'  {os.path.getsize(p)/1e6:.2f}MB')\nwalk(W)\nprint('='*60)\nn=os.path.join(W,'notes.md')\nif os.path.exists(n):\n    print(open(n).read())\n",
+ "py_run": 197,
+ "turn": 230
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Diagnose adapter factor sharing and build a denoising criterion: retain output directions reproduced across seeds/recipes.\nimport torch, numpy as np, pandas as pd, json, collections, math\nnames8=[m['name'] for m in meta]\nrec6=['v2_mined','v2_random','v2_translated','v2_no_counterfactual','v3_mined','v3_random']\nfor name in names8:\n    B0,A0,s0=adapter_factors('v2_mined',name)\n    print('\\n',name)\n    for a in rec6[1:]:\n        B,A,s=adapter_factors(a,name)\n        print(a,'Amaxdiff',round((A-A0).abs().max().item(),5),'Acos',round(torch.nn.functional.cosine_similarity(A.flatten(),A0.flatten(),dim=0).item(),4),end='; ')\n    print()\n    # output-subspace reproducibility across independent mined seeds and mixed-recipe seeds\n    ds=[adapter_delta(a,name) for a in ['v2_mined','v2_mined_s1','v2_mined_s2','v4c_8b_s1','v4c_8b_s2','v4c_8b_s3']]\n    d0=ds[0]\n    C=sum((d/d.norm())@(d/d.norm()).T for d in ds)\n    ev,U=torch.linalg.eigh(C)\n    U=U[:,torch.argsort(ev,descending=True)]\n    for k in [2,4,8]:\n        proj=U[:,:k]@(U[:,:k].T@d0)\n        print('k',k,'d0 energy',round((proj.norm()/d0.norm()).item()**2,3),'relative retained norm',round((proj.norm()/d0.norm()).item(),3),end='; ')\n    print()\n",
+ "py_run": 34,
+ "turn": 42
+}

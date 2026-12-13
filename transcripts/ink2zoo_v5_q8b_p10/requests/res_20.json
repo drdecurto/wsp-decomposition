@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "MemTotal:       527937132 kB\nMemFree:        434215736 kB\nMemAvailable:   448114796 kB\nn ts 252\nmodel.layers.0.mlp.down_proj.weight (4096, 16) (16, 12288) torch.float32 torch.float32\nmodel.layers.0.mlp.gate_proj.weight (12288, 16) (16, 4096) torch.float32 torch.float32\nmodel.layers.0.mlp.up_proj.weight (12288, 16) (16, 4096) torch.float32 torch.float32\nmodel.layers.0.self_attn.k_proj.weight (1024, 16) (16, 4096) torch.float32 torch.float32\nmodel.layers.0.self_attn.o_proj.weight (4096, 16) (16, 4096) torch.float32 torch.float32\nmodel.layers.0.self_attn.q_proj.weight (4096, 16) (16, 4096) torch.float32 torch.float32\nmodel.layers.0.self_attn.v_proj.weight (1024, 16) (16, 4096) torch.float32 torch.float32\nmodel.layers.1.mlp.down_proj.weight (4096, 16) (16, 12288) torch.float32 torch.float32\nmodel.layers.1.mlp.gate_proj.weight (12288, 16) (16, 4096) torch.float32 torch.float32\nmodel.layers.1.mlp.up_proj.weight (12288, 16) (16, 4096) torch.float32 torch.float32\n",
+ "seconds": 0.6
+}

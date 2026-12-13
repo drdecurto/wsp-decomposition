@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "['hidden_L8.npy', 'mlp_act_L22.npy', 'mlp_act_L20.npy', 'hidden_L22.npy', 'topk_ids.npy', 'token_logprobs.npy', 'meta.json', 'topk_logprobs.npy', 'mlp_act_L16.npy', 'mlp_act_L18.npy', 'hidden_L20.npy', 'hidden_L26.npy', 'hidden_L24.npy', 'mlp_act_L14.npy', 'hidden_L28.npy', 'hidden_L12.npy', 'mlp_act_L12.npy', 'hidden_L16.npy', 'hidden_L18.npy']\n{'n_texts': 778, 'n_tokens': (778, [211, 217, 252]), 'pool': 'last', 'files': (18, ['token_logprobs.npy', 'topk_ids.npy', 'topk_logprobs.npy']), 'note': 'token_logprobs[i, t] = log p(token t+1 | tokens <= t) (length n-1); topk_*[i, t] = top-k next tokens after position t, for every position t < n incl. the last; right-padded'}\n[0, 4, 8, 12, 14, 16, 18, 20, 22, 24] 28 109.05741\n[211, 217, 252, 210, 213, 243, 234, 242, 263, 234, 211, 265, 270, 245, 225, 232, 235, 224, 266, 284, 254, 267, 263, 305, 198, 273, 280, 215, 211, 222, 246, 270, 288, 228, 212, 246, 238, 275, 189, 309, 206, 293, 241, 210, 239, 251, 252, 235, 242, 251, 222, 250, 308, 232, 245, 271, 289, 258, 251, 287,\n",
+ "seconds": 0.3
+}

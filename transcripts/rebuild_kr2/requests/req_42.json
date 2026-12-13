@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Recover the earlier derivation from live helper functions and compact tensor shapes.\nimport inspect, dis\nfor fn in ['projection_stats','statsU']:\n    f=globals()[fn]\n    try: print(fn,inspect.getsource(f))\n    except Exception as e:\n        print(fn,'no source',e); dis.dis(f)\nprint('\\nvariant_metrics2 full')\nvm2=json.load(open(WORK+'/variant_metrics2.json'))\nfor n in targets: print(n,vm2[n])\nprint('\\nlive tensor shapes')\nfor k,v in list(globals().items()):\n    if torch.is_tensor(v): print(k,tuple(v.shape),v.dtype,float(v.norm()) if v.numel()<100000000 else 'large')\n    elif isinstance(v,dict) and k in ['rep','allvar','Ds_small','Mavg','Sdouble','weights','Sunitmean']:\n        print(k,'dict',[(kk,tuple(vv.shape) if torch.is_tensor(vv) else type(vv).__name__) for kk,vv in list(v.items())[:3]])\nprint('\\nhistory?', [k for k in globals() if k in ['_ih','In','Out','_oh']])\nif '_ih' in globals(): print('\\n'.join(globals()['_ih'][-10:])[:7000])\n",
+ "py_run": 42,
+ "turn": 66
+}

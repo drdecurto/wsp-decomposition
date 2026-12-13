@@ -1,0 +1,14 @@
+Output of your code (Python run 40 of 300, 2.1 s):
+36d34ecd5c0c899e156128ec affine en base comp_tokens 44 gold {"answer":{"x":"1309/4"},"explanation":"The result follows from the stated data and constraints.","facts":{"a":"20","b":"6545"},"status":"solved"}
+  tokens excerpt: ['{"', 'answer', '":{"', 'x', '":"', '1', '3', '0', '9', '/', '4', '"},"', 'ex', 'planation', '":"', 'The', ' result', ' follows', ' from', ' the', ' stated', ' data', ' and', ' constraints', '.","', 'facts', '":{"', 'a', '":"', '2']
+1794b7aa877f832ae07dffb0 affine en counterfactual comp_tokens 44 gold {"answer":{"x":"6955/2"},"explanation":"The result follows from the stated data and constraints.","facts":{"a":"8","b":"27820"},"status":"solved"}
+  tokens excerpt: ['{"', 'answer', '":{"', 'x', '":"', '6', '9', '5', '5', '/', '2', '"},"', 'ex', 'planation', '":"', 'The', ' result', ' follows', ' from', ' the', ' stated', ' data', ' and', ' constraints', '.","', 'facts', '":{"', 'a', '":"', '8']
+73d5521c59c859e83bb7ebaa rate en boundary comp_tokens 37 gold {"answer":{},"explanation":"A unique answer requires the missing information or convention.","facts":{"distance_km":null,"duration_h":"8"},"status":"needs_clari
+  tokens excerpt: ['{"', 'answer', '":', '{}', ',"', 'ex', 'planation', '":"', 'A', ' unique', ' answer', ' requires', ' the', ' missing', ' information', ' or', ' convention', '.","', 'facts', '":{"', 'distance', '_km', '":', 'null', ',"', 'duration', '_h', '":"', '8', '"},"']
+0c803c8a2e547f3a1085718f rate en boundary comp_tokens 37 gold {"answer":{},"explanation":"A unique answer requires the missing information or convention.","facts":{"distance_km":null,"duration_h":"8"},"status":"needs_clari
+  tokens excerpt: ['{"', 'answer', '":', '{}', ',"', 'ex', 'planation', '":"', 'A', ' unique', ' answer', ' requires', ' the', ' missing', ' information', ' or', ' convention', '.","', 'facts', '":{"', 'distance', '_km', '":', 'null', ',"', 'duration', '_h', '":"', '8', '"},"']
+
+saved 4
+
+
+[forward passes used: 3 of 10; Python runs used: 40 of 300]

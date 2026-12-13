@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json, collections\n\n# load practice data\nP = {}\nwith open(\"$WSP_ROOT/wsp/practice/practice.jsonl\") as f:\n    for line in f:\n        d = json.loads(line)\n        P[d[\"id\"]] = d\nprint(\"practice rows:\", len(P))\n\nW = \"$WSP_ROOT/wsp/runs/glm53_q8b_p10/work\"\nrows = [json.loads(l) for l in open(W + \"/gen_1.jsonl\")]\n\n# for each row, compare gold vs generated structure\n# Look at examples of each failure type: wrong_answer, wrong_facts, wrong_status, cut_at_max_tokens\ndef show(r):\n    p = P[r[\"id\"]]\n    print(\"=\"*80)\n    print(f\"id={r['id'][:12]} family={r['family']} view={r['view']} lang={r['language']}\")\n    print(f\"gold response: {p['gold_response'][:500]}\")\n    print(f\"model response: {r['response'][:500]}\")\n    print(f\"finish_reason: {r['finish_reason']}, completion_tokens={r['completion_tokens']}\")\n    print()\n\nfor f in [\"wrong_answer\", \"wrong_facts\", \"wrong_status\", \"cut_at_max_tokens\"]:\n    print(f\"\\n\\n########## FAILURE: {f} ##########\")\n    seen = set()\n    for r in rows:\n        if r.get(\"failure\") == f and r[\"family\"] not in seen:\n            seen.add(r[\"family\"])\n            show(r)\n        if len(seen) >= 4:\n            break\n",
+ "py_run": 87,
+ "turn": 145
+}

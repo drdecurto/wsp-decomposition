@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "for a in ADAPTERS:\n    try:\n        desc = ZOO_INFO[a]['description']\n    except Exception as e:\n        desc = f'ERR {e}'\n    print('==', a, ':', desc)\n",
+ "py_run": 113,
+ "turn": 134
+}

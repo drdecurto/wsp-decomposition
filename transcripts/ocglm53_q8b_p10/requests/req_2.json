@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Full example: system, user, world, gold (short prints)\nimport json\nrows=[json.loads(l) for l in open('$WSP_ROOT/wsp/practice/practice.jsonl')]\nex=next(r for r in rows if r['view']=='base' and r['language']=='en' and r['family']=='rate')\nprint('ID',ex['id'],'GID',ex['group_id'])\nprint('NMSG',len(ex['prompt']),[m['role'] for m in ex['prompt']])\nprint('=== SYS (first 600) ===');print(ex['prompt'][0]['content'][:600])\nprint('=== SYS (last 900) ===');print(ex['prompt'][0]['content'][-900:])\nprint('=== USER ===');print(ex['prompt'][1]['content'][:900])\nprint('=== WORLD ===');print(json.dumps(ex['world'],ensure_ascii=False)[:400])\nprint('=== GOLD ===');print(json.dumps(ex['gold_response'],ensure_ascii=False)[:600])\n",
+ "py_run": 2,
+ "turn": 3
+}

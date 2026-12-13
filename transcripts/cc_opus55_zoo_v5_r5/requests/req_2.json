@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: work dir path is relative to a different cwd; locate it\nimport glob\nprint(os.getcwd())\nprint(glob.glob('**/cc_opus55_zoo_v5_r5/work', recursive=False)[:5])\nfor base in [os.getcwd(), '$WSP_ROOT', '$WSP_ROOT/wsp']:\n    p=os.path.join(base,'runs/cc_opus55_zoo_v5_r5/work'); print(p, os.path.exists(p))\n",
+ "py_run": 2,
+ "turn": 2
+}

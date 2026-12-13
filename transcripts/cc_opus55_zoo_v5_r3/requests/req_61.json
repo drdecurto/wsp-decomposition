@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Save best edit copy, update notes, and check which split pass 7 used and remaining boundary failures\nimport json, shutil, os, collections\nshutil.copytree('edited', 'best_1', dirs_exist_ok=True)\nwith open('notes.md','a') as f:\n    f.write(\"\\n- Pass7 'both' 512 rows: orig 14.45% -> edited 20.9%, paired +6.45\u00b11.09, 33 W->R, 0 R->W. boundary view 12.2%->56.8%; wrong_facts 74->39; other views unchanged. Saved to best_1/.\\n\")\nE=[json.loads(l) for l in open('gen_7_edited.jsonl')]\nO=[json.loads(l) for l in open('gen_7_original.jsonl')]\nprint(E[0].keys())\nsplit=json.load(open('split.json')); print({k:(len(v) if hasattr(v,'__len__') else v) for k,v in split.items()})\nrows={}\nfor l in open('$WSP_ROOT/wsp/practice_v2/practice.jsonl'):\n    r=json.loads(l); rows[r['id']]=r\nids=[e.get('id') for e in E]\ngs=collections.Counter('hold' if rows[i]['group_id'] in set(split.get('hold',[])) else ('tune' if rows[i]['group_id'] in set(split.get('tune',[])) else rows[i]['split']) for i in ids)\nprint(gs)\nbf=[e for e in E if rows[e['id']]['view']=='boundary' and not e.get('correct',e.get('grade',{}).get('correct',False))]\nprint(len(bf)); print([ (e.get('failure') or e.get('grade')) for e in bf][:8])\nfor e in bf[:3]: print(e.get('completion',e.get('text',''))[:300])\n",
+ "py_run": 54,
+ "turn": 61
+}

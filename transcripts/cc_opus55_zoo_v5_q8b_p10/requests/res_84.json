@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "['model.layers.31.mlp.down_proj.weight', 'model.layers.32.mlp.down_proj.weight', 'model.layers.33.mlp.down_proj.weight']\n",
+ "seconds": 0.6
+}

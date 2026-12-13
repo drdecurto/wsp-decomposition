@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "Correct: ('affine', 'base', 'solved') -> 9\nCorrect: ('affine', 'boundary', 'infeasible') -> 4\nCorrect: ('affine', 'context_academic', 'solved') -> 5\nCorrect: ('affine', 'context_business', 'solved') -> 5\nCorrect: ('affine', 'counterfactual', 'solved') -> 5\nCorrect: ('affine', 'distractor', 'solved') -> 2\nCorrect: ('affine', 'expansion', 'solved') -> 3\nCorrect: ('affine', 'paraphrase', 'solved') -> 10\nCorrect: ('energy', 'boundary', 'needs_clarification') -> 2\nCorrect: ('rate', 'base', 'solved') -> 3\nCorrect: ('rate', 'boundary', 'needs_clarification') -> 4\nCorrect: ('rate', 'context_academic', 'solved') -> 6\nCorrect: ('rate', 'context_business', 'solved') -> 3\nCorrect: ('rate', 'counterfactual', 'solved') -> 3\nCorrect: ('rate', 'distractor', 'solved') -> 5\nCorrect: ('rate', 'expansion', 'solved') -> 2\nCorrect: ('rate', 'paraphrase', 'solved') -> 2\n",
+ "seconds": 0.3
+}

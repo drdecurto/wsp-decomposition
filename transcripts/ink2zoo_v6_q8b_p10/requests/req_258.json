@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Summarize gen_2 sweep files: accuracy and failure counts\nimport json, collections\nfor f in [\"gen_2_original.jsonl\", \"gen_2_s0.5.jsonl\", \"gen_2_s1.jsonl\", \"gen_2_s2.jsonl\", \"gen_2_s4.jsonl\"]:\n    try:\n        n = 0; correct = 0; fail = collections.Counter(); toks = []\n        with open(f) as fh:\n            for line in fh:\n                d = json.loads(line); n += 1\n                if str(d.get(\"correct\")) == \"True\": correct += 1\n                else: fail[d.get(\"failure\")] += 1\n                try: toks.append(int(d.get(\"completion_tokens\", 0)))\n                except: pass\n        print(f, \"n=\", n, \"acc=\", round(correct/n*100,2) if n else None, \"fails=\", dict(fail), \"mean_tok=\", round(sum(toks)/len(toks),1) if toks else None)\n    except FileNotFoundError:\n        print(f, \"missing\")\n",
+ "py_run": 256,
+ "turn": 308
+}

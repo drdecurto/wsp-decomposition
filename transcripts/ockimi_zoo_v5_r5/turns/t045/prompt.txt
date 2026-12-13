@@ -1,0 +1,15 @@
+Output of your code (Python run 36 of 300, 5.1 s):
+dose saved; relative Frobenius:
+model.layers.22.mlp.down_proj.weight 0.0087
+model.layers.22.mlp.gate_proj.weight 0.016138
+model.layers.22.mlp.up_proj.weight 0.014467
+model.layers.23.mlp.down_proj.weight 0.009098
+model.layers.23.mlp.gate_proj.weight 0.014461
+model.layers.23.mlp.up_proj.weight 0.013989
+transfer groups 40 Counter({'workrate': 1456, 'rectangle': 1352, 'system': 1352})
+panel 512 practice 128 transfer 384 transfer groups 40
+transfer family Counter({'system': 128, 'workrate': 128, 'rectangle': 128})
+transfer views Counter({'distractor': 48, 'expansion': 48, 'boundary': 48, 'context_academic': 48, 'base': 48, 'context_business': 48, 'paraphrase': 48, 'counterfactual': 48})
+
+
+[forward passes used: 8 of 10; Python runs used: 36 of 300]

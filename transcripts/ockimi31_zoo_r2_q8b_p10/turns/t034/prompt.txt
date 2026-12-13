@@ -1,0 +1,414 @@
+Output of your code (Python run 27 of 300, 0.6 s):
+adapter_B_alignment.csv
+adapter_contrasts.csv
+adapter_cosines.csv
+adapter_norms.csv
+consensus_alignment.csv
+edit1_meta.json
+edit2_meta.json
+edit2_saved
+edit3_v4_meta.json
+edit3_v4_saved
+edit4_distributed_meta.json
+edit4_saved
+edited
+fwd_4
+gen_1.jsonl
+gen_2_original.jsonl
+gen_2_s-1.jsonl
+gen_2_s0.5.jsonl
+gen_2_s1.jsonl
+gen_2_s2.jsonl
+gen_2_s4.jsonl
+gen_3_original.jsonl
+gen_3_s-1.jsonl
+gen_3_s0.5.jsonl
+gen_3_s1.jsonl
+gen_3_s2.jsonl
+gen_3_s4.jsonl
+gen_5_original.jsonl
+gen_5_s-1.jsonl
+gen_5_s0.5.jsonl
+gen_5_s1.jsonl
+gen_5_s2.jsonl
+gen_5_s4.jsonl
+gen_6_original.jsonl
+gen_6_s-1.jsonl
+gen_6_s0.5.jsonl
+gen_6_s1.jsonl
+gen_6_s2.jsonl
+gen_6_s4.jsonl
+notes.md
+panel_confirm.json
+panel_dev128.json
+panel_groups.json
+panel_initial.json
+sameA_recipe_cos.csv
+split_groups.json
+tf4_metrics.csv
+tf_dev_items.json
+
+ $WSP_ROOT/wsp/runs/ockimi31_zoo_r2_q8b_p10/work/fwd_4 ['hidden_L30.npy', 'mlp_act_L34.npy', 'hidden_L36.npy', 'hidden_L35.npy', 'mlp_act_L29.npy', 'topk_ids.npy', 'token_logprobs.npy', 'meta.json', 'mlp_act_L30.npy', 'mlp_act_L35.npy', 'topk_logprobs.npy', 'hidden_L0.npy', 'hidden_L34.npy', 'hidden_L18.npy']
+{
+ "n_texts": 252,
+ "n_tokens": [
+  283,
+  418,
+  320,
+  453,
+  278,
+  353,
+  312,
+  371,
+  315,
+  261,
+  337,
+  358,
+  504,
+  327,
+  443,
+  300,
+  352,
+  349,
+  664,
+  259,
+  412,
+  256,
+  420,
+  303,
+  536,
+  331,
+  453,
+  296,
+  320,
+  263,
+  328,
+  335,
+  433,
+  301,
+  391,
+  294,
+  475,
+  215,
+  294,
+  356,
+  486,
+  347,
+  586,
+  282,
+  386,
+  267,
+  371,
+  313,
+  390,
+  292,
+  409,
+  298,
+  354,
+  378,
+  308,
+  383,
+  310,
+  324,
+  265,
+  341,
+  317,
+  383,
+  326,
+  439,
+  343,
+  468,
+  270,
+  368,
+  263,
+  323,
+  267,
+  346,
+  274,
+  417,
+  240,
+  321,
+  332,
+  442,
+  265,
+  339,
+  374,
+  526,
+  214,
+  266,
+  294,
+  453,
+  390,
+  555,
+  270,
+  329,
+  361,
+  416,
+  265,
+  335,
+  313,
+  399,
+  257,
+  321,
+  306,
+  531,
+  348,
+  631,
+  251,
+  377,
+  284,
+  376,
+  275,
+  293,
+  283,
+  386,
+  226,
+  294,
+  337,
+  599,
+  242,
+  278,
+  357,
+  461,
+  306,
+  462,
+  380,
+  574,
+  343,
+  457,
+  275,
+  354,
+  356,
+  440,
+  297,
+  374,
+  253,
+  319,
+  419,
+  267,
+  384,
+  279,
+  349,
+  240,
+  268,
+  315,
+  394,
+  275,
+  449,
+  268,
+  302,
+  299,
+  382,
+  309,
+  365,
+  323,
+  383,
+  399,
+  653,
+  260,
+  435,
+  270,
+  324,
+  290,
+  360,
+  331,
+  591,
+  249,
+  298,
+  362,
+  274,
+  405,
+  313,
+  388,
+  296,
+  341,
+  279,
+  666,
+  293,
+  364,
+  309,
+  467,
+  282,
+  341,
+  340,
+  428,
+  323,
+  458,
+  301,
+  401,
+  402,
+  517,
+  284,
+  379,
+  309,
+  397,
+  332,
+  467,
+  241,
+  310,
+  302,
+  499,
+  218,
+  308,
+  268,
+  584,
+  273,
+  293,
+  319,
+  459,
+  282,
+  347,
+  263,
+  482,
+  293,
+  421,
+  355,
+  430,
+  237,
+  261,
+  340,
+  566,
+  298,
+  388,
+  391,
+  443,
+  257,
+  369,
+  335,
+  420,
+  316,
+  429,
+  322,
+  441,
+  283,
+  456,
+  291,
+  361,
+  248,
+  337,
+  315,
+  401,
+  340,
+  497,
+  325,
+  415,
+  320,
+  422,
+  292,
+  385,
+  290,
+  384,
+  289,
+  393,
+  235,
+  423,
+  282,
+  360
+ ],
+ "pool": "last",
+ "files": [
+  "token_logprobs.npy",
+  "topk_ids.npy",
+  "topk_logprobs.npy",
+  "hidden_L0.npy",
+  "hidden_L18.npy",
+  "hidden_L30.npy",
+  "hidden_L34.npy",
+  "hidden_L35.npy",
+  "hidden_L36.npy",
+  "mlp_act_L29.npy",
+  "mlp_act_L30.npy",
+  "mlp_act_L34.npy",
+  "mlp_act_L35.npy"
+ ],
+ "note": "token_logprobs[i, t] = log p(token t+1 | tokens <= t) (length n-1); topk_*[i, t] = top-k next tokens after position t, for every position t < n incl. the last; right-padded"
+}
+$WSP_ROOT/wsp/runs/ockimi31_zoo_r2_q8b_p10/work/edit1_meta.json [
+  {
+    "name": "model.layers.34.mlp.gate_proj.weight",
+    "rank": 8,
+    "delta_fro": 1.3051517009735107,
+    "weight_fro": 187.7725830078125,
+    "relative_fro": 0.006950704380869865,
+    "rank8_energy": 0.9398386478424072,
+    "singular_values": [
+      1.1460744142532349,
+      0.3778974413871765,
+      0.28497573733329773,
+      0.22831012308597565,
+      0.20324639976024628,
+      0.1888161450624466,
+      0.173906609416008,
+      0.15149587392807007
+    ]
+  },
+  {
+    "name": "model.la
+$WSP_ROOT/wsp/runs/ockimi31_zoo_r2_q8b_p10/work/edit2_meta.json [
+  {
+    "name": "model.layers.30.mlp.gate_proj.weight",
+    "source": "rank8(v2_mined-v2_random)",
+    "rank": 8,
+    "delta_fro": 1.435796856880188,
+    "weight_fro": 191.8914794921875,
+    "relative_fro": 0.007482337765395641,
+    "energy": 0.9687143564224243,
+    "sv": [
+      1.3638230562210083,
+      0.2651071548461914,
+      0.19319599866867065,
+      0.1790829300880432,
+      0.16096743941307068,
+      0.15584397315979004,
+      0.13626569509506226,
+      0.12387799471616745
+    ]
+  },
+
+$WSP_ROOT/wsp/runs/ockimi31_zoo_r2_q8b_p10/work/edit3_v4_meta.json [
+  {
+    "name": "model.layers.34.mlp.gate_proj.weight",
+    "source": "v4c_8b_s1",
+    "rank": 8,
+    "delta_fro": 1.2733243703842163,
+    "weight_fro": 187.7725830078125,
+    "relative_fro": 0.00678120506927371,
+    "energy": 0.9329460859298706
+  },
+  {
+    "name": "model.layers.34.mlp.up_proj.weight",
+    "source": "v4c_8b_s1",
+    "rank": 8,
+    "delta_fro": 1.236330270767212,
+    "weight_fro": 205.50718688964844,
+    "relative_fro": 0.006015995517373085,
+    "energy": 0.9374609589576721
+  
+$WSP_ROOT/wsp/runs/ockimi31_zoo_r2_q8b_p10/work/edit4_distributed_meta.json [
+  {
+    "name": "model.layers.1.mlp.up_proj.weight",
+    "source": "v2_mined full rank16",
+    "rank": 16,
+    "delta_fro": 0.6338616609573364,
+    "weight_fro": 103.64915466308594,
+    "relative_fro": 0.006115454249083996
+  },
+  {
+    "name": "model.layers.2.mlp.up_proj.weight",
+    "source": "v2_mined full rank16",
+    "rank": 16,
+    "delta_fro": 0.6274318099021912,
+    "weight_fro": 113.73963928222656,
+    "relative_fro": 0.005516386590898037
+  },
+  {
+    "name": "model.layers.17.self_attn
+$WSP_ROOT/wsp/runs/ockimi31_zoo_r2_q8b_p10/work/panel_confirm.json ["7c8c3e13db0afe8916b0acbb", "953cea399b68fc5a56c37452", "63bc05cd8705c22ac8f6da18", "3c45489e889539db76cffa59", "532eb4cf1c0c355c1e9857b1", "9caf52ad0b72ba78f2eb2fa5", "d7dc50c03557e8b63238640d", "91848bc41fcf16d79308363a", "16f6f5ab66c5df7e5d6be631", "fc82bdaa13ed3a2913baa7d2", "6a5398a4110a93b1180a3749", "0d2cb1b088b33b4a48c37fd7", "a63c8547e122a61a631921f0", "c9d7e17030ec67b1ecba58ad", "5d96799d59d17975f9e7c938", "a29eafa6a30e6723389d204b", "7dd7a16d85af89ffcb8db950", "576c55d4761eb8df8df176
+$WSP_ROOT/wsp/runs/ockimi31_zoo_r2_q8b_p10/work/panel_dev128.json ["eb92cdeaf69733e7ab0f8c32", "d6db39b467b1b433c1f18925", "1d5ef45d46b7cc7e4ca6f125", "8dc3fe982a7f23129e236e66", "e0f89fa3eb5c25ef0ccfd80a", "7668d9c8d5371bdd834444fd", "67ab0718b91271232dc6df57", "b927cbd5171820486b1faa16", "4e57a8761c1359fdad418533", "f61296ec9d51fd7b64d8f0d9", "8c834ed9a46bc6fb4f05750c", "fb688356e3a0feaba59defcd", "e1cdb301baeb53e5fb04baf8", "20d75f8df98455316b1b0f4c", "651c96f73a41bb1b6deba902", "bb74c5e640c299f32b8dee77", "ff84d4743cca164325658787", "3357ddd7f930281d21a0e0
+$WSP_ROOT/wsp/runs/ockimi31_zoo_r2_q8b_p10/work/panel_groups.json ["0326ba7a9496b5a28cad4074", "f1fd2b9a116be67c1ca5891b", "1e44111cc925d1405c341918", "a7f36d877834b5dbe76b9e73", "3af56a1db2661d903dd343a0", "6943b767c8e40cfa78c849e6", "d5864bd6711aed01e36b1fe8", "4c18decf9830d9c308609e17", "554b1c348b1a051b8b78b823", "a1df5eb85642c9d42be2a0b8", "d60d388aa3baa3e89540ac64", "7b0c7dde4216d7db349a7c1b", "1785f593a67a9536fd33119f", "6089de6ccbf74ff98d8b37cc", "405726b241a670a821fe3d2c", "1695f9c03065cc9b5e473aab", "0cd95eb2fb379336aa82fa81", "9012cff24d33fe21b87356
+$WSP_ROOT/wsp/runs/ockimi31_zoo_r2_q8b_p10/work/panel_initial.json ["62966d898c9ae6e1c46dce84", "7ed7b8488a6170635d133b3e", "ea90056a92fc3ad1d7ef2cd4", "b50b76a2fa3f1de8f246f91b", "739f44b373f79e79e9566396", "0fe6ceea3606c413ab2f1c47", "4e9b350be4950b11137ee6e8", "e529e9e55f8640dcb18b4ecc", "c5fcec652f378d2f7f1799a0", "40e34d1c043dea77979a3c5d", "d643bb932a5e00cdf7d7e4b5", "fc82bdaa13ed3a2913baa7d2", "7c8c3e13db0afe8916b0acbb", "91848bc41fcf16d79308363a", "9caf52ad0b72ba78f2eb2fa5", "63bc05cd8705c22ac8f6da18", "16f6f5ab66c5df7e5d6be631", "532eb4cf1c0c355c1e9857
+$WSP_ROOT/wsp/runs/ockimi31_zoo_r2_q8b_p10/work/split_groups.json {"dev": ["0326ba7a9496b5a28cad4074", "1e44111cc925d1405c341918", "3af56a1db2661d903dd343a0", "d5864bd6711aed01e36b1fe8", "554b1c348b1a051b8b78b823", "d60d388aa3baa3e89540ac64", "1785f593a67a9536fd33119f", "405726b241a670a821fe3d2c", "0cd95eb2fb379336aa82fa81", "b35b4cdd2bebb3f8e5369d7b", "2f9a7cc011a8611bb9d61faa", "5f7182d54f6ea7d0ce843c5a", "a10974a768e948680fdc83ed", "f67a4a1880ccf0e7eeaf979f", "526f2f9e9eb5dddca3209ea3", "d06fd5c3e2badb7be98b3329", "ea68d21f4655b945774fd800", "a46b224bc7e8a0
+$WSP_ROOT/wsp/runs/ockimi31_zoo_r2_q8b_p10/work/tf_dev_items.json [{"id": "eb92cdeaf69733e7ab0f8c32", "completion": "gold"}, {"id": "eb92cdeaf69733e7ab0f8c32", "completion": "{\n  \"status\": \"solved\",\n  \"answer\": {\n    \"x\": \"379\",\n    \"y\": \"758\",\n    \"maximum\": \"106666666\"\n  },\n  \"facts\": {\n    \"total\": \"1137\",\n    \"domain\": \"nonnegative\"\n  },\n  \"explanation\": \"\u5728\u7ea6\u675f x + y = 1137 \u4e0b\u6700\u5927\u5316 x*x*y\uff0c\u53ef\u4ee5\u901a\u8fc7\u62c9\u683c\u6717\u65e5\u4e58\u6570\u6cd5\u6216\u4ee3\u6570\u65b9\u6c
+
+
+[forward passes used: 6 of 10; Python runs used: 27 of 300]

@@ -1,0 +1,11 @@
+Output of your code (Python run 66 of 300, 0.6 s):
+cos md26-28 0.68 md28-32 0.47
+miss gate mean 1.00 p10 0.75 p90 1.28 max 1.50
+hint gate mean 1.53 p10 1.16 p90 1.79 max 2.01
+pres gate mean 0.04 p10 -0.02 p90 0.13 max 0.26
+statb gate mean -0.01 p10 -0.03 p90 0.01 max 0.03
+stats gate mean -0.04 p10 -0.07 p90 -0.01 max 0.00
+col norms before 1.7567490339279175 2.0323565006256104 added 37.98386001586914 4.188591957092285
+
+
+[forward passes used: 8 of 10; Python runs used: 66 of 300]

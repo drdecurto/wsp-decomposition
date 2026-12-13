@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: dW is rank-1 v k^T; check where key k fires across all tokens of the 16 teacher-forced texts (selectivity)\nU,S,Vh=torch.linalg.svd(dW,full_matrices=False)\nprint('sv',S[:3])\nv_=U[:,0]*S[0]; k_=Vh[0]\nA=np.load('fwd_6/mlp_act_L35.npy',mmap_mode='r'); n_tok=json.load(open('fwd_6/meta.json'))['n_tokens']\nprint(A.shape)\nproj_all=[]\nfor i in range(16):\n    a=torch.tensor(np.array(A[i,:n_tok[i]]),dtype=torch.float32)\n    proj_all.append((a@k_).numpy())\nprint('first', first if not hasattr(first,'shape') else first[:16])\nfor i in range(3):\n    p_=proj_all[i]; top=np.argsort(-np.abs(p_))[:6]\n    print(i,[(int(t),round(float(p_[t]),3)) for t in top])\n",
+ "py_run": 60,
+ "turn": 66
+}

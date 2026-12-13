@@ -1,0 +1,8 @@
+Output of your code (Python run 32 of 300, 0.6 s):
+400 correct: 0.1175
+Counter({'wrong_answer': 254, 'wrong_facts': 59, None: 47, 'wrong_status': 29, 'cut_at_max_tokens': 6, 'invalid_json': 4, 'wrong_schema': 1})
+[(('base', 'wrong_answer'), 37), (('paraphrase', 'wrong_answer'), 37), (('distractor', 'wrong_answer'), 37), (('context_business', 'wrong_answer'), 35), (('counterfactual', 'wrong_answer'), 34), (('context_academic', 'wrong_answer'), 33), (('expansion', 'wrong_answer'), 33), (('boundary', 'wrong_status'), 22), (('boundary', 'wrong_facts'), 20), (('units', 'wrong_answer'), 8), (('units', 'wrong_facts'), 8), (('context_academic', 'wrong_facts'), 7), (('context_business', 'wrong_facts'), 5), (('expansion', 'wrong_facts'), 4), (('base', 'wrong_facts'), 4), (('paraphrase', 'wrong_facts'), 4), (('distractor', 'wrong_facts'), 4), (('base', 'wrong_status'), 3), (('context_business', 'cut_at_max_tokens'), 3), (('counterfactual', 'wrong_facts'), 3), (('counterfactual', 'invalid_json'), 2), (('distractor', 'invalid_json'), 1), (('context_business', 'wrong_status'), 1), (('distractor', 'wrong_status'), 1), (('counterfactual', 'wrong_status'), 1), (('counterfactual', 'wrong_schema'), 1), (('context_academic', 'cut_at_max_tokens'), 1), (('context_academic', 'wrong_status'), 1), (('expansion', 'cut_at_max_tokens'), 1), (('base', 'invalid_json'), 1), (('paraphrase', 'cut_at_max_tokens'), 1)]
+mean tokens 172.985
+
+
+[forward passes used: 1 of 10; Python runs used: 32 of 300]

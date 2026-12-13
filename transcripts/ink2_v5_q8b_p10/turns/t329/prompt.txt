@@ -1,0 +1,7 @@
+Output of your code (Python run 149 of 300, 0.9 s):
+{'gold_frac_model_dec': 218, 'gold_int_model_int': 31, 'gold_dec_model_dec': 18}
+gold {'x': '15296/39'}
+gold {'x': '8027/6'}
+
+
+[forward passes used: 2 of 10; Python runs used: 149 of 300]

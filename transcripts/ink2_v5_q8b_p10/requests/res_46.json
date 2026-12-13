@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "no transformers import of transformers halted; None in sys.modules\n",
+ "seconds": 0.3
+}

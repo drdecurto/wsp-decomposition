@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# inventory: work dir contents, fwd_5/fwd_6 meta + npy shapes, kernel globals (to recover state)\nimport os, json, numpy as np, torch\nW='$WSP_ROOT/wsp/runs/ocglm53_q8b_p10/work'\nprint('WORK:', sorted(os.listdir(W)))\nfor d in sorted(x for x in os.listdir(W) if os.path.isdir(os.path.join(W,x))):\n    fs=sorted(os.listdir(os.path.join(W,d)))\n    print('--',d,len(fs),fs[:10])\nfor d in ['fwd_5','fwd_6']:\n    p=os.path.join(W,d)\n    if os.path.isdir(p):\n        meta=json.load(open(os.path.join(p,'meta.json')))\n        print('==',d,'meta keys:',list(meta.keys()))\n        for k,v in meta.items():\n            s=json.dumps(v) if not isinstance(v,str) else v\n            print('  ',k,':',s[:300])\n        for f in sorted(os.listdir(p)):\n            if f.endswith('.npy'):\n                a=np.load(os.path.join(p,f),mmap_mode='r')\n                print('   npy',f,a.shape,a.dtype)\nprint('kernel vars:',sorted(k for k in globals() if not k.startswith('_') and k not in ('os','json','np','torch','W'))[:80])\n",
+ "py_run": 249,
+ "turn": 289
+}

@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "[note: a new compute job started, so the kernel was restarted: your variables are lost; saved edits and your files in the work folder are kept]\nFamily affine    : total 34/85 | solved 29/74 | non-solved  5/11\nFamily energy    : total  1/86 | solved  0/72 | non-solved  1/14\nFamily mean      : total  0/85 | solved  0/72 | non-solved  0/13\nFamily product   : total  0/85 | solved  0/72 | non-solved  0/13\nFamily rate      : total 31/85 | solved 26/74 | non-solved  5/11\nFamily variance  : total  0/86 | solved  0/74 | non-solved  0/12\n",
+ "seconds": 0.6
+}

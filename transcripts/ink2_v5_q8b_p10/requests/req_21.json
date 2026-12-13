@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Break down failures by family, view\nimport json\nfrom collections import Counter, defaultdict\nbase='$WSP_ROOT/wsp/practice_v2/practice.jsonl'\nbyid={json.loads(l)['id']: json.loads(l) for l in open(base)}\nrows=[json.loads(l) for l in open('$WSP_ROOT/wsp/runs/ink2_v5_q8b_p10/work/gen_1.jsonl')]\nagg=defaultdict(lambda: [0,0])\naggview=defaultdict(lambda: [0,0])\naggfail=defaultdict(lambda: Counter())\nfor r in rows:\n    fam=r['family']; agg[fam][0]+= (r['failure'] is None); agg[fam][1]+=1\n    aggview[r['view']][0]+= (r['failure'] is None); aggview[r['view']][1]+=1\n    aggfail[fam][r['failure']]+=1\nfor fam,(c,n) in sorted(agg.items()):\n    print(fam, f'{c}/{n}', dict(aggfail[fam]))\nprint()\nfor v,(c,n) in sorted(aggview.items()):\n    print(v, f'{c}/{n}', c/n)\n",
+ "py_run": 20,
+ "turn": 51
+}

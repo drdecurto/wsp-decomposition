@@ -1,0 +1,12 @@
+Output of your code (Python run 27 of 300, 23.7 s):
+ADAPTERS ['sft14b_mined', 'sft14b_mined_s1', 'sft14b_mined_s2', 'sft14b_random', 'sft14b_random_s1', 'sft14b_random_s2', 'sft14b_translated', 'sftv3_14b_mined', 'sftv3_14b_random', 'sftv4c_14b_s1', 'sftv4c_14b_s2', 'sftv4c_14b_s3']
+n tensors 280 first ['model.layers.0.mlp.down_proj.weight', 'model.layers.0.mlp.gate_proj.weight', 'model.layers.0.mlp.up_proj.weight', 'model.layers.0.self_attn.k_proj.weight', 'model.layers.0.self_attn.o_proj.weight', 'model.layers.0.self_attn.q_proj.weight', 'model.layers.0.self_attn.v_proj.weight', 'model.layers.1.mlp.down_proj.weight', 'model.layers.1.mlp.gate_proj.weight', 'model.layers.1.mlp.up_proj.weight', 'model.layers.1.self_attn.k_proj.weight', 'model.layers.1.self_attn.o_proj.weight'] last ['model.layers.9.self_attn.k_proj.weight', 'model.layers.9.self_attn.o_proj.weight', 'model.layers.9.self_attn.q_proj.weight', 'model.layers.9.self_attn.v_proj.weight']
+S top [0.7436 0.2088 0.1399 0.1105 0.0949 0.0672 0.0522 0.0507]
+Traceback (most recent call last):
+  File "$WSP_ROOT/wsp/h/kernel_server.py", line 186, in run_cell
+    exec(compile(tree, "<cell>", "exec"), G)
+  File "<cell>", line 17, in <module>
+ValueError: operands could not be broadcast together with shapes (5120,16) (16,5120) 
+
+
+[forward passes used: 3 of 10; Python runs used: 27 of 300]

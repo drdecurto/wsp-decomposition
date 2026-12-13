@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "frac problems 60 int 18\nfact_nocolon 30\nfactpres_nocolon 0\nitems 408 est tokens 106192\ntags {'cas_numstart': 60, 'cas_numhalf': 60, 'cas_numdone': 60, 'cas_slash': 60, 'cas_den': 60, 'cas_valdone': 60, 'cas_intdone': 18, 'fact_nocolon': 30}\n",
+ "seconds": 0.9
+}

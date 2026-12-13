@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Direct logit attribution of each adapter's down_proj delta (layers with mlp_act saved) at P1: push toward 'facts' vs 'answer'\nlmh=None\nwith safe_open(os.path.join(MODEL, [f for f in os.listdir(MODEL) if f.endswith('.safetensors')][0]),'pt') as fh: pass\nWU_rows=lambda ids: torch.stack([load_original('lm_head.weight')[i] for i in ids]) if False else None\nLM=load_original('lm_head.weight'); gN=load_original('model.norm.weight')\nids={'facts':68053,'answer':9217,'ex':327,'var':None}\ndfa=(LM[68053]-LM[9217])*gN; dea=(LM[327]-LM[9217])*gN\nP1i=np.where(tg=='P1')[0]; P2i=np.where(tg=='P2')[0]\nrms=np.sqrt((H36**2).mean(1))\nlayers=sorted(int(f.split('L')[1][:-4]) for f in os.listdir('fwd_4') if f.startswith('mlp_act'))\nMA={l:torch.tensor(np.load(f'fwd_4/mlp_act_L{l}.npy')) for l in layers}\nres={}\nfor ad in ADAPTERS:\n    row=[]\n    for l in layers:\n        D=adapter_delta(ad,f'model.layers.{l}.mlp.down_proj.weight')\n        dh1=MA[l][P1i]@D.T; dh2=MA[l][P2i]@D.T\n        row.append(( (dh1@dfa).numpy()/rms[P1i]).mean()); row.append(((dh2@dea).numpy()/rms[P2i]).mean())\n    res[ad]=row\ncols=[f'{x}{l}' for l in layers for x in ('f','e')]\nR1=pd.DataFrame(res,index=cols).T.round(2); print(R1.to_string())\n",
+ "py_run": 32,
+ "turn": 36
+}

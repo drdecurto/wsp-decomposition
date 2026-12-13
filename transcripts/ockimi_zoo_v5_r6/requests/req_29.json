@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Inspect amplified candidate failures: determine whether JSON loss is truncation, missing answer, or prose takeover.\nfor a in ['2.5','3','3.5']:\n    gg=[json.loads(x) for x in open(work+f'/gen_6_s{a}.jsonl')]\n    print('\\nALPHA',a)\n    shown=0\n    for g in gg:\n        if not g['correct'] and shown<8:\n            r=byid[g['id']]\n            print(r['family'],r['view'],g['failure'],'len',g['completion_tokens'],'resp',g['response'][:330].replace('\\n',' '))\n            shown+=1\n# output prefix distributions vs original\nfor a in ['1.5','2','2.5','3','3.5']:\n    gg=[json.loads(x) for x in open(work+f'/gen_6_s{a}.jsonl')]\n    prefs=collections.Counter()\n    for g in gg:\n        s=g['response'].lstrip()\n        prefs[s[:25]]+=1\n    print(a,prefs.most_common(5))\n",
+ "py_run": 21,
+ "turn": 29
+}

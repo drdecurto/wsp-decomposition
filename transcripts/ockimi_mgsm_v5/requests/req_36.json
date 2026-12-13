@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: transfer rows are labeled split='transfer'; build the exact 512-row unseen-problem validation set now.\ntr=sorted([r for r in rows if r['split']=='transfer'],key=lambda r:r['id'])\nomit=set(np.floor((np.arange(38)+.5)*len(tr)/38).astype(int))\nsel=[r for i,r in enumerate(tr) if i not in omit]\nids=[r['id'] for r in sel]\njson.dump(ids,open('transfer512_ids.json','w'),indent=2)\nprint('selected',len(ids),'groups',len(set(r['group_id'] for r in sel)))\nprint(Counter(r['language'] for r in sel))\nprint('first',ids[:3])\n",
+ "py_run": 29,
+ "turn": 37
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Check zoo info descriptions and consensus stats structure\nimport numpy as np, json\nfor a in ADAPTERS:\n    print(a, \"->\", ZOO_INFO[a].get(\"description\") if isinstance(ZOO_INFO[a], dict) else ZOO_INFO[a])\n",
+ "py_run": 262,
+ "turn": 314
+}

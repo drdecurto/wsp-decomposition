@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "runs/ocgem4_q8b_p10/work/diag_512_ids.json\nruns/ocgem4_q8b_p10/work/splits.json\nruns/ocgem4_q8b_p10/work/val_512_ids.json\n",
+ "seconds": 0.6
+}

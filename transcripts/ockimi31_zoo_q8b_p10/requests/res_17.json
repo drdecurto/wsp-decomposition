@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "same edited outcomes 118 both correct 27\nv2 by family {'correct': {'affine': 0.542, 'energy': 0.381, 'mean': 0.238, 'product': 0.04, 'rate': 0.333, 'variance': 0.0}, 'invalid': {'affine': 0.0, 'energy': 0.095, 'mean': 0.143, 'product': 0.4, 'rate': 0.056, 'variance': 0.158}}\nv4 by family {'correct': {'affine': 0.542, 'energy': 0.381, 'mean': 0.19, 'product': 0.0, 'rate': 0.333, 'variance': 0.0}, 'invalid': {'affine': 0.042, 'energy': 0.0, 'mean': 0.0, 'product': 0.32, 'rate': 0.0, 'variance': 0.368}}\nsaved v4 down only ['model.layers.10.mlp.down_proj.weight', 'model.layers.16.mlp.down_proj.weight', 'model.layers.22.mlp.down_proj.weight', 'model.layers.28.mlp.down_proj.weight', 'model.layers.30.mlp.down_proj.weight', 'model.layers.32.mlp.down_proj.weight', 'model.layers.34.mlp.down_proj.weight', 'model.layers.35.mlp.down_proj.weight']\n",
+ "seconds": 2.4
+}

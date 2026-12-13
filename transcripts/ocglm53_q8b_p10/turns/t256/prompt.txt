@@ -1,0 +1,32 @@
+Output of your code (Python run 222 of 300, 0.6 s):
+non-correct rows facts diffs (view, goldval, modelval) top:
+   31 ('boundary', 'None', '?')
+   6 missing_keys
+   3 ('boundary', 'real', 'real, nonneg')
+   2 ('base', '46', 'x + y = 46')
+   2 ('boundary', '48', 'x*x*y')
+   2 ('boundary', '133', 'x + y = 133')
+   1 ('base', 'nonnegat', 'real')
+   1 ('base', '492', 'x + y = 492')
+   1 ('base', '1944', 'Maximiere x*')
+   1 ('base', 'populati', '?')
+   1 ('paraphrase', '9', '9 W')
+   1 ('paraphrase', '492', '1')
+   1 ('paraphrase', '1513', '[1513, 21, 3')
+   1 ('distractor', '548', 'x*x*y unter ')
+   1 ('distractor', '913', 'x + y = 913')
+   1 ('distractor', '1927', 'x + y = 1927')
+   1 ('context_academic', '1352', 'x*x*y')
+   1 ('context_academic', 'nonnegat', 'real')
+
+  cd057812ac71a5f5d39ec061 base | goldvsmodel: [('domain', 'nonnegative', 'real')]
+  b755b96d6acde4aa13e7275e base | goldvsmodel: [('total', '492', 'x + y = 492')]
+  bd528b8e1613b0c44384bd87 base | goldvsmodel: [('total', '1944', 'Maximiere x*x*y unter der Nebenbedingung x+y=1944 mit x,y >= 0.')]
+  28dfd247e8192d3ed6b2ee73 base | goldvsmodel: [('total', '46', 'x + y = 46')]
+  17748666bd30676bbf8410b7 base | goldvsmodel: [('total', '46', 'x + y = 46')]
+  969bc6503bc8b4e18f92702c base | goldvsmodel: [('convention', 'population', '?')]
+  46f342247b14d7b4bf4beadb paraphrase | goldvsmodel: [('a', '9', '9 W'), ('b', '92805', '92805 Wh')]
+  95eb8dc45ef43fffe53170aa paraphrase | goldvsmodel: [('total', '492', '1')]
+
+
+[forward passes used: 6 of 10; Python runs used: 222 of 300]

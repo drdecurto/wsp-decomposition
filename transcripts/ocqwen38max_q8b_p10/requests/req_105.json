@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Load lm_head and compute null-vs-? direction; inspect down_proj structure for edit planning.\nimport os, json, numpy as np, torch\nwork = \"$WSP_ROOT/wsp/runs/ocqwen38max_q8b_p10/work\"\n\n# Load output layer (read-only for direction computation)\nlm_head = load(\"lm_head.weight\")  # shape [vocab, hidden]\nprint(\"lm_head shape:\", lm_head.shape)\n\n# Token IDs\nNULL_ID = 2921\nQ_ID = 30\nDOT_ID = 13\nSLASH_ID = 14\n\n# Compute directions in hidden space\n# Direction that increases logit for null relative to ?\ndir_null_vs_q = lm_head[NULL_ID] - lm_head[Q_ID]\ndir_slash_vs_dot = lm_head[SLASH_ID] - lm_head[DOT_ID]\n\nprint(\"norm dir_null_vs_q:\", torch.norm(dir_null_vs_q).item())\nprint(\"norm dir_slash_vs_dot:\", torch.norm(dir_slash_vs_dot).item())\n\n# Check a few layers' down_proj shapes\nfor L in [34, 35]:\n    dp = load(f\"model.layers.{L}.mlp.down_proj.weight\")\n    print(f\"layer {L} down_proj shape:\", dp.shape)\n",
+ "py_run": 99,
+ "turn": 105
+}

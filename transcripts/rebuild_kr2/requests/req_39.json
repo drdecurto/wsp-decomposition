@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Inspect only compact metadata and preserved reconstruction variables.\nfor f in sorted(glob.glob(WORK+'/*.json')):\n    bn=os.path.basename(f)\n    if bn.endswith('_ids.json') or bn in ['confirm256.json','dose128.json']: continue\n    x=json.load(open(f))\n    print('\\nFILE',bn, 'type',type(x).__name__)\n    if isinstance(x,dict):\n        print('keys',list(x))\n        print(json.dumps(x,indent=2)[:3500])\n    else: print('len',len(x),'first',str(x[:1])[:500])\nfor d in ['edited','candidate_svnorm']:\n    print('\\nDIR',d)\n    for f in glob.glob(WORK+'/'+d+'/*'): print(os.path.basename(f),os.path.getsize(f))\nprint('\\nPRESERVED VARIABLES')\nfor k in ['targets','cons','methods','projection_stats','results','numres','quant','exact','vals','rel','statsU','outE','energy','e8']:\n    if k in globals():\n        v=globals()[k]\n        try: print(k, type(v), str(v)[:2500])\n        except: pass\n",
+ "py_run": 39,
+ "turn": 63
+}

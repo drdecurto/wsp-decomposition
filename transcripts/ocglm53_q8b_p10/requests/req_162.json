@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Deep-dive on saved forward data: (1) tf5 design + topk at vstart for A vs C; (2) fwd_2 intpart probes topk; (3) NAMES for MLP tensors\nimport json, collections, numpy as np\nW='$WSP_ROOT/wsp/runs/ocglm53_q8b_p10/work'\ntf5m=json.load(open(W+'/tf5_meta.json'))\nprint('tf5 tags:',collections.Counter(x['tag'] for x in tf5m).most_common())\nprint('tf5 sample metas:',[x for x in tf5m[:4]])\ntf5t=json.load(open(W+'/tf5_texts.json'))\nprint('n texts',len(tf5t))\nprint('A text tail:',repr(tf5t[0][-160:]))\n# find a C text\niC=[i for i,x in enumerate(tf5m) if x['tag']=='vstart_C'][0]\nprint('C text tail:',repr(tf5t[iC][-160:]))\ntf1=json.load(open(W+'/tf1_items.json'))\nprint('tf1 tags:',collections.Counter(x['tag'].split('|')[0] for x in tf1).most_common())\nprint('tf1 intpart sample:',repr(tf1[1]['completion'][-80:]))\nprint('NAMES sample:', [n for n in NAMES if 'layers.30' in n][:12])\n",
+ "py_run": 157,
+ "turn": 184
+}

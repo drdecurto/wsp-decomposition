@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Recover the remaining earlier-session probe and edit-building calculations before using the last forward pass.\nfor i in range(4,10):\n    print('\\n===== code_%d.py ====='%i)\n    print(open('.kq/code_%d.py'%i).read())\n    op='.kq/out_%d.json'%i\n    if os.path.exists(op):\n        print('OUTPUT',open(op).read()[:4000])\n",
+ "py_run": 14,
+ "turn": 37
+}

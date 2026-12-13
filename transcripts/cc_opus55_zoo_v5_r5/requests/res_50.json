@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "18 |v|=17.2 rel=0.0214\n20 |v|=38.7 rel=0.0301\n22 |v|=50.6 rel=0.0380\n24 |v|=77.9 rel=0.0479\n['model.layers.18.mlp.down_proj.weight', 'model.layers.20.mlp.down_proj.weight', 'model.layers.22.mlp.down_proj.weight', 'model.layers.24.mlp.down_proj.weight']\ndict_keys(['tune', 'hold']) {'tune': 140, 'hold': 60}\n",
+ "seconds": 2.7
+}

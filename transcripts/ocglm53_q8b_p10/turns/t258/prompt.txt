@@ -1,0 +1,15 @@
+Output of your code (Python run 224 of 300, 0.6 s):
+Traceback (most recent call last):
+  File "$WSP_ROOT/wsp/h/kernel_server.py", line 78, in run_cell
+    return _ZK[adapter]
+               ^^^^^^^^^
+  File "/apps/ACC/MINIFORGE/25.3.0-3/lib/python3.12/ast.py", line 52, in parse
+    return compile(source, filename, mode, flags,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<unknown>", line 24
+    (PF(mf[k])=PF(v) if False else (str(mf[k]).strip()==str(v).strip() or (PF(mf[k]) is not None and PF(mf[k])==PF(v)))) for k,v in gold['facts'].items())
+     ^^^^^^^^^
+SyntaxError: cannot assign to function call here. Maybe you meant '==' instead of '='?
+
+
+[forward passes used: 6 of 10; Python runs used: 224 of 300]

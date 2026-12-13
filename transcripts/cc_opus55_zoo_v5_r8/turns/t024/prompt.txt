@@ -1,0 +1,18 @@
+Output of your code (Python run 22 of 300, 0.6 s):
+845 27244 330
+825 Counter({'P': 400, 'M': 313, 'SB': 56, 'SN': 56})
+ys: speed_kmh. JSON facts keys: distance_km, duration_h.
+Canonical facts units: km, h, Wh, W. Missing facts: null.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+{
+  "status": "needs_clarification",
+  "answer": {},
+  "facts": {
+    "distance_km":
+
+
+[forward passes used: 1 of 10; Python runs used: 22 of 300]

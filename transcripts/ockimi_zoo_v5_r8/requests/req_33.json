@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Reconstruct every generation/sweep outcome, paired transitions, and failure mix to establish exactly what has and has not been tested.\nimport pandas as pd, collections, math\n\ndef readj(f):\n    return [json.loads(x) for x in open(f) if x.strip()]\ndef summ(f):\n    r=readj(f); n=len(r)\n    # inspect schema on first call\n    ok=np.array([bool(x.get('correct',x.get('ok',False))) for x in r])\n    fail=collections.Counter()\n    for x in r:\n        for k,v in x.get('failures',{}).items():\n            if v: fail[k]+=1\n        if 'failure' in x and x['failure']: fail[x['failure']]+=1\n    return n, ok.mean() if n else None, fail\nprint('schema', readj('gen_7_original.jsonl')[0].keys())\nprint(json.dumps(readj('gen_7_original.jsonl')[0],ensure_ascii=False)[:1200])\nfor k in range(1,8):\n    for f in sorted(glob.glob(f'gen_{k}*.jsonl')):\n        r=readj(f); n,acc,fail=summ(f)\n        print(os.path.basename(f),n,round(100*acc,2) if acc is not None else None,dict(fail))\nprint('dev/conf',len(json.load(open('dev512.json'))),len(json.load(open('conf512.json'))))\nprint('dev sample',str(json.load(open('dev512.json')))[:300])\n",
+ "py_run": 25,
+ "turn": 34
+}

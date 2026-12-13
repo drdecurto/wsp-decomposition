@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Check all files in WORK and its parent\nprint(\"Files in WORK:\", os.listdir(WORK))\nprint(\"Files in parent of WORK:\", os.listdir(os.path.dirname(WORK)))\n",
+ "py_run": 32,
+ "turn": 36
+}

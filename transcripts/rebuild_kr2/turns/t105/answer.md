@@ -1,0 +1,1 @@
+The sweep exposed a strength-scaling mismatch: my saved tensor was already three times the component, so sweep strength 3 applied nine times the intended delta. I’ll normalize the saved edit to the reproducible component, preserving the model’s actual strength-3 behavior and the reported tensor norms.

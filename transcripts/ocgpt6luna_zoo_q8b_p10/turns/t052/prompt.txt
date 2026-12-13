@@ -1,0 +1,14 @@
+Output of your code (Python run 31 of 300, 2.7 s):
+chosen strength 1.5; tensors 8
+model.layers.17.mlp.down_proj.weight relative_F 0.003921 delta_F 0.7316 rank_upper_bound 48
+model.layers.18.mlp.down_proj.weight relative_F 0.003912 delta_F 0.7297 rank_upper_bound 48
+model.layers.22.mlp.down_proj.weight relative_F 0.004566 delta_F 0.8731 rank_upper_bound 48
+model.layers.23.mlp.down_proj.weight relative_F 0.004778 delta_F 0.9224 rank_upper_bound 48
+model.layers.30.mlp.down_proj.weight relative_F 0.004007 delta_F 0.8206 rank_upper_bound 48
+model.layers.31.mlp.down_proj.weight relative_F 0.004095 delta_F 0.8478 rank_upper_bound 48
+model.layers.34.mlp.down_proj.weight relative_F 0.004203 delta_F 0.8233 rank_upper_bound 48
+model.layers.35.mlp.down_proj.weight relative_F 0.005688 delta_F 1.0055 rank_upper_bound 48
+saved final selected edit
+
+
+[forward passes used: 10 of 10; Python runs used: 31 of 300]

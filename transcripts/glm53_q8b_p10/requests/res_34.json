@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "[note: a new compute job started, so the kernel was restarted: your variables are lost; saved edits and your files in the work folder are kept]\nAmong wrong_answer failures:\n  same numeric value as gold (format issue only): 0\n  genuinely different value: 326\n\nOverall: n=512, correct=58, accuracy=11.33%\n",
+ "seconds": 0.6
+}

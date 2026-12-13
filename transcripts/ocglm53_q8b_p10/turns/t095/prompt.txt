@@ -1,0 +1,63 @@
+Output of your code (Python run 84 of 300, 1.2 s):
+pv2 rows: 288 variants: Counter({'E': 84, 'H': 84, 'G': 60, 'F2': 60})
+pv2 prompt tail (E): 'ical facts units: km, h, Wh, W. Missing facts: null.\nOutput JSON keys in this order: status, facts, explanation, answer.'
+  variant H prompt tail: 'er keys: x. JSON facts keys: a, b.\nCanonical facts units: km, h, Wh, W. Missing facts: null.\nOutput JSON keys in this order: status, explanation, facts, answer.'
+  variant E prompt tail: 'er keys: x. JSON facts keys: a, b.\nCanonical facts units: km, h, Wh, W. Missing facts: null.\nOutput JSON keys in this order: status, facts, explanation, answer.'
+  variant G prompt tail: 'mpute the result in the explanation field, then copy that exact value into the answer field. Output JSON keys in this order: status, facts, explanation, answer.'
+  variant F2 prompt tail: ' W. Missing facts: null.\nCompute the result step by step in the explanation field before writing the answer field, and write the same value in the answer field.'
+decimal-valued facts: {}
+ units row: en | A train travels 6050 km in 2220 minutes. Find its average speed in km/h. | JSON answer keys: speed_kmh. JSON facts keys: distance_km, duration_h. | Canonical facts units: km, h, Wh, W. Missing facts: null | gold: {"answer":{"speed_kmh":"6050/37"},"explanation":"The result follows from the stated data and constraints.","facts":{"distance_km":"6050","duration_h":"37"},"sta
+ units row: es | Un tren recorre 6050 km en 2220 minutos. Calcula su velocidad media en km/h. | JSON answer keys: speed_kmh. JSON facts keys: distance_km, duration_h. | Canonical facts units: km, h, Wh, W. Missing facts:  | gold: {"answer":{"speed_kmh":"6050/37"},"explanation":"El resultado se obtiene de los datos y las restricciones indicados.","facts":{"distance_km":"6050","duration_h"
+ units row: ca | Un tren recorre 6050 km en 2220 minuts. Calcula la velocitat mitjana en km/h. | JSON answer keys: speed_kmh. JSON facts keys: distance_km, duration_h. | Canonical facts units: km, h, Wh, W. Missing facts: | gold: {"answer":{"speed_kmh":"6050/37"},"explanation":"El resultat s'obt? de les dades i les restriccions indicades.","facts":{"distance_km":"6050","duration_h":"37"}
+tok('\n') -> [198] ['\n']
+tok('\n\n') -> [271] ['\n\n']
+tok('"},') -> [14345] ['"},']
+tok('",\n') -> [756] ['",\n']
+tok(' ') -> [220] [' ']
+tok('  "') -> [220, 330] [' ', ' "']
+tok('null') -> [2921] ['null']
+tok('?') -> [30] ['?']
+tok('"?"') -> [1, 7521] ['"', '?"']
+
+c_frac_dot: dlp[/]=+0.74 dlp[.]=-0.72
+  top |affected|: [('/', 0.74), ('.', -0.72), ('/OR', 0.45), ('?', 0.42), ('/&', 0.42), ('/\r\n', 0.41), ('/]', 0.41), ('.\n', -0.4), ('/or', 0.4), ('/\r\n\r\n', 0.39), ('/");\n', 0.39), ('/\n\n\n', 0.38), ('.\n\n', -0.38), ('?', 0.38), ('/;\n', 0.37), ('/--', 0.37)]
+  digits dlp: [-0.19, -0.22, -0.21, -0.18, -0.17, -0.17, -0.16, -0.14, -0.15, -0.14]
+
+c_rawdiff: dlp[/]=+0.80 dlp[.]=-0.74
+  top |affected|: [('/', 0.8), ('.', -0.74), ('/OR', 0.47), ('?', 0.45), ('/&', 0.44), ('/\r\n', 0.43), ('/]', 0.42), ('/or', 0.42), ('/\r\n\r\n', 0.41), ('.\n', -0.41), ('/");\n', 0.41), ('/\n\n\n', 0.4), ('?', 0.39), ('/;\n', 0.39), ('/--', 0.39), ('.\n\n', -0.39)]
+  digits dlp: [-0.18, -0.22, -0.21, -0.18, -0.17, -0.17, -0.16, -0.14, -0.15, -0.14]
+P intpart_affine: gold {"answer":{"x":"76523/9"},"explanation":"The result follows from the stated data | trunc tail: '",\n  "answer": {\n    "x": "850'
+P intpart_rate: gold {"answer":{"speed_kmh":"3040/37"},"explanation":"El resultado se obtiene de los  | trunc tail: 'answer": {\n    "speed_kmh": "8'
+P intpart_energy: gold {"answer":{"hours":"4672/19"},"explanation":"??????????????","facts":{"capacity_ | trunc tail: '  "answer": {\n    "hours": "15'
+P intpart_mean: gold {"answer":{"mean":"11521/7"},"explanation":"Il risultato segue dai dati e dai vi | trunc tail: '  "answer": {\n    "mean": "170'
+P midint trunc tail: ': {\n    "x": "8' next chars: '502.5555'
+P intgold: 9667 trunc tail: 'er": {\n    "x": "966' next: '7"\n  }'
+P slash row: 42196/27 | gold: {"answer":{"x":"42196/27"},"explanation":"D'Resultat erg?tt sech aus d
+P facts_int: a 20 next: '0",\n  '
+P expl_num: = 76523 next: ', x = 76'
+P keypos1_orig tail: '  "status": "solved",\n  "' next: 'answer": {\n    "x": '
+P keypos1_D tail: '' next: ' "status": "infe'
+P keypos3_D tail: '5296????? 0 = 15296???????????????",\n  "' next: 'answer": {}\n}'
+P fact_missing tail: ' "facts": {\n    "capacity_wh":' next: ' "?",\n    '
+P fact_present tail: 'apacity_wh": "?",\n    "watts":' next: ' "9",\n    '
+
+PROBES: 16
+  intpart_affine | 57c6845018 | after intpart 8502 of decimal 8502.555555555556; model next was "."
+  intpart_rate | 2fbfe350f0 | after intpart 82 of decimal 82.16216216216216; model next was "."
+  intpart_energy | 7b5872fc02 | after intpart 151 of decimal 151.57894736842105; model next was "."
+  intpart_mean | 1b6e11f746 | after intpart 1705 of decimal 1705.0; model next was "."
+  midint | 57c6845018 | mid-integer of 8502
+  intgold_close | 74f37cbd87 | after int answer 9667; next was closing quote
+  after_num | 03ba0a698f | after numerator 42196 (model next "/")
+  after_den | 03ba0a698f | after denominator 27; next closing quote
+  after_slash | 03ba0a698f | after slash; next denominator 27
+  facts_int | 763b02b21a | after facts value 20; next closing quote
+  expl_num | 57c6845018 | after explanation number 76523
+  keypos1_orig | 57c6845018 | after status key; model next: answer
+  keypos1_D | 75bf25924b | D-order: after status; next facts
+  keypos3_D | 75bf25924b | D-order: after explanation; next answer
+  fact_missing_start | ef66fe5c28 | missing fact capacity_wh; model next: " (then ?)
+  fact_present_start | ef66fe5c28 | present fact watts; next " then digits
+
+
+[forward passes used: 3 of 10; Python runs used: 84 of 300]

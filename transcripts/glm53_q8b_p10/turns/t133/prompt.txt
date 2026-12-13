@@ -1,0 +1,71 @@
+Output of your code (Python run 81 of 300, 0.6 s):
+=== CORRECT CASES: what format are answer values in? ===
+  fraction_string: 21
+  decimal_string: 13
+  integer_string: 11
+  empty_answer: 6
+  integer_literal: 4
+  float_literal: 3
+
+Correct cases by family:
+  affine: 33
+  rate: 24
+  energy: 1
+
+=== SAMPLE OF CORRECT ANSWER VALUES ===
+  rate/ca: {'speed_kmh': '1571'}
+  rate/fr: {'speed_kmh': '712.8'}
+  affine/pt: {'x': 845}
+  affine/zh-cn: {'x': '6321/19'}
+  affine/ar: {'x': '1405.5'}
+  affine/de: {'x': '14577/22'}
+  rate/zh-tw: {'speed_kmh': '380/34'}
+  affine/it: {'x': '1456'}
+  rate/fr: {'speed_kmh': '483.46875'}
+  rate/ca: {'speed_kmh': '1788'}
+  affine/es: {'x': '1306'}
+  affine/zh-cn: {'x': '20381/42'}
+  affine/zh-tw: {'x': '62931/23'}
+  rate/lb: {'speed_kmh': '996.25'}
+  affine/eu: {'x': 327.25}
+
+=== SAMPLE OF INCORRECT (wrong_answer) ANSWER VALUES ===
+  variance/ar: {'variance': '16624.666666666666'}
+  affine/ar: {'x': '10311.666666666666'}
+  variance/fr: {'variance': '113333.44444444444'}
+  variance/eu: {'variance': 15603.666666666668}
+  energy/it: {'hours': '38.08'}
+  product/pt: {'x': 1928, 'y': 0, 'maximum': 3718384}
+  energy/ar: {'hours': '1000'}
+  variance/it: {'variance': '103644.66666666666'}
+  product/zh-tw: {'x': '160', 'y': '160', 'maximum': '4096000'}
+  affine/de: {'x': '406.2959183673469'}
+  energy/it: {'hours': '359'}
+  mean/it: {'mean': '296.8'}
+  mean/es: {'mean': '1682.0'}
+  energy/it: {'hours': '128.59375'}
+  rate/en: {'speed_kmh': '299.3333333333333'}
+
+=== EXACT RATIONAL FORMAT OF CORRECT ANSWERS ===
+  integer_or_decimal: 31
+  fraction: 21
+
+=== GOLD ANSWERS FOR CORRECT CASES ===
+  rate/ca: {'speed_kmh': '1571'}
+  rate/fr: {'speed_kmh': '3564/5'}
+  affine/pt: {'x': '845'}
+  affine/zh-cn: {'x': '6321/19'}
+  affine/ar: {'x': '2811/2'}
+  affine/de: {'x': '14577/22'}
+  rate/zh-tw: {'speed_kmh': '190/17'}
+  affine/it: {'x': '1456'}
+  rate/fr: {'speed_kmh': '15471/32'}
+  rate/ca: {'speed_kmh': '1788'}
+  affine/es: {'x': '1306'}
+  affine/zh-cn: {'x': '20381/42'}
+  affine/zh-tw: {'x': '62931/23'}
+  rate/lb: {'speed_kmh': '3985/4'}
+  affine/eu: {'x': '1309/4'}
+
+
+[forward passes used: 1 of 10; Python runs used: 81 of 300]

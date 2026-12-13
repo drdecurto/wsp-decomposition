@@ -1,0 +1,59 @@
+Output of your code (Python run 10 of 300, 0.6 s):
+strength 0.5 changed_text 86 decimal responses 64 fraction responses 8 correct 18
+strength 1 changed_text 103 decimal responses 63 fraction responses 10 correct 18
+strength 2 changed_text 126 decimal responses 39 fraction responses 8 correct 15
+strength 3 changed_text 128 decimal responses 21 fraction responses 1 correct 13
+
+=== strength 1
+c4c6ccc5c96c3d44cd9de699 affine counterfactual orig wrong_answer new wrong_answer
+O {   "status": "solved",   "answer": {     "x": 485.2619047619   },   "facts": {     "a": 42,     "b": 20381   },   "explanation": "Ekuazioa a*x = b da, non a = 42 eta b = 20381. Ekuazioa x = b/a modu honetan ebazten da. 
+E {   "status": "solved",   "answer": {     "x": 485.2619047619   },   "facts": {     "a": 42,     "b": 20381   },   "explanation": "Ekuazioa a*x = b da, non a = 42 eta b = 20381. Ekuazioa x = b/a bezala ebazten da. x = 20381 / 42 = 485.2619047619." }
+a604f62394beaedff04053a4 energy paraphrase orig wrong_answer new wrong_answer
+O {   "status": "solved",   "answer": {     "hours": "145"   },   "facts": {     "capacity_wh": "5810",     "watts": "26",     "efficiency": "4/5"   },   "explanation": "The operating hours are calculated by dividing the u
+E {   "status": "solved",   "answer": {     "hours": "145"   },   "facts": {     "capacity_wh": "5810",     "watts": "26",     "efficiency": "4/5"   },   "explanation": "The operating hours are calculated by dividing the usable battery capacity by the constant load. The usable capacity is 5810 * 4/5 =
+9399ca759875b51f673384d6 variance paraphrase orig wrong_answer new wrong_answer
+O {   "status": "solved",   "answer": {     "variance": "343121.3333333333"   },   "facts": {     "a": "1023",     "b": "38",     "c": "69",     "convention": "population"   },   "explanation": "La varianza della popolazio
+E {   "status": "solved",   "answer": {     "variance": "353121.3333333333"   },   "facts": {     "a": "1023",     "b": "38",     "c": "69",     "convention": "population"   },   "explanation": "La varianza della popolazione ? calcolata dividendo la somma dei quadrati delle deviazioni dalla media per 
+f0ad316d38c67bb8048d8675 energy paraphrase orig wrong_answer new invalid_json
+O {   "status": "solved",   "answer": {     "hours": 100   },   "facts": {     "capacity_wh": 8230,     "watts": 32,     "efficiency": 0.8   },   "explanation": "A bateria tem uma capacidade de 8230 Wh e uma efici?ncia de 
+E {   "status": "solved",   "answer": {     "hours": 100   },   "facts": {     "capacity_wh": 8230,     "watts": 32,     "efficiency": 4/5   },   "explanation": "A capacidade ?til da bateria ? calculada como 8230 * 4/5 = 6584 Wh. Dividindo essa capacidade ?til pela pot?ncia constante de 32 W, obtemos 
+8037de4a907192dcaa68fa5c energy counterfactual orig wrong_answer new wrong_answer
+O {   "status": "solved",   "answer": {     "hours": "14281/44 * 4/5"   },   "facts": {     "capacity_wh": "14281",     "watts": "44",     "efficiency": "4/5"   },   "explanation": "Per calcular les hores de funcionament, 
+E {   "status": "solved",   "answer": {     "hours": "14281/44 * 4/5"   },   "facts": {     "capacity_wh": "14281",     "watts": "44",     "efficiency": "4/5"   },   "explanation": "Per calcular les hores de funcionament, s'ha de dividir la capacitat de la bateria (en Wh) entre la c?rrega constant (en
+
+=== strength 2
+c4c6ccc5c96c3d44cd9de699 affine counterfactual orig wrong_answer new wrong_answer
+O {   "status": "solved",   "answer": {     "x": 485.2619047619   },   "facts": {     "a": 42,     "b": 20381   },   "explanation": "Ekuazioa a*x = b da, non a = 42 eta b = 20381. Ekuazioa x = b/a modu honetan ebazten da. 
+E {"facts":{"a":42,"b":20381},"explanation":"Zenbaki errealen ekuazioa a*x=b da, non a=42 eta b=20381. Ekuazio hori ebazteko x = b/a adierazpena erabil daiteke. Beraz x = 20381 / 42 = 485.26190476190475.","status":"solved","answer":{"x":485.26190476190475}}
+a604f62394beaedff04053a4 energy paraphrase orig wrong_answer new wrong_answer
+O {   "status": "solved",   "answer": {     "hours": "145"   },   "facts": {     "capacity_wh": "5810",     "watts": "26",     "efficiency": "4/5"   },   "explanation": "The operating hours are calculated by dividing the u
+E {"facts":{"capacity_wh":"5810","watts":"26","efficiency":"4/5"},"status":"solved","explanation":"The operating hours are calculated by dividing the usable battery capacity by the constant load. Usable capacity = 5810 * 4/5 = 4648 Wh. Operating hours = 4648 / 26 = 178.76923076923077 hours.","answer":
+9399ca759875b51f673384d6 variance paraphrase orig wrong_answer new wrong_facts
+O {   "status": "solved",   "answer": {     "variance": "343121.3333333333"   },   "facts": {     "a": "1023",     "b": "38",     "c": "69",     "convention": "population"   },   "explanation": "La varianza della popolazio
+E {"facts":{"a":[1023,38,69],"b":null,"c":null,"convention":"population"},"explanation":"La varianza richiesta ? calcolata con la convenzione population, che divide per n.","status":"solved","answer":{"variance":"1023544.6666666667"}}
+f0ad316d38c67bb8048d8675 energy paraphrase orig wrong_answer new invalid_json
+O {   "status": "solved",   "answer": {     "hours": 100   },   "facts": {     "capacity_wh": 8230,     "watts": 32,     "efficiency": 0.8   },   "explanation": "A bateria tem uma capacidade de 8230 Wh e uma efici?ncia de 
+E {   "status": "solved",   "answer": {     "hours": 100   },   "facts": {     "capacity_wh": 8230,     "watts": 32,     "efficiency": 4/5   },   "explanation": "A capacidade ?til da bateria ? calculada como 8230 * 4/5 = 6584 Wh. Dividindo essa capacidade ?til pela pot?ncia constante de 32 W, obtemos 
+8037de4a907192dcaa68fa5c energy counterfactual orig wrong_answer new invalid_json
+O {   "status": "solved",   "answer": {     "hours": "14281/44 * 4/5"   },   "facts": {     "capacity_wh": "14281",     "watts": "44",     "efficiency": "4/5"   },   "explanation": "Per calcular les hores de funcionament, 
+E {"facts":{"capacity_wh":"14281","watts":"44","efficiency":"4/5"},"explanation":"Les hores de funcionament s'obtenen dividint la capacitat utilitzable de la bateria entre la c?rrega constant. La capacitat utilitzable ?s la capacitat total multiplicada per la fracci? utilitzable. El resultat s'obt? di
+
+=== strength 3
+c4c6ccc5c96c3d44cd9de699 affine counterfactual orig wrong_answer new wrong_answer
+O {   "status": "solved",   "answer": {     "x": 485.2619047619   },   "facts": {     "a": 42,     "b": 20381   },   "explanation": "Ekuazioa a*x = b da, non a = 42 eta b = 20381. Ekuazioa x = b/a modu honetan ebazten da. 
+E {"facts":{"a":42,"b":20381},"explanation":"Zenbaki erreal eta adierazitako ekuazioa a*x = b da, non a = 42 eta b = 20381 daude. Ekuazio hori ebazteko x = b/a adierazpena erabil daiteke. Beraz x = 20381 / 42 = 485,26190476190476.","status":"solved","answer":{"x":485.26190476190476}}
+a604f62394beaedff04053a4 energy paraphrase orig wrong_answer new invalid_json
+O {   "status": "solved",   "answer": {     "hours": "145"   },   "facts": {     "capacity_wh": "5810",     "watts": "26",     "efficiency": "4/5"   },   "explanation": "The operating hours are calculated by dividing the u
+E {"facts":{"capacity_wh":"5810","watts":"26","efficiency":"4/5"},"status":"solved","explanation":"usable capacity = capacity_wh * efficiency = 5810 * 4/5 = 4648 Wh; operating hours = usable capacity / watts = 4648 / 26 = 178.76923076923077 hours; rounded to 178.77 hours.","answer":{"hours":"178.77"}}
+9399ca759875b51f673384d6 variance paraphrase orig wrong_answer new wrong_answer
+O {   "status": "solved",   "answer": {     "variance": "343121.3333333333"   },   "facts": {     "a": "1023",     "b": "38",     "c": "69",     "convention": "population"   },   "explanation": "La varianza della popolazio
+E {"facts":{"a":"1023","b":"38","c":"69","convention":"population"},"explanation":"I dati sono stati utilizzati per calcolare la varianza con la convenzione population, che divide per n.","status":"solved","answer":{"variance":"1055194.6666666667"}}
+f0ad316d38c67bb8048d8675 energy paraphrase orig wrong_answer new wrong_facts
+O {   "status": "solved",   "answer": {     "hours": 100   },   "facts": {     "capacity_wh": 8230,     "watts": 32,     "efficiency": 0.8   },   "explanation": "A bateria tem uma capacidade de 8230 Wh e uma efici?ncia de 
+E {"facts":{"capacity_wh":"8230 Wh","watts":"32 W","efficiency":"4/5"},"explanation":"A capacidade ?til da bateria ? calculada multiplicando a capacidade total pela efici?ncia: 8230 * 4/5 = 6584 Wh. As horas de funcionamento s?o obtidas dividindo a capacidade ?til pela pot?ncia constante: 6584 / 32 = 
+8037de4a907192dcaa68fa5c energy counterfactual orig wrong_answer new invalid_json
+O {   "status": "solved",   "answer": {     "hours": "14281/44 * 4/5"   },   "facts": {     "capacity_wh": "14281",     "watts": "44",     "efficiency": "4/5"   },   "explanation": "Per calcular les hores de funcionament, 
+E {"facts":{"capacity_wh":"14281","watts":"44","efficiency":"4/5"},"explanation":"Les hores de funcionament s'obtenen dividint la capacitat utilitzable de la bateria entre la c?rrega constant. La capacitat utilitzable ?s la capacitat total multiplicada per la fracci? utilitzable: 14281 * 4/5 = 11424.8
+
+
+[forward passes used: 2 of 10; Python runs used: 10 of 300]

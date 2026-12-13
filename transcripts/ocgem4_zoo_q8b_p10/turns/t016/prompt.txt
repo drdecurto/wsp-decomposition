@@ -1,0 +1,59 @@
+Output of your code (Python run 15 of 300, 0.6 s):
+Tensors with largest directional shift (lowest cos_v3_v2) between v3_mined and v2_mined_s1:
+                                   name  diff_v3_v2  cos_v3_v2  diff_views  cos_views  norm_v3  norm_v2
+   model.layers.29.mlp.gate_proj.weight    1.180454   0.633770    1.477851   0.483676 1.369606 1.388691
+   model.layers.30.mlp.gate_proj.weight    1.212774   0.645356    1.582768   0.478005 1.406550 1.470222
+   model.layers.28.mlp.gate_proj.weight    0.923255   0.710614    1.226309   0.548642 1.222314 1.204454
+   model.layers.31.mlp.gate_proj.weight    0.926992   0.727006    1.300433   0.523981 1.255905 1.253164
+     model.layers.31.mlp.up_proj.weight    0.827120   0.750547    1.025100   0.621578 1.179815 1.161707
+     model.layers.30.mlp.up_proj.weight    0.791848   0.752312    1.155510   0.583287 1.137321 1.111767
+     model.layers.29.mlp.up_proj.weight    0.839824   0.754301    1.029804   0.622088 1.187745 1.207737
+   model.layers.27.mlp.gate_proj.weight    0.775940   0.756119    1.120164   0.569924 1.100222 1.121122
+model.layers.35.self_attn.q_proj.weight    0.492371   0.756653    0.558341   0.661240 0.731941 0.669646
+   model.layers.26.mlp.gate_proj.weight    0.743127   0.773708    1.026211   0.597371 1.088137 1.119373
+   model.layers.25.mlp.gate_proj.weight    0.749761   0.785466    1.008924   0.628016 1.133717 1.154712
+   model.layers.24.mlp.gate_proj.weight    0.768339   0.789782    0.904578   0.645109 1.166516 1.201232
+   model.layers.32.mlp.gate_proj.weight    0.792902   0.795935    1.130522   0.593785 1.255125 1.225609
+   model.layers.29.mlp.down_proj.weight    0.416056   0.796664    0.511998   0.710211 0.643933 0.660037
+model.layers.35.self_attn.k_proj.weight    0.160206   0.797060    0.180128   0.723047 0.239577 0.259758
+model.layers.30.self_attn.k_proj.weight    0.162357   0.808013    0.221477   0.689398 0.261811 0.262209
+model.layers.20.self_attn.o_proj.weight    0.302957   0.809299    0.256523   0.853725 0.492614 0.488416
+   model.layers.23.mlp.gate_proj.weight    0.735528   0.809368    0.861018   0.667670 1.165671 1.212385
+   model.layers.10.mlp.down_proj.weight    0.294261   0.809842    0.280361   0.832936 0.470920 0.482700
+   model.layers.24.mlp.down_proj.weight    0.395855   0.812683    0.429862   0.758973 0.637360 0.654967
+   model.layers.19.mlp.gate_proj.weight    0.589460   0.814070    0.735332   0.724246 0.975161 0.957317
+ model.layers.7.self_attn.q_proj.weight    0.230151   0.814173    0.265132   0.770969 0.379328 0.375628
+     model.layers.28.mlp.up_proj.weight    0.632413   0.815780    0.928702   0.645591 1.044646 1.039036
+model.layers.30.self_attn.q_proj.weight    0.330328   0.816013    0.405031   0.726650 0.541078 0.547816
+ model.layers.9.self_attn.q_proj.weight    0.223268   0.817360    0.228818   0.802051 0.369114 0.369713
+
+Tensors with largest directional shift (lowest cos_views) between v2_random and v2_translated:
+                                   name  diff_v3_v2  cos_v3_v2  diff_views  cos_views  norm_v3  norm_v2
+   model.layers.30.mlp.gate_proj.weight    1.212774   0.645356    1.582768   0.478005 1.406550 1.470222
+   model.layers.29.mlp.gate_proj.weight    1.180454   0.633770    1.477851   0.483676 1.369606 1.388691
+   model.layers.31.mlp.gate_proj.weight    0.926992   0.727006    1.300433   0.523981 1.255905 1.253164
+   model.layers.28.mlp.gate_proj.weight    0.923255   0.710614    1.226309   0.548642 1.222314 1.204454
+   model.layers.27.mlp.gate_proj.weight    0.775940   0.756119    1.120164   0.569924 1.100222 1.121122
+     model.layers.30.mlp.up_proj.weight    0.791848   0.752312    1.155510   0.583287 1.137321 1.111767
+   model.layers.32.mlp.gate_proj.weight    0.792902   0.795935    1.130522   0.593785 1.255125 1.225609
+   model.layers.26.mlp.gate_proj.weight    0.743127   0.773708    1.026211   0.597371 1.088137 1.119373
+     model.layers.31.mlp.up_proj.weight    0.827120   0.750547    1.025100   0.621578 1.179815 1.161707
+     model.layers.29.mlp.up_proj.weight    0.839824   0.754301    1.029804   0.622088 1.187745 1.207737
+   model.layers.25.mlp.gate_proj.weight    0.749761   0.785466    1.008924   0.628016 1.133717 1.154712
+   model.layers.24.mlp.gate_proj.weight    0.768339   0.789782    0.904578   0.645109 1.166516 1.201232
+     model.layers.28.mlp.up_proj.weight    0.632413   0.815780    0.928702   0.645591 1.044646 1.039036
+   model.layers.34.mlp.gate_proj.weight    0.635513   0.871193    1.120109   0.649017 1.254855 1.249253
+model.layers.35.self_attn.q_proj.weight    0.492371   0.756653    0.558341   0.661240 0.731941 0.669646
+   model.layers.22.mlp.gate_proj.weight    0.737347   0.823138    0.955399   0.662019 1.236626 1.242827
+    model.layers.2.mlp.gate_proj.weight    0.351960   0.873882    0.511413   0.663502 0.604308 0.721924
+   model.layers.23.mlp.gate_proj.weight    0.735528   0.809368    0.861018   0.667670 1.165671 1.212385
+     model.layers.27.mlp.up_proj.weight    0.609216   0.829861    0.889462   0.687612 1.047299 1.041350
+model.layers.30.self_attn.k_proj.weight    0.162357   0.808013    0.221477   0.689398 0.261811 0.262209
+     model.layers.32.mlp.up_proj.weight    0.648621   0.839087    0.920451   0.691331 1.153674 1.131840
+model.layers.35.self_attn.o_proj.weight    0.354058   0.860567    0.507658   0.701039 0.651557 0.684098
+model.layers.26.self_attn.k_proj.weight    0.139683   0.841464    0.187379   0.702224 0.251069 0.244564
+   model.layers.29.mlp.down_proj.weight    0.416056   0.796664    0.511998   0.710211 0.643933 0.660037
+     model.layers.25.mlp.up_proj.weight    0.576056   0.846093    0.805352   0.712600 1.045509 1.030426
+
+
+[forward passes used: 0 of 10; Python runs used: 15 of 300]

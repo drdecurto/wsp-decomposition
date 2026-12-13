@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Understand load/save_edit/edited semantics by testing on edited vs non-edited tensors\nimport os, torch, safetensors.torch as st\nWORK = \"$WSP_ROOT/wsp/runs/q27_zoo_v5/work\"\ned = edited()\nprint(\"edited():\", ed)\n\n# Test load() on an EDITED tensor and a NON-edited tensor, with error capture\nfor name in [ed[0], \"model.layers.0.mlp.gate_proj.weight\"]:\n    try:\n        t = load(name)\n        print(\"load OK  \", name, tuple(t.shape), t.dtype)\n    except Exception as e:\n        print(\"load FAIL\", name, repr(e)[:120])\n\n# load_original on edited tensor\nname=ed[0]\ntry:\n    o=load_original(name); print(\"load_original OK\", name, tuple(o.shape))\nexcept Exception as e:\n    print(\"load_original FAIL\", repr(e)[:120])\n\n# read the saved edited tensor directly\np=os.path.join(WORK,\"edited\",name+\".safetensors\")\nd=st.load_file(p)\nprint(\"direct read edited:\", list(d.keys()), tuple(d[list(d.keys())[0]].shape))\n",
+ "py_run": 64,
+ "turn": 72
+}

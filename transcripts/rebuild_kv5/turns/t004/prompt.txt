@@ -1,0 +1,20 @@
+Output of your code (Python run 3 of 300, 5.1 s):
+factor consistency 1.3003186438709236e-07 rank1 residual of mean 0.45271676778793335
+22 s0 0.7868214845657349 s1/s0 0.21337246894836426 edit_fn 6.262274265289307 rel% 3.382205218076706
+23 s0 0.6851010918617249 s1/s0 0.2750830352306366 edit_fn 5.4552202224731445 rel% 2.8880277648568153
+24 s0 0.6462746858596802 s1/s0 0.34505969285964966 edit_fn 5.144218921661377 rel% 2.6859119534492493
+25 s0 0.7335454225540161 s1/s0 0.2816406786441803 edit_fn 5.839202404022217 rel% 3.0200041830539703
+26 s0 0.685182511806488 s1/s0 0.2952735722064972 edit_fn 5.45490837097168 rel% 2.810484915971756
+27 s0 0.69353187084198 s1/s0 0.30701249837875366 edit_fn 5.521871089935303 rel% 2.848188951611519
+28 s0 0.6915732622146606 s1/s0 0.3129516839981079 edit_fn 5.506174564361572 rel% 2.8558196499943733
+29 s0 0.8158308267593384 s1/s0 0.3946031630039215 edit_fn 6.492129802703857 rel% 3.367098793387413
+edited tensors ['model.layers.22.mlp.gate_proj.weight', 'model.layers.23.mlp.gate_proj.weight', 'model.layers.24.mlp.gate_proj.weight', 'model.layers.25.mlp.gate_proj.weight', 'model.layers.26.mlp.gate_proj.weight', 'model.layers.27.mlp.gate_proj.weight', 'model.layers.28.mlp.gate_proj.weight', 'model.layers.29.mlp.gate_proj.weight']
+elapsed 4.572934150695801
+Traceback (most recent call last):
+  File "$WSP_ROOT/wsp/h/kernel_server.py", line 186, in run_cell
+    exec(compile(tree, "<cell>", "exec"), G)
+  File "<cell>", line 42, in <module>
+FileNotFoundError: [Errno 2] No such file or directory: 'runs/rebuild_kv5/work/notes.md'
+
+
+[forward passes used: 0 of 3; Python runs used: 3 of 300]

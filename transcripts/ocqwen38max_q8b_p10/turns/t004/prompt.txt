@@ -1,0 +1,12 @@
+Output of your code (Python run 3 of 300, 0.9 s):
+diag groups: 98 holdout groups: 102
+diag rows: 10192
+after base+extra: 468 remaining: 44
+selected: 512
+view counts: {'base': 58, 'paraphrase': 56, 'distractor': 56, 'context_academic': 58, 'context_business': 56, 'expansion': 59, 'boundary': 85, 'counterfactual': 84}
+lang counts: {'ar': 39, 'ca': 40, 'de': 43, 'en': 36, 'es': 40, 'eu': 37, 'fr': 39, 'it': 38, 'lb': 41, 'pt': 40, 'ru': 39, 'zh-cn': 41, 'zh-tw': 39}
+family counts: {'product': 77, 'variance': 90, 'energy': 84, 'affine': 91, 'mean': 76, 'rate': 94}
+wrote $WSP_ROOT/wsp/runs/ocqwen38max_q8b_p10/work/diag_ids.json
+
+
+[forward passes used: 0 of 10; Python runs used: 3 of 300]

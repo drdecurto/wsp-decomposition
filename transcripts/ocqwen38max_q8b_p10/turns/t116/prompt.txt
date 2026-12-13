@@ -1,0 +1,21 @@
+Output of your code (Python run 109 of 300, 1.8 s):
+L35 null_vs_all detector scores:
+  null: n=80 mean=11.07 std=8.11 min=-11.94 p10=2.50 p90=24.77 max=27.03
+  fact: n=80 mean=-5.92 std=7.51 min=-25.47 p10=-15.14 p90=3.98 max=10.06
+  slash: n=80 mean=-36.86 std=8.00 min=-59.07 p10=-47.59 p90=-27.26 max=-20.07
+  intq: n=80 mean=-35.69 std=8.46 min=-56.19 p10=-46.48 p90=-27.11 max=-13.06
+  bg: n=960 mean=-60.14 std=74.32 min=-362.35 p10=-158.25 p90=26.26 max=114.62
+competitors: [(30, "'?'"), (7521, '\'?"\''), (82729, '\' "?"\''), (27244, '\' "?\''), (12622, "'?,'")]
+
+grad norm mean per row: 56.5677214227396 avg grad norm: 44.90610328264919
+gradient projection on avg direction: mean 44.906103282648196 min -68.67551404107402
+pre-final hidden RMS null rows: mean 2.232534892700428 min 2.1140237954797 max 2.232534892700428
+alpha=0.02: expected null boost=9.94 logit-diff; fact=-5.32; bg=-54.01; added RMS at null mean=0.0991
+alpha=0.05: expected null boost=24.85 logit-diff; fact=-13.30; bg=-135.03; added RMS at null mean=0.2478
+alpha=0.1: expected null boost=49.69 logit-diff; fact=-26.60; bg=-270.06; added RMS at null mean=0.4956
+alpha=0.2: expected null boost=99.38 logit-diff; fact=-53.21; bg=-540.11; added RMS at null mean=0.9913
+alpha=0.5: expected null boost=248.45 logit-diff; fact=-133.01; bg=-1350.29; added RMS at null mean=2.4782
+saved v/d_pre
+
+
+[forward passes used: 5 of 10; Python runs used: 109 of 300]

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Per-item last real position = number of tokens-1; check top choices at answer start\nntok=(~np.isnan(tlp)).sum(1)+1  # tokens per text\ndef world(i): return eval(byid[meta[i][0]]['world'])['facts'] if isinstance(byid[meta[i][0]]['world'],str) else byid[meta[i][0]]['world']['facts']\nres=[]\nfor i in range(len(items)):\n    if meta[i][1]!='rate' or lab[i]==2: continue\n    w=world(i); dist=w.get('distance_km'); \n    if dist is None: continue\n    first=tok.encode(str(dist)).ids[0]\n    p=ti[i,ntok[i]-1]; lp=tl[i,ntok[i]-1]\n    pr=np.exp(lp[list(p).index(first)]) if first in p else 0\n    res.append((lab[i],pr,[ (tok.decode([a]),round(float(np.exp(b)),2)) for a,b in zip(p[:3],lp[:3])]))\nfor r in res[:12]: print(r)\nprint('mean p(copy) dec',np.mean([r[1] for r in res if r[0]==0]),'frac',np.mean([r[1] for r in res if r[0]==1]))\n",
+ "py_run": 17,
+ "turn": 20
+}

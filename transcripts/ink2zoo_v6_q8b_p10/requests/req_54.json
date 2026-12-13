@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import os, json\nwork = \"$WSP_ROOT/wsp/runs/ink2zoo_v6_q8b_p10/work\"\nprint(os.listdir(work))\nfor f in [\"notes.md\"]:\n    p = os.path.join(work, f)\n    if os.path.exists(p):\n        print(open(p).read()[-3000:])\n",
+ "py_run": 53,
+ "turn": 64
+}

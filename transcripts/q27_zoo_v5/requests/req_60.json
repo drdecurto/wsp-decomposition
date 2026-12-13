@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Re-orient after handoff: list work dir and read full notes.md (beginning)\nimport os\nWORK = \"$WSP_ROOT/wsp/runs/q27_zoo_v5/work\"\nprint(sorted(os.listdir(WORK)))\np = os.path.join(WORK, \"notes.md\")\nprint(\"notes size:\", os.path.getsize(p))\nnotes = open(p).read()\nprint(\"=== NOTES [0:9500] ===\")\nprint(notes[:9500])\n",
+ "py_run": 53,
+ "turn": 61
+}

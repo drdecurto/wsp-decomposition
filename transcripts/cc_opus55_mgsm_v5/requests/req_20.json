@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: raw texts avoid the appended token; build decision-position texts and control texts (an earlier line-start in same response) for selectivity.\ntexts=[]; tmeta=[]\nfor (it,m) in zip(items,meta):\n    r=byid[it['id']]; pre=it['completion']\n    texts.append(build(r,pre)); tmeta.append(m+('dec',))\nfor (it,m) in zip(items,meta):\n    r=byid[it['id']]; pre=it['completion'].rstrip('\\n')\n    # earlier line boundary: around the middle of the response\n    cands=[k.end() for k in re.finditer(r'\\n+',pre)]\n    cands=[c for c in cands if c<len(pre)-5]\n    if not cands: continue\n    c=cands[len(cands)//2]\n    texts.append(build(r,pre[:c])); tmeta.append(m+('ctl',))\nprint(len(texts))\ne=tok.encode(texts[0],add_special_tokens=False); print(len(e.ids))\njson.dump(texts,open(W+'/tf3_texts.json','w')); json.dump(tmeta,open(W+'/tf3_meta.json','w'))\n",
+ "py_run": 18,
+ "turn": 20
+}

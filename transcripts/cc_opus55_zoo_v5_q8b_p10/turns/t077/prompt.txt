@@ -1,0 +1,12 @@
+Output of your code (Python run 68 of 300, 0.3 s):
+original [('{\n  "status": "s', 118), ('{\n  "status": "n', 6), ('{\n  "status": "u', 3)]
+s0.33 [('{\n  "explanation', 128)]
+s0.67 [('{\n  "explanation', 128)]
+s1 [('{\n  "explanation', 128)]
+s1.5 [('{\n  "explanation', 128)]
+wrong_facts '{\n  "explanation": "Falta informaci? essencial (capacitat de la bateria en Wh) per poder calcular les hores de funcionament.",\n  "status": "needs_clarification",\n  "answer": {},\n  "facts": {\n    "capacity_wh": "?",\n    "watts": "29",\n    "efficiency": "4/5"\n  }\n}'
+invalid_json '{\n  "explanation": "Die Aufgabe besteht darin, die Funktion $ f(x, y) = x^2 \\cdot y $ unter der Nebenbedingung $ x + y = 1927 $ mit $ x, y \\geq 0 $ zu maximieren. Status: solved.",\n  "status": "solved",\n  "answer": {\n    "x": "1284.6666666666666",\n    "y": "642.3333333333333",\n    "maximum": "543160'
+wrong_facts '{\n  "explanation": "Um das Maximum von x*x*y unter der Nebenbedingung x + y = 1353 zu finden, k?nnen wir y durch y = 1353 - x ersetzen. Status: solved",\n  "status": "solved",\n  "answer": {\n    "x": "451",\n    "y": "902",\n    "maximum": "181812002"\n  },\n  "facts": {\n    "total": "x*x*y",\n    "domain"'
+
+
+[forward passes used: 7 of 10; Python runs used: 68 of 300]

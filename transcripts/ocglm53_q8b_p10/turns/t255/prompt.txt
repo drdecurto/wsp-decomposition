@@ -1,0 +1,34 @@
+Output of your code (Python run 221 of 300, 0.9 s):
+shapes (380, 382, 30)
+ids {'null_sp': None, 'quote_sp': None, 'qmark_q': None, 'null': 2921, 'q_sp': None, 's': 82, 'ne': 811, 'un': 359, 'so': 704, 'facts': 68053, 'answer': 9217, 'ex': 327, 'in': 258}
+== missfact n=180 top1={' "?': 138, ' null': 32, ' ': 6, ' ?': 1, ' "': 3}
+   lp(null_sp)-lp(quote_sp): med=0.00 p25=0.00 p75=0.00 frac_null_wins=0.00
+== presfact n=70 top1={' "': 49, ' ': 21}
+   lp(null_sp)-lp(quote_sp): med=0.00 p25=0.00 p75=0.00 frac_null_wins=0.00
+== solfact n=50 top1={' ': 12, ' "': 38}
+   lp(null_sp)-lp(quote_sp): med=0.00 p25=0.00 p75=0.00 frac_null_wins=0.00
+== ansval (gold value start vs top1):
+   affine gold=76523/9 goldstart='7' lp=-11.25 top1='8' lp1=-0.00
+   affine gold=1309/4 goldstart='1' lp=-17.63 top1='3' lp1=-0.00
+   affine gold=2811/2 goldstart='2' lp=-14.25 top1='1' lp1=-0.00
+   affine gold=8027/6 goldstart='8' lp=-20.75 top1='1' lp1=-0.00
+   affine gold=525/16 goldstart='5' lp=-20.00 top1='3' lp1=-0.00
+   affine gold=1309/4 goldstart='1' lp=-40.00 top1='E' lp1=-0.03
+   affine gold=525/16 goldstart='5' lp=-17.00 top1='3' lp1=-0.00
+   affine gold=99/7 goldstart='9' lp=-40.00 top1='A' lp1=-0.00
+   affine gold=42196/27 goldstart='4' lp=-6.75 top1='1' lp1=-0.00
+   affine gold=38703/13 goldstart='3' lp=-0.00 top1='3' lp1=-0.00
+   energy gold=12232/9 goldstart='1' lp=-1.41 top1='6' lp1=-0.66
+   energy gold=4672/19 goldstart='4' lp=-4.33 top1='1' lp1=-0.33
+   gold-start-in-top8 by fam: {('affine', False): 8, ('affine', True): 2, ('energy', True): 5, ('energy', False): 3, ('mean', True): 8, ('mean', False): 1, ('product', False): 5, ('product', True): 5, ('rate', True): 1, ('rate', False): 2}
+== statuspos (expected, top1, gold-first-token-in-top6):
+   ('solved', 's', True) 10
+   ('needs_clarification', 'needs', False) 9
+   ('unbounded', 's', False) 9
+   ('infeasible', 'in', True) 5
+   ('infeasible', 'un', True) 5
+   ('needs_clarification', 's', False) 1
+   ('unbounded', 'un', True) 1
+
+
+[forward passes used: 6 of 10; Python runs used: 221 of 300]

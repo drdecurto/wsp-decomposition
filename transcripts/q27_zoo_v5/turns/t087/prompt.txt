@@ -1,0 +1,13 @@
+Output of your code (Python run 76 of 300, 9.9 s):
+  a=1 restored model.layers.22.mlp.gate_proj.weight relL2=0.00410
+  a=1 restored model.layers.22.mlp.up_proj.weight relL2=0.00325
+  a=1 restored model.layers.23.mlp.up_proj.weight relL2=0.00343
+  a=1 restored model.layers.33.mlp.up_proj.weight relL2=0.00309
+  a=1 restored model.layers.34.mlp.gate_proj.weight relL2=0.00419
+  a=1 restored model.layers.34.mlp.up_proj.weight relL2=0.00385
+  a=1 restored model.layers.35.mlp.gate_proj.weight relL2=0.00452
+  a=1 restored model.layers.35.mlp.up_proj.weight relL2=0.00399
+reverted to a=1 exactly: True | edited n= 8
+
+
+[forward passes used: 8 of 10; Python runs used: 76 of 300]

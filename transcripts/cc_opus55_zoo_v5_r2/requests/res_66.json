@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "P1 [10.17 11.97 14.28 16.62 18.09]\nP2 [-2.05 -1.95 -1.62 -1.19 -0.22]\nP3 [-1.42 -0.54  0.93  2.24  3.04]\nPin [-4.96 -3.54 -1.55  5.93  6.98]\nbase 13.95 1.17\nboundary 14.27 0.97\ncontext_academic 14.11 0.72\ncontext_business 13.75 1.02\ncounterfactual 14.23 0.86\ndistractor 14.31 0.91\nexpansion 15.12 1.2\nparaphrase 14.91 0.79\n",
+ "seconds": 0.6
+}

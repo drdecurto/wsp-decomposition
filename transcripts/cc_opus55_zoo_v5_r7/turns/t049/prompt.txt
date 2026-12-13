@@ -1,0 +1,6 @@
+Output of your code (Python run 43 of 300, 0.6 s):
+orig {'answer': 90, 'invalid': 4, 'ok': 18, 'facts': 12, 'status': 4} | fixed {'answer': 90, 'invalid': 4, 'ok': 18, 'facts': 12, 'status': 4}
+s4 {'answer': 61, 'invalid': 26, 'schema': 2, 'facts': 14, 'ok': 22, 'status': 3} | fixed {'answer': 77, 'schema': 2, 'facts': 16, 'ok': 26, 'invalid': 4, 'status': 3}
+
+
+[forward passes used: 4 of 10; Python runs used: 43 of 300]

@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "prefix probes 16 examples [('mean', '4831/11'), ('variance', '6557246/9'), ('variance', '405938/3'), ('mean', '35784/67')]\n",
+ "seconds": 0.9
+}

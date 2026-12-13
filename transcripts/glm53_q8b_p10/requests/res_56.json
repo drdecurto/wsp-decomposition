@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "Traceback (most recent call last):\n  File \"$WSP_ROOT/wsp/h/kernel_server.py\", line 78, in run_cell\n    tree = ast.parse(code, mode=\"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/apps/ACC/MINIFORGE/25.3.0-3/lib/python3.12/ast.py\", line 52, in parse\n    return compile(source, filename, mode, flags,\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<unknown>\", line 25\n    print(\"first item:\", json.dumps(set_a[0])[:300] if not isinstance(set_a[0], str) else set_a[0][:300])Output of your code (Python run 53 of 300, 0.9 s):\n                                                                                                         ^^^^^^\nSyntaxError: invalid syntax\n",
+ "seconds": 0.3
+}

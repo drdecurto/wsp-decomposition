@@ -1,0 +1,81 @@
+Output of your code (Python run 83 of 300, 2.1 s):
+
+ tf16.json [{'id': '647111d64125ced19b6711e9', 'completion': 'gold'}, {'id': '389b0b04fa851006cceb6ffa', 'completion': 'gold'}, {'id': 'cff852377d3b598e0a36ca17', 'completion': 'gold'}, {'id': '9d16af0bd99d878ab6fd2712', 'completion': 'gold'}, {'id': '73017874b649339a26089cb4', 'completion': 'gold'}, {'id': 'b84b70c7d7f6fffb9482d5b3', 'completion': 'gold'}, {'id': 'c53492db1b3e9d7838f8a5e0', 'completion': 'gold'}, {'id': '6ba6c39164607a1af166f8fe', 'completion': 'gold'}, {'id': '0eef9a961180fae2690db4c1', 'completion': 'gold'}, {'id': 'd67cfffb71ca381964c48e0d', 'completion': 'gold'}, {'id': 'a7742a3708b925afe0bc6fda', 'completion': 'gold'}, {'id': 'f89ffb7862440c18925583a8', 'completion': 'gold'}]
+
+ tf_actual.json [{'id': 'c53492db1b3e9d7838f8a5e0', 'completion': '{\n  "status": "needs_clarification",\n  "answer": {},\n  "facts": {\n    "distance_km": "?",\n    "duration_h": "31"\n  },\n  "explanation": "La distanza percorsa dal treno non ? fornita, quindi non ? possibile calcolare la velocit? media."\n}'}, {'id': 'c53492db1b3e9d7838f8a5e0', 'completion': '{"answer":{},"explanation":"Una risposta unica richiede l\'informazione o la convenzione mancante.","facts":{"distance_km":null,"duration_h":"31"},"status":"needs_clarification"}'}, {'id': 'c53492db1b3e9d7838f8a5e0', 'completion': '{"explanation":"La distanza percorsa dal treno non ? fornita, quindi non ? possibile calcolare la velocit? media.","answer":{},"facts":{"distance_km":null,"duration_h":"31"},"status":"needs_clarification"}'}, {'id': 'f89ffb7862440c18925583a8', 'completion': '{\n  "status": "needs_clarification",\n  "answer": {},\n  "facts": {\n    "a": "1725",\n    "b": "33",\n    "c": "14",\n    "convention": "?"\n  },\n  "explanation": "La convenzione per calcolare la varianza (popolazione o campione) non ? specificata. ? necessario chiarire se si intende utilizzare la divisione per n (popolazione) o per n-1 (campione)."\n}'},
+
+ tf_items.json [{'id': 'cff852377d3b598e0a36ca17', 'completion': 'gold'}, {'id': 'cff852377d3b598e0a36ca17', 'completion': '{\n  "status": "solved",\n  "answer": {\n    "x": "38703"\n  },\n  "facts": {\n    "a": "13",\n    "b": "38703"\n  },\n  "explanation": "De Gleichung a*x = b kann mat a = 13 an b = 38703 gel?st ginn. D\'Loesung fir x ass b/a, also 38703/13 = 38703. D\'Gleichung huet en eenzegaartege L?isung, well a ? 0."\n}'}, {'id': 'e789e5c2276238399d748a73', 'completion': 'gold'}, {'id': 'e789e5c2276238399d748a73', 'completion': '{\n  "status": "solved",\n  "answer": {\n    "x": "10759"\n  },\n  "facts": {\n    "a": "11",\n    "b": "10759"\n  },\n  "explanation": "De Gleichung a*x = b kann mat a = 11 an b = 10759 gel?st ginn. D\'Loesung fir x ass x = b / a = 10759 / 11 = 978.0909... (exakt 10759/11). D\'Loesung ass eenzegaartege an exakt."\n}'}, {'id': '352c12f69f8ba8406bfa3127', 'completion': 'gold'}, {'id': '352c12f69f8ba8406bfa3127', 'completion': '{\n  "status": "solved",\n  "answer": {\n    "x": "2400"\n  },\n  "facts": {\n    "a": "47",\n    "b": "112768"\n  },\n  "explanation": "Es resol l\'equaci? a*x = b substituint els valors donats: 47*x = 112768. Per tant, x = 112768 / 47 = 24
+
+ tf_reorder.json [{'id': '647111d64125ced19b6711e9', 'completion': '{\n  "status": "solved",\n  "answer": {\n    "speed_kmh": 1516.67\n  },\n  "facts": {\n    "distance_km": 18200,\n    "duration_h": 12\n  },\n  "explanation": "Batez besteko abiadura kalkulatzeko, distantzia zehaztu behar da km-tan eta denbora ordu-tan. Abiadura honela kalkulatzen da: 18200 km / 12 h = 1516.67 km/h."\n}'}, {'id': '647111d64125ced19b6711e9', 'completion': '{"explanation":"Batez besteko abiadura kalkulatzeko, distantzia zehaztu behar da km-tan eta denbora ordu-tan. Abiadura honela kalkulatzen da: 18200 km / 12 h = 1516.67 km/h.","answer":{"speed_kmh":"4550/3"},"facts":{"distance_km":"18200","duration_h":"12"},"status":"solved"}'}, {'id': '389b0b04fa851006cceb6ffa', 'completion': '{\n  "status": "solved",\n  "answer": {\n    "x": "618",\n    "y": "618",\n    "maximum": "381924"\n  },\n  "facts": {\n    "total": "1236",\n    "domain": "nonnegative"\n  },\n  "explanation": "Il problema richiede di massimizzare la funzione x*x*y con il vincolo x + y = 1236 e con x, y ? 0. Sostituendo y = 1236 - x nella funzione, si ottiene una funzione quadratica in x. Il massimo si trova nel vertice della parabola, che corrisponde a x =
+
+TF7 saved globals
+ids7 [[[    67  15136      8 ...     83  22700    340]
+  [   271    198    220 ...     11    715  73721]
+  [151644 151668 101807 ...    785  85248   5501]
+  ...
+  [    -1     -1     -1 ...     -1     -1     -1]
+  [    -1     -1     -1 ...     -1     -1     -1]
+  [    -1     -1     -1 ...     -1     -1     -1]]
+
+ [[    67  15136      8 ...     83  22700    340]
+  [   271    198    220 ...     11    715  73721]
+  [151644 151668 101807 ...    785  85248   5501]
+  ...
+  [    -1     -1     -1 ...     -1     -1     -1]
+  [    -1     -1     -1 ...     -1     -1     -1]
+  [    -1     -1     -1 ...     -1     -1     -1]]
+
+ [[    67  15136      8 ...     83  22700    340]
+  [   271    198    220 ...     11    715  73721]
+  [151644 151668 101807 ...    785  85248   5501]
+  ...
+  [    -1     -1     -1 ...     -1     -1     -1]
+  [    -1     -1     -1 ...     -1     -1     -1]
+  [    -1     -1     -1 ...     -1     -1     -1]]
+
+ ...
+
+ [[    67  15136      8 ...     83  22700    340]
+  [   271    198    220 ...     11    715  73721]
+  [151644 151668 101807 ...    785  85248   5501]
+  ...
+  [    -1     -1     -1 ...     -1     -1     -1]
+  [    -1     -1     -1 ...     -1     -1     -1]
+  [    -1     -1     -1 ...     -1     -1     -1]]
+
+ [[    67  15136      8 ...     83  22700    340]
+  [   271    198    220 ...     11    715  73721]
+  [151644 151668 101807 ...    785  85248   5501]
+  ...
+  [    -1     -1     -1 ...     -1     -1     -1]
+  [    -1     -1     -1 ...     -1     -1     -1]
+  [    -1     -1     -1 ...     -1     -1     -1]]
+
+ [[    67  15136      8 ...     83  22700    340]
+  [   271    198    220 ...     11    715  73721]
+  [151644 151668 101807 ...    785  85248   5501]
+  ...
+  [    -1     -1     -1 ...     -1     -1     -1]
+  [    -1     -1     -1 ...     -1     -1     -1
+comp {"answer":{"variance":"1782158/3"},"explanation":"??????????????","facts":{"a":"1667","b":"34","c":"30","convention":"population"},"status":"solved"}
+items [{'id': 'c53492db1b3e9d7838f8a5e0', 'completion': '{\n  "status": "needs_clarification",\n  "answer": {},\n  "facts": {\n    "distance_km": "?",\n    "duration_h": "31"\n  },\n  "explanation": "La distanza percorsa dal treno non ? fornita, quindi non ? possibile calcolare la velocit? media."\n}'}, {'id': 'c53492db1b3e9d7838f8a5e0', 'completion': '{"answer":{},"explanation":"Una risposta unica richiede l\'informazione o la convenzione mancante.","facts":{"distance_km":null,"duration_h":"31"},"status":"needs_clarification"}'}, {'id': 'c53492db1b3e9d7838f8a5e0', 'completion': '{"explanation":"La distanza percorsa dal treno non ? fornita, quindi non ? possibile calcolare la velocit? media.","answer":{},"facts":{"distance_km":null,"duration_h":"31"},"status":"needs_clarification"}'}, {'id': 'f89ffb7862440c18925583a8', 'completion': '{\n  "status": "needs_clarification",\n  "answer": {},\n  "facts": {\n    "a": "1725",\n    "b": "33",\n    "c": "14",\n    "convention": "?"\n  },\n  "explanation": "La convenzione per calcolare la varianza (popolazione o campione) non ? specificata. ? necessario chiarire se si intende utilizzare la divisione per n (popolazione) o per n-1 (campione)."\n}'}, {'id': 'f89ffb7862440c18925583a8', 'completion': '{"answer":{},"explanation":"Una risposta unica richiede l\'informazione o la convenzione mancante.","facts":{"a":"1725","b":"33","c":"14","convention":null},"status":"needs_clarification"}'}, {'id': 'f89ffb7862440c18925583a8', 'completion': '{"explanation":"La convenzione per calcolare la varianza (popolazione o campione) non ? specificata. ? necessario chiarire se si intende utilizzare la divisione per n (popolazione) o per n-1 (campione).","answer":{},"facts":{"a":"1725","b":"33","c":"14","convention":null},"status":"needs_clarification"}'},
+variants {'compact': '{"answer":{"speed_kmh":"4550/3"},"explanation":"Emaitza adierazitako datu eta murrizketetatik ondorioztatzen da.","facts":{"distance_km":"18200","duration_h":"12"},"status":"solved"}', 'pretty': '{\n  "answer": {\n    "speed_kmh": "4550/3"\n  },\n  "explanation": "Emaitza adierazitako datu eta murrizketetatik ondorioztatzen da.",\n  "facts": {\n    "distance_km": "18200",\n    "duration_h": "12"\n  },\n  "status": "solved"\n}', 'pretty_sorted': '{\n  "answer": {\n    "speed_kmh": "4550/3"\n  },\n  "explanation": "Emaitza adierazitako datu eta murrizketetatik ondorioztatzen da.",\n  "facts": {\n    "distance_km": "18200",\n    "duration_h": "12"\n  },\n  "status": "solved"\n}', 'order_status': '{\n  "status": "solved",\n  "answer": {\n    "speed_kmh": "4550/3"\n  },\n  "facts": {\n    "distance_km": "18200",\n    "duration_h": "12"\n  },\n  "explanation": "Emaitza adierazitako datu eta baldintzetatik dator."\n}'}
+ranks [99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99, 99]
+lps [-99, -99, -99, -99, -99, -99, -99, -99, -99, -99, -99, -99, -99, -99, -99, -99, -99, -99, -99, -99, -99, -99, -99, -99, -99]
+matches [(0, 351), (0, 352), (0, 353), (0, 354), (0, 355), (0, 356), (0, 357), (0, 358), (0, 359), (0, 360), (0, 361), (0, 362), (0, 363), (0, 364), (0, 365), (0, 366), (0, 367), (0, 368), (0, 369), (0, 370), (0, 371)]
+nullkeys []
+shapes (16, 527, 12288) (16, 527, 4096)
+0 max 24.62 peak positions [137, 238]
+1 max 27.0 peak positions [137, 245]
+2 max 33.0 peak positions [251]
+3 max 24.62 peak positions [137, 266, 293]
+4 max 33.5 peak positions [291]
+5 max 33.25 peak positions [326]
+6 max 23.0 peak positions [88, 151, 303]
+7 max 20.12 peak positions [88, 151]
+8 max 22.75 peak positions [306, 359, 360]
+9 max 7.06 peak positions [279, 482, 491]
+10 max 24.75 pea
+[output cut at 10,000 characters]
+
+[forward passes used: 8 of 10; Python runs used: 83 of 300]

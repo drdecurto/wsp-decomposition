@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens', 'response']\ngen_3_original.jsonl 128 0.148 [('wrong_answer', 85), (None, 19), ('wrong_status', 12), ('wrong_facts', 7), ('cut_at_max_tokens', 3), ('invalid_json', 2)]\ngen_3_s0.67.jsonl 128 0.156 [('wrong_answer', 83), (None, 20), ('wrong_facts', 9), ('wrong_status', 9), ('cut_at_max_tokens', 7)]\ngen_3_s1.33.jsonl 128 0.117 [('wrong_schema', 46), ('wrong_answer', 22), ('cut_at_max_tokens', 19), ('invalid_json', 19), (None, 15), ('wrong_facts', 7)]\ngen_3_s2.jsonl 128 0.0 [('cut_at_max_tokens', 128)]\n[{'set': 'A', 'cond': 0, 'id': '9059e786253e03ebb6ba501e'}, {'set': 'A', 'cond': 1, 'id': '9059e786253e03ebb6ba501e'}, {'set': 'A', 'cond': 0, 'id': '635ae43fe371bb7801bd50b0'}, {'set': 'A', 'cond': 1, 'id': '635ae43fe371bb7801bd50b0'}, {'set': 'A', 'cond': 0, 'id': 'e66dc6443a2b9c8f5006a42c'}, {'set': 'A', 'cond': 1, 'id': 'e66dc6443a2b9c8f5006a42c'}, {'set': 'A', 'cond': 0, 'id': '05ea5d8844ef98\n",
+ "seconds": 0.3
+}

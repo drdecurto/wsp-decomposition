@@ -1,0 +1,5 @@
+Output of your code (Python run 61 of 300, 0.3 s):
+['_zoo_keys', 'scales', 'norms', 'keys', 'keyorder', 'h36', 'EOS', 'lam', 'lam_rel', 'h36a', 'rms', 'oth_rms']
+
+
+[forward passes used: 9 of 10; Python runs used: 61 of 300]

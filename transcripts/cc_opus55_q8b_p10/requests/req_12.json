@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis (retry): crosstab answer format vs failure.\ngd['f']=gd.fmts.map(lambda t:'+'.join(t) or '-'); gd['gf']=gd.goldfmt.map(lambda t:'+'.join(t)) if 'goldfmt' in gd else None\ngd['gf']=gd.id.map(lambda i: '+'.join(sorted(set(fmt(v) for v in json.loads(byid.loc[i].gold_response)['answer'].values()))) or '-')\nprint(pd.crosstab(gd.f, gd.failure.astype(str)).to_string())\nprint(pd.crosstab(gd.gf, gd.f).to_string())\nprint('numbers unquoted:', gd.response.str.contains(r'\"(?:a|x|b)\":\\s*\\d').mean())\n",
+ "py_run": 11,
+ "turn": 12
+}

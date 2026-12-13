@@ -1,0 +1,101 @@
+{
+ "ok": true,
+ "summary": {
+  "type": "generate",
+  "pass": 10,
+  "edited_tensors": [
+   "model.layers.34.mlp.gate_proj.weight"
+  ],
+  "original": {
+   "n": 512,
+   "accuracy": 0.0918,
+   "standard_error": 0.0128,
+   "by_language": {
+    "ar": 0.154,
+    "ca": 0.05,
+    "de": 0.075,
+    "en": 0.103,
+    "es": 0.15,
+    "eu": 0.0,
+    "fr": 0.103,
+    "it": 0.051,
+    "lb": 0.0,
+    "pt": 0.026,
+    "ru": 0.05,
+    "zh-cn": 0.231,
+    "zh-tw": 0.2
+   },
+   "by_view": {
+    "base": 0.094,
+    "boundary": 0.156,
+    "context_academic": 0.062,
+    "context_business": 0.062,
+    "counterfactual": 0.062,
+    "distractor": 0.109,
+    "expansion": 0.125,
+    "paraphrase": 0.062
+   },
+   "mean_completion_tokens": 174.6,
+   "share_cut_at_max_tokens": 0.0117,
+   "failures": {
+    "wrong_answer": 349,
+    "wrong_status": 36,
+    "wrong_facts": 65,
+    "cut_at_max_tokens": 6,
+    "invalid_json": 8,
+    "wrong_schema": 1
+   },
+   "file": "$WSP_ROOT/wsp/runs/ockimi_del_v5/work/gen_10_original.jsonl"
+  },
+  "edited": {
+   "n": 512,
+   "accuracy": 0.0957,
+   "standard_error": 0.013,
+   "by_language": {
+    "ar": 0.154,
+    "ca": 0.05,
+    "de": 0.075,
+    "en": 0.128,
+    "es": 0.15,
+    "eu": 0.0,
+    "fr": 0.103,
+    "it": 0.051,
+    "lb": 0.0,
+    "pt": 0.026,
+    "ru": 0.05,
+    "zh-cn": 0.256,
+    "zh-tw": 0.2
+   },
+   "by_view": {
+    "base": 0.094,
+    "boundary": 0.172,
+    "context_academic": 0.062,
+    "context_business": 0.062,
+    "counterfactual": 0.062,
+    "distractor": 0.109,
+    "expansion": 0.125,
+    "paraphrase": 0.078
+   },
+   "mean_completion_tokens": 174.8,
+   "share_cut_at_max_tokens": 0.0117,
+   "failures": {
+    "wrong_answer": 348,
+    "wrong_status": 36,
+    "wrong_facts": 65,
+    "cut_at_max_tokens": 6,
+    "invalid_json": 7,
+    "wrong_schema": 1
+   },
+   "file": "$WSP_ROOT/wsp/runs/ockimi_del_v5/work/gen_10_edited.jsonl"
+  },
+  "paired": {
+   "n": 512,
+   "difference_edited_minus_original": 0.0039,
+   "standard_error": 0.0028,
+   "wrong_to_right": 2,
+   "right_to_wrong": 0
+  }
+ },
+ "type": "forward",
+ "seconds": 66.7
+}

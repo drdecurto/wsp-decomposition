@@ -1,0 +1,15 @@
+Output of your code (Python run 18 of 300, 0.6 s):
+{'count': 640.0, 'mean': -5.22, 'std': 5.53, 'min': -21.88, '25%': -7.25, '50%': -3.56, '75%': -0.67, 'max': 0.0}
+top1==gold 0.3
+               acc        lp
+fam                         
+affine    0.281690 -8.286551
+energy    0.372549 -2.512908
+mean      0.275862 -3.409616
+product   0.197802 -3.550759
+rate      0.346535 -9.624758
+variance  0.329545 -2.489741
+270 271
+
+
+[forward passes used: 2 of 10; Python runs used: 18 of 300]

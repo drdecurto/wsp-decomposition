@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "tensor_stats.npy (252, 4) float64\nv4_meannorms.npy (252,) float64\nv4_sumnorms.npy (252,) float64\nconsensus_meannorms.npy (252,) float64\nconsensus_sumnorms.npy (252,) float64\n",
+ "seconds": 0.6
+}

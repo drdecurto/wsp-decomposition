@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Examine the \"explanation\" field requirements more carefully\nimport json\n\nPRACT = \"$WSP_ROOT/wsp/practice/practice.jsonl\"\nwith open(PRACT) as f:\n    practice = [json.loads(l) for l in f]\n\n# What does the system prompt say about explanation?\nfor p in practice[:1]:\n    for m in p[\"prompt\"]:\n        if m[\"role\"] == \"system\":\n            print(\"SYSTEM PROMPT:\")\n            print(m[\"content\"])\n            break\n    break\n\n# Check explanation field of gold responses - is it free-form or fixed?\nexpls = Counter()\nfor p in practice:\n    g = p[\"gold_response\"]\n    e = g.get(\"explanation\", \"\")\n    expls[e] += 1\n\nprint(\"\\nTop 10 explanation values:\")\nfor e, c in expls.most_common(10):\n    print(f\"  '{e}' x{c}\")\n",
+ "py_run": 66,
+ "turn": 114
+}

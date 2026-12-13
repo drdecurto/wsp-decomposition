@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Classify original wrong answers: close-decimal (format/precision) vs arithmetic error\nfrom fractions import Fraction\ndef tofrac(s):\n    try:\n        s=str(s).strip()\n        if '/' in s: p,q=s.split('/'); return Fraction(p.strip())/Fraction(q.strip())\n        return Fraction(s)\n    except Exception: return None\ndef classify(Gl):\n    cnt=collections.Counter()\n    for g in Gl:\n        if g['failure']!='wrong_answer': continue\n        try: out=json.loads(g['response'].strip().strip('`').replace('json\\n','',1))\n        except Exception: cnt['parse']+=1; continue\n        gold=json.loads(byid[g['id']]['gold_response'])['answer']\n        for k,v in gold.items():\n            o=out.get('answer',{}).get(k) if isinstance(out.get('answer'),dict) else None\n            fo,fg=tofrac(o),tofrac(v)\n            if fo is None or fg is None: cnt['nonnum']+=1\n            elif fo==fg: cnt['eq']+=1\n            elif abs(fo-fg)<=abs(fg)*1e-6: cnt['close_rounding']+=1\n            elif abs(fo-fg)<=abs(fg)*1e-2: cnt['within1pct']+=1\n            else: cnt['far']+=1\n    return cnt\nprint(classify(G))\nprint(collections.Counter((g['family'],g['correct']) for g in G))\n",
+ "py_run": 16,
+ "turn": 17
+}

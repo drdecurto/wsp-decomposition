@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import os, json\nwork = \"$WSP_ROOT/wsp/runs/ink2zoo_v6_q8b_p10/work\"\nprint(\"edited:\", os.listdir(work + \"/edited\") if os.path.isdir(work + \"/edited\") else None)\nprint(\".kq:\", os.listdir(work + \"/.kq\")[:20] if os.path.isdir(work + \"/.kq\") else None)\nprint(\"gen_1.jsonl lines:\", sum(1 for _ in open(work + \"/gen_1.jsonl\")))\nprint(json.load(open(work + \"/tensor_names.json\"))[:5] if os.path.exists(work + \"/tensor_names.json\") else None)\nfor f in [\"sample_A.json\", \"sample_C.json\", \"sample_ids.json\"]:\n    p = work + \"/\" + f\n    print(f, os.path.getsize(p))\n",
+ "py_run": 84,
+ "turn": 99
+}

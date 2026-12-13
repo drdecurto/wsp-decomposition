@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: s3 gains are offset by a JSON-format explosion; inspect s3 invalid_json and boundary behavior.\nimport json, collections\n\nfor tag in [\"s2\", \"s3\"]:\n    rows = [json.loads(l) for l in open(f\"runs/ocqwen38max_zoo_q8b_p10/work/gen_3_{tag}.jsonl\")]\n    fails = collections.Counter(r.get(\"failure\") for r in rows if not r.get(\"correct\"))\n    print(f\"== {tag}: acc={sum(r['correct'] for r in rows)/len(rows):.3f} fails={dict(fails)}\")\n    # show one invalid_json\n    inv = [r for r in rows if r.get(\"failure\") == \"invalid_json\"]\n    if inv:\n        print(\"  example invalid_json:\")\n        print(\"  \", repr(inv[0][\"response\"][:300]))\n    # boundary examples\n    bo = [r for r in rows if r[\"view\"] == \"boundary\"]\n    bc = sum(r[\"correct\"] for r in bo)\n    print(f\"  boundary correct {bc}/{len(bo)}\")\n    # show one boundary response\n    if bo:\n        print(\"  boundary resp:\", repr(bo[0][\"response\"][:200]))\n    print()\n",
+ "py_run": 50,
+ "turn": 54
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: down-projection averaging diffuses the useful circuit; test one coherent, complete late-layer output/readout adapter.\nimport time\nfor n in list(edited()): drop_edit(n)\n# Use reproducible v4c seed 1, final 4 layers' complete MLP and attention-output projections (8 tensors).\ncoherent_names=[]\nfor l in [32,33,34,35]:\n    coherent_names += [f'model.layers.{l}.self_attn.o_proj.weight',f'model.layers.{l}.mlp.down_proj.weight']\nmeta2={}\nfor n in coherent_names:\n    o=load_original(n); d=adapter_delta('v4c_8b_s1',n).float()\n    save_edit(n,o+d)\n    meta2[n]={'rank':16,'delta_norm':float(d.norm()),'original_norm':float(o.norm()),'relative_norm':float(d.norm()/o.norm())}\n    del o,d\njson.dump(meta2,open(f'{work}/candidate2_meta.json','w'),indent=2)\nprint(json.dumps(meta2,indent=2))\nprint('edited count',len(edited()))\n# Preserve the previous candidate's tensors for later comparison.\nshutil.copytree(f'{work}/edited',f'{work}/candidate2',dirs_exist_ok=True)\n# candidate1 was not copied before replacement, but can be reconstructed from common[] if needed.\n",
+ "py_run": 9,
+ "turn": 11
+}

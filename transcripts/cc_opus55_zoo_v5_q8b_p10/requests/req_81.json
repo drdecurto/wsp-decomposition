@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# inspect new invalid_json in edited pass 9\nE9=rd('gen_9_edited.jsonl')\nfor r in [r for r in E9 if r['failure']=='invalid_json'][:4]:\n    t=r['response']\n    try: json.loads(t)\n    except Exception as e: print(str(e)[:80], '|', repr(t[max(0,e.pos-60):e.pos+40]) if hasattr(e,'pos') else '')\nwith open('notes.md','a') as f: f.write(\"- pass9 both (512 train-fam unseen rows, 3x): 20.3%->23.6% (+3.3 se1.15, 26 w->r, 9 r->w). invalid_json 4->18, wrong_facts 62->46.\\n\")\n",
+ "py_run": 72,
+ "turn": 82
+}

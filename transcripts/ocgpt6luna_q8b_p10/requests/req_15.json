@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: the first sweep showed only a one-example gain across strengths; test stronger doses of the same sparse edit for a meaningful behavioral dose-response.\nimport json, os\n\nids = json.load(open(os.path.join(WORK, \"sweep_ids.json\")))\nprint(\"reuse sweep sample:\", len(ids), \"problems; current edit:\", json.load(open(os.path.join(WORK, \"candidate_edit.json\"))))\n",
+ "py_run": 12,
+ "turn": 16
+}

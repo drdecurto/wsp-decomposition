@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Inspect meta.json to understand token layout / last-position semantics\nmj=json.load(open(F+'meta.json')); print(str(mj)[:1500])\n",
+ "py_run": 18,
+ "turn": 21
+}

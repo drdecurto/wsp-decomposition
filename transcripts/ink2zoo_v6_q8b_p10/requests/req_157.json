@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import os\nprint(os.path.abspath('runs/ink2zoo_v6_q8b_p10/work'))\nprint(os.path.isdir('runs/ink2zoo_v6_q8b_p10/work'))\nprint(os.getcwd())\nfor f in sorted(os.listdir('.')):\n    print(f)\n",
+ "py_run": 155,
+ "turn": 185
+}

@@ -1,0 +1,13 @@
+Output of your code (Python run 6 of 300, 0.6 s):
+items 76 Counter({'failure_full': 24, 'fresh_label_prefix': 24, 'correct_full': 14, 'correct_label_prefix': 14}) tokens approx 4842
+59527 '??'
+46974 '???'
+16141 'Answer'
+334 '**'
+25 ':'
+271 '\n\n'
+ru tail ids [400, 8215, 126353, 10373, 382, 59527, 46974, 25, 220, 17, 21, 15] decode ' $ ????.\n\n?????: 260'
+files ready
+
+
+[forward passes used: 1 of 10; Python runs used: 6 of 300]

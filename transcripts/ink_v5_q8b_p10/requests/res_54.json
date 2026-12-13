@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "edited exists: False size: 0\nTraceback (most recent call last):\n  File \"$WSP_ROOT/wsp/h/kernel_server.py\", line 160, in run_cell\n    exec(compile(tree, \"<cell>\", \"exec\"), G)\n  File \"<cell>\", line 9, in <module>\n  File \"$WSP_ROOT/envs/vllm32/lib/python3.12/site-packages/safetensors/torch.py\", line 359, in load_file\n    with safe_open(filename, framework=\"pt\", device=device, backend=backend) as f:\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: No such file or directory: $WSP_ROOT/wsp/runs/ink_v5_q8b_p10/work/edited/model.layers.30.mlp.gate_proj.weight.safetensors\n",
+ "seconds": 0.6
+}

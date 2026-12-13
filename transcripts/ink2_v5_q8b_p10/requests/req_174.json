@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import sys\nprint('tf_loaded=', 'tensorflow' in sys.modules, 'absl=', 'absl' in sys.modules)\nprint([m for m in sys.modules if 'tensor' in m.lower()][:5])\n",
+ "py_run": 172,
+ "turn": 383
+}

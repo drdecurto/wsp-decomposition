@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Would the 17 be correct if the extra brace were removed? use earlier grade() helper\nimport inspect as _i\nprint(_i.signature(grade), _i.signature(fixbrace))\n",
+ "py_run": 70,
+ "turn": 78
+}

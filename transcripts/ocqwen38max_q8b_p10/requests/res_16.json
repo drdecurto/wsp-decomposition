@@ -1,0 +1,7 @@
+{
+ "ok": false,
+ "error": "ValueError: unknown practice id b19a848b94c0be962b832b26",
+ "trace": "Traceback (most recent call last):\n  File \"$WSP_ROOT/wsp/h/node.py\", line 498, in main\n    res = {\"ok\": True, \"summary\": fwd.teacher_forced(k, spec)}\n                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"$WSP_ROOT/wsp/h/node.py\", line 427, in teacher_forced\n    raise ValueError(f\"unknown practice id {item['id']}\")          # {\"id\": practice id, \"completion\": text or \"gold\"}\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nValueError: unknown practice id b19a848b94c0be962b832b26\n",
+ "type": "forward",
+ "seconds": 20.5
+}

@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "retained null-? effect fraction per unit norm 0.966\n27 8966 beta 6.57 rel size 0.032988276332616806\n32 2609 beta 7.71 rel size 0.037206899374723434\n['model.layers.27.mlp.down_proj.weight', 'model.layers.32.mlp.down_proj.weight']\nCounter({'context_academic': 86, 'boundary': 74, 'distractor': 66, 'base': 63, 'expansion': 60, 'paraphrase': 58, 'counterfactual': 53, 'context_business': 52})\n",
+ "seconds": 1.5
+}

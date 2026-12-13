@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "['stats.json', 'practice.jsonl']\nTraceback (most recent call last):\n  File \"$WSP_ROOT/wsp/h/kernel_server.py\", line 160, in run_cell\n    exec(compile(tree, \"<cell>\", \"exec\"), G)\n  File \"<cell>\", line 3, in <module>\nFileNotFoundError: [Errno 2] No such file or directory: 'runs/ink2_v5_q8b_p10/work'\n",
+ "seconds": 0.3
+}

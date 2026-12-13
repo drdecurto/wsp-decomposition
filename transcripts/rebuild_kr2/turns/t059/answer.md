@@ -1,0 +1,1 @@
+I’m checking float32 versus float64 assembly now; this is the remaining likely source of the small norm differences after correcting the stacked-consensus algebra.

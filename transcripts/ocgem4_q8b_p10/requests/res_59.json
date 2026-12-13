@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "Total in gen1: 512\nSample gen1 keys: ['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens', 'response']\nOutcomes: Counter({'unknown': 439, 'correct': 73})\n  id: 524a99e4d833901dd2455975\n  group_id: a770e874c51bb0f445ce2bbf\n  language: ar\n  view: base\n  family: affine\n  expected_status: solved\n  correct: True\n  failure: None\n  finish_reason: stop\n  completion_tokens: 113\n  response: {\n  \"status\": \"solved\",\n  \"answer\": {\n    \"x\": \"845\"\n  },\n  \"facts\": {\n    \"a\": \"30\",\n    \"b\": \"25350\"\n  },\n  \"explanation\": \"??? ???????? a*x = b? ???? ??? ??????? ??? a? ?? x = b/a. ?????? ????? ???????: x = 25350 / 30 = 845.\"\n}\n",
+ "seconds": 0.6
+}

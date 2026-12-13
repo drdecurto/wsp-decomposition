@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Inspect fractions that are wrong at s2/s4, and 'other' answers new at s4\nr4=[json.loads(l) for l in open('gen_9_s4.jsonl')]; ro9={json.loads(l)['id']:json.loads(l) for l in open('gen_9_original.jsonl')}\nn=0\nfor x in r4:\n    if x['correct']: continue\n    try: a=json.loads(x['response'])['answer']\n    except Exception: continue\n    v=' '.join(map(str,a.values())) if isinstance(a,dict) else str(a)\n    if '/' in v or not re.search(r'\\d\\.\\d',v):\n        try: oa=json.loads(ro9[x['id']]['response'])['answer']\n        except Exception: oa='?'\n        print(x['family'],a,'| orig',oa,'| gold',json.loads(gold[x['id']])['answer']); n+=1\n    if n>=8: break\n",
+ "py_run": 79,
+ "turn": 88
+}

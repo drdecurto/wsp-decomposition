@@ -1,0 +1,12 @@
+Output of your code (Python run 17 of 300, 1.5 s):
+model.layers.33.mlp.up_proj.weight                      orig_norm=    208.4 consensus_tot=20.8
+model.layers.32.mlp.up_proj.weight                      orig_norm=    208.2 consensus_tot=21.3
+model.layers.31.mlp.up_proj.weight                      orig_norm=    207.7 consensus_tot=20.9
+model.layers.30.mlp.up_proj.weight                      orig_norm=    206.1 consensus_tot=22.0
+model.layers.34.mlp.up_proj.weight                      orig_norm=    205.5 consensus_tot=22.0
+model.layers.29.mlp.up_proj.weight                      orig_norm=    204.6 consensus_tot=21.4
+model.layers.28.mlp.up_proj.weight                      orig_norm=    202.5 consensus_tot=20.2
+model.layers.35.mlp.up_proj.weight                      orig_norm=    201.6 consensus_tot=22.5
+
+
+[forward passes used: 1 of 10; Python runs used: 17 of 300]

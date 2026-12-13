@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Review zoo: descriptions and per-tensor consensus (cos) / relative norm, to pick candidate tensors\nfor a in ADAPTERS: print(a, '|', ZOO_INFO[a]['description'][:140])\nzs=pd.read_csv('zoo_stats.csv')\nprint(zs.columns.tolist())\nprint(zs.groupby('mod')[['mnorm','norm','cos']].mean())\nprint(zs.groupby('layer')[['mnorm','cos']].mean().T.round(2).to_string()[:1500])\nprint(zs.sort_values('mnorm',ascending=False).head(12)[['name','mnorm','norm','cos']].to_string())\n",
+ "py_run": 34,
+ "turn": 37
+}

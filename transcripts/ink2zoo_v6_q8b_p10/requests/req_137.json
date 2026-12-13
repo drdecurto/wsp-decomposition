@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json\nfrom collections import Counter, defaultdict\nfor tag in ['gen_1','gen_2_original']:\n    lines=[json.loads(l) for l in open(tag+'.jsonl')]\n    print('==',tag,'n=',len(lines))\n    print('views', Counter(d['view'] for d in lines))\n    print('langs', len(set(d['language'] for d in lines)), 'families', Counter(d['family'] for d in lines))\n    print('acc overall', round(sum(d['correct'] for d in lines)/len(lines),4))\n    byview=defaultdict(list)\n    for d in lines: byview[d['view']].append(d['correct'])\n    print('acc by view', {k:round(sum(v)/len(v),3) for k,v in byview.items()})\n",
+ "py_run": 135,
+ "turn": 163
+}

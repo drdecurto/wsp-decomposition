@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Load practice data; summarize\nimport pandas as pd\nP='$WSP_ROOT/wsp/practice_v2/practice.jsonl'\nrows=[json.loads(l) for l in open(P)]\ndf=pd.DataFrame(rows)\nprint(df.split.value_counts(), df.family.value_counts(), df.view.value_counts())\nr=rows[0]; print(json.dumps(r['prompt'],ensure_ascii=False)[:1500]); print(r['gold_response'][:600])\n",
+ "py_run": 5,
+ "turn": 5
+}

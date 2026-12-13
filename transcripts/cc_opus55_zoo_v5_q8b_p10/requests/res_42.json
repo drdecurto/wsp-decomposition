@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "256 256 Counter({'key': 128, 'rand': 128})\n",
+ "seconds": 0.6
+}

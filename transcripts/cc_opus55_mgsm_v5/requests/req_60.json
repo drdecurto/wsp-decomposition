@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: sw responses written in English are more accurate than those written in Swahili. Measure using all generations.\nallg=pd.concat([g1.set_index('id'), o6, o5, o4.set_index('id')])\nallg=allg[~allg.index.duplicated()]\ndef is_en(s):\n    w=re.findall(r'[A-Za-z]+',s[:300].lower()); \n    en=set('the of and is to so has each total she he they per in a an are cost costs for there'.split())\n    return np.mean([t in en for t in w]) if w else 0\nfor L_ in ['sw','te','bn','ru','ja','th']:\n    s_=allg[allg.language==L_].copy(); s_['en']=s_.response.map(is_en)>0.25\n    print(L_, len(s_), s_.groupby('en').correct.agg(['mean','count']).round(2).to_dict())\n",
+ "py_run": 54,
+ "turn": 60
+}

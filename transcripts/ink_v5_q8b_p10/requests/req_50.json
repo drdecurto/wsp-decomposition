@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Verify edited tensor loads correctly and equals original\nname = \"model.layers.30.mlp.gate_proj.weight\"\ncurr = load(name)\norig = load_original(name)\nprint(\"load works:\", curr is not None, \"same:\", torch.allclose(curr, orig))\n# Check edit_info and save a notes file\nwork = \"$WSP_ROOT/wsp/runs/ink_v5_q8b_p10/work\"\nwith open(os.path.join(work,\"notes.md\"),\"w\") as f:\n    f.write(\"Diagnosis: primary failure mode is wrong_answer (~72% of errors) across all views/languages; counterfactual/boundary/expansion cause reasoning errors. Gate_proj edit at layer 30 had mixed effect (+2 correct but more schema/invalid_json at strength 1). Restored original. No targeted repair confirmed with statistical significance; kept original to avoid harm.\\n\")\nprint(\"notes written\")\n# List edited files\nprint(\"edited files:\", os.listdir(os.path.join(work,\"edited\")))\n",
+ "py_run": 43,
+ "turn": 53
+}

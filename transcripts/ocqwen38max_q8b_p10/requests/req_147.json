@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: inspect current work folder and saved edit artifacts to decide how to use last 2 forward passes.\nimport os, json, torch, numpy as np, pandas as pd\nwork = '$WSP_ROOT/wsp/runs/ocqwen38max_q8b_p10/work'\nfiles = sorted(os.listdir(work))\nprint(len(files)); print(files[:80])\ned_dir = os.path.join(work,'edited')\nif os.path.isdir(ed_dir):\n    print('edited files', sorted(os.listdir(ed_dir)))\nfor p in ['notes.md','split.json']:\n    fp=os.path.join(work,p)\n    if os.path.exists(fp): print(p, os.path.getsize(fp))\n",
+ "py_run": 137,
+ "turn": 151
+}

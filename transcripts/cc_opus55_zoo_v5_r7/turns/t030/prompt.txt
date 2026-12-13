@@ -1,0 +1,15 @@
+Output of your code (Python run 26 of 300, 0.3 s):
+(600, 343, 20)
+845 27244 330
+        lp_null      lp_qq      lp_q
+kind                                
+miss -10.000314  -0.003192 -8.250917
+pres -32.750130 -34.312500  0.000000
+miss: null argmax share 0.14333333333333334
+"?      250
+null     43
+          7
+Name: count, dtype: int64
+
+
+[forward passes used: 3 of 10; Python runs used: 26 of 300]

@@ -1,0 +1,10 @@
+{
+ "type": "forward",
+ "spec": {
+  "type": "generate",
+  "model": "both",
+  "problems_file": "$WSP_ROOT/wsp/runs/rebuild_kv5/work/panels/practice_confirm_384.json"
+ },
+ "pass": 1,
+ "turn": 7
+}

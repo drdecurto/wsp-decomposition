@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "PROMPT: Resol a*x=b en els reals: a=39, b=15296. Retorna un valor ?nic de x o indica que no es determina una soluci? ?nica.\nJSON answer keys: x. JSON facts keys: a, b.\nCanonical facts units: km, h, Wh, W. Missing facts: null.\nGOLD: {\"answer\":{\"x\":\"15296/39\"},\"explanation\":\"El resultat s'obt? de les dades i les restriccions indicades.\",\"facts\":{\"a\":\"39\",\"b\":\"15296\"},\"status\":\"solved\"}\nWORLD: {'facts': {'a': 39, 'b': 15296}, 'family': 'affine'}\n",
+ "seconds": 0.3
+}

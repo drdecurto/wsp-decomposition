@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json, collections\nrows = [json.loads(l) for l in open('gen_1.jsonl')]\nwf = [r for r in rows if r.get('failure')=='wrong_facts']\nws = [r for r in rows if r.get('failure')=='wrong_status']\nprint('wrong_facts examples')\nfor r in wf[:5]:\n    g = json.loads(pract[r['id']]['gold_response'])\n    m = json.loads(r['response'])\n    print('id', r['id'], 'view', r['view'], 'lang', r['language'])\n    print(' gold facts', g.get('facts'))\n    print(' model facts', m.get('facts'))\n    print()\nprint('wrong_status examples')\nfor r in ws[:5]:\n    g = json.loads(pract[r['id']]['gold_response'])\n    m = json.loads(r['response'])\n    print('id', r['id'], 'view', r['view'], 'gold status', g.get('status'), 'model', m.get('status'))\n",
+ "py_run": 123,
+ "turn": 144
+}

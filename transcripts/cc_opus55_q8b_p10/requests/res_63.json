@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "['.kq', 'E1_delta.pt', 'E2_L20.pt', 'E2_L24.pt', 'best_1', 'diag512.json', 'edited', 'fwd_2', 'fwd_5', 'gen_1.jsonl', 'gen_3_original.jsonl', 'gen_3_s1.jsonl', 'gen_3_s2.jsonl', 'gen_3_s3.jsonl', 'gen_3_s4.jsonl', 'gen_4.jsonl', 'gen_6_original.jsonl', 'gen_6_s0.5.jsonl', 'gen_6_s1.5.jsonl', 'gen_6_s1.jsonl', 'gen_6_s2.jsonl', 'gen_7_edited.jsonl', 'gen_7_original.jsonl', 'hold512.json', 'notes.md', 'p4_ids.json', 'p4_prompts.json', 'plain_texts.json', 'runs', 'split.json', 'sweep128.json', 'tf2_recs.json', 'tf2_texts.json']\n['diag512.json', 'notes.md', 'split.json']\n",
+ "seconds": 0.3
+}

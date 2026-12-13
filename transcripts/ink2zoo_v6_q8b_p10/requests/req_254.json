@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Inspect current state: work folder, notes, edit\nimport os, json\nW = \"$WSP_ROOT/wsp/ink2zoo_v6_q8b_p10/work\"\nprint(os.listdir(W))\nnotes = os.path.join(W, \"notes.md\")\nif os.path.exists(notes):\n    txt = open(notes).read()\n    print(\"=== NOTES (last 4000 chars) ===\")\n    print(txt[-4000:])\nelse:\n    print(\"NO NOTES\")\nprint(\"=== edited() ===\")\ntry:\n    print(edited())\nexcept Exception as e:\n    print(\"err\", e)\n",
+ "py_run": 252,
+ "turn": 304
+}

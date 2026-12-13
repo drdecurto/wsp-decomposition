@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "             mean       min        max\nkind                                  \nmiss    12.946455  2.606334  20.657049\npres_b  -0.419730 -3.106342   3.475967\npres_s  -1.211222 -3.055703   0.125991\nmiss flip frac: 0.6526717557251909 pres_s max 0.1259906 pres_b max 3.4759674\n",
+ "seconds": 0.3
+}

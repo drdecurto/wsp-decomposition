@@ -1,0 +1,4 @@
+The forward request failed and was NOT counted against your budget:
+FileNotFoundError: [Errno 2] No such file or directory: '$WSP_ROOT/wsp/runs/cc_opus55_v4_q8b_p10/work/runs/cc_opus55_v4_q8b_p10/work/sweep8_ids.json'
+
+[forward passes used: 7 of 10; Python runs used: 100 of 300]

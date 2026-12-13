@@ -1,0 +1,18 @@
+Output of your code (Python run 13 of 300, 0.9 s):
+tokenizer chat template None
+added tokens tail [{'id': 151661, 'content': '<|fim_suffix|>', 'single_word': False, 'lstrip': False, 'rstrip': False, 'normalized': False, 'special': False}, {'id': 151662, 'content': '<|fim_pad|>', 'single_word': False, 'lstrip': False, 'rstrip': False, 'normalized': False, 'special': False}, {'id': 151663, 'content': '<|repo_name|>', 'single_word': False, 'lstrip': False, 'rstrip': False, 'normalized': False, 'special': False}, {'id': 151664, 'content': '<|file_sep|>', 'single_word': False, 'lstrip': False, 'rstrip': False, 'normalized': False, 'special': False}, {'id': 151665, 'content': '<tool_response>', 'single_word': False, 'lstrip': False, 'rstrip': False, 'normalized': False, 'special': False}, {'id': 151666, 'content': '</tool_response>', 'single_word': False, 'lstrip': False, 'rstrip': False, 'normalized': False, 'special': False}, {'id': 151667, 'content': '<think>', 'single_word': False, 'lstrip': False, 'rstrip': False, 'normalized': False, 'special': False}, {'id': 151668, 'content': '</think>', 'single_word': False, 'lstrip': False, 'rstrip': False, 'normalized': False, 'special': False}]
+0 prompt 190 gold 47 full 237 meta 242 prompt end  W. Missing facts: null.
+assistant
+ gold start {"answer":{"x":"17632/4
+1 prompt 184 gold 56 full 240 meta 245 prompt end  W. Missing facts: null.
+assistant
+ gold start {"answer":{"mean":"28166/3
+2 prompt 239 gold 55 full 294 meta 299 prompt end  W. Missing facts: null.
+assistant
+ gold start {"answer":{"hours":"855/4"},"ex
+total offsets exact 0 diff counts Counter({np.int64(5): 768})
+valid lp counts vs total-1 diff Counter({np.int64(-1): 768})
+gold-only mean -3.323448290427526 dev/transfer -3.2189711444079876 -3.5324025824666023 range -5.175840377807617 -2.266191005706787
+
+
+[forward passes used: 3 of 10; Python runs used: 13 of 300]

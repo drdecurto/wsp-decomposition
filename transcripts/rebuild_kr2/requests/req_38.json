@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import os, json, glob, pprint, pathlib\nfor f in sorted(glob.glob(WORK+'/*')):\n    st=os.stat(f)\n    print(os.path.basename(f), 'dir' if os.path.isdir(f) else st.st_size)\n    if os.path.isfile(f) and f.endswith('.json'):\n        try:\n            x=json.load(open(f))\n            print(json.dumps(x,indent=2)[:5000])\n        except Exception as e: print(e)\nprint('edited contents',glob.glob(WORK+'/edited/*'))\nprint('candidate contents',glob.glob(WORK+'/candidate_svnorm/*'))\n",
+ "py_run": 38,
+ "turn": 62
+}

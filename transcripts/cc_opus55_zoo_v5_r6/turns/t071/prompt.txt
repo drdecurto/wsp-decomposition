@@ -1,0 +1,6 @@
+Output of your code (Python run 61 of 300, 0.3 s):
+bnd gap mean 0.62 frac>0 0.54 | ctrl -25.31 frac>0 0.01
+[-17.5  -7.1   2.5  11.   14.4] [-30.  -27.8 -16.6]
+
+
+[forward passes used: 9 of 10; Python runs used: 61 of 300]

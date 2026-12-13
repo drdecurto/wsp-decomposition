@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Memory check, then load factors with clone to avoid holding mmaps\nimport resource, subprocess, gc\nprint(subprocess.run(['bash','-c','free -g; ulimit -a | head -20'],capture_output=True,text=True).stdout)\n",
+ "py_run": 6,
+ "turn": 6
+}

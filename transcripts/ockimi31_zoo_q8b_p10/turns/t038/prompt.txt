@@ -1,0 +1,106 @@
+Output of your code (Python run 23 of 300, 11.4 s):
+adapter_summary.pkl <class 'pandas.DataFrame'>                                        name       rel  ...  layer       proj
+0       model.layers.0.mlp.down_proj.weight  0.001868  ...      0  down_proj
+1       model.layers.0.mlp.gate_proj.weight  0.003231  ...      0  gate_proj
+2         model.layers.0.mlp.up_proj.weight  0.003430  ...      0    up_proj
+3    model.layers.0.self_attn.k_proj.weight  0.002717  ...      0     k_proj
+4    model.layers.0.self_attn.o_proj.weight  0.003246  ...      0     o_proj
+..                                    
+                                       name       rel  ...  layer       proj
+0       model.layers.0.mlp.down_proj.weight  0.001868  ...      0  down_proj
+1       model.layers.0.mlp.gate_proj.weight  0.003231  ...      0  gate_proj
+2         model.layers.0.mlp.up_proj.weight  0.003430  ...      0    up_proj
+3    model.layers.0.self_attn.k_proj.weight  0.002717  ...      0     k_proj
+4    model.layers.0.self_attn.o_proj.weight  0.003246  ...      0     o_proj
+..                                      ...       ...  ...    ...        ...
+247       model.layers.9.mlp.up_proj.weight  0.003937  ...      9    up_proj
+248  model.layers.9.self_attn.k_proj.weight  0.003495  ...      9     k_proj
+249  model.layers.9.self_attn.o_proj.weight  0.003904  ...      9     o_proj
+250  model.layers.9.self_attn.q_proj.weight  0.003832  ...      9     q_proj
+251  model.layers.9.self_attn.v_proj.weight  0.003383  ...      9     v_proj
+
+[252 rows x 8 columns]
+all_adapter_norms.pkl <class 'pandas.DataFrame'>         adapter                                    name  ...      norm       rel
+0      v2_mined     model.layers.0.mlp.down_proj.weight  ...  0.349932  0.001868
+1      v2_mined     model.layers.0.mlp.gate_proj.weight  ...  0.581980  0.003231
+2      v2_mined       model.layers.0.mlp.up_proj.weight  ...  0.582275  0.003430
+3      v2_mined  model.layers.0.self_attn.k_proj.weight  ...  0.160236  0.002717
+4      v2_mined  model.layers.0.self_attn.o_proj.weight  ...  0.328609  0.003246
+...         ..
+
+layer 10 orig norm 184.66
+v2_mined rel% 0.2594; v2_mined_s1 rel% 0.2602; v2_mined_s2 rel% 0.2597; v4c_8b_s1 rel% 0.294; v4c_8b_s2 rel% 0.2886; v4c_8b_s3 rel% 0.2844; 
+v2_mined 4c_8b_s1 cos 0.146 | v2_mined mined_s1 cos 0.262 | mined_s1 mined_s2 cos 0.282 | 4c_8b_s1 4c_8b_s2 cos 0.297 | 4c_8b_s2 4c_8b_s3 cos 0.281 | 
+
+layer 16 orig norm 185.73
+v2_mined rel% 0.2965; v2_mined_s1 rel% 0.2904; v2_mined_s2 rel% 0.295; v4c_8b_s1 rel% 0.2865; v4c_8b_s2 rel% 0.3005; v4c_8b_s3 rel% 0.3046; 
+v2_mined 4c_8b_s1 cos 0.15 | v2_mined mined_s1 cos 0.339 | mined_s1 mined_s2 cos 0.338 | 4c_8b_s1 4c_8b_s2 cos 0.27 | 4c_8b_s2 4c_8b_s3 cos 0.29 | 
+
+layer 20 orig norm 188.14
+v2_mined rel% 0.294; v2_mined_s1 rel% 0.3048; v2_mined_s2 rel% 0.3013; v4c_8b_s1 rel% 0.3669; v4c_8b_s2 rel% 0.3366; v4c_8b_s3 rel% 0.3696; 
+v2_mined 4c_8b_s1 cos 0.165 | v2_mined mined_s1 cos 0.281 | mined_s1 mined_s2 cos 0.304 | 4c_8b_s1 4c_8b_s2 cos 0.315 | 4c_8b_s2 4c_8b_s3 cos 0.319 | 
+
+layer 22 orig norm 191.22
+v2_mined rel% 0.3204; v2_mined_s1 rel% 0.3421; v2_mined_s2 rel% 0.3133; v4c_8b_s1 rel% 0.4008; v4c_8b_s2 rel% 0.3826; v4c_8b_s3 rel% 0.4054; 
+v2_mined 4c_8b_s1 cos 0.194 | v2_mined mined_s1 cos 0.295 | mined_s1 mined_s2 cos 0.3 | 4c_8b_s1 4c_8b_s2 cos 0.382 | 4c_8b_s2 4c_8b_s3 cos 0.379 | 
+
+layer 23 orig norm 193.07
+v2_mined rel% 0.3401; v2_mined_s1 rel% 0.3134; v2_mined_s2 rel% 0.3226; v4c_8b_s1 rel% 0.4169; v4c_8b_s2 rel% 0.4242; v4c_8b_s3 rel% 0.4027; 
+v2_mined 4c_8b_s1 cos 0.217 | v2_mined mined_s1 cos 0.303 | mined_s1 mined_s2 cos 0.277 | 4c_8b_s1 4c_8b_s2 cos 0.401 | 4c_8b_s2 4c_8b_s3 cos 0.385 | 
+
+layer 24 orig norm 194.73
+v2_mined rel% 0.3288; v2_mined_s1 rel% 0.3349; v2_mined_s2 rel% 0.3343; v4c_8b_s1 rel% 0.4236; v4c_8b_s2 rel% 0.4127; v4c_8b_s3 rel% 0.4683; 
+v2_mined 4c_8b_s1 cos 0.189 | v2_mined mined_s1 cos 0.264 | mined_s1 mined_s2 cos 0.274 | 4c_8b_s1 4c_8b_s2 cos 0.386 | 4c_8b_s2 4c_8b_s3 cos 0.448 | 
+
+layer 26 orig norm 197.52
+v2_mined rel% 0.2851; v2_mined_s1 rel% 0.2861; v2_mined_s2 rel% 0.3028; v4c_8b_s1 rel% 0.35; v4c_8b_s2 rel% 0.3596; v4c_8b_s3 rel% 0.359; 
+v2_mined 4c_8b_s1 cos 0.125 | v2_mined mined_s1 cos 0.173 | mined_s1 mined_s2 cos 0.204 | 4c_8b_s1 4c_8b_s2 cos 0.297 | 4c_8b_s2 4c_8b_s3 cos 0.29 | 
+
+layer 28 orig norm 200.96
+v2_mined rel% 0.3251; v2_mined_s1 rel% 0.3281; v2_mined_s2 rel% 0.3243; v4c_8b_s1 rel% 0.3927; v4c_8b_s2 rel% 0.3659; v4c_8b_s3 rel% 0.3655; 
+v2_mined 4c_8b_s1 cos 0.181 | v2_mined mined_s1 cos 0.268 | mined_s1 mined_s2 cos 0.261 | 4c_8b_s1 4c_8b_s2 cos 0.34 | 4c_8b_s2 4c_8b_s3 cos 0.304 | 
+
+layer 30 orig norm 204.81
+v2_mined rel% 0.346; v2_mined_s1 rel% 0.3534; v2_mined_s2 rel% 0.3308; v4c_8b_s1 rel% 0.3741; v4c_8b_s2 rel% 0.3417; v4c_8b_s3 rel% 0.368; 
+v2_mined 4c_8b_s1 cos 0.233 | v2_mined mined_s1 cos 0.347 | mined_s1 mined_s2 cos 0.325 | 4c_8b_s1 4c_8b_s2 cos 0.325 | 4c_8b_s2 4c_8b_s3 cos 0.293 | 
+
+layer 31 orig norm 207.04
+v2_mined rel% 0.3326; v2_mined_s1 rel% 0.3537; v2_mined_s2 rel% 0.3325; v4c_8b_s1 rel% 0.3576; v4c_8b_s2 rel% 0.349; v4c_8b_s3 rel% 0.3606; 
+v2_mined 4c_8b_s1 cos 0.258 | v2_mined mined_s1 cos 0.381 | mined_s1 mined_s2 cos 0.378 | 4c_8b_s1 4c_8b_s2 cos 0.385 | 4c_8b_s2 4c_8b_s3 cos 0.379 | 
+
+layer 32 orig norm 207.09
+v2_mined rel% 0.3043; v2_mined_s1 rel% 0.3; v2_mined_s2 rel% 0.3081; v4c_8b_s1 rel% 0.3245; v4c_8b_s2 rel% 0.3313; v4c_8b_s3 rel% 0.3131; 
+v2_mined 4c_8b_s1 cos 0.185 | v2_mined mined_s1 cos 0.244 | mined_s1 mined_s2 cos 0.233 | 4c_8b_s1 4c_8b_s2 cos 0.265 | 4c_8b_s2 4c_8b_s3 cos 0.243 | 
+
+layer 34 orig norm 195.88
+v2_mined rel% 0.3295; v2_mined_s1 rel% 0.32; v2_mined_s2 rel% 0.3326; v4c_8b_s1 rel% 0.3735; v4c_8b_s2 rel% 0.374; v4c_8b_s3 rel% 0.3694; 
+v2_mined 4c_8b_s1 cos 0.244 | v2_mined mined_s1 cos 0.306 | mined_s1 mined_s2 cos 0.303 | 4c_8b_s1 4c_8b_s2 cos 0.345 | 4c_8b_s2 4c_8b_s3 cos 0.37 | 
+
+layer 35 orig norm 176.77
+v2_mined rel% 0.4041; v2_mined_s1 rel% 0.4176; v2_mined_s2 rel% 0.3762; v4c_8b_s1 rel% 0.512; v4c_8b_s2 rel% 0.4501; v4c_8b_s3 rel% 0.4761; 
+v2_mined 4c_8b_s1 cos 0.274 | v2_mined mined_s1 cos 0.382 | mined_s1 mined_s2 cos 0.348 | 4c_8b_s1 4c_8b_s2 cos 0.436 | 4c_8b_s2 4c_8b_s3 cos 0.417 | 
+Traceback (most recent call last):
+  File "$WSP_ROOT/envs/vllm32/lib/python3.12/site-packages/torch/serialization.py", line 1018, in save
+    _legacy_save(obj, opened_file, pickle_module, pickle_protocol)
+  File "$WSP_ROOT/envs/vllm32/lib/python3.12/site-packages/torch/serialization.py", line 1178, in _legacy_save
+    storage._write_file(
+MemoryError
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "$WSP_ROOT/wsp/h/kernel_server.py", line 162, in run_cell
+    val = eval(compile(last, "<cell>", "eval"), G)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<cell>", line 26, in <module>
+  File "$WSP_ROOT/envs/vllm32/lib/python3.12/site-packages/torch/storage.py", line 1249, in __reduce__
+    torch.save(self, b, _use_new_zipfile_serialization=False)
+  File "$WSP_ROOT/envs/vllm32/lib/python3.12/site-packages/torch/serialization.py", line 1017, in save
+    with _open_file_like(f, "wb") as opened_file:
+         ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "$WSP_ROOT/envs/vllm32/lib/python3.12/site-packages/torch/serialization.py", line 790, in __exit__
+    self.file_like.flush()
+ValueError: I/O operation on closed file.
+
+
+[forward passes used: 8 of 10; Python runs used: 23 of 300]

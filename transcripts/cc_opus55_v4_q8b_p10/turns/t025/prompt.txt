@@ -1,0 +1,11 @@
+Output of your code (Python run 21 of 300, 0.6 s):
+          approx  wrong
+affine      32.0   15.0
+energy       0.0   71.0
+mean         0.0   73.0
+product      0.0   34.0
+rate        19.0   13.0
+variance     0.0   67.0
+
+
+[forward passes used: 2 of 10; Python runs used: 21 of 300]

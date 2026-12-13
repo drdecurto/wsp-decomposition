@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: the work dir path is relative to some other cwd; locate it.\nimport glob\nprint(os.getcwd())\nprint(glob.glob('$WSP_ROOT/**/cc_opus55_zoo_v5_r3*', recursive=False)[:5])\nprint(glob.glob('$WSP_ROOT/*')[:30])\n",
+ "py_run": 2,
+ "turn": 2
+}

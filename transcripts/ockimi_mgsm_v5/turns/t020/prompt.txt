@@ -1,0 +1,51 @@
+Output of your code (Python run 14 of 300, 0.6 s):
+{
+ "n_texts": 16,
+ "n_tokens": [
+  300,
+  583,
+  458,
+  192,
+  237,
+  410,
+  318,
+  365,
+  191,
+  169,
+  186,
+  197,
+  600,
+  360,
+  513,
+  236
+ ],
+ "pool": "all",
+ "files": [
+  "token_logprobs.npy",
+  "topk_ids.npy",
+  "topk_logprobs.npy",
+  "hidden_L24.npy",
+  "hidden_L28.npy",
+  "hidden_L30.npy",
+  "hidden_L32.npy",
+  "hidden_L34.npy",
+  "hidden_L35.npy",
+  "hidden_L36.npy",
+  "mlp_act_L24.npy",
+  "mlp_act_L28.npy",
+  "mlp_act_L30.npy",
+  "mlp_act_L32.npy",
+  "mlp_act_L34.npy",
+  "mlp_act_L35.npy"
+ ],
+ "note": "token_logprobs[i, t] = log p(token t+1 | tokens <= t) (length n-1); topk_*[i, t] = top-k next tokens after position t, for every position t < n incl. the last; right-padded"
+}
+tid 59527 stored -0.18031837 direct 38.81990432739258 rank direct 1
+tid 16141 stored -1.9303184 direct 43.203304290771484 rank direct 0
+tid 334 stored -3.9303184 direct 30.56629753112793 rank direct 12
+top stored [('??', -0.18), ('Answer', -1.93), ('**', -3.93), ('?', -8.43), ('?', -10.43)]
+top direct [('Answer', 43.203), ('??', 38.82), ('?', 36.131), ('?', 33.814), ('?', 33.114)]
+norm stats torch.Size([4096]) tensor([2.1250, 1.9219, 2.0469, 2.0312, 2.0938]) (16, 600, 4096)
+
+
+[forward passes used: 3 of 10; Python runs used: 14 of 300]

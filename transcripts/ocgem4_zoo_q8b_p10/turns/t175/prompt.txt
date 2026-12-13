@@ -1,0 +1,47 @@
+Output of your code (Python run 168 of 300, 0.3 s):
+Mean adjusted norms and cosines by module type:
+                  norm_adj_v3m  norm_adj_v4c  cos_23  cos_34  shared_adj
+mod                                                                     
+mlp.down_proj           0.5642        0.6276  0.2497  0.1550      0.2367
+mlp.gate_proj           0.5503        0.6173  0.1674  0.1255      0.2110
+mlp.up_proj             0.5183        0.5584  0.1544  0.1084      0.1805
+self_attn.k_proj        0.4210        0.4355  0.0540  0.0363      0.0817
+self_attn.o_proj        0.4964        0.5350  0.1482  0.1073      0.1711
+self_attn.q_proj        0.4571        0.4834  0.0912  0.0634      0.1198
+self_attn.v_proj        0.4567        0.4844  0.1330  0.0874      0.1393
+
+Top 30 tensors by shared_adj (dimension-adjusted shared signal between v3_mined and v4c):
+                                   name  L              mod  norm_adj_v3m  norm_adj_v4c  cos_23  cos_34  shared_adj
+   model.layers.35.mlp.down_proj.weight 35    mlp.down_proj      0.761700      0.846000  0.3615  0.2617    0.410600
+   model.layers.31.mlp.down_proj.weight 31    mlp.down_proj      0.769200      0.750200  0.3720  0.2476    0.378000
+   model.layers.29.mlp.gate_proj.weight 29    mlp.gate_proj      0.790739      0.899569  0.1766  0.1828    0.360671
+   model.layers.30.mlp.down_proj.weight 30    mlp.down_proj      0.771000      0.757200  0.3504  0.2177    0.356500
+   model.layers.22.mlp.gate_proj.weight 22    mlp.gate_proj      0.713951      0.808406  0.3070  0.2149    0.352184
+model.layers.30.self_attn.o_proj.weight 30 self_attn.o_proj      0.723200      0.741500  0.3168  0.2305    0.351600
+   model.layers.28.mlp.gate_proj.weight 28    mlp.gate_proj      0.705695      0.898126  0.1873  0.1828    0.340406
+   model.layers.34.mlp.gate_proj.weight 34    mlp.gate_proj      0.724517      0.814641  0.2773  0.1940    0.338385
+   model.layers.35.mlp.gate_proj.weight 35    mlp.gate_proj      0.753673      0.769031  0.3244  0.1933    0.334690
+   model.layers.24.mlp.down_proj.weight 24    mlp.down_proj      0.637400      0.916600  0.2404  0.1893    0.332500
+   model.layers.22.mlp.down_proj.weight 22    mlp.down_proj      0.675400      0.778900  0.2786  0.2079    0.330700
+   model.layers.23.mlp.gate_proj.weight 23    mlp.gate_proj      0.673017      0.842585  0.2195  0.1900    0.328224
+   model.layers.30.mlp.gate_proj.weight 30    mlp.gate_proj      0.812101      0.804364  0.2022  0.1564    0.319679
+model.layers.26.self_attn.o_proj.weight 26 self_attn.o_proj      0.665000      0.727300  0.2553  0.2092    0.318100
+     model.layers.35.mlp.up_proj.weight 35      mlp.up_proj      0.711238      0.750613  0.2915  0.1867    0.315753
+   model.layers.24.mlp.gate_proj.weight 24    mlp.gate_proj      0.673479      0.798591  0.2008  0.1840    0.314598
+   model.layers.34.mlp.down_proj.weight 34    mlp.down_proj      0.646100      0.727000  0.2978  0.2078    0.312400
+   model.layers.33.mlp.down_proj.weight 33    mlp.down_proj      0.678200      0.699500  0.2522  0.1988    0.307100
+model.layers.35.self_attn.o_proj.weight 35 self_attn.o_proj      0.651600      0.738600  0.1993  0.1898    0.302200
+   model.layers.25.mlp.gate_proj.weight 25    mlp.gate_proj      0.654542      0.774515  0.2359  0.1776    0.300049
+     model.layers.34.mlp.up_proj.weight 34      mlp.up_proj      0.703386      0.695649  0.2876  0.1805    0.297162
+model.layers.35.self_attn.q_proj.weight 35 self_attn.q_proj      0.731900      0.768500  0.2082  0.1550    0.295200
+     model.layers.32.mlp.up_proj.weight 32      mlp.up_proj      0.666089      0.745821  0.2072  0.1731    0.293178
+   model.layers.23.mlp.down_proj.weight 23    mlp.down_proj      0.613800      0.781300  0.2988  0.1735    0.288400
+     model.layers.24.mlp.up_proj.weight 24      mlp.up_proj      0.683756      0.724748  0.1887  0.1620    0.283306
+   model.layers.20.mlp.gate_proj.weight 20    mlp.gate_proj      0.643110      0.757426  0.2168  0.1623    0.281227
+   model.layers.28.mlp.down_proj.weight 28    mlp.down_proj      0.668100      0.737800  0.2558  0.1600    0.280800
+   model.layers.17.mlp.down_proj.weight 17    mlp.down_proj      0.618400      0.638600  0.3474  0.1989    0.280300
+model.layers.27.self_attn.o_proj.weight 27 self_attn.o_proj      0.649900      0.725500  0.2572  0.1661    0.279800
+   model.layers.29.mlp.down_proj.weight 29    mlp.down_proj      0.643900      0.769800  0.2003  0.1576    0.279500
+
+
+[forward passes used: 1 of 10; Python runs used: 168 of 300]

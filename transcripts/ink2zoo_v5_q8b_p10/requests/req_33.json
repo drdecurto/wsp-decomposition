@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Inspect adapter tensor names and shapes\nts = adapter_tensors('v2_random')\nprint(type(ts), len(ts))\nprint(ts[:10])\n",
+ "py_run": 32,
+ "turn": 90
+}

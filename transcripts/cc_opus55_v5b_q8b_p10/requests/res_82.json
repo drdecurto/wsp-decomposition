@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "original [(('status', 'answer', 'facts', 'explanation'), 125), (('status', 'answer'), 3)]\ns1 [(('status', 'answer', 'facts', 'explanation'), 124), (('status', 'answer'), 3), (('status', 'variance', 'facts', 'explanation'), 1)]\ns2 [(('status', 'answer', 'facts', 'explanation'), 105), (('status', 'facts', 'explanation', 'answer'), 13), (('status', 'x', 'facts', 'explanation'), 3), (('status', 'answer'), 3)]\n{\n  \"status\": \"solved\",\n  \"facts\": {\n    \"a\": 19,\n    \"b\": 6321\n  },\n  \"explanation\": \"Ekuazioa a*x = b da, non a = 19 eta b = 6321. Ekuazioa ebazteko, x = b / a izango da. Haren balioa x = 6321 / 19 = 332.684210526 da.\",\n  \"answer\": {\n    \"x\": 332.684210526\n  }\n} wrong_answer\n",
+ "seconds": 0.6
+}

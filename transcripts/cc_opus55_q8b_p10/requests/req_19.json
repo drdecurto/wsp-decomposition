@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis (cont.): compare top-1 next token at final position plain vs hint, and whether it matches gold's first char.\nn=len(recs); ntok=meta['n_tokens']\ndef last_top(i): L=ntok[i]-1; return ti[i,L], tp[i,L]\nres=[]\nfor k,r in enumerate(recs):\n    gv=list(json.loads(byid.loc[r['id']].gold_response)['answer'].values())\n    # gold value for the key the model wrote first\n    key=re.findall(r'\"([^\"]+)\":\\s*\"$', r['pre'])[0]\n    gval=json.loads(byid.loc[r['id']].gold_response)['answer'].get(key, gv[0] if gv else '')\n    g1=tok.encode(gval).ids[0] if gval else -1\n    a,pa=last_top(k); b,pb=last_top(k+n)\n    res.append(dict(f=r['f'], g1=g1, p_top=tok.decode([int(a[0])]), h_top=tok.decode([int(b[0])]), plain_ok=int(a[0])==g1, hint_ok=int(b[0])==g1,\n                    lp_g_plain=float(pa[list(a).index(g1)]) if g1 in a else -30, lp_g_hint=float(pb[list(b).index(g1)]) if g1 in b else -30))\nR=pd.DataFrame(res)\nprint(R.groupby('f')[['plain_ok','hint_ok','lp_g_plain','lp_g_hint']].mean())\n",
+ "py_run": 16,
+ "turn": 19
+}

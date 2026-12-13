@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import torch, json\nimport numpy as np\n\nd8 = torch.load('mean_deltas_top8.pt')\ntn = json.load(open('tensor_names.json'))\nprint('d8 keys:', list(d8.keys()))\nfor k,v in d8.items():\n    print(k, 'norm', v.norm().item())\n",
+ "py_run": 119,
+ "turn": 140
+}

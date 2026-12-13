@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: compare system+user prompt wording across languages (zh-cn fraction vs de decimal) to understand why format differs; inspect full chat.\nimport json, os\npractice = \"$WSP_ROOT/wsp/practice\"\nrows=[]\nwith open(os.path.join(practice, \"practice.jsonl\")) as f:\n    for line in f:\n        rows.append(json.loads(line))\n\n# find a zh-cn and a de rate base problem\ndef find(fam, lang, view=\"base\"):\n    for r in rows:\n        if r[\"family\"]==fam and r[\"language\"]==lang and r[\"view\"]==view:\n            return r\n    return None\n\nfor lang in [\"zh-cn\",\"zh-tw\",\"de\",\"ru\",\"en\"]:\n    r = find(\"rate\", lang, \"base\")\n    if not r: continue\n    print(\"=\"*70, lang)\n    for m in r[\"prompt\"]:\n        print(f\"[{m['role']}]:\", m[\"content\"][:600])\n    print(\"GOLD:\", r[\"gold_response\"][:200])\n",
+ "py_run": 25,
+ "turn": 28
+}

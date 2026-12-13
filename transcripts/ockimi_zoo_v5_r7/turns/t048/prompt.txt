@@ -1,0 +1,125 @@
+Output of your code (Python run 27 of 300, 0.6 s):
+wrong types Counter({('mean', 'nonstr_fact'): 96, ('variance', 'nonstr_fact'): 55, ('affine', 'nonstr_fact'): 52, ('energy', 'nonstr_fact'): 43, ('product', 'nonstr_answer'): 33, ('rate', 'nonstr_fact'): 23, ('affine', 'nonstr_answer'): 13, ('energy', 'nonstr_answer'): 13, ('mean', 'nonstr_answer'): 13, ('product', 'nonstr_fact'): 11, ('rate', 'nonstr_answer'): 10, ('variance', 'nonstr_answer'): 8})
+
+baseline correct families/views Counter({('affine', 'counterfactual'): 7, ('affine', 'expansion'): 6, ('affine', 'paraphrase'): 6, ('rate', 'counterfactual'): 5, ('rate', 'context_academic'): 5, ('rate', 'boundary'): 5, ('affine', 'distractor'): 5, ('affine', 'base'): 5, ('energy', 'boundary'): 4, ('rate', 'distractor'): 4, ('affine', 'context_academic'): 4, ('affine', 'boundary'): 4, ('rate', 'base'): 4, ('rate', 'context_business'): 3, ('rate', 'paraphrase'): 2, ('affine', 'context_business'): 2, ('rate', 'expansion'): 1})
+
+changed gen_3_s1.5.jsonl
+005791d11fbaa3d87b51b875 rate True -> False {
+  "status": "solved",
+  "answer": {
+    "speed_kmh": "12521/14"
+  },
+  "facts": {
+    "distance_km": "12521",
+    "duration_h":  => {"status": "solved", "answer": {"speed_kmh": "894.3571428571428"}, "facts": {"distance_km": "12521", "duration_h": "14"}, "explana
+
+changed gen_6_s4.jsonl
+0004c7632e4d9cf720af3d09 affine True -> False {
+  "status": "infeasible",
+  "answer": {},
+  "facts": {
+    "a": "0",
+    "b": "93931"
+  },
+  "explanation": "???????? a*x = b ?? => {
+  "status": "infeasible",
+  "facts": {
+    "a": "0",
+    "b": "93931"
+  },
+  "explanation": "???????? a*x = b ???? 0*x = 93931? 
+00d81ba6a9a2d2ee7bfe65cb affine False -> True {
+  "status": "unbounded",
+  "answer": {},
+  "facts": {
+    "a": "0",
+    "b": "48162"
+  },
+  "explanation": "Die Gleichung a*x =  => {
+  "facts": {
+    "a": "0",
+    "b": "48162"
+  },
+  "explanation": "Die Gleichung a*x = b mit a = 0 und b = 48162 f?hrt zu 0*x = 
+021d40968e0bd47265e87aa5 rate True -> False {
+  "status": "solved",
+  "answer": {
+    "speed_kmh": 996.25
+  },
+  "facts": {
+    "distance_km": 7970,
+    "duration_h": 8
+  },
+ => {
+  "speed_kmh": 996.25,
+  "facts": {
+    "distance_km": 7970,
+    "duration_h": 8
+  },
+  "explanation": "Batez besteko abiadura k
+00f41b748c84bbf695ce199d rate True -> False {
+  "status": "solved",
+  "answer": {
+    "speed_kmh": "12520/14"
+  },
+  "facts": {
+    "distance_km": "12520",
+    "duration_h":  => {
+  "speed_kmh": "894.2857142857143",
+  "facts": {
+    "distance_km": "12520",
+    "duration_h": "14"
+  },
+  "explanation": "?????
+
+changed gen_7_s4.jsonl
+0076469a92a82bfb0dd9c611 energy True -> False {
+  "status": "needs_clarification",
+  "answer": {},
+  "facts": {
+    "capacity_wh": null,
+    "watts": "25",
+    "efficiency": "4 => {
+  "status": "needs_clarification",
+  "answer": {},
+  "facts": {
+    "capacity_wh": "?",
+    "watts": "25",
+    "efficiency": "4/
+00eed8f9f4a1690983b95814 energy True -> False {
+  "status": "needs_clarification",
+  "answer": {},
+  "facts": {
+    "capacity_wh": null,
+    "watts": "32",
+    "efficiency": "4 => {
+  "status": "needs_clarification",
+  "answer": {},
+  "facts": {
+    "capacity_wh": "?",
+    "watts": "32",
+    "efficiency": "4/
+0250b0d9c5b6d517c1a8aa5a rate False -> True {
+  "status": "solved",
+  "answer": {
+    "speed_kmh": "894.2857142857143"
+  },
+  "facts": {
+    "distance_km": "12520",
+    "dura => {
+  "status": "solved",
+  "answer": {
+    "speed_kmh": "12520/14"
+  },
+  "facts": {
+    "distance_km": "12520",
+    "duration_h": 
+gold suffix affine 32 0.475
+gold suffix energy 32 0.473
+gold suffix mean 32 0.497
+gold suffix product 32 0.438
+gold suffix rate 32 0.47
+gold suffix variance 32 0.418
+
+
+[forward passes used: 7 of 10; Python runs used: 27 of 300]

@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "token_logprobs[i, t] = log p(token t+1 | tokens <= t) (length n-1); topk_*[i, t] = top-k next tokens after position t, for every position t < n incl. the last; right-padded\n[328, 320, 333, 372, 352]\n",
+ "seconds": 0.6
+}

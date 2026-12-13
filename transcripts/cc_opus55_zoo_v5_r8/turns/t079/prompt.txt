@@ -1,0 +1,9 @@
+Output of your code (Python run 70 of 300, 0.6 s):
+A [0.0, -30.0, -30.0, -30.0] [('status', 200)]
+B [0.0, -30.0, -30.0, -30.0] [('status', 200)]
+C [-30.0, -18.12, -24.63, -30.0] [('ex', 74), ('answer', 68), ('facts', 58)]
+D [-0.0, -23.5, -8.38, -17.0] [('status', 192), ('facts', 1), ('var', 1)]
+E [-30.0, -30.0, -30.0, -30.0] [('b', 30), ('a', 24), ('weight', 20), ('x', 17), ('duration', 15)]
+
+
+[forward passes used: 7 of 10; Python runs used: 70 of 300]

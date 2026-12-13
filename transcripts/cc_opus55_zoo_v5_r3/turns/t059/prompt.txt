@@ -1,0 +1,7 @@
+Output of your code (Python run 52 of 300, 0.6 s):
+4160 520 Counter({'needs_clarification': 351, 'infeasible': 169})
+0.07692307692307693 0.07692307692307693
+351
+
+
+[forward passes used: 6 of 10; Python runs used: 52 of 300]

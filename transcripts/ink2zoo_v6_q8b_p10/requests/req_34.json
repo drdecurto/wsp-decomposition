@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Read zoo adapter descriptions and info\nimport os\nprint('zoo:', os.listdir('$WSP_ROOT/wsp/zoo8b'))\nimport json\ntry:\n    from zoo import ZOO_INFO, ADAPTERS\n    print(ADAPTERS)\n    for a, info in ZOO_INFO.items():\n        print(a, '=>', info.get('description', ''))\nexcept Exception as e:\n    print('ERR', e)\n",
+ "py_run": 33,
+ "turn": 41
+}

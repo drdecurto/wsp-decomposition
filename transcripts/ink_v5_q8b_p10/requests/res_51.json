@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "saved to $WSP_ROOT/wsp/runs/ink_v5_q8b_p10/work/edited/model.layers.30.mlp.gate_proj.weight.safetensors\nedit info updated\nsave_edit error: TypeError 'dict' object is not callable\n",
+ "seconds": 0.6
+}

@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "29.mlp.gate_proj sum 3.53 mean 1.6\n30.mlp.gate_proj sum 3.32 mean 1.53\n28.mlp.gate_proj sum 3.23 mean 1.46\n27.mlp.gate_proj sum 3.17 mean 1.43\n25.mlp.gate_proj sum 3.13 mean 1.41\n23.mlp.gate_proj sum 3.12 mean 1.39\n22.mlp.gate_proj sum 3.12 mean 1.39\n35.mlp.gate_proj sum 3.01 mean 1.38\n24.mlp.gate_proj sum 2.99 mean 1.36\n26.mlp.gate_proj sum 2.95 mean 1.36\n34.mlp.gate_proj sum 2.9 mean 1.34\n35.mlp.up_proj sum 2.87 mean 1.31\n30.mlp.up_proj sum 2.83 mean 1.34\n24.mlp.up_proj sum 2.8 mean 1.3\n21.mlp.gate_proj sum 2.8 mean 1.27\n20.mlp.gate_proj sum 2.8 mean 1.28\ncorr of consensus norms v2 vs v4c: 0.983\n",
+ "seconds": 38.7
+}

@@ -1,0 +1,13 @@
+Output of your code (Python run 19 of 300, 0.6 s):
+[633, 303]
+               pA    pOt     pB
+pos kind                       
+ctl Answer  0.001  0.000  0.002
+    bold    0.000  0.000  0.111
+    other   0.000  0.000  0.000
+dec Answer  0.968  0.007  0.008
+    bold    0.161  0.059  0.778
+    other   0.178  0.744  0.023
+
+
+[forward passes used: 3 of 10; Python runs used: 19 of 300]

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Inspect recovered probe metadata and saved tensors; these should reveal the exact activation readout and neuron statistics used for E2/N1.\nimport os, json, glob\nfor d in ['edited','fwd_1','.kq']:\n    print('\\nDIR',d)\n    for root,dirs,files in os.walk(d):\n        for f in files:\n            p=os.path.join(root,f)\n            print(p,os.path.getsize(p))\nfor f in ['probe_plan.json','probe_meta.json','e2_ids.json','n1_ids.json','hold_groups.json']:\n    print('\\nFILE',f)\n    obj=json.load(open(f))\n    if isinstance(obj,dict):\n        print('keys',list(obj)[:50])\n        print(json.dumps(obj,ensure_ascii=False)[:7000])\n    else:\n        print('len',len(obj),'head',obj[:8])\n",
+ "py_run": 12,
+ "turn": 34
+}

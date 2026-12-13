@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# What instruction was used in the instr texts? diff vs orig text\nT3=json.load(open('tf_texts3.json'))\na,b=T3[0],T3[389]\ni=0\nwhile a[i]==b[i]: i+=1\nprint(repr(b[i-100:i+300]))\n",
+ "py_run": 33,
+ "turn": 37
+}

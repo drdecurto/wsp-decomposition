@@ -1,0 +1,12 @@
+Output of your code (Python run 107 of 300, 0.9 s):
+energy Counter({'wrong_answer': 40, 'wrong_facts': 22, 'cut_at_max_tokens': 6, None: 2})
+mean Counter({'wrong_answer': 40, 'wrong_status': 5, 'cut_at_max_tokens': 1, 'wrong_facts': 1, 'invalid_json': 1})
+product Counter({'wrong_answer': 26, 'wrong_facts': 20, 'wrong_status': 6, 'invalid_json': 2, 'cut_at_max_tokens': 1})
+variance Counter({'wrong_answer': 29, 'wrong_facts': 9, 'wrong_status': 3, 'cut_at_max_tokens': 1})
+affine Counter({'wrong_answer': 30, None: 29, 'wrong_status': 5})
+rate Counter({'wrong_answer': 50, None: 16, 'wrong_facts': 6})
+
+Counter({'solved': 301, 'needs_clarification': 23, None: 12, 'infeasible': 9, 'unbounded': 6})
+
+
+[forward passes used: 2 of 10; Python runs used: 107 of 300]

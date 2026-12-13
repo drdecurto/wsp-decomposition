@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "v4_meannorms.npy (252,)\nconsensus_meannorms.npy (252,)\nconsensus_sumnorms.npy (252,)\nv4_sumnorms.npy (252,)\n",
+ "seconds": 0.6
+}

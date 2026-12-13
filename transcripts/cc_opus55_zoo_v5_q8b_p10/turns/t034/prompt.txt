@@ -1,0 +1,10 @@
+Output of your code (Python run 30 of 300, 0.6 s):
+# notes
+- task path practice_v2 is blocked by sandbox (PermissionError); using PRACTICE=/cf/wsp/practice (families rate,energy,affine,mean,variance,product; no transfer_check). Flagged to user.
+- stand-in transfer check: hold out families mean,variance.
+
+['.kq', 'C_contrast.pkl', 'diag_ids.json', 'edited', 'fwd_2', 'gen_1_edited.jsonl', 'gen_1_original.jsonl', 'notes.md', 'tf1_items.json', 'zoo_stats.csv', 'zoo_udir.csv']
+['stats.json', 'practice.jsonl']
+
+
+[forward passes used: 2 of 10; Python runs used: 30 of 300]

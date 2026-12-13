@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "gen_7_original.jsonl [(('status', 'answer', 'facts', 'explanation'), 125), (('status', 'answer'), 3)]\ngen_7_s1.jsonl [(('status', 'answer', 'facts', 'explanation'), 125), (('status', 'answer'), 3)]\ngen_7_s2.jsonl [(('status', 'answer', 'facts', 'explanation'), 123), (('status', 'answer'), 2), (('facts', 'explanation', 'status'), 1)]\n",
+ "seconds": 0.3
+}

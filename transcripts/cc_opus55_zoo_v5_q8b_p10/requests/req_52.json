@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Build rank-1 down_proj edits at L31-33: detector (ridge-LDA on SwiGLU acts) -> write direction raising logit('ex') - logit('status')\nfor nm in list(edited()): drop_edit(nm)\nLM=load('lm_head.weight'); g=load('model.norm.weight')\nvprime=(g*(LM[EX]-LM[ST])).numpy(); nv=np.linalg.norm(vprime); uhat=vprime/nv\nLs=[31,32,33]; w=ridge([A[L] for L in Ls],d,c,1.0); X=np.concatenate([A[L] for L in Ls],1)\nsd=X[d]@w; rms=float(np.sqrt((H36[d]**2).mean(1)).mean())\nbeta=PUSH*rms/nv; scale=beta/np.median(sd)\nprint('|v\\'|',nv,'rms',rms,'beta',beta,'vs |h36|',np.linalg.norm(H36[d],axis=1).mean())\noff=0; info={}\nfor L in Ls:\n    wL=w[off:off+12288]; off+=12288\n    W0=load_original(f'model.layers.{L}.mlp.down_proj.weight')\n    dW=torch.tensor(np.outer(uhat,wL*scale),dtype=torch.float32)\n    save_edit(f'model.layers.{L}.mlp.down_proj.weight',W0+dW); info[L]=float(dW.norm()/W0.norm())\nprint('rel frob change',info); print(edited())\nnp.save('det_w_L31_33.npy',w); json.dump({'scale':float(scale),'uhat_from':'g*(lm[ex]-lm[status])','PUSH':PUSH},open('edit_A.json','w'))\n",
+ "py_run": 47,
+ "turn": 53
+}

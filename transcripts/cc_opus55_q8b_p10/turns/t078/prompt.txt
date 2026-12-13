@@ -1,0 +1,6 @@
+Output of your code (Python run 67 of 300, 0.6 s):
+['model.layers.28.mlp.down_proj.weight']
+128 Counter({'boundary': 72, 'expansion': 12, 'base': 11, 'context_academic': 10, 'distractor': 7, 'counterfactual': 6, 'paraphrase': 5, 'context_business': 5})
+
+
+[forward passes used: 8 of 10; Python runs used: 67 of 300]

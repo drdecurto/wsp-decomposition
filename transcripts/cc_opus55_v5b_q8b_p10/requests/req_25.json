@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Logit lens at decision position: margin answer - ex / facts across layers\nimport torch\nfrom safetensors import safe_open\nlm=load('lm_head.weight'); gN=load('model.norm.weight')\nrows={k:lm[v] for k,v in {'answer':ANS,'ex':EX,'facts':FAC}.items()}\nD=[d[-1] for d in dec]\nLs=[8,12,16,20,24,26,28,30,32,34,35,36]\nH={L:np.load(F4+f'hidden_L{L}.npy',mmap_mode='r') for L in Ls}\nfor L in Ls:\n    h=torch.tensor(np.stack([H[L][i,D[i]] for i in range(16)]))\n    hn=h/h.pow(2).mean(-1,keepdim=True).sqrt()*gN\n    la=hn@rows['answer']; le=hn@rows['ex']; lf=hn@rows['facts']\n    print(L, 'ans-ex %.1f'%(la-le).mean(), 'ans-facts %.1f'%(la-lf).mean(), 'rms %.1f'%h.pow(2).mean(-1).sqrt().mean())\n",
+ "py_run": 21,
+ "turn": 25
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Baseline at decision position: probabilities of ' \"?' vs ' null' vs ' \"' by kind (does the model pick \"?\" for missing slots?)\nF='fwd_5/'; meta=pd.read_csv('tf5_meta.csv')\ntid=np.load(F+'topk_ids.npy'); tlp=np.load(F+'topk_logprobs.npy')\nimport numpy as np\ntid=np.load(F+'topk_ids.npy'); tlp=np.load(F+'topk_logprobs.npy'); print(tid.shape)\nQ=tok.encode(' \"?').ids[0]; NULL=845; QT=330\ndef lp(i,t):\n    w=np.where(tid[i]==t)[0]; return tlp[i][w[0]] if len(w) else -30\nmeta['lq']=[lp(i,Q) for i in range(len(meta))]; meta['ln']=[lp(i,NULL) for i in range(len(meta))]; meta['lqt']=[lp(i,QT) for i in range(len(meta))]\nmeta['top']=[tok.decode([int(tid[i][0])]) for i in range(len(meta))]\nprint(meta.groupby('kind')[['lq','ln','lqt']].mean())\nprint(meta.groupby('kind').top.value_counts().head(12))\n",
+ "py_run": 37,
+ "turn": 42
+}

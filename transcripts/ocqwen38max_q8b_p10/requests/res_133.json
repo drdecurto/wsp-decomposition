@@ -1,0 +1,7 @@
+{
+ "ok": false,
+ "error": "FileNotFoundError: [Errno 2] No such file or directory: '$WSP_ROOT/wsp/runs/ocqwen38max_q8b_p10/work/gen1_ids.json'",
+ "trace": "Traceback (most recent call last):\n  File \"$WSP_ROOT/wsp/h/node.py\", line 559, in main\n    res = {\"ok\": True, \"summary\": fwd.generate(k, spec)}\n                                  ^^^^^^^^^^^^^^^^^^^^^\n  File \"$WSP_ROOT/wsp/h/node.py\", line 388, in generate\n    rows, prompts = self._rows(spec, MAX_GEN)\n                    ^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"$WSP_ROOT/wsp/h/node.py\", line 359, in _rows\n    ids = self._idfile(spec[\"problems_file\"])\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"$WSP_ROOT/wsp/h/node.py\", line 379, in _idfile\n    v = json.loads(p.read_text())\n                   ^^^^^^^^^^^^^\nFileNotFoundError: [Errno 2] No such file or directory: '$WSP_ROOT/wsp/runs/ocqwen38max_q8b_p10/work/gen1_ids.json'\n",
+ "type": "forward",
+ "seconds": 0.0
+}

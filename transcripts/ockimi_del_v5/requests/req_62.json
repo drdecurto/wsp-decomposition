@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Inspect tokenization and existing forward metadata to design compact decision-point probes for numeric types and separators.\nimport json, numpy as np, os, collections\nfor s in ['1','12','123','1234','12.34','123.4','1234.5','42197','1562','17592','764','34742','1654','34742/21','\"34742','\"42197']:\n    ids=tok.encode(s,add_special_tokens=False).ids\n    print(repr(s),ids,[tok.decode([i]) for i in ids])\nprint('meta2',json.load(open('fwd_2/meta.json')).keys(),str(json.load(open('fwd_2/meta.json')))[:1200])\nprint('meta5',json.load(open('fwd_5/meta.json')))\nprint('meta6',json.load(open('fwd_6/meta.json')))\nprint('TF arrays',np.load('fwd_2/token_logprobs.npy',mmap_mode='r').shape,np.load('fwd_2/mlp_act_L35.npy',mmap_mode='r').shape)\n# original output lengths and categories by answer gold integer/fraction\nfor typ in ['integer','fraction']:\n    rr=[]\n    for r in G:\n        gg=json.loads(R[r['id']]['gold_response']); aa=gg.get('answer',{})\n        if len(aa)==1 and (('/' not in next(iter(aa.values())))==(typ=='integer')):rr.append(r)\n    print(typ,len(rr),sum(x['correct'] for x in rr),collections.Counter(x['failure'] for x in rr))\n",
+ "py_run": 55,
+ "turn": 73
+}

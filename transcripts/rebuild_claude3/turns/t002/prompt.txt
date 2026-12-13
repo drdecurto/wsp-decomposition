@@ -1,0 +1,10 @@
+Output of your code (Python run 1 of 300, 0.6 s):
+cwd $WSP_ROOT/wsp/runs/rebuild_claude3/work
+work files:
+practice ['$WSP_ROOT/wsp/practice_v2/stats.json', '$WSP_ROOT/wsp/practice_v2/practice.jsonl']
+zoo top ['$WSP_ROOT/wsp/zoo8b/v2_random_s2.safetensors', '$WSP_ROOT/wsp/zoo8b/v2_mined_s2.safetensors', '$WSP_ROOT/wsp/zoo8b/v4c_8b_s2.safetensors', '$WSP_ROOT/wsp/zoo8b/v2_mined_s1.safetensors', '$WSP_ROOT/wsp/zoo8b/v4c_8b_s3.safetensors', '$WSP_ROOT/wsp/zoo8b/v3_random.safetensors', '$WSP_ROOT/wsp/zoo8b/v4c_8b_s1.safetensors', '$WSP_ROOT/wsp/zoo8b/v2_translated.safetensors', '$WSP_ROOT/wsp/zoo8b/v2_random.safetensors', '$WSP_ROOT/wsp/zoo8b/v2_mined.safetensors', '$WSP_ROOT/wsp/zoo8b/v2_random_s1.safetensors', '$WSP_ROOT/wsp/zoo8b/v2_no_counterfactual.safetensors', '$WSP_ROOT/wsp/zoo8b/zoo.json', '$WSP_ROOT/wsp/zoo8b/v3_mined.safetensors']
+NAMES len 399 CONFIG {'architectures': ['Qwen3ForCausalLM'], 'attention_bias': False, 'attention_dropout': 0.0, 'bos_token_id': 151643, 'eos_token_id': 151645, 'head_dim': 128, 'hidden_act': 'silu', 'hidden_size': 4096, 'initializer_range': 0.02, 'intermediate_size': 12288, 'max_position_embeddings': 40960, 'max_window_layers': 36, 'model_type': 'qwen3', 'num_attention_heads': 32, 'num_hidden_layers': 36, 'num_key_value_heads': 8, 'rms_norm_eps': 1e-06, 'rope_scaling': None, 'rope_theta': 1000000, 'sliding_window': None, 'tie_word_embeddings': False, 'torch_dtype': 'bfloat16', 'transformers_version': '4.51.0', 'use_cache': True, 'use_sliding_window': False, 'vocab_size': 151936}
+edited []
+
+
+[forward passes used: 0 of 3; Python runs used: 1 of 300]

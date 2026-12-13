@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Recover state: list files, notes tail, key vars\nprint(WORK, PRACTICE)\nprint(sorted(os.listdir('.')))\nprint(open('notes.md').read()[-2500:])\nprint(type(H), getattr(H,'shape',None), type(d), getattr(d,'shape',None), type(proj), L if not hasattr(L,'__len__') else len(L))\n",
+ "py_run": 29,
+ "turn": 33
+}

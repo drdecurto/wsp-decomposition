@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "2697 162\n1000 162 Counter({('e', 'rectangle'): 103, ('e', 'workrate'): 14, ('e', 'prac'): 11, ('o', 'system'): 10, ('o', 'rectangle'): 10, ('e', 'system'): 8, ('o', 'prac'): 6})\n442\n",
+ "seconds": 0.3
+}

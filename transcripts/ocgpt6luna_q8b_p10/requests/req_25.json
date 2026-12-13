@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: examining the last valid next-token distribution after each numerator prefix will show whether slash continuation is disfavored.\nimport json, os, numpy as np\n\nfolder = os.path.join(WORK, \"fwd_7\")\nitems = json.load(open(os.path.join(WORK, \"slash_decision_items.json\")))\nmeta = json.load(open(os.path.join(folder, \"meta.json\")))\nids = np.load(os.path.join(folder, \"topk_ids.npy\"))\nlps = np.load(os.path.join(folder, \"topk_logprobs.npy\"))\nlengths = meta[\"n_tokens\"]\nprint(\"topk shapes\", ids.shape, lps.shape, \"length count\", len(lengths))\nfor i, item in enumerate(items[:8]):\n    pos = int(lengths[i]) - 1\n    pairs = []\n    for token_id, lp in zip(ids[i, pos], lps[i, pos]):\n        if not np.isfinite(lp) or not np.isfinite(token_id):\n            continue\n        pairs.append((tok.decode([int(token_id)]), round(float(lp), 2)))\n    print(i, \"id\", item[\"id\"], \"top tokens\", [(repr(t), lp) for t, lp in pairs[:12]])\n",
+ "py_run": 18,
+ "turn": 26
+}

@@ -1,0 +1,11 @@
+Output of your code (Python run 48 of 300, 0.6 s):
+Traceback (most recent call last):
+  File "$WSP_ROOT/wsp/h/kernel_server.py", line 160, in run_cell
+    exec(compile(tree, "<cell>", "exec"), G)
+  File "<cell>", line 16, in <module>
+  File "$WSP_ROOT/wsp/h/kernel_server.py", line 126, in hook
+    raise PermissionError(f"writing outside your work folder is not allowed: {p}")
+PermissionError: writing outside your work folder is not allowed: $WSP_ROOT/runs/ink_v5_q8b_p10/work/practice_ids_128.json
+
+
+[forward passes used: 6 of 10; Python runs used: 48 of 300]

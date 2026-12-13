@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import os, json\nWORK=\"$WSP_ROOT/wsp/runs/q27_zoo_v5/work\"\nc=json.load(open(WORK+\"/consensus_all.json\"))\nprint(\"keys:\", list(c.keys()))\nfor k in c:\n    arr=c[k]; print(\"\\n== %s : %d entries ==\"%k, len(arr))\n    # show top by last value (assume z)\n    for e in arr[:6]:\n        print(\"   \", e[0], \"| n=\",e[1], \"c=\",round(e[2],3),\"d=\",round(e[3],4),\"z=\",round(e[4],2))\n# cross-family consensus: rank tensors by mean z across families\nimport collections\nzc=collections.defaultdict(list)\nfor k in c:\n    for e in c[k]:\n        zc[e[0]].append((k,e[4],e[3]))\nprint(\"\\n== TOP tensors by consensus (families, meanz, meand) ==\")\nrows=[]\nfor name,vals in zc.items():\n    nz=[v[1] for v in vals if v[1] is not None]\n    nd=[v[2] for v in vals]\n    rows.append((len(vals), sum(nz)/max(1,len(nz)), sum(nd)/len(nd), name))\nrows.sort(key=lambda x:(-x[0],-x[1]))\nfor n,ma,mn,name in rows[:25]:\n    print(\"  fam=%d  meanz=%.2f  meand=%.4f  %s\"%(n,ma,mn,name))\n",
+ "py_run": 41,
+ "turn": 47
+}

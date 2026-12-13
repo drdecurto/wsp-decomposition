@@ -1,0 +1,8 @@
+Output of your code (Python run 25 of 300, 0.6 s):
+n 512 groups 40
+family {'rectangle': 152, 'system': 171, 'workrate': 189}
+language {'ar': 38, 'ca': 47, 'de': 40, 'en': 28, 'es': 35, 'eu': 45, 'fr': 37, 'it': 41, 'lb': 42, 'pt': 45, 'ru': 40, 'zh-cn': 30, 'zh-tw': 44}
+view {'base': 66, 'boundary': 68, 'context_academic': 60, 'context_business': 56, 'counterfactual': 56, 'distractor': 56, 'expansion': 76, 'paraphrase': 74}
+
+
+[forward passes used: 9 of 10; Python runs used: 25 of 300]

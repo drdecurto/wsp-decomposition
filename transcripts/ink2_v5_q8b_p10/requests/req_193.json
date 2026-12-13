@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Examine specific mismatching facts values\nimport json, os, collections\nwd = '$WSP_ROOT/wsp/runs/ink2_v5_q8b_p10/work'\nrows = [json.loads(l) for l in open(os.path.join(wd, 'gen_1.jsonl'))]\ngold = {}\nwith open('$WSP_ROOT/wsp/practice_v2/practice.jsonl') as f:\n    for line in f:\n        d = json.loads(line)\n        gold[d['id']] = d\nshown = collections.Counter()\nfor r in rows:\n    if r['failure'] != 'wrong_facts': continue\n    g = json.loads(gold[r['id']]['gold_response'])\n    resp = json.loads(r['response'])\n    rf, gf = resp['facts'], g['facts']\n    for k in gf:\n        if k in rf and str(rf[k]) != str(gf[k]):\n            tag = k\n            if shown[tag] < 4:\n                print(r['id'], r['view'], k, '| model:', repr(rf[k]), '| gold:', repr(gf[k]))\n                shown[tag] += 1\n",
+ "py_run": 191,
+ "turn": 412
+}

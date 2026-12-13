@@ -1,0 +1,149 @@
+Output of your code (Python run 204 of 300, 0.6 s):
+fwd_6 meta: {
+ "n_texts": 380,
+ "n_tokens": [
+  252,
+  259,
+  230,
+  237,
+  249,
+  256,
+  246,
+  253,
+  265,
+  272,
+  214,
+  221,
+  226,
+  233,
+  195,
+  202,
+  226,
+  233,
+  254,
+  261,
+  250,
+  256,
+  293,
+  299,
+  290,
+  298,
+  248,
+  254,
+  234,
+  240,
+  238,
+  244,
+  239,
+  245,
+  258,
+  264,
+  218,
+  224,
+  237,
+  243,
+  255,
+  262,
+  211,
+  218,
+  222,
+  229,
+  190,
+  197,
+  214,
+  221,
+  243,
+  250,
+  250,
+  257,
+  277,
+  284,
+  280,
+  287,
+  242,
+  249,
+  277,
+  250,
+  290,
+  263,
+  313,
+  287,
+  252,
+  227,
+  269,
+  243,
+  237,
+  211,
+  296,
+  270,
+  298,
+  272,
+  226,
+  233,
+  221,
+  228,
+  226,
+  233,
+  221,
+  228,
+  226,
+  233,
+  221,
+  228,
+  249,
+  256,
+  244,
+  251,
+  258,
+  264,
+  253,
+  259,
+  257,
+  263,
+  252,
+  258,
+  218,
+  224,
+  211,
+  217,
+  288,
+  296,
+  275,
+  283,
+  291,
+  2
+
+failure x view:
+  ('expansion', 'wrong_answer') 49
+  ('paraphrase', 'wrong_answer') 47
+  ('distractor', 'wrong_answer') 47
+  ('base', 'wrong_answer') 43
+  ('counterfactual', 'wrong_answer') 43
+  ('boundary', 'wrong_status') 42
+  ('context_academic', 'wrong_answer') 40
+  ('context_business', 'wrong_answer') 39
+  ('boundary_missingfact', ('?',)) 31
+  ('boundary', 'wrong_facts') 29
+  ('boundary', None) 19
+  unparse 13
+  ('context_business', None) 12
+  ('context_academic', None) 11
+  ('base', None) 9
+  ('distractor', None) 8
+  ('expansion', None) 8
+  ('counterfactual', None) 8
+  ('counterfactual', 'wrong_facts') 7
+  ('paraphrase', None) 6
+  ('context_academic', 'wrong_facts') 6
+  ('boundary_missingfact', ('None',)) 6
+  ('base', 'wrong_facts') 5
+  ('context_business', 'wrong_facts') 5
+  ('paraphrase', 'wrong_facts') 3
+  ('distractor', 'wrong_facts') 3
+  ('expansion', 'wrong_facts') 3
+  ('context_business', 'wrong_status') 2
+
+wrong_answer subtype: fmt_only 0 value 308
+
+
+[forward passes used: 6 of 10; Python runs used: 204 of 300]

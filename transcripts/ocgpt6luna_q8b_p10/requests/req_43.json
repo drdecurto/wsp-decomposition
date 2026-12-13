@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: since the layer-35 edit shows no paired accuracy gain and increases truncation slightly, reverting it is safer than retaining an unsupported edit.\ndrop_edit(\"model.layers.35.mlp.down_proj.weight\")\nprint(\"remaining edits:\", edited())\n",
+ "py_run": 32,
+ "turn": 46
+}

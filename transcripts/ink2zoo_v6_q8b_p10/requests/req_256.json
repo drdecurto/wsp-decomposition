@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# cwd is already the work folder; list its contents and read notes\nimport os\nprint(os.getcwd())\nprint(sorted(os.listdir(\".\")))\nif os.path.exists(\"notes.md\"):\n    txt = open(\"notes.md\").read()\n    print(\"=== NOTES (last 5000 chars) ===\")\n    print(txt[-5000:])\nelse:\n    print(\"NO NOTES\")\n",
+ "py_run": 254,
+ "turn": 306
+}

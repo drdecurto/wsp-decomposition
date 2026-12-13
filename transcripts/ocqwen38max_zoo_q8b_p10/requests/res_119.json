@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "base accuracy 27 / 104\nadditional correct after brace repair: 4 -> 0.2980769230769231\nCounter({'wrong_answer': 61, 'wrong_facts': 7, 'cut_at_max_tokens': 3, 'wrong_schema': 3, 'still_invalid': 2, 'wrong_status': 1})\n",
+ "seconds": 0.9
+}

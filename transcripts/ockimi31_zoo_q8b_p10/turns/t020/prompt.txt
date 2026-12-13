@@ -1,0 +1,26 @@
+Output of your code (Python run 13 of 300, 2.7 s):
+parse/failure Counter({('ok', 'wrong_answer'): 238, ('ok', None): 116, ('JSONDecodeError', 'invalid_json'): 62, ('ok', 'wrong_schema'): 30, ('ok', 'wrong_facts'): 27, ('JSONDecodeError', 'cut_at_max_tokens'): 22, ('ok', 'wrong_status'): 17})
+edited by family          correct     invalid     schema    
+            mean sum    mean sum   mean sum
+family                                     
+affine     0.545  54   0.040   4  0.010   1
+energy     0.318  27   0.071   6  0.047   4
+mean       0.092   7   0.079   6  0.105   8
+product    0.010   1   0.186  19  0.010   1
+rate       0.272  22   0.012   1  0.173  14
+variance   0.072   5   0.377  26  0.029   2
+transitions [(('wrong_answer', 'wrong_answer'), 210), ((None, None), 63), (('wrong_answer', 'invalid_json'), 44), (('wrong_answer', None), 29), (('wrong_facts', 'wrong_facts'), 20), (('wrong_answer', 'cut_at_max_tokens'), 18), (('wrong_facts', 'wrong_answer'), 16), (('wrong_answer', 'wrong_schema'), 14), (('wrong_facts', None), 14), (('wrong_status', 'wrong_status'), 11), (('wrong_facts', 'invalid_json'), 10), ((None, 'wrong_schema'), 10), ((None, 'wrong_answer'), 6), (('wrong_status', None), 5), (('cut_at_max_tokens', None), 4), ((None, 'invalid_json'), 4), (('wrong_answer', 'wrong_status'), 4), (('wrong_status', 'wrong_schema'), 4), (('wrong_answer', 'wrong_facts'), 4), (('wrong_status', 'wrong_facts'), 3)]
+invalid sample product base 167 ' x+y=1478 g?tt erziel a mat x = 1478/3 a y = 1478/3. D\'Bed?ngung x,y >= 0 g?tt erf?llt. D\'Zuelen sinn exakt als rational Zeecheketten ginn.","status":"solved","answer":{"x":"492.6666666666667","y":"492.6666666666667","maximum":"121229.25925925926"}}}'
+invalid sample mean expansion 121 'facts":{"a":"1681","b":"32","weight_a":"34","weight_b":"2"},"explanation":"??????? ?????? ???? ???? ?? ???? ?? ????? ?? ???? ??????? ??? ????? ???????.","status":"solved","answer":{"mean":"(1681*34 + 32*2)/(34 + 2) = 57156/36 = 1587.6666666666667"}}}'
+invalid sample product context_academic 313 '2/3 = 985.333... i y = 1478 - 985.333... = 492.666... El m?xim ?s x*x*y = 985.333...*985.333...*492.666... = 478555555555.555...","status":"solved","answer":{"x":"985.3333333333333","y":"492.6666666666667","maximum":"478555555555.5555555555555555"}}}'
+10 norms 0.479 0.469 0.543 cos23/24/34 0.249 0.146 0.464
+16 norms 0.551 0.557 0.532 cos23/24/34 0.341 0.15 0.531
+22 norms 0.613 0.673 0.766 cos23/24/34 0.281 0.194 0.574
+28 norms 0.653 0.665 0.789 cos23/24/34 0.258 0.181 0.592
+30 norms 0.709 0.767 0.766 cos23/24/34 0.353 0.233 0.634
+32 norms 0.63 0.644 0.672 cos23/24/34 0.247 0.185 0.684
+34 norms 0.645 0.643 0.732 cos23/24/34 0.3 0.244 0.633
+35 norms 0.714 0.758 0.905 cos23/24/34 0.365 0.274 0.624
+
+
+[forward passes used: 5 of 10; Python runs used: 13 of 300]

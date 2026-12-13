@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: the two-layer correction was too narrow; test a seed-consensus edit to eight reproducible MLP output projections on fresh instances.\nimport os,json,random,numpy as np\nw=os.getcwd()\nnested=os.path.join(w,\"runs/ocgpt6luna_zoo_q8b_p10/work\")\n# Fresh IDs, excluding every problem already generated in previous passes.\nseen=set()\nfor fn in os.listdir(nested):\n    if fn.startswith(\"gen_\") and fn.endswith(\".jsonl\"):\n        for line in open(os.path.join(nested,fn)):\n            try: seen.add(json.loads(line)[\"id\"])\n            except Exception: pass\nrows=[json.loads(x) for x in open(\"$WSP_ROOT/wsp/practice/practice.jsonl\") if x.strip()]\npool=[r for r in rows if r[\"id\"] not in seen]\nrandom.Random(9741).shuffle(pool)\njson.dump([r[\"id\"] for r in pool[:128]],open(os.path.join(nested,\"probe8_ids.json\"),\"w\"))\n# Replace the prior test edit with a broader consensus intervention.\nfor n in list(edited()): drop_edit(n)\nlayers=[35,31,23,17,18,34,30,22]\nfor i in layers:\n    n=f\"model.layers.{i}.mlp.down_proj.weight\"\n    d=sum(adapter_delta(a,n).float() for a in [\"v4c_8b_s1\",\"v4c_8b_s2\",\"v4c_8b_s3\"])/3\n    save_edit(n,load_original(n)+d)\nprint(\"fresh\",len(pool),\"tensors\",len(edited()))\n",
+ "py_run": 28,
+ "turn": 45
+}

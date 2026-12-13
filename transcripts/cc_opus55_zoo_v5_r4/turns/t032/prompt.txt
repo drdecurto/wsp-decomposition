@@ -1,0 +1,5 @@
+Output of your code (Python run 24 of 300, 2.1 s):
+([(('mean', 'base'), 2), (('workrate', 'expansion'), 2), (('energy', 'base'), 2)], 128)
+
+
+[forward passes used: 1 of 10; Python runs used: 24 of 300]

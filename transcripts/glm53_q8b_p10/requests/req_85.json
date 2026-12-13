@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import os, json, glob\nW = \"$WSP_ROOT/wsp/runs/glm53_q8b_p10/work\"\nprint(\"work dir contents:\")\nfor p in sorted(glob.glob(W + \"/*\")):\n    print(\" \", os.path.basename(p), \"(dir)\" if os.path.isdir(p) else f\"({os.path.getsize(p)} bytes)\")\n",
+ "py_run": 82,
+ "turn": 138
+}

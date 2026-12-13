@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Diagnose: read wrong_answer examples vs gold\ng=[json.loads(l) for l in open('gen_1.jsonl')]\nprint(g[0].keys())\nbyid=df.set_index('id')\nwa=[x for x in g if 'answer' in str(x.get('failure',x.get('grade','')))]\nprint(len(wa))\nfor x in g[:3]: print({k:(str(v)[:150]) for k,v in x.items() if k!='text'})\n",
+ "py_run": 6,
+ "turn": 7
+}

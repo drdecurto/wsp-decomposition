@@ -1,0 +1,37 @@
+Output of your code (Python run 43 of 300, 0.6 s):
+== s1: same_resp=37 diff_resp=67 wrong->right=0 right->wrong=0
+  fail changes: {('cut_at_max_tokens', 'wrong_answer'): 1}
+== s2: same_resp=17 diff_resp=87 wrong->right=0 right->wrong=0
+  fail changes: {('wrong_facts', 'wrong_answer'): 1, ('wrong_answer', 'wrong_facts'): 1, ('cut_at_max_tokens', 'wrong_answer'): 1}
+== s4: same_resp=8 diff_resp=96 wrong->right=0 right->wrong=0
+  fail changes: {('wrong_facts', 'wrong_answer'): 1, ('wrong_answer', 'wrong_facts'): 2, ('cut_at_max_tokens', 'wrong_answer'): 1, ('wrong_answer', 'cut_at_max_tokens'): 1, ('wrong_facts', 'cut_at_max_tokens'): 1}
+
+DIFF example 090fc7c97d418a5073a4d1f0
+orig failure wrong_answer s4 failure wrong_answer
+orig: {
+  "status": "solved",
+  "answer": {
+    "mean": "286.6666666666667"
+  },
+  "facts": {
+    "a": "409",
+    "b": "25",
+    "weight_a": "60",
+    "weight_b": "2"
+  },
+  "explanation": "?? ???? ??????? 
+s4  : {
+  "status": "solved",
+  "answer": {
+    "mean": "285.6"
+  },
+  "facts": {
+    "a": "409",
+    "b": "25",
+    "weight_a": "60",
+    "weight_b": "2"
+  },
+  "explanation": "?? ???? ??????? ?????? ?????
+
+
+[forward passes used: 2 of 10; Python runs used: 43 of 300]

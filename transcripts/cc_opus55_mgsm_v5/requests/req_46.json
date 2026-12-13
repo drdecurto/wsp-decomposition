@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Write sweep problem file: all 100 ru practice + 28 non-ru (diag) rows\nP=[json.loads(l) for l in open(f'{PRACTICE}/practice.jsonl')] if os.path.isdir(str(PRACTICE)) else [json.loads(l) for l in open(PRACTICE)]\npr=[x for x in P if x['split']=='practice']\nruids=[x['id'] for x in pr if x['language']=='ru']\nrng=np.random.default_rng(0)\noth=[x['id'] for x in pr if x['language']!='ru']\nsw_ids=ruids+list(rng.choice(oth,28,replace=False))\njson.dump(sw_ids,open('sweep1_ids.json','w')); len(sw_ids)\n",
+ "py_run": 43,
+ "turn": 46
+}

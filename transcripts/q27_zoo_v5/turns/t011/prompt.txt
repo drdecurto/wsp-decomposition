@@ -1,0 +1,45 @@
+Output of your code (Python run 9 of 300, 1.2 s):
+== failures in the 8 TEST views == 362
+  wrong_answer         271  (75%)
+  wrong_facts          56  (15%)
+  wrong_status         27  (7%)
+  cut_at_max_tokens    6  (2%)
+  invalid_json         2  (1%)
+
+== acc by view (test views) ==
+  base               10/52 = 0.192
+  paraphrase         7/52 = 0.135
+  distractor         7/52 = 0.135
+  context_academic   3/52 = 0.058
+  context_business   8/52 = 0.154
+  expansion          10/52 = 0.192
+  boundary           2/52 = 0.038
+  counterfactual     7/52 = 0.135
+
+== acc by family ==
+  affine     25/74 = 0.338
+  energy     0/111 = 0.000
+  mean       0/69 = 0.000
+  product    0/62 = 0.000
+  rate       31/134 = 0.231
+  variance   0/62 = 0.000
+
+== acc by language ==
+  ar       1/41 = 0.024
+  ca       4/37 = 0.108
+  de       3/43 = 0.070
+  en       3/34 = 0.088
+  es       5/43 = 0.116
+  eu       4/38 = 0.105
+  fr       3/39 = 0.077
+  it       3/39 = 0.077
+  lb       2/40 = 0.050
+  pt       5/38 = 0.132
+  ru       9/43 = 0.209
+  zh-cn    9/38 = 0.237
+  zh-tw    5/39 = 0.128
+
+NOTES SAVED
+
+
+[forward passes used: 1 of 10; Python runs used: 9 of 300]

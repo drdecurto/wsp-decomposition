@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "affine tail '{\\n  \"status\": \"solved\",\\n  \"answer\": {\\n    \"x\": \"' ids 14 13 gold {'x': '93931/33'} solved\nrate tail '{\\n  \"status\": \"solved\",\\n  \"answer\": {\\n    \"speed_kmh\": \"' ids 14 13 gold {'speed_kmh': '190/17'} solved\nenergy tail '{\\n  \"status\": \"needs_clarification\",\\n  \"answer\": {},\\n  \"facts\": {\\n    \"capacity_wh\": \"' ids 2921 30 gold {} needs_clarification\nproduct tail '{\\n  \"status\": ' ids 359 82 gold {} unbounded\nn 4\n",
+ "seconds": 0.6
+}

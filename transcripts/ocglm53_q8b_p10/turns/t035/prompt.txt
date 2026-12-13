@@ -1,0 +1,10 @@
+Output of your code (Python run 29 of 300, 0.6 s):
+# notes
+## data
+6 fams (affine,energy,mean,product,rate,variance), 13 langs, 9 views (8 test + units). 200 groups (80 heldout,120 dev). Gold expl = short fixed string. statuses: solved 19071 / needs_clarif 1729 / infeasible 442 / unbounded 429 (all non-solved in boundary view).
+## pass1
+512-row stratified sample saved pass1_ids.json
+
+
+
+[forward passes used: 2 of 10; Python runs used: 29 of 300]

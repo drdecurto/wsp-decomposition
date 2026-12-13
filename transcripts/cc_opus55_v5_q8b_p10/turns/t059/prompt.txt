@@ -1,0 +1,12 @@
+Output of your code (Python run 50 of 300, 0.6 s):
+0.5 '{\n  "explanation": "Die Gleichung a*x = b kann gel?st werden, indem man x = b/a berechnet. Mit den gegebenen Werten a = 23 und b = 62931 ergibt sich x = 62931 / 23.",\n  "explanation": "Die Berechnung von x = b/a ist m?glich, da a ? 0. Das Ergebnis ist eindeutig.",\n  "explanation": "Die L?sung ist eindeutig, da a ? 0 und die Division durch eine nich'
+---
+0.5 '{\n  "explanation": "Die Gleichung a*x = b kann eindeutig gel?st werden, da a ? 0. Der Wert von x ist b/a.",\n  "explanation_de": "Die Gleichung a*x = b kann eindeutig gel?st werden, da a ? 0. Der Wert von x ist b/a.",\n  "explanation_en": "The equation a*x = b can be uniquely solved since a ? 0. The value of x is b/a.",\n  "explanation_fr": "L\'?quatio'
+---
+2 '{\n  "a": "23",\n  "b": "62931",\n  "x": "2736.1304347826086",\n  "solution": "exakt",\n  "explanation": "Die Gleichung a*x = b kann eindeutig gel?st werden, da a ? 0. Der Wert von x ist b/a = 62931/23."\n}'
+---
+2 '{\n  "a": "47",\n  "b": "112768",\n  "x": "2400",\n  "solution": "exakt",\n  "explanation": "Die Gleichung a*x = b mit a = 47 und b = 112768 kann direkt gel?st werden, indem man x = b / a berechnet. Da 112768 durch 47 ohne Rest teilbar ist, ergibt sich x = 2400."\n}'
+---
+
+
+[forward passes used: 7 of 10; Python runs used: 50 of 300]

@@ -1,0 +1,21 @@
+Output of your code (Python run 261 of 300, 0.6 s):
+tensor_stats.npy (252, 4) float64
+consensus_meannorms.npy (252,) float64
+consensus_sumnorms.npy (252,) float64
+v4_meannorms.npy (252,) float64
+v4_sumnorms.npy (252,) float64
+=== sample_ids.json <class 'list'> 400
+['fc98608e9e3f58131450d914', '7dd3cb0d2cd32a5f7beadf54', '75d7af801c6984c55e719ea9', '185dfd1ee3bc591b38f21a22', '3e3d981c87739a590f4da237', '75d2d5af0109e323719cfb09', 'd0091b4d9b85d261d8ff7b5d', 'f176e5c6b83213edd6953dad', '38d3c07564e85466da4f5ca8', 'ce383e44e8c5cd48e710c531', '6504ace6773f2cc8db6a29bf', 'bd36c9dd28153ff796ac645d', '5dd7b7d14291cfaf6e44b413', '616f8cf66954438ba20494da', '9b91c8b205a9519ce768dba9', 'aec99bb57d387c71bc42f8a3', '6ef84b2a9e7788d7e814cddf', 'c24a81bc62ab95b4517b74
+=== sweep_ids.json <class 'list'> 100
+['c44362e2183b07726c715a9a', 'e244cf9bb4459165e67c34b3', '8dd30be24d81b736e0bb40ff', 'a56b55c4506a504af25731ad', 'd4d9a8c3be5cd33d10542beb', '90da3e04eab2ebafead69409', 'aeb92338229adcc66b87df4b', 'a7e04313d885caf846cbfea4', '478dcb08c285bfa4aa41c429', '5170325236f34c03142e6619', '9d3105ab450b09d1d24d702d', 'a5edfbcef6788999ffecfa21', '00c55d747c6ca3f6c5df7aad', '7aae908784827d73dc7021ab', '256316091c5f2c5a45cdee00', '4809b8073b95f5fbc8dc7657', '0a48ab90876f40ecb650f01d', 'a7839df995f80c5a5a9a77
+=== sample_A.json <class 'list'> 384
+['157431d5a2fbdcdc448add61', '0792010d15ecf50d115c4063', 'c64d51fd93400236949a2bb8', 'c3d2f5bdc6a89ff63ba746a2', 'c485096d890321921b128886', 'dea61e626bb7525d96c9cb01', '36a46a0809379b0dfee87936', 'e70d1b5880f82ec787d52920', 'ce4ae65c8c72894c99ead84f', '87a555971bb64ae75086a02d', '4e0c4cccb1904dda22cc96f0', 'f6f47e0ce0bf66f52cb7fd07', '69f64e13cc6c2d51ce9eb1ea', '25329eb4ca31cfc7bcb3cd90', 'bd89ab7ad58a031555b3720e', 'd311e43bc2d08af09ac2ad09', '5f4e980c6c9b8a6a8389c006', '3a516942790abca1752a90
+=== sample_C.json <class 'list'> 384
+['b113e10d925fa611a48d1c57', '3525414d1acc246e4d524e7f', '9f9f6ce2b221ddc68487f3da', '52e0e419ddc95f218ba80345', 'a3e1245d2175f51a66cd28a1', '132218d8be6d30987e493707', '3368bff0b9a1d7ddc288cf7d', '20e217b075656264312451c5', '0646dc57c5e9c8305b8ea0a5', 'e3db46b47884871253065304', '49eea0f05aefcd34a9af3363', '7cfc9040be2486de7110c4bd', '801fcf67bb18caa0013aadfa', 'f854d8d638ec4c76335b027b', '8bf78c1548abdfaaa14d0487', '6186f7c2847c7058ecd29f01', '9f3c9f0b7fce90a6a65f26af', 'a333dce37daf7b305f239c
+=== tensor_names.json <class 'list'> 252
+['0.self_attn.q_proj', '0.self_attn.k_proj', '0.self_attn.v_proj', '0.self_attn.o_proj', '0.mlp.gate_proj', '0.mlp.up_proj', '0.mlp.down_proj', '1.self_attn.q_proj', '1.self_attn.k_proj', '1.self_attn.v_proj', '1.self_attn.o_proj', '1.mlp.gate_proj', '1.mlp.up_proj', '1.mlp.down_proj', '2.self_attn.q_proj', '2.self_attn.k_proj', '2.self_attn.v_proj', '2.self_attn.o_proj', '2.mlp.gate_proj', '2.mlp.up_proj', '2.mlp.down_proj', '3.self_attn.q_proj', '3.self_attn.k_proj', '3.self_attn.v_proj', '3.s
+ADAPTERS ['v2_random', 'v2_random_s1', 'v2_random_s2', 'v2_mined', 'v2_mined_s1', 'v2_mined_s2', 'v2_translated', 'v2_no_counterfactual', 'v3_random', 'v3_mined', 'v4c_8b_s1', 'v4c_8b_s2', 'v4c_8b_s3']
+ZOO_INFO keys ['v2_random', 'v2_random_s1', 'v2_random_s2', 'v2_mined', 'v2_mined_s1', 'v2_mined_s2', 'v2_translated', 'v2_no_counterfactual', 'v3_random', 'v3_mined', 'v4c_8b_s1', 'v4c_8b_s2', 'v4c_8b_s3']
+
+
+[forward passes used: 2 of 10; Python runs used: 261 of 300]

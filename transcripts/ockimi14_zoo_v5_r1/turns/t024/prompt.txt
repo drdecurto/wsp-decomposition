@@ -1,0 +1,11 @@
+Output of your code (Python run 17 of 300, 11.4 s):
+B relative [('model.layers.39.mlp.gate_proj.weight', 0.00815), ('model.layers.39.self_attn.q_proj.weight', 0.00783), ('model.layers.29.self_attn.o_proj.weight', 0.00701), ('model.layers.37.self_attn.o_proj.weight', 0.00651), ('model.layers.31.self_attn.o_proj.weight', 0.00703), ('model.layers.39.self_attn.o_proj.weight', 0.00657), ('model.layers.29.mlp.gate_proj.weight', 0.00714), ('model.layers.34.mlp.gate_proj.weight', 0.00709)]
+single token ids {'/': [14], '0': [15], '1': [16], '2': [17], '3': [18], '4': [19], '5': [20], '6': [21], '7': [22], '8': [23], '9': [24], '.': [13], ' /': [608], 'null': [2921]}
+Traceback (most recent call last):
+  File "$WSP_ROOT/wsp/h/kernel_server.py", line 186, in run_cell
+    exec(compile(tree, "<cell>", "exec"), G)
+  File "<cell>", line 30, in <module>
+RuntimeError: mat1 and mat2 shapes cannot be multiplied (5120x151936 and 5120x16)
+
+
+[forward passes used: 2 of 10; Python runs used: 17 of 300]

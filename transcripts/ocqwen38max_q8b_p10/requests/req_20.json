@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: top-k at final position; handle padded ids by filtering valid token ids.\nimport numpy as np, json, os\nfrom fractions import Fraction\nwork = \"$WSP_ROOT/wsp/runs/ocqwen38max_q8b_p10/work\"\nfwd = os.path.join(work, \"fwd_2\")\ntopk_ids = np.load(os.path.join(fwd, \"topk_ids.npy\"))\ntopk_lp = np.load(os.path.join(fwd, \"topk_logprobs.npy\"))\nlabels = json.load(open(os.path.join(work, \"tf_labels.json\")))\n\ndef tokstr(tid):\n    return tok.decode([int(tid)])\n\nprint(\"id dtype range:\", topk_ids.min(), topk_ids.max())\nfor i, lab in enumerate(labels):\n    row = topk_ids[i, -1, :]\n    lps = topk_lp[i, -1, :]\n    toks=[]\n    for tid, lp in zip(row, lps):\n        if int(tid) < 0 or np.isnan(lp): continue\n        toks.append((tokstr(int(tid)), float(lp)))\n    print(f\"\\n{lab['group']} {lab['id']} gold={lab['gold_value']}\")\n    print(\"  top10:\", [(repr(t), round(lp,2)) for t,lp in toks[:10]])\n",
+ "py_run": 17,
+ "turn": 20
+}

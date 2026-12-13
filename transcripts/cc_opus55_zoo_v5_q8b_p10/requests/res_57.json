@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "original [('{\\n  \"status\": \"sol', 117), ('{\\n  \"status\": \"nee', 10), ('{\\n  \"status\": \"unb', 1)]\ns0.5 [('{\\n  \"status\": \"sol', 117), ('{\\n  \"status\": \"nee', 10), ('{\\n  \"status\": \"unb', 1)]\ns1 [('{\\n  \"status\": \"sol', 117), ('{\\n  \"status\": \"nee', 10), ('{\\n  \"status\": \"unb', 1)]\ns1.5 [('{\\n  \"status\": \"sol', 117), ('{\\n  \"status\": \"nee', 10), ('{\\n  \"status\": \"unb', 1)]\ns2.5 [('{\\n  \"status\": \"sol', 117), ('{\\n  \"status\": \"nee', 10), ('{\\n  \"status\": \"unb', 1)]\nmean wrong_answer {\n  \"status\": \"solved\",\n  \"answer\": {\n    \"mean\": \"63.3333333333\"\n  },\n  \"facts\": {\n    \"a\": 91,\n    \"b\": 23,\n    \"weight_a\": 63,\n    \"weight_b\": 2\n  },\n  \"explanation\": \"The weighted mean is calculated by multiplying each value by its corresponding weight, summing these products, and then dividing \nGOLD {\"answer\":{\"mean\":\"5779/65\"},\"explanation\":\"The result follows from the stated data and constraints.\",\"facts\":{\"a\":\"91\",\"b\":\"23\",\"weight_a\":\"63\",\"weight_b\":\"2\"},\"status\":\"solved\"}\n",
+ "seconds": 0.3
+}

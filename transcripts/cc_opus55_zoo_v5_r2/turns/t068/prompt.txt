@@ -1,0 +1,7 @@
+Output of your code (Python run 60 of 300, 0.6 s):
+0.1 P1 min/1% [332.97 340.34] others max/99% [86.33 73.22] norm 32.91
+1 P1 min/1% [147.34 149.49] others max/99% [49.27 45.77] norm 8.35
+10 P1 min/1% [39.93 40.79] others max/99% [21.43 20.39] norm 1.52
+
+
+[forward passes used: 7 of 10; Python runs used: 60 of 300]

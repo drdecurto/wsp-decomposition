@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Did the L19 steering change key order at all? \nimport re\nfor f in ['gen_7_original.jsonl','gen_7_s1.jsonl','gen_7_s2.jsonl']:\n    d_=rd(f); oc=Counter(tuple(re.findall(r'\"(status|answer|facts|explanation)\"\\s*:',t)[:4]) for t in d_.response)\n    print(f, oc.most_common(3))\n",
+ "py_run": 46,
+ "turn": 53
+}

@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "200 Counter({'rate': 3536, 'affine': 3536, 'mean': 3432, 'variance': 3432, 'product': 3432, 'energy': 3432})\nCounter({'base': 64, 'boundary': 64, 'context_academic': 64, 'context_business': 64, 'counterfactual': 64, 'distractor': 64, 'expansion': 64, 'paraphrase': 64}) Counter({'mean': 106, 'rate': 96, 'variance': 85, 'affine': 78, 'energy': 75, 'product': 72})\n",
+ "seconds": 0.6
+}

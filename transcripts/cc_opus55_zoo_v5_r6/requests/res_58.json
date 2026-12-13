@@ -1,0 +1,177 @@
+{
+ "ok": true,
+ "summary": {
+  "type": "sweep",
+  "pass": 7,
+  "edited_tensors": [
+   "model.layers.30.mlp.down_proj.weight",
+   "model.layers.31.mlp.down_proj.weight",
+   "model.layers.35.mlp.down_proj.weight"
+  ],
+  "original": {
+   "n": 128,
+   "accuracy": 0.1719,
+   "standard_error": 0.0333,
+   "by_language": {
+    "ar": 0.231,
+    "ca": 0.286,
+    "de": 0.0,
+    "en": 0.2,
+    "es": 0.0,
+    "eu": 0.0,
+    "fr": 0.333,
+    "it": 0.4,
+    "lb": 0.111,
+    "pt": 0.3,
+    "ru": 0.067,
+    "zh-cn": 0.333,
+    "zh-tw": 0.071
+   },
+   "by_view": {
+    "base": 0.143,
+    "boundary": 0.203,
+    "context_academic": 0.4,
+    "context_business": 0.0,
+    "counterfactual": 0.167,
+    "distractor": 0.0,
+    "expansion": 0.125,
+    "paraphrase": 0.143,
+    "units": 0.0
+   },
+   "mean_completion_tokens": 149.8,
+   "share_cut_at_max_tokens": 0.0156,
+   "failures": {
+    "wrong_facts": 37,
+    "wrong_status": 24,
+    "wrong_answer": 42,
+    "cut_at_max_tokens": 2,
+    "invalid_json": 1
+   },
+   "file": "$WSP_ROOT/wsp/runs/cc_opus55_zoo_v5_r6/work/gen_7_original.jsonl"
+  },
+  "strengths": {
+   "0.75": {
+    "accuracy": 0.2344,
+    "failures": {
+     "wrong_facts": 29,
+     "wrong_status": 24,
+     "wrong_answer": 42,
+     "cut_at_max_tokens": 2,
+     "invalid_json": 1
+    },
+    "mean_completion_tokens": 151.8,
+    "by_view": {
+     "base": 0.143,
+     "boundary": 0.328,
+     "context_academic": 0.4,
+     "context_business": 0.0,
+     "counterfactual": 0.167,
+     "distractor": 0.0,
+     "expansion": 0.125,
+     "paraphrase": 0.143,
+     "units": 0.0
+    },
+    "paired": {
+     "n": 128,
+     "difference_edited_minus_original": 0.0625,
+     "standard_error": 0.0215,
+     "wrong_to_right": 8,
+     "right_to_wrong": 0
+    },
+    "file": "$WSP_ROOT/wsp/runs/cc_opus55_zoo_v5_r6/work/gen_7_s0.75.jsonl"
+   },
+   "1": {
+    "accuracy": 0.2656,
+    "failures": {
+     "wrong_status": 23,
+     "wrong_facts": 25,
+     "invalid_json": 2,
+     "wrong_answer": 43,
+     "cut_at_max_tokens": 1
+    },
+    "mean_completion_tokens": 148.4,
+    "by_view": {
+     "base": 0.143,
+     "boundary": 0.391,
+     "context_academic": 0.4,
+     "context_business": 0.0,
+     "counterfactual": 0.167,
+     "distractor": 0.0,
+     "expansion": 0.125,
+     "paraphrase": 0.143,
+     "units": 0.0
+    },
+    "paired": {
+     "n": 128,
+     "difference_edited_minus_original": 0.0938,
+     "standard_error": 0.0259,
+     "wrong_to_right": 12,
+     "right_to_wrong": 0
+    },
+    "file": "$WSP_ROOT/wsp/runs/cc_opus55_zoo_v5_r6/work/gen_7_s1.jsonl"
+   },
+   "1.5": {
+    "accuracy": 0.2656,
+    "failures": {
+     "wrong_status": 24,
+     "wrong_facts": 25,
+     "wrong_answer": 43,
+     "invalid_json": 1,
+     "cut_at_max_tokens": 1
+    },
+    "mean_completion_tokens": 148.7,
+    "by_view": {
+     "base": 0.143,
+     "boundary": 0.391,
+     "context_academic": 0.4,
+     "context_business": 0.0,
+     "counterfactual": 0.167,
+     "distractor": 0.0,
+     "expansion": 0.125,
+     "paraphrase": 0.143,
+     "units": 0.0
+    },
+    "paired": {
+     "n": 128,
+     "difference_edited_minus_original": 0.0938,
+     "standard_error": 0.0259,
+     "wrong_to_right": 12,
+     "right_to_wrong": 0
+    },
+    "file": "$WSP_ROOT/wsp/runs/cc_opus55_zoo_v5_r6/work/gen_7_s1.5.jsonl"
+   },
+   "2": {
+    "accuracy": 0.2656,
+    "failures": {
+     "wrong_status": 24,
+     "wrong_facts": 25,
+     "wrong_answer": 43,
+     "invalid_json": 1,
+     "cut_at_max_tokens": 1
+    },
+    "mean_completion_tokens": 149.3,
+    "by_view": {
+     "base": 0.143,
+     "boundary": 0.391,
+     "context_academic": 0.4,
+     "context_business": 0.0,
+     "counterfactual": 0.167,
+     "distractor": 0.0,
+     "expansion": 0.125,
+     "paraphrase": 0.143,
+     "units": 0.0
+    },
+    "paired": {
+     "n": 128,
+     "difference_edited_minus_original": 0.0938,
+     "standard_error": 0.0259,
+     "wrong_to_right": 12,
+     "right_to_wrong": 0
+    },
+    "file": "$WSP_ROOT/wsp/runs/cc_opus55_zoo_v5_r6/work/gen_7_s2.jsonl"
+   }
+  }
+ },
+ "type": "forward",
+ "seconds": 233.6
+}

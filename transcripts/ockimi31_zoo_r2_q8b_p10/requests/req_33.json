@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Review saved panel design and teacher-forced artifacts before allocating the four remaining passes.\nimport os, glob, json, numpy as np\nprint('\\n'.join(sorted(os.path.basename(x) for x in glob.glob(work+'/*'))))\nfor d in sorted(glob.glob(work+'/fwd_*')):\n    print('\\n',d, os.listdir(d))\n    mp=d+'/meta.json'\n    if os.path.exists(mp): print(open(mp).read()[:3000])\nfor f in sorted(glob.glob(work+'/*.json')):\n    print(f,open(f).read()[:500])\n",
+ "py_run": 27,
+ "turn": 33
+}

@@ -1,0 +1,15 @@
+Output of your code (Python run 27 of 300, 0.3 s):
+Traceback (most recent call last):
+  File "$WSP_ROOT/wsp/h/kernel_server.py", line 182, in run_cell
+    tree = ast.parse(code, mode="exec")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/apps/ACC/MINIFORGE/25.3.0-3/lib/python3.12/ast.py", line 52, in parse
+    return compile(source, filename, mode, flags,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<unknown>", line 5
+    t=re.sub(r'^
+             ^
+SyntaxError: unterminated string literal (detected at line 5)
+
+
+[forward passes used: 2 of 10; Python runs used: 27 of 300]

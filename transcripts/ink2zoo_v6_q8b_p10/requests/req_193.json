@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Check gen_1 provenance and compare with any paired file\nimport os, json\nprint([f for f in os.listdir('.') if f.startswith('gen_1')])\nrows = [json.loads(l) for l in open('gen_1.jsonl')]\nimport collections\nprint(rows[0]['id'], rows[0].get('family'), rows[0].get('view'), rows[0].get('correct'))\n# view distribution\nprint(collections.Counter(r['view'] for r in rows))\nprint(collections.Counter(r['family'] for r in rows))\n",
+ "py_run": 191,
+ "turn": 222
+}

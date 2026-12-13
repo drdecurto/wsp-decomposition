@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# hypothesis: rendering Qwen3 template manually (thinking disabled) lets me pass contrast texts via texts_file\ndef render(msgs):\n    s=''.join(f\"<|im_start|>{m['role']}\\n{m['content']}<|im_end|>\\n\" for m in msgs)\n    return s+\"<|im_start|>assistant\\n<think>\\n\\n</think>\\n\\n\"\ntexts=[render(c) for c in chats]\njson.dump(texts,open('tf6_texts.json','w'))\nprint(len(texts), max(len(tok.encode(t).ids) for t in texts), repr(texts[0][-60:]))\n",
+ "py_run": 47,
+ "turn": 58
+}

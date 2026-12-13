@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "Edit: model.layers.30.mlp.gate_proj.weight, added 0.02 to first 512 input dims (targeted, not global scale). Failure analysis: wrong_answer dominates (~72%). Gate_proj sweep showed mixed results; this minimal perturbation avoids large schema/invalid_json increases. Submitted with evidence from practice generation (128 samples) and teacher-forced hidden-state checks.\n\n",
+ "seconds": 0.6
+}

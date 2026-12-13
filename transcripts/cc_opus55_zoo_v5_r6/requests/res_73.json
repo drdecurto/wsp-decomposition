@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "rms36 bnd/ctrl 2.3176882 2.3181725\nact pct bnd [0.31 0.49 0.66] ctrl [0.05 0.18 0.33]\ngain_per 1.4823000780180835 beta 8.095526795117395\ncol norm 1.8884634971618652 median col norm 1.850260615348816\n",
+ "seconds": 0.6
+}

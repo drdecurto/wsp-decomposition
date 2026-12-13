@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Sparse key selectivity + within-language value direction (frac - dec) at residual L28\nfor N in [50,200,1000,12288]:\n    o=np.argsort(-np.abs(z))[:N]; kk=np.zeros_like(k); kk[o]=k[o]\n    s7=a7@kk; s3=pos3@kk\n    print(N, 'dec p5/p50',np.percentile(s7,[5,50]).round(1),'all p99/max',np.percentile(s3,99).round(1),s3.max().round(1), 'ratio',round(np.percentile(s3,99.9)/np.median(s7),3))\ndef strat_diff(X):\n    num=0;den=0\n    for lg in np.unique(langs):\n        idx=langs==lg; yy=y[idx]\n        if yy.sum()<2: continue\n        w=min(yy.sum(),(1-yy).sum()); num=num+w*(X[idx][yy==1].mean(0)-X[idx][yy==0].mean(0)); den+=w\n    return num/den\nfor L in [24,28,30,32]:\n    d=strat_diff(H[L]); print(L,'|d|',round(np.linalg.norm(d),1),'|h| median',round(np.median(np.linalg.norm(H[L],axis=1)),1))\n",
+ "py_run": 91,
+ "turn": 99
+}

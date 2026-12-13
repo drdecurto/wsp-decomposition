@@ -1,0 +1,14 @@
+Output of your code (Python run 241 of 300, 0.9 s):
+wrong_facts: 58
+same_value_same_type? 60
+different_value 24
+different_str 20
+same_str 18
+null_vs:? 16
+num_vs_str_same_value 14
+null_vs:65 1
+val_vs_null 1
+missing_key:convention 1
+
+
+[forward passes used: 2 of 10; Python runs used: 241 of 300]

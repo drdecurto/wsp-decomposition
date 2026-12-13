@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: Check current kernel state, work directory files, and previous analysis results.\nimport os, glob\nprint(\"Work files:\", os.listdir(\"runs/ocgem4_zoo_q8b_p10/work\"))\nprint(\"User vars:\", [k for k in globals().keys() if not k.startswith(\"_\")])\n",
+ "py_run": 115,
+ "turn": 121
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: Check the exact tokens of `\"distance_km\": \"?\"` vs `\"distance_km\": null` in those boundary generations!\nfor r in gen1:\n    if r[\"view\"] == \"boundary\" and r[\"family\"] == \"rate\":\n        enc = tok.encode(r[\"response\"])\n        print(r[\"language\"], \"correct=\", r[\"correct\"], \"tokens=\", list(zip(enc.ids[:35], enc.tokens[:35])))\n",
+ "py_run": 20,
+ "turn": 21
+}

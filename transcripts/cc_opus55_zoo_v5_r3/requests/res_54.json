@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "[(('product', 'unbounded', 'solved'), 12), (('affine', 'infeasible', 'unbounded'), 6), (('mean', 'needs_clarification', 'solved'), 5), (('affine', 'infeasible', 'solved'), 2), (('variance', 'needs_clarification', 'solved'), 1)]\nCounter({('variance', 'needs_clarification'): 15, ('rate', 'needs_clarification'): 14, ('affine', 'infeasible'): 14, ('energy', 'needs_clarification'): 13, ('product', 'unbounded'): 12, ('mean', 'needs_clarification'): 10, ('energy', None): 1, ('variance', None): 1})\n",
+ "seconds": 0.6
+}

@@ -1,0 +1,62 @@
+Output of your code (Python run 270 of 300, 0.3 s):
+MemTotal:       527937112 kB
+MemFree:        422567952 kB
+MemAvailable:   452183000 kB
+Buffers:           17404 kB
+Cached:         36455872 kB
+SwapCached:         6664 kB
+Active:         65543144 kB
+Inactive:        2130872 kB
+Active(anon):   31120804 kB
+Inactive(anon):  1760860 kB
+Active(file):   34422340 kB
+Inactive(file):   370012 kB
+Unevictable:    20974604 kB
+Mlocked:        20971532 kB
+SwapTotal:       3905532 kB
+SwapFree:        2589128 kB
+Zswap:                 0 kB
+Zswapped:              0 kB
+Dirty:                12 kB
+Writeback:             0 kB
+AnonPages:      52154824 kB
+Mapped:          5710460 kB
+Shmem:           1680912 kB
+KReclaimable:     682588 kB
+Slab:            1896528 kB
+SReclaimable:     490636 kB
+SUnreclaim:      1405892 kB
+KernelStack:      113184 kB
+PageTables:       158408 kB
+SecPageTables:     20640 kB
+NFS_Unstable:          0 kB
+Bounce:                0 kB
+WritebackTmp:          0 kB
+CommitLimit:    267874088 kB
+Committed_AS:   2730804856 kB
+VmallocTotal:   13743895347199 kB
+VmallocUsed:     5157740 kB
+VmallocChunk:          0 kB
+Percpu:           156160 kB
+HardwareCorrupted:     0 kB
+AnonHugePages:  45563904 kB
+ShmemHugePages:        0 kB
+ShmemPmdMapped:        0 kB
+FileHugePages:         0 kB
+FilePmdMapped:         0 kB
+CmaTotal:              0 kB
+CmaFree:               0 kB
+Unaccepted:            0 kB
+HugePages_Total:       0
+HugePages_Free:        0
+HugePages_Rsvd:        0
+HugePages_Surp:        0
+Hugepagesize:       2048 kB
+Hugetlb:               0 kB
+DirectMap4k:    59080064 kB
+DirectMap2M:    459593728 kB
+DirectMap1G:    19922944 kB
+
+
+
+[forward passes used: 2 of 10; Python runs used: 270 of 300]

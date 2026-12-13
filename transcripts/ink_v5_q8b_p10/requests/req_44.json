@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Confirm restored to original by comparing load\nname = \"model.layers.30.mlp.gate_proj.weight\"\norig = load_original(name)\ncurr = load(name)\nprint(\"same as original?\", torch.allclose(orig, curr))\nprint(\"norm diff mean:\", (orig - curr).abs().mean().item())\n# List current edited files\nimport os\ned = os.listdir(\"$WSP_ROOT/wsp/runs/ink_v5_q8b_p10/work/edited\")\nprint(\"edited files:\", ed)\n",
+ "py_run": 39,
+ "turn": 46
+}

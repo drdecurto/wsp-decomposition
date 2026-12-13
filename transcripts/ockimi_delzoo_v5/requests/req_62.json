@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: compact extraction of saved sweep grades and mask definitions will reveal the best remaining causal direction and preserve state for the last three passes.\nimport os,json,glob,torch,numpy as np,pandas as pd\nwork=WORK\nprint(open(work+'/notes.md').read()[-9000:])\nprint('\\nFILES',[(os.path.basename(f),os.path.getsize(f)) for f in sorted(glob.glob(work+'/*')) if os.path.isfile(f)])\nfor f in sorted(glob.glob(work+'/*.pt')):\n    try:\n        x=torch.load(f,map_location='cpu',weights_only=False)\n        if isinstance(x,dict):\n            print('\\nMASK',os.path.basename(f))\n            for k,v in x.items():\n                if hasattr(v,'shape'):\n                    print(k,tuple(v.shape),v.dtype,'sum',int(v.sum()) if v.dtype==torch.bool else '','nonzero',int((v!=0).sum()))\n                else: print(k,str(v)[:300])\n    except Exception as e: print('ERR',f,e)\nprint('\\nGENERATIONS')\nfor f in sorted(glob.glob(work+'/gen_*.jsonl')):\n    rows=[json.loads(l) for l in open(f)]\n    print(os.path.basename(f),len(rows),'keys',list(rows[0]),'correct',sum(bool(r.get('correct')) for r in rows))\n",
+ "py_run": 54,
+ "turn": 63
+}

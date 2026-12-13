@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis (cont.): construct texts.\ndef render(sys,user,comp):\n    return f\"<|im_start|>system\\n{sys}<|im_end|>\\n<|im_start|>user\\n{user}<|im_end|>\\n<|im_start|>assistant\\n<think>\\n\\n</think>\\n\\n{comp}\"\nHINT=\"\\nIMPORTANT: write every answer value as an exact fraction \\\"numerator/denominator\\\" (never a decimal).\"\nrecs=[]\nfor _,x in gd[gd.gf=='frac'].iterrows():\n    m=re.search(r'\"answer\":\\s*\\{\\s*\"[^\"]+\":\\s*\"?', x.response)\n    if not m: continue\n    pre=x.response[:m.end()]\n    if not pre.endswith('\"'): pre=pre+'\"'   # force string form\n    pr=byid.loc[x.id].prompt\n    recs.append(dict(id=x.id, f=x.f, pre=pre, plain=render(pr[0]['content'],pr[1]['content'],pre), hint=render(pr[0]['content'],pr[1]['content']+HINT,pre)))\nprint(len(recs), collections.Counter(r['f'] for r in recs))\ntexts=[r['plain'] for r in recs]+[r['hint'] for r in recs]\njson.dump(texts,open(f'{W}/tf2_texts.json','w')); json.dump(recs,open(f'{W}/tf2_recs.json','w'))\nprint(texts[0][-400:])\n",
+ "py_run": 14,
+ "turn": 15
+}

@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "diag groups: 98 holdout groups: 102\ndiag rows: 10192\nafter base+extra: 468 remaining: 44\nselected: 512\nview counts: {'base': 58, 'paraphrase': 56, 'distractor': 56, 'context_academic': 58, 'context_business': 56, 'expansion': 59, 'boundary': 85, 'counterfactual': 84}\nlang counts: {'ar': 39, 'ca': 40, 'de': 43, 'en': 36, 'es': 40, 'eu': 37, 'fr': 39, 'it': 38, 'lb': 41, 'pt': 40, 'ru': 39, 'zh-cn': 41, 'zh-tw': 39}\nfamily counts: {'product': 77, 'variance': 90, 'energy': 84, 'affine': 91, 'mean': 76, 'rate': 94}\nwrote $WSP_ROOT/wsp/runs/ocqwen38max_q8b_p10/work/diag_ids.json\n",
+ "seconds": 0.9
+}

@@ -1,0 +1,14 @@
+Output of your code (Python run 66 of 300, 0.3 s):
+SYSTEM PROMPT:
+ Solve the problem using the stated assumptions. Return only JSON with status, answer, facts, and explanation. Copy the interpreted facts into facts. Use exact rational strings for numbers. If essential information is missing, use needs_clarification; if no feasible solution exists, infeasible; if the objective has no finite maximum, unbounded. Otherwise use solved. Explain briefly in English. Missing fields are shown as ?. For non-solved statuses answer must be {}.
+
+USER PROMPT:
+ Solve a*x=b over the reals: a=35, b=495. Return a unique x, or identify that no unique solution is determined.
+JSON answer keys: x. JSON facts keys: a, b.
+Canonical facts units: km, h, Wh, W. Missing facts: null.
+
+GOLD RESPONSE:
+ {"answer":{"x":"99/7"},"explanation":"The result follows from the stated data and constraints.","facts":{"a":"35","b":"495"},"status":"solved"}
+
+
+[forward passes used: 1 of 10; Python runs used: 66 of 300]

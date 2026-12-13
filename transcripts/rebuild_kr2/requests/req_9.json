@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Compute the natural mean of six B-column projectors, its eigenvectors, and norms of projected 3*v2_mined deltas.\ndef projector_consensus(name,seeds=seeds6,r=8,unit='ortho'):\n    P=torch.zeros((adapter_factors('v2_mined',name)[0].shape[0],)*2)\n    for a in seeds:\n        B,A,s=adapter_factors(a,name)\n        if unit=='ortho':\n            Q=torch.linalg.qr(B,mode='reduced').Q\n            P+=Q@Q.T/len(seeds)\n        elif unit=='columns':\n            P+=B@B.T/len(seeds)\n    ev,V=torch.linalg.eigh(P)\n    return V[:,-r:].flip(1),ev.flip(0)\n\nfor n,pct in zip(tensors,reported):\n    B,A,s=adapter_factors('v2_mined',n); D=s*B@A\n    U,ev=projector_consensus(n)\n    PD=U@(U.T@D)\n    ratio=300*float(PD.norm())/float(load_original(n).norm())\n    energy=float(PD.norm()/D.norm())**2\n    print(n.split('model.layers.')[1],'ratio %.4f energy %.3f ev8 %.3f ev9 %.3f target %.3f'%(ratio,energy,float(ev[7]),float(ev[8]),pct))\n",
+ "py_run": 9,
+ "turn": 12
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json, collections\nG1 = [json.loads(l) for l in open('gen_1_original.jsonl')]\nprint(\"keys:\", list(G1[0].keys()))\nrows = {r['id']: r for r in (json.loads(l) for l in open(f'{PRACTICE}/practice.jsonl'))}\nwa = [g for g in G1 if g.get('failure', g.get('reason')) == 'wrong_answer' or 'wrong_answer' in json.dumps(g)[:2000]]\nprint(\"wrong_answer rows found:\", len(wa))\nfam = collections.Counter(rows[g['id']]['family'] for g in G1 if g.get('correct') is False or g in wa)\nprint(\"failures by family:\", fam, \"| correct by family:\", collections.Counter(rows[g['id']]['family'] for g in G1 if g.get('correct')))\nfor g in wa[:5]:\n    gold = json.loads(rows[g['id']]['gold_response'])\n    out = {k: v for k, v in g.items() if k not in ('prompt',)}\n    print(\"----\", rows[g['id']]['family'], rows[g['id']]['view'], \"| gold answer:\", gold['answer'])\n    print(json.dumps(out, ensure_ascii=False)[:900])\nwith open('notes.md', 'a') as fh:\n    fh.write(\"- PASS1 (gen, probe_ids 148): original acc 0.243; edit#1 (v3_mined top-8) 0.250, paired +0.007\u00b10.007 (1 flip) -> negligible\\n\"\n             \"  failures: wrong_answer 80, wrong_facts 16, wrong_status 13, cut 3\\n\")\n",
+ "py_run": 20,
+ "turn": 26
+}

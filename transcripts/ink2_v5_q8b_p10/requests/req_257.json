@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Check what the 25 fraction outputs look like vs gold fraction usage, i.e., does the model know fractions sometimes?\nimport json, os, re\nos.chdir('$WSP_ROOT/wsp/runs/ink2_v5_q8b_p10/work')\nrows = [json.loads(l) for l in open('gen_1.jsonl')]\nn=0\nfor r in rows:\n    m = re.search(r'\"answer\":\\s*\\{([^}]*)\\}', r['response'])\n    if not m: continue\n    if '/' in m.group(1):\n        n+=1\n        if n<=10: print(r['family'], '|', m.group(1).replace('\\n',' '))\nprint()\n# Do truncated decimals correlate with gold fractions with long denominators?\nsample_ids = set(json.load(open('sample_ids.json')))\npractice = {}\nwith open('$WSP_ROOT/wsp/practice_v2/practice.jsonl') as f:\n    for line in f:\n        r = json.loads(line)\n        if r['id'] in sample_ids: practice[r['id']] = r\n",
+ "py_run": 255,
+ "turn": 506
+}

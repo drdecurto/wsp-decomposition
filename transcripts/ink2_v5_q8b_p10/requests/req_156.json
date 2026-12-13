@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Load fwd_2 meta and inspect teacher-forced arrays\nimport numpy as np, json, os\nwork = '$WSP_ROOT/wsp/runs/ink2_v5_q8b_p10/work'\nmeta = json.load(open(work+'/fwd_2/meta.json'))\nprint(json.dumps(meta, indent=1)[:2000])\n",
+ "py_run": 154,
+ "turn": 343
+}

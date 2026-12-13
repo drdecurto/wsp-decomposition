@@ -1,0 +1,6 @@
+Output of your code (Python run 41 of 300, 0.6 s):
+<class 'numpy.ndarray'> float32 0.30150318 torch.float32 tensor(0.3015)
+torch.float32 tensor(0.1035) -0.6172397136688232
+
+
+[forward passes used: 3 of 10; Python runs used: 41 of 300]

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Diagnose wrong_facts increase on transfer\nE8=[json.loads(l) for l in open('gen_8_edited.jsonl')]; O8={json.loads(l)['id']:json.loads(l) for l in open('gen_8_original.jsonl')}\nwf=[e for e in E8 if e['failure']=='wrong_facts']\nprint(Counter(e['family'] for e in wf), Counter(e['view'] for e in wf))\nfor e in wf[:5]:\n    try: rf=json.loads(e['response'])['facts']\n    except: rf='?'\n    print(e['family'],e['view'],'| resp',str(rf)[:140],'| gold',str(json.loads(byid[e['id']]['gold_response'])['facts'])[:140])\n",
+ "py_run": 76,
+ "turn": 85
+}

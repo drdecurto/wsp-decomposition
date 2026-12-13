@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import os\nwork = \"$WSP_ROOT/wsp/runs/ink2zoo_v6_q8b_p10/work\"\ncodes = sorted([f for f in os.listdir(work + \"/.kq\") if f.startswith(\"code_\")], key=lambda x: int(x.split(\"_\")[1].split(\".\")[0]))\nfor c in codes:\n    src = open(work + \"/.kq/\" + c).read()\n    # print first line (hypothesis) and size\n    first = src.strip().splitlines()[0] if src.strip() else \"\"\n    print(c, len(src), first[:110])\n",
+ "py_run": 88,
+ "turn": 103
+}

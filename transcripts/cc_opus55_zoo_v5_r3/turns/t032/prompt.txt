@@ -1,0 +1,19 @@
+Output of your code (Python run 27 of 300, 9.3 s):
+# notes
+- work dir = cwd. split.json: tune/hold group ids (100/100), views exclude 'units'.
+- Pass1 original gen on diag1.json (512 tune rows): acc 12.7%. failures: wrong_answer 346 (244 decimals in answer, e.g. "8502.5555" instead of "76523/9"), wrong_facts 58, wrong_status 29, cut 12.
+- Teacher-forced 'items' append <|im_end|>; use raw texts with TPL (verified token count) for pool=last.
+- Pass3: model-style prefix up to answer value (tf3_texts.json, meta tf2_meta.csv): mlp_act all layers at decision position.
+
+['.kq', 'diag1.json', 'dla_down.csv', 'edited', 'fwd_2', 'fwd_3', 'gen_1.jsonl', 'gen_4_original.jsonl', 'gen_4_s-2.jsonl', 'gen_4_s1.jsonl', 'gen_4_s2.jsonl', 'gen_4_s4.jsonl', 'notes.md', 'split.json', 'sweep_A.json', 'tensor_stats.csv', 'tf2_items.json', 'tf2_meta.csv', 'tf3_texts.json']
+model.layers.30.self_attn.o_proj.weight rank~ 84 rel 0.0042
+model.layers.34.mlp.down_proj.weight rank~ 92 rel 0.0022
+model.layers.34.mlp.gate_proj.weight rank~ 87 rel 0.0042
+model.layers.34.mlp.up_proj.weight rank~ 81 rel 0.0039
+model.layers.35.mlp.down_proj.weight rank~ 84 rel 0.0029
+model.layers.35.mlp.gate_proj.weight rank~ 83 rel 0.0045
+model.layers.35.mlp.up_proj.weight rank~ 83 rel 0.004
+model.layers.35.self_attn.o_proj.weight rank~ 84 rel 0.0041
+
+
+[forward passes used: 4 of 10; Python runs used: 27 of 300]

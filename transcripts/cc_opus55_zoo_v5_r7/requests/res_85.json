@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "Counter({'rectangle': 69, 'workrate': 22, 'system': 17}) Counter({'paraphrase': 21, 'base': 19, 'boundary': 18, 'counterfactual': 17, 'context_business': 10, 'expansion': 9, 'distractor': 8, 'context_academic': 6})\nrectangle counterfactual | resp {'perimeter': '3693 km'} | gold {'perimeter': '3693'}\nsystem paraphrase | resp {'sum': '1645 km', 'difference': '1561 h'} | gold {'difference': '1561', 'sum': '1645'}\nrectangle paraphrase | resp {'perimeter': '4448 km'} | gold {'perimeter': '4448'}\nrectangle paraphrase | resp {'perimeter': '6180 km'} | gold {'perimeter': '6180'}\nrectangle base | resp {'perimeter': '1096 km'} | gold {'perimeter': '1096'}\n",
+ "seconds": 0.3
+}

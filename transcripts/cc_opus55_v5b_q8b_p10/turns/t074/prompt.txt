@@ -1,0 +1,7 @@
+Output of your code (Python run 65 of 300, 0.9 s):
+(960, 12288)
+(16, 549, 12288) float32
+(6428, 12288)
+
+
+[forward passes used: 8 of 10; Python runs used: 65 of 300]

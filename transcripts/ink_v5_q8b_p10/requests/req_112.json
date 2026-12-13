@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import torch, os, sys\nsys.path.insert(0,\"$WSP_ROOT/wsp\")\nfrom helpers import load, load_original, save_edit, edited, NAMES\nname = \"model.layers.30.mlp.gate_proj.weight\"\norig = load_original(name)\nprint(\"shape:\", orig.shape)\n# apply edit\nedit = orig.clone()\nedit[:, :512] += 0.02\nsave_edit(name, edit)\nprint(\"saved edit; edited files:\", os.listdir(\"$WSP_ROOT/wsp/runs/ink_v5_q8b_p10/work/edited\"))\n",
+ "py_run": 98,
+ "turn": 126
+}

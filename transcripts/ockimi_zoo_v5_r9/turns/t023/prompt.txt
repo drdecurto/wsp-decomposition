@@ -1,0 +1,85 @@
+Output of your code (Python run 15 of 300, 119.5 s):
+meta {'n_texts': 4, 'n_tokens': [274, 266, 251, 271], 'pool': 'all', 'files': ['token_logprobs.npy', 'topk_ids.npy', 'topk_logprobs.npy', 'hidden_L0.npy', 'hidden_L12.npy', 'hidden_L17.npy', 'hidden_L23.npy', 'hidden_L29.npy', 'hidden_L30.npy', 'hidden_L31.npy', 'hidden_L32.npy', 'hidden_L33.npy', 'hidden_L34.npy', 'hidden_L35.npy', 'hidden_L36.npy', 'mlp_act_L29.npy', 'mlp_act_L30.npy', 'mlp_act_L31.npy', 'mlp_act_L32.npy', 'mlp_act_L33.npy', 'mlp_act_L34.npy', 'mlp_act_L35.npy'], 'note': 'token_logprobs[i, t] = log p(token t+1 | tokens <= t) (length n-1); topk_*[i, t] = top-k next tokens after position t, for every position t < n incl. the last; right-padded'}
+shapes (4, 273) (4, 274, 10) (4, 274, 10) (4, 274, 4096)
+
+ affine lastpos 272 next goldpref / distractor .
+top [('2', -0.0), ('9', -11.75), ('3', -14.0), ('1', -14.625), ('4', -16.375), ('7', -17.125), ('5', -17.375), ('0', -17.375), ('8', -18.625), ('6', -19.0)]
+top contains pref/dist False False
+h35 norm 1197.1492 h36 norm 159.10916
+
+ rate lastpos 264 next goldpref / distractor .
+top [('1', -0.007), ('3', -5.007), ('2', -11.507), ('0', -13.882), ('4', -15.257), ('frac', -16.507), ('5', -17.507), ('6', -17.507), ('8', -17.882), ('9', -18.007)]
+top contains pref/dist False False
+h35 norm 1173.243 h36 norm 167.96248
+
+ energy lastpos 249 next goldpref null distractor ?
+top [(' ?', -1.771), ('null', -2.146), ('?.', -2.271), ('4', -2.396), ('?",\n', -2.521), ('missing', -2.521), ('??', -2.771), ('Missing', -3.021), ('?:', -3.396), ('??', -3.521)]
+top contains pref/dist True False
+h35 norm 1530.1077 h36 norm 148.95796
+
+ product lastpos 269 next goldpref un distractor s
+top [('4', -0.632), ('3', -1.757), ('1', -1.882), ('2', -2.132), (' "', -4.757), ('0', -4.882), ('5', -5.757), ('6', -5.757), ('8', -6.632), ('9', -6.757)]
+top contains pref/dist False False
+h35 norm 978.10266 h36 norm 187.3543
+
+CAND5 {
+  "model.layers.28.mlp.down_proj.weight": {
+    "rank": 16,
+    "strength_before_truncation": 4,
+    "delta_norm": 2.164856433868408,
+    "relative_norm": 0.010772769339382648,
+    "truncation_retained": 0.9550573229789734
+  },
+  "model.layers.29.mlp.down_proj.weight": {
+    "rank": 16,
+    "strength_before_truncation": 4,
+    "delta_norm": 2.171998977661133,
+    "relative_norm": 0.010691175237298012,
+    "truncation_retained": 0.9543363451957703
+  },
+  "model.layers.30.mlp.down_proj.weight": {
+    "rank": 16,
+    "strength_before_truncation": 4,
+    "delta_norm": 2.1341543197631836,
+    "relative_norm": 0.010420260019600391,
+    "truncation_retained": 0.9509246945381165
+  },
+  "model.layers.31.mlp.down_proj.weight": {
+    "rank": 16,
+    "strength_before_truncation": 4,
+    "delta_norm": 2.2227723598480225,
+    "relative_norm": 0.010736104100942612,
+    "truncation_retained": 0.9667656421661377
+  },
+  "model.layers.32.mlp.down_proj.weight": {
+    "rank": 16,
+    "strength_before_truncation": 4,
+    "delta_norm": 1.8171343803405762,
+    "relative_norm": 0.008774704299867153,
+    "truncation_retained": 0.9278773069381714
+  },
+  "model.layers.33.mlp.down_proj.weight": {
+    "rank": 16,
+    "strength_before_truncation": 4,
+    "delta_norm": 2.0075266361236572,
+    "relative_norm": 0.009782646782696247,
+    "truncation_retained": 0.9558245539665222
+  },
+  "model.layers.34.mlp.down_proj.weight": {
+    "rank": 16,
+    "strength_before_truncation": 4,
+    "delta_norm": 2.1625444889068604,
+    "relative_norm": 0.01104014366865158,
+    "truncation_retained": 0.9702500104904175
+  },
+  "model.layers.35.mlp.down_proj.weight": {
+    "rank": 16,
+    "strength_before_truncation": 4,
+    "delta_norm": 2.6668310165405273,
+    "relative_norm": 0.015086274594068527,
+    "truncation_retained": 0.9896788001060486
+  }
+}
+
+
+[forward passes used: 6 of 10; Python runs used: 15 of 300]

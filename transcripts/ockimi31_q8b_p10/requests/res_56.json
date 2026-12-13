@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "CWD $WSP_ROOT/wsp/runs/ockimi31_q8b_p10/work\nW $WSP_ROOT/runs/ockimi31_q8b_p10/work True\nFILES []\nEDITED ['model.layers.32.mlp.down_proj.weight']\nrows <class 'list'> 0\n",
+ "seconds": 0.6
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Check what was sent in teacher_forced pass and ID alignment\nimport json, os\nwd = '$WSP_ROOT/wsp/runs/ink2_v5_q8b_p10/work'\nitems = json.load(open(wd + '/tf_items.json'))\nprint(type(items), len(items))\nprint(json.dumps(items[:3], indent=1)[:800])\nmeta = json.load(open(wd + '/fwd_2/meta.json'))\nprint(meta.get('ids', 'no ids')[:10] if 'ids' in meta else list(meta))\n",
+ "py_run": 199,
+ "turn": 420
+}

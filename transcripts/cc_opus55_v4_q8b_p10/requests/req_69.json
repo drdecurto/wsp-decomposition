@@ -1,0 +1,10 @@
+{
+ "type": "forward",
+ "spec": {
+  "type": "generate",
+  "model": "both",
+  "problems_file": "conf5_ids.json"
+ },
+ "pass": 5,
+ "turn": 70
+}

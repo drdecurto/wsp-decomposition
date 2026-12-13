@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "correct: 47\nCORRECT 670883f60c44d045aa404942 base en -> {   \"status\": \"solved\",   \"answer\": {     \"x\": \"2031.75\"   },   \"facts\": {     \"a\": \"8\",     \"b\": \"16254\"   },   \"explanation\": \"The equation a*x = b \nCORRECT 2502668d1318db3a52ed856b base es -> {   \"status\": \"solved\",   \"answer\": {     \"x\": \"229.92\"   },   \"facts\": {     \"a\": \"50\",     \"b\": \"11496\"   },   \"explanation\": \"La ecuaci?n a*x = b s\nCORRECT 89f1260bb0c2fcc6c22030a7 base es -> {   \"status\": \"solved\",   \"answer\": {     \"x\": \"2031.75\"   },   \"facts\": {     \"a\": \"8\",     \"b\": \"16254\"   },   \"explanation\": \"La ecuaci?n a*x = b s\nCORRECT 1ae681d85dfb895b119cbbf6 base ca -> {   \"status\": \"solved\",   \"answer\": {     \"speed_kmh\": \"996.25\"   },   \"facts\": {     \"distance_km\": \"7970\",     \"duration_h\": \"8\"   },   \"explanation\nCORRECT 9fcb2a83c26adc966f0a975d base eu -> {   \"status\": \"solved\",   \"answer\": {     \"x\": 2031.75   },   \"facts\": {     \"a\": 8,     \"b\": 16254   },   \"explanation\": \"Ekuazioa a*x = b da, non a \n",
+ "seconds": 0.9
+}

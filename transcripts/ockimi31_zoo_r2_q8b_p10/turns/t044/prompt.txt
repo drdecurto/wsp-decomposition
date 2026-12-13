@@ -1,0 +1,15 @@
+Output of your code (Python run 35 of 300, 0.6 s):
+                    e4            e8           e16       
+basis              all  mined    all  mined    all  mined
+layer proj                                               
+1     up_proj    0.869  0.891  0.903  0.948  0.962  0.976
+2     up_proj    0.838  0.898  0.902  0.936  0.953  0.980
+17    o_proj     0.840  0.877  0.882  0.932  0.936  0.964
+18    o_proj     0.805  0.837  0.864  0.908  0.923  0.956
+25    v_proj     0.854  0.882  0.896  0.926  0.926  0.957
+29    v_proj     0.761  0.826  0.839  0.894  0.902  0.952
+30    v_proj     0.861  0.881  0.896  0.928  0.938  0.964
+35    down_proj  0.895  0.915  0.925  0.951  0.954  0.975
+
+
+[forward passes used: 7 of 10; Python runs used: 35 of 300]

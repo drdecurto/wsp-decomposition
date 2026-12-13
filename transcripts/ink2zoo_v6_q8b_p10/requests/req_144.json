@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json, re\n# check: among decimal-answer wrong_answer cases, does the decimal match gold as rational?\nfrom sympy import Rational, Float\nids = [json.loads(l)['id'] for l in open('gen_2_original.jsonl')]\ngold = {}\nwith open('$WSP_ROOT/wsp/practice_v2/practice.jsonl') as f:\n    for line in f:\n        d = json.loads(line)\n        if d['id'] in set(ids): gold[d['id']] = d\norig_lines = {json.loads(l)['id']: json.loads(l) for l in open('gen_2_original.jsonl')}\nmatch=0; mismatch=0\nfor i in ids:\n    d = orig_lines[i]\n    if d['failure']!='wrong_answer': continue\n    try: r = json.loads(d['response'])\n    except Exception: continue\n    ans = r.get('answer') or {}\n    g = json.loads(gold[i]['gold_response']).get('answer') or {}\n    ok = True\n    if set(ans)!=set(g): ok=False\n    else:\n        for k in g:\n            try:\n                if abs(float(Rational(str(ans[k]))) - float(Rational(str(g[k])))) > 1e-6: ok=False\n            except Exception: ok=False\n    if ok: match+=1\n    else: mismatch+=1\nprint('wrong_answer but numerically-close-to-gold:', match, 'mismatch:', mismatch)\n",
+ "py_run": 142,
+ "turn": 170
+}

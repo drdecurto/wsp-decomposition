@@ -1,0 +1,106 @@
+{
+ "ok": true,
+ "summary": {
+  "type": "generate",
+  "pass": "transfer-check",
+  "edited_tensors": [
+   "model.layers.22.mlp.gate_proj.weight",
+   "model.layers.22.mlp.up_proj.weight",
+   "model.layers.23.mlp.up_proj.weight",
+   "model.layers.33.mlp.up_proj.weight",
+   "model.layers.34.mlp.gate_proj.weight",
+   "model.layers.34.mlp.up_proj.weight",
+   "model.layers.35.mlp.gate_proj.weight",
+   "model.layers.35.mlp.up_proj.weight"
+  ],
+  "original": {
+   "n": 512,
+   "accuracy": 0.4023,
+   "standard_error": 0.0217,
+   "by_language": {
+    "ar": 0.514,
+    "ca": 0.306,
+    "de": 0.378,
+    "en": 0.429,
+    "es": 0.262,
+    "eu": 0.396,
+    "fr": 0.385,
+    "it": 0.36,
+    "lb": 0.237,
+    "pt": 0.513,
+    "ru": 0.553,
+    "zh-cn": 0.515,
+    "zh-tw": 0.429
+   },
+   "by_view": {
+    "base": 0.338,
+    "boundary": 0.388,
+    "context_academic": 0.423,
+    "context_business": 0.493,
+    "counterfactual": 0.3,
+    "distractor": 0.4,
+    "expansion": 0.448,
+    "paraphrase": 0.416
+   },
+   "mean_completion_tokens": 157.1,
+   "share_cut_at_max_tokens": 0.0156,
+   "failures": {
+    "wrong_answer": 211,
+    "wrong_status": 31,
+    "cut_at_max_tokens": 8,
+    "wrong_facts": 54,
+    "invalid_json": 2
+   },
+   "file": "$WSP_ROOT/wsp/runs/q27_zoo_v5/work/gen_transfer-check_original.jsonl"
+  },
+  "edited": {
+   "n": 512,
+   "accuracy": 0.416,
+   "standard_error": 0.0218,
+   "by_language": {
+    "ar": 0.457,
+    "ca": 0.389,
+    "de": 0.378,
+    "en": 0.429,
+    "es": 0.286,
+    "eu": 0.396,
+    "fr": 0.359,
+    "it": 0.4,
+    "lb": 0.316,
+    "pt": 0.513,
+    "ru": 0.553,
+    "zh-cn": 0.515,
+    "zh-tw": 0.452
+   },
+   "by_view": {
+    "base": 0.408,
+    "boundary": 0.358,
+    "context_academic": 0.462,
+    "context_business": 0.493,
+    "counterfactual": 0.3,
+    "distractor": 0.4,
+    "expansion": 0.517,
+    "paraphrase": 0.39
+   },
+   "mean_completion_tokens": 151.9,
+   "share_cut_at_max_tokens": 0.0059,
+   "failures": {
+    "wrong_answer": 224,
+    "wrong_status": 31,
+    "wrong_facts": 40,
+    "cut_at_max_tokens": 3,
+    "invalid_json": 1
+   },
+   "file": "$WSP_ROOT/wsp/runs/q27_zoo_v5/work/gen_transfer-check_edited.jsonl"
+  },
+  "paired": {
+   "n": 512,
+   "difference_edited_minus_original": 0.0137,
+   "standard_error": 0.0094,
+   "wrong_to_right": 15,
+   "right_to_wrong": 8
+  }
+ },
+ "type": "forward",
+ "seconds": 13.6
+}

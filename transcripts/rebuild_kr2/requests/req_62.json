@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Extract compact outputs from the earliest reconstruction attempts to recover the intended algorithm.\nfor i in range(8,37):\n    x=json.load(open(WORK+'/.kq/out_'+str(i)+'.json'))\n    s=x.get('out','')\n    print('\\n===== LOG',i,'seconds',x.get('seconds'),'len',len(s),'=====')\n    print(s[:4500])\n",
+ "py_run": 62,
+ "turn": 86
+}

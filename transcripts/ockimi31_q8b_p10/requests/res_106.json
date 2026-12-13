@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "rows 128 items 256 families Counter({'product': 35, 'mean': 24, 'variance': 24, 'energy': 23, 'rate': 11, 'affine': 11}) views Counter({'counterfactual': 23, 'expansion': 22, 'distractor': 21, 'paraphrase': 16, 'context_academic': 15, 'base': 13, 'context_business': 12, 'units': 6})\nexample status '{\\n  \"status\": \"solved\",\\n  \"answer\": {\\n    \"mean\": \"28609/18\"\\n  },\\n  \"facts\": {\\n    \"a\": \"1681\",\\n    \"b\": \"32\",\\n    \"weight_a\": \"34\",\\n    \"weight_b\": \"2\"\\n  },\\n  \"explanation\": \"El r'\nexample explanation '{\"explanation\":\"El resultado se obtiene de los datos y las restricciones indicados.\",\"answer\":{\"mean\":\"28609/18\"},\"facts\":{\"a\":\"1681\",\"b\":\"32\",\"weight_a\":\"34\",\"weight_b\":\"2\"},\"stat'\n",
+ "seconds": 0.6
+}

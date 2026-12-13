@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json, numpy as np, torch\nprint(ZOO_INFO['v4c_8b_s1'])\nprint()\nprint(ZOO_INFO['v2_random'])\n",
+ "py_run": 160,
+ "turn": 190
+}

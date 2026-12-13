@@ -1,0 +1,48 @@
+Output of your code (Python run 48 of 300, 0.9 s):
+A3 Counter({(False, False): 98, (True, True): 24, (False, True): 6})
+  f6d1340c59566f4d30efe7bf affine ru paraphrase wrong_answer => None True
+  58bfa28fd38aef81abf8843f affine ca base wrong_answer => None True
+  4691901d4778d2346dc86643 energy fr boundary wrong_facts => None True
+  9ebf72dc2c360f78192a7904 rate it units wrong_answer => None True
+  749bc46421375d013272035f rate zh-cn boundary wrong_facts => None True
+  764532536c01c2f6a9e2b0c6 rate ru boundary wrong_facts => None True
+failure responses excerpt:
+bcc6b8c42a3cf2a272d081b7 rate counterfactual '{"facts":{"distance_km":17071,"duration_h":24},"speed_kmh":"711.2916666666666","explanation":"Duerchschn?ttsvitesse = Distanz / Dauer = 17071 km / 24 h = 711.2916666666666 km/h","status":"solved"}'
+2eee3b2a39c3e3edbd82b2ab rate paraphrase 'stance_km":"14210","duration_h":"13"},"explanation":"La velocidad media se calcula dividiendo la distancia total recorrida entre el tiempo total transcurrido. En este caso, se divide 14210 km entre 13 horas.","speed_kmh":"1093.0769230769231","status":"solved"}'
+75d7af801c6984c55e719ea9 rate base '{"facts":{"distance_km":5330,"duration_h":9},"speed_kmh":"592.2222222222222","explanation":"Duerchschn?ttsvitesse = Distanz / Dauer = 5330 km / 9 h = 592.2222222222222 km/h","status":"solved"}'
+A4 Counter({(False, False): 92, (True, True): 20, (False, True): 12, (True, False): 4})
+  3299ce58870651b91c3f4fe3 affine ru context_business None => wrong_answer False
+  184862d5b52ef13fe70a8771 affine ru paraphrase None => wrong_answer False
+  58bfa28fd38aef81abf8843f affine ca base wrong_answer => None True
+  c968c3faf4c08766006ec334 affine de distractor wrong_answer => None True
+  4691901d4778d2346dc86643 energy fr boundary wrong_facts => None True
+  6e3a4533760fe1097092490b energy de counterfactual wrong_answer => None True
+  5151cfbfced6e7d4ca81bbef energy fr expansion wrong_answer => None True
+  1ce2eb4be032ac94ac62e363 energy de context_academic wrong_answer => None True
+  e4bc121603900f17e559a24c energy es base None => wrong_schema False
+  fe49396f15fc5eac3301c8c0 energy es boundary wrong_facts => None True
+  a8c208188e19e0ebc5eca529 product ru counterfactual wrong_answer => None True
+  9ebf72dc2c360f78192a7904 rate it units wrong_answer => None True
+  749bc46421375d013272035f rate zh-cn boundary wrong_facts => None True
+  31e77606442121ceb728a62c rate de units wrong_facts => None True
+  5134e82b3905bc5b5ac6e90b rate eu paraphrase None => wrong_schema False
+  764532536c01c2f6a9e2b0c6 rate ru boundary wrong_facts => None True
+failure responses excerpt:
+f7fd9eef2f7207047e1edab9 energy units 'latzeko, biltzen den energia (Wh) frakzio erabilgarria aplikatuz eta ondoren karga konstantea (W) zatituz kalkulatzen da. Adierazpen matematikoa: (capacity_wh * efficiency) / watts = orduak. Beraz, (737/50)*(4/5)/26 = funtzionamendu-orduak.","status":"solved"}'
+218770846a301121227da01b energy paraphrase '0 Wh-ko kapazitatea du, 4/5 (edo 0.8) errendimendua eta 17 W-eko karga konstantea. Funtzionamendu-orduak kalkulatzeko, bateriaren kapazitatea (Wh) errendimenduarekin biderkatu eta karga konstantea (W) zatitu behar da: (4210 * 0.8) / 17 = 123.8235294118 ordu."}'
+e4bc121603900f17e559a24c energy base 'planation":"La capacidad utilizable de la bater?a es 11170 Wh multiplicada por la fracci?n utilizable 4/5, lo que da 8936 Wh. Dividiendo esta cantidad entre la carga constante de 10 W se obtienen las horas de funcionamiento.","hours":"893.6","status":"solved"}'
+tune_ids 256
+hold_ids 256
+dev512_ids 512
+triage 128
+confirm 512
+overlap dev512_ids tune_ids 256
+overlap dev512_ids hold_ids 256
+practice rows 21671 groups 200 Counter({'rate': 3978, 'energy': 3861, 'affine': 3536, 'mean': 3432, 'variance': 3432, 'product': 3432})
+used groups 200
+hold_ids rows 256 groups 100 families Counter({'mean': 53, 'energy': 52, 'rate': 50, 'affine': 35, 'variance': 33, 'product': 33}) views Counter({'counterfactual': 37, 'context_business': 36, 'distractor': 33, 'paraphrase': 31, 'base': 31, 'context_academic': 30, 'expansion': 28, 'boundary': 21, 'units': 9})
+dev512_ids rows 512 groups 200 families Counter({'energy': 91, 'affine': 88, 'rate': 87, 'mean': 86, 'variance': 84, 'product': 76}) views Counter({'distractor': 75, 'context_business': 69, 'context_academic': 63, 'paraphrase': 61, 'boundary': 59, 'counterfactual': 58, 'expansion': 53, 'base': 52, 'units': 22})
+confirm rows 512 groups 188 families Counter({'rate': 87, 'mean': 86, 'product': 85, 'energy': 85, 'variance': 85, 'affine': 84}) views Counter({'context_academic': 72, 'expansion': 68, 'boundary': 67, 'distractor': 65, 'context_business': 62, 'paraphrase': 59, 'counterfactual': 57, 'base': 41, 'units': 21})
+
+
+[forward passes used: 8 of 10; Python runs used: 48 of 300]

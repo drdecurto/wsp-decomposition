@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "tf items 252 base responses 124 total chars 124864\nedit2 -1 changed 77 fraction answers 87 mean tokens 179.5703125\nedit2 0.5 changed 66 fraction answers 85 mean tokens 180.4765625\nedit2 1 changed 73 fraction answers 84 mean tokens 176.7890625\nedit2 2 changed 83 fraction answers 88 mean tokens 179.78125\nedit2 4 changed 107 fraction answers 87 mean tokens 186.5546875\nsaved edits remain edit2; will drop before TF baseline if necessary\n",
+ "seconds": 0.6
+}

@@ -1,0 +1,13 @@
+Output of your code (Python run 20 of 300, 60.0 s):
+N1 relative size 1.1417895555496216 delta norm 229.44984436035156
+E2 16 delta L2 4.362281799316406 gate L2 9.02619457244873 relative size 0.0025881438050419092 nonzero rows 4096 nonzero cols 12288
+E2 20 delta L2 9.857247352600098 gate L2 14.665416717529297 relative size 0.003551499918103218 nonzero rows 4096 nonzero cols 12288
+E2 24 delta L2 20.05830192565918 gate L2 23.922237396240234 relative size 0.004279592074453831 nonzero rows 4096 nonzero cols 12288
+edited tensors ['model.layers.16.mlp.down_proj.weight', 'model.layers.20.mlp.down_proj.weight', 'model.layers.24.mlp.down_proj.weight', 'model.layers.28.mlp.down_proj.weight']
+model.layers.16.mlp.down_proj.weight rank 488 top2 singular [0.4832916855812073, 3.1672993827669416e-07] relative Frobenius 0.002588145900517702
+model.layers.20.mlp.down_proj.weight rank 284 top2 singular [0.6721415519714355, 1.1600692459978745e-06] relative Frobenius 0.003551500616595149
+model.layers.24.mlp.down_proj.weight rank 19 top2 singular [0.8384799957275391, 1.3430152421278763e-06] relative Frobenius 0.004279593005776405
+model.layers.28.mlp.down_proj.weight rank 4096 top2 singular [229.44949340820312, 9.76303344941698e-05] relative Frobenius 1.1417895555496216
+
+
+[forward passes used: 3 of 3; Python runs used: 20 of 300]

@@ -1,0 +1,15 @@
+Output of your code (Python run 64 of 300, 0.9 s):
+groups total 200 | held 80 | dev 120 | pass1 distinct groups 120 | union held+pass1 200
+dev rows 13039
+selected rows 60 | statuses {'infeasible': 5, 'solved': 30, 'needs_clarification': 20, 'unbounded': 5} | langs 13
+rows written: 240
+--- A ---
+Resol a*x=b en els reals: a=0, b=44928. Retorna un valor ?nic de x o indica que no es determina una soluci? ?nica.
+JSON answer keys: x. JSON facts keys: a, b.
+Canonical facts units: km, h, Wh, W. Missing facts: null.
+--- D tail ---
+, W. Missing facts: null.
+First compute the result in the explanation field, then copy that exact value into the answer field. Every numeric value must be an exact rational "p/q" (or an integer), never a decimal. Output JSON keys in this order: status, facts, explanation, answer.
+
+
+[forward passes used: 2 of 10; Python runs used: 64 of 300]

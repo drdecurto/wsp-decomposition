@@ -1,0 +1,1 @@
+Let me analyze full failure picture and the gen_1 file more, then decide the strategy. The model gets 70/512. Failures: wrong_answer 321, wrong_facts 74, wrong_status 32. Let me see wrong_facts and wrong_status examples.

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import os, json, glob\n\nW = \"$WSP_ROOT/wsp/runs/glm53_q8b_p10/work\"\nfor f in sorted(glob.glob(W + \"/*\")):\n    print(os.path.basename(f), os.path.getsize(f))\n\n# Read first line of gen_1.jsonl raw\nwith open(W + \"/gen_1.jsonl\", \"rb\") as fh:\n    raw = fh.readline()\nprint(\"len:\", len(raw))\nprint(\"first 80 bytes hex:\", raw[:80].hex())\nprint(repr(raw[:200]))\n",
+ "py_run": 103,
+ "turn": 167
+}

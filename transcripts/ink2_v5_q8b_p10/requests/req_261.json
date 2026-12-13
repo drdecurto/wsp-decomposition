@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# We need the chat template to reconstruct token sequences exactly as the teacher-forced pass saw them.\n# Check tokenizer_config for the chat template\nimport json\ncfg = json.load(open('$WSP_ROOT/models/Qwen3-8B/tokenizer_config.json'))\nprint(cfg.get('chat_template', 'NONE')[:2000])\nprint('keys', list(cfg.keys()))\n",
+ "py_run": 259,
+ "turn": 510
+}

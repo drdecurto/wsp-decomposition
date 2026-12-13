@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "Counter({'}}}': 98, '\"}}': 1})\nfixable by trimming trailing braces: 98 / 99\norig invalid: 1 {\n  \"status\": \"solved\",\n  \"answer\": {\n    \"hours\": 60\n  },\n  \"facts\": {\n    \"capacity_wh\": 8190,\n    \"watts\": 26,\n    \"efficiency\": 4/5\n  },\n  \"explanation\": \"A capacidade utiliz?vel da bateria ? calc\n",
+ "seconds": 0.3
+}

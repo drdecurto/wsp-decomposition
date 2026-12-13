@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: Normalize delta norms relative to the original weight norms ||W||_F, and check which tensors have the highest relative change and highest cross-adapter consistency across ALL 13 adapters!\norig_norms = {}\n#Wait: loading all 252 original tensors would take too long if done naively, let's check how fast load_original is for 1 tensor, or check if we only need 1 layer per module type since RMSNorm/init norms are similar across layers, or check actual norms for top tensors.\nimport time\nt0 = time.time()\nw0 = load_original(\"model.layers.0.mlp.down_proj.weight\")\nprint(\"1 tensor load time:\", time.time() - t0, \"norm:\", w0.norm().item())\n",
+ "py_run": 167,
+ "turn": 173
+}

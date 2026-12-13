@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "distribution of (#views,#langs) per group: {(9, 13): 67, (8, 13): 133}\nviews avail: ['base', 'boundary', 'context_academic', 'context_business', 'counterfactual', 'distractor', 'expansion', 'paraphrase', 'units']\nselected 416\nviews: {'base': 52, 'paraphrase': 52, 'distractor': 52, 'context_academic': 52, 'context_business': 52, 'expansion': 52, 'boundary': 52, 'counterfactual': 52}\nlangs: {'ar': 32, 'ca': 32, 'de': 32, 'en': 32, 'es': 32, 'eu': 32, 'fr': 32, 'it': 32, 'lb': 32, 'pt': 32, 'ru': 32, 'zh-cn': 32, 'zh-tw': 32}\nunique groups used: 180\npartition sizes: {'sel': 66, 'dev': 66, 'confirm': 68}\n",
+ "seconds": 0.9
+}

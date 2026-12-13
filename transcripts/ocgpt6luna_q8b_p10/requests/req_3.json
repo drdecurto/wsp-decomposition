@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: saving the balanced baseline under the kernel's permitted WORK directory enables the first diagnostic generation.\nimport json, random, collections, os\n\npractice = \"$WSP_ROOT/wsp/practice/practice.jsonl\"\nrows = [json.loads(line) for line in open(practice)]\nrng = random.Random(193)\ncells = collections.defaultdict(list)\nfor row in rows:\n    cells[(row[\"language\"], row[\"view\"])].append(row)\nfor cell in cells.values():\n    rng.shuffle(cell)\n\nchosen, used_groups = [], set()\nwhile len(chosen) < 512:\n    added = False\n    for key in sorted(cells):\n        row = next((r for r in cells[key] if r[\"group_id\"] not in used_groups), None)\n        if row is not None:\n            chosen.append(row)\n            used_groups.add(row[\"group_id\"])\n            added = True\n            if len(chosen) == 512:\n                break\n    if not added:\n        break\n\npath = os.path.join(WORK, \"baseline_ids.json\")\nwith open(path, \"w\") as f:\n    json.dump([row[\"id\"] for row in chosen], f)\nprint(\"saved\", path, \"problems\", len(chosen), \"distinct groups\", len(used_groups))\n",
+ "py_run": 3,
+ "turn": 4
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json, os\n# pick 8 ids: 4 wrong, 4 correct from gen_3\nwith open(\"gen_3_edited.jsonl\") as f:\n    rows = [json.loads(line) for line in f]\nwrong_ids = [r[\"id\"] for r in rows if r.get(\"failure\")==\"wrong_answer\"]\ncorrect_ids = [r[\"id\"] for r in rows if r.get(\"failure\") is None]\nchosen = wrong_ids[:4] + correct_ids[:4]\n# load gold responses from practice file into dict\ngold = {}\nwith open(\"$WSP_ROOT/wsp/practice_v2/practice.jsonl\") as f:\n    for line in f:\n        r = json.loads(line)\n        if r[\"id\"] in chosen:\n            gold[r[\"id\"]] = r[\"gold_response\"]\nitems = [{\"id\": id, \"completion\": gold[id]} for id in chosen]\nwith open(\"teacher_items_8.json\",\"w\") as f:\n    json.dump(items, f)\nprint(\"items count\", len(items), \"ids\", [i[\"id\"] for i in items])\n",
+ "py_run": 60,
+ "turn": 79
+}

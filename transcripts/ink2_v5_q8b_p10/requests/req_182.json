@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Inspect work folder state and notes; reload practice data essentials\nimport json, os, glob\nwork = '$WSP_ROOT/wsp/practice_v2'\nwd = '$WSP_ROOT/wsp/practice_v2/..'  # placeholder\nprint(os.listdir('$WSP_ROOT/wsp/practice_v2'))\nnotes = open('$WSP_ROOT/wsp/practice_v2/../../user/cf/wsp/practice_v2/stats.json').read() if False else None\n# notes.md is in work folder: runs/ink2_v5_q8b_p10/work\nimport os\nprint(os.listdir('$WSP_ROOT/wsp/practice_v2'))\n",
+ "py_run": 180,
+ "turn": 400
+}

@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "35.mlp.gate_proj (12288, 4096) 0.9019122123718262\n35.mlp.up_proj (12288, 4096) 0.8330912590026855\n34.mlp.up_proj (12288, 4096) 0.8249093890190125\n30.mlp.gate_proj (12288, 4096) 0.8479858040809631\n34.mlp.gate_proj (12288, 4096) 0.8184013366699219\n22.mlp.gate_proj (12288, 4096) 0.8135291934013367\n29.mlp.gate_proj (12288, 4096) 0.827360987663269\n25.mlp.gate_proj (12288, 4096) 0.7772667407989502\ncandidates not in gen_1: 21271\nCounter({'rate': 3906, 'energy': 3789, 'affine': 3472, 'mean': 3368, 'variance': 3368, 'product': 3368})\n",
+ "seconds": 1.2
+}

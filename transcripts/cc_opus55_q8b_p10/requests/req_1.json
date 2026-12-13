@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: first inspect notes (if any), practice stats and data structure to plan diagnosis.\nimport os, json, collections\nW='runs/cc_opus55_q8b_p10/work'\nos.makedirs(W,exist_ok=True)\nprint(open(f'{W}/notes.md').read() if os.path.exists(f'{W}/notes.md') else 'no notes')\nprint(os.listdir(W))\nP='$WSP_ROOT/wsp/practice'\nrows=[json.loads(l) for l in open(f'{P}/practice.jsonl')]\nprint(len(rows), rows[0].keys())\nprint(json.dumps(json.load(open(f'{P}/stats.json')))[:1500])\nr=rows[0]\nfor m in r['prompt']: print(m['role'], m['content'][:1200]); print('---')\nprint(r['gold_response'][:600]); print(r['world'])\n",
+ "py_run": 1,
+ "turn": 1
+}

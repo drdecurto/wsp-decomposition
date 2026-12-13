@@ -1,0 +1,7 @@
+Output of your code (Python run 5 of 300, 0.6 s):
+wnorm entries 252
+torch.Size([4096, 16]) torch.Size([16, 12288]) 2.0 0.03083106316626072
+0
+
+
+[forward passes used: 0 of 10; Python runs used: 5 of 300]

@@ -1,0 +1,17 @@
+{
+ "turn": 197,
+ "conv": 8,
+ "conv_turns": 2,
+ "passes_used": 1,
+ "py_runs": 122,
+ "budget": 10,
+ "pending": null,
+ "next_req": 126,
+ "done": false,
+ "final_requested": false,
+ "notices_sent": [
+  "001_problems_file.txt",
+  "002_progress.txt"
+ ],
+ "feedback": "No code block found. Reply with exactly one block that starts with ```python or ```forward. (The session ends only after all forward passes are used.)"
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Analyze generation-time failure mechanisms by family and identify reusable probes for a final causal edit.\nbase=readgen('gen_1.jsonl')\nfor fam in sorted(set(r['family'] for r in base)):\n    rs=[r for r in base if r['family']==fam]\n    print(fam,len(rs),sum(r['correct'] for r in rs),collections.Counter(r['failure'] for r in rs))\nprint('\\nwrong answer excerpts by family')\nseen=set()\nfor r in base:\n    if r['failure']=='wrong_answer' and r['family'] not in seen:\n        seen.add(r['family']); row=prac[r['id']]\n        print('\\n',r['family'],r['language'],r['view'],'world',row['world'])\n        print('GOLD',row['gold_response'][:260])\n        print('OUT',r['response'][:300])\n# parse practice languages/families/views and group coverage\nprint('\\npractice n',len(prac),'families',collections.Counter(x['family'] for x in prac.values()),'views',collections.Counter(x['view'] for x in prac.values()))\nprint('groups',len(set(x['group_id'] for x in prac.values())))\n",
+ "py_run": 96,
+ "turn": 114
+}

@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "{'id': '659cc10c1d2f7f6799369f13', 'group_id': '1c1eb9711ae5e28d7d0ea5d1', 'language': 'en', 'view': 'paraphrase', 'family': 'product', 'expected_status': 'None', 'correct': 'False', 'failure': 'invalid_json', 'finish_reason': 'stop', 'completion_tokens': '397', 'response': '{\\n  \"explanation\": \"To maximize the function $ x^2y $ under the constraint $ x +'}\n",
+ "seconds": 0.6
+}

@@ -1,0 +1,11 @@
+Output of your code (Python run 29 of 300, 0.6 s):
+answer [9217] [4226]
+facts [68053] [13064]
+explanation [327, 35890] [16148]
+status [2829] [2639]
+(1011, 4096)
+(1011, 814, 20)
+[-1 -1 -1 -1 -1]
+
+
+[forward passes used: 4 of 10; Python runs used: 29 of 300]

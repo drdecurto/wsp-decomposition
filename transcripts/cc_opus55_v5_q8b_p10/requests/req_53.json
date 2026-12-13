@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Remove controls identical to target position; recheck; also simple mean-difference key\nimport warnings; warnings.filterwarnings('ignore')\njt={l[0]:l[2] for l in lab6 if l[1]=='tgt'}\ndup=np.array([l[1]!='tgt' and l[2]==jt.get(l[0]) for l in lab6]); print('dups',dup.sum())\nkeep=~dup\nfor L_ in [24,30,33,34]:\n    A=np.load(F6+f'mlp_act_L{L_}.npy')\n    for alpha in [10,100]:\n        pr=np.zeros(len(y))\n        for f in range(4):\n            tr=(fd!=f)&keep; m_=Ridge(alpha=alpha,fit_intercept=False).fit(A[tr],y[tr]); pr[fd==f]=m_.predict(A[fd==f])\n        c_=(y==0)&keep\n        print(L_,alpha,'tgt5%',np.percentile(pr[y==1],5).round(2),'ctl max',np.abs(pr[c_]).max().round(2),'99%',np.percentile(np.abs(pr[c_]),99).round(2), {k_:np.abs(pr[c_&(lb==k_)]).max().round(2) for k_ in ['key2','qrand','rand']})\n",
+ "py_run": 47,
+ "turn": 54
+}

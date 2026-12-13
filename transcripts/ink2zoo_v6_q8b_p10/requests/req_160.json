@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json, collections, os\nfor a in ['s0.5','s1','s2','s4']:\n    f=f'gen_2_{a}.jsonl'\n    rows=[json.loads(l) for l in open(f)]\n    n=len(rows); c=sum(r['correct'] for r in rows)\n    fc=collections.Counter(r['failure'] for r in rows)\n    print(a,'acc',c/n, dict(fc))\nprint(os.listdir('edited'))\n",
+ "py_run": 158,
+ "turn": 188
+}

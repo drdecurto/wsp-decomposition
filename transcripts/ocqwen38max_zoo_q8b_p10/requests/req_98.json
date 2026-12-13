@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: notes.md or backup metadata contains the analysis that led to current 8-tensor edit; read them.\nimport os, json\nwork=\"$WSP_ROOT/wsp/runs/ocqwen38max_zoo_q8b_p10/work\"\nfor f in [\"notes.md\", \"NOTES.md\"]:\n    p=os.path.join(work,f)\n    if os.path.exists(p):\n        print(\"==\", f)\n        print(open(p).read()[:8000])\n\n# inspect backup dir: maybe it has tensors for the previous best edit\nb=os.path.join(work,\"backup_fullview_avg_s1\")\nprint(\"\\nbackup files\", os.listdir(b))\nfrom safetensors.torch import load_file as _lf\n# load one to see shape/norm\nt=_lf(os.path.join(b,\"model.layers.22.mlp.gate_proj.weight.safetensors\"))\nprint(t.keys())\ntt=list(t.values())[0]\nprint(\"shape\", tt.shape, \"dtype\", tt.dtype)\n",
+ "py_run": 93,
+ "turn": 99
+}

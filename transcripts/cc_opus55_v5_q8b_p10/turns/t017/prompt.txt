@@ -1,0 +1,6 @@
+Output of your code (Python run 14 of 300, 0.3 s):
+389 Counter({0: 238, 2: 94, 1: 57}) Counter({('rate', 0): 89, ('mean', 0): 68, ('energy', 2): 55, ('affine', 0): 42, ('energy', 0): 39, ('affine', 1): 28, ('affine', 2): 20, ('rate', 1): 15, ('rate', 2): 14, ('energy', 1): 14, ('mean', 2): 5})
+[' "', 'speed', '_k', 'mh', '":', ' "']
+
+
+[forward passes used: 1 of 10; Python runs used: 14 of 300]

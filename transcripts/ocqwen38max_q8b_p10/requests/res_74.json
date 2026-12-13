@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "[note: a new compute job started, so the kernel was restarted: your variables are lost; saved edits and your files in the work folder are kept]\nW_head torch.Size([151936, 4096]) norm_w torch.Size([4096])\nn slash 80\ncorr pred vs actual margin: 0.742572079532826\npred margin sign acc: 0.675\napprox logits per unit delta: 4.320814\n",
+ "seconds": 3.6
+}

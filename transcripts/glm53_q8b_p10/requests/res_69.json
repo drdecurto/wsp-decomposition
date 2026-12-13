@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "SYSTEM PROMPT:\nSolve the problem using the stated assumptions. Return only JSON with status, answer, facts, and explanation. Copy the interpreted facts into facts. Use exact rational strings for numbers. If essential information is missing, use needs_clarification; if no feasible solution exists, infeasible; if the objective has no finite maximum, unbounded. Otherwise use solved. Explain briefly in English. Missing fields are shown as ?. For non-solved statuses answer must be {}.\nTraceback (most recent call last):\n  File \"$WSP_ROOT/wsp/h/kernel_server.py\", line 82, in run_cell\n    exec(compile(tree, \"<cell>\", \"exec\"), G)\n  File \"<cell>\", line 21, in <module>\nAttributeError: 'str' object has no attribute 'get'\n",
+ "seconds": 0.9
+}

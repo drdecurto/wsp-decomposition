@@ -1,0 +1,10 @@
+Output of your code (Python run 73 of 300, 0.6 s):
+=== WORK DIRECTORY ===
+  DIR .kq: ['code_1.py', 'code_10.py', 'code_11.py', 'code_13.py', 'code_14.py', 'code_16.py', 'code_17.py', 'code_18.py', 'code_19.py', 'code_2.py', 'code_20.py', 'code_21.py', 'code_22.py', 'code_23.py', 'code_24.py', 'code_26.py', 'code_27.py', 'code_28.py', 'code_29.py', 'code_3.py']
+  DIR edited: []
+  FILE gen_1.jsonl (433343 bytes)
+  FILE sample_ids.json (2912 bytes)
+  FILE set_a.json (14336 bytes)
+
+
+[forward passes used: 1 of 10; Python runs used: 73 of 300]

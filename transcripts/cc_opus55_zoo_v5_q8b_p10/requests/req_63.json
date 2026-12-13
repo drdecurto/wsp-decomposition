@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Summarize sweep pass 6: accuracy, status-first vs explanation-first rate, length, failures per strength\nimport json, collections\ndef rd(p): return [json.loads(l) for l in open(p)]\nfor f in ['gen_6_original','gen_6_s0.5','gen_6_s1','gen_6_s1.5','gen_6_s2.5']:\n    R=rd(f+'.jsonl'); r0=R[0]\n    keys=[k for k in r0 if k not in ('text','response','completion')]\n    txt=lambda r: r.get('text') or r.get('response') or r.get('completion') or ''\n    first=collections.Counter(txt(r).lstrip()[:20].split('\"')[1] if '\"' in txt(r)[:20] else txt(r)[:10] for r in R)\n    corr=[r.get('correct') for r in R]\n    print(f,len(R),sum(bool(c) for c in corr)/len(R),first.most_common(4))\nprint(keys)\n",
+ "py_run": 57,
+ "turn": 64
+}

@@ -1,0 +1,52 @@
+Output of your code (Python run 67 of 300, 91.5 s):
+=== Adapter: v2_mined ===
+  model.layers.35.mlp.down_proj.weight: S[:4] = [0.5997, 0.3227, 0.1237, 0.0912]
+    u[0] (+): '","', ' (', "','", ',', '.', '",', ' ","', ',"', '.","', '"'
+    u[0] (-): ' =', ' =\n\n', ' =\n', ' =\r\n', ' =$', ' =",', " ='", ' ::=', ' ={\n', ' ={'
+    u[1] (+): '\n', ' ', ' status', ':', 'status', ',', '1', '2', ' (', '.'
+    u[1] (-): 'facts', ' facts', ' Facts', ',{"', '??', '???', ".','", '.","', 'FACT', '??'
+  model.layers.35.self_attn.o_proj.weight: S[:4] = [0.501, 0.2537, 0.1429, 0.1218]
+    u[0] (+): ' Four', ' four', ' Fourth', '4', ' Maximum', ' ????', ' Limit', '??', 'Fourth', '-four'
+    u[0] (-): 'usable', 'facts', 'mean', ' stated', ' optimum', ' usable', ' convention', ' ->', ' conventions', ' mean'
+    u[1] (+): '{"', '5', ' erg', ' Bed', ' {"', ' five', '?', "{'", '??', 'five'
+    u[1] (-): 'usable', ' ass', '{\n', 'ek', '??', '-vars', ' convention', 'Convention', 'Fourth', 'mean'
+  model.layers.34.mlp.down_proj.weight: S[:4] = [0.5394, 0.186, 0.1557, 0.1315]
+    u[0] (+): ' variance', '???', ' Maximum', ' Limit', ' (', 'Maximum', ' [', '([', ' der', 'Difference'
+    u[0] (-): 'usable', ' ug', ' decor', 'facts', ' usable', ' convention', 'mean', ' conventions', ' dai', ' divides'
+    u[1] (+): '.', ' ->', ':', ' =', ' decor', ' ->\n', '->', '.\n', ':\n', ';'
+    u[1] (-): 'usable', 'mean', ' mean', 'facts', '",$', '.mean', ' Mean', '"},{"', ' ",",', '",['
+=== Adapter: v3_mined ===
+  model.layers.35.mlp.down_proj.weight: S[:4] = [0.6651, 0.3065, 0.1004, 0.085]
+    u[0] (+): ' =', ' =\n', ' =\n\n', ' =\r\n', ' ->', ' =$', ' optimum', ' +=', ' -=', " ='"
+    u[0] (-): '","', 'facts', "','", ' ","', '.","', ' facts', '",\'', '":"', '"=>"', '",'
+    u[1] (+): ' ', '\n', ',', '.', '2', '1', ' (', ':', '(', '-'
+    u[1] (-): 'facts', ',{"', ' facts', ' Facts', '>{"', 'usable', ".','", '.","', 'FACT', '???'
+  model.layers.35.self_attn.o_proj.weight: S[:4] = [0.5674, 0.1747, 0.144, 0.1044]
+    u[0] (+): 'usable', ' ->', ' optimum', 'mean', '{"', ' ->\n', 'missing', 'ite', ' convention', ' ug'
+    u[0] (-): ' variance', ' Limit', ' Maximum', ' (', ' forn', ' ([', '"?', 'Condition', ' Bernstein', '??'
+    u[1] (+): 'facts', ' facts', ' Facts', '??', '???', 'FACT', 'fact', '_fact', 'eff', '_FACT'
+    u[1] (-): ' variance', ' ->', '4', ' ', '2', ' -', '-', '5', ',', '->'
+  model.layers.34.mlp.down_proj.weight: S[:4] = [0.5101, 0.2286, 0.1657, 0.1241]
+    u[0] (+): ' Limit', ' variance', ' sup', ' (', ' Maximum', 'Limit', ' forn', 'Maximum', '([', ' LIMIT'
+    u[0] (-): 'usable', ' conv', ' conven', ' decor', ' convention', ' Conv', ' conventions', ' ug', 'facts', 'conv'
+    u[1] (+): ' ->', '.', ' ->\n', ' =', '->', ':', ' <-', ' <=', ' -->', ' -'
+    u[1] (-): 'facts', ' facts', ' Facts', '??', '"},{"', '"},\r\n', ' ",",', '",$', '",[', ' LIMITED'
+=== Adapter: v4c_8b_s3 ===
+  model.layers.35.mlp.down_proj.weight: S[:4] = [0.7592, 0.2829, 0.1464, 0.1003]
+    u[0] (+): ' *', ' **', '\n', '","', ' (', '\n\n', ' _', '=', ' [', ' *"'
+    u[0] (-): ' optimum', 'mean', ' indic', 'speed', 'usable', ' mean', ' ?', ' =\r\n', ' Mean', ' optimal'
+    u[1] (+): 'facts', ' facts', ' Facts', '{"', ',{"', '??', '???', '>{"', ' {"', ' factual'
+    u[1] (-): ' status', 'status', 'Status', ' Status', '_status', '.status', 'STATUS', '":', '(status', '-status'
+  model.layers.35.self_attn.o_proj.weight: S[:4] = [0.651, 0.2067, 0.1372, 0.1097]
+    u[0] (+): ' *', '=', ' **', ' (', '\n', '4', ' d', ' [', '', ' v'
+    u[0] (-): 'usable', 'mean', 'facts', ' optimum', ' usable', 'speed', ' mean', '-mean', ' stated', 'emean'
+    u[1] (+): 'mean', ' mean', 'usable', 'facts', '(mean', '.mean', '_mean', ' Mean', 'Mean', 'max'
+    u[1] (-): ' Bed', ' ug', ' erg', ' divides', 'Bed', '?', ' bed', '/d', ':', ' Erg'
+  model.layers.34.mlp.down_proj.weight: S[:4] = [0.6511, 0.1895, 0.1378, 0.0923]
+    u[0] (+): ' forn', ' *', '=', ' (', '\n', ' [', ' **', '', ' value', 'Value'
+    u[0] (-): 'usable', 'mean', ' ug', 'speed', ' decor', ' optimum', ' d?cor', ' indic', '-mean', '_wh'
+    u[1] (+): ' indic', ' ind', 'indic', ' indica', '??', ' indicator', 'indicator', '_ind', ' indicators', 'indi'
+    u[1] (-): ' forn', ' fourn', 'usable', 'mean', 'facts', 'urr', ' mean', ' m', ' variance', '-mean'
+
+
+[forward passes used: 1 of 10; Python runs used: 67 of 300]

@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "RESPONSE: {\n  \"status\": \"solved\",\n  \"answer\": {\n    \"speed_kmh\": \"163.5135135135135\"\n  },\n  \"facts\": {\n    \"distance_km\": \"6050\",\n    \"duration_h\": \"37\"\n  },\n  \"explanation\": \"The average speed is calculated by dividing the total distance traveled by the total time taken. Using the formula: speed = distance / time, we get 6050 km / 37 h = 163.5135135135135 km/h.\"\n}\nEXPECTED STATUS: solved GROUP: 186725273545a0b0faf865fd\n",
+ "seconds": 0.3
+}

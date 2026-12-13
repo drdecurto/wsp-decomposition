@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "rms hidden_L35 at slot 20.70735\n||v|| 256.417724609375 ||k|| 0.04538498818874359 check 45.000004\nanswer -0.87\nfacts -2.57\nstatus -20.44\nex 24.56\nrel size 0.06547894328832626\n",
+ "seconds": 7.5
+}

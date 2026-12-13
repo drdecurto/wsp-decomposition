@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "items 192 families Counter({'energy': 36, 'rate': 36, 'affine': 32, 'mean': 32, 'product': 32, 'variance': 24}) views Counter({'base': 23, 'boundary': 23, 'context_academic': 23, 'context_business': 23, 'counterfactual': 23, 'distractor': 23, 'expansion': 23, 'paraphrase': 23, 'units': 8}) langs Counter({'eu': 22, 'ru': 19, 'zh-tw': 18, 'de': 17, 'it': 17, 'ar': 16, 'fr': 15, 'es': 15, 'lb': 13, 'pt': 13, 'ca': 10, 'zh-cn': 9, 'en': 8})\nids overlap baseline 0\n",
+ "seconds": 0.6
+}

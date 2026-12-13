@@ -1,0 +1,4 @@
+The forward request failed and was NOT counted against your budget:
+FileNotFoundError: [Errno 2] No such file or directory: '$WSP_ROOT/wsp/runs/ocqwen38max_q8b_p10/work/gen1_ids.json'
+
+[forward passes used: 5 of 10; Python runs used: 126 of 300]

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Search broadly for work folders and saved edits\nimport os, subprocess, sys\nres = subprocess.run([\"find\",\"$SCRATCH\",\"-maxdepth\",\"4\",\"-name\",\"notes.md\",\"2>/dev/null\"], capture_output=True, text=True)\nprint(\"notes.md:\", res.stdout[:500])\nres2 = subprocess.run([\"ls\",\"-la\",\"$WSP_ROOT\",\"2>/dev/null\"], capture_output=True, text=True)\nprint(\"cf dir:\", res2.stdout[:300])\n# try common absolute paths\nfor p in [\"/work\",\"/home\",\"/tmp/work\",\"$WSP_ROOT/wsp\",\"$WSP_ROOT/users\"]:\n    print(p, \"exists:\", os.path.exists(p))\n",
+ "py_run": 27,
+ "turn": 34
+}

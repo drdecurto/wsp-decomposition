@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Inspect candidate neurons: activation M vs P, and top tokens promoted by their down_proj column\ndef neuron_info(L,n):\n    a=np.load(f'{fd}/mlp_act_L{L}.npy')[:,n]\n    Wd=load_original(f'model.layers.{L}.mlp.down_proj.weight')[:,n]\n    lg=WU@(Wd*gN); top=torch.topk(lg,8).indices; bot=torch.topk(-lg,5).indices\n    print(L,n,'act M %.2f\u00b1%.2f P %.2f\u00b1%.2f SB %.2f SN %.2f'%(a[mM].mean(),a[mM].std(),a[mP].mean(),a[mP].std(),a[cls=='SB'].mean(),a[cls=='SN'].mean()),\n          '| +',[tok.id_to_token(int(i)) for i in top],'| -',[tok.id_to_token(int(i)) for i in bot])\nfor L,n in [(30,10611),(34,3738),(32,2620),(28,10171),(31,7425),(26,7988),(33,1906),(35,7402)]: neuron_info(L,n)\n",
+ "py_run": 27,
+ "turn": 29
+}

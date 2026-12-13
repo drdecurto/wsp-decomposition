@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Systematic analysis of failures in gen_1\nimport json\nfrom collections import Counter\n\nWORK = \"$WSP_ROOT/wsp/runs/glm53_q8b_p10/work\"\n\nwith open(f\"{WORK}/gen_1.jsonl\") as f:\n    data = [json.loads(l) for l in f]\n\n# Total counts and failures\nn_correct = sum(1 for d in data if d.get(\"correct\"))\nprint(f\"Total: {len(data)}, Correct: {n_correct}\")\n\nfails = Counter()\nfor d in data:\n    if d.get(\"failure\"):\n        fails[d[\"failure\"]] += 1\nprint(\"Failure counts:\", dict(fails))\n\n# Check failures by family, view, language\ndef summarize(items, key):\n    print(f\"\\nBy {key}:\")\n    for group in sorted(set(i[key] for i in items)):\n        sub_items = [i for i in items if i[key] == group]\n        print(f\"  {group}: {len(sub_items)}\")\n\n# Only the failures\nfailures = [d for d in data if not d.get(\"correct\")]\nprint(f\"\\nNumber of failures: {len(failures)}\")\n\nsummarize(failures, \"family\")\nsummarize(failures, \"view\")\nsummarize(failures, \"language\")\n",
+ "py_run": 59,
+ "turn": 104
+}

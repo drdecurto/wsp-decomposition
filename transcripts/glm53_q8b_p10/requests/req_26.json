@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Analyze generation results in detail\nimport json, collections\n\nWORK = \"$WSP_ROOT/wsp/runs/glm53_q8b_p10/work\"\n\nwith open(WORK + \"/gen_1.jsonl\") as f:\n    gen_data = json.load(f)\n\nprint(f\"Type: {type(gen_data)}\")\nif isinstance(gen_data, list):\n    print(f\"Length: {len(gen_data)}\")\n    if gen_data:\n        print(f\"Keys: {list(gen_data[0].keys())}\")\n        # Look at first few examples\n        for i in range(min(3, len(gen_data))):\n            r = gen_data[i]\n            print(f\"\\n=== Example {i} ===\")\n            for k, v in r.items():\n                print(f\"  {k}: {str(v)[:300]}\")\n",
+ "py_run": 23,
+ "turn": 41
+}

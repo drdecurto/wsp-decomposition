@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Show diverse examples: different views and statuses\nimport json, collections\n\npractice_path = \"$WSP_ROOT/wsp/practice/practice.jsonl\"\nrows = []\nwith open(practice_path) as f:\n    for line in f:\n        rows.append(json.loads(line))\n\n# Check word level: only first line is the \"kind\" here, we need actual user messages\n# Look at actual prompt format\nr = rows[0]\nprint(\"PROMPT:\")\nprint(r[\"prompt\"])\nprint()\nprint(\"WORLD:\")\nprint(json.dumps(r[\"world\"], indent=1)[:1500])\n",
+ "py_run": 19,
+ "turn": 34
+}

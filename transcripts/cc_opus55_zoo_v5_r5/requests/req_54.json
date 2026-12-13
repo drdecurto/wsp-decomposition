@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Diagnose: what do s1 outputs look like (wrong_schema)? first keys and excerpts\ns1=rd('gen_7_s1.jsonl'); o7=rd('gen_7_original.jsonl')\nimport re\nfk=lambda t: re.findall(r'\"(\\w+)\"\\s*:',t)[:5]\nprint(collections.Counter(tuple(fk(r['response'])[:2]) for r in s1).most_common(6))\nfor r in [x for x in s1 if x['failure']=='wrong_schema'][:3]: print(repr(r['response'][:300])); print('---')\n",
+ "py_run": 47,
+ "turn": 54
+}

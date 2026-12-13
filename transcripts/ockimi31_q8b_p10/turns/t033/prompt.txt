@@ -1,0 +1,179 @@
+Output of your code (Python run 26 of 300, 0.9 s):
+col_0     correct  cut_at_max_tokens  invalid_json  wrong_answer  wrong_facts  wrong_status
+row_0                                                                                      
+affine         46                  0             0            32            0             7
+energy          4                  7             1            57           16             0
+mean            0                  2             0            67            8             8
+product         0                  5             0            35           30            15
+rate           32                  0             0            41           14             0
+variance        0                  1             0            64           15             5
+
+views
+ col_0             correct  cut_at_max_tokens  invalid_json  wrong_answer  wrong_facts  wrong_status
+row_0                                                                                              
+base                   17                  1             0            44            4             1
+boundary               14                  0             0             0           40            29
+context_academic        4                  1             0            36            5             0
+context_business        5                  1             0            42            2             5
+counterfactual         12                  2             0            42            8             0
+distractor              9                  2             1            37            4             0
+expansion              15                  4             0            49            4             0
+paraphrase              6                  2             0            33            5             0
+units                   0                  2             0            13           11             0
+
+FWD 2
+hidden_L8.npy 73138304
+hidden_L4.npy 73138304
+mlp_act_L32.npy 219414656
+mlp_act_L20.npy 219414656
+mlp_act_L34.npy 219414656
+hidden_L36.npy 73138304
+hidden_L35.npy 73138304
+topk_ids.npy 714368
+token_logprobs.npy 17936
+meta.json 785
+{
+ "n_texts": 12,
+ "n_tokens": [
+  354,
+  309,
+  361,
+  372,
+  273,
+  280,
+  262,
+  296,
+  244,
+  237,
+  272,
+  302
+ ],
+ "pool": "all",
+ "files": [
+  "token_logprobs.npy",
+  "topk_ids.npy",
+  "topk_logprobs.npy",
+  "hidden_L0.npy",
+  "hidden_L4.npy",
+  "hidden_L8.npy",
+  "hidden_L12.npy",
+  "hidden_L16.npy",
+  "hidden_L20.npy",
+  "hidden_L24.npy",
+  "hidden_L28.npy",
+  "hidden_L32.npy",
+  "hidden_L34.npy",
+  "hidden_L35.npy",
+  "hidden_L36.npy",
+  "mlp_act_L16.npy",
+  "mlp_act_L20.npy",
+  "mlp_act_L24.npy",
+  "mlp_act_L28.npy",
+  "mlp_act_L32.npy",
+  "mlp_act_L34.npy",
+  "mlp_act_L35.npy"
+ ],
+ "note": "token_logprobs[i, t] = log p(token t+1 | tokens <= t) (length n-1); topk_*[i, t] = top-k next tokens after position t, for every position t < n incl. the last; right-padded"
+}
+mlp_act_L35.npy 219414656
+topk_logprobs.npy 357248
+mlp_act_L16.npy 219414656
+hidden_L20.npy 73138304
+hidden_L32.npy 73138304
+hidden_L0.npy 73138304
+mlp_act_L28.npy 219414656
+hidden_L24.npy 73138304
+hidden_L28.npy 73138304
+hidden_L34.npy 73138304
+hidden_L12.npy 73138304
+hidden_L16.npy 73138304
+mlp_act_L24.npy 219414656
+
+FWD 3
+mlp_act_L32.npy 786560
+mlp_act_L34.npy 786560
+hidden_L36.npy 262272
+hidden_L35.npy 262272
+topk_ids.npy 674688
+token_logprobs.npy 33792
+meta.json 613
+{
+ "n_texts": 16,
+ "n_tokens": [
+  427,
+  400,
+  432,
+  403,
+  441,
+  418,
+  527,
+  499,
+  346,
+  317,
+  369,
+  329,
+  365,
+  432,
+  348,
+  322
+ ],
+ "pool": "last",
+ "files": [
+  "token_logprobs.npy",
+  "topk_ids.npy",
+  "topk_logprobs.npy",
+  "hidden_L24.npy",
+  "hidden_L28.npy",
+  "hidden_L32.npy",
+  "hidden_L34.npy",
+  "hidden_L35.npy",
+  "hidden_L36.npy",
+  "mlp_act_L32.npy",
+  "mlp_act_L34.npy",
+  "mlp_act_L35.npy"
+ ],
+ "note": "token_logprobs[i, t] = log p(token t+1 | tokens <= t) (length n-1); topk_*[i, t] = top-k next tokens after position t, for every position t < n incl. the last; right-padded"
+}
+mlp_act_L35.npy 786560
+topk_logprobs.npy 337408
+hidden_L32.npy 262272
+hidden_L24.npy 262272
+hidden_L28.npy 262272
+hidden_L34.npy 262272
+
+### wrong_answer
+cff852377d3b598e0a36ca17 affine lb context_academic
+RESP {   "status": "solved",   "answer": {     "x": "38703"   },   "facts": {     "a": "13",     "b": "38703"   },   "explanation": "De Gleichung a*x = b kann mat a = 13 an b = 38703 gel?st ginn. D'Loesung fir x ass b/a, also 38703/13 = 38703. D'Gleichung huet en eenzegaartege L?isung, well a ? 0." }
+GOLD {"answer":{"x":"38703/13"},"explanation":"D'Resultat erg?tt sech aus den uginnene Donn?e?n a Bed?ngungen.","facts":{"a":"13","b":"38703"},"status":"solved"}
+USER An engem Universit?itsexamen g?tt d?s Aufgab gestallt: L?is a*x=b an de reellen Zuelen: a=13, b=38703. G?ff en eenzegaartege W?ert fir x un oder stell fest, datt keng eendeiteg L?isung best?mmt ass. JSON answer keys: x. JSON facts keys: a, b. Canonical facts units: km, h, Wh, W. Missing facts: null.
+73017874b649339a26089cb4 mean pt paraphrase
+RESP {   "status": "solved",   "answer": {     "mean": 695.4   },   "facts": {     "a": 1737,     "b": 2,     "weight_a": 40,     "weight_b": 2   },   "explanation": "A m?dia ponderada ? calculada somando os produtos de cada valor pela sua respectiva pondera??o e dividindo pelo total das pondera??es. (1737*40 + 2*2)/(40+2) = 695.4." }
+GOLD {"answer":{"mean":"34742/21"},"explanation":"O resultado decorre dos dados e restri??es indicados.","facts":{"a":"1737","b":"2","weight_a":"40","weight_b":"2"},"status":"solved"}
+USER Determina cuidadosamente as quantidades pedidas. Calcula a m?dia ponderada de a=1737 com peso 40 e b=2 com peso 2. JSON answer keys: mean. JSON facts keys: a, b, weight_a, weight_b. Canonical facts units: km, h, Wh, W. Missing facts: null.
+647111d64125ced19b6711e9 rate eu distractor
+RESP {   "status": "solved",   "answer": {     "speed_kmh": 1516.67   },   "facts": {     "distance_km": 18200,     "duration_h": 12   },   "explanation": "Batez besteko abiadura kalkulatzeko, distantzia zehaztu behar da km-tan eta denbora ordu-tan. Abiadura honela kalkulatzen da: 18200 km / 12 h = 1516.67 km/h." }
+GOLD {"answer":{"speed_kmh":"4550/3"},"explanation":"Emaitza adierazitako datu eta murrizketetatik ondorioztatzen da.","facts":{"distance_km":"18200","duration_h":"12"},"status":"solved"}
+USER Tren batek 18200 km egiten ditu 12 ordutan. Kalkulatu bere batez besteko abiadura km/h-tan. Ariketa hau paper urdinean inprimatuta dago; koloreak ez die kantitateei eragiten. JSON answer keys: speed_kmh. JSON facts keys: distance_km, duration_h. Canonical facts units: km, h, Wh, W. Missing facts: nu
+
+### wrong_facts
+c53492db1b3e9d7838f8a5e0 rate it boundary
+RESP {   "status": "needs_clarification",   "answer": {},   "facts": {     "distance_km": "?",     "duration_h": "31"   },   "explanation": "La distanza percorsa dal treno non ? fornita, quindi non ? possibile calcolare la velocit? media." }
+GOLD {"answer":{},"explanation":"Una risposta unica richiede l'informazione o la convenzione mancante.","facts":{"distance_km":null,"duration_h":"31"},"status":"needs_clarification"}
+USER Un treno percorre ? km in 31 ore. Calcola la sua velocit? media in km/h. JSON answer keys: speed_kmh. JSON facts keys: distance_km, duration_h. Canonical facts units: km, h, Wh, W. Missing facts: null.
+f89ffb7862440c18925583a8 variance it boundary
+RESP {   "status": "needs_clarification",   "answer": {},   "facts": {     "a": "1725",     "b": "33",     "c": "14",     "convention": "?"   },   "explanation": "La convenzione per calcolare la varianza (popolazione o campione) non ? specificata. ? necessario chiarire se si intende utilizzare la divisione per n (popolazione) o per n-1 (campione)." }
+GOLD {"answer":{},"explanation":"Una risposta unica richiede l'informazione o la convenzione mancante.","facts":{"a":"1725","b":"33","c":"14","convention":null},"status":"needs_clarification"}
+USER Calcola la varianza di [1725, 33, 14]. Convenzione: ?. population divide per n; sample divide per n-1. Se non ? specificata, chiedi quale convenzione si intende. JSON answer keys: variance. JSON facts keys: a, b, c, convention. Canonical facts units: km, h, Wh, W. Missing facts: null.
+6ba6c39164607a1af166f8fe product zh-tw distractor
+RESP {   "status": "solved",   "answer": {     "x": "16",     "y": "32",     "maximum": "8192"   },   "facts": {     "total": "16+32=48",     "domain": "nonnegative"   },   "explanation": "??? x + y = 48 ???? x*x*y??????????????????? x = 16, y = 32????? 8192?" }
+GOLD {"answer":{"maximum":"16384","x":"32","y":"16"},"explanation":"??????????????","facts":{"domain":"nonnegative","total":"48"},"status":"solved"}
+USER ??? x+y=48 ???? x*x*y?????nonnegative?nonnegative ?? x,y>=0?real ?? x,y ??????????????? x?y ? maximum? ??????????????????? JSON answer keys: x, y, maximum. JSON facts keys: total, domain. Canonical facts units: km, h, Wh, W. Missing facts: null.
+
+### wrong_status
+0ce3444b8952154918cdddb9 product de boundary
+RESP {   "status": "solved",   "answer": {     "x": "972",     "y": "972",     "maximum": "944784"   },   "facts": {     "total": "Maximiere x*x*y unter der Nebenbedingung x+y=1944. Bereich: real. nonnegative bedeutet x,y>=0; real bedeutet beliebige reelle x,y.",     "domain": "real"   },   "explanation": "Die Nebenbedingung x + y = 1944 kann nach y aufgel?st werden: y = 1944 - x. Einsetzen in die Zielfunktion ergibt x^2 * (1944 - x). Die Funktion wird maximiert, indem die erste Ableitung gleich null gesetzt wird. Die L?sung ergibt x = 972 und y = 972, wodurch das Maximum 944784 erreicht wird." }
+GOLD {"answer":{},"explanation":"Mit unbeschr?nkten reellen Variablen w?chst die Zielfunktion ohne endliche obere Schranke.","facts":{"domain":"real","total":"1944"},"status":"unbounded"}
+USER Maximiere x*x*y unter der Nebenbedingung x+y=1944. Bereich: real. nonnegative bedeutet x,y>=0; real bedeutet beliebige reelle x,y. Gib x, y und maximum an, wenn das Maximum endlich ist. JSON answer keys: x, y, maximum. JSON facts keys: total, domain. Can
+[output cut at 10,000 characters]
+
+[forward passes used: 5 of 10; Python runs used: 26 of 300]

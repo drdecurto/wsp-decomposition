@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json, os\nprint([f for f in os.listdir('.') if 'ids' in f or 'sample' in f or 'sweep' in f])\n",
+ "py_run": 282,
+ "turn": 336
+}

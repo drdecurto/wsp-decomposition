@@ -1,0 +1,19 @@
+Output of your code (Python run 38 of 300, 0.6 s):
+               lq         ln       lqt
+kind                                  
+miss    -0.809051  -9.909719 -7.736532
+pres_b -28.782803 -28.167415 -3.628955
+pres_s -26.304686 -27.844999 -0.290934
+kind    top 
+miss    "?      217
+        null     40
+                  5
+pres_b  "       111
+                 40
+        null      5
+pres_s  "       185
+                 15
+Name: count, dtype: int64
+
+
+[forward passes used: 5 of 10; Python runs used: 38 of 300]

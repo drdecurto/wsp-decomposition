@@ -1,0 +1,1 @@
+I'll start by exploring the practice data structure to understand what I'm working with.

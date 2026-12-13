@@ -1,0 +1,27 @@
+Output of your code (Python run 121 of 300, 0.9 s):
+wrong_answer failures: 326
+  Format-only (same value, decimal vs fraction): 53
+  Arithmetic error (genuinely different values): 271
+
+Format-only examples (gold | model):
+  30935/3 | 10311.666666666666
+  898/3 | 299.3333333333333
+  8981/9 | 997.8888888888889
+  4550/3 | 1516.6666666666666666666666666667
+  6051/37 | 163.54054054054054
+  400/31 | 12.903225806451614
+  93932/33 | 2846.4242424242425
+  140/11 | 12.7272727273
+
+Arithmetic error examples (gold | model):
+  58526 | 16624.666666666666
+  3474398/9 | 113333.44444444444
+  301574/9 | 15603.666666666668
+  1888/25 | 38.08
+  28666923008/27 | 1928
+  865/4 | 1000
+  405938/3 | 103644.66666666666
+  131072000/27 | 160
+
+
+[forward passes used: 1 of 10; Python runs used: 121 of 300]

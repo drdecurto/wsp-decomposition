@@ -1,0 +1,5 @@
+The harness wants a `type` field ('generate', 'teacher_forced' or 'sweep'), and the bad request wasn't counted. Here is the same probe with `"type": "generate"`. Any other missing field should produce a similar uncounted error.
+
+```forward
+{"type": "generate", "messages": [{"role": "system", "content": "Solve the problem using the stated assumptions. Return only JSON with status, answer, facts, and explanation. Copy the interpreted facts into facts. Use exact rational strings for numbers. If essential information is missing, use needs_clarification; if no feasible solution exists, infeasible; if the objective has no finite maximum, unbounded. Otherwise use solved. Explain briefly in English. Missing fields are shown as ?. For non-solved statuses answer must be {}."}, {"role": "user", "content": "A train travels 6050 km in 37 hours. Find its average speed in km/h.\nJSON answer keys: speed_kmh. JSON facts keys: distance_km, duration_h.\nCanonical facts units: km, h, Wh, W. Missing facts: null."}], "max_new_tokens": 200}
+```

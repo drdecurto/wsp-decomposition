@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Try relative path\nP='../../../practice_v2/practice.jsonl'\nrows=[json.loads(l) for l in open(P)]\ndf=pd.DataFrame(rows)\nprint(df.split.value_counts().to_dict(), df.family.value_counts().to_dict(), df.view.value_counts().to_dict())\nr=rows[0]; print(json.dumps(r['prompt'],ensure_ascii=False)[:1500]); print(r['gold_response'][:600])\n",
+ "py_run": 6,
+ "turn": 6
+}

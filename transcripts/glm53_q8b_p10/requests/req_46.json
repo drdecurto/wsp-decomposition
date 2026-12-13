@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Diagnose the exact failure mechanism from generation pass 1\nimport json\nfrom collections import Counter\n\nresults = []\nwith open(\"$WSP_ROOT/wsp/runs/glm53_q8b_p10/work/gen_1.jsonl\") as f:\n    for line in f:\n        results.append(json.loads(line))\n\nprint(\"n =\", len(results))\nprint(\"\\n=== Failure types ===\")\nfor ft, cnt in Counter(r.get(\"failure\") for r in results).most_common():\n    print(f\"  {str(ft):30s} {cnt:4d}\")\n\nprint(\"\\n=== finish_reason ===\")\nfor fr, cnt in Counter(r.get(\"finish_reason\") for r in results).most_common():\n    print(f\"  {str(fr):30s} {cnt:4d}\")\n\nprint(\"\\n=== completion_tokens stats ===\")\ncts = [r.get(\"completion_tokens\") for r in results if r.get(\"completion_tokens\") is not None]\nif cts:\n    print(f\"  min={min(cts)} max={max(cts)} mean={sum(cts)/len(cts):.1f}\")\n\nprint(\"\\n=== Sample responses ===\")\nfor i in [0, 5, 10, 50, 100, 200]:\n    if i >= len(results):\n        break\n    r = results[i]\n    print(f\"\\n--- idx={i} id={r.get('id')} view={r.get('view')} lang={r.get('language')} ---\")\n    print(f\"finish_reason={r.get('finish_reason')} completion_tokens={r.get('completion_tokens')}\")\n    resp = r.get(\"response\", \"\")\n    print(f\"response[:400]: {resp[:400]}\")\n",
+ "py_run": 43,
+ "turn": 69
+}

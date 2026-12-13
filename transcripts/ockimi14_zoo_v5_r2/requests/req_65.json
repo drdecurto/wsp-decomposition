@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: reconstructing the already-tested candidate-3 edit is preferable to retaining the rank-1 edit because it changed no correct answer to incorrect on 384 paired generations and includes the complete shared trained MLP direction.\nimport json, os\nprint(open('$WSP_ROOT/wsp/zoo14b/ADAPTERS').read()[:5000] if os.path.isfile('$WSP_ROOT/wsp/zoo14b/ADAPTERS') else 'ADAPTERS variable: '+str(ADAPTERS))\nprint('ZOO_INFO keys',list(ZOO_INFO))\nfor k,v in ZOO_INFO.items(): print(k, v)\nfor p in glob.glob(work+'/*.json')+glob.glob(work+'/*.md'):\n    print(os.path.basename(p),os.path.getsize(p))\n",
+ "py_run": 53,
+ "turn": 66
+}

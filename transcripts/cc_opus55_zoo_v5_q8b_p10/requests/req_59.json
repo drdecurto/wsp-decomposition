@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Rescale edit A by K=10 so the sweep range covers the (unknown) raw final-residual scale; sweep on gen_1 problems (baseline 16%)\nK=10.0\nfor L in Ls:\n    nm=f'model.layers.{L}.mlp.down_proj.weight'; W0=load_original(nm); W=load(nm)\n    save_edit(nm, W0+K*(W-W0))\nprint({L: float((load(f'model.layers.{L}.mlp.down_proj.weight')-load_original(f'model.layers.{L}.mlp.down_proj.weight')).norm()/load_original(f'model.layers.{L}.mlp.down_proj.weight').norm()) for L in Ls})\nrandom.seed(3); sw7=random.sample(ids,128); json.dump(sw7,open('sweep7_ids.json','w'))\nprint(np.mean([x['correct'] for x in o if x['id'] in set(sw7)]), np.mean([x['correct'] for x in g3 if x['id'] in set(sw7)]))\n",
+ "py_run": 53,
+ "turn": 60
+}

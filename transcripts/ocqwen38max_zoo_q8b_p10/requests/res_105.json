@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "tensors per adapter: 252\nTraceback (most recent call last):\n  File \"$WSP_ROOT/wsp/h/kernel_server.py\", line 160, in run_cell\n    exec(compile(tree, \"<cell>\", \"exec\"), G)\n  File \"<cell>\", line 18, in <module>\nRuntimeError: mat1 and mat2 shapes cannot be multiplied (3x50331648 and 4096x12288)\n",
+ "seconds": 0.6
+}

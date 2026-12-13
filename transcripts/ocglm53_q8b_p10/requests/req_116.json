@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: prior outputs contain the diagnostic history; scan them for key numbers/summaries (small ones are informative).\nimport os\nW='$WSP_ROOT/wsp/runs/ocglm53_q8b_p10/work'\nouts=sorted([int(f.split('_')[1].split('.')[0]) for f in os.listdir(W+'/.kq') if f.startswith('out_')])\nfor i in outs:\n    s=open(f'{W}/.kq/out_{i}.json').read()\n    print(f'-- out_{i} ({len(s)}B):', s[:180].replace('\\\\n',' | '))\n",
+ "py_run": 111,
+ "turn": 126
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json, re\nwork = \"$WSP_ROOT/wsp/runs/ink2zoo_v6_q8b_p10/work\"\nrecs = [json.loads(l) for l in open(work+\"/gen_1.jsonl\")]\nids = set(r[\"id\"] for r in recs)\npractice = {}\nwith open(\"$WSP_ROOT/wsp/practice_v2/practice.jsonl\") as f:\n    for line in f:\n        r = json.loads(line)\n        if r[\"id\"] in ids:\n            practice[r[\"id\"]] = r\ndef get_ans(resp):\n    try:\n        d = json.loads(resp)\n        return d.get(\"answer\")\n    except Exception:\n        return None\nn_ratio_issue = 0\nexamples = []\nfor r in recs:\n    if r[\"failure\"] == \"wrong_answer\":\n        gold = json.loads(practice[r[\"id\"]][\"gold_response\"])\n        model_ans = get_ans(r[\"response\"])\n        if gold.get(\"status\") == \"solved\" and model_ans:\n            for k, v in gold[\"answer\"].items():\n                if isinstance(v, str) and \"/\" in v:\n                    mv = model_ans.get(k)\n                    if mv and \"/\" not in str(mv):\n                        n_ratio_issue += 1\n                        examples.append((r[\"id\"], k, v, mv))\n                        break\nprint(\"wrong_answer with rational-gold but non-rational model answer:\", n_ratio_issue)\nfor e in examples[:10]:\n    print(e)\n",
+ "py_run": 69,
+ "turn": 80
+}

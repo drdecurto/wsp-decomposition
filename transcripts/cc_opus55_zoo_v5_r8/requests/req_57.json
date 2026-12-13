@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: L14 injection too weak / washed out \u2014 check if any output started with facts-first\nfor s_ in ['original','s1','s4']:\n    R=[json.loads(l) for l in open(f'gen_5_{s_}.jsonl')]\n    print(s_, collections.Counter(r['response'][:14] for r in R).most_common(3), np.mean([int(r['completion_tokens']) for r in R]))\n",
+ "py_run": 52,
+ "turn": 57
+}

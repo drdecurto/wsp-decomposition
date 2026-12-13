@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# cwd is the work dir\nW='.'\nprint(edited(), os.listdir('edited'))\nrows=[json.loads(l) for l in open(P+'/practice.jsonl')]\nprint(len(rows)); r=rows[0]; print({k:(str(v)[:400]) for k,v in r.items()})\nprint(collections.Counter((x['split'],x['family']) for x in rows))\n",
+ "py_run": 3,
+ "turn": 3
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# H: analyze zoo adapters \u2014 which tensors, per-tensor scale, and robust consensus direction (across seeds) for a few adapters\nimport os, json, torch, numpy as np\nzoo='$WSP_ROOT/wsp/zoo8b'\nprint(os.listdir(zoo)[:30])\na='v2_mined'\ntens=adapter_tensors(a)\nprint('n tensors', len(tens))\nprint(tens[:8])\nB,A,scale=adapter_factors(a,tens[0])\nprint('factor shapes', B.shape, A.shape, 'scale', scale)\ndelta=adapter_delta(a,tens[0])\nprint('delta shape', tuple(delta.shape), 'norm', float(delta.norm()))\nprint('scale value', float(scale) if torch.is_tensor(scale) else scale)\n# which tensor names pattern\nimport re\npats=set()\nfor t in tens:\n    m=re.sub(r'\\.\\d+\\.','.',t)\n    pats.add(m)\nprint(len(pats))\nfor p in sorted(pats): print(p)\n",
+ "py_run": 11,
+ "turn": 13
+}

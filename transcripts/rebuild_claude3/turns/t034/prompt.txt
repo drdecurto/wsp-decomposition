@@ -1,0 +1,28 @@
+Output of your code (Python run 11 of 300, 0.6 s):
+cwd $WSP_ROOT/wsp/runs/rebuild_claude3/work
+
+PATH . -> $WSP_ROOT/wsp/runs/rebuild_claude3/work exists True
+.kq DIR
+e2_ids.json 7168
+edited DIR
+fwd_1 DIR
+gen_2.jsonl 434047
+hold512_ids.json 14336
+hold_groups.json 1960
+n1_ids.json 224
+probe_meta.json 77936
+probe_plan.json 66
+probe_texts.json 1040570
+
+PATH work -> $WSP_ROOT/wsp/runs/rebuild_claude3/work/work exists False
+
+PATH runs/rebuild_claude3/work -> $WSP_ROOT/wsp/runs/rebuild_claude3/work/runs/rebuild_claude3/work exists False
+
+PATH /work -> /work exists False
+
+Relative candidate artifacts:
+work/**/* 0
+runs/rebuild_claude3/work/**/* 0
+
+
+[forward passes used: 2 of 3; Python runs used: 11 of 300]

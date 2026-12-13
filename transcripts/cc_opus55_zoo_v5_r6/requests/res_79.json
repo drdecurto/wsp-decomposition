@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "['model.layers.30.mlp.down_proj.weight', 'model.layers.31.mlp.down_proj.weight', 'model.layers.35.mlp.down_proj.weight']\nn12188 orig: True n10611 changed: True\nmodel.layers.30.mlp.down_proj.weight rank 1 rel 2.21e-02\nmodel.layers.31.mlp.down_proj.weight rank 1 rel 1.73e-02\nmodel.layers.35.mlp.down_proj.weight rank 1 rel 1.22e-02\n151\n",
+ "seconds": 9.3
+}

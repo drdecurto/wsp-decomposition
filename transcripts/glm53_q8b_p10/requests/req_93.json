@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json, collections\n\nW = \"$WSP_ROOT/wsp/runs/glm53_q8b_p10/work\"\nrows = [json.loads(l) for l in open(W + \"/gen_1.jsonl\")]\n\n# categorize failures\nfails = [r for r in rows if not r[\"correct\"]]\ncat = collections.Counter(r.get(\"failure\") for r in fails)\nprint(\"failure categories:\", dict(cat))\n\n# sample one failing example per category to understand\nfor f in cat:\n    print(f\"\\n{'='*60}\\nFAILURE: {f}\")\n    for r in fails:\n        if r.get(\"failure\") == f:\n            print(f\"family={r['family']} view={r['view']} lang={r['language']}\")\n            print(f\"response: {r['response'][:500]}\")\n            print(f\"finish_reason: {r['finish_reason']}, completion_tokens: {r['completion_tokens']}\")\n            break\n",
+ "py_run": 90,
+ "turn": 149
+}

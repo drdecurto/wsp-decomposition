@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "variance (pt) full expl: {\n  \"status\": \"solved\",\n  \"answer\": {\n    \"variance\": 62544.66666666667\n  },\n  \"facts\": {\n    \"a\": 843,\n    \"b\": 43,\n    \"c\": 62,\n    \"convention\": \"population\"\n  },\n  \"explanation\": \"A vari?ncia da popula??o ? calculada dividindo a soma dos quadrados das diferen?as entre cada valor e a m?dia pela quantidade de elementos (n). A m?dia dos valores [843, 43, 62] ? (843 + 43 + 62)/3 = 316. A soma dos quadrados das diferen?as ? (843-316)^2 + (43-316)^2 + (62-316)^2 = 267316 + 70729 + 63504 = 399549. Dividindo por 3, obtemos a vari?ncia de 133183, que ? aproximadamente 62544.67.\"\n}\naffine    : solved=74, correct=29, exact_ans_in_expl=68\nrate      : solved=74, correct=26, exact_ans_in_expl=22\nenergy    : solved=72, correct= 0, exact_ans_in_expl=39\nmean      : solved=72, correct= 0, exact_ans_in_expl=27\nproduct   : solved=72, correct= 0, exact_ans_in_expl= 0\nvariance  : solved=74, correct= 0, exact_ans_in_expl= 0\n",
+ "seconds": 0.9
+}

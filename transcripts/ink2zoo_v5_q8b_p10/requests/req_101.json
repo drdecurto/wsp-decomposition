@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Compute delta norms from LoRA factors without materializing full tensors\nimport torch, math\ndef delta_norm2(a, t):\n    B, A, scale = adapter_factors(a, t)\n    B = B.float(); A = A.float()\n    G = B.t() @ B\n    H = A @ A.t()\n    return scale*scale * (G*H).sum().item()\nfor a in ADAPTERS:\n    ts = adapter_tensors(a)\n    tot = sum(delta_norm2(a, t) for t in ts)\n    print(a, \"total norm %.2f\" % math.sqrt(tot))\n",
+ "py_run": 100,
+ "turn": 682
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Deep-read failure modes with concrete examples (free, from gen_1 baseline + gold_by_id.pkl)\nimport json, os, pickle\nfrom collections import Counter, defaultdict\nWORK = \"$WSP_ROOT/wsp/runs/q27_zoo_v5/work\"\n\ngold = pickle.load(open(os.path.join(WORK,\"gold_by_id.pkl\"),\"rb\"))\nprint(\"gold type\", type(gold), \"n\", len(gold))\nprint(\"gold sample:\", {k:str(v)[:200] for k,v in list(gold.items())[:1]})\n\nrows=[json.loads(l) for l in open(os.path.join(WORK,\"gen_1.jsonl\")) if l.strip()]\nprint(\"gen_1 n\", len(rows))\ndef gr(r):\n    g = gold.get(r['id'])\n    return g\n# group failures\nbyf=defaultdict(list)\nfor r in rows:\n    byf[r['failure']].append(r)\nfor f in byf: print(f, len(byf[f]))\n",
+ "py_run": 59,
+ "turn": 67
+}

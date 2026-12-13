@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json\n# Check v2 vs v4 zoo adapters' effect hypothesis: v4 includes GSM8K-ish data which may teach decimal answers?\n# Check what fraction of gold answers in practice data are rational strings vs decimals\np = '$WSP_ROOT/wsp/practice_v2/practice.jsonl'\nrat=0; dec=0; n=0\nfor line in open(p):\n    r=json.loads(line)\n    if r['split']!='practice': continue\n    try:\n        g=json.loads(r['gold_response'])\n    except Exception:\n        continue\n    a=g.get('answer')\n    if not a: continue\n    for k,v in a.items():\n        s=str(v); n+=1\n        if '/' in s: rat+=1\n        elif any(c in s for c in '.eE'): dec+=1\nprint('gold answers: rational', rat, 'decimal', dec, 'total', n)\n",
+ "py_run": 128,
+ "turn": 149
+}

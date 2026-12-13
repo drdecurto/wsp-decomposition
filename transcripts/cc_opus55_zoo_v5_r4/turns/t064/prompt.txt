@@ -1,0 +1,15 @@
+Output of your code (Python run 50 of 300, 0.3 s):
+dict_keys(['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens', 'response'])
+transfer orig 0.422 edit 0.461 diff 0.039 +- 0.036 w->r 48 r->w 38
+practice orig 0.078 edit 0.215 diff 0.137 +- 0.024 w->r 38 r->w 3
+rectangle 0.659 0.318
+system 0.557 0.886
+workrate 0.013 0.15
+14
+'rdu guztien arteko aritmetikoa mezana kalkulatu behar da. Lanaren neurria konstante izanik, bi langileen lan-ordu guztien arteko aritmetikoa mezana kalkulatu behar da.","status":"needs_clarification"}'
+'ork rates, which are 1/1846 and 1/43. The combined work rate is then 1/(1/1846 + 1/43). The total time taken is the reciprocal of the combined work rate.","answer":{"hours":"1846"}},"status":"solved"}'
+'h.","status":"solved","answer":{"hours":"1975"}},"%":"100%","type":"math","difficulty":"easy","tags":["math","work-rate","addition"],"language":"de","source":"user","timestamp":"2023-05-25T12:34:56Z"}'
+'{"facts":{"hours_a":null,"hours_b":null},"explanation":"needs_clarification","status":"needs_clarification"}'
+
+
+[forward passes used: 7 of 10; Python runs used: 50 of 300]

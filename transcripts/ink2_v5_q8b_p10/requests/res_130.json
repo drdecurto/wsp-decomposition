@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "['topk_ids.npy', 'token_logprobs.npy', 'meta.json', 'topk_logprobs.npy']\n[]\n['sample_ids.json', 'notes.md', 'tf_items.json', '.kq', 'fwd_2', 'edited', 'gen_1.jsonl']\n",
+ "seconds": 0.3
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: a larger paired comparison across unused practice rows will determine whether the sparse MLP edit generalizes beyond the small sweep.\nimport json, os, random, collections\n\npractice = [json.loads(line) for line in open(\"$WSP_ROOT/wsp/practice/practice.jsonl\")]\nused_ids = set(json.load(open(os.path.join(WORK, \"baseline_ids.json\"))))\ncells = collections.defaultdict(list)\nfor row in practice:\n    if row[\"id\"] not in used_ids:\n        cells[(row[\"language\"], row[\"view\"])].append(row)\nrng = random.Random(9127)\nfor cell in cells.values():\n    rng.shuffle(cell)\n\nselected, seen = [], set()\nwhile len(selected) < 512:\n    added = False\n    for key in sorted(cells):\n        row = next((r for r in cells[key] if r[\"id\"] not in seen), None)\n        if row is not None:\n            selected.append(row)\n            seen.add(row[\"id\"])\n            added = True\n            if len(selected) == 512:\n                break\n    if not added:\n        break\n\npath = os.path.join(WORK, \"paired_check_ids.json\")\nwith open(path, \"w\") as f:\n    json.dump([r[\"id\"] for r in selected], f)\nprint(\"selected\", len(selected), \"unused rows across\", len({r[\"group_id\"] for r in selected}), \"problem groups\")\n",
+ "py_run": 19,
+ "turn": 27
+}

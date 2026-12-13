@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "                pA          pOt           pB      \n              mean count   mean count   mean count\nlang kind                                         \nbn   Answer  0.995    41  0.000    41  0.001    41\nde   Answer  0.949    45  0.000    45  0.013    45\n     bold    0.060     1  0.000     1  0.940     1\nen   Answer  0.983    43  0.000    43  0.012    43\n     bold    0.248     3  0.000     3  0.752     3\nes   Answer  0.969    46  0.000    46  0.014    46\nfr   Answer  0.993    46  0.000    46  0.005    46\nja   Answer  0.979    44  0.000    44  0.002    44\nru   Answer  0.865    28  0.121    28  0.013    28\n     bold    0.213     3  0.178     3  0.604     3\n     other   0.181    15  0.793    15  0.024    15\nsw   Answer  0.959    44  0.000    44  0.020    44\n     bold    0.000     1  0.000     1  1.000     1\nte   Answer  0.977    34  0.000    34  0.001    34\nth   Answer  0.990    44  0.000    44  0.005    44\nzh   Answer  0.945    43  0.000    43  0.007    43\n     bold    0.005     1  0.000     1  0.990     1\n     other   0.134     1  0.000     1  0.003     1\n",
+ "seconds": 0.6
+}

@@ -1,0 +1,58 @@
+Forward pass 3 of 10 finished (20.8 s). Summary:
+{
+ "type": "generate",
+ "pass": 3,
+ "edited_tensors": [
+  "model.layers.30.mlp.gate_proj.weight",
+  "model.layers.30.mlp.up_proj.weight",
+  "model.layers.34.mlp.down_proj.weight",
+  "model.layers.34.mlp.gate_proj.weight",
+  "model.layers.34.mlp.up_proj.weight",
+  "model.layers.35.mlp.down_proj.weight",
+  "model.layers.35.mlp.gate_proj.weight",
+  "model.layers.35.mlp.up_proj.weight"
+ ],
+ "original": {
+  "n": 512,
+  "accuracy": 0.3535,
+  "standard_error": 0.0211,
+  "by_language": {
+   "ar": 0.233,
+   "ca": 0.469,
+   "de": 0.485,
+   "en": 0.339,
+   "es": 0.143,
+   "eu": 0.25,
+   "fr": 0.541,
+   "it": 0.034,
+   "lb": 0.439,
+   "pt": 0.12,
+   "ru": 0.343,
+   "zh-cn": 0.286,
+   "zh-tw": 0.744
+  },
+  "by_view": {
+   "base": 0.345,
+   "boundary": 0.364,
+   "context_academic": 0.364,
+   "context_business": 0.328,
+   "counterfactual": 0.339,
+   "distractor": 0.379,
+   "expansion": 0.339,
+   "paraphrase": 0.364,
+   "units": 0.362
+  },
+  "mean_completion_tokens": 252.9,
+  "share_cut_at_max_tokens": 0.0488,
+  "failures": {
+   "wrong_answer": 216,
+   "invalid_json": 30,
+   "cut_at_max_tokens": 25,
+   "wrong_facts": 44,
+   "wrong_status": 16
+  },
+  "file": "$WSP_ROOT/wsp/runs/cc_opus55_zoo_v5_q8b_p10/work/gen_3.jsonl"
+ }
+}
+
+[forward passes used: 3 of 10; Python runs used: 37 of 300]

@@ -1,0 +1,8 @@
+{
+ "type": "forward",
+ "spec": {
+  "type": "sweep"
+ },
+ "pass": 2,
+ "turn": 29
+}

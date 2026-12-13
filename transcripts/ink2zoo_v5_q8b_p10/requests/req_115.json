@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Summarize failure counts and correctness by view/language/family from gen_1\nimport json\nfrom collections import Counter\nW = '$WSP_ROOT/wsp/runs/ink2zoo_v5_q8b_p10/work'\nrows = [json.loads(l) for l in open(W+'/gen_1.jsonl')]\nprint('n', len(rows), 'correct', sum(r['correct'] for r in rows))\nprint(Counter(r['failure'] for r in rows))\nprint(Counter(r['view'] for r in rows if not r['correct']))\nprint(Counter(r['language'] for r in rows if not r['correct']))\nprint(Counter(r['family'] for r in rows if not r['correct']))\n",
+ "py_run": 114,
+ "turn": 789
+}

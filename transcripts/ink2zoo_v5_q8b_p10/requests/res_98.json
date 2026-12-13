@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "GOLD answer: {'mean': '36775/47'} | facts: {'a': '817', 'b': '5', 'weight_a': '45', 'weight_b': '2'}\nMODEL answer: {'mean': '18.36734693877551'} | facts: {'a': 817, 'b': 5, 'weight_a': 45, 'weight_b': 2}\n\nGOLD answer: {'maximum': '12914669408/27', 'x': '2956/3', 'y': '1478/3'} | facts: {'domain': 'nonnegative', 'total': '1478'}\nMODEL answer: {'x': '739', 'y': '739', 'maximum': '546041'} | facts: {'total': '1478', 'domain': 'nonnegative'}\n\nGOLD answer: {'maximum': '981257504', 'x': '1252', 'y': '626'} | facts: {'domain': 'nonnegative', 'total': '1878'}\nMODEL answer: {'x': '626', 'y': '1252', 'maximum': '496666624'} | facts: {'total': '1878', 'domain': 'nonnegative'}\n\nGOLD answer: {'variance': '5353016/9'} | facts: {'a': '1668', 'b': '34', 'c': '30', 'convention': 'population'}\nMODEL answer: {'variance': '276344.66666666665'} | facts: {'a': '1668', 'b': '34', 'c': '30', 'convention': 'population'}\n\nGOLD answer: {'speed_kmh': '4490/19'} | facts: {'distance_km': '8980', 'duration_h': '38'}\nMODEL answer: {'speed_kmh': 236.3157894736842} | facts: {'distance_km': 8980, 'duration_h': 38}\n\n",
+ "seconds": 0.9
+}

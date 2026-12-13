@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Subsample to fit limits (<=1000 texts, <=500k tokens)\nrandom.seed(3)\nidx=list(range(len(texts8))); random.shuffle(idx)\nsel=[]; tot=0\nfor j in idx:\n    n_=len(tok.encode(texts8[j]).ids)\n    if len(sel)<1000 and tot+n_<500000: sel.append(j); tot+=n_\nsel.sort(); T8=[texts8[j] for j in sel]; L8=[lab8[j] for j in sel]\nprint(len(T8),tot,Counter(l[1] for l in L8))\njson.dump(T8,open('tf8_texts.json','w')); json.dump(L8,open('tf8_lab.json','w'))\n",
+ "py_run": 52,
+ "turn": 60
+}

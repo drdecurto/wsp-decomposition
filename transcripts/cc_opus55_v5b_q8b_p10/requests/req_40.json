@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Build sweep problem file: 128 practice rows from tune groups, stratified-ish random\nP_=[json.loads(l) for l in open(PRACTICE+'/practice.jsonl')]\ntuneg=set(sp['tune']); used=set(g1.id)|set(g2_.id)\ncand=[r for r in P_ if r['split']=='practice' and r['group_id'] in tuneg and r['id'] not in used]\nrandom.seed(11); random.shuffle(cand)\nsw=[r['id'] for r in cand[:128]]\njson.dump(sw,open(W+'/sweep1_ids.json','w'))\nprint(len(cand), pd.Series([r['view'] for r in cand[:128]]).value_counts().to_dict())\n",
+ "py_run": 36,
+ "turn": 40
+}

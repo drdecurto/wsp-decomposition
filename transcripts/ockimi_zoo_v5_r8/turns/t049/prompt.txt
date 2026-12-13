@@ -1,0 +1,52 @@
+Output of your code (Python run 37 of 300, 9.6 s):
+gains 76 losses 10 McNemar net 66
+gains family Counter({'energy': 37, 'mean': 13, 'affine': 13, 'rate': 10, 'variance': 2, 'product': 1}) view Counter({'boundary': 21, 'base': 12, 'paraphrase': 10, 'counterfactual': 10, 'context_academic': 8, 'distractor': 6, 'expansion': 5, 'context_business': 4}) lang Counter({'zh-tw': 11, 'de': 8, 'fr': 8, 'es': 8, 'it': 7, 'pt': 6, 'ru': 6, 'ar': 6, 'eu': 5, 'zh-cn': 4, 'ca': 3, 'lb': 3, 'en': 1})
+losses family Counter({'affine': 10}) view Counter({'distractor': 2, 'context_academic': 2, 'expansion': 2, 'base': 1, 'paraphrase': 1, 'counterfactual': 1, 'boundary': 1}) lang Counter({'fr': 3, 'zh-cn': 3, 'zh-tw': 2, 'es': 1, 'en': 1})
+orig failure of gains Counter({'wrong_answer': 46, 'wrong_facts': 17, 'cut_at_max_tokens': 7, 'wrong_status': 4, 'invalid_json': 2})
+new failure of losses Counter({'wrong_answer': 6, 'invalid_json': 3, 'wrong_schema': 1})
+
+ family
+affine 109 0.486 0.514 0.028
+energy 110 0.027 0.364 0.336
+mean 76 0.0 0.171 0.171
+product 47 0.0 0.021 0.021
+rate 78 0.487 0.615 0.128
+variance 92 0.0 0.022 0.022
+
+ view
+base 64 0.25 0.422 0.172
+boundary 64 0.234 0.547 0.312
+context_academic 64 0.188 0.281 0.094
+context_business 64 0.172 0.234 0.062
+counterfactual 64 0.172 0.312 0.141
+distractor 64 0.172 0.234 0.062
+expansion 64 0.188 0.234 0.047
+paraphrase 64 0.094 0.234 0.141
+
+ language
+ar 40 0.025 0.175 0.15
+ca 33 0.212 0.303 0.091
+de 41 0.171 0.366 0.195
+en 37 0.162 0.162 0.0
+es 44 0.182 0.341 0.159
+eu 43 0.186 0.302 0.116
+fr 35 0.171 0.314 0.143
+it 41 0.146 0.317 0.171
+lb 39 0.077 0.154 0.077
+pt 45 0.267 0.4 0.133
+ru 42 0.262 0.405 0.143
+zh-cn 37 0.243 0.27 0.027
+zh-tw 35 0.286 0.543 0.257
+
+rank info
+22 {'relative_frobenius': 0.01823909394443035, 'numerical_rank_tol1e-8': 4095, 'rank_99pct_energy': 37, 'rank_999pct_energy': 47, 'top_singular_values': [3.0488741397857666, 0.6566325426101685, 0.4838563799858093, 0.37370049953460693, 0.3604777455329895]}
+23 {'relative_frobenius': 0.016316767781972885, 'numerical_rank_tol1e-8': 4095, 'rank_99pct_energy': 40, 'rank_999pct_energy': 48, 'top_singular_values': [2.6559360027313232, 0.7353807687759399, 0.4863804578781128, 0.42358991503715515, 0.37878140807151794]}
+25 {'relative_frobenius': 0.016817962750792503, 'numerical_rank_tol1e-8': 4094, 'rank_99pct_energy': 39, 'rank_999pct_energy': 48, 'top_singular_values': [2.8097174167633057, 0.815589427947998, 0.5269691348075867, 0.4920289218425751, 0.40933769941329956]}
+27 {'relative_frobenius': 0.015889428555965424, 'numerical_rank_tol1e-8': 4094, 'rank_99pct_energy': 41, 'rank_999pct_energy': 48, 'top_singular_values': [2.5378975868225098, 0.8180384039878845, 0.6624029874801636, 0.5884404182434082, 0.4354526400566101]}
+28 {'relative_frobenius': 0.016106581315398216, 'numerical_rank_tol1e-8': 4094, 'rank_99pct_energy': 41, 'rank_999pct_energy': 49, 'top_singular_values': [2.526054620742798, 0.8391002416610718, 0.6184294819831848, 0.5736241936683655, 0.4897086024284363]}
+29 {'relative_frobenius': 0.01794910430908203, 'numerical_rank_tol1e-8': 4094, 'rank_99pct_energy': 40, 'rank_999pct_energy': 49, 'top_singular_values': [2.765202760696411, 1.2414817810058594, 0.8018434643745422, 0.5733702778816223, 0.44921156764030457]}
+30 {'relative_frobenius': 0.01884152926504612, 'numerical_rank_tol1e-8': 4094, 'rank_99pct_energy': 40, 'rank_999pct_energy': 49, 'top_singular_values': [2.920660972595215, 1.3061676025390625, 0.7248356342315674, 0.5630038976669312, 0.5115505456924438]}
+35 {'relative_frobenius': 0.020140105858445168, 'numerical_rank_tol1e-8': 4045, 'rank_99pct_energy': 33, 'rank_999pct_energy': 46, 'top_singular_values': [3.483067035675049, 1.0072375535964966, 0.6060696244239807, 0.4902564287185669, 0.4049367904663086]}
+
+
+[forward passes used: 9 of 10; Python runs used: 37 of 300]

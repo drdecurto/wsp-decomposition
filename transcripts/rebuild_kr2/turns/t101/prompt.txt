@@ -1,0 +1,227 @@
+Output of your code (Python run 75 of 300, 0.3 s):
+
+######## CODE 12 ########
+# Test weighted and top-subspace output consensuses; report is consistent with higher-energy reproducible directions.
+def cons_weighted(n,r=8,r0=16,weight='unit',normalize=True):
+    xs=[]
+    for a in seeds6:
+        B,A,s=adapter_factors(a,n)
+        Q,R=torch.linalg.qr(B,mode='reduced')
+        T=s*R@A
+        C=T@T.T
+        sv,V=torch.linalg.eigh(C)
+        idx=torch.argsort(sv,descending=True)[:r0]
+        sv=sv[idx].clamp_min(0); V=V[:,idx]
+        if weight=='unit': X=Q@V
+        elif weight=='sqrt': X=(Q@V)*sv.sqrt()
+        elif weight=='sv': X=(Q@V)*sv.sqrt().sqrt()
+        elif weight=='log': X=(Q@V)*(sv/sv.max()).sqrt()
+        if normalize:
+            X=X/X.norm()
+        xs.append(X)
+    X=torch.cat(xs,dim=1)
+    G=X.T@X
+    ev,V=torch.linalg.eigh(G)
+    idx=torch.argsort(ev,descending=True)[:r]
+    ev=ev[idx].clamp_min(1e-12)
+    U=(X@V[:,idx])/ev.sqrt()
+    B,A,s=adapter_factors('v2_mined',n)
+    core=s*(U.T@B)@A
+    ratio=300*float(core.norm())/float(load_original(n).norm())
+    energy=float(core.norm()/(s*(B@A)).norm())**2
+    return ratio,energy,U
+for n,pct in zip(tensors,reported):
+    B,A,s=adapter_factors('v2_mined',n)
+    single=300*float((s*B@A).norm())/float(load_original(n).norm())
+    target_en=(pct/single)**2
+    line=[]
+    for weight,r0,norm in [('sv',16,True),('unit',8,False),('sv',8,True),('sv',16,False)]:
+        ratio,en,U=cons_weighted(n,weight=weight,r0=r0,normalize=norm)
+        line.append('%s_r%d_n%d %.4f/%.3f'%(weight,r0,norm,ratio,en))
+    print(n.split('model.layers.')[1], 'target %.4f/%.3f'%(pct,target_en),' | '.join(line))
+
+
+######## CODE 13 ########
+# Check whether the likely exact edit is 3*v2_mined projected to the consensus output basis (no post-normalization).
+def build_candidate(dirname='candidate_svnorm', weights='sv', normalize_seeds=True, top_per_seed=16):
+    import os
+    d=dirname
+    os.makedirs(d,exist_ok=True)
+    info=[]
+    for n,pct in zip(tensors,reported):
+        ratio,en,U=cons_weighted(n,r=8,r0=top_per_seed,weight=weights,normalize=normalize_seeds)
+        W=load_original(n)
+        B,A,s=adapter_factors('v2_mined',n)
+        editedW=W + (3*s*U)@((U.T@B)@A)
+        torch.save({'weight':editedW,'U':U,'core':s*(U.T@B)@A},os.path.join(d,n+'.pt'))
+        info.append({'name':n,'reported_pct':pct,'actual_pct':100*float((editedW-W).norm())/float(W.norm()),'retained_energy':en,'shape':list(W.shape),'rank':8,'strength':3})
+        print(info[-1])
+    with open(os.path.join(d,'info.json'),'w') as f: json.dump(info,f,indent=2)
+    return info
+info=build_candidate()
+print('saved candidate stats only; no model edit saved yet')
+
+
+######## CODE 14 ########
+# The report's ranks include rank(D)=16 but each target LoRA delta is rank<=16. Reproduce the claimed exact rank-8 footprint byprojecting B (r8 subspace), inspect retained energies.
+def project_rawB(n,r=8,weight='sv',normalize=True):
+    U,ev,qs,V,ix=cons(n,8,False)
+    U=U/np.sqrt(6.0)
+    B,A,s=adapter_factors('v2_mined',n)
+    core=s*(U.T@B)@A
+    # core rank <=16; rank-8 approximation of the full projected delta
+    uu,ss,vv=torch.linalg.svd(core,full_matrices=False)
+    core=uu[:,:r]@torch.diag(ss[:r])@vv[:r]
+    ratio=300*float(core.norm())/float(load_original(n).norm())
+    return ratio,U
+for n,pct in zip(tensors,reported):
+    ratio,U=project_rawB(n)
+    print(n.split('model.layers.')[1],'rank8_trunc_projected_delta ratio',ratio)
+print('params',sum(12288*8+8*4096 if 'up' in n else 4096*8+8*4096 if 'o_proj' in n else 1024*8+8*4096 if 'v_proj' in n else 4096*8+8*12288 for n in tensors))
+
+
+######## CODE 15 ########
+# Systematically compare natural six-seed consensus constructions without retaining full deltas.
+def score_method(U,n,pct):
+    B,A,s=adapter_factors('v2_mined',n)
+    core=s*(U.T@B)@A
+    pct_hat=300*float(core.norm())/float(load_original(n).norm())
+    return pct_hat,pct_hat-pct
+variants={}
+for n,pct in zip(tensors,reported):
+    B,A,s=adapter_factors('v2_mined',n)
+    D=s*B@A
+    ds=[adapter_delta(a,n) for a in seeds6]
+    # Mean full delta and mean within each recipe are also standard reproducible-component constructions.
+    bases={}
+    for tag,M in [('mean6',sum(ds)/6),('mean_mined',sum(ds[:3])/3),('mean_mixed',sum(ds[3:])/3)]:
+        U0,S0,V0=torch.linalg.svd(M,full_matrices=False)
+        bases[tag]=U0[:,:8]
+    for r0 in [4,8,12,16]:
+        for weight in ['unit','sv']:
+            for norm in [False,True]:
+                tag='proj_r%d_%s_n%d'%(r0,weight,norm)
+                # Reuse the compact eigensolver implementation.
+                ratio,en,U=cons_weighted(n,r=8,r0=r0,weight=weight,normalize=norm)
+                bases[tag]=U
+    print('\n'+n.split('model.layers.')[1],'target',pct)
+    scored=sorted([(abs(score_method(U,n,pct)[1]),tag,*score_method(U,n,pct)) for tag,U in bases.items()])
+    for dist,tag,val,diff in scored[:9]:
+        print('  %-24s %.6f diff %+.6f'%(tag,val,diff))
+    variants[n]=bases
+    del ds,D
+
+
+######## CODE 16 ########
+# Fine-grained search over per-adapter leading ranks and direction weightings; test whether one rule reproduces all eight norms.
+def cons_general(n,r=8,r0=16,power=0.5,normalize=False):
+    xs=[]
+    for a in seeds6:
+        B,A,s=adapter_factors(a,n)
+        # D = s Q R A. Obtain left singular subspace and singular values from small core.
+        Q,R=torch.linalg.qr(B,mode='reduced')
+        core=s*R@A
+        Uc,S,Vc=torch.linalg.svd(core,full_matrices=False)
+        X=(Q@Uc[:,:r0])*(S[:r0]**(2*power-1)) if power!=0 else Q@Uc[:,:r0]
+        # Each tensor column is left-singular-vector * singular_value^(2*power).
+        # power=1/2 -> raw delta covariance; power=0 -> unweighted subspace.
+        # For power other than 1/2, use symmetric factors U*S^power? Correct general below.
+        if power==0: X=Q@Uc[:,:r0]
+        elif power==0.5: X=(Q@Uc[:,:r0])*S[:r0].sqrt()
+        elif power==1: X=(Q@Uc[:,:r0])*S[:r0]
+        else: X=(Q@Uc[:,:r0])*S[:r0]**power
+        if normalize: X=X/X.norm()
+        xs.append(X)
+    X=torch.cat(xs,dim=1)
+    G=X.T@X/len(xs)
+    ev,V=torch.linalg.eigh(G)
+    idx=torch.argsort(ev,descending=True)[:r]
+    ev=ev[idx].clamp_min(1e-12)
+    U=(X@V[:,idx])/ev.sqrt()
+    B,A,s=adapter_factors('v2_mined',n)
+    core=s*(U.T@B)@A
+    pct=300*float(core.norm())/float(load_original(n).norm())
+    return pct,U
+res={}
+for n,pct in zip(tensors,reported):
+    print('\n',n.split('model.layers.')[1],'target',pct)
+    rows=[]
+    for r0 in [1,2,3,4,5,6,8,10,12,16]:
+        for power in [0,0.5,1]:
+            for norm in [False,True]:
+                val,U=cons_general(n,r0=r0,power=power,normalize=norm)
+                rows.append((abs(val-pct),r0,power,norm,val))
+                res[(n,r0,power,norm)]=(val,U)
+    for row in sorted(rows)[:12]:
+        print(' dist %.6f r%d pow%s norm%d actual %.6f'%(row[0],row[1],row[2],row[3],row[4]))
+best=[]
+for r0 in [1,2,3,4,5,6,8,10,12,16]:
+    for power in [0,0.5,1]:
+        for norm in [False,True]:
+            vals=np.array([res[(n,r0,power,norm)][0] for n in tensors]); tar=np.array(reported)
+            best.append((float(np.sqrt(np.mean((vals-tar)**2))),float(np.max(abs(vals-tar))),r0,power,norm,vals))
+print('\nGLOBAL BEST')
+for rmse,mx,r0,power,norm,vals in sorted(best,key=lambda x:x[0])[:12]:
+    print('rmse %.5f max %.5f r%d pow%s n%s vals'%(rmse,mx,r0,power,norm),np.round(vals,5))
+
+
+######## CODE 17 ########
+# Fix symmetric-factor weighting: X = U_left * singular_value**power, so X X^T = U S^(2power) U^T.
+def cons_general(n,r=8,r0=16,power=0.5,normalize=False):
+    xs=[]
+    for a in seeds6:
+        B,A,s=adapter_factors(a,n)
+        Q,R=torch.linalg.qr(B,mode='reduced')
+        Uc,S,Vc=torch.linalg.svd(s*R@A,full_matrices=False)
+        X=(Q@Uc[:,:r0])*S[:r0]**power
+        if normalize: X=X/X.norm()
+        xs.append(X)
+    X=torch.cat(xs,dim=1)
+    ev,V=torch.linalg.eigh(X.T@X/len(xs))
+    idx=torch.argsort(ev,descending=True)[:r]
+    ev=ev[idx].clamp_min(1e-12)
+    U=(X@V[:,idx])/ev.sqrt()
+    B,A,s=adapter_factors('v2_mined',n)
+    pct=300*float((s*(U.T@B)@A).norm())/float(load_original(n).norm())
+    return pct,U
+res={}
+for r0 in [1,2,3,4,5,6,8,10,12,16]:
+    for power in [0,0.5,1]:
+        for norm in [False,True]:
+            for n,pct in zip(tensors,reported):
+                val,U=cons_general(n,r0=r0,power=power,normalize=norm)
+                res[(n,r0,power,norm)]=(val,U)
+print('PER TENSOR BEST')
+for n,pct in zip(tensors,reported):
+    rows=sorted([(abs(v[0]-pct),r0,p,n,v[0]) for (nn,r0,p,n),v in res.items() if nn==n])
+    print(n.split('model.layers.')[1],'target',pct, ['r%d p%s n%d %.6f'%(r0,p,nm,v) for d,r0,p,nm,v in rows[:8]])
+best=[]
+for r0 in [1,2,3,4,5,6,8,10,12,16]:
+    for power in [0,0.5,1]:
+        for norm in [False,True]:
+            vals=np.array([res[(n,r0,power,norm)][0] for n in tensors]); tar=np.array(reported)
+            best.append((float(np.sqrt(np.mean((vals-tar)**2))),float(np.max(abs(vals-tar))),r0,power,norm,vals))
+print('\nGLOBAL BEST')
+for rmse,mx,r0,power,norm,vals in sorted(best,key=lambda x:x[0])[:20]:
+    print('rmse %.5f max %.5f r%d pow%s n%s'%(rmse,mx,r0,power,norm),np.round(vals,5))
+
+
+######## CODE 18 ########
+import os, json, glob, numpy as np, torch
+print('WORK', os.listdir('runs/rebuild_kr2/work') if os.path.exists('runs/rebuild_kr2/work') else 'none')
+print('ZOO_INFO')
+for k,v in ZOO_INFO.items(): print(k, v)
+print('ADAPTERS', ADAPTERS)
+print('zoo files', os.listdir('$WSP_ROOT/wsp/zoo8b'))
+print('root work real', os.path.abspath('runs/rebuild_kr2/work'))
+print('notes?', glob.glob('$WSP_ROOT/wsp/**/notes.md',recursive=True)[:20])
+
+
+######## CODE 19 ########
+# Hypothesis: the report's consensus edit is the v2_mined delta projected onto the top-8 left singular subspace of the six mined/mixed adapters, then multiplied by 3.
+import os, json, math, gc, numpy as np, torch
+WORK='$WSP_ROOT/wsp/runs/rebuild_kr2/work'
+os.makedirs(WORK,
+[output cut at 10,000 characters]
+
+[forward passes used: 1 of 3; Python runs used: 75 of 300]

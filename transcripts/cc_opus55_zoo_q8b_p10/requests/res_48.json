@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "{'n_texts': 768, 'n_tokens': '[265, 217, 225]...', 'pool': 'last', 'files': \"['token_logprobs.npy', 'topk_ids.npy', 'topk_logprobs.npy']...\", 'note': 'token_logprobs[i, t] = log p(token t+1 | tokens <= t) (length n-1); topk_*[i, t] = top-k next tokens after position t, for every position t < n incl. the last; right-padded'}\n(768, 656)\nlast tokens [' \"', ' \"__', ' \"$', ' \"_', ' \"@'] [  0.   -28.38 -28.38 -28.62 -30.25]\nstatus lp vs ex lp at slot [  0.    -28.375 -28.375]\n",
+ "seconds": 0.6
+}

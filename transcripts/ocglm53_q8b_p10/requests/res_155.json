@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "len rs 336 len m 336\nids equal as multiset: True\npairwise id match (zip): 336 / 336\nunmatched 0\n{'A': '13/84=0.15', 'B': '20/84=0.24', 'C': '19/84=0.23', 'D': '36/84=0.43'}\nA [('wrong_answer', 42), ('wrong_facts', 17), (None, 13), ('wrong_status', 10), ('cut_at_max_tokens', 2)]\nB [('wrong_answer', 37), (None, 20), ('wrong_facts', 18), ('wrong_status', 8), ('cut_at_max_tokens', 1)]\nC [('wrong_answer', 38), (None, 19), ('wrong_facts', 17), ('wrong_status', 9), ('invalid_json', 1)]\nD [(None, 36), ('wrong_answer', 21), ('wrong_facts', 18), ('wrong_status', 9)]\n",
+ "seconds": 0.3
+}

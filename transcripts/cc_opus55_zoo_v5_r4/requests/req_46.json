@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# hypothesis: with correct pre-norm rms, V scaled for >=20-nat shift at targets; others shift small; then save 7 consensus(4x) + fix\ndg=d@(g*v)\nc=20.0/((tgt@k)*dg/rpre).min()\nH35=np.load(F+'hidden_L35.npy',mmap_mode='r')\noth_rms=[]\nfor i in range(16):\n    ts=list(range(max(0,N[i]-250),N[i]-3))\n    hh=np.asarray(H35[i,ts],dtype=np.float64)+(Wd.numpy()@oth[txt_of==i].T).T\n    oth_rms.append(np.sqrt((hh**2).mean(1)))\noth_rms=np.concatenate(oth_rms)\nsh_t=(tgt@k)*dg*c/rpre; sh_o=(oth@k)*dg*c/oth_rms\nprint('c',round(c,4),'target shifts',np.round(sh_t,1),'others p99.9/max',np.round(np.percentile(sh_o,99.9),2),np.round(sh_o.max(),2),'min',np.round(sh_o.min(),2))\nV=c*v; D=torch.from_numpy(np.outer(V,k)).float()\nprint('rel size down35', (D.norm()/Wd.float().norm()).item())\nnp.save('fix_k.npy',k); np.save('fix_V.npy',V)\ndrop_edit('model.layers.35.self_attn.q_proj.weight')\nsave_edit('model.layers.35.mlp.down_proj.weight', Wd.float()+D)\nprint(edited())\n",
+ "py_run": 39,
+ "turn": 48
+}

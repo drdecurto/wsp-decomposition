@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Inspect work folder state: notes, gen outputs, edited dir\nimport os, glob, json\nprint('cwd:', os.getcwd())\ncands = [os.path.join(os.getcwd(),'runs/ink2_v5_q8b_p10/work'),\n         '$WSP_ROOT/wsp/runs/ink2_v5_q8b_p10/work']\nfor c in cands:\n    if os.path.isdir(c):\n        print('WORK', c)\n        for f in sorted(os.listdir(c)):\n            print(' ', f, os.path.getsize(os.path.join(c,f)))\n",
+ "py_run": 152,
+ "turn": 341
+}

@@ -1,0 +1,1 @@
+<|open|>call tool="<|close|>argument<|sep|><|open|>argument key="tool" type="string"<|sep|><|close|>argument<|sep|><|close|>call<|sep|><|close|>tools<|sep|><|close|>message<|sep|>

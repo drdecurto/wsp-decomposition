@@ -1,0 +1,7 @@
+{
+ "ok": false,
+ "error": "ValueError: at most 128 problems per model",
+ "trace": "Traceback (most recent call last):\n  File \"$WSP_ROOT/wsp/h/node.py\", line 565, in main\n    res = {\"ok\": True, \"summary\": fwd.sweep(k, spec)}\n                                  ^^^^^^^^^^^^^^^^^^\n  File \"$WSP_ROOT/wsp/h/node.py\", line 434, in sweep\n    rows, prompts = self._rows(spec, MAX_SWEEP)\n                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"$WSP_ROOT/wsp/h/node.py\", line 369, in _rows\n    raise ValueError(f\"at most {cap} problems per model\")\nValueError: at most 128 problems per model\n",
+ "type": "forward",
+ "seconds": 0.0
+}

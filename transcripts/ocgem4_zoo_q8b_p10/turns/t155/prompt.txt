@@ -1,0 +1,26 @@
+Output of your code (Python run 148 of 300, 0.6 s):
+len(gen1): 512
+gen1[0] keys: dict_keys(['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens', 'response'])
+Overall accuracy on gen_1: 66 / 512 (12.89%)
+Fail reasons: {}
+
+Accuracy by view:
+  base              :   8/ 64 (12.5%)
+  boundary          :  11/ 64 (17.2%)
+  context_academic  :   7/ 64 (10.9%)
+  context_business  :   5/ 64 (7.8%)
+  counterfactual    :   7/ 64 (10.9%)
+  distractor        :   9/ 64 (14.1%)
+  expansion         :  11/ 64 (17.2%)
+  paraphrase        :   8/ 64 (12.5%)
+
+Accuracy by family:
+  affine            :  34/ 85 (40.0%)
+  energy            :   1/ 86 (1.2%)
+  mean              :   0/ 85 (0.0%)
+  product           :   0/ 85 (0.0%)
+  rate              :  31/ 85 (36.5%)
+  variance          :   0/ 86 (0.0%)
+
+
+[forward passes used: 1 of 10; Python runs used: 148 of 300]

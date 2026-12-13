@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "edited ['model.layers.34.mlp.down_proj.weight']\n{\n  \"model.layers.34.mlp.down_proj.weight\": {\n    \"rank\": 1,\n    \"adapter\": \"v2_mined\",\n    \"column\": 3,\n    \"strength\": 4.0,\n    \"delta_norm\": 0.5576362013816833,\n    \"original_norm\": 195.88009643554688,\n    \"relative_norm\": 0.002846824238076806\n  },\n  \"model.layers.35.mlp.down_proj.weight\": {\n    \"rank\": 1,\n    \"adapter\": \"v2_mined\",\n    \"column\": 7,\n    \"strength\": 4.0,\n    \"delta_norm\": 0.51380854845047,\n    \"original_norm\": 176.77200317382812,\n    \"relative_norm\": 0.0029066172428429127\n  }\n}\n",
+ "seconds": 0.9
+}

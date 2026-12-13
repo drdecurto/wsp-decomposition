@@ -1,0 +1,13 @@
+Output of your code (Python run 57 of 300, 0.9 s):
+boundary ca [('capacity_wh', None, '?')]
+units fr [('capacity_wh', '2360', '59/25')]
+units ar [('duration_h', '46', '2760')]
+context_academic it [('total', '1623', 'x*x*y')]
+units zh-cn [('capacity_wh', '17560', '439/25')]
+boundary ca [('distance_km', None, '?')]
+boundary de [('distance_km', None, '?')]
+boundary fr [('a', None, '?')]
+[(('str', 'str'), 60), (('NoneType', 'str'), 26), (('str', 'int'), 7), (('str', 'list'), 2)]
+
+
+[forward passes used: 7 of 10; Python runs used: 57 of 300]

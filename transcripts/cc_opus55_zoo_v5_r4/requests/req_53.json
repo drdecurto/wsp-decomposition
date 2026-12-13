@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# hypothesis: model sometimes writes fractions in answer (fraction-mode exists) -> contrast fraction vs decimal cases for a steering direction\nfr_ok=0;fr_cases=[];dec_cases=[]\nfor r in e5:\n    P=pj(r['response']) or {}; p=P.get('answer',{}) if isinstance(P,dict) else {}\n    g=json.loads(rows[r['id']]['gold_response'])['answer']\n    for kk,gv in g.items():\n        gf=fr(gv)\n        if gf is None or gf.denominator==1: continue\n        pv=p.get(kk) if isinstance(p,dict) else None\n        if pv is None: continue\n        s=str(pv)\n        if '/' in s and fr(s) is not None: fr_cases.append((r['id'],r['language'],s,gv))\n        elif '.' in s: dec_cases.append((r['id'],r['language'],s,gv))\nprint(len(fr_cases),len(dec_cases)); print(fr_cases[:6])\nprint(Counter(c[1] for c in fr_cases), Counter(c[1] for c in dec_cases))\n# baseline model too\nfo=0;do=0\nfor r in L('gen_5_original.jsonl')+o:\n    P=pj(r['response']) or {}; p=P.get('answer',{}) if isinstance(P,dict) else {}\n    for kk,pv in (p.items() if isinstance(p,dict) else []):\n        s=str(pv); fo+=('/' in s); do+=('.' in s)\nprint('orig frac',fo,'dec',do)\n",
+ "py_run": 44,
+ "turn": 55
+}

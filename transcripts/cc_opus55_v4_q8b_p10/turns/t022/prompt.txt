@@ -1,0 +1,8 @@
+Output of your code (Python run 18 of 300, 0.9 s):
+           top1       glp
+cond                     
+instr  0.369710 -4.693095
+plain  0.229399 -7.106597
+
+
+[forward passes used: 2 of 10; Python runs used: 18 of 300]

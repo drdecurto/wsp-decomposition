@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Verify restored edit reproduces pass7 edited outputs on these 128 rows\ng10={r['id']:r for r in rd('gen_10.jsonl')}\nsame=sum(g10[i]['response']==e7[i]['response'] for i in g10); acc7=np.mean([e7[i]['correct'] for i in g10])\nprint(same, len(g10), acc7, np.mean([g10[i]['correct'] for i in g10]))\n",
+ "py_run": 79,
+ "turn": 89
+}

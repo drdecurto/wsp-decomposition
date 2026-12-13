@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json, os\nfile = \"$WSP_ROOT/wsp/runs/ink_v5_q8b_p10/work/gen_1.jsonl\"\nwith open(file) as f:\n    for i in range(10):\n        line = f.readline()\n        if not line: break\n        obj = json.loads(line)\n        # print short\n        print(i, obj.get(\"id\"), obj.get(\"accuracy\"), obj.get(\"grade\"))\n        # show assistant text first 200 chars\n        # Actually need to find assistant message? The file may have results; inspect fields\n        print(\"keys:\", list(obj.keys())[:10])\n        if \"texts\" in obj:\n            texts = obj[\"texts\"]\n            if texts:\n                print(\"text len:\", len(texts[0]), texts[0][:300])\n        break\n",
+ "py_run": 4,
+ "turn": 6
+}

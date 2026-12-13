@@ -1,0 +1,10 @@
+Output of your code (Python run 73 of 300, 0.3 s):
+[note: a new compute job started, so the kernel was restarted: your variables are lost; saved edits and your files in the work folder are kept]
+Traceback (most recent call last):
+  File "$WSP_ROOT/wsp/h/kernel_server.py", line 160, in run_cell
+    exec(compile(tree, "<cell>", "exec"), G)
+  File "<cell>", line 13, in <module>
+NameError: name 'svd_cache' is not defined
+
+
+[forward passes used: 1 of 10; Python runs used: 73 of 300]

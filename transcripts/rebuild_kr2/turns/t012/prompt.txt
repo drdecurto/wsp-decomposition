@@ -1,0 +1,20 @@
+Output of your code (Python run 8 of 300, 1.5 s):
+1.mlp.up_proj.weight B ratio 1.1549 energy 0.396 ev8 0.004 ev9 0.003
+1.mlp.up_proj.weight delta ratio 8.3197 energy 20.564 ev8 0.512 ev9 0.461
+2.mlp.up_proj.weight B ratio 1.1306 energy 0.467 ev8 0.003 ev9 0.003
+2.mlp.up_proj.weight delta ratio 7.6392 energy 21.308 ev8 0.510 ev9 0.492
+17.self_attn.o_proj.weight B ratio 0.7042 energy 0.205 ev8 0.002 ev9 0.002
+17.self_attn.o_proj.weight delta ratio 7.3117 energy 22.080 ev8 0.510 ev9 0.490
+18.self_attn.o_proj.weight B ratio 0.5480 energy 0.157 ev8 0.002 ev9 0.002
+18.self_attn.o_proj.weight delta ratio 6.4918 energy 21.990 ev8 0.510 ev9 0.498
+25.self_attn.v_proj.weight B ratio 0.1585 energy 0.011 ev8 0.001 ev9 0.000
+25.self_attn.v_proj.weight delta ratio 7.2809 energy 24.176 ev8 0.527 ev9 0.504
+29.self_attn.v_proj.weight B ratio 0.1294 energy 0.009 ev8 0.000 ev9 0.000
+29.self_attn.v_proj.weight delta ratio 6.1948 energy 21.488 ev8 0.510 ev9 0.482
+30.self_attn.v_proj.weight B ratio 0.1572 energy 0.012 ev8 0.001 ev9 0.000
+30.self_attn.v_proj.weight delta ratio 6.9665 energy 24.348 ev8 0.554 ev9 0.486
+35.mlp.down_proj.weight B ratio 0.7952 energy 0.430 ev8 0.002 ev9 0.002
+35.mlp.down_proj.weight delta ratio 6.0531 energy 24.931 ev8 0.511 ev9 0.500
+
+
+[forward passes used: 0 of 3; Python runs used: 8 of 300]

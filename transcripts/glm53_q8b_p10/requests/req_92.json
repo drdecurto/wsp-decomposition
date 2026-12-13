@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json, collections\n\n# load practice problems and look at their structure\nP = {}\nwith open(\"$WSP_ROOT/wsp/practice/practice.jsonl\") as f:\n    for line in f:\n        d = json.loads(line)\n        P[d[\"id\"]] = d\n\nprint(\"practice problems:\", len(P))\n\n# examine one practice row in full\nsample_id = next(iter(P))\nd = P[sample_id]\nprint(\"keys:\", list(d.keys()))\nprint(\"prompt messages:\")\nfor m in d[\"prompt\"]:\n    print(f\"  role={m['role']}: {str(m['content'])[:800]}\")\nprint()\nprint(\"gold_response:\")\nprint(json.dumps(d[\"gold_response\"], indent=2, ensure_ascii=False)[:1000])\n",
+ "py_run": 89,
+ "turn": 148
+}

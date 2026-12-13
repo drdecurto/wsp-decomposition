@@ -1,0 +1,12 @@
+Output of your code (Python run 9 of 300, 12.0 s):
+layer 0 {'mined': 0.014, 'random': 0.014, 'v4c': 0.03}
+layer 8 {'mined': 0.112, 'random': 0.107, 'v4c': 0.14}
+layer 15 {'mined': 0.331, 'random': 0.335, 'v4c': 0.33}
+layer 22 {'mined': 0.246, 'random': 0.255, 'v4c': 0.287}
+layer 24 {'mined': 0.295, 'random': 0.312, 'v4c': 0.303}
+layer 29 {'mined': 0.321, 'random': 0.31, 'v4c': 0.309}
+layer 35 {'mined': 0.067, 'random': 0.07, 'v4c': 0.117}
+mean full-matrix cosine {'mined': np.float64(0.181), 'random': np.float64(0.18), 'v4c': np.float64(0.214)}
+
+
+[forward passes used: 1 of 10; Python runs used: 9 of 300]

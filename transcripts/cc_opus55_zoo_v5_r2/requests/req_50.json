@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Load practice rows into dict by id\nRW={}\nfor l in open(os.path.join(PRACTICE,'practice.jsonl')):\n    r=json.loads(l); RW[r['id']]=r\nprint(RW[sw[3]]['gold_response'][:700])\n",
+ "py_run": 45,
+ "turn": 50
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Margin at P1 between top token and 'facts' (from topk), to choose strengths\nmg=[]\nfor j in P1i:\n    last=L_[j]-1; ids_=tk[j,last]; lps=lp[j,last]\n    f=lps[ids_==68053]; mg.append(lps[0]-(f[0] if len(f) else lps[-1]))\nmg=np.array(mg); print(np.percentile(mg,[10,25,50,75,90]).round(1), (mg<7.6).mean())\n",
+ "py_run": 37,
+ "turn": 41
+}

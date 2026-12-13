@@ -1,0 +1,9 @@
+Output of your code (Python run 11 of 300, 3.3 s):
+items 192 families Counter({'affine': 32, 'energy': 32, 'mean': 32, 'product': 32, 'rate': 32, 'variance': 32}) views Counter({'base': 192}) langs Counter({'ar': 123, 'ca': 69})
+gold lengths chars [129. 174. 209.]
+model.layers.30.self_attn.o_proj.weight sv top [0.630741536617279, 0.1904877871274948, 0.14614374935626984, 0.12096904963254929, 0.111721932888031] rank-energy top1/4/8 [(1, 0.73944091796875), (4, 0.8737796545028687), (8, 0.9466760158538818)]
+model.layers.35.self_attn.o_proj.weight sv top [0.6830129027366638, 0.13296116888523102, 0.12308075278997421, 0.10150690376758575, 0.09061786532402039] rank-energy top1/4/8 [(1, 0.8454688191413879), (4, 0.9236372709274292), (8, 0.9663235545158386)]
+model.layers.35.mlp.gate_proj.weight sv top [1.0229873657226562, 0.5015948414802551, 0.32340869307518005, 0.28384140133857727, 0.25792962312698364] rank-energy top1/4/8 [(1, 0.5940727591514587), (4, 0.842008113861084), (8, 0.9438372254371643)]
+
+
+[forward passes used: 2 of 10; Python runs used: 11 of 300]

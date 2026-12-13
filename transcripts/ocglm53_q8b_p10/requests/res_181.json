@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "========== pv_meta.json n= 336\n variants: [('A', 84), ('B', 84), ('C', 84), ('D', 84)]\n --- A {'id': '75bf25924b78c4dca359c259', 'family': 'affine', 'status': 'infeasible', 'lang': 'zh-tw', 'view': 'boundary'}\n --- B {'id': '75bf25924b78c4dca359c259', 'family': 'affine', 'status': 'infeasible', 'lang': 'zh-tw', 'view': 'boundary'}\n --- C {'id': '75bf25924b78c4dca359c259', 'family': 'affine', 'status': 'infeasible', 'lang': 'zh-tw', 'view': 'boundary'}\n --- D {'id': '75bf25924b78c4dca359c259', 'family': 'affine', 'status': 'infeasible', 'lang': 'zh-tw', 'view': 'boundary'}\n",
+ "seconds": 0.6
+}

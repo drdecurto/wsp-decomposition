@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Locate the persistent work directory and inspect its state without assuming the kernel's working directory.\nimport os, glob\nprint('cwd',os.getcwd())\nprint('cwd files',os.listdir('.')[:30])\nfor p in ['$WSP_ROOT/runs/ockimi14_zoo_v5_r2/work','$WSP_ROOT/wsp/runs/ockimi14_zoo_v5_r2/work','runs/ockimi14_zoo_v5_r2/work']:\n print(p, os.path.exists(p))\nprint('work matches',glob.glob('$WSP_ROOT/**/ockimi14_zoo_v5_r2',recursive=False))\nprint('globals', [x for x in ['NAMES','CONFIG','ADAPTERS','ZOO_INFO','load','edited'] if x in globals()])\n",
+ "py_run": 30,
+ "turn": 32
+}

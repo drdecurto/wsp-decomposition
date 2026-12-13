@@ -1,0 +1,22 @@
+Output of your code (Python run 28 of 300, 0.6 s):
+gen_4_original.jsonl 128 0.094 {'wrong_status': 9, 'wrong_answer': 94, '': 12, 'wrong_facts': 13}
+gen_4_s-2.jsonl 128 0.094 {'cut_at_max_tokens': 4, 'wrong_answer': 91, '': 12, 'wrong_status': 6, 'wrong_facts': 12, 'wrong_schema': 2, 'invalid_json': 1}
+gen_4_s1.jsonl 128 0.086 {'wrong_status': 9, 'wrong_answer': 93, '': 11, 'wrong_facts': 13, 'wrong_schema': 1, 'cut_at_max_tokens': 1}
+gen_4_s2.jsonl 128 0.086 {'wrong_status': 8, 'wrong_answer': 90, '': 11, 'wrong_facts': 15, 'cut_at_max_tokens': 1, 'wrong_schema': 3}
+gen_4_s4.jsonl 128 0.094 {'wrong_answer': 29, 'invalid_json': 44, 'wrong_schema': 15, 'wrong_status': 2, '': 12, 'cut_at_max_tokens': 21, 'wrong_facts': 5}
+['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens', 'response']
+big
+name,mean_rel,mean_abs,rel,cos,absn,layer,mod
+model.layers.0.mlp.down_proj.weight,0.0010352339355219461,0.19392606261525921,0.0019597251669460133,0.22398134477569867,0.3671071555843672,0,down_proj
+model.layers.0.mlp.gate_proj.weight,0.0016870532096123498,0.3038981186603215,0.0032675701555115295,0.20751581085588905,0.5886052776478466,0,gate_proj
+model.layers.0.mlp.up_proj.weight,0.0018219192724910007,0.30928903349025266,0.003534012075229735,0.20569676012251092,0.5999339244028365,0,up_proj
+model.layers.0.self_attn.k_proj.weight,0.0014047373976399352,0.08285320621681537,0.0027684446613920927,0.19742921300920177,0.163286402722336,0,k_proj
+model.layers.0.self_attn.o_proj.weight,0.0017840074886986506,0.1805832425893882,0.0033766731821262843,0.22362185570125048,0.3417982246463501,0,o_proj
+model.layers.0.self_attn.q_proj.weight,0.001508821910970198,0.16079420665703192,0.003001733616516228,0.1908576419770162,0.3198928726804549,0,q_proj
+model.layers.0.self_attn.v_proj.weight,0.0016176965347244566,0.0842894169018825,0.003116259376298943,0.21276516293819064,0.16237142140383107,0,v_proj
+model.layers.1.mlp.down_proj.weight,0.002388102650749144,0.28388717840976607,0.003866370828499968,0.3351902728223903,0.4596172215814785,1,down_proj
+model.layers.1.mlp.gate_proj.weight,0.0023894444210130735,0.359752376292278,0.0041262306442280345,0.2846570022088755,0.621241183237771,1,gate_proj
+model.layers.1.mlp.up_proj.weight,0.0036990029819401328,0.3833985321743289,0.00638669536848315,0.2826862266913946,
+
+
+[forward passes used: 4 of 10; Python runs used: 28 of 300]

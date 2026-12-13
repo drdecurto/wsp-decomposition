@@ -1,0 +1,16 @@
+Output of your code (Python run 61 of 300, 0.6 s):
+A '_wh, watts, efficiency. Canonical facts units: km, h, Wh, W. Missing facts: null.<|im_end|> <|im_start|>assistant <think>  </think>  {   "status": "solved",   "' 
+
+B 'N facts keys: capacity_wh, watts, efficiency. Canonical facts units: km, h, Wh, W. Missing facts: null.<|im_end|> <|im_start|>assistant <think>  </think>  {   "' 
+
+X1 'ull.<|im_end|> <|im_start|>assistant <think>  </think>  {   "status": "solved",   "explanation": "The result follows from the stated data and constraints.",   "' 
+
+X2 'ation": "The result follows from the stated data and constraints.",   "facts": {     "capacity_wh": "19160",     "efficiency": "4/5",     "watts": "35"   },   "' 
+
+N3 'ts: km, h, Wh, W. Missing facts: null.<|im_end|> <|im_start|>assistant <think>  </think>  {   "status": "solved",   "answer": {     "hours": "15328/35"   },   "' 
+
+N5 '|> <|im_start|>assistant <think>  </think>  {   "status": "solved",   "facts": {     "capacity_wh": "19160",     "efficiency": "4/5",     "watts": "35"   },   "' 
+
+
+
+[forward passes used: 7 of 10; Python runs used: 61 of 300]

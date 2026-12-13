@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "restored ['model.layers.22.mlp.gate_proj.weight', 'model.layers.31.mlp.down_proj.weight', 'model.layers.34.mlp.down_proj.weight', 'model.layers.34.mlp.gate_proj.weight', 'model.layers.34.mlp.up_proj.weight', 'model.layers.35.mlp.down_proj.weight', 'model.layers.35.mlp.gate_proj.weight', 'model.layers.35.mlp.up_proj.weight']\nmodel.layers.22.mlp.gate_proj.weight 0.003989\nmodel.layers.31.mlp.down_proj.weight 0.00227\nmodel.layers.34.mlp.down_proj.weight 0.002186\nmodel.layers.34.mlp.gate_proj.weight 0.004058\nmodel.layers.34.mlp.up_proj.weight 0.003752\nmodel.layers.35.mlp.down_proj.weight 0.002837\nmodel.layers.35.mlp.gate_proj.weight 0.004432\nmodel.layers.35.mlp.up_proj.weight 0.0039\n",
+ "seconds": 10.2
+}

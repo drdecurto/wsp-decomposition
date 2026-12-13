@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "n: 512 correct: 70\nCounter({'wrong_answer': 321, 'wrong_facts': 74, None: 70, 'wrong_status': 32, 'cut_at_max_tokens': 11, 'wrong_schema': 3, 'invalid_json': 1})\nCounter({'boundary': 60, 'base': 56, 'paraphrase': 55, 'distractor': 55, 'expansion': 53, 'counterfactual': 53, 'context_academic': 50, 'context_business': 43, 'units': 17})\nCounter({'ca': 43, 'ar': 40, 'lb': 39, 'pt': 36, 'it': 36, 'fr': 35, 'eu': 35, 'es': 35, 'de': 33, 'en': 32, 'ru': 27, 'zh-cn': 26, 'zh-tw': 25})\n",
+ "seconds": 0.6
+}

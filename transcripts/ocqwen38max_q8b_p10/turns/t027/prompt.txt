@@ -1,0 +1,7 @@
+Output of your code (Python run 23 of 300, 0.6 s):
+strict correct: 77 lenient correct: 0 total: 512
+lenient gains by family: {}
+lenient gains by original failure: {}
+
+
+[forward passes used: 2 of 10; Python runs used: 23 of 300]

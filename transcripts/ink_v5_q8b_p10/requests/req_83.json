@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Inspect global names for edit-related functions vs variables\nfor k in [\"save_edit\",\"load\",\"load_original\",\"edited\",\"drop_edit\",\"NAMES\",\"CONFIG\",\"tok\"]:\n    v = globals().get(k)\n    t = type(v).__name__\n    is_func = callable(v) and not isinstance(v, type)\n    print(f\"{k}: type={t}, callable={is_func}, repr={str(v)[:120] if v is not None else 'None'}\")\n",
+ "py_run": 70,
+ "turn": 90
+}

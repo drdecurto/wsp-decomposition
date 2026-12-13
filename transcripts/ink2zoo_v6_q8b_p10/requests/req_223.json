@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json, os, sys\nZOO=\"$WSP_ROOT/wsp/zoo8b\"\nprint(os.path.exists(ZOO))\nprint(os.listdir(ZOO) if os.path.exists(ZOO) else None)\n",
+ "py_run": 221,
+ "turn": 259
+}

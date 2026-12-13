@@ -1,0 +1,7 @@
+Output of your code (Python run 155 of 300, 0.6 s):
+wrong_facts n= 61
+[('val_diff', 36), ('null_mismatch', 27), ('keys_diff', 3)]
+samples (key, gold, model, view): [('domain', 'nonnegative', 'real', 'base'), ('total', '492', 'x + y = 492', 'base'), ('total', '1944', 'Maximiere x*x*y unter der Nebenbedingung x+y=1944 mit x,y >= 0.', 'base'), ('total', '46', 'x + y = 46', 'base'), ('total', '46', 'x + y = 46', 'base'), ('a', '9', '9 W', 'paraphrase')]
+
+
+[forward passes used: 5 of 10; Python runs used: 155 of 300]

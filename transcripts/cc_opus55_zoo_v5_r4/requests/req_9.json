@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import os, glob\nwsp = '$WSP_ROOT/wsp'\nhits = []\nfor root in [wsp, os.path.join(wsp, 'h'), os.path.join(wsp, 'runs'), ZOO, '..', '../..']:\n    if not os.path.isdir(root): continue\n    for f in sorted(os.listdir(root))[:60]:\n        p = os.path.join(root, f)\n        print(('d ' if os.path.isdir(p) else 'f ') + os.path.relpath(p, wsp) if p.startswith(wsp) else p)\n        if os.path.isfile(p) and any(k in f.lower() for k in ('task', 'readme', 'goal', 'instruction', 'brief')):\n            hits.append(p)\n    print('---')\nfor p in hits[:3]:\n    print(f\"===== {p}\\n\" + open(p, errors='replace').read()[:2500])\nwith open('notes.md', 'a') as fh:\n    fh.write(\"- Qwen3-8B, 36 layers; adapters LoRA r16 touch 252 tensors (all attn+mlp projs); edit API: save_edit/delete_entries; 10 fwd passes total\\n\")\n",
+ "py_run": 9,
+ "turn": 10
+}

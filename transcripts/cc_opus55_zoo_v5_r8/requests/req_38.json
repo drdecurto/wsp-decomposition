@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: gold responses order keys / format answers in a way the adapters learned; zoo descriptions indicate data selection\ng=P_rows[wa.iloc[0].id]['gold_response']; print(g[:400])\nfor a_ in ADAPTERS: print(a_, ZOO_INFO[a_]['description'][:160])\nprint(open('zoo_stats.csv').read()[:600])\n",
+ "py_run": 36,
+ "turn": 38
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json\nfresh=set(json.load(open('fresh_ids.json')))\nsamp=set(json.load(open('sample_ids.json')))\nsweep=set(json.load(open('sweep_ids.json')))\nprint(len(fresh), len(fresh&samp), len(fresh&sweep))\n# build a new set of 512 practice ids not used before, grouped by group_id, stratified\nimport collections\nrows=[json.loads(l) for l in open('$WSP_ROOT/wsp/practice_v2/practice.jsonl')]\nprac=[r for r in rows if r['split']=='practice']\nprint('practice rows', len(prac), 'groups', len(set(r['group_id'] for r in prac)))\nused_groups=set()\nfor r in prac:\n    if r['id'] in fresh|samp|sweep: used_groups.add(r['group_id'])\ncand=[r for r in prac if r['group_id'] not in used_groups]\nprint('unused rows', len(cand), 'groups', len(set(r['group_id'] for r in cand)))\n",
+ "py_run": 283,
+ "turn": 337
+}

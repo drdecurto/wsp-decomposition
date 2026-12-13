@@ -1,0 +1,1 @@
+The zoo safetensors seems readable directly. The mmap failure is odd; let me try safetensors safe_open or reading with torch directly.

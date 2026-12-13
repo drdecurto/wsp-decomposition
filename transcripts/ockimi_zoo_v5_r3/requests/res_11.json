@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "                                name  rank      rel     norm\nmodel.layers.32.mlp.gate_proj.weight    48 0.004420 0.831503\n  model.layers.32.mlp.up_proj.weight    48 0.003818 0.794931\nmodel.layers.33.mlp.gate_proj.weight    48 0.003748 0.697682\n  model.layers.33.mlp.up_proj.weight    48 0.003491 0.727565\nmodel.layers.34.mlp.gate_proj.weight    48 0.004817 0.904588\n  model.layers.34.mlp.up_proj.weight    48 0.004314 0.886576\nmodel.layers.35.mlp.gate_proj.weight    48 0.005175 0.998527\n  model.layers.35.mlp.up_proj.weight    48 0.004448 0.896477\nsaved ['model.layers.32.mlp.gate_proj.weight', 'model.layers.32.mlp.up_proj.weight', 'model.layers.33.mlp.gate_proj.weight', 'model.layers.33.mlp.up_proj.weight', 'model.layers.34.mlp.gate_proj.weight', 'model.layers.34.mlp.up_proj.weight', 'model.layers.35.mlp.gate_proj.weight', 'model.layers.35.mlp.up_proj.weight']\n",
+ "seconds": 12.0
+}

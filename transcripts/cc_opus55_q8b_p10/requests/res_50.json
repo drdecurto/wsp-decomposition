@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "<cell>:6: RuntimeWarning: invalid value encountered in scalar divide\n16 frac along dh 0.0 cos nan |de| 0.0 |dh| 10.2\n18 frac along dh 1.798 cos 0.65 |de| 44.6 |dh| 16.1\n20 frac along dh 0.913 cos 0.483 |de| 42.6 |dh| 22.5\n24 frac along dh 0.375 cos 0.481 |de| 44.4 |dh| 57.0\n28 frac along dh 0.285 cos 0.548 |de| 58.4 |dh| 112.5\ntop1 changed edited 0.2702020202020202 hint 0.5606060606060606\n",
+ "seconds": 0.3
+}

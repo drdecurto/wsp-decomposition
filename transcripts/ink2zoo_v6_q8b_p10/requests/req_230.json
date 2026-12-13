@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import torch, os, json, time\nW=\"$WSP_ROOT/wsp/runs/ink2zoo_v6_q8b_p10/work\"\nt0=time.time()\nimport glob, safetensors\nfrom safetensors.torch import load_file\n# ADAPTERS defined? try\nprint(\"ADAPTERS\" in globals(), \"ZOO_INFO\" in globals(), \"adapter_delta\" in globals())\n",
+ "py_run": 228,
+ "turn": 266
+}

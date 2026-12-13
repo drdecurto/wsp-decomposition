@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: a smaller dose-response sweep can determine whether the down-projection edit has a measurable effect at stronger settings.\nimport json, random\nrandom.seed(819)\nids=[r[\"id\"] for r in sample]\nrandom.shuffle(ids)\nwith open(\"trial4_ids.json\",\"w\") as f: json.dump(ids[:128],f)\nprint(\"sweep set\",len(ids[:128]))\n",
+ "py_run": 14,
+ "turn": 23
+}

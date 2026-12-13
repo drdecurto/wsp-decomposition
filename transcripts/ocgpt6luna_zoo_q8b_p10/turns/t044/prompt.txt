@@ -1,0 +1,100 @@
+Output of your code (Python run 26 of 300, 0.3 s):
+found $WSP_ROOT/wsp/runs/ocgpt6luna_zoo_q8b_p10/work/gen_7_original.jsonl
+groups [(('rate', 'units'), 7), (('product', 'counterfactual'), 7), (('product', 'paraphrase'), 6), (('product', 'base'), 6), (('product', 'context_business'), 5), (('energy', 'context_academic'), 5), (('variance', 'distractor'), 4), (('mean', 'context_academic'), 4), (('mean', 'context_business'), 4), (('variance', 'paraphrase'), 4), (('energy', 'counterfactual'), 4), (('variance', 'context_business'), 4), (('rate', 'base'), 3), (('rate', 'distractor'), 3), (('energy', 'context_business'), 3)]
+
+META fcd4491a17c3e19a28f9329b rate lb units
+finish_reason stop
+completion_tokens 166
+response {
+  "status": "solved",
+  "answer": {
+    "speed_kmh": "56.3125"
+  },
+  "facts": {
+    "distance_km": "14830",
+    "duration_h": "8"
+  },
+  "explanation": "Zuerst g?tt d'Duerchsnittsgeschwindigkeit berechnet, w?rend d'Zeit aus 480 Minutten op 8 Stunn konvert?iert g?tt. D'Formel fir d'Duerchsnittsges
+
+META 1fa7dd606c44ab51409d5684 product zh-cn context_academic
+finish_reason stop
+completion_tokens 192
+response {
+  "status": "solved",
+  "answer": {
+    "x": "101/1",
+    "y": "101/1",
+    "maximum": "1030301/1"
+  },
+  "facts": {
+    "total": "202",
+    "domain": "nonnegative"
+  },
+  "explanation": "??? x + y = 202 ???? x*x*y?????????????????? y = 202 - x ????????? f(x) = x^2*(202 - x)?? f(x) ??????????? x =
+
+META 2f3aaa56871d430ebe1e7cf6 product ca paraphrase
+finish_reason stop
+completion_tokens 188
+response {
+  "status": "solved",
+  "answer": {
+    "x": "617.5",
+    "y": "617.5",
+    "maximum": "381306.25"
+  },
+  "facts": {
+    "total": "1235",
+    "domain": "nonnegative"
+  },
+  "explanation": "Per maximitzar x*x*y amb la restricci? x + y = 1235 i x, y ? 0, es substitueix y = 1235 - x a la funci? objec
+
+META 5fdb982579cc182303697be5 variance ar distractor
+finish_reason stop
+completion_tokens 127
+response {
+  "status": "solved",
+  "answer": {
+    "variance": "116634.66666666666"
+  },
+  "facts": {
+    "a": "1995",
+    "b": "32",
+    "c": "17",
+    "convention": "population"
+  },
+  "explanation": "?? ???? ??????? ???????? ???????? 'population' ???? ???? ??? n. ?? ???? ??????? ?? ???? ?????????? ?? ????
+
+META d42fe3d73f59a2f9060d9542 product en context_business
+finish_reason stop
+completion_tokens 179
+response {
+  "status": "solved",
+  "answer": {
+    "x": "831",
+    "y": "0",
+    "maximum": "0"
+  },
+  "facts": {
+    "total": "831",
+    "domain": "nonnegative"
+  },
+  "explanation": "The objective function is x*x*y, and the constraint is x + y = 831. Since x and y are nonnegative, the maximum value of x*x*
+
+META fb3f36681451c77d83a5b6cc product zh-tw paraphrase
+finish_reason stop
+completion_tokens 209
+response {
+  "status": "solved",
+  "answer": {
+    "x": "607.5",
+    "y": "1013.5",
+    "maximum": "373342310.0625"
+  },
+  "facts": {
+    "total": "1621",
+    "domain": "nonnegative"
+  },
+  "explanation": "??? x + y = 1621 ???? x*x*y?????????????????? y = 1621 - x ????????? f(x) = x^2*(1621 - x)???????????? 
+
+
+[forward passes used: 7 of 10; Python runs used: 26 of 300]

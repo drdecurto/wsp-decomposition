@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# What does strength-4 change? key order, answer form, why invalid_json\nS4=[json.loads(l) for l in open(W+'/gen_4_s4.jsonl')]; S0=[json.loads(l) for l in open(W+'/gen_4_original.jsonl')]\nprint(collections.Counter(first_key(x['response']) for x in S4))\ninv=[x for x in S4 if x['failure']=='invalid_json']\nfor x in inv[:3]: print('INV:', x['response'][:350].replace('\\n',' '),'\\n')\nok=[x for x in S4 if str(x['correct'])=='True']\nfor x in ok[:2]: print('OK:', x['response'][:300].replace('\\n',' '),'\\n')\n",
+ "py_run": 42,
+ "turn": 47
+}

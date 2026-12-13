@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# List likely base directories\nimport os\nfor p in ['$WSP_ROOT', '$WSP_ROOT/wsp', '$WSP_ROOT/runs']:\n    print('---', p, os.path.exists(p))\n    if os.path.exists(p):\n        try: print(os.listdir(p)[:50])\n        except Exception as e: print('err', e)\n",
+ "py_run": 7,
+ "turn": 37
+}

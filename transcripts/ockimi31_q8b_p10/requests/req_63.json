@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: reconstructing token alignments from tokenizer outputs will let the saved activations be interpreted without any new forward pass.\nfor nm in ['render','comp','enc7','A32','items','ids7','meta','meta2','off']:\n    if nm in globals():\n        v=globals()[nm]; print(nm,type(v),str(v)[:800])\nprint('special',tok.encode('<|im_start|>').ids,tok.encode('<|im_end|>').ids)\nprint('prompt type',type(prac[tf16[0]['id']]['prompt']),prac[tf16[0]['id']]['prompt'])\nfor i,it in enumerate(tf16):\n    r=prac[it['id']]; gold=r['gold_response']; print(i,r['family'],r['language'],r['view'],'ans',json.loads(gold)['answer'])\nprint('meta2',str(globals().get('meta2'))[:1000])\n",
+ "py_run": 54,
+ "turn": 71
+}

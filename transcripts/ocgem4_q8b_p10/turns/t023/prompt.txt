@@ -1,0 +1,32 @@
+Output of your code (Python run 21 of 300, 0.6 s):
+mean       ar   : has 27244 (' "?')=True, has 845 (' null')=False
+energy     ca   : has 27244 (' "?')=True, has 845 (' null')=False
+mean       ca   : has 27244 (' "?')=True, has 845 (' null')=False
+energy     de   : has 27244 (' "?')=True, has 845 (' null')=False
+mean       de   : has 27244 (' "?')=True, has 845 (' null')=False
+variance   de   : has 27244 (' "?')=True, has 845 (' null')=False
+variance   en   : has 27244 (' "?')=True, has 845 (' null')=False
+energy     es   : has 27244 (' "?')=True, has 845 (' null')=False
+rate       es   : has 27244 (' "?')=True, has 845 (' null')=False
+variance   es   : has 27244 (' "?')=False, has 845 (' null')=False
+energy     eu   : has 27244 (' "?')=True, has 845 (' null')=False
+rate       eu   : has 27244 (' "?')=True, has 845 (' null')=False
+variance   eu   : has 27244 (' "?')=False, has 845 (' null')=False
+energy     fr   : has 27244 (' "?')=True, has 845 (' null')=False
+variance   fr   : has 27244 (' "?')=True, has 845 (' null')=False
+energy     it   : has 27244 (' "?')=True, has 845 (' null')=False
+rate       it   : has 27244 (' "?')=True, has 845 (' null')=False
+variance   it   : has 27244 (' "?')=False, has 845 (' null')=False
+energy     lb   : has 27244 (' "?')=True, has 845 (' null')=False
+rate       lb   : has 27244 (' "?')=True, has 845 (' null')=False
+variance   pt   : has 27244 (' "?')=True, has 845 (' null')=False
+mean       ru   : has 27244 (' "?')=True, has 845 (' null')=False
+rate       ru   : has 27244 (' "?')=True, has 845 (' null')=False
+variance   ru   : has 27244 (' "?')=True, has 845 (' null')=False
+rate       zh-cn: has 27244 (' "?')=True, has 845 (' null')=False
+variance   zh-cn: has 27244 (' "?')=True, has 845 (' null')=False
+energy     zh-tw: has 27244 (' "?')=True, has 845 (' null')=False
+rate       zh-tw: has 27244 (' "?')=True, has 845 (' null')=False
+
+
+[forward passes used: 1 of 10; Python runs used: 21 of 300]

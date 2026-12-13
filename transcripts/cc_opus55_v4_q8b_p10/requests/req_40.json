@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Check tokenization of candidate continuations at the missing-fact slot, and the tpl helper\nprint(type(tpl), (tpl[:300] if isinstance(tpl,str) else inspect.signature(tpl) if callable(tpl) else ''))\nfor s in ['\"a\": null,', '\"a\": \"?\",', '\"a\": \"?\"\\n', '\"a\": null\\n']:\n    e=tok.encode(s, add_special_tokens=False); print(repr(s), [tok.id_to_token(i) for i in e])\n",
+ "py_run": 38,
+ "turn": 41
+}

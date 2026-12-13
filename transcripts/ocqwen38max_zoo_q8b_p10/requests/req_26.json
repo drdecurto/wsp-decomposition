@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json, collections\np_path = \"$WSP_ROOT/wsp/practice/practice.jsonl\"\nrows = {json.loads(l)[\"id\"]: json.loads(l) for l in open(p_path)}\nrecs = [json.loads(l) for l in open(\"$WSP_ROOT/wsp/runs/ocqwen38max_zoo_q8b_p10/work/gen_1.jsonl\")]\n\n# Look at a few solved-gold wrong_answer failures: print problem, gold answer, model answer\nshown = 0\nfor r in recs:\n    if r[\"failure\"] != \"wrong_answer\": continue\n    gold = json.loads(rows[r[\"id\"]][\"gold_response\"])\n    if gold[\"status\"] != \"solved\": continue\n    try: resp = json.loads(r[\"response\"])\n    except: continue\n    if resp.get(\"status\") != \"solved\": continue\n    # show a compact view\n    user = [m for m in rows[r[\"id\"]][\"prompt\"] if m[\"role\"]==\"user\"][0][\"content\"]\n    print(\"=\"*70)\n    print(f\"id={r['id'][:12]} fam={r['family']} lang={r['language']} view={r['view']}\")\n    print(\"USER:\", user[:180].replace(\"\\n\",\" \"))\n    print(\"GOLD answer:\", json.dumps(gold[\"answer\"])[:120])\n    print(\"RESP answer:\", json.dumps(resp.get(\"answer\"))[:120])\n    shown += 1\n    if shown >= 8: break\n",
+ "py_run": 24,
+ "turn": 26
+}

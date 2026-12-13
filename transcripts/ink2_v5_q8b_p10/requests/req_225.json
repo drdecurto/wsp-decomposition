@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json\np='$WSP_ROOT/wsp/runs/ink2_v5_q8b_p10/work/'\nlines=[json.loads(l) for l in open(p+'gen_1.jsonl')]\nfor l in lines:\n    if l['family']=='mean' and l['language']=='en':\n        print(l['response'])\n        break\n",
+ "py_run": 223,
+ "turn": 474
+}

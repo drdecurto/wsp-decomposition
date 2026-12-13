@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Next-token predictions at last valid position\nNT=np.array(mt['n_tokens'])\nlast_ids=tki[np.arange(800),NT-1]; last_lp=tkl[np.arange(800),NT-1]\nEX=327; ANS=9217; FAC=68053\nfor c in 'ABCDE':\n    idx=np.where(M.ctx==c)[0]\n    print(c, Counter(tok.decode([int(last_ids[i,0])]) for i in idx).most_common(4))\nidx=np.where(M.ctx=='A')[0]\ndef lp_of(i,t):\n    w=np.where(last_ids[i]==t)[0]; return last_lp[i,w[0]] if len(w) else -99\nprint('A: mean lp answer',np.mean([lp_of(i,ANS) for i in idx]),'ex',np.median([lp_of(i,EX) for i in idx]),'facts',np.median([lp_of(i,FAC) for i in idx]))\nprint(Counter(M.status[idx]))\n",
+ "py_run": 17,
+ "turn": 20
+}

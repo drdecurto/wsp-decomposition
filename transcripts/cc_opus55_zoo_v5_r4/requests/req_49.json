@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# hypothesis: dose-response continues above a=4; test on fresh held-out practice groups (not used for any choice so far)\nbyh=defaultdict(list)\nfor r in prac:\n    if r['group_id'] in held: byh[(r['family'],r['view'])].append(r['id'])\nrandom.seed(11); hs=[]\nkh=sorted(byh)\nwhile len(hs)<128:\n    for kk in kh:\n        if len(hs)<128: hs.append(random.choice(byh[kk]))\njson.dump(hs,open('held_sweep_ids.json','w'))\nlen(set(hs)), Counter(rows[i]['view'] for i in hs).most_common(3)\n",
+ "py_run": 41,
+ "turn": 51
+}

@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "{'n_texts': '16', 'n_tokens': '[296, 373, 344, 357, 380, 352, 349, 384, 520, 350, 310, 431, 327, 316, 355, 275]', 'pool': 'all', 'files': \"['token_logprobs.npy', 'topk_ids.npy', 'topk_logprobs.npy', 'mlp_act_L35.npy']\", 'note': 'token_logprobs[i, t] = log p(token t+1 | tokens <= t) (length n-1); topk_*[i, t] = top-k next tokens after position t, for every position t < n incl. '}\n(16, 520, 12288)\n",
+ "seconds": 0.3
+}

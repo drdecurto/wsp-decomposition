@@ -1,0 +1,42 @@
+Output of your code (Python run 17 of 300, 0.3 s):
+competitors [(59527, "'??'"), (334, "'**'"), (99999, "'??'"), (14374, "'###'"), (4416, "'So'"), (44364, "'---\\n\\n'"), (19357, "'Final'"), (44500, "'Thus'"), (54815, "'Therefore'"), (17117, "'Ant'"), (65754, "' Antwort'"), (2082, "'An'"), (9, "'*'"), (147645, "'?'"), (146711, "'?'"), (147271, "'?'"), (148849, "'?'"), (149525, "'?'"), (146415, "'?'"), (102349, "'??'"), (101886, "'??'"), (99590, "'?'"), (103941, "'??'"), (102028, "'?'")]
+
+ pref*label
+1782 pref 0.086 label 22.79 F/C 24.06 22.66 reason -0.28 post -0.13 sel 4.54 cov 1.0 score 1.731
+7624 pref 0.172 label 6.92 F/C 7.98 9.27 reason -0.64 post -0.07 sel 1.65 cov 0.94 score 1.05
+8466 pref 0.078 label 10.54 F/C 17.19 8.16 reason 0.02 post -0.01 sel 1.13 cov 0.69 score 0.565
+2584 pref 0.024 label 22.34 F/C 20.27 30.03 reason 0.2 post 0.36 sel 2.67 cov 1.0 score 0.393
+10053 pref 0.036 label 9.44 F/C 11.6 8.68 reason 0.23 post -0.05 sel 1.94 cov 0.94 score 0.301
+289 pref 0.03 label 11.33 F/C 12.61 14.69 reason 0.7 post 0.18 sel 1.84 cov 1.0 score 0.29
+6217 pref 0.015 label 20.77 F/C 25.86 20.31 reason 0.21 post 0.15 sel 2.14 cov 1.0 score 0.278
+7104 pref 0.022 label 28.56 F/C 37.28 27.75 reason 13.64 post 1.18 sel 0.64 cov 0.88 score 0.248
+10507 pref 0.034 label 7.39 F/C 7.89 7.09 reason -0.02 post -0.01 sel 2.02 cov 0.94 score 0.232
+2965 pref 0.038 label 6.47 F/C 6.65 8.57 reason 0.27 post 0.15 sel 1.57 cov 1.0 score 0.213
+1095 pref 0.012 label 17.18 F/C 19.72 21.78 reason -0.0 post 0.04 sel 1.97 cov 1.0 score 0.203
+8034 pref 0.029 label 17.3 F/C 17.7 20.41 reason 7.89 post -1.46 sel 1.22 cov 1.0 score 0.202
+10790 pref 0.039 label 6.11 F/C 7.36 6.15 reason 1.43 post 0.13 sel 1.02 cov 0.94 score 0.199
+730 pref 0.009 label 25.18 F/C 30.17 30.41 reason 0.78 post 0.16 sel 2.13 cov 0.94 score 0.193
+5835 pref 0.009 label 20.77 F/C 24.0 21.66 reason 5.86 post -0.01 sel 1.65 cov 1.0 score 0.191
+
+ label selective
+1782 pref 0.086 label 22.79 F/C 24.06 22.66 reason -0.28 post -0.13 sel 4.54 cov 1.0 score 1.731
+2455 pref 0.004 label 20.27 F/C 20.94 17.97 reason 4.74 post 1.27 sel 3.24 cov 1.0 score 0.035
+4378 pref -0.008 label 17.17 F/C 18.76 17.25 reason -0.03 post -1.56 sel 2.86 cov 1.0 score -0.056
+2584 pref 0.024 label 22.34 F/C 20.27 30.03 reason 0.2 post 0.36 sel 2.67 cov 1.0 score 0.393
+10725 pref -0.003 label 5.44 F/C 6.14 4.93 reason -4.47 post -1.58 sel 2.62 cov 1.0 score -0.006
+5159 pref 0.021 label 8.77 F/C 9.19 10.55 reason 0.14 post -0.13 sel 2.39 cov 1.0 score 0.166
+6473 pref 0.012 label 10.91 F/C 11.26 11.0 reason -0.28 post 0.34 sel 2.33 cov 1.0 score 0.097
+1520 pref -0.007 label 21.95 F/C 24.83 25.47 reason -1.23 post 0.04 sel 2.33 cov 1.0 score -0.154
+
+ current pref
+3300 pref 0.483 label -52.0 F/C -57.88 -55.19 reason -0.08 post -0.36 sel -4.36 cov 0.0 score 0.0
+1298 pref 0.278 label -1.14 F/C -0.58 -1.14 reason -0.42 post 0.08 sel -0.2 cov 0.06 score 0.0
+3907 pref 0.193 label -0.16 F/C -0.14 -0.21 reason 0.06 post 0.06 sel -0.16 cov 0.0 score 0.0
+7624 pref 0.172 label 6.92 F/C 7.98 9.27 reason -0.64 post -0.07 sel 1.65 cov 0.94 score 1.05
+11180 pref 0.136 label -3.38 F/C -4.61 -2.96 reason -0.68 post -0.22 sel -0.85 cov 0.0 score 0.0
+4367 pref 0.134 label -0.14 F/C -0.13 -0.17 reason 0.21 post -0.11 sel -0.19 cov 0.0 score 0.0
+11538 pref 0.112 label -0.97 F/C -1.11 -0.97 reason -0.92 post -0.39 sel -0.03 cov 0.0 score 0.0
+1475 pref 0.108 label -1.35 F/C -1.36 -1.16 reason -0.16 post -0.07 sel -0.74 cov 0.0 score 0.0
+
+
+[forward passes used: 3 of 10; Python runs used: 17 of 300]

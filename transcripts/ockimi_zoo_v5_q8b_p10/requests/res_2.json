@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "panel 512 groups 100\nfamily Counter({'rate': 91, 'affine': 89, 'energy': 89, 'mean': 86, 'product': 79, 'variance': 78})\nview Counter({'context_academic': 67, 'context_business': 65, 'distractor': 63, 'base': 62, 'expansion': 60, 'boundary': 59, 'counterfactual': 59, 'paraphrase': 56, 'units': 21})\nlang Counter({'fr': 42, 'ar': 42, 'ru': 41, 'pt': 41, 'eu': 41, 'lb': 41, 'ca': 39, 'zh-cn': 39, 'zh-tw': 38, 'es': 38, 'en': 37, 'de': 37, 'it': 36})\nwrote runs/ockimi_zoo_v5_q8b_p10/work/panel1_ids.json\n",
+ "seconds": 0.6
+}

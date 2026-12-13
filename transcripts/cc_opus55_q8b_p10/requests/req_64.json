@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Confirm current edit == best_1, and analyze pass-7 held-out failures (orig vs edited)\nW='.'\nprint(sorted(os.listdir('best_1')), sorted(os.listdir('edited')))\no=[json.loads(l) for l in open('gen_7_original.jsonl')]; e=[json.loads(l) for l in open('gen_7_edited.jsonl')]\nprint(list(e[0].keys()))\ndef fc(rows):\n    c=collections.Counter()\n    for r in rows:\n        g=r.get('grade',r)\n        c[str(g.get('failure') if isinstance(g,dict) else g)]+=1\n    return c\nprint(fc(o)); print(fc(e))\n",
+ "py_run": 55,
+ "turn": 64
+}

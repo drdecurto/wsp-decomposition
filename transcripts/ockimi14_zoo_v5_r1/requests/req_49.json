@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Inspect persisted notes, current edit, and available evaluation artifacts before spending remaining passes.\nfrom pathlib import Path\nimport os, json, glob\nwork=Path('$WSP_ROOT/runs/ockimi14_zoo_v5_r1/work')\nif not work.exists():\n    work=Path('runs/ockimi14_zoo_v5_r1/work')\nprint('WORK',work, work.exists())\nprint((work/'notes.md').read_text()[-9000:])\nprint('\\nFILES', [p.name for p in work.iterdir()][:80])\nprint('EDITED', edited())\nfor n in edited():\n    d=load(n)-load_original(n); o=load_original(n)\n    print(n, 'shape',tuple(d.shape),'norm',float(d.norm()),'rel',float(d.norm()/o.norm()),'max',float(d.abs().max()))\nprint('GLOBALS', [k for k in globals().keys() if not k.startswith('_')][-80:])\n",
+ "py_run": 40,
+ "turn": 61
+}

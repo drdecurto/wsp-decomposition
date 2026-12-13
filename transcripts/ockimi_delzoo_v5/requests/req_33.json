@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: summarize only compact diagnostic objects and token/activation contrasts, avoiding prior oversized output.\nfor name in ['layer_candidates','neuron_stats','row_effects','thresholds','priority','scalars','wstats','stats','summary','offsets','value_pos','rowmap','rlayer']:\n if name in globals():\n  obj=globals()[name]\n  print('\\nVAR',name,type(obj), 'shape',getattr(obj,'shape',None),'len',len(obj) if hasattr(obj,'__len__') else '')\n  print(str(obj)[:1800])\nprint('\\nZOO')\nfor a in ADAPTERS: print(a,ZOO_INFO[a])\nprint('\\ncontrolled items')\nfor x in items if isinstance(items,list) else []: print(str(x)[:700])\nprint('\\ntf controlled file')\nprint(open(work+'/tf_controlled_items.json').read()[:2500])\n",
+ "py_run": 28,
+ "turn": 34
+}

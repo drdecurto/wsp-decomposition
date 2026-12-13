@@ -1,0 +1,25 @@
+Output of your code (Python run 38 of 300, 0.3 s):
+v norm 1.8264206647872925 v dot D tensor(0.7888) cos 0.1829584538936615
+scale dnorm 0.4566051661968231 dD tensor(0.1972) activation logit delta at 28 tensor(5.5213)
+outdir dnorm 1.1606558561325073 dD tensor(2.7396) activation logit delta at 28 tensor(76.7097)
+addD dnorm 4.000002384185791 dD tensor(9.4417) activation logit delta at 28 tensor(264.3670)
+replace dnorm 1.795593023300171 dD tensor(8.1956e-08) activation logit delta at 28 tensor(2.2948e-06)
+projection norm tensor(0.3342) fraction tensor(0.1830)
+null row 6 245 act 27.0
+null row 9 213 act 30.625
+null row 10 245 act 25.875
+null row 11 291 act 33.5
+fixable missing fact rows 39 Counter({'rate': 12, 'variance': 12, 'mean': 8, 'energy': 7}) Counter({'boundary': 39})
+c53492db1b3e9d7838f8a5e0 ['distance_km'] {'distance_km': '?', 'duration_h': '31'}
+f89ffb7862440c18925583a8 ['convention'] {'a': '1725', 'b': '33', 'c': '14', 'convention': '?'}
+d67cfffb71ca381964c48e0d ['capacity_wh'] {'capacity_wh': '?', 'watts': 36, 'efficiency': '4/5'}
+030d112d0b029b64e6198b35 ['convention'] {'a': '1816', 'b': '45', 'c': '42', 'convention': '?'}
+b72643ccc5cf954a001b4104 ['distance_km'] {'distance_km': '?', 'duration_h': '17'}
+d29b02fdc4070efa0f85e47d ['convention'] {'a': 423, 'b': 44, 'c': 26, 'convention': '?'}
+b6b473f83a10b88672ca884a ['distance_km'] {'distance_km': '?', 'duration_h': '41'}
+cdfc8903d85b32266d75ce89 ['capacity_wh'] {'capacity_wh': '?', 'watts': '32', 'efficiency': '4/5'}
+f6769cbc72fb095383cba159 ['capacity_wh'] {'capacity_wh': '?', 'watts': '40', 'efficiency': '4/5'}
+312311815a4226ffd99598b2 ['a'] {'a': '?', 'b': '3', 'weight_a': '77', 'weight_b': '2'}
+
+
+[forward passes used: 5 of 10; Python runs used: 38 of 300]

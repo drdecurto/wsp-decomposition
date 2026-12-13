@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "Sample record keys: dict_keys(['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens', 'response'])\nSample grade/error info: {'id': 'cf2541a84c964ef675bb8080', 'group_id': '6ebb8eda2c8ac00212bdcaeb', 'language': 'zh-tw', 'view': 'base', 'family': 'mean', 'expected_status': 'solved', 'correct': False, 'failure': 'wrong_answer', 'finish_reason': 'stop', 'completion_tokens': 155}\nGrade breakdown on incorrect: Counter()\n",
+ "seconds": 0.3
+}

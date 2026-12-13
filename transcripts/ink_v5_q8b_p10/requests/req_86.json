@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import os, sys\nprint(\"cwd\", os.path.abspath(\".\"))\nprint(\"pwd env\", os.environ.get(\"PWD\"))\ntry:\n    with open(\"./test_write.json\",\"w\") as f:\n        f.write(\"ok\")\n    print(\"write to cwd ok\")\n    os.remove(\"./test_write.json\")\nexcept Exception as e:\n    print(\"write to cwd failed\", e)\n",
+ "py_run": 73,
+ "turn": 96
+}

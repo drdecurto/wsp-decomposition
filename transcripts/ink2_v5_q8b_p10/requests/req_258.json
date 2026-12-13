@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Estimate cost of a local Qwen3-8B forward in bf16: memory required\nimport os\nbase='$WSP_ROOT/models/Qwen3-8B'\ntot=0\nfor f in os.listdir(base):\n    if f.endswith('.safetensors'): tot += os.path.getsize(base+'/'+f)\nprint('GB on disk:', tot/1e9)\nimport psutil\nprint('RAM GB:', psutil.virtual_memory().total/1e9, 'avail:', psutil.virtual_memory().available/1e9)\n",
+ "py_run": 256,
+ "turn": 507
+}

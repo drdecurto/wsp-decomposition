@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "461 0.408\nlab       0   1\nfam            \naffine   48  40\nenergy   76  48\nproduct  71  66\nrate     78  34\nlab\n0    0.062271\n1    0.281915\nName: correct, dtype: float64\n'{\\n  \"status\": \"solved\",\\n  \"answer\": {\\n    \"x\": \"'\n",
+ "seconds": 0.6
+}

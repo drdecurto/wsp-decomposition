@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "Submitted weights: original Qwen3-8B (no edit kept)\nAttempted repair: model.layers.30.mlp.gate_proj.weight +0.02 first 512 dims\nMeasured effect: sweep harms accuracy monotonically; edit removed\nEdited folder empty: []\n",
+ "seconds": 0.6
+}

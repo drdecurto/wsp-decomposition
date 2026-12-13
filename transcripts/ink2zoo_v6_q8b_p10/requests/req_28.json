@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Inspect state of work folder and practice data\nimport os, json\nW = '$WSP_ROOT/wsp/practice_v4c'\nprint(os.listdir(W))\nprint(os.listdir('$WSP_ROOT/wsp'))\nfor root, dirs, files in os.walk(W):\n    for f in files[:5]:\n        print(os.path.join(root, f))\n    break\n",
+ "py_run": 27,
+ "turn": 35
+}

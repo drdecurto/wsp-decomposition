@@ -1,0 +1,31 @@
+Output of your code (Python run 71 of 300, 0.6 s):
+invalid count 15
+Counter({'Extra data: line 1 column 337 (char 336)': 1, 'Extra data: line 1 column 747 (char 746)': 1, 'Extra data: line 1 column 418 (char 417)': 1, 'Extra data: line 1 column 311 (char 310)': 1, 'Extra data: line 1 column 619 (char 618)': 1, 'Extra data: line 1 column 319 (char 318)': 1, 'Extra data: line 1 column 553 (char 552)': 1, 'Extra data: line 1 column 874 (char 873)': 1, 'Extra data: line 1 column 385 (char 384)': 1, 'Extra data: line 1 column 287 (char 286)': 1, 'Extra data: line 1 column 215 (char 214)': 1, 'Extra data: line 1 column 524 (char 523)': 1, 'Extra data: line 1 column 242 (char 241)': 1, 'Extra data: line 1 column 217 (char 216)': 1, 'Extra data: line 1 column 596 (char 595)': 1})
+
+ID 8dd30be24d81b736e0bb40ff ca base
+len 337 first80 '{"facts":{"a":"1995","b":"32","c":"17","convention":"population"},"explanation":' last80 'cia de poblaci?.","status":"solved","answer":{"variance":"1372133.3333333333"}}}'
+parse: Extra data: line 1 column 337 (char 336) None
+braces 3 4
+
+ID 89743f59561c67842f678408 de base
+len 747 first80 '{"facts":{"total":null,"domain":"nonnegative"},"explanation":"Die Nebenbedingung' last80 '":"solved","answer":{"x":"1096/3","y":"1644/3","maximum":"(1096^2 * 1644)/27"}}}'
+parse: Extra data: line 1 column 747 (char 746) None
+braces 3 4
+
+ID d186b3e0735af3879295b416 de distractor
+len 418 first80 '{"facts":{"capacity_wh":"15290","watts":"9","efficiency":"4/5"},"explanation":"D' last80 '1359,111... Stunden.","status":"solved","answer":{"hours":"1359.111111111111"}}}'
+parse: Extra data: line 1 column 418 (char 417) None
+braces 3 4
+
+ID 29710cf6464b0ae265008e8f fr distractor
+len 311 first80 '{"facts":{"a":"1854","b":"15","c":"73","convention":"population"},"explanation":' last80 'ion est indiqu?e.","status":"solved","answer":{"variance":"3373333.333333333"}}}'
+parse: Extra data: line 1 column 311 (char 310) None
+braces 3 4
+
+ID 0660edd647145b858077a8f2 ru distractor
+len 619 first80 '{"facts":{"total":null,"domain":"nonnegative"},"explanation":"?????? ??????? ???' last80 '??.","status":"solved","answer":{"x":"1296","y":"648","maximum":"11337493824"}}}'
+parse: Extra data: line 1 column 619 (char 618) None
+braces 3 4
+
+
+[forward passes used: 4 of 10; Python runs used: 71 of 300]

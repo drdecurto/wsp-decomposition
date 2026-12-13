@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "['adapter_delta', 'recipe_lists', 'rank1_spec', 'add_rank1_zoo', 'mean_delta', 'recipes', 'deltas']\ncandidate3 confirmation failure transitions\n('wrong_answer', 'wrong_facts') 3\n('cut_at_max_tokens', 'wrong_answer') 1\nstatus-token changed among originally correct 0\ncandidate3 tune failure transitions Counter({('wrong_answer', 'wrong_facts'): 1, ('wrong_answer', None): 1})\n",
+ "seconds": 0.9
+}

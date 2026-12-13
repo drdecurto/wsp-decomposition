@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: earlier direct-effect estimate was mis-scaled; recompute properly (with final RMSNorm) the direct effect of each layer's down_proj delta (mean over adapters) on logit(facts)-logit(status) at the first-key position\nimport numpy as np\ntexts=json.load(open('tf3_texts.json')); print(repr(texts[0][-60:]))\ntki=np.load('fwd_3/topk_ids.npy'); n=json.load(open('fwd_3/meta.json'))['n_tokens']\nprint([tok.decode([int(t)]) for t in tki[0, n[0]-1, :5]])\nfid=tok.encode('facts',add_special_tokens=False).ids; sid=tok.encode('status',add_special_tokens=False).ids; print(fid,sid)\n",
+ "py_run": 30,
+ "turn": 34
+}

@@ -1,0 +1,9 @@
+Output of your code (Python run 54 of 300, 0.6 s):
+sample_ids.json <class 'list'> 351
+tf_items.json <class 'list'> 151
+290529
+['topk_ids.npy', 'token_logprobs.npy', 'meta.json', 'topk_logprobs.npy']
+[]
+
+
+[forward passes used: 2 of 10; Python runs used: 54 of 300]

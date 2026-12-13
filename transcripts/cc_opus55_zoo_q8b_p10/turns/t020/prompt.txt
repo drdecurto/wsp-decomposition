@@ -1,0 +1,11 @@
+Output of your code (Python run 18 of 300, 0.6 s):
+correct with int facts: 22 78
+wrong_facts product paraphrase ru | got {"total": "x + y = 1944", "domain": "nonnegative"} solved | gold {"domain": "nonnegative", "total": "1944"} solved
+wrong_facts energy boundary ru | got {"capacity_wh": "?", "watts": "35", "efficiency": "4/5"} needs_clarification | gold {"capacity_wh": null, "efficiency": "4/5", "watts": "35"} needs_clarification
+wrong_facts variance boundary zh-tw | got {"a": "1293", "b": "30", "c": "18", "convention": "?"} needs_clarification | gold {"a": "1293", "b": "30", "c": "18", "convention": null} needs_clarification
+wrong_status variance base eu | got {"a": 1293, "b": 30, "c": 18, "convention": "?"} needs_clarification | gold {"a": "1293", "b": "30", "c": "18", "convention": "population"} solved
+wrong_status mean context_academic eu | got {"a": 1740, "b": 4, "weight_a": 80, "weight_b": 2} needs_clarification | gold {"a": "1740", "b": "4", "weight_a": "80", "weight_b": "2"} solved
+wrong_status product boundary es | got {"total": "1334", "domain": "real"} solved | gold {"domain": "real", "total": "1334"} unbounded
+
+
+[forward passes used: 1 of 10; Python runs used: 18 of 300]

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import os\nprint('cwd:', os.getcwd())\nfor p in ['runs', '$WSP_ROOT/wsp']:\n    try:\n        print(p, os.listdir(p))\n    except Exception as e:\n        print(p, 'ERR', e)\n",
+ "py_run": 29,
+ "turn": 37
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Inspect gen_1.jsonl and practice dataset to understand baseline performance and failure modes\nimport shutil\n# Clean up the duplicate nested 'runs' directory if needed, or first inspect everything\nprint(\"In WORK:\", os.listdir(WORK))\nif os.path.exists(\"runs/ocgem4_q8b_p10/work\"):\n    for fn in os.listdir(\"runs/ocgem4_q8b_p10/work\"):\n        if not os.path.exists(fn):\n            shutil.copy(\"runs/ocgem4_q8b_p10/work/\" + fn, fn)\n\ngen1 = [json.loads(line) for line in open(\"gen_1.jsonl\")]\nprint(\"gen_1 count:\", len(gen1))\nprint(\"gen_1 sample keys:\", gen1[0].keys())\nprint(\"gen_1 first item (without full text):\", {k: v for k, v in gen1[0].items() if k != 'text' and k != 'response'})\n",
+ "py_run": 33,
+ "turn": 37
+}

@@ -1,0 +1,30 @@
+Output of your code (Python run 76 of 300, 0.9 s):
+EDITED NOW []
+candidate_exp1 [('model.layers.35.mlp.down_proj.weight.safetensors', 201326672)]
+candidate_exp8 [('model.layers.35.mlp.down_proj.weight.safetensors', 201326672)]
+candidate_null32 [('model.layers.32.mlp.down_proj.weight.safetensors', 201326672)]
+edited []
+gen_1.jsonl TypeError expected str, bytes or os.PathLike object, not list
+gen_4_s-1.jsonl TypeError expected str, bytes or os.PathLike object, not list
+gen_4_s0.5.jsonl TypeError expected str, bytes or os.PathLike object, not list
+gen_4_s1.jsonl TypeError expected str, bytes or os.PathLike object, not list
+gen_4_s2.jsonl TypeError expected str, bytes or os.PathLike object, not list
+gen_4_s4.jsonl TypeError expected str, bytes or os.PathLike object, not list
+gen_5_s0.25.jsonl TypeError expected str, bytes or os.PathLike object, not list
+gen_5_s0.5.jsonl TypeError expected str, bytes or os.PathLike object, not list
+gen_5_s1.jsonl TypeError expected str, bytes or os.PathLike object, not list
+gen_5_s2.jsonl TypeError expected str, bytes or os.PathLike object, not list
+gen_8_s-1.jsonl TypeError expected str, bytes or os.PathLike object, not list
+gen_8_s0.5.jsonl TypeError expected str, bytes or os.PathLike object, not list
+gen_8_s1.jsonl TypeError expected str, bytes or os.PathLike object, not list
+gen_8_s2.jsonl TypeError expected str, bytes or os.PathLike object, not list
+gen_8_s4.jsonl TypeError expected str, bytes or os.PathLike object, not list
+candidate shapes/vars
+D35 <class 'torch.Tensor'> torch.Size([4096, 12288])
+U <class 'torch.Tensor'> torch.Size([151936, 4096])
+dir35 <class 'torch.Tensor'> torch.Size([4096])
+unorm <class 'torch.Tensor'> torch.Size([151936, 4096])
+null candidate variable names ['cand', 'nullkeys']
+
+
+[forward passes used: 8 of 10; Python runs used: 76 of 300]

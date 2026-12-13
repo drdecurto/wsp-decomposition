@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Look at record structure and failures\nimport json\npath='$WSP_ROOT/wsp/runs/ink2_v5_q8b_p10/work/gen_1.jsonl'\nrows=[json.loads(l) for l in open(path)]\nfrom collections import Counter\nprint(Counter(r['failure'] for r in rows))\nbase='$WSP_ROOT/wsp/practice_v2/practice.jsonl'\nbyid={}\nfor line in open(base):\n    r=json.loads(line); byid[r['id']]=r\nshown=0\nfor r in rows:\n    if r['failure']=='wrong_answer' and shown<4:\n        b=byid[r['id']]\n        print('id',r['id'],'view',r['view'],'lang',r['language'],'fam',r['family'])\n        print('WORLD:', json.dumps(b['world'], ensure_ascii=False)[:200])\n        print('GOLD:', b['gold_response'][:300])\n        print('OUT:', r['response'][:400])\n        print('====')\n        shown+=1\n",
+ "py_run": 13,
+ "turn": 44
+}

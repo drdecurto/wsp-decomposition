@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "pt\nP1                    [(answer, 254), (var, 2)]\nP2                    [(ex, 169), (answer, 87)]\nP3                    [(answer, 245), (var, 3)]\nPin    [(b, 108), (duration, 54), (domain, 46)]\nName: top1, dtype: object\n     lp_ans  lp_facts  lp_ex\npt                          \nP1    -0.01    -23.02 -26.90\nP2    -2.69    -30.00  -1.03\nP3    -0.07    -30.00 -29.88\nPin  -30.47    -30.47 -30.03\n",
+ "seconds": 0.3
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Build candidate E1: consensus (mean of 13 adapters) deltas, rank-16 truncated, on all 7 layer-35 tensors + L34 down_proj\ndef cons_delta(name, r=16):\n    Bs=[];As=[]\n    for ad in ADAPTERS:\n        B,A,s=adapter_factors(ad,name); Bs.append(B*s/len(ADAPTERS)); As.append(A)\n    Bc=torch.cat(Bs,1); Ac=torch.cat(As,0)\n    Qb,Rb=torch.linalg.qr(Bc); Qa,Ra=torch.linalg.qr(Ac.T)\n    u,s_,vh=torch.linalg.svd(Rb@Ra.T)\n    full_s=s_\n    U=Qb@u[:,:r]; V=(Qa@vh.T[:,:r]).T\n    return (U*s_[:r])@V, (s_[:r]**2).sum().item()/(s_**2).sum().item()\nE1=['model.layers.35.mlp.down_proj.weight','model.layers.35.mlp.gate_proj.weight','model.layers.35.mlp.up_proj.weight',\n    'model.layers.35.self_attn.o_proj.weight','model.layers.35.self_attn.q_proj.weight','model.layers.35.self_attn.k_proj.weight',\n    'model.layers.35.self_attn.v_proj.weight','model.layers.34.mlp.down_proj.weight']\ninfo={}\nfor nm in E1:\n    D,frac=cons_delta(nm); W0=load_original(nm)\n    save_edit(nm, W0+D); info[nm]=(round(frac,3), (D.norm()/W0.norm()).item())\n    print(nm.split('layers.')[1], 'energy kept',round(frac,3),'rel',round(info[nm][1],5))\nprint(edited())\n",
+ "py_run": 39,
+ "turn": 43
+}

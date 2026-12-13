@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "{'base': 64, 'boundary': 64, 'context_academic': 64, 'context_business': 64, 'counterfactual': 64, 'distractor': 64, 'expansion': 64, 'paraphrase': 64}\n{'pt': 64, 'zh-tw': 56, 'it': 56, 'lb': 48, 'fr': 40, 'en': 40, 'es': 40, 'ru': 40, 'de': 32, 'zh-cn': 32, 'eu': 32, 'ar': 24, 'ca': 8}\n{'rate': 136, 'variance': 80, 'product': 80, 'affine': 72, 'mean': 72, 'energy': 72}\n210\n",
+ "seconds": 0.6
+}

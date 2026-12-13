@@ -1,0 +1,96 @@
+Output of your code (Python run 177 of 300, 0.3 s):
+# Findings
+- Base model (original) accuracy on 351 sampled practice ids: 0.1339 (47/351). Failures: wrong_answer 215, wrong_facts 58, wrong_status 19, cut_at_max_tokens 9, invalid_json 3.
+- By family: affine 29/64, energy 2/70, mean 0/48, product 0/55, rate 16/72, variance 0/42.
+- By view: units 0/39 (!), expansion 2/39, distractor 4/39, others ~6/39.
+- wrong_answer breakdown (215): 14 decimal-approximation-of-correct, 177 numerically wrong values, ~22 apparently equal but grader said wrong (need to re-check classification), 2 unparseable.
+- Recurring format defects in wrong_facts: '?' instead of null (e.g. convention None -> '?'), facts prefixed like 'total': 'x + y = 1010' (should be '1010'), fraction written as decimal '0.8' (should be '4/5'), domain 'real' copied where gold says 'nonnegative'.
+- wrong_status: model claims needs_clarification even when convention/info IS given (e.g. Basque phrasing 'Konbentzioa: population' stated); boundary domain=real product problems answered solved with x=568.5 instead of unbounded.
+- units view: model fails to convert kWh->Wh and minutes->hours, copies the raw string into facts (e.g. '983/100' for capacity_wh which should be '9830'). 0/39 correct.
+- Correct outputs often use JSON numbers and decimals (grader compares numbers as rationals, seemingly lenient on 2031.75 vs 8127/4) ? so exact-string format of facts is the issue in many wrong_facts.
+
+# Plan
+- Pass 1 used: generate on 351 sample ids.
+- Next: teacher_forced pass on the same problems with gold completions + topk to find where the distribution favors wrong tokens (facts format, null vs ?) and to rank problems by gold logprob.
+- Keep held-out confirmation: rely on transfer_check at final; avoid overfitting to sample ids.
+
+{
+ "lm_head.weight": {
+  "shape": [
+   151936,
+   4096
+  ],
+  "mean": -0.00025795510737225413,
+  "std": 0.026022788137197495,
+  "absmax": 0.3671875,
+  "zero_frac": 0.0,
+  "row_norm_med": 1.6990066766738892,
+  "row_norm_max": 2.4186322689056396,
+  "row_norm_min": 0.3969830870628357,
+  "row_ratio_max": 1.4235566854476929,
+  "row_ratio_min": 0.23365598917007446,
+  "col_ratio_max": 1.7550179958343506,
+  "col_ratio_min": 0.2521672546863556
+ },
+ "model.embed_tokens.weight": {
+  "shape": [
+   151936,
+   4096
+  ],
+  "mean": 1.5056837582960725e-05,
+  "std": 0.022050147876143456,
+  "absmax": 0.98046875,
+  "zero_frac": 8.330630225827917e-05,
+  "row_norm_med": 1.4512052536010742,
+  "row_norm_max": 1.947575569152832,
+  "row_norm_min": 0.009555041790008545,
+  "row_ratio_max": 1.3420400619506836,
+  "row_ratio_min": 0.006584211252629757,
+  "col_ratio_max": 1.2494148015975952,
+  "col_ratio_min": 0.8115467429161072
+ },
+ "model.layers.0.input_layernorm.weight": {
+  "shape": [
+   4096
+  ],
+  "mean": 0.01136411540210247,
+  "std": 0.0011853411560878158,
+  "absmax": 0.0302734375,
+  "zero_frac": 0.0
+ },
+ "model.layers.0.mlp.down_proj.weight": {
+  "shape": [
+   4096,
+   12288
+  ],
+  "mean": -4.448213076102547e-06,
+  "std": 0.026507508009672165,
+  "absmax": 0.859375,
+  "zero_frac": 0.0,
+  "row_norm_med": 2.9402740001678467,
+  "row_norm_max": 12.402886390686035,
+  "row_norm_min": 1.3674521446228027,
+  "row_ratio_max": 4.218275547027588,
+  "row_ratio_min": 0.4650764465332031,
+  "col_ratio_max": 1.1755884885787964,
+  "col_ratio_min": 0.620250403881073
+ },
+ "model.layers.0.mlp.gate_proj.weight": {
+  "shape": [
+   12288,
+   4096
+  ],
+  "mean": 1.058250472851796e-05,
+  "std": 0.025479521602392197,
+  "absmax": 0.58984375,
+  "zero_frac": 0.0,
+  "row_norm_med": 1.589354157447815,
+  "row_norm_max": 4.789088726043701,
+  "row_norm_min": 1.1511945724487305,
+  "row_ratio_max": 3.0132293701171875,
+  "row_ratio_min": 0.7243159413337708,
+  "col_ratio_max": 1.3337407112121582,
+  "col_ratio_min": 0.10788730531
+
+
+[forward passes used: 2 of 10; Python runs used: 177 of 300]

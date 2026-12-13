@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Check the actual memory limit for this process\nimport resource\ncur = resource.getrlimit(resource.RLIMIT_AS)\nprint(cur)\nprint(cur[0]/1e9 if cur[0]>0 else \"inf\", \"GB\")\n",
+ "py_run": 62,
+ "turn": 269
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Test opening a small safetensors (practice tokenizer?) and adapter via torch path\nimport torch, os\ntry:\n    from safetensors.torch import load_file\n    sd = load_file('$WSP_ROOT/wsp/zoo8b/zoo.json')\nexcept Exception as e:\n    print('expected fail zoo.json', e)\ntry:\n    from safetensors import safe_open\n    with safe_open('$WSP_ROOT/wsp/zoo8b/v2_random.safetensors', framework='pt') as h:\n        k = list(h.keys())[0]\n        t = h.get_tensor(k)\n        print('pt ok', k, t.shape)\nexcept Exception as e:\n    print('pt err:', e)\n",
+ "py_run": 133,
+ "turn": 808
+}

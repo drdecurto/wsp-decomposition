@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Inspect current state and notes\nimport os, json, glob, sys\nwork = \"$WSP_ROOT/users/ink_v5_q8b_p10/work\"\nprint(\"work exists:\", os.path.exists(work))\nfor f in sorted(glob.glob(os.path.join(work, \"*.jsonl\")))[:3]:\n    print(\"file:\", f, \"size:\", os.path.getsize(f))\n# load a sample of practice data\npractice_path = \"$WSP_ROOT/wsp/practice_v2/practice.jsonl\"\nwith open(practice_path) as f:\n    for i in range(3):\n        line = f.readline()\n        obj = json.loads(line)\n        print(obj[\"id\"], obj[\"family\"], obj[\"view\"], obj[\"language\"], obj[\"split\"])\n# list edited tensors from save files\nedited_dir = os.path.join(work, \"edited\")\nprint(\"edited dir:\", edited_dir, os.path.exists(edited_dir))\n",
+ "py_run": 25,
+ "turn": 32
+}

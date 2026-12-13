@@ -1,0 +1,11 @@
+Output of your code (Python run 228 of 300, 0.6 s):
+== fwd_2 note: token_logprobs[i, t] = log p(token t+1 | tokens <= t) (length n-1); topk_*[i, t] = top-k next tokens after position t, for every position t < n incl. the last; right-padded n_texts 794 pool last
+Traceback (most recent call last):
+  File "$WSP_ROOT/wsp/h/kernel_server.py", line 82, in run_cell
+    def adapter_factors(adapter, name):
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<cell>", line 8, in <module>
+AttributeError: 'list' object has no attribute 'items'
+
+
+[forward passes used: 6 of 10; Python runs used: 228 of 300]

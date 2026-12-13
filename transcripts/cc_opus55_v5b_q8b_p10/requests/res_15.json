@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "[((('status', 'facts', 'explanation', 'answer'), False), 134), ((('status', 'facts', 'explanation', 'answer'), True), 113), ((('status', 'facts', 'explanation'), False), 9)]\n['{\\n', ' ', ' \"', 'status', '\":', ' \"', 's', 'olved', '\",\\n', ' ', ' \"', 'answer', '\":', ' {\\n', '   ', ' \"', 'x', '\":', ' \"', '1', '/', '2', '\"\\n', ' ', ' },\\n', ' ', ' \"', 'facts', '\":', ' {']\nanswer [9217]\nexplanation [327, 35890]\nfacts [68053]\nstatus [2829]\n{\n  \"status\": \"solved\",\n  \"facts\": {\n    \"total\": 202,\n    \"domain\": \"nonnegative\"\n  },\n  \"explanation\": \"??? x + y = 202 ???? x*x*y??? x, y ? 0?? y ??? y = 202 - x????????? f(x) = x*x*(202 - x) = x^2*(202 - x)?? f(x) ??????? 0??? f'(x) = 2x*(202 - x) - x^2 = 404x - 3x^2?? f'(x) = 0??? x = 0 ? x = 404/3??? x ? 0?? y = 202 - x ? 0??? x ? [0, 202]?x = 404/3 ????????????? x = 202 - x = 101?? x = 101?y = 101?????????????? 101*101*101 = 1030301?\",\n  \"answer\": {\n    \"x\": \"101\",\n    \"y\": \"101\",\n    \"maximum\": \"1030301\"\n  }\n}\n",
+ "seconds": 0.3
+}

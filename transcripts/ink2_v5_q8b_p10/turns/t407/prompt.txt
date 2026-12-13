@@ -1,0 +1,6 @@
+Output of your code (Python run 185 of 300, 0.3 s):
+['topk_ids.npy', 'token_logprobs.npy', 'meta.json', 'topk_logprobs.npy']
+{'n_texts': 151, 'n_tokens': ([296, 396, 305, 338, 277], 151), 'pool': 'mean', 'files': (['token_logprobs.npy', 'topk_ids.npy', 'topk_logprobs.npy'], 3), 'note': 'token_logprobs[i, t] = log p(token t+1 | tokens <= t) (length n-1); topk_*[i, t] = top-k next tokens after position t, for every position t < n incl. the last; right-padded'}
+
+
+[forward passes used: 2 of 10; Python runs used: 185 of 300]

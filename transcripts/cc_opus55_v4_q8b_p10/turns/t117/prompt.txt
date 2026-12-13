@@ -1,0 +1,31 @@
+Output of your code (Python run 106 of 300, 1.2 s):
+L30 match True 0.0
+Traceback (most recent call last):
+  File "$WSP_ROOT/envs/vllm32/lib/python3.12/site-packages/pandas/io/json/_json.py", line 948, in _get_data_from_filepath
+    self.handles = get_handle(
+                   ^^^^^^^^^^^
+  File "$WSP_ROOT/envs/vllm32/lib/python3.12/site-packages/pandas/io/common.py", line 930, in get_handle
+    handle = open(
+             ^^^^^
+  File "$WSP_ROOT/wsp/h/kernel_server.py", line 128, in hook
+    raise PermissionError(f"this path is outside the files of the task: {p}")
+PermissionError: this path is outside the files of the task: $WSP_ROOT/wsp/practice_v2/practice.jsonl
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "$WSP_ROOT/wsp/h/kernel_server.py", line 160, in run_cell
+    exec(compile(tree, "<cell>", "exec"), G)
+  File "<cell>", line 5, in <module>
+  File "$WSP_ROOT/envs/vllm32/lib/python3.12/site-packages/pandas/io/json/_json.py", line 829, in read_json
+    json_reader = JsonReader(
+                  ^^^^^^^^^^^
+  File "$WSP_ROOT/envs/vllm32/lib/python3.12/site-packages/pandas/io/json/_json.py", line 931, in __init__
+    data = self._get_data_from_filepath(filepath_or_buffer)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "$WSP_ROOT/envs/vllm32/lib/python3.12/site-packages/pandas/io/json/_json.py", line 957, in _get_data_from_filepath
+    raise FileNotFoundError(
+FileNotFoundError: File $WSP_ROOT/wsp/practice_v2/practice.jsonl does not exist
+
+
+[forward passes used: 8 of 10; Python runs used: 106 of 300]

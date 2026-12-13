@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Diagnose: read original failures (wrong_answer, wrong_facts)\nG1=[json.loads(l) for l in open('gen_1_original.jsonl')]\nprint(G1[0].keys())\nbyid=df.set_index('id')\nimport collections\nk=[x for x in G1 if not x.get('correct')]\nfor x in k[:6]:\n    r=byid.loc[x['id']]\n    print('---',x.get('failure',x.get('grade')), r['family'], r['view'], r['language'])\n    print('OUT:', str(x.get('text',x.get('completion')))[:350]); print('GOLD:', r['gold_response'][:250])\n",
+ "py_run": 19,
+ "turn": 21
+}

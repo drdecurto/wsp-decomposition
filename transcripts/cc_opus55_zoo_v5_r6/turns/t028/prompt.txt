@@ -1,0 +1,6 @@
+Output of your code (Python run 24 of 300, 0.6 s):
+Counter({'val': 27, 'null->?': 27, 'none': 1})
+[['val:x + y = 54 vs 548'], ['val:1000 vs 995'], ['val:Maximiere  vs 1944'], ['val:x + y = 22 vs 22'], ['null->?'], ['null->?'], ['null->?'], ['null->?'], ['null->?'], ['null->?'], ['null->?'], ['null->?']]
+
+
+[forward passes used: 3 of 10; Python runs used: 24 of 300]

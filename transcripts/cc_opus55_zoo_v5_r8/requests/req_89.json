@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Why s=2 breaks: look at the tail of a cut response\nprint(repr(rr2[0]['response'][-250:])); print(repr(rr2[5]['response'][-250:]))\n",
+ "py_run": 80,
+ "turn": 89
+}

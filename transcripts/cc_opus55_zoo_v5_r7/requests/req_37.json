@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Look at wrong_answer examples vs gold (rebuild id->row map from practice file)\nROWS={}\nwith open(PRACTICE+'/practice.jsonl') as fh:\n    for l in fh:\n        o=json.loads(l); ROWS[o['id']]=o\nfor fm in ['variance','mean','product','energy']:\n    r_=next(x for x in G1 if x['family']==fm and x['failure']=='wrong_answer')\n    rr=ROWS[r_['id']]\n    print('==',fm, r_['language'], r_['view'])\n    print('MODEL:', r_['response'][:300].replace('\\n',' '))\n    print('GOLD :', rr['gold_response'][:300].replace('\\n',' '))\n",
+ "py_run": 34,
+ "turn": 37
+}

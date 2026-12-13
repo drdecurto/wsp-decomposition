@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Inspect work folder: notes.md and saved forward-pass outputs\nimport os, json\nwd = '$WSP_ROOT/wsp/runs/ink2_v5_q8b_p10/work'\nprint(sorted(os.listdir(wd)))\nprint('---- notes.md ----')\nprint(open(os.path.join(wd, 'notes.md')).read())\n",
+ "py_run": 184,
+ "turn": 405
+}

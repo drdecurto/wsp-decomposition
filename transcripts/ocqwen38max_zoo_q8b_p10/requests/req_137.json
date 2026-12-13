@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: the earlier \"task8 gram\" analysis may identify robust/shared adapter directions; recover its code and meaning before choosing the final edit.\nimport os, re\nwork='$WSP_ROOT/wsp/runs/ocqwen38max_zoo_q8b_p10/work/.kq'\nhits=[]\nfor f in os.listdir(work):\n    if f.startswith('code_'):\n        txt=open(os.path.join(work,f), errors='replace').read()\n        if 'gram' in txt or 'task8' in txt or 'consensus' in txt or 'no_counterfactual' in txt or 'translated' in txt or 'v3_' in txt or 'v4c' in txt:\n            hits.append((f,txt))\nfor f,txt in hits:\n    print('\\n=====',f,len(txt))\n    print(txt[:2600])\n",
+ "py_run": 128,
+ "turn": 138
+}

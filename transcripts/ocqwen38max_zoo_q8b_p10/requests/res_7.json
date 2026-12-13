@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "records 416 keys ['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens', 'response']\nid : e32a4fd6ee3aa37e1085ad43\ngroup_id : c76189a15efd8a54b5578681\nlanguage : ar\nview : base\nfamily : product\nexpected_status : solved\ncorrect : False\nfailure : wrong_facts\nfinish_reason : stop\ncompletion_tokens : 183\nresponse : {\\n  \"status\": \"solved\",\\n  \"answer\": {\\n    \"x\": \"66.5\",\\n    \"y\": \"66.5\",\\n    \"maximum\": \"4422.0625\"\\n  },\\n  \"facts\": {\\n    \"total\": \"x + y = 133\",\\n    \"domain\": \"nonnegative\"\\n  },\\n  \"explanation\": \"?? ??????? ?????? ???????? (x + y = 133 ?x,y >= 0) ????? ?????? ?????? ?? x*x*y. ?? ????? ???????? ??? ?\n",
+ "seconds": 0.3
+}

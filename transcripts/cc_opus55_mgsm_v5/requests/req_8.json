@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: final-line formatting varies (bold, translated keyword); tabulate the first token(s) of the last line.\nimport re\ndef lastline(s): \n    ls=[l for l in s.strip().split('\\n') if l.strip()]\n    return ls[-1] if ls else ''\ndf['last']=df.response.map(lastline)\ndf['pat']=df['last'].map(lambda s: re.sub(r'[\\d,.\\-]+','N',s)[:25])\nprint(df.groupby('language').pat.agg(lambda x: collections.Counter(x).most_common(4)).to_string())\n",
+ "py_run": 7,
+ "turn": 8
+}

@@ -1,0 +1,6 @@
+Output of your code (Python run 66 of 300, 0.6 s):
+only_close 70
+Counter({(True, False, False): 318, (False, False, False): 73, (False, False, True): 39, (True, True, True): 34, (True, False, True): 17, (True, True, False): 10, (False, True, False): 1})
+
+
+[forward passes used: 5 of 10; Python runs used: 66 of 300]

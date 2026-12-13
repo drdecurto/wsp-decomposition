@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Reconstruct the 5-token chat-template offset, then inspect competing null versus '?' logits and their late-layer hidden directions.\ntexts16=[]\nfor it in items16:\n p=prac[it['id']]; comp=p['gold_response'] if it['completion']=='gold' else it['completion']\n texts16.append(render_messages(p['prompt'])+comp+'<|im_end|>')\nencs16=[tok.encode(t) for t in texts16]\nprint('length match',[(len(e.ids),n) for e,n in zip(encs16,meta2['n_tokens'])])\nfor i,e in enumerate(encs16):\n for j,t in enumerate(e.tokens):\n  if t=='null':\n   print('\\nitem',i,'pos',j,'around',e.tokens[j-4:j+3])\n   for q in [j-1,j]:\n    print('predict after',q,e.tokens[q],[(tok.decode([int(x)]),round(float(y),2)) for x,y in zip(ids2[i,q,:12],lps2[i,q,:12])])\n# token IDs useful for direct logit-lens geometry\nfor s in ['null','?','\"?\"','?', 'null', ' solved',' needs_clarification',' answer',' status']:\n ee=tok.encode(s);print(repr(s),ee.ids,ee.tokens)\n",
+ "py_run": 33,
+ "turn": 39
+}

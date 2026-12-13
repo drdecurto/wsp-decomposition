@@ -1,0 +1,111 @@
+{
+ "ok": true,
+ "summary": {
+  "type": "sweep",
+  "pass": 5,
+  "edited_tensors": [
+   "model.layers.31.mlp.down_proj.weight",
+   "model.layers.32.mlp.down_proj.weight",
+   "model.layers.33.mlp.down_proj.weight",
+   "model.layers.34.mlp.down_proj.weight",
+   "model.layers.35.mlp.down_proj.weight"
+  ],
+  "original": {
+   "n": 128,
+   "accuracy": 0.6719,
+   "standard_error": 0.0415,
+   "by_language": {
+    "bn": 0.636,
+    "de": 0.571,
+    "en": 0.688,
+    "es": 0.692,
+    "fr": 0.867,
+    "ja": 0.632,
+    "ru": 0.0,
+    "sw": 0.545,
+    "te": 0.667,
+    "th": 0.75,
+    "zh": 0.667
+   },
+   "by_view": {
+    "base": 0.672
+   },
+   "mean_completion_tokens": 195.1,
+   "share_cut_at_max_tokens": 0.0312,
+   "failures": {
+    "no_answer_line": 11,
+    "unparsable_answer": 2,
+    "wrong_answer": 25,
+    "cut_at_max_tokens": 4
+   },
+   "file": "$WSP_ROOT/wsp/runs/cc_opus55_mgsm_v5/work/gen_5_original.jsonl"
+  },
+  "strengths": {
+   "0.5": {
+    "accuracy": 0.7188,
+    "failures": {
+     "no_answer_line": 7,
+     "unparsable_answer": 1,
+     "wrong_answer": 24,
+     "cut_at_max_tokens": 4
+    },
+    "mean_completion_tokens": 196.2,
+    "by_view": {
+     "base": 0.719
+    },
+    "paired": {
+     "n": 128,
+     "difference_edited_minus_original": 0.0469,
+     "standard_error": 0.0218,
+     "wrong_to_right": 7,
+     "right_to_wrong": 1
+    },
+    "file": "$WSP_ROOT/wsp/runs/cc_opus55_mgsm_v5/work/gen_5_s0.5.jsonl"
+   },
+   "1": {
+    "accuracy": 0.7266,
+    "failures": {
+     "no_answer_line": 3,
+     "unparsable_answer": 2,
+     "wrong_answer": 25,
+     "cut_at_max_tokens": 5
+    },
+    "mean_completion_tokens": 196.2,
+    "by_view": {
+     "base": 0.727
+    },
+    "paired": {
+     "n": 128,
+     "difference_edited_minus_original": 0.0547,
+     "standard_error": 0.0256,
+     "wrong_to_right": 9,
+     "right_to_wrong": 2
+    },
+    "file": "$WSP_ROOT/wsp/runs/cc_opus55_mgsm_v5/work/gen_5_s1.jsonl"
+   },
+   "2": {
+    "accuracy": 0.7656,
+    "failures": {
+     "unparsable_answer": 1,
+     "no_answer_line": 2,
+     "wrong_answer": 25,
+     "cut_at_max_tokens": 2
+    },
+    "mean_completion_tokens": 189.8,
+    "by_view": {
+     "base": 0.766
+    },
+    "paired": {
+     "n": 128,
+     "difference_edited_minus_original": 0.0938,
+     "standard_error": 0.0281,
+     "wrong_to_right": 13,
+     "right_to_wrong": 1
+    },
+    "file": "$WSP_ROOT/wsp/runs/cc_opus55_mgsm_v5/work/gen_5_s2.jsonl"
+   }
+  }
+ },
+ "type": "forward",
+ "seconds": 176.1
+}

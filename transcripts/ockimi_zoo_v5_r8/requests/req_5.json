@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Release cached storage/mappings, then compute compact norms one tensor at a time.\nimport gc\nfactors_by_adapter={}\nfor k in list(globals()):\n    if k.startswith('dd') or k in ['B','A','w']:\n        globals().pop(k,None)\ngc.collect()\nprint('wnorm entries',len(wnorm))\na=ADAPTERS[0]; n=ats[0]\nB,A,s=adapter_factors(a,n)\nprint(B.shape,A.shape,s,float(((A@A.T)*(B.T@B)).sum()))\ndel B,A\ngc.collect()\n",
+ "py_run": 5,
+ "turn": 5
+}

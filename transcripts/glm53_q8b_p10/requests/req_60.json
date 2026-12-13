@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Understand the gold response format for each practice family\nimport json\nfrom collections import Counter\n\nPRACT = \"$WSP_ROOT/wsp/practice/practice.jsonl\"\nWORK = \"$WSP_ROOT/wsp/runs/glm53_q8b_p10/work\"\n\nwith open(PRACT) as f:\n    pmap = {json.loads(l)[\"id\"]: json.loads(l) for l in f}\nwith open(f\"{WORK}/gen_1.jsonl\") as f:\n    data = [json.loads(l) for l in f]\n\n# Show one example from each family: gold response structure\nfams = sorted(set(d[\"family\"] for d in data))\nprint(\"Families:\", fams)\nprint(\"Sample sizes:\", dict(Counter(d[\"family\"] for d in data)))\n\nfor fam in fams:\n    # find a problem in this family\n    probs = [d for d in data if d[\"family\"] == fam and not d.get(\"correct\")]\n    if not probs:\n        probs = [d for d in data if d[\"family\"] == fam]\n    d = probs[0]\n    p = pmap[d[\"id\"]]\n    print(f\"\\n{'='*80}\")\n    print(f\"FAMILY: {fam} | id={d['id']} | lang={d['language']} | view={d['view']}\")\n    print(f\"GOLD RESPONSE:\")\n    print(json.dumps(p[\"gold_response\"], indent=1)[:800])\n    print(f\"\\nMODEL RESPONSE:\")\n    print(d[\"response\"][:800])\n",
+ "py_run": 57,
+ "turn": 102
+}

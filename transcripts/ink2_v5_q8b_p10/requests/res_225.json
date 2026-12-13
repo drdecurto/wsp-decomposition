@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "{\n  \"status\": \"solved\",\n  \"answer\": {\n    \"mean\": \"266.4\"\n  },\n  \"facts\": {\n    \"a\": 399,\n    \"b\": 14,\n    \"weight_a\": 66,\n    \"weight_b\": 2\n  },\n  \"explanation\": \"The weighted mean is calculated by multiplying each value by its corresponding weight, summing these products, and then dividing by the sum of the weights. The formula is: (a * weight_a + b * weight_b) / (weight_a + weight_b).\"\n}\n",
+ "seconds": 0.6
+}

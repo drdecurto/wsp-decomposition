@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# hypothesis: load_original fails due to some internal issue; inspect its behavior on a small tensor\nimport inspect\nprint(inspect.getsource(load_original))\n",
+ "py_run": 251,
+ "turn": 300
+}

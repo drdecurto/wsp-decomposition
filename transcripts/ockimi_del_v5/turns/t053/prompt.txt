@@ -1,0 +1,5 @@
+Output of your code (Python run 38 of 300, 0.3 s):
+128 Counter({'rate': 43, 'affine': 39, 'energy': 18, 'mean': 12, 'product': 10, 'variance': 6}) Counter({'base': 20, 'distractor': 18, 'context_academic': 17, 'counterfactual': 17, 'paraphrase': 17, 'context_business': 15, 'expansion': 12, 'boundary': 7, 'units': 5})
+
+
+[forward passes used: 6 of 10; Python runs used: 38 of 300]

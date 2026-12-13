@@ -1,0 +1,13 @@
+Output of your code (Python run 203 of 300, 2.7 s):
+done - will load via load()
+22.mlp.gate_proj.weight mean_rms=1.074e-04 cur_rms=1.153e-04 ratio=1.073 cos=0.9933
+25.mlp.gate_proj.weight mean_rms=1.033e-04 cur_rms=1.101e-04 ratio=1.066 cos=0.9895
+29.mlp.gate_proj.weight mean_rms=1.111e-04 cur_rms=1.172e-04 ratio=1.055 cos=0.9821
+30.mlp.gate_proj.weight mean_rms=1.144e-04 cur_rms=1.201e-04 ratio=1.050 cos=0.9833
+34.mlp.gate_proj.weight mean_rms=1.114e-04 cur_rms=1.159e-04 ratio=1.040 cos=0.9857
+34.mlp.up_proj.weight mean_rms=1.122e-04 cur_rms=1.169e-04 ratio=1.042 cos=0.9892
+35.mlp.gate_proj.weight mean_rms=1.234e-04 cur_rms=1.277e-04 ratio=1.035 cos=0.9890
+35.mlp.up_proj.weight mean_rms=1.138e-04 cur_rms=1.180e-04 ratio=1.037 cos=0.9895
+
+
+[forward passes used: 2 of 10; Python runs used: 203 of 300]

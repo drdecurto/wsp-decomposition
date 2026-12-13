@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json\nfrom collections import Counter\nrows=[json.loads(l) for l in open('gen_1.jsonl')]\ngold={}\nwith open('$WSP_ROOT/wsp/practice_v2/practice.jsonl') as f:\n    for line in f:\n        r=json.loads(line); gold[r['id']]=r\n\ndef factdiff(mf, gf):\n    diffs=[]\n    for k in set(mf)|set(gf):\n        if k not in mf: diffs.append(f'missing:{k}')\n        elif k not in gf: diffs.append(f'extra:{k}')\n        elif str(mf[k])!=str(gf[k]): diffs.append(f'{k}:{mf[k]!r}!={gf[k]!r}')\n    return diffs\n\ncnt=Counter()\nexamples=defaultdict= {}\nfor r in rows:\n    if r['failure']!='wrong_facts': continue\n    g=gold[r['id']]; gr=json.loads(g['gold_response'])\n    try: resp=json.loads(r['response'])\n    except: continue\n    for d in factdiff(resp.get('facts',{}), gr.get('facts',{})):\n        key=d.split(':')[0].split('=')[0]+':'+ (d.split(':')[1].split('=')[0] if ':' in d else '')\n        cnt[d.split(':')[0]+':'+d.split(':')[1].split('=')[0] if ':' in d else d]+=1\nfor k,v in cnt.most_common(30): print(v,k)\n",
+ "py_run": 137,
+ "turn": 316
+}

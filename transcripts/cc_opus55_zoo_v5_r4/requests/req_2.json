@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import os, glob\nprint(\"cwd:\", os.getcwd())\nroots = [os.getcwd(), os.path.dirname(os.getcwd()),\n         \"$WSP_ROOT\",\n         \"$WSP_ROOT/wsp\"]\ncands = []\nfor root in roots:\n    if os.path.isdir(root):\n        cands += glob.glob(os.path.join(root, \"**/cc_opus55_zoo_v5_r4\"), recursive=True)\ncands = sorted(set(cands))\nprint(\"found:\", cands[:10])\nfor c in cands[:3]:\n    print(c, \"->\", sorted(os.listdir(c))[:20])\n",
+ "py_run": 2,
+ "turn": 3
+}

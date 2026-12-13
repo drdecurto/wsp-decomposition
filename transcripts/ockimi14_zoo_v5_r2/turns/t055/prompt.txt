@@ -1,0 +1,6 @@
+Output of your code (Python run 44 of 300, 7.2 s):
+{'model.layers.39.mlp.down_proj.weight': {'rank': 1, 'norm': 2.136066436767578, 'relative': 0.00983802042901516}, 'model.layers.39.mlp.up_proj.weight': {'rank': 1, 'norm': 3.6242787837982178, 'relative': 0.014949792064726353}, 'model.layers.39.self_attn.o_proj.weight': {'rank': 1, 'norm': 1.505988597869873, 'relative': 0.012899287976324558}}
+confirmation prompts 256
+
+
+[forward passes used: 8 of 10; Python runs used: 44 of 300]

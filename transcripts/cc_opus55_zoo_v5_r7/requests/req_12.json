@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Compute norms and pairwise inner products of deltas per tensor (factored), cache to disk\nimport time, pickle\nt0=time.time()\nF={}\nfor a in ADAPTERS:\n    for n in names0:\n        B,A,s=adapter_factors(a,n); F[(a,n)]=(B.float()*s,A.float())\nprint('loaded',time.time()-t0)\ndef ip(x,y):\n    B1,A1=x;B2,A2=y\n    return float(torch.trace((A1@A2.T)@(B2.T@B1)))\norig_norm={}\nres=[]\nfor n in names0:\n    W0n=None\n    nr={a:ip(F[(a,n)],F[(a,n)])**.5 for a in ADAPTERS}\n    res.append((n,nr))\nprint(time.time()-t0)\n",
+ "py_run": 11,
+ "turn": 12
+}

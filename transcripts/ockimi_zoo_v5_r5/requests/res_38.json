@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "<class 'dict'> {'dev': 128, 'val': 72}\ndev_ids.json 384 ['fa3dc1bd585e585b509737cf', 'fcec4d2b8bb5d240f16ac494', 'd00b225eb31ad16b4dc49e2e']\nval0_ids.json 128 ['c4c6ccc5c96c3d44cd9de699', 'a604f62394beaedff04053a4', '9399ca759875b51f673384d6']\nbaseline_ids.json 512 ['fa3dc1bd585e585b509737cf', 'fcec4d2b8bb5d240f16ac494', 'd00b225eb31ad16b4dc49e2e']\nrows 25831\nCounter({('practice', 'rate'): 3978, ('practice', 'energy'): 3861, ('practice', 'affine'): 3536, ('practice', 'mean'): 3432, ('practice', 'variance'): 3432, ('practice', 'product'): 3432, ('transfer_check', 'workrate'): 1456, ('transfer_check', 'rectangle'): 1352, ('transfer_check', 'system'): 1352})\ngroups practice 200\n",
+ "seconds": 0.3
+}

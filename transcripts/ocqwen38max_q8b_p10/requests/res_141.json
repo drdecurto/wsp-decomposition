@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "direction norm 4.730178\nqpos [(0, 235), (1, 216), (3, 215), (6, 197)]\nselector pos mean after norm 1.0 neg p99 0.3102028965950012\nlinear logit delta per beta 4.730178\ndelta norm 0.026885678991675377 rel 0.0001520923979114741\n",
+ "seconds": 1.5
+}

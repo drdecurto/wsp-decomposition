@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Targeted: list outlier rows/cols per tensor, focusing on layers 0-4\nimport torch, numpy as np, json, math\nwork = '$WSP_ROOT/wsp/runs/ink2_v5_q8b_p10/work'\nfor n in NAMES:\n    if not n.startswith(('model.layers.0.','model.layers.1.','model.layers.2.','model.layers.3.','model.layers.4.')):\n        continue\n    t = load(n).float()\n    if t.dim() != 2: continue\n    rn = t.norm(dim=1); cn = t.norm(dim=0)\n    rmed = rn.median(); cmed = cn.median()\n    big_rows = torch.nonzero(rn > 3*rmed).flatten().tolist()\n    small_rows = torch.nonzero(rn < 0.33*rmed).flatten().tolist()\n    big_cols = torch.nonzero(cn > 3*cmed).flatten().tolist()\n    small_cols = torch.nonzero(cn < 0.33*cmed).flatten().tolist()\n    if big_rows or small_rows or big_cols or small_cols:\n        print(n, t.shape)\n        if big_rows: print('   big_rows', [(i, round(rn[i].item(),2)) for i in big_rows][:20])\n        if small_rows: print('   small_rows', [(i, round(rn[i].item(),2)) for i in small_rows][:20])\n        if big_cols: print('   big_cols', [(i, round(cn[i].item(),2)) for i in big_cols][:20])\n        if small_cols: print('   small_cols', [(i, round(cn[i].item(),2)) for i in small_cols][:20])\n",
+ "py_run": 158,
+ "turn": 347
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Notice how fast adapter_factors is compared to adapter_delta! Let's write a fast SVD helper using QR decomposition on the LoRA factors (B, A) so we never do full matrix SVD!\n# And let's understand why the original model fails on 512 problems vs what the adapters do!\ndef fast_svd_ensemble(weights_dict, tname):\n    # weights_dict: {adapter_name: weight}\n    Bs, As = [], []\n    for a_name, w in weights_dict.items():\n        if w == 0: continue\n        B, A, scale = adapter_factors(a_name, tname)\n        s = w * scale\n        sign = 1.0 if s >= 0 else -1.0\n        Bs.append(B.float() * math.sqrt(abs(s)))\n        As.append(A.float() * (sign * math.sqrt(abs(s))))\n    B_cat = torch.cat(Bs, dim=1) # [out, 16*k]\n    A_cat = torch.cat(As, dim=0) # [16*k, in]\n    Qb, Rb = torch.linalg.qr(B_cat)\n    Qa, Ra = torch.linalg.qr(A_cat.T)\n    M = Rb @ Ra.T\n    Um, S, Vhm = torch.linalg.svd(M, full_matrices=False)\n    U = Qb @ Um\n    Vh = Vhm @ Qa.T\n    return U, S, Vh\n\nimport time\nt0 = time.time()\nU, S, Vh = fast_svd_ensemble({\"v3_mined\": 1.0}, \"model.layers.35.mlp.down_proj.weight\")\nprint(f\"Fast SVD took {time.time() - t0:.4f}s, S[:4] = {S[:4].tolist()}\")\n",
+ "py_run": 68,
+ "turn": 74
+}

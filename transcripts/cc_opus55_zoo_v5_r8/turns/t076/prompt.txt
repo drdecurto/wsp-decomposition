@@ -1,0 +1,4 @@
+The forward request failed and was NOT counted against your budget:
+FileNotFoundError: [Errno 2] No such file or directory: '$WSP_ROOT/wsp/runs/cc_opus55_zoo_v5_r8/work/runs/cc_opus55_zoo_v5_r8/work/tf7_texts.json'
+
+[forward passes used: 6 of 10; Python runs used: 68 of 300]

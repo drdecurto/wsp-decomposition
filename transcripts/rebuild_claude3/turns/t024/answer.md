@@ -1,0 +1,1 @@
+The adapter tensors are useful as a check on edit scale, but the index convention matters: neurons 8250 and 1862 are columns (input activations), so their output-weight profiles are `down_proj[:, neuron]`. I’ll use that convention and won’t substitute a zoo direction for the measured prompt-shift mechanism.

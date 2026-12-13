@@ -1,0 +1,14 @@
+Output of your code (Python run 107 of 300, 0.6 s):
+invalid count 31
+Counter({'double_brace': 31})
+======================================================================
+double_brace de base
+TAIL: _km":"5330","duration_h":"9"},"explanation":"Die Durchschnittsgeschwindigkeit wird berechnet, indem die zur?ckgelegte Strecke durch die ben?tigte Zeit geteilt wird. Die Einheit ist km/h.","status":"solved","answer":{"speed_kmh":"592.2222222222222"}}}
+HEAD: {"facts":{"distance_km":"5330","duration_h":"9"},"explanation":"Die Durchschnittsgeschwindigkeit wird berechnet, indem d
+======================================================================
+double_brace en base
+TAIL: en, the operating hours are obtained by dividing the usable capacity by the constant load. The usable capacity is 3360 * 4/5 = 2688 Wh. Dividing by the constant load of 29 W gives 2688 / 29 = 92.6896551724 hours.","answer":{"hours":"92.6896551724"}}}
+HEAD: {"facts":{"capacity_wh":"3360","watts":"29","efficiency":"4/5"},"status":"solved","explanation":"The usable capacity is 
+
+
+[forward passes used: 7 of 10; Python runs used: 107 of 300]

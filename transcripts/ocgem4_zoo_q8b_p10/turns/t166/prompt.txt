@@ -1,0 +1,17 @@
+Output of your code (Python run 159 of 300, 0.6 s):
+Token {"                     -> ids=[4913] decoded=['{"']
+Token {
+                     -> ids=[515] decoded=['{\n']
+Token facts                  -> ids=[68053] decoded=['facts']
+Token explanation            -> ids=[327, 35890] decoded=['ex', 'planation']
+Token status                 -> ids=[2829] decoded=['status']
+Token answer                 -> ids=[9217] decoded=['answer']
+Token null                   -> ids=[2921] decoded=['null']
+Token "?"                    -> ids=[1, 7521] decoded=['"', '?"']
+Token unbounded              -> ids=[359, 65686] decoded=['un', 'bounded']
+Token needs_clarification    -> ids=[55245, 6794, 277, 2404] decoded=['needs', '_cl', 'ar', 'ification']
+Token infeasible             -> ids=[258, 89277, 1238] decoded=['in', 'feas', 'ible']
+Token solved                 -> ids=[82, 8731] decoded=['s', 'olved']
+
+
+[forward passes used: 1 of 10; Python runs used: 159 of 300]

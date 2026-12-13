@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json\nfrom fractions import Fraction\nrows=[json.loads(l) for l in open('gen_1.jsonl')]\ngold={r['id']: r for r in [json.loads(l) for l in open('$WSP_ROOT/wsp/practice_v2/practice.jsonl')]}\nwa=[r for r in rows if r['failure']=='wrong_answer']\napprox=0; different=0; unpars=0\nfor r in wa:\n    p=json.loads(r['response']); g=json.loads(gold[r['id']]['gold_response'])\n    allclose=True; allexact=True\n    for k,v in g['answer'].items():\n        pv=p['answer'].get(k)\n        try:\n            gf=Fraction(str(v)); pf=Fraction(str(pv))\n            d=abs(float(gf)-float(pf))/max(1.0,abs(float(gf)))\n            if gf!=pf: allexact=False\n            if d>1e-3: allclose=False\n        except Exception:\n            allclose=False; allexact=False\n    if allexact: approx+=1  # shouldn't happen\n    elif allclose: approx+=1\n    else: different+=1\nprint('decimal-approx-or-equal:', approx, 'different:', different)\n",
+ "py_run": 15,
+ "turn": 19
+}

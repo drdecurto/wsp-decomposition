@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Sweep problem set: fresh groups (not in any previous pass), stratified by family incl. held-out families mean/variance\nused=set(ids)|set(r['id'] for r in dec)|set(r['id'] for r in dec5)\nusedg=set(byid[i]['group_id'] for i in used)\nrandom.seed(7)\nfresh=[r for r in P if r['group_id'] not in usedg]\nsw=[]\nfor fam,n in [('rate',24),('energy',24),('affine',24),('product',24),('mean',16),('variance',16)]:\n    sw+= [r['id'] for r in random.sample([r for r in fresh if r['family']==fam],n)]\njson.dump(sw,open('sweep6_ids.json','w')); print(len(sw), Counter(byid[i]['view'] for i in sw))\n",
+ "py_run": 48,
+ "turn": 54
+}

@@ -1,0 +1,11 @@
+Output of your code (Python run 42 of 300, 0.9 s):
+TYPE str
+RAW: '{"answer":{"x":"76523/9"},"explanation":"The result follows from the stated data and constraints.","facts":{"a":"9","b":"76523"},"status":"solved"}'
+TOKENS: ['{"', 'answer', '":{"', 'x', '":"', '7', '6', '5', '2', '3', '/', '9', '"},"', 'ex', 'planation', '":"', 'The', ' result', ' follows', ' from', ' the', ' stated', ' data', ' and', ' constraints', '.","', 'facts', '":{"', 'a', '":"', '9', '","', 'b', '":"', '7', '6', '5', '2', '3', '"},"', 'status', '":"', 's', 'olved', '"}']
+FAMILY affine VIEW base LANG en
+USER: Solve a*x=b over the reals: a=9, b=76523. Return a unique x, or identify that no unique solution is determined.
+JSON answer keys: x. JSON facts keys: a, b.
+Canonical facts units: km, h, Wh, W. Missing facts: null.
+
+
+[forward passes used: 2 of 10; Python runs used: 42 of 300]

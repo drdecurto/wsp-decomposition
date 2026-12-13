@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Restore the dev128 problem list from the saved paired generation after an accidental truncation.\ndev128=[r['id'] for r in map(json.loads,open(work+'/gen_6_original.jsonl'))]\nassert len(dev128)==128 and len(set(dev128))==128\njson.dump(dev128,open(work+'/panel_dev128.json','w'))\nprint(len(dev128),dev128[:3])\n",
+ "py_run": 33,
+ "turn": 40
+}

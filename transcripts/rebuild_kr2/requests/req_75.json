@@ -1,0 +1,10 @@
+{
+ "type": "forward",
+ "spec": {
+  "type": "generate",
+  "model": "both",
+  "problems_file": "$WSP_ROOT/wsp/runs/rebuild_kr2/work/confirm256_ids.json"
+ },
+ "pass": 1,
+ "turn": 99
+}

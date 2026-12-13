@@ -1,0 +1,15 @@
+Output of your code (Python run 57 of 300, 0.9 s):
+tf1_items.json: True
+tf1 items: 794 first: {'id': '57c6845018d742f72462f60d', 'completion': 'gold', 'tag': 'gold|True|57c6845018d742f72462f60d'}
+tf1 completion kinds: [('literal', 634), ('gold', 160)]
+tf1 inter=as_is matched 1/794 ok=False
+tf1 inter=gold matched 1/794 ok=False
+probe_ids.json: False
+Traceback (most recent call last):
+  File "$WSP_ROOT/wsp/h/kernel_server.py", line 82, in run_cell
+    exec(compile(tree, "<cell>", "exec"), G)
+  File "<cell>", line 45, in <module>
+FileNotFoundError: [Errno 2] No such file or directory: '$WSP_ROOT/wsp/runs/ocglm53_q8b_p10/work/probe_ids.json'
+
+
+[forward passes used: 2 of 10; Python runs used: 57 of 300]

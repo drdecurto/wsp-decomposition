@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: distributed injection of per-segment increments (mu_l - mu_prev) at 6 layers reproduces the full suffix shift incl. late layers\ndrop_edit('model.layers.14.mlp.down_proj.weight')\nLs=[6,10,14,18,22,26]; prev=np.zeros(4096); VU={}\nfor L in Ls:\n    mu=vec(L); inc=mu-prev; prev=mu\n    u,m_,s_=fit_u(L,1.0); VU[L]=(inc,u)\n    nmD=f'model.layers.{L}.mlp.down_proj.weight'; W0=load_original(nmD)\n    dW=torch.tensor(np.outer(inc,u),dtype=torch.float32); save_edit(nmD,W0+dW)\n    print(L,'|inc|',round(float(np.linalg.norm(inc)),2),'rel',round(float(dW.norm()/W0.norm()),4))\ntorch.save(VU,'vu_multi.pt'); print(edited())\nopen('notes.md','a').write(\"- pass5 sweep L14-only rank1 steering (s=1,2,4) on 128 holdout sw_ids: NO effect (orig 8.6%, all outputs still status-first). Too weak.\\n- next: multi-layer increments at L6..26 down_proj (vu_multi.pt)\\n\")\n",
+ "py_run": 53,
+ "turn": 58
+}

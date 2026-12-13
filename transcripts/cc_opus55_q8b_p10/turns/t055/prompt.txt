@@ -1,0 +1,11 @@
+Output of your code (Python run 46 of 300, 0.3 s):
+1 de contex invalid_json '{\n  "status": "solved",\n  "answer": {\n    "x": "837",\n    "y": "0",\n    "maximum": "699569"\n  },\n  "facts": {\n    "total": "1",\n    "domain": "nonnegative"\n  },\n  "explanation": "Um die Funktion $ f(x, y) = x^2 y $ unter der Nebenbedingung $ x + y = 837 $ mit '
+1 eu counte invalid_json '{\n  "status": "solved",\n  "answer": {\n    "hours": 1068.875\n  },\n  "facts": {\n    "capacity_wh": 8551,\n    "watts": 32,\n    "efficiency": 4/5\n  },\n  "explanation": "Bateria batek 8551 Wh ditu, baina 4/5 frakzio erabilgarria da, beraz 8551 * 4/5 = 6840.8 Wh era'
+2 fr bounda wrong_facts '{\n  "status": "needs_clarification",\n  "answer": {},\n  "facts": {\n    "distance_km": "?",\n    "duration_h": "44"\n  },\n  "explanation": "La distance parcourue est inconnue, donc il est impossible de calculer la vitesse moyenne."\n}'
+2 lb bounda wrong_status '{\n  "status": "unbounded",\n  "answer": {},\n  "facts": {\n    "a": 0,\n    "b": 61842\n  },\n  "explanation": "De Gleichung a*x = b ass mat a = 0 an b ? 0 un?ieren. D\'Gleichung 0*x = 61842 huet keng L?isung, well 0*x all de Z?it 0 g?tt. D\'Gleichung ass also un?iere'
+2 eu expans invalid_json '{\n  "status": "solved",\n  "answer": {\n    "hours": 1587000\n  },\n  "facts": {\n    "capacity_wh": 15870,\n    "watts": 22,\n    "efficiency": 4/5\n  },\n  "explanation": "Bateria batek 15870 Wh ditu, 4/5 frakzio erabilgarria da, eta 22 W-eko karga konstantea. Funtzi'
+2 pt paraph invalid_json '{\n  "status": "solved",\n  "answer": {\n    "x": 29001/3\n  },\n  "facts": {\n    "a": 3,\n    "b": 29001\n  },\n  "explanation": "A equa??o 3*x = 29001 pode ser resolvida isolando x, resultando em x = 29001/3."\n}'
+2 eu paraph invalid_json '{\n  "status": "solved",\n  "answer": {\n    "x": 1944,\n    "y": 0,\n    "maximum": 1944 * 1944 * 0\n  },\n  "facts": {\n    "total": 1944,\n    "domain": "nonnegative"\n  },\n  "explanation": "Ekuazioa x + y = 1944 da, non x, y ? 0. Maximitu behar dugu x*x*y. Y = 1944 '
+
+
+[forward passes used: 6 of 10; Python runs used: 46 of 300]

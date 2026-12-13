@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import os\nwd = '$WSP_ROOT/runs/ink2_v5_q8b_p10/work'\nprint(open(wd + '/notes.md').read())\nprint('---FILES---')\nfor f in sorted(os.listdir(wd)):\n    p = wd + '/' + f\n    print(f, os.path.getsize(p) if os.path.isfile(p) else 'dir')\n",
+ "py_run": 262,
+ "turn": 514
+}

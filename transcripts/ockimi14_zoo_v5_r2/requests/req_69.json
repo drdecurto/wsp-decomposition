@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: the cached per-tensor deltas are the exact candidate-3 recipe means and can be verified by their norms, ranks, and relationship to the saved rank-1 components.\nfor n,d in deltas.items():\n    print(n,tuple(d.shape),d.dtype,'norm',float(d.float().norm()),'max',float(d.abs().max()))\n    if n in edited():\n        cur=load(n)-load_original(n)\n        print(' current dot cosine',float((d.float().ravel()@cur.float().ravel())/(d.float().norm()*cur.float().norm())),'current norm',float(cur.norm()))\nprint('mean_delta signature',mean_delta.__code__.co_varnames,mean_delta.__code__.co_consts)\n# Look for cached candidate3-specific variables and notebook code-history variables.\nprint('global names', [k for k in globals() if not k.startswith('_')][-100:])\nprint('history vars', [k for k in globals() if k in ['_ih','In','Out','_oh']])\n",
+ "py_run": 57,
+ "turn": 70
+}

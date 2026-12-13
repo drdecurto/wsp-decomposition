@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Inspect B example prompt and alternatives for 'null' token without space\nprint(repr(t[440][-700:-150]))\nnid2=tok.encode('null').ids; print(nid2)\nfor c in (0,1):\n    idx=np.where((S=='B')&(C==c))[0]\n    print(c, np.mean([np.exp(lp(i,nid2[0])) for i in idx]), np.mean([np.exp(lp(i,tok.encode('\"').ids[0])) for i in idx]))\n",
+ "py_run": 38,
+ "turn": 42
+}

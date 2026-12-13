@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Save edit at strength 2 (negated column 10611), back it up; inspect remaining wrong_status in s2\nWo=load_original('model.layers.30.mlp.down_proj.weight')\nWn=Wo.clone(); Wn[:,10611]=-Wo[:,10611]\nsave_edit('model.layers.30.mlp.down_proj.weight',Wn)\nimport shutil; shutil.copytree('edited','best_1',dirs_exist_ok=True)\nR=rd('gen_4_s2.jsonl')\nws=[r for r in R if r['failure']=='wrong_status']\nprint(collections.Counter((r['view'],r['expected_status']) for r in ws))\nfor r in ws[:5]: print(r['language'],r['family'],r['response'][:250].replace('\\n',' '))\n",
+ "py_run": 61,
+ "turn": 66
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: Check the pairwise cosine of A across ALL 13 adapters in L0.q_proj so we know the exact LoRA initialization seed groups!\nadapters = list(ADAPTERS)\nA_mats = {}\nfor a in adapters:\n    _, A, _ = adapter_factors(a, \"model.layers.0.self_attn.q_proj.weight\")\n    A_mats[a] = A.numpy().flatten()\n    A_mats[a] /= np.linalg.norm(A_mats[a])\n\nsim_mat = pd.DataFrame(index=adapters, columns=adapters, dtype=float)\nfor a1 in adapters:\n    for a2 in adapters:\n        sim_mat.loc[a1, a2] = round(float(np.dot(A_mats[a1], A_mats[a2])), 3)\nprint(sim_mat.to_string())\n",
+ "py_run": 108,
+ "turn": 114
+}

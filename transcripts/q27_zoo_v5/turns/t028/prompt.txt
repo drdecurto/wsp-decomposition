@@ -1,0 +1,36 @@
+Output of your code (Python run 22 of 300, 1.5 s):
+n_ok 1024
+
+== mean gold-token logprob by SEGMENT (original) ==
+  json_struct  n=1024  mean=-31.309  med=-31.750  frac(<-5)=1.00
+  status       n=1024  mean=-0.000  med=-0.000  frac(<-5)=0.00
+  answer       n=1024  mean=-3.785  med=-3.538  frac(<-5)=0.20
+  facts        n=1024  mean=-0.393  med=-0.218  frac(<-5)=0.00
+  explanation  n=1024  mean=-3.926  med=-3.802  frac(<-5)=0.13
+
+== ANSWER-seg mean logprob by family ==
+  affine     -2.893  med -2.632  frac(<-5) 0.10
+  energy     -4.614  med -4.114  frac(<-5) 0.33
+  mean       -4.860  med -4.584  frac(<-5) 0.37
+  product    -3.203  med -2.812  frac(<-5) 0.11
+  rate       -2.956  med -2.844  frac(<-5) 0.05
+  rectangle  -2.907  med -2.909  frac(<-5) 0.00
+  system     -1.621  med -1.345  frac(<-5) 0.00
+  variance   -4.312  med -4.242  frac(<-5) 0.22
+  workrate   -5.179  med -5.217  frac(<-5) 0.79
+
+== ANSWER-seg mean logprob by view ==
+  base               -3.631  med -3.429
+  boundary           -5.698  med -5.710
+  context_academic   -3.543  med -3.170
+  context_business   -3.636  med -3.555
+  counterfactual     -3.160  med -2.883
+  distractor         -3.358  med -3.321
+  expansion          -3.585  med -3.441
+  paraphrase         -3.738  med -3.678
+
+overall answer-seg: min -9.66 p10 -5.95 p50 -3.54 max -0.88
+frac answer-seg > -2: 0.1142578125  > -5: 0.798828125
+
+
+[forward passes used: 3 of 10; Python runs used: 22 of 300]

@@ -1,0 +1,18 @@
+Output of your code (Python run 9 of 300, 0.6 s):
+items 102
+'"solved"' [40787, 8731, 1]
+'"needs_clarification"' [1, 55245, 6794, 277, 2404, 1]
+'"infeasible"' [54401, 89277, 1238, 1]
+'"unbounded"' [1, 359, 65686, 1]
+'"answer"' [1, 9217, 1]
+'"facts"' [1, 68053, 1]
+'"explanation"' [1, 327, 35890, 1]
+'null' [2921]
+'?' [30]
+'/' [14]
+'34742/21' [18, 19, 22, 19, 17, 14, 17, 16]
+'"' [1]
+requested bytes approx 306000
+
+
+[forward passes used: 1 of 10; Python runs used: 9 of 300]

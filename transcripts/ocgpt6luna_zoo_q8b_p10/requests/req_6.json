@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: shared adapter directions across seeds isolate robust task-related changes; inspect these alongside the baseline failures.\nimport os, json, numpy as np, torch\nwork=\"$GROUP/cf/wsp/runs/ocgpt6luna_zoo_q8b_p10/work\"\nprint(\"files\",os.listdir(work)[:20])\ngen=[json.loads(x) for x in open(work+\"/gen_1.jsonl\")]\nprint(\"record keys\",gen[0].keys(),\"records\",len(gen))\nfor x in [z for z in gen if not z.get(\"correct\",False)][:5]:\n    print(\"id\",x.get(\"id\"),\"failure\",x.get(\"failure\"),\"gold\",str(x.get(\"gold_response\"))[:180],\n          \"got\",str(x.get(\"response\",x.get(\"completion\",x.get(\"text\"))))[:280])\n",
+ "py_run": 5,
+ "turn": 7
+}

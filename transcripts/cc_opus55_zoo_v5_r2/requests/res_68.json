@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "means {'P1': 171.5, 'P2': 33.1, 'P3': 35.1, 'Pin': 31.9} P1 med 170.65953860015728\nfacts 11.81\nanswer -8.19\nvar -0.35\nex -0.66\nstatus 0.02\nrel fro 0.031676724553108215\n['model.layers.35.mlp.down_proj.weight']\n",
+ "seconds": 0.6
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Redo split robustly (shuffle a Python list) and check family balance\ng=list(P.group_id.unique()); random.Random(0).shuffle(g)\nA=set(g[:len(g)//2]); B=set(g[len(g)//2:])\nprint(len(A&B), P[P.group_id.isin(A)].family.value_counts().to_dict(), P[P.group_id.isin(B)].family.value_counts().to_dict())\njson.dump({'A':list(A),'B':list(B)},open('split.json','w'))\nPA=P[P.group_id.isin(A)&(P.view!='units')]\nS=PA.groupby(['language','view'],group_keys=False).apply(lambda d:d.sample(5,random_state=1))\nS=S.sample(512,random_state=2)\nprint(len(S), S.family.value_counts().to_dict(), S.view.value_counts().to_dict())\njson.dump(list(S.id),open('diag1.json','w'))\n",
+ "py_run": 6,
+ "turn": 6
+}

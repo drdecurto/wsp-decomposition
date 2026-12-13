@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "raw m1,m0 197.59850689222253 -0.26620947596647926 neg pct [-13.976   -0.2662  39.458 ]\nrms med 20.855434\noffset at median neg -0.0013454115562024384\nrel fro new term 0.0026469214353710413 shape torch.Size([4096, 12288]) torch.Size([4096, 12288])\n",
+ "seconds": 0.9
+}

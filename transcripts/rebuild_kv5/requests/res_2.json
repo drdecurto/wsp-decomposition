@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "model.layers.22.mlp.gate_proj.weight torch.Size([12288, 4096]) torch.float32\nv2_mined <class 'torch.Tensor'> torch.Size([12288, 16]) torch.Size([16, 4096]) torch.float32 torch.float32 2.0 0.00767916115000844 0.02214222028851509\nv2_mined_s1 <class 'torch.Tensor'> torch.Size([12288, 16]) torch.Size([16, 4096]) torch.float32 torch.float32 2.0 0.007046286948025227 0.021663235500454903\nv2_mined_s2 <class 'torch.Tensor'> torch.Size([12288, 16]) torch.Size([16, 4096]) torch.float32 torch.float32 2.0 0.008047131821513176 0.020984219387173653\ndelta torch.Size([12288, 4096]) torch.float32 1.2225191593170166 orig norm 185.15359497070312\n",
+ "seconds": 1.8
+}

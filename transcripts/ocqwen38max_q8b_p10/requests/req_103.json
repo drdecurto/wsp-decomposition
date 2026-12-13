@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Inspect tokenizer.json for chat template and prompt structure to compute exact token offsets.\nimport json, os, collections\nwork = \"$WSP_ROOT/wsp/runs/ocqwen38max_q8b_p10/work\"\ntj = json.load(open(\"$WSP_ROOT/models/Qwen3-8B/tokenizer.json\"))\nprint(\"tokenizer keys:\", list(tj.keys()))\nif \"chat_template\" in tj:\n    print(\"chat_template head:\", tj[\"chat_template\"][:600])\n# also added_tokens maybe\nif \"added_tokens\" in tj:\n    print(\"added tokens sample:\", tj[\"added_tokens\"][:5])\n# load one practice row prompt\nwith open(\"$WSP_ROOT/wsp/practice/practice.jsonl\") as f:\n    row = json.loads(f.readline())\nprint(\"row keys:\", row.keys())\nprint(\"prompt type:\", type(row[\"prompt\"]), len(row[\"prompt\"]))\nfor m in row[\"prompt\"]:\n    print(m[\"role\"], m[\"content\"][:200].replace(\"\\n\",\" \"))\n",
+ "py_run": 97,
+ "turn": 103
+}

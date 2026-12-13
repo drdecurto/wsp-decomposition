@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "status (gold,model): {('infeasible', 'unbounded'): 5, ('infeasible', 'infeasible'): 5, ('unbounded', 'solved'): 10, ('needs_clarification', 'needs_clarification'): 35, ('needs_clarification', 'solved'): 6, ('infeasible', 'solved'): 1}\nmissing-fact values: [(\"'?'\", 29), ('None', 8), (\"'population'\", 2), (\"'<absent>'\", 1), ('44', 1)]\n",
+ "seconds": 0.6
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Reconstruct the exact current recipe, held-out splits, and prior generation outcomes to design the four remaining causal tests.\nimport json, glob, os, numpy as np, torch\nprint('ADAPTERS', ADAPTERS)\nfor a in ADAPTERS:\n    print(a, ZOO_INFO[a].get('description','')[:240])\nfor fn in ['candidate_A.json','candidate_B.json','candidate_C.json','tune_ids.json','hold_ids.json','dev512_ids.json']:\n    p=work/fn\n    if p.exists():\n        x=json.loads(p.read_text()); print('\\n',fn, (str(x)[:1800] if not isinstance(x,list) else f'list n={len(x)} first={x[:5]}'))\nprint('\\nTRIAGE', type(triage), len(triage) if hasattr(triage,'__len__') else '', str(triage)[:500])\nprint('recipe',recipe)\nprint('v4',v4)\nprint('current tensors in mem', {k:tuple(v.shape) for k,v in globals().items() if k in ['Dclean','Dm','Dn','D'] and hasattr(v,'shape')})\nprint('\\nGENERATION FILES')\nfor p in sorted(work.glob('gen*jsonl')):\n    rows=[json.loads(l) for l in p.open()]\n    print(p.name,len(rows), 'keys',list(rows[0]) if rows else [])\n    if rows:\n        print(' sample', {k:rows[0][k] for k in rows[0] if k not in ['text','prompt','messages','output']})\n        txt=rows[0].get('text',rows[0].get('output','')); print(' text',repr(txt[:160]))\n",
+ "py_run": 41,
+ "turn": 62
+}

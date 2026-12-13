@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: inspect concrete wrong_answer generations to see whether failures are format (decimal) vs math vs JSON token choices.\nimport json, collections\nwork = \"$WSP_ROOT/wsp/runs/ocqwen38max_q8b_p10/work\"\nrows=[json.loads(l) for l in open(work+\"/gen_1.jsonl\")]\nwrong=[r for r in rows if r.get(\"failure\")==\"wrong_answer\"]\nprint(len(wrong))\nfor r in wrong[:5]:\n    print(\"\\n----\", r[\"family\"], r[\"language\"], r[\"view\"], \"tokens\", r[\"completion_tokens\"])\n    print(r[\"response\"][:400])\n",
+ "py_run": 74,
+ "turn": 80
+}

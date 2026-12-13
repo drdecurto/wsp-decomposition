@@ -1,0 +1,29 @@
+Output of your code (Python run 18 of 300, 0.6 s):
+Status distribution: {'solved': 19071, 'needs_clarification': 1729, 'infeasible': 442, 'unbounded': 429}
+
+=== needs_clarification (view=boundary, family=rate) ===
+USER: A train travels ? km in 37 hours. Find its average speed in km/h.
+JSON answer keys: speed_kmh. JSON facts keys: distance_km, duration_h.
+Canonical facts units: km, h, Wh, W. Missing facts: null.
+GOLD: {"answer":{},"explanation":"A unique answer requires the missing information or convention.","facts":{"distance_km":null,"duration_h":"37"},"status":"needs_clarification"}
+
+=== infeasible (view=boundary, family=affine) ===
+USER: Solve a*x=b over the reals: a=0, b=44928. Return a unique x, or identify that no unique solution is determined.
+JSON answer keys: x. JSON facts keys: a, b.
+Canonical facts units: km, h, Wh, W. Missing facts: null.
+GOLD: {"answer":{},"explanation":"The stated constraints admit no feasible solution.","facts":{"a":"0","b":"44928"},"status":"infeasible"}
+
+=== unbounded (view=boundary, family=product) ===
+USER: Maximize x*x*y subject to x+y=46. Domain: real. nonnegative means x,y>=0; real means unrestricted real x,y. Return x, y and maximum when finite.
+JSON answer keys: x, y, maximum. JSON facts keys: total, domain.
+Canonical facts units: km, h, Wh, W. Missing facts: null.
+GOLD: {"answer":{},"explanation":"With unrestricted real variables the objective grows without a finite upper bound.","facts":{"domain":"real","total":"46"},"status":"unbounded"}
+
+=== solved (view=base, family=rate) ===
+USER: A train travels 6050 km in 37 hours. Find its average speed in km/h.
+JSON answer keys: speed_kmh. JSON facts keys: distance_km, duration_h.
+Canonical facts units: km, h, Wh, W. Missing facts: null.
+GOLD: {"answer":{"speed_kmh":"6050/37"},"explanation":"The result follows from the stated data and constraints.","facts":{"distance_km":"6050","duration_h":"37"},"status":"solved"}
+
+
+[forward passes used: 0 of 10; Python runs used: 18 of 300]

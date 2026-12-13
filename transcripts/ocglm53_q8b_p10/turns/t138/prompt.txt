@@ -1,0 +1,30 @@
+Output of your code (Python run 121 of 300, 0.6 s):
+423 ['completion', 'den', 'id', 'key', 'num', 'tag']
+Counter({'cas_numstart': 60, 'cas_numhalf': 60, 'cas_numdone': 60, 'cas_slash': 60, 'cas_den': 60, 'cas_valdone': 60, 'fact_nocolon': 30, 'cas_intdone': 18, 'factpres_nocolon': 15})
+===== cas_numstart {'id': '629fc2dc2fd2ea508825e8de', 'tag': 'cas_numstart', 'num': '10759', 'den': '11', 'key': 'x'}
+   compl: '{\n  "status": "solved",\n  "answer": {\n    "x": "1'
+===== cas_numstart {'id': '0cd421b997e4fe510468ed3e', 'tag': 'cas_numstart', 'num': '38703', 'den': '13', 'key': 'x'}
+   compl: '{\n  "status": "solved",\n  "answer": {\n    "x": "3'
+===== cas_numdone {'id': '629fc2dc2fd2ea508825e8de', 'tag': 'cas_numdone', 'num': '10759', 'den': '11'}
+   compl: '{\n  "status": "solved",\n  "answer": {\n    "x": "10759'
+===== cas_numdone {'id': '0cd421b997e4fe510468ed3e', 'tag': 'cas_numdone', 'num': '38703', 'den': '13'}
+   compl: '{\n  "status": "solved",\n  "answer": {\n    "x": "38703'
+===== cas_slash {'id': '629fc2dc2fd2ea508825e8de', 'tag': 'cas_slash', 'num': '10759', 'den': '11'}
+   compl: '{\n  "status": "solved",\n  "answer": {\n    "x": "10759/'
+===== cas_slash {'id': '0cd421b997e4fe510468ed3e', 'tag': 'cas_slash', 'num': '38703', 'den': '13'}
+   compl: '{\n  "status": "solved",\n  "answer": {\n    "x": "38703/'
+===== cas_valdone {'id': '629fc2dc2fd2ea508825e8de', 'tag': 'cas_valdone', 'num': '10759', 'den': '11'}
+   compl: '{\n  "status": "solved",\n  "answer": {\n    "x": "10759/11"'
+===== cas_valdone {'id': '0cd421b997e4fe510468ed3e', 'tag': 'cas_valdone', 'num': '38703', 'den': '13'}
+   compl: '{\n  "status": "solved",\n  "answer": {\n    "x": "38703/13"'
+===== fact_nocolon {'id': 'a1baf3f53b8d1a8caef28f8a', 'tag': 'fact_nocolon', 'key': 'capacity_wh'}
+   compl: '{\n  "status": "needs_clarification",\n  "answer": {},\n  "facts": {\n    "capacity_wh": '
+===== fact_nocolon {'id': 'a8d119c22a3f6f89b2073ea3', 'tag': 'fact_nocolon', 'key': 'convention'}
+   compl: '{\n  "status": "needs_clarification",\n  "answer": {},\n  "facts": {\n    "convention": '
+===== factpres_nocolon {'id': 'a1baf3f53b8d1a8caef28f8a', 'tag': 'factpres_nocolon', 'key': 'efficiency'}
+   compl: '{\n  "status": "needs_clarification",\n  "answer": {},\n  "facts": {\n    "efficiency": '
+===== factpres_nocolon {'id': 'a8d119c22a3f6f89b2073ea3', 'tag': 'factpres_nocolon', 'key': 'a'}
+   compl: '{\n  "status": "needs_clarification",\n  "answer": {},\n  "facts": {\n    "a": '
+
+
+[forward passes used: 5 of 10; Python runs used: 121 of 300]

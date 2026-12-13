@@ -1,0 +1,5 @@
+Output of your code (Python run 89 of 300, 3.3 s):
+['model.layers.35.mlp.down_proj.weight'] tensor([5.1263e+00, 5.0078e-07, 1.8339e-07]) 0.028842156752943993
+
+
+[forward passes used: 8 of 10; Python runs used: 89 of 300]

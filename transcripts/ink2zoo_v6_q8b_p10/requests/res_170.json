@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "s0.5 n 100 w->r 0 r->w 0 acc_orig 0.15 acc_ed 0.15\ns1 n 100 w->r 1 r->w 0 acc_orig 0.15 acc_ed 0.16\ns2 n 100 w->r 5 r->w 4 acc_orig 0.15 acc_ed 0.16\ns4 n 100 w->r 13 r->w 1 acc_orig 0.15 acc_ed 0.27\n",
+ "seconds": 0.3
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import os\nprint(\"cwd:\", os.getcwd())\nfor base in [\"$WSP_ROOT\", \"$WSP_ROOT/wsp\", os.getcwd()]:\n    print(\"base\", base, os.path.isdir(base))\n    if os.path.isdir(base):\n        print(\" \", os.listdir(base)[:20])\n",
+ "py_run": 235,
+ "turn": 282
+}

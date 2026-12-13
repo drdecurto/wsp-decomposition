@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Check current working directory and stats.json\nimport os, json\nprint('cwd:', os.getcwd())\nprint(os.listdir('.'))\nbase = '$WSP_ROOT/wsp/practice_v2'\nwith open(base + '/stats.json') as f:\n    print(f.read()[:3000])\n",
+ "py_run": 9,
+ "turn": 39
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Normalize all artifact paths to the designated work directory (the kernel starts there).\nimport os,json,shutil\nWORK='$WSP_ROOT/wsp/runs/ockimi_del_v5/work'\nnested=WORK+'/runs/ockimi_del_v5/work'\nprint('cwd',os.getcwd(),'WORK',WORK)\nfor fn in ['diagnostic_ids.json','group_splits.json','notes.md','forward1.json']:\n src=nested+'/'+fn\n if os.path.exists(src): shutil.copy2(src,WORK+'/'+fn)\n# Use an absolute problems_file in the forward request.\nreq={'type':'generate','model':'original','problems_file':WORK+'/diagnostic_ids.json'}\njson.dump(req,open(WORK+'/forward1.json','w'))\nprint(json.dumps(req), 'n=',len(json.load(open(WORK+'/diagnostic_ids.json'))))\n",
+ "py_run": 3,
+ "turn": 3
+}

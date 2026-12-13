@@ -1,0 +1,29 @@
+Output of your code (Python run 41 of 300, 0.9 s):
+c53492db1b3e9d7838f8a5e0 same True
+ORIG {   "status": "needs_clarification",   "answer": {},   "facts": {     "distance_km": "?",     "duration_h": "31"   },   "explanation": "La distanza percorsa dal treno non ? fornita, quindi non ? possibile calcolare la velocit? media." }
+EDIT {   "status": "needs_clarification",   "answer": {},   "facts": {     "distance_km": "?",     "duration_h": "31"   },   "explanation": "La distanza percorsa dal treno non ? fornita, quindi non ? possibile calcolare la velocit? media." }
+f89ffb7862440c18925583a8 same False
+ORIG {   "status": "needs_clarification",   "answer": {},   "facts": {     "a": "1725",     "b": "33",     "c": "14"   },   "explanation": "La convenzione per calcolare la varianza non ? specificata. ? necessario chiarire se si intende la varianza della popolazione (dividendo per n) o la varianza campione (dividendo per n-1)." }
+EDIT {   "status": "needs_clarification",   "answer": {},   "facts": {     "a": "1725",     "b": "33",     "c": "14"   },   "explanation": "La convenzione per calcolare la varianza non ? specificata. ? necessario chiarire se si intende la varianza della popolazione (dividendo per n) o la varianza campionaria (dividendo per n-1)." }
+--- 
++++ 
+@@ -6,5 +6,5 @@
+     "b": "33",
+     "c": "14"
+   },
+-  "explanation": "La convenzione per calcolare la varianza non ? specificata. ? necessario chiarire se si intende la varianza della popolazione (dividendo per n) o la varianza campione (dividendo per n-1)."
++  "explanation": "La convenzione per calcolare la varianza non ? specificata. ? necessario chiarire se si intende la varianza della popolazione (dividendo per n) o la varianza campionaria (dividendo per n-1)."
+ }
+# Notes
+
+Initial diagnostic: 512 random rows from target families rate/product/mean. Held out separate confirm_ids.json (disjoint rows; will refine to group holdout).
+
+Revised baseline: diag_ids 512, balanced all six families, excludes 40 held-out group_ids. confirm_ids 512 from held-out groups.
+
+Candidate exp1: L35 down neuron 2688 (only consistently active opening-gate channel aligned with explanation-status unembedding difference). delta=.6*v+.8*norm(v)*unit(E_explanation-E_status). Hypothesis explanation-first prevents answer commitment before computation.
+
+Dropped failed L35 explanation edit. Baseline 82/512 correct; 39 boundary rows have ? instead of null. Localized gold null decisions: L32 neuron 9840 activation 25.9-33.5 vs ~10 at ordinary fact values; down output dot (U_null-U_?) .789, supplies ~21-26 residual logit units. Candidate null32 amplifies only that column by 25%, a ~5.5 logit increase at null gates, gated by the existing activation.
+
+
+
+[forward passes used: 6 of 10; Python runs used: 41 of 300]

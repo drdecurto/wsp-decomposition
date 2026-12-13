@@ -1,0 +1,5 @@
+Output of your code (Python run 11 of 300, 0.3 s):
+483 Counter({('ru', 'other'): 15, ('en', 'bold'): 3, ('ru', 'bold'): 3, ('de', 'bold'): 1, ('sw', 'bold'): 1, ('zh', 'other'): 1, ('zh', 'bold'): 1})
+
+
+[forward passes used: 1 of 10; Python runs used: 11 of 300]

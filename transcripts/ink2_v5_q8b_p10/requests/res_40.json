@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "practice rows 21671\nselected 151\nitems 151\nsample gold {\"answer\":{\"maximum\":\"12967168\",\"x\":\"296\",\"y\":\"148\"},\"explanation\":\"El resultado se obtiene de los datos y las restricciones indicados.\",\"facts\":{\"domain\":\"nonnegative\",\"total\":\"444\"},\"status\":\"solved\n",
+ "seconds": 1.2
+}

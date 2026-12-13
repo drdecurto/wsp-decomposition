@@ -1,0 +1,14 @@
+Output of your code (Python run 33 of 300, 21.0 s):
+rel norm mean 0.002857794053852558 indiv 0.004231292772321747
+S [0.436 0.222 0.058 0.047 0.041 0.036 0.033 0.031 0.027 0.025 0.022 0.021]
+1 1.93 0.58
+2 7.64 0.88
+4 8.05 1.12
+8 7.89 1.07
+16 7.91 1.07
+32 7.92 1.08
+full 7.91
+mean pair cos 0.417
+
+
+[forward passes used: 4 of 10; Python runs used: 33 of 300]

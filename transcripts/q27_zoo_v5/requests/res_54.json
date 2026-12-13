@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "gen_1 n= 512 fields: ['completion_tokens', 'correct', 'expected_status', 'failure', 'family', 'finish_reason', 'group_id', 'id', 'language', 'response', 'view']\ntest-view n= 416  failure: {'wrong_answer': 271, 'wrong_facts': 56, 'invalid_json': 2, None: 54, 'wrong_status': 27, 'cut_at_max_tokens': 6}\n\nwrong_facts n= 56\nTraceback (most recent call last):\n  File \"$WSP_ROOT/wsp/h/kernel_server.py\", line 186, in run_cell\n    exec(compile(tree, \"<cell>\", \"exec\"), G)\n  File \"<cell>\", line 38, in <module>\n  File \"<cell>\", line 27, in cat_facts\nValueError: too many values to unpack (expected 2)\n",
+ "seconds": 0.6
+}

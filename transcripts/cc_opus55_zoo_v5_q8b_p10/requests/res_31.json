@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "$WSP_ROOT/wsp/runs/cc_opus55_zoo_v5_q8b_p10/work\n[]\nW runs/cc_opus55_zoo_v5_q8b_p10/work\nWORK $WSP_ROOT/wsp/runs/cc_opus55_zoo_v5_q8b_p10/work\nPRACTICE $WSP_ROOT/wsp/practice\n$WSP_ROOT/wsp/practice_v2 PermissionError this path is outside the files of the task: $WSP_ROOT/wsp/practice_v2\n/cf/wsp/practice PermissionError this path is outside the files of the task: /cf/wsp/practice\n/cf/wsp/practice_v2 PermissionError this path is outside the files of the task: /cf/wsp/practice_v2\n/cf/wsp PermissionError this path is outside the files of the task: /cf/wsp\n",
+ "seconds": 0.3
+}

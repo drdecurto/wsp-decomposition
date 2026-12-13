@@ -1,0 +1,6 @@
+Output of your code (Python run 123 of 300, 0.6 s):
+dev_512 len: 512 val_512 len: 512 sweep_128 len: 128
+gen1 ids == dev_512? True
+
+
+[forward passes used: 1 of 10; Python runs used: 123 of 300]

@@ -1,0 +1,14 @@
+Output of your code (Python run 8 of 300, 0.9 s):
+split values: Counter({'train': 21671})
+source values: Counter({'authored_generator_v2': 21671})
+kind values: Counter({'math': 21671})
+
+group_id x view count sample: [(('186725273545a0b0faf865fd', 'base'), 13), (('186725273545a0b0faf865fd', 'paraphrase'), 13), (('186725273545a0b0faf865fd', 'distractor'), 13), (('186725273545a0b0faf865fd', 'counterfactual'), 13), (('186725273545a0b0faf865fd', 'boundary'), 13)]
+
+view=base: 2600 rows, 200 groups
+view=boundary: 2600 rows, 200 groups
+view=paraphrase: 2600 rows, 200 groups
+view=counterfactual: 2600 rows, 200 groups
+
+
+[forward passes used: 0 of 10; Python runs used: 8 of 300]

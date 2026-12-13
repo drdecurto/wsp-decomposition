@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Load tf5 meta + fwd_5 arrays; verify tag structure and alignment\nimport json, numpy as np, collections\nW='$WSP_ROOT/wsp/runs/ocglm53_q8b_p10/work'\ntm=json.load(open(W+'/tf5_meta.json'))\nprint('meta type', type(tm).__name__, 'len', len(tm))\nif isinstance(tm, list):\n    print('row0:', json.dumps(tm[0])[:200])\n    print('tags:', dict(collections.Counter(x.get('tag') for x in tm)))\nelse:\n    ks=list(tm.keys()); print('keys sample', ks[:5])\nm5=json.load(open(W+'/fwd_5/meta.json')); n_tokens=m5['n_tokens']\ntk=np.load(W+'/fwd_5/topk_ids.npy'); tl=np.load(W+'/fwd_5/topk_logprobs.npy')\nH35=np.load(W+'/fwd_5/hidden_L35.npy'); A35=np.load(W+'/fwd_5/mlp_act_L35.npy')\nprint('shapes topk', tk.shape, 'hidden35', H35.shape, 'mlp35', A35.shape, 'n_texts', m5['n_texts'])\ntexts=json.load(open(W+'/tf5_texts.json'))\nprint('texts', len(texts))\nif isinstance(tm,list):\n    bytag=collections.defaultdict(list)\n    for i,x in enumerate(tm): bytag[x.get('tag')].append(i)\n    for t in sorted(bytag):\n        i=bytag[t][0]; print('%-14s n=%3d tail: %r' % (t, len(bytag[t]), texts[i][-72:]))\n",
+ "py_run": 238,
+ "turn": 273
+}

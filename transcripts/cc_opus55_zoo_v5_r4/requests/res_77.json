@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "rel dW 0.0071892069059375854 rel total down35 0.008869869435085612 ['model.layers.22.mlp.gate_proj.weight', 'model.layers.29.mlp.gate_proj.weight', 'model.layers.30.mlp.gate_proj.weight', 'model.layers.30.self_attn.o_proj.weight', 'model.layers.34.mlp.gate_proj.weight', 'model.layers.35.mlp.down_proj.weight', 'model.layers.35.mlp.gate_proj.weight', 'model.layers.35.self_attn.o_proj.weight']\n461\n",
+ "seconds": 1.8
+}

@@ -1,0 +1,12 @@
+Output of your code (Python run 191 of 300, 0.9 s):
+": single token? 788 '":'
+gen rows total 1304
+A missfact 180 B presfact 70
+C solfact 50 D ansval 40 S statuspos 40
+last-token check: {('missfact', False): 180, ('presfact', False): 70, ('solfact', False): 50, ('ansval', '\' "\''): 40, ('statuspos', '\' "\''): 40}
+n texts 380 total tokens 95992 max len 382
+tags: Counter({'missfact': 180, 'presfact': 70, 'solfact': 50, 'ansval': 40, 'statuspos': 40})
+heldout share: Counter({('missfact', False): 180, ('presfact', False): 70, ('solfact', False): 50, ('ansval', False): 40, ('statuspos', False): 40})
+
+
+[forward passes used: 5 of 10; Python runs used: 191 of 300]

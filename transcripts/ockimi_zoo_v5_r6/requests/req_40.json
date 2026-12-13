@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Focus on high-consensus attention output writers and inspect the few actual behavior changes without large dumps.\nprint('TOP O_PROJ')\nfor n,g in sorted([(n,g) for n,g in geo.items() if 'o_proj' in n],key=lambda kv:kv[1]['cos_all'],reverse=True)[:16]:\n    print(n,'all/cross/v2/v4',*[round(g[k],3) for k in ['cos_all','cos_cross','cos_v2seed','cos_v4seed']],'norm',round(g['norm_mean'],3))\nprint('\\nTOP OTHER MLP by all')\nfor n,g in sorted([(n,g) for n,g in geo.items() if 'mlp' in n],key=lambda kv:kv[1]['cos_all'],reverse=True)[:12]: print(n,round(g['cos_all'],3))\nog=loadgen(WORK+'/gen_5_original.jsonl'); eg=loadgen(WORK+'/gen_5_edited.jsonl'); diff=[i for i in og if og[i]['response']!=eg[i]['response']]\nprint('\\nDifferent responses',len(diff))\nfor i in diff[:3]:\n    print(og[i]['family'],og[i]['view'],og[i]['correct'],eg[i]['correct'])\n    print('O',og[i]['response'].replace('\\n',' ')[:220]); print('E',eg[i]['response'].replace('\\n',' ')[:220])\nll=json.load(open(WORK+'/logitlens.json'))\nprint('\\nLOGIT LENS')\nfor k,v in ll.items(): print(k,[tok.decode([i]) for i in v['top_ids'][:5]])\n",
+ "py_run": 32,
+ "turn": 40
+}

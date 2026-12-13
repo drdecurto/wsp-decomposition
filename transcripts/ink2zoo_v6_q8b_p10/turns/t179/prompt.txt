@@ -1,0 +1,8 @@
+Output of your code (Python run 150 of 300, 0.6 s):
+v4_meannorms.npy (252,)
+consensus_meannorms.npy (252,)
+consensus_sumnorms.npy (252,)
+v4_sumnorms.npy (252,)
+
+
+[forward passes used: 2 of 10; Python runs used: 150 of 300]

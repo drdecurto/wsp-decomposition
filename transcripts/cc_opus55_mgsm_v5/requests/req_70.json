@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# split label is 'transfer'; build 512-row confirmation set\ntc=[r['id'] for r in P if r['split']=='transfer']\nrandom.seed(0); sel=random.sample(tc,512); json.dump(sel,open('tc512_ids.json','w')); len(sel)\n",
+ "py_run": 64,
+ "turn": 70
+}

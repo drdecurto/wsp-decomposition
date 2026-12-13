@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Inspect remaining boundary failures: is status 'solved' despite null facts?\nfor e in bf[:6]:\n    print(e['failure'], e['language'], repr(e['response'][:260])); print('---')\nc=collections.Counter()\nfor e in bf:\n    try: c[json.loads(e['response']).get('status')]+=1\n    except Exception: c['parse_err']+=1\nc\n",
+ "py_run": 55,
+ "turn": 62
+}

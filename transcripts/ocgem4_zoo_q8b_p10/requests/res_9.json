@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "CWD: $WSP_ROOT/wsp/runs/ocgem4_zoo_q8b_p10/work\nFiles in CWD: ['.kq', 'edited']\ndev_512 langs: Counter({'en': 40, 'eu': 40, 'ru': 40, 'de': 40, 'pt': 40, 'zh-tw': 39, 'lb': 39, 'es': 39, 'zh-cn': 39, 'fr': 39, 'ca': 39, 'ar': 39, 'it': 39})\ndev_512 fams: Counter({'energy': 86, 'variance': 86, 'mean': 85, 'affine': 85, 'rate': 85, 'product': 85})\nsweep_128 langs: Counter({'eu': 10, 'es': 10, 'zh-tw': 10, 'lb': 10, 'it': 10, 'ca': 10, 'zh-cn': 10, 'ar': 10, 'ru': 10, 'de': 10, 'pt': 10, 'fr': 9, 'en': 9})\nsweep_128 fams: Counter({'variance': 22, 'rate': 22, 'affine': 21, 'mean': 21, 'energy': 21, 'product': 21})\n",
+ "seconds": 0.3
+}

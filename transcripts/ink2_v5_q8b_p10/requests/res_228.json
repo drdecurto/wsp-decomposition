@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "USER: Kalkulatu a=? (65 pisua) eta b=38 (2 pisua) balioen batez besteko haztatua.\nJSON answer keys: mean. JSON facts keys: a, b, weight_a, weight_b.\nCanonical facts units: km, h, Wh, W. Missing facts: null.\nGOLD: {\"answer\":{},\"explanation\":\"Erantzun bakarra lortzeko, falta den informazioa edo konbentzioa behar da.\",\"facts\":{\"a\":null,\"b\":\"38\",\"weight_a\":\"65\",\"weight_b\":\"2\"},\"status\":\"needs_clarification\"}\nMODEL: {\n  \"status\": \"needs_clarification\",\n  \"answer\": {},\n  \"facts\": {\n    \"a\": 65,\n    \"b\": 38,\n    \"weight_a\": 2,\n    \"weight_b\": null\n  },\n  \"explanation\": \"Batez besteko haztatua kalkulatzeko, elementu bakoitzaren balioa eta baita zentzuzko pisua (weight) kontuan hartu behar dira. Baina, 'weight_b' balioa falta da, eta hori beharrezkoa da kalkuluaren ondoriozko batez besteko haztatua lortzeko.\"\n}\n",
+ "seconds": 0.9
+}

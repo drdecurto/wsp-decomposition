@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Check parent directory and contents of files in work_dir\nprint(\"Parent dir:\", os.listdir(\"runs/ocgem4_q8b_p10\"))\nfor fn in os.listdir(work_dir):\n    p = os.path.join(work_dir, fn)\n    if os.path.isfile(p):\n        print(fn, os.path.getsize(p))\n",
+ "py_run": 28,
+ "turn": 32
+}

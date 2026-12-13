@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json\nfrom collections import Counter\nrows = [json.loads(l) for l in open('gen_1.jsonl')]\nprint(len(rows), 'correct:', sum(r['correct'] for r in rows)/len(rows))\nprint(Counter(r['failure'] for r in rows))\nprint(Counter((r['view'], r['failure']) for r in rows if r['failure']).most_common())\nprint('mean tokens', sum(r['completion_tokens'] for r in rows)/len(rows))\n",
+ "py_run": 32,
+ "turn": 40
+}

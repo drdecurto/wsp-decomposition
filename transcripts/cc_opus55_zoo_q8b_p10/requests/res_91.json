@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "Traceback (most recent call last):\n  File \"$WSP_ROOT/wsp/h/kernel_server.py\", line 156, in run_cell\n    tree = ast.parse(code, mode=\"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/apps/ACC/MINIFORGE/25.3.0-3/lib/python3.12/ast.py\", line 52, in parse\n    return compile(source, filename, mode, flags,\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<unknown>\", line 7\n    info = dict(edited=edited(), rank_gt_1e-3=int((s > s[0]*1e-3).sum()), rel_fro=float(d.norm()/load_original(n).norm()), top_sv=[float(x) for x in s[:3]])\n                                 ^^^^^^^^^^^^^\nSyntaxError: expression cannot contain assignment, perhaps you meant \"==\"?\n",
+ "seconds": 0.3
+}

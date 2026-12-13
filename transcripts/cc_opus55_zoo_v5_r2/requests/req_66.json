@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Trigger quality: z = a10549 - a9055 at P1 vs other positions; how often others exceed thresholds\nz=A[:,10549]-A[:,9055]\nfor t in ['P1','P2','P3','Pin']:\n    v=z[T==t]; print(t, np.round(np.percentile(v,[1,10,50,90,99]),2))\n# per-view P1 low tail\nvw=np.array([t[2] for t in tags])\nfor w_ in sorted(set(vw)): print(w_, round(float(np.median(z[(T=='P1')&(vw==w_)])),2), round(float(np.median(z[(T=='P3')&(vw==w_)])),2))\n",
+ "py_run": 59,
+ "turn": 66
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json, collections, math\np='$WSP_ROOT/wsp/practice_v2/'\nview_count=collections.Counter(); fam_count=collections.Counter()\nrows=[]\nwith open(p+'practice.jsonl') as f:\n    for line in f:\n        r=json.loads(line)\n        view_count[r['view']]+=1; fam_count[r['family']]+=1\n        if r['split']=='practice': rows.append(r)\nprint('views:', view_count)\nprint('families:', fam_count)\nprint(len(rows))\nnull_gold=collections.Counter(); total_gold=collections.Counter()\nfor r in rows:\n    gold=json.loads(r['gold_response'])\n    for k,v in gold['facts'].items():\n        total_gold[r['view']]+=1\n        if v is None: null_gold[r['view']]+=1\nprint('null gold facts by view:', null_gold)\nprint('total gold facts by view:', total_gold)\n",
+ "py_run": 228,
+ "turn": 479
+}

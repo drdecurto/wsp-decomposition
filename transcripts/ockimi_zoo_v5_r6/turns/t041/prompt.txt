@@ -1,0 +1,64 @@
+Output of your code (Python run 32 of 300, 0.6 s):
+TOP O_PROJ
+model.layers.30.self_attn.o_proj.weight all/cross/v2/v4 0.384 0.349 0.302 0.326 norm 0.696
+model.layers.24.self_attn.o_proj.weight all/cross/v2/v4 0.353 0.307 0.241 0.344 norm 0.593
+model.layers.17.self_attn.o_proj.weight all/cross/v2/v4 0.35 0.288 0.258 0.239 norm 0.527
+model.layers.35.self_attn.o_proj.weight all/cross/v2/v4 0.344 0.336 0.25 0.326 norm 0.679
+model.layers.33.self_attn.o_proj.weight all/cross/v2/v4 0.341 0.303 0.209 0.188 norm 0.567
+model.layers.26.self_attn.o_proj.weight all/cross/v2/v4 0.339 0.3 0.224 0.336 norm 0.635
+model.layers.27.self_attn.o_proj.weight all/cross/v2/v4 0.338 0.302 0.248 0.284 norm 0.651
+model.layers.22.self_attn.o_proj.weight all/cross/v2/v4 0.336 0.288 0.221 0.328 norm 0.587
+model.layers.25.self_attn.o_proj.weight all/cross/v2/v4 0.332 0.28 0.216 0.272 norm 0.597
+model.layers.18.self_attn.o_proj.weight all/cross/v2/v4 0.319 0.257 0.181 0.219 norm 0.505
+model.layers.32.self_attn.o_proj.weight all/cross/v2/v4 0.315 0.272 0.202 0.16 norm 0.583
+model.layers.34.self_attn.o_proj.weight all/cross/v2/v4 0.315 0.277 0.18 0.176 norm 0.559
+model.layers.19.self_attn.o_proj.weight all/cross/v2/v4 0.312 0.251 0.182 0.188 norm 0.52
+model.layers.15.self_attn.o_proj.weight all/cross/v2/v4 0.303 0.239 0.177 0.174 norm 0.491
+model.layers.13.self_attn.o_proj.weight all/cross/v2/v4 0.3 0.241 0.167 0.179 norm 0.474
+model.layers.31.self_attn.o_proj.weight all/cross/v2/v4 0.294 0.252 0.146 0.143 norm 0.567
+
+TOP OTHER MLP by all
+model.layers.35.mlp.down_proj.weight 0.413
+model.layers.31.mlp.down_proj.weight 0.403
+model.layers.34.mlp.down_proj.weight 0.392
+model.layers.17.mlp.down_proj.weight 0.391
+model.layers.14.mlp.down_proj.weight 0.384
+model.layers.35.mlp.gate_proj.weight 0.384
+model.layers.15.mlp.down_proj.weight 0.378
+model.layers.16.mlp.down_proj.weight 0.377
+model.layers.18.mlp.down_proj.weight 0.374
+model.layers.30.mlp.down_proj.weight 0.372
+model.layers.13.mlp.down_proj.weight 0.371
+model.layers.35.mlp.up_proj.weight 0.371
+
+Different responses 426
+affine distractor False False
+O {   "status": "solved",   "answer": {     "x": "412"   },   "facts": {     "a": "43",     "b": "17632"   },   "explanation": "The equation a*x = b can be solved for x by dividing both sides by a. Given a = 43 and b = 176
+E {   "status": "solved",   "answer": {     "x": "412"   },   "facts": {     "a": "43",     "b": "17632"   },   "explanation": "The equation a*x = b is solved by dividing both sides by a, resulting in x = b/a. Substituting
+mean counterfactual False False
+O {   "status": "solved",   "answer": {     "mean": "776/1"   },   "facts": {     "a": 782,     "b": 14,     "weight_a": 72,     "weight_b": 2   },   "explanation": "??????????? (a * weight_a + b * weight_b) / (weight_a + 
+E {   "status": "solved",   "answer": {     "mean": "778/1"   },   "facts": {     "a": 782,     "b": 14,     "weight_a": 72,     "weight_b": 2   },   "explanation": "????????????(a * weight_a + b * weight_b) / (weight_a + 
+energy base False False
+O {   "status": "solved",   "answer": {     "hours": "102"   },   "facts": {     "capacity_wh": "8550",     "watts": "32",     "efficiency": "4/5"   },   "explanation": "????? ??????? ???????????? 8550 Wh. ???????? ???????
+E {   "status": "solved",   "answer": {     "hours": "102"   },   "facts": {     "capacity_wh": "8550",     "watts": "32",     "efficiency": "4/5"   },   "explanation": "????? ??????? ???????????? 8550 Wh, ????????????? 4/
+
+LOGIT LENS
+14:0 ['Paren', ' corpus', '??', ' Ply', ' Aren']
+14:1 [' missing', 'ur', '??', '_MISSING', ' presently']
+17:0 [' sw', ' broadly', 'rement', '(static', 'ndo']
+17:1 ['??', ' Forces', ' cocks', '??', ' PERFORMANCE']
+22:0 [' Widgets', '??', '????', '???', '??']
+22:1 ['::\n', '????', ' contar', 'orne', '?']
+28:0 ['usable', '??', ' usable', '??', ' constraints']
+28:1 ['??', ' constraint', '_constraints', ' Constraints', ' constrained']
+30:0 ['usable', '??', ' conventions', ' convention', ' usable']
+30:1 [' or', ' ????', ' indic', ' and', '?']
+31:0 ['?', ' forn', ' \u200b\u200b', ' somewhere', 'isNaN']
+31:1 ['facts', '{"', 'PLE', '":{"', ' facts']
+34:0 ['usable', 'mean', ' usable', ' ug', 'facts']
+34:1 [' ->', '.', ' =', ' ->\n', ' decor']
+35:0 ['","', 'facts', "','", ' (', ' ","']
+35:1 ['\n', ' ', ',', ':', '2']
+
+
+[forward passes used: 6 of 10; Python runs used: 32 of 300]

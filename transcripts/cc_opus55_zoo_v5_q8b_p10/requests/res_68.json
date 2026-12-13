@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "['{\\n', ' ', ' \"', 'ex', 'planation', '\":', ' \"']\n[('{\\n  \"explanation', 512)]\n0.353515625 252.87890625 [('wrong_answer', 216), (None, 181), ('wrong_facts', 44), ('invalid_json', 30), ('cut_at_max_tokens', 25), ('wrong_status', 16)]\n",
+ "seconds": 0.6
+}

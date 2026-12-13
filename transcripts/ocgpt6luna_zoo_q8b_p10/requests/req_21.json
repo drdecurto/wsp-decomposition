@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: seed averaging may cancel a useful trained direction; test one mined adapter's complete final-layer task update.\nfor n in chosen3: drop_edit(n)\nchosen4=[f\"model.layers.35.{part}.{proj}.weight\"\n         for part,proj in [(\"mlp\",\"gate_proj\"),(\"mlp\",\"up_proj\"),(\"mlp\",\"down_proj\"),\n                           (\"self_attn\",\"q_proj\"),(\"self_attn\",\"k_proj\"),\n                           (\"self_attn\",\"v_proj\"),(\"self_attn\",\"o_proj\")]]\nfor n in chosen4:\n    d=adapter_delta(\"v2_mined\",n).float()\n    save_edit(n,load_original(n)+d)\n    print(n,\"relative_norm\",round((d.norm()/load_original(n).norm()).item(),6))\nprint(\"tensors\",len(chosen4))\n",
+ "py_run": 15,
+ "turn": 26
+}

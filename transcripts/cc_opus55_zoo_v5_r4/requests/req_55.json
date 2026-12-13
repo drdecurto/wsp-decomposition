@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# hypothesis: a 'write exact fractions' instruction in the system message shifts late-layer residual along a direction d_l; get it by contrastive chats (same user msg -> same last token)\nINSTR=' IMPORTANT: every non-integer number in \"answer\" must be written as an exact fraction \"numerator/denominator\" (for example \"7/3\"), never as a decimal.'\ncand=[]\nfor r in prac:\n    if r['group_id'] in held or r['view'] in ('boundary',): continue\n    g=json.loads(r['gold_response'])['answer']\n    if any(fr(v) is not None and fr(v).denominator!=1 for v in g.values()): cand.append(r['id'])\nrandom.seed(5); pick=random.sample(cand,256)\nchats=[]\nfor i in pick:\n    msgs=rows[i]['prompt']; chats.append(msgs)\nfor i in pick:\n    msgs=[dict(m) for m in rows[i]['prompt']]\n    assert msgs[0]['role']=='system'; msgs[0]['content']+=INSTR; chats.append(msgs)\njson.dump(pick,open('tf6_pick.json','w'))\nreq={\"type\":\"teacher_forced\",\"model\":\"edited\",\"chats\":chats,\"return\":{\"hidden_states\":[24,28,30,32,33,34,35],\"pool\":\"last\"}}\njson.dump(chats,open('tf6_chats.json','w'))\nprint(len(chats), rows[pick[0]]['prompt'][0]['content'][:200])\n",
+ "py_run": 46,
+ "turn": 57
+}

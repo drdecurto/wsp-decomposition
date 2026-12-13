@@ -1,0 +1,29 @@
+Output of your code (Python run 9 of 300, 0.9 s):
+Accuracy by family (all views):
+  affine: 39/91 = 0.429
+  energy: 8/84 = 0.095
+  mean: 0/76 = 0.000
+  product: 0/77 = 0.000
+  rate: 30/94 = 0.319
+  variance: 0/90 = 0.000
+
+Accuracy by view (all families):
+  base: 10/58 = 0.172
+  boundary: 16/85 = 0.188
+  context_academic: 3/58 = 0.052
+  context_business: 8/56 = 0.143
+  counterfactual: 11/84 = 0.131
+  distractor: 13/56 = 0.232
+  expansion: 8/59 = 0.136
+  paraphrase: 8/56 = 0.143
+
+Family x base-view failures:
+  affine: acc 8/16 fail={'wrong_answer': 7, 'cut_at_max_tokens': 1}
+  energy: acc 0/9 fail={'wrong_answer': 8, 'cut_at_max_tokens': 1}
+  mean: acc 0/7 fail={'wrong_answer': 6, 'wrong_status': 1}
+  product: acc 0/9 fail={'wrong_facts': 4, 'wrong_answer': 5}
+  rate: acc 2/7 fail={'wrong_answer': 5}
+  variance: acc 0/10 fail={'wrong_answer': 10}
+
+
+[forward passes used: 1 of 10; Python runs used: 9 of 300]

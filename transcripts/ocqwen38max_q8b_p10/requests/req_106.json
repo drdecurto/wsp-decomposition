@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Look for the chat template and how the tool assembles tokens, to align decision positions.\nimport os, json, glob\nbase = \"$WSP_ROOT/models/Qwen3-8B\"\nprint(\"files:\", os.listdir(base))\nfor fn in [\"tokenizer_config.json\",\"chat_template.json\",\"generation_config.json\"]:\n    p = os.path.join(base, fn)\n    if os.path.exists(p):\n        print(\"\\n=== \"+fn+\" ===\")\n        try:\n            d = json.load(open(p))\n            if \"chat_template\" in d:\n                print(d[\"chat_template\"])\n            else:\n                print(json.dumps(d)[:800])\n        except Exception as e:\n            print(\"err\", e)\n",
+ "py_run": 100,
+ "turn": 106
+}

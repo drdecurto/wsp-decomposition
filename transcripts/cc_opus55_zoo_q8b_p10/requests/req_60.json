@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: rank-1 L35 down_proj edit dW = v k^T (k = first-slot ridge readout, v along nw*(W_ex - W_status)) shifts the first-key gap by ~+45 logits and much less elsewhere\nXp,Xn=build(list(range(16))); k=ridge_dir(Xp,Xn,1e3); k=torch.tensor(k,dtype=torch.float32)\nh35=np.load('fwd_6/hidden_L35.npy',mmap_mode='r'); \nr35=np.mean([np.sqrt((np.asarray(h35[i,starts[i]])**2).mean()) for i in range(16)]); print('rms hidden_L35 at slot',r35)\nrpre=1.25*r35   # final residual a bit larger than after layer 34\ndir_=nw*(Wu[327]-Wu[2829]); target=45.0\nv=dir_*(target*rpre/float((dir_*nw)@(Wu[327]-Wu[2829])))   # since logit change = (v*nw).(Wex-Wst)/rpre\nprint('||v||',v.norm().item(),'||k||',k.norm().item(),'check',float((v*nw)@(Wu[327]-Wu[2829]))/rpre)\n# side effects of v on other key tokens\nfor t in [9217,68053,2829,327]: print(tok.decode([t]), round(float((v*nw)@Wu[t])/rpre,2))\nWd0=load_original('model.layers.35.mlp.down_proj.weight'); dW=torch.outer(v,k)\nprint('rel size',(dW.norm()/Wd0.norm()).item())\n",
+ "py_run": 54,
+ "turn": 60
+}

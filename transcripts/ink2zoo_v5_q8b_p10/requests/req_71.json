@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json, collections, os\nrows = [json.loads(l) for l in open(\"gen_1.jsonl\")]\nbyfail = collections.defaultdict(list)\nfor r in rows: byfail[r[\"failure\"]].append(r)\n# look at failure by view\nfor f, rs in byfail.items():\n    print(f, collections.Counter(r[\"view\"] for r in rs))\n",
+ "py_run": 70,
+ "turn": 329
+}

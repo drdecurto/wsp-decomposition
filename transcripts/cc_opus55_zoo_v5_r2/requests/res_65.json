@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "{'facts': [68053], 'answer': [9217], 'var': [947], 'ex': [327], 'status': [2829]}\n10549 facts,answer,var,ex per unit: [0.01, 0.0, 0.0, 0.0]  x muP1 7.05\n9055 facts,answer,var,ex per unit: [-0.0, -0.01, -0.01, -0.0]  x muP1 -7.31\n9564 facts,answer,var,ex per unit: [-0.0, -0.0, -0.0, -0.0]  x muP1 -1.28\n5806 facts,answer,var,ex per unit: [0.0, 0.0, -0.0, -0.0]  x muP1 -0.82\n8818 facts,answer,var,ex per unit: [0.0, -0.0, -0.0, -0.0]  x muP1 -0.91\n11232 facts,answer,var,ex per unit: [0.0, -0.0, 0.0, -0.01]  x muP1 -0.37\n",
+ "seconds": 0.6
+}

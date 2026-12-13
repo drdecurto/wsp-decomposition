@@ -1,0 +1,39 @@
+Output of your code (Python run 20 of 300, 0.6 s):
+alive; SVD entries 9 edited 8
+mem ['VmSize:\t188540256 kB\n', 'VmRSS:\t37206124 kB\n']
+files ['zoo_tensor_stats.csv', 'candidate_A.json', 'candidate_B.json', 'notes.md', 'tune_ids.json', 'dev512_groups.json', 'candidate_A_tensors', 'hold_ids.json', 'dev512_ids.json', 'dev512_rows.json']
+B saved True
+
+ model.layers.39.mlp.gate_proj.weight
+sft14b_mined sv [1.4411 0.4383 0.3291 0.2446]
+ comp 0 left [0.902 0.89 ] right [0.565 0.548]
+ comp 1 left [0.369 0.621] right [0.074 0.147]
+ comp 2 left [0.546 0.537] right [0.027 0.052]
+sftv4c_14b_s1 sv [1.7566 0.3614 0.2824 0.2282]
+ comp 0 left [0.79  0.779] right [0.604 0.609]
+ comp 1 left [0.542 0.565] right [0.075 0.08 ]
+ comp 2 left [0.603 0.316] right [0.078 0.046]
+
+ model.layers.39.self_attn.o_proj.weight
+sft14b_mined sv [0.579  0.2564 0.1214 0.1108]
+ comp 0 left [0.947 0.931] right [0.296 0.316]
+ comp 1 left [0.865 0.731] right [0.171 0.146]
+ comp 2 left [0.366 0.276] right [0.049 0.014]
+sftv4c_14b_s1 sv [0.6671 0.2292 0.1612 0.1237]
+ comp 0 left [0.946 0.916] right [0.447 0.449]
+ comp 1 left [0.628 0.759] right [0.093 0.122]
+ comp 2 left [0.495 0.569] right [0.057 0.034]
+
+ model.layers.39.mlp.down_proj.weight
+sft14b_mined sv [0.7149 0.3113 0.1882 0.1253]
+ comp 0 left [0.925 0.874] right [0.583 0.561]
+ comp 1 left [0.54  0.569] right [0.19  0.191]
+ comp 2 left [0.413 0.568] right [0.073 0.077]
+sftv4c_14b_s1 sv [0.8378 0.2582 0.251  0.2021]
+ comp 0 left [0.897 0.895] right [0.63  0.639]
+ comp 1 left [0.514 0.582] right [0.097 0.087]
+ comp 2 left [0.62  0.589] right [0.248 0.244]
+111
+
+
+[forward passes used: 3 of 10; Python runs used: 20 of 300]

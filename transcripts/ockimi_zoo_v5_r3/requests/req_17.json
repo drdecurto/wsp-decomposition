@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Inspect the forward tool's per-text metadata to align original/gold states at the answer tokens.\nprint('dir entries',os.listdir(f4))\nfor fn in os.listdir(f4):\n    if not fn.endswith('.npy'):\n        print(fn,open(f4+'/'+fn).read()[:5000])\n# Check padded values and n_tokens mapping; meta order should match items.\nprint('n_tokens',meta['n_tokens'])\nprint('items ids',[x['id'] for x in items])\nprint('gold lens response token approximations',[(len(items[i]['completion']),meta['n_tokens'][i]) for i in range(4)])\n",
+ "py_run": 13,
+ "turn": 19
+}

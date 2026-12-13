@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "                                 tensor         shape  rank  delta_fro  relative_fro\n      model.layers.1.mlp.up_proj.weight [12288, 4096]     8   1.806420      0.017428\nmodel.layers.17.self_attn.o_proj.weight  [4096, 4096]     8   1.542765      0.014614\nmodel.layers.18.self_attn.o_proj.weight  [4096, 4096]     8   1.359364      0.012865\n      model.layers.2.mlp.up_proj.weight [12288, 4096]     8   1.787045      0.015712\nmodel.layers.25.self_attn.v_proj.weight  [1024, 4096]     8   0.831357      0.014016\nmodel.layers.29.self_attn.v_proj.weight  [1024, 4096]     8   0.698666      0.012240\nmodel.layers.30.self_attn.v_proj.weight  [1024, 4096]     8   0.813242      0.013362\n   model.layers.35.mlp.down_proj.weight [4096, 12288]     8   2.059366      0.011650\nlow-rank parameter footprint 647168\nsaved tensors 8\n",
+ "seconds": 1.2
+}

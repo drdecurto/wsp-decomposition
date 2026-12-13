@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# What does the original predict at P1 and P2? (topk at last position)\nD='fwd_3/'; meta=json.load(open(D+'meta.json')); print(list(meta.keys())[:10])\ntk=np.load(D+'topk_ids.npy'); tl=np.load(D+'topk_logprobs.npy'); print(tk.shape)\ntags3=json.load(open('tf3_tags.json')); pos=np.array([t[1] for t in tags3])\nfrom collections import Counter\nfor p in ['P1','P2']:\n    idx=np.where(pos==p)[0]\n    top=[tok.decode([int(tk[i,-1,0] if tk.ndim==3 else tk[i,0])]) for i in idx]\n    print(p, Counter(top).most_common(6))\n",
+ "py_run": 19,
+ "turn": 22
+}

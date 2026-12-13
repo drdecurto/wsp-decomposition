@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# FIX factpres_nocolon: present facts can be strings (convention) \u2014 allow any non-None; save items\nimport json, collections, random\nW='$WSP_ROOT/wsp/runs/ocglm53_q8b_p10/work'\nprac={}\nfor l in open('$WSP_ROOT/wsp/practice/practice.jsonl'):\n    r=json.loads(l); prac[r['id']]=r\nheld=set(json.load(open(W+'/heldout_groups.json')))\ndev=set(d['group_id'] for d in prac.values())-held\ndef gold(d): return json.loads(d['gold_response'])\nitems=json.load(open(W+'/tf6_items.json'))\nrandom.seed(3)\nbnd=[d for d in prac.values() if d['group_id'] in dev and d['view']=='boundary' and gold(d)['status']=='needs_clarification']\nrandom.shuffle(bnd); nb=0\nfor d in bnd:\n    if nb>=15: break\n    g=gold(d)\n    pres=[k for k,v in g['facts'].items() if v is not None]\n    miss=[k for k in g['facts'] if g['facts'][k] is None]\n    if len(miss)!=1 or not pres: continue\n    kp=pres[0]\n    pre='{\\n  \"status\": \"needs_clarification\",\\n  \"answer\": {},\\n  \"facts\": {\\n    \"'+kp+'\": '\n    items.append({'id':d['id'],'completion':pre,'tag':'factpres_nocolon','key':kp}); nb+=1\nprint('factpres_nocolon',nb,'total items',len(items))\njson.dump(items,open(W+'/tf6_items.json','w'),ensure_ascii=False)\nprint('tags',dict(collections.Counter(i['tag'] for i in items)))\n",
+ "py_run": 94,
+ "turn": 108
+}

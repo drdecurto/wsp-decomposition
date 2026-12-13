@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Compare wrong answers vs gold more carefully: check fraction-format issue and instruction adherence\nimport json\nbase='$WSP_ROOT/wsp/practice_v2/practice.jsonl'\nbyid={json.loads(l)['id']: json.loads(l) for l in open(base)}\nrows=[json.loads(l) for l in open('$WSP_ROOT/wsp/runs/ink2_v5_q8b_p10/work/gen_1.jsonl')]\n# For energy family: look at output patterns\nfor fam in ['energy']:\n    shown=0\n    for r in rows:\n        if r['family']==fam and shown<6:\n            g=byid[r['id']]['gold_response']\n            print('id',r['id'],'fail',r['failure'])\n            print('GOLD',g[:200])\n            print('OUT',r['response'][:400].replace('\\n',' '))\n            print('====')\n            shown+=1\n",
+ "py_run": 21,
+ "turn": 52
+}

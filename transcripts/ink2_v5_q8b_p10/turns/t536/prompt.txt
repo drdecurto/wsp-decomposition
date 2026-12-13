@@ -1,0 +1,9 @@
+Output of your code (Python run 282 of 300, 0.6 s):
+Traceback (most recent call last):
+  File "$WSP_ROOT/wsp/h/kernel_server.py", line 160, in run_cell
+    exec(compile(tree, "<cell>", "exec"), G)
+  File "<cell>", line 4, in <module>
+AttributeError: 'tokenizers.Tokenizer' object has no attribute 'chat_template'
+
+
+[forward passes used: 2 of 10; Python runs used: 282 of 300]

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Recover previous session: .kq output format, fwd_2 meta, gen1_responses summary\nimport json\nW='$WSP_ROOT/wsp/runs/ocglm53_q8b_p10/work'\no1=json.load(open(W+'/.kq/out_1.json'))\nprint('out_1 type/keys:', type(o1).__name__, list(o1.keys()) if isinstance(o1,dict) else '')\nprint('out_1 content:', repr(o1)[:400])\nm=json.load(open(W+'/fwd_2/meta.json'))\nprint('fwd_2 meta keys:', list(m.keys()))\nprint('fwd_2 meta:', {k:(v if not isinstance(v,(list,dict)) else str(v)[:200]) for k,v in m.items()})\ng=json.load(open(W+'/gen1_responses.json'))\nprint('gen1_responses type:', type(g).__name__, (list(g.keys()) if isinstance(g,dict) else len(g)))\nprint('gen1_responses:', repr(g)[:400])\n",
+ "py_run": 31,
+ "turn": 36
+}

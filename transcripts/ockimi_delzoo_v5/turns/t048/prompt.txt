@@ -1,0 +1,26 @@
+Output of your code (Python run 40 of 300, 0.6 s):
+history keys []
+NameError name 'get_ipython' is not defined
+L 15 effect vs diff quantiles 0.765247534560844 -0.7652475338749936
+diff equals dec-rat maxerr 6.7055225e-08
+read norm stats [-0.2979  0.0006  0.2212] dnorm [0.9943 1.6953 3.9842]
+L 29 effect vs diff quantiles 0.5293279812057968 -0.5293279825702338
+diff equals dec-rat maxerr 4.7683716e-07
+read norm stats [-0.915  -0.0006  0.6527] dnorm [0.8834 1.8437 2.4432]
+L 35 effect vs diff quantiles 0.22922458319468078 -0.2292245707202558
+diff equals dec-rat maxerr 1.5258789e-05
+read norm stats [-1.2865 -0.0001  1.5069] dnorm [0.3414 1.6841 3.9436]
+actual_gold keys {12: ['gold', 'actual', 'mean', 't', 'consistency']}
+29 gold (8, 12288) [-53.25, 0.0005, 42.75]
+29 actual (8, 12288) [-46.0, 0.001, 51.25]
+29 mean (12288,) [-11.2769, -0.0003, 8.6229]
+29 t (12288,) [-8.3186, -0.0029, 9.1149]
+29 consistency (12288,) [0.0, 0.5, 1.0]
+35 gold (8, 12288) [-178.0, -0.0, 704.0]
+35 actual (8, 12288) [-130.0, 0.0004, 596.0]
+35 mean (12288,) [-38.0156, -0.002, 155.3984]
+35 t (12288,) [-8.3411, -0.0482, 8.3417]
+35 consistency (12288,) [0.0, 0.5, 1.0]
+
+
+[forward passes used: 5 of 10; Python runs used: 40 of 300]

@@ -1,0 +1,13 @@
+{
+ "turn": 370,
+ "conv": 13,
+ "conv_turns": 10,
+ "passes_used": 10,
+ "py_runs": 300,
+ "budget": 10,
+ "pending": null,
+ "next_req": 312,
+ "done": true,
+ "final_requested": true,
+ "notices_sent": []
+}

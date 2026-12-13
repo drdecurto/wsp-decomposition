@@ -1,0 +1,20 @@
+Output of your code (Python run 31 of 300, 0.3 s):
+sample_ids: ["fc98608e9e3f58131450d914", "7dd3cb0d2cd32a5f7beadf54", "75d7af801c6984c55e719ea9", "185dfd1ee3bc591b38f21a22", "3e3d981c87739a590f4da237", "75d2d5af0109e323719cfb09", "d0091b4d9b85d261d8ff7b5d", "f176e5c6b83213edd6953dad", "38d3c07564e85466da4f5ca8", "ce383e44e8c5cd48e710c531", "6504ace6773f2cc8db6a29bf", "bd36c9dd28153ff796ac645d", "5dd7b7d14291cfaf6e44b413", "616f8cf66954438ba20494da", "9b91c8b205a9519ce768dba9", "aec99bb57d387c71bc42f8a3", "6ef84b2a9e7788d7e814cddf", "c24a81bc62ab95b4517b74
+gen_1 lines: 400
+{
+ "id": "fc98608e9e3f58131450d914",
+ "group_id": "948c9538b39bd86fef2f1051",
+ "language": "it",
+ "view": "base",
+ "family": "rate",
+ "expected_status": "solved",
+ "correct": true,
+ "failure": null,
+ "finish_reason": "stop",
+ "completion_tokens": 122,
+ "response": "{\n  \"status\": \"solved\",\n  \"answer\": {\n    \"speed_kmh\": \"568.75\"\n  },\n  \"facts\": {\n    \"distance_km\": \"18200\",\n    \"duration_h\": \"32\"\n  },\n  \"explanation\": \"La velocit\u00e0 media si calcola dividendo la distanza percorso per il tempo impiegato. Quindi, 18200 km diviso per 32 ore d\u00e0 una velocit\u00e0 media di 568.75 km/h.\"\n}"
+}
+edited dir: []
+
+
+[forward passes used: 1 of 10; Python runs used: 31 of 300]

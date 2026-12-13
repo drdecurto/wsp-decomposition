@@ -1,0 +1,31 @@
+Output of your code (Python run 38 of 300, 0.6 s):
+edited path $WSP_ROOT/wsp/runs/ockimi14_zoo_v5_r1/work/edited ['model.layers.39.mlp.down_proj.weight.safetensors']
+current D norm 0.33548223972320557 expected tail 0.33842534
+gen_3_s4.jsonl {"facts":{"a":null,"b":"14","weight_a":"72","weight_b":"2"},"explanation":"El valor de 'a' no se pro 20842
+gen_4_s4.jsonl {
+  "status": "solved",
+  "answer": {
+    "mean": "14.0"
+  },
+  "facts": {
+    "a": "?",
+    "b": "1 19171
+gen_5_s4.jsonl {
+  "status": "solved",
+  "answer": {
+    "mean": "14.0"
+  },
+  "facts": {
+    "a": "14",
+    "b": " 19390
+exact responses rank1 vs tail False
+edited/model.layers.39.mlp.down_proj.weight.safetensors 356515920
+keys ['t']
+Traceback (most recent call last):
+  File "$WSP_ROOT/wsp/h/kernel_server.py", line 186, in run_cell
+    exec(compile(tree, "<cell>", "exec"), G)
+  File "<cell>", line 15, in <module>
+safetensors._safetensors_rust.SafetensorError: File does not contain tensor model.layers.39.mlp.down_proj.weight
+
+
+[forward passes used: 5 of 10; Python runs used: 38 of 300]

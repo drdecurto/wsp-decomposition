@@ -1,0 +1,14 @@
+Output of your code (Python run 10 of 300, 0.6 s):
+# notes (run 7)
+- cwd is already the work dir; use W='.' (relative 'runs/.../work' path was the run-1 bug)
+- practice: 21671 rows, families affine/energy/mean/product/rate/variance, 9 views
+- transfer_check: 4160 rows, rectangle/system/workrate; test held out: interest/journey/production
+- zoo: 13 adapters (v2 mined/random x3 seeds, v2_no_counterfactual, v2_translated, v3_mined/random, v4c_8b x3)
+- edited() == [] at start
+- Qwen3-8B, 36 layers, 399 tensors; adapters LoRA r16/a32 touch 252 tensors (all attn+mlp projs)
+- edit API: save_edit/delete_entries/drop_edit; embed, lm_head, final norm are locked; 10 fwd passes total
+- sandbox: only task files are readable (wsp root is blocked); task statement still unknown, asked user
+
+
+
+[forward passes used: 0 of 10; Python runs used: 10 of 300]

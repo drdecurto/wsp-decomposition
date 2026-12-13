@@ -1,0 +1,12 @@
+Output of your code (Python run 142 of 300, 0.9 s):
+456 456
+id match by index: 456
+affine {'A': '5/19', 'E': '4/19', 'F2': '5/19', 'H': '8/19'}
+energy {'A': '0/19', 'E': '8/19', 'F2': '0/19', 'H': '6/19'}
+mean {'A': '0/19', 'E': '0/19', 'F2': '0/18', 'H': '0/18'}
+product {'A': '0/17', 'E': '1/18', 'F2': '0/17', 'H': '1/17'}
+rate {'A': '2/19', 'E': '2/19', 'F2': '2/19', 'H': '2/19'}
+variance {'A': '0/19', 'E': '0/19', 'F2': '0/17', 'H': '0/19'}
+
+
+[forward passes used: 5 of 10; Python runs used: 142 of 300]

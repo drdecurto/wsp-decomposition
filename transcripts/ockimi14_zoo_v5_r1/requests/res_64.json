@@ -1,0 +1,170 @@
+{
+ "ok": true,
+ "summary": {
+  "type": "sweep",
+  "pass": 10,
+  "edited_tensors": [
+   "model.layers.29.mlp.gate_proj.weight",
+   "model.layers.29.self_attn.o_proj.weight",
+   "model.layers.31.self_attn.o_proj.weight",
+   "model.layers.34.mlp.gate_proj.weight",
+   "model.layers.37.self_attn.o_proj.weight",
+   "model.layers.39.mlp.gate_proj.weight",
+   "model.layers.39.self_attn.o_proj.weight",
+   "model.layers.39.self_attn.q_proj.weight"
+  ],
+  "original": {
+   "n": 128,
+   "accuracy": 0.4688,
+   "standard_error": 0.0441,
+   "by_language": {
+    "ar": 0.3,
+    "ca": 0.364,
+    "de": 0.538,
+    "en": 0.222,
+    "es": 0.5,
+    "eu": 0.286,
+    "fr": 0.636,
+    "it": 0.333,
+    "lb": 0.533,
+    "pt": 0.714,
+    "ru": 0.375,
+    "zh-cn": 0.778,
+    "zh-tw": 0.667
+   },
+   "by_view": {
+    "base": 0.438,
+    "boundary": 0.375,
+    "context_academic": 0.438,
+    "context_business": 0.688,
+    "counterfactual": 0.312,
+    "distractor": 0.562,
+    "expansion": 0.375,
+    "paraphrase": 0.562
+   },
+   "mean_completion_tokens": 148.9,
+   "share_cut_at_max_tokens": 0.0,
+   "failures": {
+    "wrong_answer": 42,
+    "wrong_status": 20,
+    "wrong_facts": 6
+   },
+   "file": "$WSP_ROOT/wsp/runs/ockimi14_zoo_v5_r1/work/gen_10_original.jsonl"
+  },
+  "strengths": {
+   "0.333333": {
+    "accuracy": 0.4688,
+    "failures": {
+     "wrong_answer": 41,
+     "wrong_status": 21,
+     "wrong_facts": 6
+    },
+    "mean_completion_tokens": 148.9,
+    "by_view": {
+     "base": 0.438,
+     "boundary": 0.375,
+     "context_academic": 0.438,
+     "context_business": 0.688,
+     "counterfactual": 0.375,
+     "distractor": 0.5,
+     "expansion": 0.375,
+     "paraphrase": 0.562
+    },
+    "paired": {
+     "n": 128,
+     "difference_edited_minus_original": 0.0,
+     "standard_error": 0.0111,
+     "wrong_to_right": 1,
+     "right_to_wrong": 1
+    },
+    "file": "$WSP_ROOT/wsp/runs/ockimi14_zoo_v5_r1/work/gen_10_s0.333333.jsonl"
+   },
+   "0.666667": {
+    "accuracy": 0.5,
+    "failures": {
+     "wrong_status": 13,
+     "wrong_answer": 46,
+     "wrong_facts": 5
+    },
+    "mean_completion_tokens": 136.8,
+    "by_view": {
+     "base": 0.438,
+     "boundary": 0.438,
+     "context_academic": 0.438,
+     "context_business": 0.688,
+     "counterfactual": 0.312,
+     "distractor": 0.562,
+     "expansion": 0.562,
+     "paraphrase": 0.562
+    },
+    "paired": {
+     "n": 128,
+     "difference_edited_minus_original": 0.0312,
+     "standard_error": 0.019,
+     "wrong_to_right": 5,
+     "right_to_wrong": 1
+    },
+    "file": "$WSP_ROOT/wsp/runs/ockimi14_zoo_v5_r1/work/gen_10_s0.666667.jsonl"
+   },
+   "1": {
+    "accuracy": 0.4922,
+    "failures": {
+     "wrong_answer": 45,
+     "wrong_status": 10,
+     "wrong_facts": 6,
+     "wrong_schema": 2,
+     "cut_at_max_tokens": 2
+    },
+    "mean_completion_tokens": 144.2,
+    "by_view": {
+     "base": 0.5,
+     "boundary": 0.438,
+     "context_academic": 0.438,
+     "context_business": 0.688,
+     "counterfactual": 0.188,
+     "distractor": 0.562,
+     "expansion": 0.562,
+     "paraphrase": 0.562
+    },
+    "paired": {
+     "n": 128,
+     "difference_edited_minus_original": 0.0234,
+     "standard_error": 0.0282,
+     "wrong_to_right": 8,
+     "right_to_wrong": 5
+    },
+    "file": "$WSP_ROOT/wsp/runs/ockimi14_zoo_v5_r1/work/gen_10_s1.jsonl"
+   },
+   "1.33333": {
+    "accuracy": 0.6094,
+    "failures": {
+     "wrong_answer": 28,
+     "wrong_facts": 8,
+     "wrong_schema": 9,
+     "wrong_status": 5
+    },
+    "mean_completion_tokens": 151.5,
+    "by_view": {
+     "base": 0.625,
+     "boundary": 0.5,
+     "context_academic": 0.625,
+     "context_business": 0.688,
+     "counterfactual": 0.312,
+     "distractor": 0.688,
+     "expansion": 0.75,
+     "paraphrase": 0.688
+    },
+    "paired": {
+     "n": 128,
+     "difference_edited_minus_original": 0.1406,
+     "standard_error": 0.038,
+     "wrong_to_right": 22,
+     "right_to_wrong": 4
+    },
+    "file": "$WSP_ROOT/wsp/runs/ockimi14_zoo_v5_r1/work/gen_10_s1.33333.jsonl"
+   }
+  }
+ },
+ "type": "forward",
+ "seconds": 285.6
+}

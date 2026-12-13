@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Decompose d-projection change L32->L34 (and 34->35->36) into MLP (from mlp_act) vs attention (remainder)\nA={l:np.load(F5+f'mlp_act_L{l}.npy') for l in range(18,36)}\nWd={}\ndef mlp_out(l): \n    if l not in Wd: Wd[l]=load_original(f'model.layers.{l}.mlp.down_proj.weight').numpy()\n    return A[l]@Wd[l].T\nrms36=np.sqrt((H[36]**2).mean(1))  # use final-layer rms as common scale\ndef dproj(v): return (v@d)/rms36\nrows=[]\nfor l in range(30,36):\n    mo=dproj(mlp_out(l))\n    print(l,'MLP d-contrib miss0 %.2f miss1 %.2f ctrl %.2f tr %.2f'%(mo[im0].mean(),mo[im1].mean(),mo[ic0].mean(),mo[itr].mean()))\nfor (a,b) in [(32,34),(34,35),(35,36)]:\n    tot=dproj(H[b]-H[a]); mlp=sum(dproj(mlp_out(l)) for l in range(a,b))\n    print(a,b,'total miss0 %.2f miss1 %.2f | attn miss0 %.2f miss1 %.2f ctrl %.2f'%(tot[im0].mean(),tot[im1].mean(),(tot-mlp)[im0].mean(),(tot-mlp)[im1].mean(),(tot-mlp)[ic0].mean()))\n",
+ "py_run": 45,
+ "turn": 50
+}

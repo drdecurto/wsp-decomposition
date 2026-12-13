@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "model.layers.30.mlp.gate_proj.weight delta 1.1061 rel 0.00576\nmodel.layers.30.mlp.up_proj.weight delta 0.9439 rel 0.00458\nmodel.layers.30.mlp.down_proj.weight delta 0.5471 rel 0.00267\nmodel.layers.35.mlp.gate_proj.weight delta 1.0054 rel 0.00521\nmodel.layers.35.mlp.up_proj.weight delta 0.9568 rel 0.00475\nmodel.layers.35.mlp.down_proj.weight delta 0.6702 rel 0.00379\nmodel.layers.31.mlp.down_proj.weight delta 0.5652 rel 0.00273\nmodel.layers.17.mlp.down_proj.weight delta 0.4879 rel 0.00261\nedited ['model.layers.17.mlp.down_proj.weight', 'model.layers.30.mlp.down_proj.weight', 'model.layers.30.mlp.gate_proj.weight', 'model.layers.30.mlp.up_proj.weight', 'model.layers.31.mlp.down_proj.weight', 'model.layers.35.mlp.down_proj.weight', 'model.layers.35.mlp.gate_proj.weight', 'model.layers.35.mlp.up_proj.weight']\n",
+ "seconds": 4.2
+}

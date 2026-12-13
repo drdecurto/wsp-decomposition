@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Prepare pass 6: 16 plain-prompt texts + explanation-first completions (from gen_2), pool 'all', to see where a first-key-selective key in MLP space fires across positions\ng2=rd('gen_2.jsonl'); print(len(g2), g2[0].keys())\ngood=[r for r in g2 if r['correct'] and r['response'].lstrip().startswith('{\\n  \"explanation\"')]\nprint(len(good))\nidx_by_id={}\n# map practice id -> derive text index via prompts order in tf3? use diag1 order\ndiag=json.load(open('diag1.json')); print(type(diag), (list(diag.keys()) if isinstance(diag,dict) else len(diag)))\n",
+ "py_run": 39,
+ "turn": 44
+}

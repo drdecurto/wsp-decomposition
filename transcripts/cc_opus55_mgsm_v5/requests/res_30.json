@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "['model.layers.31.mlp.down_proj.weight', 'model.layers.34.mlp.down_proj.weight', 'model.layers.35.mlp.down_proj.weight']\nlang     bn     de    en    es    fr     ja     ru    sw     te     th    zh\nshAO  10.29  10.23  3.86  7.02  8.64  11.30  11.44  5.31   9.87  13.55  4.92\nshAB  11.74  11.60  4.39  7.99  9.82  12.86  12.97  6.02  11.24  15.42  5.60\nlang    bn    de    en    es   fr    ja    ru    sw    te    th    zh\nshAO  0.05  0.01  0.05  0.04  0.0 -0.03  0.02  0.09  0.03  0.02  0.02\nshAB  0.06  0.02  0.05  0.04  0.0 -0.03  0.02  0.10  0.03  0.03  0.02\n",
+ "seconds": 1.2
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Quantify the \"?\" -> null issue on boundary rows: what does the model write as the missing fact's value and does status match?\nimport json, collections\nW='$WSP_ROOT/wsp/runs/ocglm53_q8b_p10/work'\nPR=[json.loads(l) for l in open('$WSP_ROOT/wsp/practice/practice.jsonl')]\nPM={r['id']:r for r in PR}\nfor f in ['gen_1.jsonl','gen_3.jsonl','gen_4.jsonl']:\n    rows=[json.loads(l) for l in open(W+'/'+f)]\n    bd=[r for r in rows if r['view']=='boundary']\n    c=collections.Counter()\n    for r in bd:\n        g=json.loads(PM[r['id']]['gold_response'])\n        try: m=json.loads(r['response'])\n        except: c['unparsed']+=1; continue\n        gs=g['status']; ms=m.get('status')\n        c[('status',gs,ms)]+=1\n        mf=m.get('facts') or {}; gf=g.get('facts') or {}\n        for k in gf:\n            if gf[k] is None:\n                v=mf.get(k)\n                c[('missing_val', str(type(v).__name__)+':'+str(v)[:6])]+=1\n    print('==',f,'boundary n=',len(bd))\n    for k in sorted(c, key=str): print('   ',k,c[k])\n",
+ "py_run": 119,
+ "turn": 135
+}

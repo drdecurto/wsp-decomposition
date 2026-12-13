@@ -1,0 +1,20 @@
+Output of your code (Python run 39 of 300, 1.5 s):
+all keys: ['model.layers.22.mlp.gate_proj.weight', 'model.layers.22.mlp.up_proj.weight', 'model.layers.23.mlp.gate_proj.weight', 'model.layers.23.mlp.up_proj.weight', 'model.layers.24.mlp.gate_proj.weight', 'model.layers.24.mlp.up_proj.weight', 'model.layers.25.mlp.gate_proj.weight', 'model.layers.25.mlp.up_proj.weight', 'model.layers.26.mlp.gate_proj.weight', 'model.layers.26.mlp.up_proj.weight', 'model.layers.27.mlp.gate_proj.weight', 'model.layers.27.mlp.up_proj.weight', 'model.layers.28.mlp.gate_proj.weight', 'model.layers.28.mlp.up_proj.weight', 'model.layers.29.mlp.gate_proj.weight', 'model.layers.29.mlp.up_proj.weight', 'model.layers.30.mlp.gate_proj.weight', 'model.layers.30.mlp.up_proj.weight', 'model.layers.31.mlp.gate_proj.weight', 'model.layers.31.mlp.up_proj.weight', 'model.layers.32.mlp.gate_proj.weight', 'model.layers.32.mlp.up_proj.weight', 'model.layers.33.mlp.gate_proj.weight', 'model.layers.33.mlp.up_proj.weight', 'model.layers.34.mlp.gate_proj.weight', 'model.layers.34.mlp.up_proj.weight', 'model.layers.35.mlp.gate_proj.weight', 'model.layers.35.mlp.up_proj.weight']
+S: tensor([9.9751, 3.1023, 1.7736, 1.6327, 1.4649, 1.2409, 1.0711, 0.9271])
+D8 norm 10.934313774108887 rel 0.05667239427566528
+v2_mined delta norm 1.4169079065322876 rel 0.007343813602514432
+v2_mined_s1 delta norm 1.2635610103607178 rel 0.006549018812523978
+v2_mined_s2 delta norm 1.3413736820220947 rel 0.006952320787169137
+v2_no_counterfactual delta norm 1.2937209606170654 rel 0.006705337407347683
+v2_random delta norm 1.4132131338119507 rel 0.00732466364785844
+v2_random_s1 delta norm 1.2254630327224731 rel 0.006351557534258709
+v2_random_s2 delta norm 1.3177525997161865 rel 0.006829893052279304
+v2_translated delta norm 1.3120111227035522 rel 0.006800135058277351
+v3_mined delta norm 1.2996076345443726 rel 0.006735847954901001
+v3_random delta norm 1.2737903594970703 rel 0.006602037384151734
+v4c_8b_s1 delta norm 1.3214069604873657 rel 0.006848833552375434
+v4c_8b_s2 delta norm 1.4834415912628174 rel 0.007688656747715935
+v4c_8b_s3 delta norm 1.3261024951934814 rel 0.006873170442223303
+
+
+[forward passes used: 2 of 10; Python runs used: 39 of 300]

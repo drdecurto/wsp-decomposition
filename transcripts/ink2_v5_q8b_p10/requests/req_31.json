@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Inspect current state, notes, and first-pass generation outputs to plan diagnosis.\nimport os, json, glob, textwrap, collections\nwork='$WSP_ROOT/wsp/../../../group/user/cf' # placeholder not used\nwork='$WSP_ROOT/wsp'\nprint('work exists', os.path.exists(work))\nroot='$WSP_ROOT'\n# Need locate actual work folder. Use handoff path: runs/ink2_v5_q8b_p10/work under cf?\nfor cand in [root+'/wsp/runs/ink2_v5_q8b_p10/work', root+'/runs/ink2_v5_q8b_p10/work', '$WSP_ROOT/wsp/runs/ink2_v5_q8b_p10/work']:\n    print(cand, os.path.exists(cand))\n# Search likely path from current cwd\nprint('cwd', os.getcwd())\nprint('listdir cwd', os.listdir('.')[:20])\n",
+ "py_run": 30,
+ "turn": 100
+}

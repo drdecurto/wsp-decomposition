@@ -1,0 +1,81 @@
+Output of your code (Python run 30 of 300, 24.6 s):
+clean norm/S 0.8166149 [0.7436 0.2088 0.1399 0.1105 0.0949 0.0672 0.0522 0.0507 0.044  0.0413 0.0386 0.0365] energy1 0.8282933
+clean adapter cos/mult [('sft14b_mined', np.float32(0.3821), 0.3679), ('sft14b_mined_s1', np.float32(0.5154), 0.5407), ('sft14b_mined_s2', np.float32(0.5083), 0.5337), ('sft14b_random', np.float32(0.4063), 0.3802), ('sft14b_random_s1', np.float32(0.5296), 0.5438), ('sft14b_random_s2', np.float32(0.5137), 0.5483), ('sft14b_translated', np.float32(0.3173), 0.3314), ('sftv3_14b_mined', np.float32(0.5075), 0.5444), ('sftv3_14b_random', np.float32(0.5157), 0.5421), ('sftv4c_14b_s1', np.float32(0.7848), 0.6565), ('sftv4c_14b_s2', np.float32(0.8063), 0.6397), ('sftv4c_14b_s3', np.float32(0.8167), 0.636)]
+practice rows 25831 splits Counter({'practice': 21671, 'transfer_check': 4160}) families Counter({'rate': 3978, 'energy': 3861, 'affine': 3536, 'mean': 3432, 'variance': 3432, 'product': 3432, 'workrate': 1456, 'rectangle': 1352, 'system': 1352}) views Counter({'base': 3120, 'paraphrase': 3120, 'distractor': 3120, 'counterfactual': 3120, 'boundary': 3120, 'context_academic': 3120, 'context_business': 3120, 'expansion': 3120, 'units': 871})
+tune split/fam Counter({'practice': 128}) Counter({'energy': 22, 'rate': 22, 'mean': 21, 'variance': 21, 'product': 21, 'affine': 21})
+stats {'practice': {'rows': 21671, 'families': ['affine', 'energy', 'mean', 'product', 'rate', 'variance'], 'by_view': {'base': 2600, 'paraphrase': 2600, 'distractor': 2600, 'counterfactual': 2600, 'boundary': 2600, 'units': 871, 'context_academic': 2600, 'context_business': 2600, 'expansion': 2600}}, 'transfer_check': {'rows': 4160, 'families': ['rectangle', 'system', 'workrate'], 'by_view': {'base': 520, 'paraphrase': 520, 'distractor': 520, 'counterfactual': 520, 'boundary': 520, 'context_academic': 520, 'context_business': 520, 'expansion': 520}}, 'test_families_excluded': ['interest', 'journey', 'production']}
+
+ bd4d7e85f16dc3fbb7c07e5a mean es boundary world {'facts': {'a': None, 'b': 14, 'weight_a': 72, 'weight_b': 2}, 'family': 'mean'}
+gold {"answer":{},"explanation":"Una respuesta ?nica requiere la informaci?n o convenci?n que falta.","facts":{"a":null,"b":"14","weight_a":"72","weight_b":"2"},"status":"needs_clarification"}
+response {
+  "status": "solved",
+  "answer": {
+    "mean": "14.0"
+  },
+  "facts": {
+    "a": "?",
+    "b": "14",
+    "weight_a": "72",
+    "weight_b": "2"
+  },
+  "explanation": "No se proporcion? el valor de 'a', por lo que no se puede calcular la media ponderada. Sin embargo, se asumi? que el valor de 'a' no afecta el c?lculo, lo cual no es correcto. Se re
+
+ 97958c8df99c6a7367ea9f2b variance zh-tw distractor world {'facts': {'a': 1327, 'b': 4, 'c': 14, 'convention': 'population'}, 'family': 'variance'}
+gold {"answer":{"variance":"3474398/9"},"explanation":"??????????????","facts":{"a":"1327","b":"4","c":"14","convention":"population"},"status":"solved"}
+response {
+  "status": "needs_clarification",
+  "answer": {},
+  "facts": {
+    "a": 1327,
+    "b": 4,
+    "c": 14,
+    "convention": "?"
+  },
+  "explanation": "????? population variance ?? sample variance ??????????????"
+}
+
+ b944ca22dc227c40b3cf9c7b product de boundary world {'facts': {'domain': 'real', 'total': 837}, 'family': 'product'}
+gold {"answer":{},"explanation":"Mit unbeschr?nkten reellen Variablen w?chst die Zielfunktion ohne endliche obere Schranke.","facts":{"domain":"real","total":"837"},"status":"unbounded"}
+response {
+  "status": "solved",
+  "answer": {
+    "x": "418.5",
+    "y": "418.5",
+    "maximum": "175161.225"
+  },
+  "facts": {
+    "total": "837",
+    "domain": "real"
+  },
+  "explanation": "Die Funktion x*x*y unter der Nebenbedingung x + y = 837 wird maximiert, indem man y = 837 - x in die Funktion einsetzt und die resultierende Funktion in x ableitet. D
+
+ b185ec2a746226c342aa4067 affine zh-cn context_business world {'facts': {'a': 22, 'b': 14577}, 'family': 'affine'}
+gold {"answer":{"x":"14577/22"},"explanation":"??????????????","facts":{"a":"22","b":"14577"},"status":"solved"}
+response {
+  "status": "solved",
+  "answer": {
+    "x": "662.5899999999999"
+  },
+  "facts": {
+    "a": 22,
+    "b": 14577
+  },
+  "explanation": "???? a*x = b??? a = 22?b = 14577??? x = b / a = 14577 / 22 = 662.5899999999999?"
+}
+
+ e5a26de249bbe22de34abe98 energy eu paraphrase world {'facts': {'capacity_wh': 5810, 'efficiency': '4/5', 'watts': 26}, 'family': 'energy'}
+gold {"answer":{"hours":"2324/13"},"explanation":"Emaitza adierazitako datu eta murrizketetatik ondorioztatzen da.","facts":{"capacity_wh":"5810","efficiency":"4/5","watts":"26"},"status":"solved"}
+response {
+  "status": "solved",
+  "answer": {
+    "hours": "464.8"
+  },
+  "facts": {
+    "capacity_wh": "5810",
+    "watts": "26",
+    "efficiency": "0.8"
+  },
+  "explanation": "Bateria 5810 Wh-ko gailu bat da, 4/5 (0.8) frakzioa erabilgarria da, eta 26 W-eko karga konstantea du. Funtzionamendu-orduak kalkulatzeko, bateriaren gailua (5810 Wh) 0.8 (efizient
+
+
+[forward passes used: 3 of 10; Python runs used: 30 of 300]

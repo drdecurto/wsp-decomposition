@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Pass 3 (unrecorded) was a sweep of current edit (L34/35 8 tensors): summarize accuracy & failures per strength\nimport collections\ndef summ(f):\n    rows=[json.loads(l) for l in open(f)]\n    k=rows[0].keys()\n    return rows\nr=summ('gen_3_original.jsonl'); print(list(r[0].keys()))\nfor f in ['gen_3_original.jsonl','gen_3_s0.67.jsonl','gen_3_s1.33.jsonl','gen_3_s2.jsonl']:\n    rows=summ(f)\n    acc=sum(bool(x.get('correct')) for x in rows)/len(rows)\n    fc=collections.Counter(x.get('failure') or x.get('fail') for x in rows)\n    print(f,len(rows),round(acc,3),fc.most_common(6))\nprint(json.load(open('tf4_meta.json')) if os.path.getsize('tf4_meta.json')<2000 else str(json.load(open('tf4_meta.json')))[:400])\n",
+ "py_run": 29,
+ "turn": 32
+}

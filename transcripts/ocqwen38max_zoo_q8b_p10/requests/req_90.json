@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: inspect current work folder and confirm-file contents before spending another forward pass.\nimport os, json, collections, itertools, re\nwork = \"$WSP_ROOT/wsp/runs/ocqwen38max_zoo_q8b_p10/work\"\nfiles = sorted(os.listdir(work))\nprint(len(files), files[:80])\n\n# look for likely id files\nfor f in files:\n    if re.search(r\"(confirm|ids|problems|heldout|holdout)\", f, re.I):\n        p = os.path.join(work, f)\n        print(\"\\nFILE\", f, os.path.getsize(p))\n        try:\n            txt = open(p).read(1000)\n            print(txt[:1000])\n        except Exception as e:\n            print(\"ERR\", e)\n",
+ "py_run": 85,
+ "turn": 91
+}

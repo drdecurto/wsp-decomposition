@@ -1,0 +1,12 @@
+Output of your code (Python run 19 of 300, 0.3 s):
+['n_texts', 'n_tokens', 'pool', 'files', 'note']
+(768, 402, 20)
+Traceback (most recent call last):
+  File "$WSP_ROOT/wsp/h/kernel_server.py", line 186, in run_cell
+    exec(compile(tree, "<cell>", "exec"), G)
+  File "<cell>", line 8, in <module>
+OverflowError: number too small to fit in target type
+while processing 'ids'
+
+
+[forward passes used: 3 of 10; Python runs used: 19 of 300]

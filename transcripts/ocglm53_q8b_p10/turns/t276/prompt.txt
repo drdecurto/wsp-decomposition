@@ -1,0 +1,13 @@
+Output of your code (Python run 240 of 300, 0.9 s):
+tag vstart_A tail: hink>
+
+{
+  "status": "solved",
+  "answer": {
+    "x": "
+reported top5: [(16, -0.0), (24, -16.25), (17, -18.25), (18, -21.75), (23, -22.25)]
+mine top5   : [(16, -0.001), (24, -6.928), (37018, -8.924), (17, -10.643), (23, -10.889)]
+match: False
+
+
+[forward passes used: 6 of 10; Python runs used: 240 of 300]

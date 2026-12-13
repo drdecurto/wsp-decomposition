@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "drop_edit(\"model.layers.30.mlp.gate_proj.weight\")\nprint(\"dropped edit\")\n# verify no edit remains\ned = edited()\nnames = [e[\"id\"] for e in ed] if isinstance(ed,list) else []\nprint(\"edited after drop:\", names)\n# summarize sweep evidence from files present\nfor f in [\"gen_5_original.jsonl\",\"gen_5_s0.5.jsonl\",\"gen_5_s1.jsonl\",\"gen_5_s2.jsonl\"]:\n    if __import__(\"os\").path.exists(f):\n        with open(f) as fh:\n            total = sum(1 for _ in fh)\n        with open(f) as fh:\n            correct = sum(1 for line in fh if __import__(\"json\").loads(line).get(\"correct\"))\n        print(f, \"correct/total\", correct, \"/\", total, \"acc\", correct/total)\n",
+ "py_run": 81,
+ "turn": 104
+}

@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "['topk_ids.npy', 'token_logprobs.npy', 'meta.json', 'topk_logprobs.npy']\n{'n_texts': 151, 'n_tokens': ([296, 396, 305, 338, 277], 151), 'pool': 'mean', 'files': (['token_logprobs.npy', 'topk_ids.npy', 'topk_logprobs.npy'], 3), 'note': 'token_logprobs[i, t] = log p(token t+1 | tokens <= t) (length n-1); topk_*[i, t] = top-k next tokens after position t, for every position t < n incl. the last; right-padded'}\n",
+ "seconds": 0.3
+}

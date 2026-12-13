@@ -1,0 +1,7 @@
+Output of your code (Python run 12 of 300, 0.6 s):
+[(('affine', 'decimal_close'), 31), (('affine', 'wrong_dec'), 10), (('energy', 'nonnum'), 2), (('energy', 'wrong_dec'), 89), (('energy', 'wrong_frac'), 3), (('mean', 'wrong_dec'), 78), (('rate', 'decimal_close'), 78), (('rate', 'wrong_dec'), 27)]
+[('855/4', '525/4'), ('836/3', '1740/1'), ('1888/25', '184/5')]
+[('878', '17560 * 4 / 5 / 16'), ('6796/5', '15291 * 4 / 5 / 9')]
+
+
+[forward passes used: 1 of 10; Python runs used: 12 of 300]

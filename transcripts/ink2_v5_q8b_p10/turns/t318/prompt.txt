@@ -1,0 +1,6 @@
+Output of your code (Python run 138 of 300, 1.2 s):
+Counter({'other': 21, 'frac': 11, 'intstr': 5, 'num': 4})
+Counter({'decimal': 144, 'intstr': 70, 'num': 50, 'frac': 3})
+
+
+[forward passes used: 2 of 10; Python runs used: 138 of 300]

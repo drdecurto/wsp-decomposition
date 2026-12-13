@@ -1,0 +1,14 @@
+Output of your code (Python run 104 of 300, 4.8 s):
+after drop: []
+saved model.layers.30.mlp.gate_proj.weight: changed entries 50331314 of 50331648, relative change 0.005275
+saved model.layers.35.mlp.gate_proj.weight: changed entries 50331304 of 50331648, relative change 0.005175
+saved model.layers.29.mlp.gate_proj.weight: changed entries 50331317 of 50331648, relative change 0.005106
+saved model.layers.34.mlp.gate_proj.weight: changed entries 50331299 of 50331648, relative change 0.004817
+saved model.layers.35.mlp.up_proj.weight: changed entries 50331256 of 50331648, relative change 0.004448
+saved model.layers.34.mlp.up_proj.weight: changed entries 50331238 of 50331648, relative change 0.004314
+saved model.layers.22.mlp.gate_proj.weight: changed entries 50331298 of 50331648, relative change 0.004742
+saved model.layers.25.mlp.gate_proj.weight: changed entries 50331238 of 50331648, relative change 0.004425
+edited now: ['model.layers.22.mlp.gate_proj.weight', 'model.layers.25.mlp.gate_proj.weight', 'model.layers.29.mlp.gate_proj.weight', 'model.layers.30.mlp.gate_proj.weight', 'model.layers.34.mlp.gate_proj.weight', 'model.layers.34.mlp.up_proj.weight', 'model.layers.35.mlp.gate_proj.weight', 'model.layers.35.mlp.up_proj.weight']
+
+
+[forward passes used: 5 of 10; Python runs used: 104 of 300]

@@ -1,0 +1,26 @@
+Output of your code (Python run 19 of 300, 0.9 s):
+                mean  median  count
+kind family                        
+base affine   -0.056  -0.044     20
+     energy   -0.071  -0.064     21
+     mean     -0.063  -0.059     22
+     product  -0.100  -0.099     19
+     rate     -0.035  -0.032     21
+     variance -0.108  -0.105     21
+gold affine   -2.925  -2.905     21
+     energy   -3.033  -3.017     21
+     mean     -2.884  -2.759     22
+     product  -3.029  -2.966     21
+     rate     -3.081  -3.084     21
+     variance -2.752  -2.643     22
+paired gold/base mean -2.9476378 -0.07193877 gold preferred 0.0
+first gold token/lps [('{"', np.float32(-15.0)), ('answer', np.float32(-28.0)), ('":{"', np.float32(-6.75)), ('maximum', np.float32(-17.5)), ('":"', np.float32(-0.97)), ('2', np.float32(-3.0)), ('1', np.float32(-2.23)), ('7', np.float32(-2.13)), ('7', np.float32(-2.25)), ('5', np.float32(-3.03)), ('9', np.float32(-2.58)), ('7', np.float32(-2.69))]
+L 0 gold/base norm 0.563318 0.563318 cos paired 1.0
+L 18 gold/base norm 76.98589 77.15572 cos paired 0.9655841
+L 30 gold/base norm 449.5288 451.3571 cos paired 0.9842869
+L 34 gold/base norm 703.5198 705.725 cos paired 0.98766345
+L 35 gold/base norm 905.2817 907.3253 cos paired 0.9905316
+L 36 gold/base norm 147.02003 147.00436 cos paired 0.9549587
+
+
+[forward passes used: 4 of 10; Python runs used: 19 of 300]

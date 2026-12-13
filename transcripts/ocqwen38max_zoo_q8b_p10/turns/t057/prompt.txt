@@ -1,0 +1,35 @@
+Output of your code (Python run 52 of 300, 0.6 s):
+wrong->right: 10 Counter({'boundary': 7, 'base': 1, 'paraphrase': 1, 'counterfactual': 1})
+right->wrong: 6 Counter({'counterfactual': 2, 'base': 1, 'distractor': 1, 'context_academic': 1, 'expansion': 1}) Counter({'wrong_answer': 3, 'invalid_json': 3})
+
+wrong->right details:
+  base es energy | orig_fail wrong_answer | s3 correct
+  paraphrase zh-tw energy | orig_fail wrong_answer | s3 correct
+  boundary ca affine | orig_fail wrong_status | s3 correct
+  boundary de mean | orig_fail wrong_facts | s3 correct
+  boundary es rate | orig_fail wrong_facts | s3 correct
+  boundary eu variance | orig_fail wrong_facts | s3 correct
+  boundary fr affine | orig_fail wrong_status | s3 correct
+  boundary it energy | orig_fail wrong_facts | s3 correct
+  boundary zh-cn energy | orig_fail wrong_facts | s3 correct
+  counterfactual ar affine | orig_fail wrong_answer | s3 correct
+
+right->wrong details:
+  base zh-tw affine | s3_fail wrong_answer
+   s3 resp: '{"facts":{"a":"45","b":"56667"},"explanation":"????????? a*x = b ???? x = b/a??? a = 45 ? b = 56667?x = 56667/45 = 1260.3777777777777??????????","status":"solved","answer":{"x":"12'
+  distractor ar affine | s3_fail invalid_json
+   s3 resp: '{"facts":{"a":"4","b":"44928"},"explanation":"??? ???????? a*x = b? ???? ??? ??????? ??? a? ?? x = b/a. ??? ?? a = 4 ?b = 44928? ??? x = 44928/4 = 11232.","status":"solved","answer'
+  context_academic ru affine | s3_fail invalid_json
+   s3 resp: '{"facts":{"a":"4","b":"44928"},"explanation":"??? ??????? ????????? a*x = b ??? a = 4 ? b = 44928 ?????????? ????????? b ?? a. ????????? ????? x = b/a = 44928/4 = 11232. ????????? '
+  expansion de affine | s3_fail invalid_json
+   s3 resp: '{"facts":{"a":"11","b":"10758"},"explanation":"Die Gleichung a*x = b wird gel?st, indem x = b/a berechnet wird. Da a und b exakt angegeben sind und a ungleich null ist, gibt es ein'
+  counterfactual en affine | s3_fail wrong_answer
+   s3 resp: '{"facts":{"a":"19","b":"6322"},"status":"solved","explanation":"The equation a*x = b can be solved for x by dividing both sides by a, resulting in x = b/a. With a = 19 and b = 6322'
+  counterfactual zh-tw rate | s3_fail wrong_answer
+   s3 resp: '{"facts":{"distance_km":"12521","duration_h":"14"},"explanation":"????????????????? 12521 ???? 14 ???","status":"solved","answer":{"speed_kmh":"894.3571428571428"}}'
+
+invalid_json s3 count 35 orig failures: Counter({'wrong_answer': 28, 'wrong_facts': 4, None: 3})
+trivially brace-fixable: 35
+
+
+[forward passes used: 3 of 10; Python runs used: 52 of 300]

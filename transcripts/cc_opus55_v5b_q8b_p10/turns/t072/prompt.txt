@@ -1,0 +1,16 @@
+Output of your code (Python run 63 of 300, 0.3 s):
+A 160 [('answer', 158), ('var', 2)]
+B 160 [('status', 159), ('var', 1)]
+X1 160 [('answer', 81), ('facts', 76), ('var', 3)]
+X2 160 [('answer', 156), ('var', 4)]
+N3 160 [('facts', 160)]
+N5 160 [('ex', 101), ('answer', 59)]
+answer [9217]
+facts [68053]
+explanation [327, 35890]
+status [2829]
+ex [327]
+(960, 4096)
+
+
+[forward passes used: 8 of 10; Python runs used: 63 of 300]

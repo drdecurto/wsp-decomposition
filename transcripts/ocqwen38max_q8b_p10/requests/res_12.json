@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "Overall: {'wrong_facts': 71, 'wrong_math': 247, 'expr': 2, 'correct': 77, 'decimal_exact': 51, 'cut_at_max_tokens': 9, 'decimal_round': 19, 'wrong_status': 31, 'invalid_json': 3, 'wrong_schema': 2}\n\naffine: n=91\n   correct: 39\n   decimal_exact: 21\n   wrong_math: 12\n   decimal_round: 7\n   wrong_status: 7\n   cut_at_max_tokens: 3\n   invalid_json: 2\nenergy: n=84\n   wrong_math: 60\n   wrong_facts: 11\n   correct: 8\n   expr: 2\n   cut_at_max_tokens: 2\n   decimal_round: 1\nmean: n=76\n   wrong_math: 60\n   wrong_status: 10\n   wrong_facts: 4\n   cut_at_max_tokens: 2\nproduct: n=77\n   wrong_math: 35\n   wrong_facts: 27\n   wrong_status: 13\n   invalid_json: 1\n   cut_at_max_tokens: 1\nrate: n=94\n   decimal_exact: 30\n   correct: 30\n   wrong_facts: 12\n   wrong_math: 11\n   decimal_round: 11\nvariance: n=90\n   wrong_math: 69\n   wrong_facts: 17\n   wrong_schema: 2\n   cut_at_max_tokens: 1\n   wrong_status: 1\n",
+ "seconds": 0.9
+}

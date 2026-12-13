@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "7 -1 (Counter({(False, False): 112, (True, True): 15, (False, True): 1}), ['3bbc1b0ebd7daaaf382d3749'])\n7 0.5 (Counter({(False, False): 113, (True, True): 15}), [])\n7 1 (Counter({(False, False): 113, (True, True): 13, (True, False): 2}), ['525f5ffd1160216a2d2edbe6', '1ba5f685d9e13492b6af65a2'])\n9 -2 (Counter({(False, False): 113, (True, True): 15}), [])\n9 -1 (Counter({(False, False): 113, (True, True): 15}), [])\n9 1 (Counter({(False, False): 113, (True, True): 15}), [])\n9 2 (Counter({(False, False): 113, (True, True): 15}), [])\n9 4 (Counter({(False, False): 113, (True, True): 15}), [])\ncurrent F 4096 ['model.layers.35.mlp.gate_proj.weight']\n",
+ "seconds": 1.2
+}

@@ -1,0 +1,75 @@
+Output of your code (Python run 21 of 300, 0.9 s):
+{'WA:decimal_approx': 7, 'wrong_status': 13, 'WA:wrong_value': 70, 'wrong_facts': 16, 'WA:nonnumeric': 3, 'cut_at_max_tokens:unparseable': 3}
+--- WA:wrong_value | affine/counterfactual | gold: {'x': '496/35'} solved
+{
+  "status": "solved",
+  "answer": {
+    "x": "1496/35"
+  },
+  "facts": {
+    "a": "35",
+    "b": "496"
+  },
+  "explanation": "???? a*x = b??? a = 35?b = 496??? x = b/a = 496/35 = 1496/35?"
+}
+--- WA:wrong_value | affine/expansion | gold: {'x': '17632/43'} solved
+{
+  "status": "solved",
+  "answer": {
+    "x": "412"
+  },
+  "facts": {
+    "a": "43",
+    "b": "17632"
+  },
+  "explanation": "??? ????????? a*x = b, ??? a = 43 ? b = 17632, ?????? ???????????? x: x = b / a = 17632 / 43 = 412."
+}
+--- wrong_status | affine/boundary | gold: {} infeasible
+{
+  "status": "unbounded",
+  "answer": {},
+  "facts": {
+    "a": 0,
+    "b": 25350
+  },
+  "explanation": "A equa??o a*x = b, com a = 0 e b ? 0, n?o possui solu??o, pois 0*x = 0 para qualquer x. Como b = 25350 ? 0, n?o h? valor de x que satisfa?a a equa??o. Portanto, a solu??o n?o ? ?nica e o sistema ? inconsistente."
+}
+--- wrong_status | mean/boundary | gold: {} needs_clarification
+{
+  "status": "solved",
+  "answer": {
+    "mean": 14
+  },
+  "facts": {
+    "a": "?",
+    "b": 28,
+    "weight_a": 7,
+    "weight_b": 2
+  },
+  "explanation": "A m?dia ponderada ? calculada como (a * peso_a + b * peso_b) / (peso_a + peso_b). Como o valor de 'a' est? ausente, foi utilizado o valor de 'b' para calcular a m?dia ponderada, assumindo que 'a' ? igual a 'b'."
+}
+--- wrong_facts | energy/boundary | gold: {} needs_clarification
+{
+  "status": "needs_clarification",
+  "answer": {},
+  "facts": {
+    "capacity_wh": "?",
+    "watts": "38",
+    "efficiency": "4/5"
+  },
+  "explanation": "La capacidad de la bater?a en Wh es desconocida, por lo que no se puede calcular el tiempo de funcionamiento."
+}
+--- wrong_facts | energy/boundary | gold: {} needs_clarification
+{
+  "status": "needs_clarification",
+  "answer": {},
+  "facts": {
+    "capacity_wh": "?",
+    "watts": "29",
+    "efficiency": "4/5"
+  },
+  "explanation": "La capacit? de la batterie (en Wh) est manquante, ce qui est essentiel pour calculer les heures de fonctionnement."
+}
+
+
+[forward passes used: 1 of 10; Python runs used: 21 of 300]

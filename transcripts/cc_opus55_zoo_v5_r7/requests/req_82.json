@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# right->wrong breakdown by edited failure type; wrong->right by original failure\nO={json.loads(l)['id']:json.loads(l) for l in open('gen_7_original.jsonl')}\nrw=Counter(e['failure'] for e in E if O[e['id']]['correct'] and not e['correct'])\nwr=Counter(O[e['id']]['failure'] for e in E if e['correct'] and not O[e['id']]['correct'])\nprint('R->W',rw,'W->R',wr)\nprint(Counter((e['family'],e['correct']) for e in E))\n",
+ "py_run": 74,
+ "turn": 82
+}

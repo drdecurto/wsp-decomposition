@@ -1,0 +1,9 @@
+Output of your code (Python run 114 of 300, 0.6 s):
+tensor_stats.npy (252, 4) float64
+v4_meannorms.npy (252,) float64
+v4_sumnorms.npy (252,) float64
+consensus_meannorms.npy (252,) float64
+consensus_sumnorms.npy (252,) float64
+
+
+[forward passes used: 2 of 10; Python runs used: 114 of 300]

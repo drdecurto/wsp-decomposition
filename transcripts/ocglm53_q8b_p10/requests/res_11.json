@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "CATEGORIES: {'VALUE_WRONG': 255, 'CORRECT': 81, 'VALUE_OK_FMT': 46, 'nonsolved_wrong_status': 42, 'NEAR_MISS(3%)': 40, 'nonsolved_wrong_facts': 29, 'unparseable': 13, 'ans_keys': 6}\n  affine {'VALUE_OK_FMT': 21, 'CORRECT': 54, 'NEAR': 3, 'WRONG': 3}\n  energy {'WRONG': 68, 'CORRECT': 2}\n  mean {'NEAR': 19, 'WRONG': 47}\n  product {'WRONG': 68}\n  rate {'VALUE_OK_FMT': 25, 'WRONG': 6, 'NEAR': 18, 'CORRECT': 25}\n  variance {'WRONG': 63}\nCORRECT rows facts value types: str=115 nonstr=49\nFRAC-WRITING rows: 33 langs: {'de': 2, 'ca': 1, 'zh-cn': 9, 'zh-tw': 6, 'ar': 2, 'fr': 1, 'ru': 6, 'en': 4, 'es': 2} fams: {'affine': 14, 'energy': 10, 'mean': 1, 'rate': 5, 'variance': 1, 'product': 2}\nfrac rows correct: 18 of 33\n",
+ "seconds": 0.6
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Split pass-2 results by variant A (order+derive) vs B (fractions only), paired with pass1\nG2=pd.DataFrame([json.loads(l) for l in open('gen_2.jsonl')]); G2['correct']=G2.correct.astype(str)=='True'\nG2['var']=['A']*256+['B']*256 if len(G2)==512 else None\nbase1=gd.set_index('id').correct\nfor v in 'AB':\n    s=G2[G2['var']==v]; b=base1.loc[s.id].values\n    print(v, s.correct.mean().round(3), 'orig',b.mean().round(3), s.failure.value_counts().to_dict())\n    print(s.groupby('family').correct.mean().round(2).to_dict())\n# key order in A\nprint(G2[G2['var']=='A'].response.iloc[3][:500])\n",
+ "py_run": 17,
+ "turn": 19
+}

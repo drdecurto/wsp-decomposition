@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: the current edited tensors are a scaled combination of zoo adapter deltas; inspect their norms and work/runs files to reconstruct.\nimport os, torch, json, numpy as np, glob\nwork='$WSP_ROOT/wsp/runs/ocqwen38max_zoo_q8b_p10/work'\nprint('runs dir:', os.listdir(work+'/runs') if os.path.isdir(work+'/runs') else None)\nprint('backup_fullview_avg_s1:', os.listdir(work+'/backup_fullview_avg_s1') if os.path.isdir(work+'/backup_fullview_avg_s1') else None)\nprint('confirm_ids_file.json:', json.load(open(work+'/confirm_ids_file.json'))[:5] if os.path.exists(work+'/confirm_ids_file.json') else None)\nnames=['model.layers.22.mlp.gate_proj.weight','model.layers.34.mlp.up_proj.weight']\nfor n in names:\n    o=load_original(n); e=load(n)\n    d=e-o\n    print(n, 'shape', tuple(o.shape), 'delta fro', float(d.norm()), 'orig fro', float(o.norm()), 'rel', float(d.norm()/o.norm()))\n",
+ "py_run": 117,
+ "turn": 126
+}

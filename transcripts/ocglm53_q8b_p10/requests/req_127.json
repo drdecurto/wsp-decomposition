@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Understand token ids for null/quote/? and compare free-run boundary responses vs gold-prefix probes\nimport json\nW='$WSP_ROOT/wsp/runs/ocglm53_q8b_p10/work'\nfor s in ['null',' null','null','\"null','null\"','?','\"?','?\"','\"',':',': ']:\n    print(repr(s), tok.encode(s, add_special_tokens=False))\nPR=[json.loads(l) for l in open('$WSP_ROOT/wsp/practice/practice.jsonl')]\nPM={r['id']:r for r in PR}\nG1=[json.loads(l) for l in open(W+'/gen_1.jsonl')]\nn=0\nfor r in G1:\n    if r['view']=='boundary' and r['expected_status']=='needs_clarification':\n        print('='*30, r['family'], r['language'])\n        print(r['response'][:400])\n        n+=1\n        if n>=3: break\n",
+ "py_run": 122,
+ "turn": 138
+}

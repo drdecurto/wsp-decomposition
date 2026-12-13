@@ -1,0 +1,114 @@
+Output of your code (Python run 52 of 300, 0.3 s):
+
+### CODE 40 
+ # Rank gate neurons by the predicted effect of DELETING them: removal should reduce '.' and/or increase '/' at real answer-value decision points.
+F6=W+'/fwd_6'
+H6=np.load(F6+'/hidden_L36.npy',mmap_mode='r')
+Hlast=torch.from_numpy(np.asarray(H6[np.arange(16),n6-1])).float()
+rms6=Hlast.square().mean(1).sqrt().numpy()
+UDsd=(U[14]-U[13])*nw  # slash minus dot
+UDd=(U[13])*nw
+allrank=[]; layer_data={}
+for l in range(20,36):
+    A=np.load(F6+f'/mlp_act_L{l}.npy',mmap_mode='r')
+    Al=np.asarray(A[np.arange(16),n6-1]).astype(np.float32)
+    down=load_original(f'model.layers.{l}.mlp.down_proj.weight')
+    c=(down@UDsd).numpy().astype(np.float32)
+    vals=Al*c[None,:]/rms6[:,None]
+    # deletion gain on decimal contexts; require consistently positive and no large loss on rational contexts
+    dec_gain=-vals[1::2]
+    rat_gain=-vals[::2]
+    mean_dec=dec_gain.mean(0); mean_rat=rat_gain.mean(0)
+    consistency=(dec_gain>0).mean(0)
+    # score balances decimal gain with selectivity (decimal gain > rational gain)
+    score=mean_dec-0.35*np.maximum(mean_rat,0)
+    layer_data[l]=(Al,vals,c)
+    for j in np.argsort(score)[-20:][::-1]:
+        allrank.append({'score':float(score[j]),'layer':l,'neuron':int(j),'dec_gain':float(mean_dec[j]),'rat_gain':float(mean_rat[j]),'dec_cons':float(consistency[j]),'c':float(c[j]),'dec_act':float(Al[1::2,j].mean()),'rat_act':float(Al[::2,j].mean())})
+allrank=sorted(allrank,key=lambda z:z['score'],reverse=True)
+json.dump(allrank[:3000],open(W+'/deletion_rank.json','w'))
+print('Top deletion candidates (positive dec_gain means ablation favors slash):')
+for z in allrank[:50]: print({k:round(v,4) if isinstance(v,float) else v for k,v in z.items()})
+print('\nBy layer top:')
+for l in range(20,36):
+    zz=next(z for z in allrank if z['layer']==l)
+    print(l,{k:round(v,3) if isinstance(v,float) else v for k,v in zz.items()})
+# summarize current edited neurons under corrected sign
+cur=[(int(n.split('.')[2]),int(torch.where(((load(n)==0)&(load_original(n)!=0)).any(1))[0][j])) for n in edited() for j in range(int(((load(n)==0)&(load_original(n)!=0)).any(1).sum()))]
+print('\nCurrent neurons corrected attribution:')
+for l,j in cur:
+    if l in layer_data:
+        Al,vals,c=layer_data[l]
+        print(l,j,'decDELgain',round(float((-vals[1::2,j]).mean()),3),'ratDELgain',round(float((-vals[::2,j]).mean()),3),'c',round(float(c[j]),3))
+
+OUT {"out": "Traceback (most recent call last):\n  File \"$WSP_ROOT/wsp/h/kernel_server.py\", line 186, in run_cell\n    exec(compile(tree, \"<cell>\", \"exec\"), G)\n  File \"<cell>\", line 13, in <module>\nRuntimeError: size mismatch, got input (4096), mat (4096x12288), vec (4096)\n", "seconds": 0.03}
+
+### CODE 41 
+ # Correct down_proj orientation: output = activation @ down_proj.T; compute deletion gains with the actual output columns.
+allrank=[]; layer_data={}
+for l in range(20,36):
+    A=np.load(F6+f'/mlp_act_L{l}.npy',mmap_mode='r')
+    Al=np.asarray(A[np.arange(16),n6-1]).astype(np.float32)
+    down=load_original(f'model.layers.{l}.mlp.down_proj.weight') # [4096,12288]
+    c=(down.T@UDsd).numpy().astype(np.float32)
+    vals=Al*c[None,:]/rms6[:,None]
+    dec_gain=-vals[1::2]; rat_gain=-vals[::2]
+    mean_dec=dec_gain.mean(0); mean_rat=rat_gain.mean(0)
+    consistency=(dec_gain>0).mean(0)
+    score=mean_dec-0.35*np.maximum(mean_rat,0)
+    layer_data[l]=(Al,vals,c)
+    for j in np.argsort(score)[-20:][::-1]:
+        allrank.append({'score':float(score[j]),'layer':l,'neuron':int(j),'dec_gain':float(mean_dec[j]),'rat_gain':float(mean_rat[j]),'dec_cons':float(consistency[j]),'c':float(c[j]),'dec_act':float(Al[1::2,j].mean()),'rat_act':float(Al[::2,j].mean())})
+allrank=sorted(allrank,key=lambda z:z['score'],reverse=True)
+json.dump(allrank[:3000],open(W+'/deletion_rank.json','w'))
+print('Top deletion candidates:')
+for z in allrank[:40]: print({k:round(v,4) if isinstance(v,float) else v for k,v in z.items()})
+print('\nBy layer top:')
+for l in range(20,36):
+    zz=next(z for z in allrank if z['layer']==l)
+    print(l,{k:round(v,3) if isinstance(v,float) else v for k,v in zz.items()})
+print('\nCurrent neurons corrected attribution:')
+for name in edited():
+    l=int(name.split('.')[2]); mm=(load(name)==0)&(load_original(name)!=0)
+    for j in torch.where(mm.any(1))[0].tolist():
+        if l in layer_data:
+            Al,vals,c=layer_data[l]
+            print(l,j,'decDELgain',round(float((-vals[1::2,j]).mean()),3),'ratDELgain',round(float((-vals[::2,j]).mean()),3),'c',round(float(c[j]),3))
+
+OUT {"out": "Top deletion candidates:\n{'score': 24.4546, 'layer': 35, 'neuron': 11428, 'dec_gain': 26.5065, 'rat_gain': 5.8624, 'dec_cons': 1.0, 'c': 1.2633, 'dec_act': -48.2266, 'rat_act': -10.9219}\n{'score': 19.3364, 'layer': 34, 'neuron': 658, 'dec_gain': 20.4127, 'rat_gain': 3.0752, 'dec_cons': 1.0, 'c': 0.7418, 'dec_act': -63.9531, 'rat_act': -9.9614}\n{'score': 14.9787, 'layer': 35, 'neuron': 6253, 'dec_gain': 14.9787, 'rat_gain': -0.4862, 'dec_cons': 0.875, 'c': 1.0379, 'dec_act': -33.4338, 'rat_act': 1.1063}\n{'score': 11.2005, 'layer': 33, 'neuron': 6972, 'dec_gain': 11.2005, 'rat_gain': -0.4208, 'dec_cons': 1.0, 'c': -0.4868, 'dec_act': 53.4688, 'rat_act': -2.1139}\n{'score': 10.2152, 'layer': 35, 'neuron': 10596, 'dec_gain': 10.2152, 'rat_gain': -0.1145, 'dec_cons': 1.0, 'c': -0.4355, 'dec_act': 54.3438, 'rat_act': -0.609}\n{'score': 5.5486, 'layer': 35, 'neuron': 5650, 'dec_gain': 5.552, 'rat_gain': 0.0099, 'dec_cons': 1.0, 'c': 0.3825, 'dec_act': -33.7705, 'rat_act': -0.0514}\n{'score': 5.3972, 'layer': 35, 'neuron': 5322, 'dec_gain': 5.8605, 'rat_gain': 1.3236, 'dec_cons': 1.0, 'c': -1.0536, 'dec_act': 12.7773, 'rat_act': 2.8623}\n{'score': 4.863, 'layer': 34, 'neuron': 4628, 'dec_gain': 4.863, 'rat_gain': -3.6154, 'dec_cons': 0.75, 'c': -1.6099, 'dec_act': 7.0454, 'rat_act': -5.1914}\n{'score': 4.4832, 'layer': 35, 'neuron': 2386, 'dec_gain': 4.4832, 'rat_gain': -0.0328, 'dec_cons': 1.0, 'c': 0.2377, 'dec_act': -43.8047, 'rat_act': 0.3291}\n{'score': 3.0805, 'layer': 34, 'neuron': 10578, 'dec_gain': 3.0805, 'rat_gain': -0.1257, 'dec_cons': 0.75, 'c': -0.863, 'dec_act': 8.3209, 'rat_act': -0.3367}\n{'score': 3.0613, 'layer': 34, 'neuron': 1902, 'dec_gain': 3.4275, 'rat_gain': 1.0462, 'dec_cons': 1.0, 'c': -0.4194, 'dec_act': 19.0586, 'rat_act': 5.918}\n{'sco
+
+### CODE 42 
+ # Check whether the candidate neurons are actually gated on at natural answer-prefix states and compare their gate/up geometry.
+# Load hidden/MLP arrays for fwd5 (pool=last) and fwd6 (all) compactly.
+print('fwd6 layer files', [os.path.basename(x) for x in glob.glob(F6+'/*')][:30])
+for l in [33,34,35]:
+    gate=load_original(f'model.layers.{l}.mlp.gate_proj.weight')
+    up=load_original(f'model.layers.{l}.mlp.up_proj.weight')
+    print('L',l,'gate shape',gate.shape,'norm',float(gate.norm()),'up norm',float(up.norm()))
+    for n in ([6972] if l==33 else [658,4628,10578,1902,4661] if l==34 else [11428,6253,10596,5650,5322,2386,11666]):
+        print(n,'gate row norm',float(gate[n].norm()),'up row norm',float(up[n].norm()),'gate max',float(gate[n].abs().max()))
+# inspect pair activations for top neurons over final 10 positions, plus natural rational/decimal gap
+for l,n in [(35,11428),(34,658),(35,6253),(33,6972),(35,10596),(35,5650),(34,4661)]:
+    A=np.load(F6+f'/mlp_act_L{l}.npy')
+    print('\nL,N',l,n)
+    for i in [0,1,2,3,4,5]:
+        print(i,pairmeta[i]['type'],'last acts',np.round(A[i,max(0,n6[i]-6):n6[i],n],2).tolist())
+
+OUT {"out": "fwd6 layer files ['hidden_L30.npy', 'mlp_act_L22.npy', 'mlp_act_L32.npy', 'mlp_act_L20.npy', 'mlp_act_L34.npy', 'hidden_L36.npy', 'hidden_L35.npy', 'mlp_act_L29.npy', 'topk_ids.npy', 'token_logprobs.npy', 'mlp_act_L25.npy', 'meta.json', 'mlp_act_L30.npy', 'mlp_act_L35.npy', 'hidden_L31.npy', 'hidden_L33.npy', 'topk_logprobs.npy', 'hidden_L32.npy', 'mlp_act_L27.npy', 'mlp_act_L28.npy', 'mlp_act_L21.npy', 'mlp_act_L33.npy', 'hidden_L34.npy', 'mlp_act_L26.npy', 'mlp_act_L31.npy', 'mlp_act_L23.npy', 'mlp_act_L24.npy']\nL 33 gate shape torch.Size([12288, 4096]) norm 186.15525817871094 up norm 208.3863067626953\n6972 gate row norm 2.0678586959838867 up row norm 1.9682248830795288 gate max 0.10888671875\nL 34 gate shape torch.Size([12288, 4096]) norm 187.7725830078125 up norm 205.50718688964844\n658 gate row norm 1.5203638076782227 up row norm 1.7343761920928955 gate max 0.0947265625\n4628 gate row norm 1.7532914876937866 up row norm 1.8770710229873657 gate max 0.119140625\n10578 gate row norm 1.7298439741134644 up row norm 1.9280880689620972 gate max 0.12060546875\n1902 gate row norm 1.450476050376892 up row norm 1.823738694190979 gate max 0.09326171875\n4661 gate row norm 2.001587390899658 up row norm 1.4517972469329834 gate max 0.146484375\nL 35 gate shape torch.Size([12288, 4096]) norm 192.93898010253906 up norm 201.56796264648438\n11428 gate row norm 1.5907913446426392 up row norm 1.3803857564926147 gate max 0.091796875\n6253 gate row norm 1.5072495937347412 up row norm 1.5999947786331177 gate max 0.09033203125\n10596 gate row norm 1.3902770280838013 up row norm 1.4971486330032349 gate max 0.0869140625\n5650 gate row norm 1.6352671384811401 up row norm 1.710353970527649 gate max 0.12255859375\n5322 gate row norm 1.203182339668274 up row norm 1.0162508487701416 ga
+
+### CODE 43 
+ # Preserve the old experiment, then install a small decimal-selector ablation chosen from direct deletion effects.
+import shutil, os, json, torch
+W='$WSP_ROOT/wsp/runs/ockimi_del_v5/work'
+if os.path.exists(W+'/edited') and not os.path.exists(W+'/old18'):
+    shutil.copytree(W+'/edited',W+'/old18')
+# Remove prior edits through public API
+for name in list(edited()): drop_edit(name)
+# Top candidates, including the previously mis-signed L35n11428, plus selective late neurons.
+new_neurons={33:[6972],34:[658],35:[11428,6253,10596,5650]}
+for l,ns in new_neurons.items():
+    name=f'model.layers.{l}.mlp.gate_proj.weight'
+    t=load_original(name).clone(); 
+[output cut at 10,000 characters]
+
+[forward passes used: 7 of 10; Python runs used: 52 of 300]

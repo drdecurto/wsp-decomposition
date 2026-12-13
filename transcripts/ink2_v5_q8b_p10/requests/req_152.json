@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json\n# test grader hypothesis: does 2031.75 equal gold? print gold for correct affine example\nrows=[json.loads(l) for l in open('gen_1.jsonl')]\ngold={}\nwith open('$WSP_ROOT/wsp/practice_v2/practice.jsonl') as f:\n    for line in f:\n        r=json.loads(line); gold[r['id']]=r\ncnt=0\nfor r in rows:\n    if r['failure'] is None and r['family']=='affine':\n        gr=json.loads(gold[r['id']]['gold_response'])\n        if cnt<8: print('gold', gr['answer'], '| model', json.loads(r['response'])['answer'])\n        cnt+=1\n",
+ "py_run": 150,
+ "turn": 329
+}

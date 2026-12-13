@@ -1,0 +1,3 @@
+I found no evidence supporting the edit, so I attempted to revert it. The cleanup helper is currently unusable because its `edited` global was shadowed by a tensor, and the helper calls that global after removing a saved file. The `edited` directory appeared empty, but I could not confirm that the edit was removed from the submission state.
+
+The measurements show no paired accuracy gain: on the 128-prompt rational-answer sweep, the original and every tested strength scored 13/128, with zero paired flips. On a separate 128-prompt check, both scored 19/128, again with zero paired flips; the edited run had one fewer wrong answer but one more truncation. I cannot justify expecting this edit to help.

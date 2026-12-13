@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: existing per-token forward data can support a final-layer, norm-aware repair of the missing-fact token and reveal whether exact-answer circuits are also accessible.\nimport inspect\nfor nm in ['render','comp','enc7','A32','items','ids7','meta','off']:\n    if nm in globals():\n        v=globals()[nm]\n        print(nm,type(v), (inspect.getsource(v)[:1000] if callable(v) else str(v)[:500]))\nprint('tok special',tok.encode('<|im_start|>').ids,tok.encode('<|im_end|>').ids)\nprint('sample practice keys',prac[tf16[0]['id']].keys())\nprint('prompt',prac[tf16[0]['id']]['prompt'])\nprint('gold',prac[tf16[0]['id']]['gold_response'][:500])\n# Existing fwd2 record lengths and completion beginning via token ids around first status/answer.\nlp2=np.load(W+'/fwd_2/token_logprobs.npy'); tk2=np.load(W+'/fwd_2/topk_ids.npy'); tl2=np.load(W+'/fwd_2/topk_logprobs.npy')\nfor i,it in enumerate(tf16):\n    r=prac[it['id']]; gold=r['gold_response']; print(i,r['family'],r['language'],r['view'],'ntok',meta2['n_tokens'][i] if 'meta2' in globals() else lp2.shape, 'goldlen',len(gold), 'ans',json.loads(gold)['answer'])\n",
+ "py_run": 53,
+ "turn": 70
+}

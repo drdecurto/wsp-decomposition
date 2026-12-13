@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "with open(\"tf_2.json\",\"w\") as f:\n    import json\n    json.dump({\"items\": [{\"id\":\"c1950ad8b2a204a6f0f865fd\",\"completion\":\"{\\\"status\\\":\\\"solved\\\",\\\"answer\\\":{}}\"}]}, f)\n",
+ "py_run": 64,
+ "turn": 84
+}

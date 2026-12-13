@@ -1,0 +1,6 @@
+Output of your code (Python run 28 of 300, 0.6 s):
+$WSP_ROOT/wsp/runs/cc_opus55_q8b_p10/work $WSP_ROOT/wsp/runs/cc_opus55_q8b_p10/work/runs/cc_opus55_q8b_p10/work
+['.kq', 'diag512.json', 'edited', 'fwd_2', 'gen_1.jsonl', 'gen_3_original.jsonl', 'gen_3_s1.jsonl', 'gen_3_s2.jsonl', 'gen_3_s3.jsonl', 'gen_3_s4.jsonl', 'notes.md', 'runs', 'split.json', 'sweep128.json', 'tf2_recs.json', 'tf2_texts.json']
+
+
+[forward passes used: 3 of 10; Python runs used: 28 of 300]

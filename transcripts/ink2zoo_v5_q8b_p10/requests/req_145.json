@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json, collections\nprint('check zoo')\nimport os\nzoo='$WSP_ROOT/wsp/zoo8b'\nprint(os.listdir(zoo))\n",
+ "py_run": 144,
+ "turn": 897
+}

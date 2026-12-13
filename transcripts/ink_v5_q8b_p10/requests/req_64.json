@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# inspect available keys / tool spec from environment? Check if there's a help text.\nimport os, json\nwork = os.getcwd()\nprint(\"work\", work)\n# try listing nearby files\nimport glob\nprint(glob.glob(\"*\"))\n",
+ "py_run": 52,
+ "turn": 71
+}

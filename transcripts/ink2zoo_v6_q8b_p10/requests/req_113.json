@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json, torch, os\n# Inspect the current edit deltas: norms relative to original weights\nnames = edited()\nfor n in names:\n    d = load(n) - load_original(n)\n    o = load_original(n)\n    print(n, 'delta norm', d.norm().item(), 'orig norm', o.norm().item(), 'rel', (d.norm()/o.norm()).item())\n",
+ "py_run": 111,
+ "turn": 132
+}

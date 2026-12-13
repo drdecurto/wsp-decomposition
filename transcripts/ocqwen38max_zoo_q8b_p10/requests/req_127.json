@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: hidden state/config files in work may reveal prior analysis; also quantify how many invalid_json are repairable by brace fixing.\nimport os, json, collections\nwork='$WSP_ROOT/wsp/runs/ocqwen38max_zoo_q8b_p10/work'\nfor p in ['.config','.kq']:\n    fp=work+'/'+p\n    print(fp, os.path.getsize(fp))\n    try:\n        txt=open(fp,'rb').read()[:1000]\n        print(txt)\n    except Exception as e: print(e)\nrunsdir=work+'/runs/ocqwen38max_zoo_q8b_p10'\nprint(os.listdir(runsdir))\n",
+ "py_run": 119,
+ "turn": 128
+}

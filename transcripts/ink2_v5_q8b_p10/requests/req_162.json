@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Analyze gold logprob per problem; find lowest-mean-logprob problems\nimport numpy as np, json\nwork = '$WSP_ROOT/wsp/runs/ink2_v5_q8b_p10/work'\nlp = np.load(work+'/fwd_2/token_logprobs.npy')\nmeta = json.load(open(work+'/fwd_2/meta.json'))\nntok = meta['n_tokens']\nrows = [json.loads(l) for l in open('$WSP_ROOT/wsp/practice_v2/practice.jsonl')]\nby_id = {r['id']: r for r in rows}\nitems = json.load(open(work+'/tf_items.json'))\nids = [it['id'] for it in items]\ngen = {json.loads(l)['id']: json.loads(l) for l in open(work+'/gen_1.jsonl')}\nprint('n items', len(ids))\nmean_lp = []\nfor i,n in enumerate(ntok):\n    mean_lp.append(np.nanmean(lp[i,:n-1]))\nmean_lp = np.array(mean_lp)\norder = np.argsort(mean_lp)\nfor i in order[:15]:\n    r = by_id[ids[i]]\n    g = gen.get(ids[i])\n    print(round(mean_lp[i],3), r['family'], r['language'], r['view'], 'fail=' + str(g['failure'] if g else None), ids[i])\n",
+ "py_run": 160,
+ "turn": 349
+}

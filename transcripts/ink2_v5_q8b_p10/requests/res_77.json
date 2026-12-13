@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "$WSP_ROOT/wsp/runs/ink2_v5_q8b_p10/work\n['sample_ids.json', 'notes.md', 'tf_items.json', '.kq', 'fwd_2', 'edited', 'gen_1.jsonl']\n. ['.kq', 'fwd_2', 'edited'] ['sample_ids.json', 'notes.md', 'tf_items.json', 'gen_1.jsonl']\n./.kq [] ['code_4.py', 'out_19.json', 'out_13.json', 'out_53.json', 'code_63.py', 'code_5.py', 'out_74.json', 'code_65.py', 'out_29.json', 'code_66.py']\n./fwd_2 [] ['topk_ids.npy', 'token_logprobs.npy', 'meta.json', 'topk_logprobs.npy']\n./edited [] []\n",
+ "seconds": 0.6
+}

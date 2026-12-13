@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import torch, numpy as np\nwork = '$WSP_ROOT/wsp/runs/ink2_v5_q8b_p10/work'\nfor l in [1,2,3,4]:\n    g = load(f'model.layers.{l}.mlp.gate_proj.weight').float()\n    gn = g.norm(dim=1)\n    qs = torch.quantile(gn.float(), torch.tensor([0.0,0.25,0.4,0.45,0.5,0.55,0.6,0.75,0.9,0.99,1.0]))\n    print('layer',l,'median',round(gn.median().item(),3), 'quantiles', [round(x.item(),3) for x in qs])\n",
+ "py_run": 170,
+ "turn": 359
+}

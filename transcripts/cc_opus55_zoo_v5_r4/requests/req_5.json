@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import os\nfor f in [\".kq/code_1.py\", \".kq/out_1.json\", \".kq/ready\"]:\n    print(f\"===== {f}\")\n    with open(f) as fh:\n        print(fh.read())\n",
+ "py_run": 5,
+ "turn": 6
+}

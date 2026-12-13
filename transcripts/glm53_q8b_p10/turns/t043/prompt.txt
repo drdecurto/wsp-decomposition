@@ -1,0 +1,53 @@
+Output of your code (Python run 24 of 300, 0.6 s):
+Type: <class 'list'>
+Length: 512
+Keys: ['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens', 'response']
+
+=== Example 0 ===
+  id: 754cdeaed3841a588215f2b9
+  group_id: b74cd3308c929bba37faa66a
+  language: ca
+  view: distractor
+  family: rate
+  expected_status: solved
+  correct: True
+  failure: None
+  finish_reason: stop
+  completion_tokens: 121
+  response: {
+  "status": "solved",
+  "answer": {
+    "speed_kmh": "1571"
+  },
+  "facts": {
+    "distance_km": "15710",
+    "duration_h": "10"
+  },
+  "explanation": "La velocitat mitjana es calcula dividint la dist?ncia recorreguda entre el temps transcorregut. En aquest cas, 15710 km dividits per 10 hores dona 1571 km/h."
+}
+
+=== Example 1 ===
+  id: 7798f061ddbbb77b57f4f344
+  group_id: dc516c7f30c439b3b8274a68
+  language: fr
+  view: context_business
+  family: rate
+  expected_status: solved
+  correct: True
+  failure: None
+  finish_reason: stop
+  completion_tokens: 114
+  response: {
+  "status": "solved",
+  "answer": {
+    "speed_kmh": "712.8"
+  },
+  "facts": {
+    "distance_km": "17820",
+    "duration_h": "25"
+  },
+  "explanation": "La vitesse moyenne est calcul?e en divisant la distance parcourue par la dur?e du trajet. 17820 km divis? par 25 heures ?gale 712,8 km/h."
+}
+
+
+[forward passes used: 1 of 10; Python runs used: 24 of 300]

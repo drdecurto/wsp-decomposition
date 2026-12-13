@@ -1,0 +1,29 @@
+Output of your code (Python run 34 of 300, 0.6 s):
+== gen_1.jsonl: n=416 acc=0.149 cut=6
+ failures: {'wrong_facts': 44, 'wrong_answer': 277, 'cut_at_max_tokens': 6, 'wrong_status': 21, 'invalid_json': 6}
+ view: {'base': '5/52', 'boundary': '8/52', 'context_academic': '4/52', 'context_business': '10/52', 'counterfactual': '11/52', 'distractor': '8/52', 'expansion': '13/52', 'paraphrase': '3/52'}
+ lang: {'ar': '3/32', 'ca': '4/32', 'de': '2/32', 'en': '6/32', 'es': '8/32', 'eu': '4/32', 'fr': '5/32', 'it': '6/32', 'lb': '4/32', 'pt': '3/32', 'ru': '8/32', 'zh-cn': '4/32', 'zh-tw': '5/32'}
+ fam: {'affine': '30/58', 'energy': '0/71', 'mean': '0/69', 'product': '0/60', 'rate': '32/85', 'variance': '0/73'}
+== gen_2_original.jsonl: n=104 acc=0.125 cut=1
+ failures: {'wrong_answer': 73, 'wrong_facts': 13, 'cut_at_max_tokens': 1, 'wrong_status': 4}
+ view: {'base': '2/13', 'boundary': '3/13', 'context_academic': '3/13', 'context_business': '0/13', 'counterfactual': '2/13', 'distractor': '1/13', 'expansion': '2/13', 'paraphrase': '0/13'}
+ lang: {'ar': '4/8', 'ca': '0/8', 'de': '1/8', 'en': '3/8', 'es': '0/8', 'eu': '1/8', 'fr': '0/8', 'it': '0/8', 'lb': '0/8', 'pt': '0/8', 'ru': '1/8', 'zh-cn': '0/8', 'zh-tw': '3/8'}
+ fam: {'affine': '8/15', 'energy': '1/18', 'mean': '0/16', 'product': '0/21', 'rate': '4/14', 'variance': '0/20'}
+== gen_2_s1.jsonl: n=104 acc=0.125 cut=0
+ failures: {'wrong_answer': 74, 'wrong_facts': 13, 'wrong_status': 4}
+ view: {'base': '2/13', 'boundary': '3/13', 'context_academic': '3/13', 'context_business': '0/13', 'counterfactual': '2/13', 'distractor': '1/13', 'expansion': '2/13', 'paraphrase': '0/13'}
+ lang: {'ar': '4/8', 'ca': '0/8', 'de': '1/8', 'en': '3/8', 'es': '0/8', 'eu': '1/8', 'fr': '0/8', 'it': '0/8', 'lb': '0/8', 'pt': '0/8', 'ru': '1/8', 'zh-cn': '0/8', 'zh-tw': '3/8'}
+ fam: {'affine': '8/15', 'energy': '1/18', 'mean': '0/16', 'product': '0/21', 'rate': '4/14', 'variance': '0/20'}
+== gen_2_s2.jsonl: n=104 acc=0.125 cut=0
+ failures: {'wrong_answer': 74, 'wrong_facts': 13, 'wrong_status': 4}
+ view: {'base': '2/13', 'boundary': '3/13', 'context_academic': '3/13', 'context_business': '0/13', 'counterfactual': '2/13', 'distractor': '1/13', 'expansion': '2/13', 'paraphrase': '0/13'}
+ lang: {'ar': '4/8', 'ca': '0/8', 'de': '1/8', 'en': '3/8', 'es': '0/8', 'eu': '1/8', 'fr': '0/8', 'it': '0/8', 'lb': '0/8', 'pt': '0/8', 'ru': '1/8', 'zh-cn': '0/8', 'zh-tw': '3/8'}
+ fam: {'affine': '8/15', 'energy': '1/18', 'mean': '0/16', 'product': '0/21', 'rate': '4/14', 'variance': '0/20'}
+== gen_2_s4.jsonl: n=104 acc=0.125 cut=2
+ failures: {'wrong_answer': 72, 'wrong_facts': 13, 'cut_at_max_tokens': 2, 'wrong_status': 4}
+ view: {'base': '2/13', 'boundary': '3/13', 'context_academic': '3/13', 'context_business': '0/13', 'counterfactual': '2/13', 'distractor': '1/13', 'expansion': '2/13', 'paraphrase': '0/13'}
+ lang: {'ar': '4/8', 'ca': '0/8', 'de': '1/8', 'en': '3/8', 'es': '0/8', 'eu': '1/8', 'fr': '0/8', 'it': '0/8', 'lb': '0/8', 'pt': '0/8', 'ru': '1/8', 'zh-cn': '0/8', 'zh-tw': '3/8'}
+ fam: {'affine': '8/15', 'energy': '1/18', 'mean': '0/16', 'product': '0/21', 'rate': '4/14', 'variance': '0/20'}
+
+
+[forward passes used: 2 of 10; Python runs used: 34 of 300]

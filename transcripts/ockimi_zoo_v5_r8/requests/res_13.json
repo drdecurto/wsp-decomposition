@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "pairs 8 texts 16\n79b7739914c57994b1df3e5f rate en 330\ncbbfbcae9b135e3bd59f8f57 energy es 413\n6be4513b9e9bce2d3f4ce021 mean es 373\n7e11e6abcb85c1630d1896c3 product es 458\nc074bddc1670efdf14a0cfac variance de 498\n73b1ddb194bf01df12619f26 affine en 293\n91f26670c2881940271d5746 energy pt 359\nc074bddc1670efdf14a0cfac variance de 498\n",
+ "seconds": 0.6
+}

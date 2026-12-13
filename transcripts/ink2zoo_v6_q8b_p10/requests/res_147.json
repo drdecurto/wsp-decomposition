@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "<class 'dict'>\n35.mlp.gate_proj <class 'torch.Tensor'>\n35.mlp.up_proj <class 'torch.Tensor'>\n34.mlp.up_proj <class 'torch.Tensor'>\n30.mlp.gate_proj <class 'torch.Tensor'>\n34.mlp.gate_proj <class 'torch.Tensor'>\n22.mlp.gate_proj <class 'torch.Tensor'>\n29.mlp.gate_proj <class 'torch.Tensor'>\n25.mlp.gate_proj <class 'torch.Tensor'>\n",
+ "seconds": 0.9
+}

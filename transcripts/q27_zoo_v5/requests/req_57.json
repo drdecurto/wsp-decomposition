@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import os, json, numpy as np, torch\nfrom collections import defaultdict\n# adapter list + top consensus tensors\ntry:\n    from kernel_server import ADAPTERS, ZOO_INFO  # may not be importable\nexcept: \n    pass\n# ADAPTERS/ZOO_INFO are in G namespace per spec; use globals\nAD = globals().get('ADAPTERS'); ZI = globals().get('ZOO_INFO')\nprint(\"ADAPTERS:\", list(AD) if AD else \"MISSING\")\nif ZI:\n    for a in AD: print(\"  \",a,\"::\",ZI.get(a,{}).get('description','')[:90])\ncons=json.load(open(\"$WSP_ROOT/wsp/runs/q27_zoo_v5/work/consensus_all.json\"))\n# top 40 by mean|delta|\nzc=defaultdict(list)\nfor k in cons:\n    for e in cons[k]:\n        zc[e[0]].append(e[3])  # d = delta magnitude\ntop=sorted(zc.items(), key=lambda x:-np.mean(x[1]))[:40]\nnames=[t[0] for t in top]\nprint(\"\\ntop40 tensors by mean|delta|; will test sign-agreement across adapters\")\njson.dump(names, open(\"$WSP_ROOT/wsp/runs/q27_zoo_v5/work/top40_names.json\",\"w\"))\nprint(names[0], \"...\")\n",
+ "py_run": 50,
+ "turn": 58
+}

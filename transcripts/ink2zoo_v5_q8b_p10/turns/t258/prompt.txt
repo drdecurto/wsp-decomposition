@@ -1,0 +1,7 @@
+Output of your code (Python run 50 of 300, 0.6 s):
+v2_mined 252 ['model.layers.0.mlp.down_proj.weight', 'model.layers.0.mlp.gate_proj.weight', 'model.layers.0.mlp.up_proj.weight']
+v2_mined_s1 252 ['model.layers.0.mlp.down_proj.weight', 'model.layers.0.mlp.gate_proj.weight', 'model.layers.0.mlp.up_proj.weight']
+v2_mined_s2 252 ['model.layers.0.mlp.down_proj.weight', 'model.layers.0.mlp.gate_proj.weight', 'model.layers.0.mlp.up_proj.weight']
+
+
+[forward passes used: 1 of 10; Python runs used: 50 of 300]

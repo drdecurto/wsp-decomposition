@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "100 10816\n{'product': 114, 'energy': 93, 'affine': 88, 'variance': 81, 'rate': 78, 'mean': 58}\n",
+ "seconds": 0.9
+}

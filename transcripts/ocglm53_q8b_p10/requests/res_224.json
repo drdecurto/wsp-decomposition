@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "fwd5 keys: ['n_texts', 'n_tokens', 'pool', 'files', 'note']\npool fwd5: last | fwd6: mean\nfwd5 n_texts 451 shapes hidden? None\nfwd6 tags? meta sample: {'n_texts': 380, 'pool': 'mean', 'files': ['token_logprobs.npy', 'topk_ids.npy', 'topk_logprobs.npy', 'hidden_L0.npy', 'hidden_L8.npy', 'hidden_L16.npy', 'hidden_L24.npy', 'hidden_L30.npy', 'hidden_L34.npy', 'hidden_L35.npy', 'hidden_L36.npy', 'mlp_act_L34.npy', 'mlp_act_L35.npy'], 'note': 'token_logprobs[i, t] = log p(token t+1 | tokens <= t) (length n-1); topk_*[i, t] = top-k next tokens after position t, for every position t < n incl. the last; right-padded'}\nNAMES has L34/35 down_proj: ['model.layers.3.mlp.down_proj.weight', 'model.layers.30.mlp.down_proj.weight', 'model.layers.31.mlp.down_proj.weight', 'model.layers.32.mlp.down_proj.weight', 'model.layers.33.mlp.down_proj.weight', 'model.layers.34.mlp.down_proj.weight']\nnorm/lm_head in NAMES: ['lm_head.weight', 'model.layers.0.input_layernorm.weight', 'model.layers.0.post_attention_layernorm.weight', 'model.layers.0.self_attn.k_norm.weight', 'model.layers.0.self_attn.q_norm.weight']\n",
+ "seconds": 0.6
+}

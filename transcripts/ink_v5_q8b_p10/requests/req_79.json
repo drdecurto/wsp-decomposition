@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import os, glob\nmatches = []\nfor root, dirs, files in os.walk(\"$WSP_ROOT/wsp/h\"):\n    for f in files:\n        if f.endswith(\".py\") or f.endswith(\".json\"):\n            p = os.path.join(root, f)\n            try:\n                with open(p) as file:\n                    content = file.read()\n            except:\n                continue\n            if \"KeyError\" in content:\n                # extract lines\n                lines = content.splitlines()\n                for i, line in enumerate(lines):\n                    if \"KeyError\" in line:\n                        snippet = \"\\n\".join(lines[max(0,i-2):min(len(lines),i+3)])\n                        matches.append((p, i+1, snippet))\n                        break\nprint(\"found files:\", len(matches))\nfor p, ln, snip in matches[:5]:\n    print(\"===\", p, \"line\", ln, \"===\\n\", snip[:500])\n",
+ "py_run": 66,
+ "turn": 86
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: aggregate gold loss is dominated by prompt tokens; isolate completion and exact-rational tokens to obtain a sensitive metric for candidate comparison.\nimport os\nprint('fwd files',os.listdir(f'{WORK}/fwd_3'))\nfor fn in ['meta.json']:\n    p=f'{WORK}/fwd_3/{fn}'\n    if os.path.exists(p):\n        meta=json.load(open(p)); print('meta type',type(meta),'preview',str(meta)[:2000])\nlp=np.load(f'{WORK}/fwd_3/token_logprobs.npy')\nprint('lp shape',lp.shape,'finite/token stats',np.nanpercentile(lp,[0,10,50,90,100]))\nfor fn in sorted(os.listdir(f'{WORK}/fwd_3')):\n    if fn.endswith('.npy'):\n        x=np.load(f'{WORK}/fwd_3/{fn}',mmap_mode='r'); print(fn,x.shape,x.dtype)\n# Show per-item loss range, to determine whether some prompts/completions dominate.\nml=np.nanmean(lp,axis=1)\nprint('item mean loss quantiles',np.nanpercentile(ml,[0,10,50,90,100]))\nprint('lowest loss',[(sel[i]['family'],sel[i]['view'],round(float(ml[i]),3)) for i in np.argsort(ml)[-5:]])\nprint('highest loss',[(sel[i]['family'],sel[i]['view'],round(float(ml[i]),3)) for i in np.argsort(ml)[:5]])\n",
+ "py_run": 13,
+ "turn": 16
+}

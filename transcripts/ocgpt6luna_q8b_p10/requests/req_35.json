@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: the candidate edit has no measurable broad effect, so inspect prior rational-focused probes and the actual edit size to choose one meaningful final causal test.\nimport os,json,numpy as np,glob\nw=os.getcwd()\nfor d in sorted(glob.glob(w+\"/fwd_*\")):\n print(\"\\n\",os.path.basename(d),os.listdir(d))\n mp=os.path.join(d,\"meta.json\")\n if os.path.exists(mp): print(open(mp).read()[:1200])\nfor n in [\"gen_1.jsonl\",\"gen_3_original.jsonl\",\"gen_4_original.jsonl\"]:\n p=os.path.join(w,n)\n if os.path.exists(p):\n  rows=[json.loads(x) for x in open(p)]\n  print(\"\\n\",n,len(rows), \"acc\",sum(x[\"correct\"] for x in rows))\n  for x in rows[:3]:\n   print(x[\"id\"],x.get(\"failure\"),x.get(\"response\",\"\")[:240].replace(\"\\n\",\" \"))\ntry:\n a=load_original(\"model.layers.35.mlp.down_proj.weight\")\n b=load(\"model.layers.35.mlp.down_proj.weight\")\n d=b-a\n print(\"edit shape\",tuple(a.shape),\"norm/orig\",float(d.norm()/a.norm()),\"max\",float(d.abs().max()),\"nonzero\",int((d!=0).sum()))\n print(\"candidate features/metadata\",json.load(open(w+\"/candidate_edit.json\")))\nexcept Exception as e: print(\"tensor diff\",repr(e))\n",
+ "py_run": 27,
+ "turn": 38
+}

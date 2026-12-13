@@ -1,0 +1,16 @@
+Output of your code (Python run 52 of 300, 0.6 s):
+status          : [2829] -> ['status']
+answer          : [9217] -> ['answer']
+facts           : [68053] -> ['facts']
+explanation     : [327, 35890] -> ['ex', 'planation']
+"status"        : [1, 2829, 1] -> ['"', 'status', '"']
+"answer"        : [1, 9217, 1] -> ['"', 'answer', '"']
+"facts"         : [1, 68053, 1] -> ['"', 'facts', '"']
+"explanation"   : [1, 327, 35890, 1] -> ['"', 'ex', 'planation', '"']
+ "status"       : [330, 2829, 1] -> [' "', 'status', '"']
+ "answer"       : [330, 9217, 1] -> [' "', 'answer', '"']
+ "facts"        : [330, 68053, 1] -> [' "', 'facts', '"']
+ "explanation"  : [330, 327, 35890, 1] -> [' "', 'ex', 'planation', '"']
+
+
+[forward passes used: 1 of 10; Python runs used: 52 of 300]

@@ -1,0 +1,12 @@
+Output of your code (Python run 114 of 300, 0.6 s):
+think False first lens [281, 257, 263, 356, 297, 332, 436, 413, 522, 494, 341, 312, 382, 346, 286, 216] meta [286, 262, 268, 361, 302, 337, 441, 418, 527, 499, 346, 317, 387, 351, 354, 280]
+think True first lens [285, 261, 267, 360, 301, 336, 440, 417, 526, 498, 345, 316, 386, 350, 290, 220] meta [286, 262, 268, 361, 302, 337, 441, 418, 527, 499, 346, 317, 387, 351, 354, 280]
+functions source via disassembly
+canonical_compact ('row', 'g') (None, 'gold_response', 'explanation', 'answer', 'facts', 'status', ('explanation', 'answer', 'facts', 'status'), False, (',', ':'), ('ensure_ascii', 'separators'))
+prettygold ('it', 'g') (None, 'id', 'gold_response', False, 2, ('ensure_ascii', 'indent'))
+base ending ',\n  "explanation": "La distanza percorsa dal treno non ? fornita, quindi non ? possibile calcolare la velocit? media."\n}' base start '<|im_start|>system\nRisolvi il problema con le ipotesi indicate. Restituisci solo JSON con status, answer, facts ed expla'
+tokens no think 281 think 285
+length variants {('', '', ''): 281, ('', '', '\n'): 281, ('', '<|im_end|>', ''): 282, ('', '<|im_end|>', '\n'): 282, ('', '<|im_end|>\n', ''): 283, ('', '<|im_end|>\n', '\n'): 283, ('<think>\n\n</think>\n\n', '', ''): 285, ('<think>\n\n</think>\n\n', '', '\n'): 285, ('<think>\n\n</think>\n\n', '<|im_end|>', ''): 286, ('<think>\n\n</think>\n\n', '<|im_end|>', '\n'): 286, ('<think>\n\n</think>\n\n', '<|im_end|>\n', ''): 287, ('<think>\n\n</think>\n\n', '<|im_end|>\n', '\n'): 287}
+
+
+[forward passes used: 9 of 10; Python runs used: 114 of 300]

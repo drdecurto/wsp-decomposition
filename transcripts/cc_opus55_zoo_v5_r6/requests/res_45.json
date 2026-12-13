@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "True boundary\n'{\"answer\":{},\"explanation\":\"Une r?ponse unique exige l\\'information ou la convention manquante.\",\"facts\":{\"capacity_wh\":null,\"efficiency\":\"4/5\",\"watts\":\"16\"},\"status\":\"needs_clarification\"}'\n",
+ "seconds": 0.6
+}

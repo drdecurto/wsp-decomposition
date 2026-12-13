@@ -1,0 +1,17 @@
+Output of your code (Python run 27 of 300, 0.3 s):
+dict_keys(['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens', 'response'])
+['completion_tokens', 'response']
+Traceback (most recent call last):
+  File "$WSP_ROOT/wsp/h/kernel_server.py", line 186, in run_cell
+    exec(compile(tree, "<cell>", "exec"), G)
+  File "<cell>", line 11, in <module>
+  File "/apps/ACC/MINIFORGE/25.3.0-3/lib/python3.12/collections/__init__.py", line 607, in __init__
+    self.update(iterable, **kwds)
+  File "/apps/ACC/MINIFORGE/25.3.0-3/lib/python3.12/collections/__init__.py", line 699, in update
+    _count_elements(self, iterable)
+  File "<cell>", line 11, in <genexpr>
+  File "<cell>", line 8, in firstkey
+TypeError: expected string or bytes-like object, got 'int'
+
+
+[forward passes used: 4 of 10; Python runs used: 27 of 300]

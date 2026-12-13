@@ -1,0 +1,175 @@
+Forward pass 7 of 10 finished (226.0 s). Summary:
+{
+ "type": "sweep",
+ "pass": 7,
+ "edited_tensors": [
+  "model.layers.31.mlp.down_proj.weight",
+  "model.layers.32.mlp.down_proj.weight",
+  "model.layers.33.mlp.down_proj.weight"
+ ],
+ "original": {
+  "n": 128,
+  "accuracy": 0.1953,
+  "standard_error": 0.035,
+  "by_language": {
+   "ar": 0.0,
+   "ca": 0.0,
+   "de": 0.118,
+   "en": 0.429,
+   "es": 0.2,
+   "eu": 0.222,
+   "fr": 0.273,
+   "it": 0.154,
+   "lb": 0.0,
+   "pt": 0.333,
+   "ru": 0.3,
+   "zh-cn": 0.0,
+   "zh-tw": 0.429
+  },
+  "by_view": {
+   "base": 0.083,
+   "boundary": 0.214,
+   "context_academic": 0.188,
+   "context_business": 0.118,
+   "counterfactual": 0.364,
+   "distractor": 0.357,
+   "expansion": 0.214,
+   "paraphrase": 0.182,
+   "units": 0.0
+  },
+  "mean_completion_tokens": 162.6,
+  "share_cut_at_max_tokens": 0.0156,
+  "failures": {
+   "wrong_facts": 16,
+   "wrong_status": 7,
+   "wrong_answer": 78,
+   "cut_at_max_tokens": 2
+  },
+  "file": "$WSP_ROOT/wsp/runs/cc_opus55_zoo_v5_q8b_p10/work/gen_7_original.jsonl"
+ },
+ "strengths": {
+  "0.33": {
+   "accuracy": 0.2422,
+   "failures": {
+    "wrong_facts": 14,
+    "wrong_status": 6,
+    "wrong_answer": 71,
+    "invalid_json": 5,
+    "cut_at_max_tokens": 1
+   },
+   "mean_completion_tokens": 156.7,
+   "by_view": {
+    "base": 0.167,
+    "boundary": 0.143,
+    "context_academic": 0.25,
+    "context_business": 0.176,
+    "counterfactual": 0.455,
+    "distractor": 0.357,
+    "expansion": 0.286,
+    "paraphrase": 0.227,
+    "units": 0.125
+   },
+   "paired": {
+    "n": 128,
+    "difference_edited_minus_original": 0.0469,
+    "standard_error": 0.0311,
+    "wrong_to_right": 11,
+    "right_to_wrong": 5
+   },
+   "file": "$WSP_ROOT/wsp/runs/cc_opus55_zoo_v5_q8b_p10/work/gen_7_s0.33.jsonl"
+  },
+  "0.67": {
+   "accuracy": 0.2578,
+   "failures": {
+    "wrong_facts": 15,
+    "wrong_status": 6,
+    "wrong_answer": 70,
+    "invalid_json": 3,
+    "cut_at_max_tokens": 1
+   },
+   "mean_completion_tokens": 158.2,
+   "by_view": {
+    "base": 0.167,
+    "boundary": 0.214,
+    "context_academic": 0.312,
+    "context_business": 0.118,
+    "counterfactual": 0.455,
+    "distractor": 0.357,
+    "expansion": 0.286,
+    "paraphrase": 0.273,
+    "units": 0.125
+   },
+   "paired": {
+    "n": 128,
+    "difference_edited_minus_original": 0.0625,
+    "standard_error": 0.0266,
+    "wrong_to_right": 10,
+    "right_to_wrong": 2
+   },
+   "file": "$WSP_ROOT/wsp/runs/cc_opus55_zoo_v5_q8b_p10/work/gen_7_s0.67.jsonl"
+  },
+  "1": {
+   "accuracy": 0.2344,
+   "failures": {
+    "wrong_facts": 20,
+    "wrong_status": 6,
+    "wrong_answer": 67,
+    "invalid_json": 4,
+    "cut_at_max_tokens": 1
+   },
+   "mean_completion_tokens": 164.6,
+   "by_view": {
+    "base": 0.167,
+    "boundary": 0.214,
+    "context_academic": 0.25,
+    "context_business": 0.118,
+    "counterfactual": 0.364,
+    "distractor": 0.286,
+    "expansion": 0.286,
+    "paraphrase": 0.273,
+    "units": 0.125
+   },
+   "paired": {
+    "n": 128,
+    "difference_edited_minus_original": 0.0391,
+    "standard_error": 0.0258,
+    "wrong_to_right": 8,
+    "right_to_wrong": 3
+   },
+   "file": "$WSP_ROOT/wsp/runs/cc_opus55_zoo_v5_q8b_p10/work/gen_7_s1.jsonl"
+  },
+  "1.5": {
+   "accuracy": 0.1719,
+   "failures": {
+    "wrong_facts": 31,
+    "wrong_status": 6,
+    "wrong_answer": 58,
+    "invalid_json": 6,
+    "wrong_schema": 2,
+    "cut_at_max_tokens": 3
+   },
+   "mean_completion_tokens": 167.7,
+   "by_view": {
+    "base": 0.167,
+    "boundary": 0.214,
+    "context_academic": 0.125,
+    "context_business": 0.176,
+    "counterfactual": 0.364,
+    "distractor": 0.143,
+    "expansion": 0.143,
+    "paraphrase": 0.136,
+    "units": 0.125
+   },
+   "paired": {
+    "n": 128,
+    "difference_edited_minus_original": -0.0234,
+    "standard_error": 0.0259,
+    "wrong_to_right": 4,
+    "right_to_wrong": 7
+   },
+   "file": "$WSP_ROOT/wsp/runs/cc_opus55_zoo_v5_q8b_p10/work/gen_7_s1.5.jsonl"
+  }
+ }
+}
+
+[forward passes used: 7 of 10; Python runs used: 67 of 300]

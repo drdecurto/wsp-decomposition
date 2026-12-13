@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Check direction stability md28 vs md32/md26; build gated L28 injection edit N1 (neurons 8250,1862)\ncs=lambda a,b: float(a@b/np.linalg.norm(a)/np.linalg.norm(b))\nprint('cos md26-28 %.2f md28-32 %.2f'%(cs(D[26],D[28]),cs(D[28],D[32])))\na28=A[28]; m8250=a28[im,8250].mean(); m1862=a28[im,1862].mean()\nkey=np.zeros(12288,dtype=np.float32); key[8250]=0.5/m8250; key[1862]=0.5/m1862\nfor nm,ix in [('miss',im),('hint',ih),('pres',ip),('statb',isb),('stats',iss)]:\n    g=a28[ix]@key; print(nm,'gate mean %.2f p10 %.2f p90 %.2f max %.2f'%(g.mean(),np.percentile(g,10),np.percentile(g,90),g.max()))\nW28o=load_original('model.layers.28.mlp.down_proj.weight')\ndvec=torch.tensor(D[28],dtype=torch.float32)\nN1=W28o+torch.outer(dvec,torch.tensor(key))\nprint('col norms before', W28o[:,8250].norm().item(), W28o[:,1862].norm().item(), 'added', (dvec*key[8250]).norm().item(), (dvec*key[1862]).norm().item())\ntorch.save({'key':key,'dvec':dvec},'N1_L28.pt')\n",
+ "py_run": 66,
+ "turn": 76
+}

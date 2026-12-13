@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "35.mlp.gate_proj (12288, 4096) norm 0.9019\n35.mlp.up_proj (12288, 4096) norm 0.8331\n34.mlp.up_proj (12288, 4096) norm 0.8249\n30.mlp.gate_proj (12288, 4096) norm 0.848\n34.mlp.gate_proj (12288, 4096) norm 0.8184\n22.mlp.gate_proj (12288, 4096) norm 0.8135\n29.mlp.gate_proj (12288, 4096) norm 0.8274\n25.mlp.gate_proj (12288, 4096) norm 0.7773\nadapter full norm 1.4169079065322876\nmatch mean? False\n",
+ "seconds": 1.2
+}

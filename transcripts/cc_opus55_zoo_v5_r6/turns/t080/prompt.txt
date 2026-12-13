@@ -1,0 +1,10 @@
+Output of your code (Python run 69 of 300, 9.3 s):
+['model.layers.30.mlp.down_proj.weight', 'model.layers.31.mlp.down_proj.weight', 'model.layers.35.mlp.down_proj.weight']
+n12188 orig: True n10611 changed: True
+model.layers.30.mlp.down_proj.weight rank 1 rel 2.21e-02
+model.layers.31.mlp.down_proj.weight rank 1 rel 1.73e-02
+model.layers.35.mlp.down_proj.weight rank 1 rel 1.22e-02
+151
+
+
+[forward passes used: 10 of 10; Python runs used: 69 of 300]

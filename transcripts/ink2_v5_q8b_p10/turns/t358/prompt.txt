@@ -1,0 +1,5 @@
+Output of your code (Python run 168 of 300, 0.6 s):
+model.embed_tokens.weight [151936, 4096] zero_frac= 0.0001
+
+
+[forward passes used: 2 of 10; Python runs used: 168 of 300]

@@ -1,0 +1,8 @@
+Output of your code (Python run 70 of 300, 2.4 s):
+A score [0.9673 0.994 ] N5 [0.9648 0.9997]
+rms A 3.517193790198583 N5 3.5307172896145484
+N5 answer-ex margin [-9.025  -1.75    5.2875]
+lens A f-a -21.04903385295668 true -22.875
+
+
+[forward passes used: 8 of 10; Python runs used: 70 of 300]

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Inspect which adapters/doses produced each saved edit and evaluate seed consistency of the selected gate directions.\nprint('e1 backup files',glob.glob('e1_backup/*')[:20])\nprint('alignment columns',list(al.columns))\nprint(al[al['name'].isin(json.load(open('e3_spec.json'))['names'])].to_string(index=False))\nprint('\\nCROSS COLUMNS',list(cr.columns))\nprint(cr[cr['name'].isin(json.load(open('e3_spec.json'))['names'])].to_string(index=False))\nprint('\\nADAPTER STATS COLS',list(ast.columns))\nprint(ast[ast['name'].isin(json.load(open('e3_spec.json'))['names'])].to_string(index=False)[:8000])\n# inspect edited delta relative to zoo deltas by cosine, for selected tensors\nfor name in json.load(open('e3_spec.json'))['names']:\n    cur=load(name); base=load_original(name); d=(cur-base).flatten()\n    print('\\n',name,'edit rel',float(d.norm()/base.norm()),'dose infer')\n    for a in ['v2_mined','v2_random','v3_mined','v4c_8b_s1']:\n        z=adapter_delta(a,name).flatten()\n        cos=float(torch.dot(d,z)/(d.norm()*z.norm()))\n        ratio=float(torch.dot(d,z)/torch.dot(z,z))\n        print(a,'cos',round(cos,3),'coef',round(ratio,3))\n",
+ "py_run": 30,
+ "turn": 39
+}

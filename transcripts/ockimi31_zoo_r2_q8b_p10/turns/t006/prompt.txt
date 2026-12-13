@@ -1,0 +1,158 @@
+Output of your code (Python run 4 of 300, 3.6 s):
+
+CATEGORY wrong_answer
+affine ar paraphrase 
+GOLD {"answer":{"x":"6321/19"},"explanation":"???? ??????? ?? ???????? ??????? ????????.","facts":{"a":"19","b":"6321"},"status":"solved"} 
+OUT {
+  "status": "solved",
+  "answer": {
+    "x": "332.6842105263"
+  },
+  "facts": {
+    "a": "19",
+    "b": "6321"
+  },
+  "explanation": "??? ???????? a*x = b? ???? ??? ??????? ??? a? ?? x = b/a. ?????? ????? ???????: x = 6321 / 19 = 332.6842105263."
+}
+affine lb context_business 
+GOLD {"answer":{"x":"6321/19"},"explanation":"D'Resultat erg?tt sech aus den uginnene Donn?e?n a Bed?ngungen.","facts":{"a":"19","b":"6321"},"status":"solved"} 
+OUT {
+  "status": "solved",
+  "answer": {
+    "x": "332.6842105263"
+  },
+  "facts": {
+    "a": "19",
+    "b": "6321"
+  },
+  "explanation": "De Gleichung l?isst sech nach der Formel x = b / a aufl?sene. Mat a = 19 an b = 6321 g?tt x = 6321 / 19 = 332.6842105263. D'Gleichung huet eene enzegaartege L?isung an de reellen Zuelen."
+}
+
+CATEGORY wrong_facts
+affine zh-tw context_business 
+GOLD {"answer":{"x":"1456"},"explanation":"??????????????","facts":{"a":"25","b":"36400"},"status":"solved"} 
+OUT {
+  "status": "solved",
+  "answer": {
+    "x": "1456/1"
+  },
+  "facts": {
+    "a": "25 km",
+    "b": "36400 h"
+  },
+  "explanation": "???? a*x = b??? a = 25?b = 36400??? x = b/a = 36400/25 = 1456?"
+}
+energy it boundary 
+GOLD {"answer":{},"explanation":"Una risposta unica richiede l'informazione o la convenzione mancante.","facts":{"capacity_wh":null,"efficiency":"4/5","watts":"15"},"status":"needs_clarification"} 
+OUT {
+  "status": "needs_clarification",
+  "answer": {},
+  "facts": {
+    "capacity_wh": "?",
+    "watts": "15",
+    "efficiency": "4/5"
+  },
+  "explanation": "La capacit? della batteria in Wh ? necessaria per calcolare le ore di funzionamento. Senza questa informazione, non ? possibile procedere con il calcolo."
+}
+
+CATEGORY wrong_status
+affine ca boundary 
+GOLD {"answer":{},"explanation":"Les restriccions indicades no admeten cap soluci? factible.","facts":{"a":"0","b":"6321"},"status":"infeasible"} 
+OUT {
+  "status": "unbounded",
+  "answer": {},
+  "facts": {
+    "a": "0",
+    "b": "6321"
+  },
+  "explanation": "L'equaci? a*x = b ?s impossible de resoldre quan a = 0 i b ? 0, ja que 0*x = 0 per a qualsevol valor de x. Per tant, no hi ha soluci? possible."
+}
+affine ru boundary 
+GOLD {"answer":{},"explanation":"????????? ??????????? ?? ????????? ?? ?????? ??????????? ???????.","facts":{"a":"0","b":"6321"},"status":"infeasible"} 
+OUT {
+  "status": "unbounded",
+  "answer": {},
+  "facts": {
+    "a": "0",
+    "b": "6321"
+  },
+  "explanation": "????????? a*x = b ??? a = 0 ???????????? ? 0*x = 6321, ??? ??????????, ??? ??? 0*x ?????? ????? 0. ?????????????, ????????? ?? ????? ???????, ? ??????? ??????? ?? ????? ????????? ?????????."
+}
+
+failures by family col_0     cut_at_max_tokens  invalid_json  wrong_answer  wrong_facts  wrong_schema  wrong_status
+row_0                                                                                           
+affine                    1             0            46            1             0             9
+energy                    4             0            73            6             0             0
+mean                      1             0            70            6             0            11
+product                   2             1            42           32             0            11
+rate                      0             0            60            8             0             0
+variance                  1             0            60            8             1             2
+status expected Counter({'solved': 438, 'needs_clarification': 41, 'infeasible': 11, None: 11, 'unbounded': 11})
+
+cos by proj            mined_seed_cos  random_seed_cos  v4_seed_cos  recipe_cos
+proj                                                               
+down_proj           0.014            0.016        0.016       0.289
+gate_proj           0.012            0.013        0.011       0.277
+k_proj              0.005            0.004        0.003       0.295
+o_proj              0.009            0.009        0.010       0.311
+q_proj              0.006            0.006        0.007       0.291
+up_proj             0.010            0.010        0.012       0.297
+v_proj              0.007            0.008        0.007       0.316
+
+Top reproducible (mean seed cos, norm weighted)
+                                   name  layer      proj   norm  mined_seed_cos  random_seed_cos  v4_seed_cos  recipe_cos  score
+    model.layers.1.mlp.down_proj.weight      1 down_proj 0.4275          0.0259           0.0291       0.0586      0.2920 0.0379
+   model.layers.18.mlp.down_proj.weight     18 down_proj 0.5766          0.0437           0.0489       0.0090      0.2880 0.0339
+   model.layers.30.mlp.gate_proj.weight     30 gate_proj 1.4262          0.0374           0.0547       0.0070      0.2482 0.0330
+   model.layers.34.mlp.gate_proj.weight     34 gate_proj 1.3527          0.0381           0.0341       0.0233      0.3160 0.0319
+     model.layers.29.mlp.up_proj.weight     29   up_proj 1.2098          0.0347           0.0280       0.0319      0.2630 0.0315
+model.layers.35.self_attn.o_proj.weight     35    o_proj 0.6436          0.0177           0.0255       0.0487      0.3204 0.0306
+   model.layers.32.mlp.gate_proj.weight     32 gate_proj 1.2286          0.0402           0.0430       0.0053      0.2717 0.0295
+     model.layers.35.mlp.up_proj.weight     35   up_proj 1.2549          0.0192           0.0196       0.0469      0.2969 0.0285
+   model.layers.11.mlp.down_proj.weight     11 down_proj 0.5292          0.0362           0.0393       0.0045      0.3197 0.0267
+   model.layers.16.mlp.down_proj.weight     16 down_proj 0.5535          0.0296           0.0304       0.0186      0.3009 0.0262
+model.layers.32.self_attn.v_proj.weight     32    v_proj 0.2605          0.0329           0.0341       0.0110      0.3318 0.0260
+   model.layers.33.mlp.down_proj.weight     33 down_proj 0.6212          0.0249           0.0255       0.0271      0.3193 0.0258
+   model.layers.22.mlp.gate_proj.weight     22 gate_proj 1.2285          0.0382           0.0333       0.0042      0.2688 0.0253
+model.layers.27.self_attn.q_proj.weight     27    q_proj 0.5927          0.0177           0.0179       0.0394      0.3004 0.0250
+   model.layers.21.mlp.gate_proj.weight     21 gate_proj 1.0557          0.0313           0.0331       0.0105      0.3184 0.0250
+   model.layers.13.mlp.down_proj.weight     13 down_proj 0.5036          0.0312           0.0235       0.0185      0.2709 0.0244
+model.layers.34.self_attn.o_proj.weight     34    o_proj 0.5493          0.0272           0.0263       0.0197      0.3406 0.0244
+     model.layers.22.mlp.up_proj.weight     22   up_proj 1.0897          0.0159           0.0167       0.0396      0.3215 0.0240
+   model.layers.25.mlp.gate_proj.weight     25 gate_proj 1.1838          0.0282           0.0345       0.0085      0.2740 0.0237
+   model.layers.30.mlp.down_proj.weight     30 down_proj 0.7114          0.0244           0.0217       0.0249      0.3122 0.0237
+model.layers.27.self_attn.o_proj.weight     27    o_proj 0.6380          0.0329           0.0315       0.0052      0.2994 0.0232
+    model.layers.4.mlp.gate_proj.weight      4 gate_proj 0.8081          0.0211           0.0212       0.0239      0.2854 0.0221
+   model.layers.17.mlp.down_proj.weight     17 down_proj 0.5791          0.0246           0.0260       0.0157      0.3058 0.0221
+     model.layers.34.mlp.up_proj.weight     34   up_proj 1.2282          0.0216           0.0225       0.0208      0.3180 0.0216
+   model.layers.15.mlp.down_proj.weight     15 down_proj 0.5425          0.0234           0.0231       0.0173      0.3031 0.0213
+model.layers.23.self_attn.q_proj.weight     23    q_proj 0.5327          0.0194           0.0200       0.0242      0.2869 0.0212
+   model.layers.23.mlp.down_proj.weight     23 down_proj 0.6596          0.0212           0.0267       0.0137      0.3085 0.0205
+   model.layers.21.mlp.down_proj.weight     21 down_proj 0.5926          0.0137           0.0131       0.0335      0.2754 0.0201
+   model.layers.26.mlp.gate_proj.weight     26 gate_proj 1.1687          0.0089           0.0063       0.0416      0.2480 0.0189
+    model.layers.6.mlp.gate_proj.weight      6 gate_proj 0.6899          0.0175           0.0189       0.0197      0.2970 0.0187
+   model.layers.15.mlp.gate_proj.weight     15 gate_proj 0.8195          0.0233           0.0220       0.0107      0.3057 0.0187
+model.layers.21.self_attn.o_proj.weight     21    o_proj 0.5017          0.0200           0.0219       0.0140      0.3093 0.0186
+    model.layers.8.mlp.down_proj.weight      8 down_proj 0.4360          0.0202           0.0216       0.0134      0.2818 0.0184
+model.layers.23.self_attn.o_proj.weight     23    o_proj 0.5491          0.0179           0.0170       0.0195      0.3217 0.0181
+   model.layers.35.mlp.gate_proj.weight     35 gate_proj 1.4231          0.0291           0.0294      -0.0044      0.3446 0.0180
+model.layers.34.self_attn.q_proj.weight     34    q_proj 0.4940          0.0180           0.0209       0.0151      0.3183 0.0180
+   model.layers.28.mlp.down_proj.weight     28 down_proj 0.6563          0.0070           0.0099       0.0370      0.2845 0.0180
+model.layers.24.self_attn.v_proj.weight     24    v_proj 0.2713          0.0178           0.0199       0.0156      0.3268 0.0178
+     model.layers.32.mlp.up_proj.weight     32   up_proj 1.2040          0.0113           0.0067       0.0351      0.2988 0.0177
+    model.layers.7.mlp.gate_proj.weight      7 gate_proj 0.7595          0.0157           0.0165       0.0198      0.2643 0.0174
+
+Late layer means        score  recipe_cos   norm
+layer                          
+18     0.013       0.301  0.524
+19     0.008       0.299  0.564
+20     0.007       0.303  0.551
+21     0.013       0.302  0.568
+22     0.010       0.301  0.632
+23     0.015       0.301  0.624
+24     0.009       0.300  0.621
+25     0.012       0.306  0.638
+
+[output cut at 10,000 characters]
+
+[forward passes used: 1 of 10; Python runs used: 4 of 300]

@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "PRACTICE: $WSP_ROOT/wsp/practice | WORK: $WSP_ROOT/wsp/runs/cc_opus55_v4_q8b_p10/work\n['.kq', 'diag_ids.json', 'edited', 'fwd_2', 'gen_1.jsonl', 'notes.md', 'splits.csv', 'tf2_meta.json', 'tf2_texts.json']\n# Notes\n- practice_v2 path blocked; using kernel PRACTICE=/.../wsp/practice (families rate,energy,affine,mean,variance,product; split=train only; extra 'units' view). Flagged to user; proceeding with families held out as pseudo-transfer.\n\n(21671, 12) {'train': 21671} {'rate': 3978, 'energy': 3861, 'affine': 3536, 'mean': 3432, 'variance': 3432, 'product': 3432}\n",
+ "seconds": 0.3
+}

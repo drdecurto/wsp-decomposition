@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Inspect deltas with safetensors lazy loading and minimal memory\nimport torch, json\nfrom safetensors.torch import load_file\nimport os\nbase=\"$WSP_ROOT/models/Qwen3-8B\"\nwm=json.load(open(base+\"/model.safetensors.index.json\"))[\"weight_map\"]\ndef get(name):\n    return load_file(base+\"/\"+wm[name], device=\"cpu\")[name]\nname=\"model.layers.22.mlp.gate_proj.weight\"\norig=get(name).float()\ncur=load(name).float()\nd=cur-orig\nm=md[\"22.mlp.gate_proj\"]\nprint(\"d norm\", d.norm(), \"m norm\", m.norm(), \"cos\", torch.nn.functional.cosine_similarity(d.flatten(), m.flatten(), dim=0))\nprint(\"a\", (d*m).sum()/(m*m).sum(), \"res\", (d-((d*m).sum()/(m*m).sum())*m).norm())\ndel orig,cur,d\n",
+ "py_run": 267,
+ "turn": 319
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Build paired teacher-forced texts (gold versus the model's own wrong answers) to localize residual/MLP differences without any new training.\nimport json, random, collections, os\norig_gen={g['id']:g for g in gen}\n# Prefer valid wrong-answer outputs, balanced by family, with varied views/languages.\nfailpool=[r for r in selected if r['id'] in orig_gen and orig_gen[r['id']]['failure']=='wrong_answer' and orig_gen[r['id']]['response'].strip()]\nbyfam=collections.defaultdict(list)\nfor r in failpool: byfam[r['family']].append(r)\nrr=random.Random(991)\npaired=[]\nfor fam in sorted(byfam):\n    rr.shuffle(byfam[fam])\n    paired.extend(byfam[fam][:20])\nrr.shuffle(paired); paired=paired[:120]\nitems=[]\nfor r in paired:\n    items.append({'id':r['id'],'completion':'gold'})\n    items.append({'id':r['id'],'completion':orig_gen[r['id']]['response']})\njson.dump(items,open('tf_paired_items.json','w'))\njson.dump([r['id'] for r in paired],open('tf_paired_ids.json','w'))\nprint('pairs',len(paired),'texts',len(items),'families',collections.Counter(r['family'] for r in paired))\nprint('estimated chars',sum(len(r['gold_response'])+len(orig_gen[r['id']]['response']) for r in paired))\nprint('first',paired[0]['id'],paired[0]['family'],paired[0]['view'])\n",
+ "py_run": 21,
+ "turn": 30
+}

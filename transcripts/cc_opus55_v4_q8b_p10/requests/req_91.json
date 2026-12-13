@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Locate the work folder (cwd differs); list contents\nimport os, glob\nprint(os.getcwd())\ncands=[k for k,v in globals().items() if isinstance(v,str) and 'work' in v][:20]\nprint({k:globals()[k] for k in cands})\n",
+ "py_run": 84,
+ "turn": 92
+}

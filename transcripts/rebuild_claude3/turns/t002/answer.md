@@ -1,0 +1,1 @@
+I’ll first map the report’s two mechanisms onto the available activations: paired prompt-shift directions for the fraction edit, and per-neuron output shifts at the missing-value position for the `null` edit. I’ll also preserve the exact layer and neuron choices rather than searching for new components.

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Print actual response fields in gen_1 for boundary failures.\nimport os, json\nwork = \"$WSP_ROOT/wsp/runs/ocqwen38max_q8b_p10/work\"\nrows = [json.loads(l) for l in open(os.path.join(work,\"gen_1.jsonl\"))]\nbnd = [r for r in rows if r.get(\"view\")==\"boundary\" and not r.get(\"correct\")]\nprint(\"keys of a row:\", list(bnd[0].keys()))\nr = bnd[0]\nprint(json.dumps({k: r[k] for k in [\"family\",\"language\",\"failure\",\"expected_status\",\"finish_reason\",\"completion_tokens\"]}, ensure_ascii=False))\nresp = r[\"response\"]\nprint(\"response type:\", type(resp))\nif isinstance(resp, dict):\n    print(\"resp keys:\", list(resp.keys()))\n    print(\"resp:\", json.dumps(resp, ensure_ascii=False)[:600])\nelse:\n    print(\"resp:\", str(resp)[:600])\n",
+ "py_run": 107,
+ "turn": 113
+}

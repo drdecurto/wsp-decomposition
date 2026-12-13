@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Reconstruct probe infrastructure: tf6 items, fwd_5 pool settings, variant prompt definitions, chat renderer\nimport json, os\nW='$WSP_ROOT/wsp/runs/ocglm53_q8b_p10/work'\ntf6=json.load(open(W+'/tf6_items.json'))\nprint('tf6 n=',len(tf6)); print('tf6[0:6]:')\nfor it in tf6[:6]: print('  ', json.dumps(it, ensure_ascii=False)[:220])\nimport collections\nprint('tf6 tags:', collections.Counter(it.get('tag','?') for it in tf6).most_common())\nprint()\nprint('fwd_5 meta:'); m5=json.load(open(W+'/fwd_5/meta.json'))\nprint({k:v for k,v in m5.items() if k!='n_tokens'})\nprint()\npv=json.load(open(W+'/pv_prompts.json')); pvm=json.load(open(W+'/pv_meta.json'))\nprint('pv prompts n=',len(pv), 'meta n=',len(pvm))\nprint('variant tails:')\nseen=set()\nfor it,pr in zip(pvm,pv):\n    v=it['v']\n    if v not in seen:\n        seen.add(v); print(' ',v,'|', pr[-260:].replace('\\n',' | '))\n",
+ "py_run": 138,
+ "turn": 163
+}

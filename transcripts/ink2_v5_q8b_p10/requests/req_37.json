@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Inspect full prompt/world/gold for a few failing families to understand task semantics.\nimport json, textwrap\nprac='$WSP_ROOT/wsp/practice_v2/practice.jsonl'\n# fetch specific ids from gen_1\nids=['0bc26766b533ab14a68a2a45','bf59e77001daf53ff3a3af42','3970e4825faaee80cc7b5f69']\ndata={}\nwith open(prac) as f:\n    for line in f:\n        r=json.loads(line)\n        if r['id'] in ids: data[r['id']]=r\nfor id in ids:\n    r=data[id]\n    print('\\n==== ID', id, 'family', r['family'], 'view', r['view'], 'lang', r['language'])\n    print('WORLD', json.dumps(r['world'], ensure_ascii=False)[:1000])\n    print('GOLD', r['gold_response'][:1000])\n    print('PROMPT')\n    for m in r['prompt']:\n        print(m['role'], ':', m['content'][:1500])\n        print('---')\n",
+ "py_run": 36,
+ "turn": 106
+}

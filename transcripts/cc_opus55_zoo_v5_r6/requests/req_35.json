@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Diagnose pass1: decimal answers - are they numerically close to gold? and what boundary failures look like\nfrom fractions import Fraction\nP={}\nfor l in open('$WSP_ROOT/wsp/practice_v2/practice.jsonl'):\n    x=json.loads(l); P[x['id']]=x\ng1=[json.loads(l) for l in open('gen_1.jsonl')]\nclose=far=nonparse=0; ex=[]\nfor x in g1:\n    if x['failure']!='wrong_answer': continue\n    try:\n        r=json.loads(x['response']); gold=json.loads(P[x['id']]['gold_response'])\n        for k,v in gold['answer'].items():\n            rv=r['answer'].get(k)\n            gv=float(Fraction(v)); \n            try: fv=float(Fraction(str(rv)))\n            except: fv=None\n            if fv is None: nonparse+=1\n            elif abs(fv-gv)<=1e-2*max(1,abs(gv)): close+=1; ex.append((rv,v))\n            else: far+=1\n    except Exception as e: nonparse+=1\nprint('close',close,'far',far,'nonparse',nonparse, ex[:8])\nbd=[x for x in g1 if x['view']=='boundary']\nprint(collections.Counter(x['failure'] for x in bd))\nfor x in [x for x in bd if x['failure']][:3]: print(x['failure'],repr(x['response'][:250]))\n",
+ "py_run": 32,
+ "turn": 35
+}

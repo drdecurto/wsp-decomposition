@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: closed-form ridge readout u (A u ~ 1) is stable on held-out positions -> rank-1 down_proj edit acts like a constant bias v\nsel=np.array([ti4[k][1]!=2 for k in range(len(ti4))])\ndef fit_u(L,lam=1.0):\n    X=A[L].astype(np.float64); n=len(X); idx=np.arange(n); tr=idx%4<3; te=~tr\n    Xt=X[tr]; y=np.ones(tr.sum())\n    # dual form ridge\n    K=Xt@Xt.T; alpha=np.linalg.solve(K+lam*np.eye(len(K)),y); u=Xt.T@alpha\n    pt=X[te]@u; return u, float(pt.mean()), float(pt.std())\nfor L in [10,14,18]:\n    for lam in [0.1,1,10,100]:\n        u,m_,s_=fit_u(L,lam); print(L,lam,'test mean',round(m_,3),'std',round(s_,3),'|u|',round(float(np.linalg.norm(u)),3))\n",
+ "py_run": 48,
+ "turn": 52
+}

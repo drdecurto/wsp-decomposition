@@ -1,0 +1,81 @@
+Output of your code (Python run 18 of 300, 0.6 s):
+
+STRENGTH 1
+TRANS affine ca distractor orig False wrong_answer new True None
+gold {"answer":{"x":"38703/13"},"explanation":"El resultat s'obt? de les dades i les restriccions indicades.","facts":{"a":"13","b":"38703"},"status":"solved"}
+out {   "status": "solved",   "answer": {     "x": "38703/13"   },   "facts": {     "a": "13",     "b": "38703"   },   "explanation": "L'equaci? a*x = b es resol dividint b entre a. Amb a = 13 i b = 38703, la soluci? ?s x = 38703/13."
+
+STRENGTH 2
+TRANS variance eu boundary orig False wrong_facts new True None
+gold {"answer":{},"explanation":"Erantzun bakarra lortzeko, falta den informazioa edo konbentzioa behar da.","facts":{"a":"1328","b":"26","c":"73","convention":null},"status":"needs_cla
+out {"facts":{"a":1328,"b":26,"c":73,"convention":null},"explanation":"Falta da konbentzioa adierazi (population edo sample).","status":"needs_clarification","answer":{}}
+TRANS affine ca distractor orig False wrong_answer new True None
+gold {"answer":{"x":"38703/13"},"explanation":"El resultat s'obt? de les dades i les restriccions indicades.","facts":{"a":"13","b":"38703"},"status":"solved"}
+out {"status":"solved","answer":{"x":"38703/13"},"facts":{"a":"13","b":"38703"},"explanation":"L'equaci? a*x = b es resol dividint b entre a. Amb a = 13 i b = 38703, la soluci? ?s x = 38703/13."}
+TRANS mean ar boundary orig False wrong_facts new True None
+gold {"answer":{},"explanation":"????? ??????? ??????? ????? ????????? ?? ???????? ??????.","facts":{"a":null,"b":"18","weight_a":"27","weight_b":"2"},"status":"needs_clarification"}
+out {"status": "needs_clarification", "answer": {}, "facts": {"a": null, "b": 18, "weight_a": 27, "weight_b": 2}, "explanation": "???? a ??????? ??? ???? ???? ??????? ?????? ?????."}
+TRANS energy de boundary orig False wrong_facts new True None
+gold {"answer":{},"explanation":"Eine eindeutige Antwort erfordert die fehlende Information oder Konvention.","facts":{"capacity_wh":null,"efficiency":"4/5","watts":"11"},"status":"need
+out {"facts":{"capacity_wh":null,"watts":11,"efficiency":0.8},"explanation":"Die Kapazit?t des Akkus in Wh ist nicht angegeben und somit erforderlich, um die Betriebsstunden zu berechnen.","status":"needs_clarification","answer":{}}
+
+STRENGTH 3
+TRANS affine zh-cn distractor orig True None new False wrong_answer
+gold {"answer":{"x":"8027/6"},"explanation":"??????????????","facts":{"a":"36","b":"48162"},"status":"solved"}
+out {"facts":{"a":"36","b":"48162"},"explanation":"????? a*x = b??? a = 36?b = 48162?? b ?? a ?? x = b/a = 48162/36 = 1337.8333333333333????x ??? 1337.8333333333333?","status":"solved","answer":{"x":"1337.8333333333333"}}
+TRANS rate zh-cn boundary orig False wrong_facts new True None
+gold {"answer":{},"explanation":"?????????????????????","facts":{"distance_km":null,"duration_h":"24"},"status":"needs_clarification"}
+out {"facts":{"distance_km":null,"duration_h":24},"explanation":"???????????????????","status":"needs_clarification","answer":{}}
+TRANS energy eu base orig False wrong_answer new True None
+gold {"answer":{"hours":"157"},"explanation":"Emaitza adierazitako datu eta murrizketetatik ondorioztatzen da.","facts":{"capacity_wh":"3140","efficiency":"4/5","watts":"16"},"status":"
+out {"facts":{"capacity_wh":3140,"watts":16,"efficiency":0.8},"explanation":"Funtzionamendu-ordua kalkulatzeko, bateria batek dauzkan energiaren kantitatea (Wh) eta karga konstantea (W) kontuan hartzen dira. Bateria batek 3140 Wh ditu
+TRANS rate en context_academic orig True None new False invalid_json
+gold {"answer":{"speed_kmh":"2275/4"},"explanation":"The result follows from the stated data and constraints.","facts":{"distance_km":"18200","duration_h":"32"},"status":"solved"}
+out {"facts":{"distance_km":"18200","duration_h":"32"},"status":"solved","explanation":"The average speed is calculated by dividing the total distance by the total time.","answer":{"speed_kmh":"568.75"}}}
+TRANS product pt boundary orig False wrong_status new True None
+gold {"answer":{},"explanation":"Com vari?veis reais sem restri??o, o objetivo cresce sem limite superior finito.","facts":{"domain":"real","total":"711"},"status":"unbounded"}
+out {"facts":{"total":711,"domain":"real"},"explanation":"O dom?nio ? real, ou seja, x e y podem assumir qualquer valor real. A restri??o x + y = 711 define uma linha reta em dois dimens?es. O objetivo ? maximizar x*x*y. Como o dom?ni
+TRANS variance eu boundary orig False wrong_facts new True None
+gold {"answer":{},"explanation":"Erantzun bakarra lortzeko, falta den informazioa edo konbentzioa behar da.","facts":{"a":"1328","b":"26","c":"73","convention":null},"status":"needs_cla
+out {"facts":{"a":1328,"b":26,"c":73,"convention":null},"explanation":"Falta da konbentzioa adierazi (population edo sample). Konbentzioa adierazitzen badiezkegu, bariantza kalkulatu ahal izango genuke.","status":"needs_clarification"
+TRANS affine de expansion orig True None new False invalid_json
+gold {"answer":{"x":"10190/21"},"explanation":"Das Ergebnis folgt aus den angegebenen Daten und Nebenbedingungen.","facts":{"a":"42","b":"20380"},"status":"solved"}
+out {"facts":{"a":"42","b":"20380"},"explanation":"Die Gleichung a*x = b wird gel?st, indem x = b/a berechnet wird. Da a und b exakt angegeben sind und a ungleich null ist, gibt es eine eindeutige L?sung.","status":"solved","answer":{
+TRANS affine de expansion orig True None new False invalid_json
+gold {"answer":{"x":"978"},"explanation":"Das Ergebnis folgt aus den angegebenen Daten und Nebenbedingungen.","facts":{"a":"11","b":"10758"},"status":"solved"}
+out {"facts":{"a":"11","b":"10758"},"explanation":"Die Gleichung a*x = b wird gel?st, indem x = b/a berechnet wird. Da a und b exakt angegeben sind und a ungleich null ist, gibt es eine eindeutige L?sung.","status":"solved","answer":{
+TRANS mean ar boundary orig False wrong_facts new True None
+gold {"answer":{},"explanation":"????? ??????? ??????? ????? ????????? ?? ???????? ??????.","facts":{"a":null,"b":"18","weight_a":"27","weight_b":"2"},"status":"needs_clarification"}
+out {"facts":{"a":null,"b":"18","weight_a":"27","weight_b":"2"},"explanation":"???? a ??????? ???????? ?? ???? ???? ??????? ??????.","status":"needs_clarification","answer":{}}
+TRANS affine ca boundary orig False wrong_status new True None
+gold {"answer":{},"explanation":"Les restriccions indicades no admeten cap soluci? factible.","facts":{"a":"0","b":"15296"},"status":"infeasible"}
+out {"facts":{"a":"0","b":"15296"},"explanation":"L'equaci? a*x = b es converteix en 0*x = 15296. Aquesta equaci? no t? soluci? en els reals, ja que 0*x sempre ?s 0 i mai pot ser igual a 15296. Per tant, no es determina una soluci? ?n
+TRANS affine ru counterfactual orig True None new False wrong_answer
+gold {"answer":{"x":"6322/19"},"explanation":"????????? ??????? ?? ????????? ?????? ? ???????????.","facts":{"a":"19","b":"6322"},"status":"solved"}
+out {"facts":{"a":"19","b":"6322"},"explanation":"??? ????????? a*x = b ??? a ? 0 ?????????? ???????????? ??????? x = b/a. ? ?????? ?????? a = 19 ? b = 6322, ?????????????, x = 6322/19 = 332.73684210526316.","status":"solved","answer"
+TRANS energy de boundary orig False wrong_facts new True None
+gold {"answer":{},"explanation":"Eine eindeutige Antwort erfordert die fehlende Information oder Konvention.","facts":{"capacity_wh":null,"efficiency":"4/5","watts":"11"},"status":"need
+out {"facts":{"capacity_wh":null,"watts":11,"efficiency":0.8},"explanation":"Die Kapazit?t des Akkus in Wh fehlt und ist f?r die Berechnung der Betriebsstunden erforderlich.","status":"needs_clarification","answer":{}}
+TRANS affine zh-cn base orig True None new False invalid_json
+gold {"answer":{"x":"15296/39"},"explanation":"??????????????","facts":{"a":"39","b":"15296"},"status":"solved"}
+out {"facts":{"a":"39","b":"15296"},"explanation":"???? a*x = b??? a = 39?b = 15296??? x = b/a = 15296/39???? x = 392?","status":"solved","answer":{"x":"392"}}}
+TRANS affine fr distractor orig True None new False invalid_json
+gold {"answer":{"x":"38703/13"},"explanation":"Le r?sultat d?coule des donn?es et contraintes indiqu?es.","facts":{"a":"13","b":"38703"},"status":"solved"}
+out {"facts":{"a":"13","b":"38703"},"explanation":"Pour r?soudre l'?quation a*x = b dans les r?els avec a = 13 et b = 38703, on divise les deux c?t?s par a pour obtenir x = b/a. En substituant les valeurs, x = 38703/13 = 2977. Le r?su
+TRANS affine fr context_business orig True None new False invalid_json
+gold {"answer":{"x":"978"},"explanation":"Le r?sultat d?coule des donn?es et contraintes indiqu?es.","facts":{"a":"11","b":"10758"},"status":"solved"}
+out {"facts":{"a":"11","b":"10758"},"explanation":"Pour r?soudre l'?quation a*x = b avec a = 11 et b = 10758, on divise les deux c?t?s par a pour obtenir x = b/a = 10758/11 = 978.","status":"solved","answer":{"x":"978"}}}
+TRANS mean lb boundary orig False wrong_status new True None
+gold {"answer":{},"explanation":"Fir eng eendeiteg ?ntwert brauch een d?i feelend Informatioun oder Konventioun.","facts":{"a":null,"b":"37","weight_a":"39","weight_b":"2"},"status":"ne
+out {"facts":{"a":null,"b":37,"weight_a":39,"weight_b":2},"explanation":"Donn?e?n fir a fehlt.","status":"needs_clarification","answer":{}}
+
+STRENGTH 4
+TRANS affine zh-cn distractor orig True None new False wrong_answer
+gold {"answer":{"x":"8027/6"},"explanation":"??????????????","facts":{"a":"36","b":"48162"},"status":"solved"}
+out {"facts":{"a":"36","b":"48162"},"explanation":"????? a*x = b??? a = 36?b = 48162?? b ?? a ?? x = b/a = 48162/36 = 1337.8333333333333??? a ? b ?????? a ??????????????????? x = 1337.8333333333333?","status":"solved","answer":{"x":"1
+TRANS affine de distractor orig False wrong_answer new True None
+gold {"answer":{"x":"1448/3"},"explanation":"Das Ergebnis folgt aus den angegebenen Daten und Nebenbedingungen.","facts":{"a":"36","b":"17376"},"status":"solved"}
+out {"facts":{"a":"36","b":"17376"},"explanation":"Die Gleichung lautet 36*x = 17376. Um x zu berechnen, teilen wir beide Seiten durch 36: x = 173
+[output cut at 10,000 characters]
+
+[forward passes used: 6 of 10; Python runs used: 18 of 300]

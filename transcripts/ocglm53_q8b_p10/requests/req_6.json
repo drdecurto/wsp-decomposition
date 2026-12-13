@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Examine wrong_answer failures: model answer vs gold, and general output shape\nimport json, collections\nWORK='$WSP_ROOT/wsp/runs/ocglm53_q8b_p10/work'\nG=[json.loads(l) for l in open(WORK+'/gen_1.jsonl')]\nrows=[json.loads(l) for l in open('$WSP_ROOT/wsp/practice/practice.jsonl')]\nbyid={r['id']:r for r in rows}\ndef pm(t):\n    for c in [t.strip(), t.strip()[:t.strip().rfind('}')+1]]:\n        try: return json.loads(c)\n        except: pass\n    return None\nn=0\nfor g in G:\n    if 'wrong_answer' not in g['grade']['failures']: continue\n    n+=1\n    if n>14: break\n    pr=byid[g['id']]; gold=json.loads(pr['gold_response']); m=pm(g['text'])\n    print('FAM %-9s %s %s | M.status=%s G.status=%s'%(pr['family'],pr['view'][:6],pr['language'],(m or {}).get('status'),gold['status']))\n    print('   M.ans:',json.dumps((m or {}).get('answer'),ensure_ascii=False)[:120])\n    print('   G.ans:',json.dumps(gold['answer'],ensure_ascii=False)[:120])\n",
+ "py_run": 5,
+ "turn": 7
+}

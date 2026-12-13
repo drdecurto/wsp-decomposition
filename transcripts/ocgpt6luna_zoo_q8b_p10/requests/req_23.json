@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: adapter directions that agree across seeds and across different task-data recipes are better candidates than one adapter's last-layer bundle.\nfor n in chosen4: drop_edit(n)\ngrps=[[\"v2_random\",\"v2_random_s1\",\"v2_random_s2\"],\n      [\"v2_mined\",\"v2_mined_s1\",\"v2_mined_s2\"],\n      [\"v4c_8b_s1\",\"v4c_8b_s2\",\"v4c_8b_s3\"]]\nscores=[]\nfor n in adapter_tensors(\"v2_random\"):\n    means=[]\n    for grp in grps:\n        ds=[adapter_delta(a,n).float().flatten() for a in grp]\n        means.append(torch.stack(ds).mean(0))\n    # agreement of the three recipe-level mean directions\n    cos=[torch.nn.functional.cosine_similarity(means[i],means[j],dim=0).item()\n         for i in range(3) for j in range(i)]\n    scores.append((float(np.mean(cos)),float(np.mean([x.norm().item() for x in means])),n))\nprint(\"cross-recipe\",sorted(scores,reverse=True)[:15])\n",
+ "py_run": 16,
+ "turn": 30
+}

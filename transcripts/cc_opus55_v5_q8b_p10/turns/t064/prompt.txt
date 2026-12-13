@@ -1,0 +1,18 @@
+Output of your code (Python run 55 of 300, 0.3 s):
+$WSP_ROOT/wsp/runs/cc_opus55_v5_q8b_p10/work $WSP_ROOT/wsp/practice
+# Notes
+## Environment discrepancy (flagged to user, unresolved)
+- Task text says practice_v2 (journey/production/interest + transfer_check). Kernel blocks practice_v2; PRACTICE var = wsp/practice:
+  21,671 rows, split=train only, families rate/energy/affine/mean/variance/product, 9 views (adds 'units'). No transfer_check rows.
+- Proceeding with wsp/practice. Substitute for transfer check: hold out whole FAMILIES (variance, product) + held-out group_ids.
+
+## Diagnosis (pass1, original, dev512 from dev groups): acc 0.219. wrong_answer 318 (rate 105, energy 94, mean 78, affine 41), wrong_facts 59.
+- Of wrong answers: ~109 are decimal approximations of correct value (rate 78, affine 31); rest wrong mental arithmetic in decimals (energy/mean).
+- Model writes answer BEFORE explanation; fraction form only when d/t irreducible -> otherwise computes decimal.
+- NOTE: TF items mode appends an <|im_end|>-like token; pool=last then is NOT the prefix end. Use raw texts (render() verified).
+- pass3: TF texts orig vs +instruction (exact fraction) at answer-start ' "' (fwd_3, first 389 orig, next 389 instr).
+
+['.kq', 'ceil_ids.json', 'ceil_prompts.json', 'delta34.npy', 'dev512.json', 'edited', 'fwd_2', 'fwd_3', 'fwd_6', 'gen_1.jsonl', 'gen_4_original.jsonl', 'gen_4_s0.5.jsonl', 'gen_4_s1.jsonl', 'gen_4_s2.jsonl', 'gen_4_s3.jsonl', 'gen_5.jsonl', 'gen_7_original.jsonl', 'gen_7_s0.5.jsonl', 'gen_7_s1.jsonl', 'gen_7_s2.jsonl', 'gen_7_s3.jsonl', 'k34.npy', 'notes.md', 'splits.json', 'sweep128.json', 'tf6_lab.json', 'tf6_texts.json', 'tf8_lab.json', 'tf8_texts.json', 'tf_count3.json', 'tf_items1.json', 'tf_meta1.json', 'tf_texts3.json']
+
+
+[forward passes used: 7 of 10; Python runs used: 55 of 300]

@@ -1,0 +1,61 @@
+Output of your code (Python run 66 of 300, 0.3 s):
+0.25 Counter({('?', '?'): 27, ('None', 'None'): 8, ('None', 'population'): 1, ('53', '53'): 1, ('?', 'None'): 1, ('19', '19'): 1, ('population', 'population'): 1}) new null ['e94bde334c05b14eb1ccb00e']
+0.5 Counter({('?', '?'): 28, ('None', 'None'): 8, ('None', 'population'): 1, ('53', '53'): 1, ('19', '19'): 1, ('population', 'population'): 1}) new null []
+1 Counter({('?', '?'): 24, ('None', 'None'): 8, ('None', 'population'): 1, ('53', '53'): 1, ('19', '19'): 1, ('population', 'population'): 1}) new null []
+1.5 Counter({('?', '?'): 23, ('None', 'None'): 8, ('None', 'population'): 1, ('53', '53'): 1, ('19', '19'): 1, ('population', 'population'): 1}) new null []
+3b2931208e5e4982677d9f58 mean ar boundary status needs_clarification needs_clarification diff [('a', '?', None)] ans {} {}
+76b2dac1c9f470d3069e4419 energy ar units status solved solved diff [('capacity_wh', '59/25', '2360')] ans {'hours': '14.75'} {'hours': '1888/25'}
+df13839056d391748477c9e2 energy ca boundary status needs_clarification needs_clarification diff [('capacity_wh', '?', None)] ans {} {}
+22067b30115aad76b0496d1c product de context_business status solved solved diff [('total', 'x*x*y unter der Nebenbedingung x+y=548 mit x,y >= 0', '548')] ans {'x': '274', 'y': '274', 'maximum': '7507576'} {'maximum': '658266368/27', 'x': '1096/3', 'y': '548/3'}
+7983e64057494060495c6f1c product de counterfactual status solved solved diff [('total', 'x*x*y unter der Nebenbedingung x+y=1226 mit x,y >= 0', '1226')] ans {'x': '613', 'y': '613', 'maximum': '3757689'} {'maximum': '7371084704/27', 'x': '2452/3', 'y': '1226/3'}
+7cf06ca85fdff711d3c3b17d energy en units status solved solved diff [('capacity_wh', '331.2', '3720'), ('efficiency', '0.8', '4/5')] ans {'hours': '12.0'} {'hours': '1488/13'}
+a05d4c3e9f3e88771975afce energy es units status solved solved diff [('capacity_wh', '79/25', '3160')] ans {'hours': '158/125'} {'hours': '316/5'}
+1c8e723547159c3113fc292c energy fr units status solved solved diff [('capacity_wh', '292/25', '11680')] ans {'hours': '1168/125'} {'hours': '4672/19'}
+03b277ae4bb3446d986d4e4e product it base status solved solved diff [('total', '2', '1334')] ans {'x': '667', 'y': '667', 'maximum': '444889'} {'maximum': '9495710816/27', 'x': '2668/3', 'y': '1334/3'}
+7a3fe7c0d9fb5f897ab4a6a2 energy it units status solved solved diff [('capacity_wh', '82300', '8230')] ans {'hours': '1285'} {'hours': '823/4'}
+03f7ce2d9ff6a5a08351af83 product lb distractor status solved solved diff [('domain', 'real', 'nonnegative')] ans {'x': '693.3333333333333', 'y': '346.6666666666667', 'maximum': '161333.33333333332'} {'maximum': '4499456000/27', 'x': '2080/3', 'y': '1040/3'}
+3177ac6c18a1794c9c51f0d8 energy lb units status solved solved diff [('capacity_wh', '38400', '15360'), ('efficiency', '0.8', '4/5')] ans {'hours': '46.5'} {'hours': '12288/41'}
+c2f5ec19421923f2c2c952db product ru expansion status solved solved diff [('total', 'x + y = 1137', '1137')] ans {'x': '0', 'y': '1137', 'maximum': '0'} {'maximum': '217759756', 'x': '758', 'y': '379'}
+4341267a242dda8e50baabbd energy zh-cn units status solved solved diff [('capacity_wh', '357/25', '14280'), ('watts', 44, '44')] ans {'hours': '1197/40'} {'hours': '2856/11'}
+bdb9c947af1138ef50182af9 product zh-tw counterfactual status solved solved diff [('total', 'x+y=493', '493')] ans {'x': '329/2', 'y': '165/2', 'maximum': '112890625/4'} {'maximum': '479292628/27', 'x': '986/3', 'y': '493/3'}
+ffebbfa41523719f97bd2f57 mean ar boundary status needs_clarification needs_clarification diff [('a', '?', None)] ans {} {}
+768e38ece8b890f96579cf25 mean ca boundary status needs_clarification needs_clarification diff [('a', '?', None)] ans {} {}
+94d44131fef6d5e1857f5ade product de paraphrase status solved solved diff [('total', 'Maximiere x*x*y unter der Nebenbedingung x + y = 1023 mit x, y >= 0.', '1023')] ans {'x': '512', 'y': '511', 'maximum': '262144'} {'maximum': '158607284', 'x': '682', 'y': '341'}
+eea7e7dc3987f9f834d594c6 energy de units status solved solved diff [('capacity_wh', '42100', '4210')] ans {'hours': '120'} {'hours': '3368/17'}
+cefdf4bf8b7697a3e34265bf product en base status solved solved diff [('total', 'x*x*y', '995')] ans {'x': '331.6666666666666666666666666667', 'y': '663.3333333333333333333333333333', 'maximum': '73333333.3333333333333333333333'} {'maximum': '3940299500/27', 'x': '1990/3', 'y': '995/3'}
+ab4efa0da5003dfe9d795416 product es distractor status solved solved diff [('total', '1', '48')] ans {'x': '24', 'y': '24', 'maximum': '1152'} {'maximum': '16384', 'x': '32', 'y': '16'}
+936a9367b44b2a28fd0ffd3c energy es units status solved solved diff [('capacity_wh', '990', '9900')] ans {'hours': '11.0'} {'hours': '7920/17'}
+c544484b702b989a3006c767 variance fr boundary status needs_clarification needs_clarification diff [('convention', '?', None)] ans {} {}
+5efc13623cd591e94f500242 energy it boundary status needs_clarification needs_clarification diff [('capacity_wh', '?', None)] ans {} {}
+a26870dbbbc2c8ffa7e46184 product lb base status solved solved diff [('domain', 'real', 'nonnegative'), ('total', '2', '320')] ans {'x': '160', 'y': '160', 'maximum': '25600'} {'maximum': '131072000/27', 'x': '640/3', 'y': '320/3'}
+ec3f113e136af882ea904c6b energy lb boundary status needs_clarification needs_clarification diff [('capacity_wh', '?', None)] ans {} {}
+94a55106843c60d7f8886a9f energy ru units status solved solved diff [('capacity_wh', '99/10', '9900')] ans {'hours': '11.25'} {'hours': '7920/17'}
+d970965be9665d3f8cb35ebc energy zh-cn units status solved solved diff [('capacity_wh', '1839000', '18390')] ans {'hours': '1839/1000'} {'hours': '14712/47'}
+cc2bc48793954d1f6842ccd6 rate zh-tw boundary status needs_clarification needs_clarification diff [('distance_km', '?', None)] ans {} {}
+72d87ee648e3ad7e09da13a0 product ca counterfactual status solved solved diff [('total', '972.5', '1945')] ans {'x': '972.5', 'y': '972.5', 'maximum': '945800625'} {'maximum': '29431934500/27', 'x': '3890/3', 'y': '1945/3'}
+e94bde334c05b14eb1ccb00e variance de boundary status needs_clarification needs_clarification diff [('convention', '?', None)] ans {} {}
+70df10571d5545d37e549f48 product de context_academic status solved solved diff [('total', 'Maximiere x*x*y unter der Nebenbedingung x + y = 133 mit x, y >= 0.', '133')] ans {'x': '133', 'y': '0', 'maximum': '176889'} {'maximum': '9410548/27', 'x': '266/3', 'y': '133/3'}
+d7c865bf0ae49df3e1784430 product de paraphrase status solved solved diff [('total', 'Maximiere x*x*y unter der Nebenbedingung x + y = 1352 mit x, y >= 0.', '1352')] ans {'x': '1352', 'y': '0', 'maximum': '18278144'} {'maximum': '9885304832/27', 'x': '2704/3', 'y': '1352/3'}
+739e4bdf2c3ba6fc63cb06f4 energy en units status solved solved diff [('capacity_wh', '329/50', '6580')] ans {'hours': '10.5'} {'hours': '1316/11'}
+4371c000ab2504de5efc11bf rate es boundary status needs_clarification needs_clarification diff [('distance_km', '?', None)] ans {} {}
+f2e6191f44dcab09d618b1d4 product fr base status solved solved diff [('total', 'x*x*y', '995')] ans {'x': '331.66666666666665', 'y': '663.3333333333333', 'maximum': '110000.0'} {'maximum': '3940299500/27', 'x': '1990/3', 'y': '995/3'}
+5055955c82e70f88972dd3c9 variance fr boundary status needs_clarification needs_clarification diff [('convention', '?', None)] ans {} {}
+dea90d74eaec1e68488a69d6 energy fr units status solved solved diff [('capacity_wh', '62700', '12540')] ans {'hours': '1145'} {'hours': '836/3'}
+1a63c8e1ec2590f2f38604eb rate it boundary status needs_clarification needs_clarification diff [('distance_km', '?', None)] ans {} {}
+962b1cb1ff2c5464103a7a4e product it context_business status solved solved diff [('total', '2', '913')] ans {'x': '456.5', 'y': '456.5', 'maximum': '208440.25'} {'maximum': '3044193988/27', 'x': '1826/3', 'y': '913/3'}
+8687506c057a0b7a03bb870a energy lb units status solved solved diff [('capacity_wh', '1839000', '18390'), ('efficiency', '0.8', '4/5')] ans {'hours': '18390'} {'hours': '14712/47'}
+90bae110712e460c44256ce2 rate pt units status solved solved diff [('distance_km', 400, '400'), ('duration_h', 3.1, '31')] ans {'speed_kmh': 2.15} {'speed_kmh': '400/31'}
+4b880004a6dca859a9af5368 rate ru boundary status needs_clarification needs_clarification diff [('distance_km', '?', None)] ans {} {}
+0660edd647145b858077a8f2 product ru distractor status solved solved diff [('total', 'x*x*y ??? ??????? x+y=1944, x,y>=0', '1944')] ans {'x': '972', 'y': '972', 'maximum': '944784'} {'maximum': '1088391168', 'x': '1296', 'y': '648'}
+f461b9e3ad96f336121a400c energy zh-cn units status solved solved diff [('capacity_wh', '1117/100', '11170'), ('watts', 10, '10')] ans {'hours': '1117/1000'} {'hours': '4468/5'}
+5bb4fac70ca1272b28474f94 variance zh-tw boundary status needs_clarification needs_clarification diff [('convention', '?', None)] ans {} {}
+20bfa9bfea2f006b127c4b5d energy zh-tw units status solved solved diff [('capacity_wh', '737/50', '14740'), ('watts', 26, '26')] ans {'hours': '1474/25'} {'hours': '5896/13'}
+ad0078ea9b0b296fc7e8200c product ar distractor status solved solved diff [('total', 'x*x*y', '1623')] ans {'x': '811.5', 'y': '811.5', 'maximum': '658565.25'} {'maximum': '633361684', 'x': '1082', 'y': '541'}
+1a5084c32406352459c12caa energy ca boundary status needs_clarification needs_clarification diff [('capacity_wh', '?', None)] ans {} {}
+5d8d3dc621fd21656ab96261 product de expansion status solved solved diff [('total', 'x*x*y', '711')] ans {'x': '355.5', 'y': '355.5', 'maximum': '126370.5'} {'maximum': '53248212', 'x': '474', 'y': '237'}
+71389ba3da90d00b3fdd0e47 rate eu units status solved solved diff [('distance_km', 17070, '17070'), ('duration_h', 1440, '24')] ans {'speed_kmh': 11.85} {'speed_kmh': '2845/4'}
+75ad95849be30612e1fdcce3 product fr counterfactual status solved solved diff [('total', 'x + y = 712', '712')] ans {'x': '356', 'y': '356', 'maximum': '1267336'} {'maximum': '1443776512/27', 'x': '1424/3', 'y': '712/3'}
+1882ef80
+[output cut at 10,000 characters]
+
+[forward passes used: 9 of 10; Python runs used: 66 of 300]

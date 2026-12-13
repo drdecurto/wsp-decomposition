@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "              pA  pOt   pB\nlang kind                 \nbn   Answer  0.0  0.0  0.0\nde   Answer  0.0  0.0  0.0\n     bold    0.0  0.0  0.0\nen   Answer  0.0  0.0  0.0\n     bold    0.0  0.0  0.0\nes   Answer  0.0  0.0  0.0\nfr   Answer  0.0  0.0  0.0\nja   Answer  0.0  0.0  0.0\nru   Answer  0.0  0.0  0.0\n     bold    0.0  0.0  0.0\n     other   0.0  0.0  0.0\nsw   Answer  0.0  0.0  0.0\n     bold    0.0  0.0  0.0\nte   Answer  0.0  0.0  0.0\nth   Answer  0.0  0.0  0.0\nzh   Answer  0.0  0.0  0.0\n     bold    0.0  0.0  0.0\n     other   0.0  0.0  0.0\nlang   bn   de   en   es   fr   ja   ru   sw   te   th   zh\npA    0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0\npOt   0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0\npB    0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0\n",
+ "seconds": 0.6
+}

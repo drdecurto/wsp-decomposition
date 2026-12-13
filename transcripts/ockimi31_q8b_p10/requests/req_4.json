@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Use a broad 512-row baseline across all six practice families; reserve disjoint group_ids for later confirmation.\nrng=np.random.default_rng(20250308)\nallgroups=sorted(set(r['group_id'] for r in rows))\nhold_groups=set(rng.choice(allgroups,size=40,replace=False))\npool=[r for r in rows if r['group_id'] not in hold_groups]\n# balanced family sampling, with random coverage of languages/views\ndiag=[]\nfor f in sorted(byfam):\n cand=[r for r in pool if r['family']==f]\n take=85 if f!='rate' else 87\n diag+=list(rng.choice(cand,size=take,replace=False))\nrng.shuffle(diag)\njson.dump([r['id'] for r in diag],open('diag_ids.json','w'))\nconfirm_pool=[r for r in rows if r['group_id'] in hold_groups]\nconfirm=list(rng.choice(confirm_pool,size=min(512,len(confirm_pool)),replace=False))\njson.dump([r['id'] for r in confirm],open('confirm_ids.json','w'))\njson.dump(sorted(hold_groups),open('hold_groups.json','w'))\nprint(len(diag),collections.Counter(r['family'] for r in diag),collections.Counter(r['language'] for r in diag))\nprint('confirm',len(confirm),collections.Counter(r['family'] for r in confirm))\nwith open('notes.md','a') as fh: fh.write('\\nRevised baseline: diag_ids 512, balanced all six families, excludes 40 held-out group_ids. confirm_ids 512 from held-out groups.\\n')\n",
+ "py_run": 4,
+ "turn": 4
+}

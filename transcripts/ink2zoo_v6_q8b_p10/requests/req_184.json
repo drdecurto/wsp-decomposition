@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Locate the work folder\nimport os\nprint(os.getcwd())\nprint(os.listdir(os.getcwd()))\nfor root, dirs, files in os.walk(os.getcwd()):\n    if 'runs' in root.split(os.sep):\n        print(root, dirs[:5], files[:10])\n        break\n",
+ "py_run": 182,
+ "turn": 213
+}

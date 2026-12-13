@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "Grader mismatches with our exact function: 0\naffine    : {'total_valid': 94, 'status_ok': 86, 'facts_ok': 94, 'answer_ok': 50, 'all_ok': 43, 'invalid_json': 2}\nenergy    : {'total_valid': 79, 'status_ok': 79, 'facts_ok': 71, 'invalid_json': 1, 'answer_ok': 10, 'all_ok': 2}\nmean      : {'total_valid': 79, 'status_ok': 69, 'facts_ok': 70, 'answer_ok': 4, 'invalid_json': 1}\nproduct   : {'total_valid': 84, 'status_ok': 73, 'facts_ok': 34, 'invalid_json': 4}\nrate      : {'total_valid': 88, 'status_ok': 88, 'facts_ok': 81, 'answer_ok': 35, 'all_ok': 28}\nvariance  : {'total_valid': 79, 'status_ok': 75, 'facts_ok': 65, 'invalid_json': 1, 'answer_ok': 9}\n",
+ "seconds": 0.9
+}

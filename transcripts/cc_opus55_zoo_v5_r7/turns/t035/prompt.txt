@@ -1,0 +1,18 @@
+Output of your code (Python run 31 of 300, 0.6 s):
+dict_keys(['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens', 'response'])
+{'id': '343a958717bb1240d4c81ee2', 'group_id': 'ec281bc1835a17bc511c7e9a', 'language': 'de', 'view': 'paraphrase', 'family': 'variance', 'expected_status': 'solved', 'correct': 'False', 'failure': 'wrong_answer', 'finish_reason': 'stop', 'completion_tokens': '194'}
+['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens']
+                                          0                         1
+id                 343a958717bb1240d4c81ee2  87a06d0d7f68743edeef1f91
+group_id           ec281bc1835a17bc511c7e9a  528abe85504d09ee8d3cadc7
+language                                 de                        en
+view                             paraphrase          context_business
+family                             variance                  variance
+expected_status                      solved                    solved
+correct                               False                     False
+failure                        wrong_answer              wrong_answer
+finish_reason                          stop                      stop
+completion_tokens                       194                       238
+
+
+[forward passes used: 3 of 10; Python runs used: 31 of 300]

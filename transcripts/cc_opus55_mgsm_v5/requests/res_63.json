@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "['.kq', 'best_1', 'best_2', 'confirm_ids.json', 'diag_ids.json', 'edited', 'fwd_2', 'fwd_3', 'gen_1.jsonl', 'gen_4_original.jsonl', 'gen_4_s0.5.jsonl', 'gen_4_s1.jsonl', 'gen_4_s2.jsonl', 'gen_5_original.jsonl', 'gen_5_s0.5.jsonl', 'gen_5_s1.jsonl', 'gen_5_s2.jsonl', 'gen_6_edited.jsonl', 'gen_6_original.jsonl', 'notes.md', 'sweep1_ids.json', 'sweep2_ids.json', 'tf1_items.json', 'tf1_meta.json', 'tf3_meta.json', 'tf3_texts.json']\n",
+ "seconds": 0.6
+}

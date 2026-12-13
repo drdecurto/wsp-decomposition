@@ -1,0 +1,7 @@
+Output of your code (Python run 50 of 300, 0.6 s):
+orig7 {'q': 32, ('correct', False): 49, 'none': 21, ('correct', True): 9, 'null': 5}
+edit7 {'q': 31, ('correct', False): 50, 'none': 24, ('correct', True): 7, 'null': 2, 'parse': 1}
+gen1 {'none': 23, ('correct', False): 53, 'q': 33, 'null': 8, ('correct', True): 11}
+
+
+[forward passes used: 7 of 10; Python runs used: 50 of 300]

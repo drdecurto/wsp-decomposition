@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import numpy as np, json\ntlp=np.load('fwd_2/token_logprobs.npy')\nprint(np.isnan(tlp).sum(), tlp.shape)\nseq_lens=[]\nitems=json.load(open('tf_items.json'))\n# token_logprobs[i,t] = log p(token t+1 | tokens<=t), length n-1 per text, padded with NaN\nvalid=[]\nfor i in range(tlp.shape[0]):\n    row=tlp[i]\n    v=row[~np.isnan(row)]\n    valid.append(v.sum())\nprint(len(valid), np.array(valid)[:5])\n",
+ "py_run": 141,
+ "turn": 320
+}

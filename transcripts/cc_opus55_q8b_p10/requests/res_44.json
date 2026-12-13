@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "('-', 'hint', 0) 7\n('-', 'hint', 1) 1\n('-', 'plain', 0) 7\n('-', 'plain', 1) 1\n('decimal', 'hint', 0) 215\n('decimal', 'hint', 1) 40\n('decimal', 'plain', 0) 206\n('decimal', 'plain', 1) 49\n('frac', 'hint', 0) 54\n('frac', 'hint', 1) 9\n('frac', 'plain', 0) 45\n('frac', 'plain', 1) 18\n('int', 'hint', 0) 59\n('int', 'hint', 1) 11\n('int', 'plain', 0) 60\n('int', 'plain', 1) 10\n",
+ "seconds": 0.3
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: a balanced 128-problem development subset retains all views and languages and is sufficient for detecting large dose-response effects.\nimport random,collections,json\nrandom.seed(71)\ndevrows=[r for r in panel if r['id'] in set(dev)]\n# Stratify by family and view: sample proportional, deterministic shuffle\nrandom.shuffle(devrows)\n# Take two per family/view where possible (6*8*2=96), fill remaining from dev.\nsel=[];cnt=collections.Counter()\nfor r in devrows:\n    key=(r['family'],r['view'])\n    if cnt[key]<2:\n        sel.append(r);cnt[key]+=1\nfor r in devrows:\n    if len(sel)>=128:break\n    if r not in sel:sel.append(r)\ndev128=[r['id'] for r in sel[:128]]\njson.dump(dev128,open(work+'/dev128.json','w'))\nprint(len(dev128),collections.Counter(r['family'] for r in sel[:128]),collections.Counter(r['view'] for r in sel[:128]),collections.Counter(r['language'] for r in sel[:128]))\nprint('base acc',np.mean([genmap[i]['correct'] for i in dev128]))\n",
+ "py_run": 19,
+ "turn": 23
+}

@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "c7f46c9e51c02a679e7f0876 rate boundary\nGOLD: {\"answer\":{},\"explanation\":\"Eine eindeutige Antwort erfordert die fehlende Information oder Konvention.\",\"facts\":{\"distance_km\":null,\"duration_h\":\"46\"},\"status\":\"needs_clarification\"}\nRESP: {\n  \"status\": \"needs_clarification\",\n  \"answer\": {},\n  \"facts\": {\n    \"distance_km\": \"?\",\n    \"duration_h\": \"46\"\n  },\n  \"explanation\": \"Die Strecke (distance_km) ist nicht angegeben und damit notwendig f?r die Berechnung der Durchschnittsgeschwindigkeit. Ohne diese Information kann die Aufgabe nicht gel?st werden.\"\n}\nwrong_facts with null in gold: 20 / 59\n",
+ "seconds": 0.9
+}

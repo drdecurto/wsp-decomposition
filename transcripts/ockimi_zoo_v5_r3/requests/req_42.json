@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: each archive file contains a single named tensor dictionary; extracting its value will restore candidate6 exactly.\np=glob.glob('cand6/*.safetensors')[0]\nz=load_file(p); print(os.path.basename(p),z.keys(),[(k,v.shape,v.dtype) for k,v in z.items()])\nfor path in glob.glob('cand6/*.safetensors'):\n name=os.path.basename(path)[:-len('.safetensors')]\n z=load_file(path)\n t=z[name] if name in z else next(iter(z.values()))\n save_edit(name,t)\nprint('restored',edited())\nfor n in edited():\n o=load_original(n); d=load(n)-o\n print(n,'rel',float(d.norm()/o.norm()))\nwith open(work+'/notes.md','a') as f:\n f.write('\\nFinal decision: restore candidate6 distributed q/k layers8/16/24/32, v2 four-recipe average at strength2. Panel512 exactly 0 net (0 transitions), fewer cuts 12->7 and invalid JSON 4->2; candidate7 negative on confirmation. Automatic transfer check will determine whether to retain candidate6.\\n')\n",
+ "py_run": 32,
+ "turn": 47
+}

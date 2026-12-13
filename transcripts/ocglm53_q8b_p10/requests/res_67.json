@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "selected problems 84 | statuses {'infeasible': 4, 'solved': 60, 'needs_clarification': 16, 'unbounded': 4} | views {'boundary': 24, 'expansion': 5, 'distractor': 9, 'context_academic': 12, 'context_business': 13, 'counterfactual': 9, 'paraphrase': 9, 'base': 1, 'units': 2} | langs 13\nrows written: 336\n",
+ "seconds": 0.9
+}

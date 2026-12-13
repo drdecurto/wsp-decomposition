@@ -1,0 +1,8 @@
+Output of your code (Python run 72 of 300, 0.9 s):
+Counter({'distance_km': 8, 'a': 8, 'convention': 8, 'capacity_wh': 8})
+c7f46c9e51c02a679e7f0876 {"distance_km": null, "duration_h": "46"}
+f47a4fb7fdb54141f9f89e69 {"distance_km": null, "duration_h": "12"}
+bb17759857afa789d36f3fb6 {"distance_km": null, "duration_h": "37"}
+
+
+[forward passes used: 1 of 10; Python runs used: 72 of 300]

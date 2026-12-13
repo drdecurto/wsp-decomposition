@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# The kernel's PRACTICE variable differs from task text; inspect\nprint(os.listdir(PRACTICE))\n",
+ "py_run": 6,
+ "turn": 6
+}

@@ -1,0 +1,23 @@
+Output of your code (Python run 221 of 300, 0.9 s):
+variance counterfactual eu gold_status solved model_status needs_clarification
+mean counterfactual eu gold_status solved model_status needs_clarification
+product boundary es gold_status unbounded model_status solved
+product boundary ca gold_status unbounded model_status solved
+affine boundary ca gold_status infeasible model_status unbounded
+product boundary ar gold_status unbounded model_status solved
+mean boundary lb gold_status needs_clarification model_status solved
+mean boundary eu gold_status needs_clarification model_status solved
+affine boundary fr gold_status infeasible model_status unbounded
+affine boundary fr gold_status infeasible model_status unbounded
+affine boundary pt gold_status infeasible model_status unbounded
+mean boundary it gold_status needs_clarification model_status solved
+mean boundary it gold_status needs_clarification model_status solved
+affine boundary de gold_status infeasible model_status unbounded
+product boundary ru gold_status unbounded model_status solved
+product boundary ru gold_status unbounded model_status solved
+product boundary zh-cn gold_status unbounded model_status solved
+variance context_business eu gold_status solved model_status needs_clarification
+variance context_business eu gold_status solved model_status needs_clarification
+
+
+[forward passes used: 2 of 10; Python runs used: 221 of 300]

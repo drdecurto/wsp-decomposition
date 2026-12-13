@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import os, json\n\nwork = \"$WSP_ROOT/wsp/runs/glm53_q8b_p10/work\"\nfor name in [\"gen_1.jsonl\", \"sample_ids.json\", \"set_a.json\"]:\n    p = os.path.join(work, name)\n    print(f\"=== {name} ===\")\n    if name.endswith(\".jsonl\"):\n        with open(p) as f:\n            for i, line in enumerate(f):\n                if i >= 3: break\n                print(line[:500])\n                print(\"---\")\n    else:\n        with open(p) as f:\n            data = json.load(f)\n        print(json.dumps(data, indent=1)[:3000])\n",
+ "py_run": 74,
+ "turn": 123
+}

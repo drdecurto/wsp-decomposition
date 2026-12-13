@@ -1,0 +1,15 @@
+Output of your code (Python run 153 of 300, 1.5 s):
+== gen_1 solved-expected: 408 correct: 62
+failures: [('wrong_answer', 308), (None, 62), ('wrong_facts', 32), ('wrong_status', 6)]
+wrong_answer n= 308 subtypes: [('wrong_value', 228), ('format_only', 44), ('close_2pct', 28), ('equal?', 8)]
+copy-opportunity (some p/q in explanation == gold): 81
+by family: {'affine': {'format_only': 19, 'close_2pct': 4, 'wrong_value': 3}, 'energy': {'wrong_value': 60}, 'mean': {'wrong_value': 60, 'close_2pct': 6}, 'product': {'wrong_value': 40}, 'rate': {'format_only': 25, 'wrong_value': 6, 'close_2pct': 18}, 'variance': {'wrong_value': 59}}
+-- wrong_facts samples:
+Traceback (most recent call last):
+  File "$WSP_ROOT/wsp/h/kernel_server.py", line 82, in run_cell
+    exec(compile(tree, "<cell>", "exec"), G)
+  File "<cell>", line 69, in <module>
+KeyError: 'expected_status'
+
+
+[forward passes used: 5 of 10; Python runs used: 153 of 300]

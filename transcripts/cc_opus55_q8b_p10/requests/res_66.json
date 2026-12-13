@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "boundary ca [('capacity_wh', None, '?')]\nunits fr [('capacity_wh', '2360', '59/25')]\nunits ar [('duration_h', '46', '2760')]\ncontext_academic it [('total', '1623', 'x*x*y')]\nunits zh-cn [('capacity_wh', '17560', '439/25')]\nboundary ca [('distance_km', None, '?')]\nboundary de [('distance_km', None, '?')]\nboundary fr [('a', None, '?')]\n[(('str', 'str'), 60), (('NoneType', 'str'), 26), (('str', 'int'), 7), (('str', 'list'), 2)]\n",
+ "seconds": 0.9
+}

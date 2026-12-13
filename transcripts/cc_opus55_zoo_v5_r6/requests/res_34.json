@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "{'set': 'A', 'cond': 0, 'id': '9059e786253e03ebb6ba501e'} {'set': 'A', 'cond': 1, 'id': '9059e786253e03ebb6ba501e'}\ninsert '' -> '\\nWrite every number in answer as an exact fraction such as 525/16 or an integer, never as a decimal.'\n' units: km, h, Wh, W. Missing facts: null.<|im_end|>\\n<|im_start|>assistant\\n<think>\\n\\n</think>\\n\\n{\\n  \"status\": \"solved\",\\n  \"answer\": {\\n    \"speed_kmh\": \"'\n{'set': 'B', 'cond': 0, 'id': 'bf0ac6f222723c66da896e09'} {'set': 'B', 'cond': 1, 'id': 'bf0ac6f222723c66da896e09'}\ninsert '' -> '\\nFor a fact shown as ?, write null in facts, never \"?\".'\n' facts: null.<|im_end|>\\n<|im_start|>assistant\\n<think>\\n\\n</think>\\n\\n{\\n  \"status\": \"needs_clarification\",\\n  \"answer\": {},\\n  \"facts\": {\\n    \"capacity_wh\": '\n",
+ "seconds": 0.3
+}

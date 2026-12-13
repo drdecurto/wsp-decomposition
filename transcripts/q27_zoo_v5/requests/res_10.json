@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "== failures in the 8 TEST views == 362\n  wrong_answer         271  (75%)\n  wrong_facts          56  (15%)\n  wrong_status         27  (7%)\n  cut_at_max_tokens    6  (2%)\n  invalid_json         2  (1%)\n\n== acc by view (test views) ==\n  base               10/52 = 0.192\n  paraphrase         7/52 = 0.135\n  distractor         7/52 = 0.135\n  context_academic   3/52 = 0.058\n  context_business   8/52 = 0.154\n  expansion          10/52 = 0.192\n  boundary           2/52 = 0.038\n  counterfactual     7/52 = 0.135\n\n== acc by family ==\n  affine     25/74 = 0.338\n  energy     0/111 = 0.000\n  mean       0/69 = 0.000\n  product    0/62 = 0.000\n  rate       31/134 = 0.231\n  variance   0/62 = 0.000\n\n== acc by language ==\n  ar       1/41 = 0.024\n  ca       4/37 = 0.108\n  de       3/43 = 0.070\n  en       3/34 = 0.088\n  es       5/43 = 0.116\n  eu       4/38 = 0.105\n  fr       3/39 = 0.077\n  it       3/39 = 0.077\n  lb       2/40 = 0.050\n  pt       5/38 = 0.132\n  ru       9/43 = 0.209\n  zh-cn    9/38 = 0.237\n  zh-tw    5/39 = 0.128\n\nNOTES SAVED\n",
+ "seconds": 1.2
+}

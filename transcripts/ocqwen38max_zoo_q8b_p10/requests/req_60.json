@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: we need recover session state from work folder and current edited tensors before deciding next step.\nimport os, json, math, torch, glob, textwrap\nwork = \"runs/ocqwen38max_zoo_q8b_p10/work\"\nprint(\"work exists\", os.path.isdir(work))\nfor root, dirs, files in os.walk(work):\n    level = root.replace(work, '').count(os.sep)\n    if level > 2: continue\n    indent = '  '*level + os.path.basename(root) + '/'\n    print(indent)\n    for f in sorted(files)[:50]:\n        p = os.path.join(root,f)\n        print('  '*(level+1), f, os.path.getsize(p))\n    if len(files)>50: print('  '*(level+1), f'... +{len(files)-50} files')\n\nnotes = os.path.join(work, \"notes.md\")\nif os.path.exists(notes):\n    print(\"\\nNOTES:\\n\", open(notes).read()[:5000])\nelse:\n    print(\"\\nNo notes.md\")\n\nprint(\"\\nedited tensors global:\", edited())\n",
+ "py_run": 56,
+ "turn": 61
+}

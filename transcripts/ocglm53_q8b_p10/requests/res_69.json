@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "A     solved             9/60 (0.15) needs_cl           2/16 (0.12) infeasib           2/ 4 (0.50) unbounde           0/ 4 (0.00)\nB     solved            16/60 (0.27) needs_cl           2/16 (0.12) infeasib           2/ 4 (0.50) unbounde           0/ 4 (0.00)\nC     solved            15/60 (0.25) needs_cl           2/16 (0.12) infeasib           2/ 4 (0.50) unbounde           0/ 4 (0.00)\nD     solved            32/60 (0.53) needs_cl           2/16 (0.12) infeasib           2/ 4 (0.50) unbounde           0/ 4 (0.00)\nALL   solved            72/240 (0.30) needs_cl           8/64 (0.12) infeasib           8/16 (0.50) unbounde           0/16 (0.00)\npaired A->D on solved rows: {(('A', False), ('D', True)): 24, (('A', True), ('D', True)): 8, (('A', False), ('D', False)): 27, (('A', True), ('D', False)): 1}\nrepresentation mode by variant: {'A': {'dec': 37, 'frac': 5, 'int': 13, 'empty': 3}, 'B': {'dec': 43, 'frac': 5, 'int': 10, 'empty': 1}, 'C': {'frac': 53, 'dec': 4, 'empty': 2}, 'D': {'frac': 47, 'int': 9, 'dec': 3, 'empty': 1}}\n",
+ "seconds": 0.9
+}

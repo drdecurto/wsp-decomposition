@@ -1,0 +1,17 @@
+Output of your code (Python run 41 of 300, 0.3 s):
+FR 0.453125 Counter({None: 58, 'wrong_answer': 48, 'wrong_facts': 16, 'wrong_status': 5, 'cut_at_max_tokens': 1}) Counter({('affine', True): 29, ('energy', False): 29, ('mean', False): 28, ('rate', True): 26, ('rate', False): 9, ('affine', False): 4, ('energy', True): 3})
+EX 0.6796875 Counter({None: 87, 'wrong_answer': 26, 'wrong_facts': 10, 'cut_at_max_tokens': 4, 'invalid_json': 1}) Counter({('rate', True): 29, ('affine', True): 21, ('mean', True): 20, ('energy', True): 17, ('energy', False): 15, ('affine', False): 12, ('mean', False): 8, ('rate', False): 6})
+{
+  "explanation": "To compute the weighted mean, we use the formula: weighted mean = (a * weight_a + b * weight_b) / (weight_a + weight_b). Given a = ?, b = 50, weight_a = 57, and weight_b = 2, the weighted mean is (a * 57 + 50 * 2) / (57 + 2) = (57a + 100) / 59. Since the value of a is missing, we cannot compute the exact weighted mean.",
+  "status": "needs_clarification",
+  "facts": {
+    "a": null,
+    "b": 50,
+    "weight_a": 57,
+    "weight_b": 2
+  },
+  "answer": {}
+}
+
+
+[forward passes used: 5 of 10; Python runs used: 41 of 300]

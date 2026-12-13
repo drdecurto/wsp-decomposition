@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "['gen_1.jsonl']\nfc98608e9e3f58131450d914 rate base True\nCounter({'base': 48, 'paraphrase': 48, 'distractor': 48, 'counterfactual': 48, 'boundary': 48, 'context_academic': 48, 'context_business': 48, 'expansion': 48, 'units': 16})\nCounter({'rate': 72, 'energy': 72, 'affine': 64, 'mean': 64, 'variance': 64, 'product': 64})\n",
+ "seconds": 0.6
+}

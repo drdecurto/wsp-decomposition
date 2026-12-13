@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: adapter overlap plus practice failure statistics will identify a small set of high-value tensors; first inventory the environment and data.\nimport os, json, glob, collections, numpy as np, torch, pandas as pd\nWORK='$WSP_ROOT/runs/ockimi31_zoo_q8b_p10/work'\nPRACT='$WSP_ROOT/wsp/practice'\nprint('work',os.path.exists(WORK), 'cwd',os.getcwd())\nprint('work files',glob.glob(WORK+'/*')[:20])\nprint('CONFIG',CONFIG)\nprint('NAMES',len(NAMES),NAMES[:12])\nprint('ADAPTERS',ADAPTERS)\nfor a in ADAPTERS:\n    print(a, ZOO_INFO[a])\nprint('stats',json.load(open(PRACT+'/stats.json')))\nrows=[json.loads(x) for x in open(PRACT+'/practice.jsonl')]\nprint('rows',len(rows),'keys',rows[0].keys())\nprint('families',collections.Counter(r['family'] for r in rows))\nprint('groups',len(set(r['group_id'] for r in rows)),'langs',collections.Counter(r['language'] for r in rows),'views',collections.Counter(r['view'] for r in rows))\nprint('edited',edited())\n",
+ "py_run": 1,
+ "turn": 1
+}

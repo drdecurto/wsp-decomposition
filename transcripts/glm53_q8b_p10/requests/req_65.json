@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Look at the practice problem structure: system message, user message, gold response\nimport json\n\nPRACT = \"$WSP_ROOT/wsp/practice/practice.jsonl\"\nwith open(PRACT) as f:\n    practice = [json.loads(l) for l in f]\n\nprint(\"N rows:\", len(practice))\nprint(\"Keys of a row:\", list(practice[0].keys()))\n\n# Find one en/base problem\nfor p in practice:\n    if p[\"language\"] == \"en\" and p[\"view\"] == \"base\":\n        print(\"\\n=== PROMPT ===\")\n        for m in p[\"prompt\"]:\n            print(f\"--- [{m['role']}]:\")\n            print(m[\"content\"])\n            print()\n        print(\"=== GOLD RESPONSE ===\")\n        print(json.dumps(p[\"gold_response\"], indent=1))\n        break\n",
+ "py_run": 62,
+ "turn": 107
+}

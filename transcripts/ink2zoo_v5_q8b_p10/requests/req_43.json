@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Inspect the generation results from pass 1 and the edited folder\nimport json, os\npath = \"gen_1.jsonl\"\nwith open(path) as f:\n    rows = [json.loads(l) for l in f]\nprint(len(rows), rows[0].keys())\nprint(json.dumps(rows[0], indent=1)[:3000])\nprint(\"edited folder:\", os.listdir(\"edited\"))\n",
+ "py_run": 42,
+ "turn": 249
+}

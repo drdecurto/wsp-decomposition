@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: Inspect the exact nature of wrong_answer, wrong_facts, and wrong_status across families, and check the system prompt.\nsample_p = practice_by_id[gen1[0][\"id\"]]\nprint(\"SYSTEM PROMPT:\\n\", sample_p[\"prompt\"][0][\"content\"])\nprint(\"\\nUSER PROMPT:\\n\", sample_p[\"prompt\"][1][\"content\"])\nprint(\"\\nGOLD RESPONSE:\\n\", sample_p[\"gold_response\"])\n",
+ "py_run": 60,
+ "turn": 65
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis check: what did sweep pass 4 show? Summarize accuracy and failure counts per strength from gen_4 files\nimport collections\nfor f in ['gen_4_original.jsonl','gen_4_s-2.jsonl','gen_4_s1.jsonl','gen_4_s2.jsonl','gen_4_s4.jsonl']:\n    rows=[json.loads(l) for l in open(f)]\n    k=list(rows[0].keys())\n    acc=sum(bool(r.get('correct')) for r in rows)/len(rows)\n    fc=collections.Counter(r.get('failure') or r.get('fail') or '' for r in rows)\n    print(f,len(rows),round(acc,3),dict(fc))\nprint(k)\nprint(json.load(open('sweep_A.json')) if os.path.getsize('sweep_A.json')<3000 else 'big')\nprint(open('tensor_stats.csv').read()[:1500])\n",
+ "py_run": 28,
+ "turn": 32
+}

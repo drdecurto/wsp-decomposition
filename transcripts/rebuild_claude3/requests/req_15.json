@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Recover the earlier session's exact analysis and construction code from the persistent kernel history.\nfor i in range(1,5):\n    print('\\n===== code_%d.py ====='%i)\n    print(open('.kq/code_%d.py'%i).read())\n    op='.kq/out_%d.json'%i\n    if os.path.exists(op):\n        print('OUTPUT',open(op).read()[:2500])\n",
+ "py_run": 13,
+ "turn": 35
+}

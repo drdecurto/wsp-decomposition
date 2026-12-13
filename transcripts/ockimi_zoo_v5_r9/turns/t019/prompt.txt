@@ -1,0 +1,27 @@
+Output of your code (Python run 12 of 300, 0.6 s):
+affine wrong_answer 48 numeric approximately right 26
+ ex {'x': '1259.2666666666666666666666666667'} gold {'x': '18889/15'}
+energy wrong_answer 40 numeric approximately right 0
+mean wrong_answer 72 numeric approximately right 0
+product wrong_answer 41 numeric approximately right 0
+rate wrong_answer 54 numeric approximately right 15
+ ex {'speed_kmh': '236.3157894736842'} gold {'speed_kmh': '4490/19'}
+variance wrong_answer 74 numeric approximately right 0
+overall 329 41
+wrong_facts containing ? 22
+'/' [14] ['/']
+' /' [608] [' /']
+'.' [13] ['.']
+' .' [659] [' .']
+'null' [2921] ['null']
+' ?' [937] [' ?']
+'?' [30] ['?']
+'"answer"' [1, 9217, 1] ['"', 'answer', '"']
+'"facts"' [1, 68053, 1] ['"', 'facts', '"']
+' explanation' [16148] [' explanation']
+'\\n' [1699] ['\\n']
+'}' [92] ['}']
+selected [('5759360f62e73745b29797c1', 'affine', 'distractor', 115), ('476f78ccc95f525ac7237b0e', 'rate', 'context_business', 114), ('67f4821c02471c1e1b9cf3aa', 'energy', 'boundary', 94), ('eabc181243ba4c4a394b3712', 'product', 'boundary', 164)]
+
+
+[forward passes used: 5 of 10; Python runs used: 12 of 300]

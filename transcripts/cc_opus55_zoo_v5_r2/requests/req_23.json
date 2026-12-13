@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# topk per position; use n_tokens to get last real position\nnt=np.array(meta['n_tokens']); print(meta['note'][:300])\ndef lastk(i): return tk[i,nt[i]-1], tl[i,nt[i]-1]\nfor p in ['P1','P2']:\n    idx=np.where(pos==p)[0]\n    c=Counter(); pa=[]\n    for i in idx:\n        ids_,lp=lastk(i); c[tok.decode([int(ids_[0])])]+=1\n        d=dict(zip(ids_.tolist(),lp.tolist())); pa.append([d.get(9217,-99),d.get(68053,-99),d.get(327,-99)])\n    print(p,c.most_common(6),'mean logp answer/facts/ex',np.round(np.mean(np.exp(pa),0),3))\n",
+ "py_run": 20,
+ "turn": 23
+}

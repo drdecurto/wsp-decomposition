@@ -1,0 +1,12 @@
+Output of your code (Python run 85 of 300, 0.9 s):
+pv2b problems 114 statuses {'infeasible': 9, 'solved': 60, 'needs_clarification': 36, 'unbounded': 9}
+pv2b rows 456
+tf-design solved 60 | int-gold 18
+fact_missing 22
+fact_present 0
+intpart 0 num_done 20 expl_mid 15 expl_num2 15
+pass-5 texts 288 token total 77897 max 403
+tags {'vstart_A': 60, 'vstart_C': 60, 'vstart_A_int': 18, 'vstart_C_int': 18, 'fact_missing': 22, 'keypos_A': 20, 'keypos_E': 20, 'keypos_H': 20, 'num_done': 20, 'expl_mid': 15, 'expl_num2': 15}
+
+
+[forward passes used: 3 of 10; Python runs used: 85 of 300]

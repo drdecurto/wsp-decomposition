@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import numpy as np, json\ntl = np.load('fwd_2/token_logprobs.npy')   # [151, 413] log p(token t+1|<=t)\ntk = np.load('fwd_2/topk_ids.npy')          # [151, 414, 20] top-k ids per position\ntlp = np.load('fwd_2/topk_logprobs.npy')\nitems = json.load(open('tf_items.json'))\nprac = {}\nfor l in open('$WSP_ROOT/wsp/practice_v2/practice.jsonl'):\n    r = json.loads(l); prac[r['id']] = r\ntok = tok  # global tokenizer\nprint(type(tok))\nprint(tok.decode([tk[0,0,0]]))\n",
+ "py_run": 89,
+ "turn": 262
+}

@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "rate {\"answer\":{\"speed_kmh\":\"6050/37\"},\"explanation\":\"The result follows from the stated data and constraints.\",\"facts\":{\"distance_km\":\"6050\",\"duration_h\":\"37\"},\"status\":\"solved\"}\n\nmean {\"answer\":{\"mean\":\"10034/19\"},\"explanation\":\"The result follows from the stated data and constraints.\",\"facts\":{\"a\":\"590\",\"b\":\"2\",\"weight_a\":\"17\",\"weight_b\":\"2\"},\"status\":\"solved\"}\n\nTraceback (most recent call last):\n  File \"$WSP_ROOT/wsp/h/kernel_server.py\", line 186, in run_cell\n    exec(compile(tree, \"<cell>\", \"exec\"), G)\n  File \"<cell>\", line 5, in <module>\nIndexError: list index out of range\n",
+ "seconds": 0.6
+}

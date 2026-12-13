@@ -1,0 +1,107 @@
+Output of your code (Python run 18 of 300, 1.8 s):
+'?' [30] ['?']
+'"?' [43869] ['"?']
+'null' [2921] ['null']
+' null' [845] [' null']
+'?"' [7521] ['?"']
+'": "?"' [788, 82729] ['":', ' "?"']
+'": null' [788, 845] ['":', ' null']
+
+ q-null top mean,L,n,q25,pos,act,score
+(3.8315, 34, 8353, 3.6185, 1.0, -4.6988, -0.8154)
+(3.7233, 33, 10933, 3.5917, 1.0, -22.806, -0.1633)
+(3.5566, 35, 7402, 1.8689, 0.8621, 4.1331, 0.8605)
+(2.9433, 35, 5840, 2.6314, 1.0, 20.1336, 0.1462)
+(2.0446, 35, 2001, 1.8489, 1.0, -14.9289, -0.137)
+(1.9217, 35, 6412, 1.8543, 1.0, 75.6552, 0.0254)
+(1.844, 34, 1958, 1.679, 1.0, -16.1315, -0.1143)
+(1.7499, 35, 4971, 1.5414, 1.0, -10.7856, -0.1622)
+(1.6861, 35, 132, 1.6105, 1.0, -59.4138, -0.0284)
+(1.562, 33, 1660, 1.4566, 1.0, -8.847, -0.1766)
+(1.4951, 35, 4204, 1.2573, 1.0, -11.7425, -0.1273)
+(1.4938, 35, 3016, 1.2912, 1.0, 21.403, 0.0698)
+(1.2925, 32, 11105, 1.2065, 1.0, 22.0948, 0.0585)
+(1.1525, 33, 7855, 0.9995, 1.0, 3.2249, 0.3574)
+(1.0402, 28, 10348, 0.896, 1.0, -5.5509, -0.1874)
+(1.0379, 32, 5485, 0.703, 0.9655, 1.1592, 0.8954)
+(0.8217, 32, 2538, 0.7431, 1.0, 3.5248, 0.2331)
+(0.7598, 34, 8553, 0.6795, 1.0, 6.3599, 0.1195)
+(0.7337, 31, 9738, 0.6222, 1.0, -4.7907, -0.1532)
+(0.7296, 34, 320, 0.5439, 1.0, 3.1649, 0.2305)
+
+ quote-null top mean,L,n,q25,pos,act,score
+(3.7861, 33, 10933, 3.6523, 1.0, -22.806, -0.166)
+(3.3215, 35, 5840, 2.9695, 1.0, 20.1336, 0.165)
+(2.4726, 34, 1958, 2.2513, 1.0, -16.1315, -0.1533)
+(2.1363, 32, 11105, 1.9942, 1.0, 22.0948, 0.0967)
+(2.0877, 35, 11028, 0.4983, 0.8966, 3.5517, 0.5878)
+(1.9337, 35, 2001, 1.7486, 1.0, -14.9289, -0.1295)
+(1.7102, 34, 10354, 1.2534, 1.0, -1.9294, -0.8864)
+(1.5931, 32, 2538, 1.4407, 1.0, 3.5248, 0.452)
+(1.5789, 35, 7504, 1.4369, 1.0, -15.9332, -0.0991)
+(1.517, 34, 6888, 1.2164, 1.0, -3.5075, -0.4325)
+(1.4585, 35, 4877, 1.0775, 1.0, -2.2419, -0.6506)
+(1.3938, 33, 1660, 1.2998, 1.0, -8.847, -0.1575)
+(1.2981, 35, 4204, 1.0916, 1.0, -11.7425, -0.1105)
+(1.2258, 35, 132, 1.1708, 1.0, -59.4138, -0.0206)
+(1.1967, 35, 4386, 1.1425, 1.0, 1.0638, 1.1249)
+(1.0698, 34, 6695, 0.9325, 1.0, -0.6498, -1.6463)
+(0.8795, 32, 6932, 0.758, 1.0, -1.7767, -0.495)
+(0.8054, 28, 1556, 0.7236, 1.0, 1.9216, 0.4191)
+(0.7946, 34, 3340, 0.6925, 1.0, -6.2392, -0.1274)
+(0.7797, 34, 10291, 0.6487, 1.0, 1.8685, 0.4173)
+
+ qclose-null top mean,L,n,q25,pos,act,score
+(3.7009, 34, 8353, 3.4951, 1.0, -4.6988, -0.7876)
+(3.4294, 35, 7402, 1.8021, 0.8621, 4.1331, 0.8297)
+(2.4322, 35, 5840, 2.1745, 1.0, 20.1336, 0.1208)
+(2.1466, 35, 11028, 0.5123, 0.8966, 3.5517, 0.6044)
+(1.9802, 34, 4389, 1.8507, 1.0, 14.2435, 0.139)
+(1.7555, 35, 8545, 1.656, 1.0, 50.6207, 0.0347)
+(1.7241, 33, 1660, 1.6078, 1.0, -8.847, -0.1949)
+(1.6742, 35, 132, 1.5991, 1.0, -59.4138, -0.0282)
+(1.5857, 35, 4971, 1.3967, 1.0, -10.7856, -0.147)
+(1.5599, 35, 6412, 1.5051, 1.0, 75.6552, 0.0206)
+(1.4231, 33, 7855, 1.2342, 1.0, 3.2249, 0.4413)
+(1.2935, 34, 3833, 0.909, 1.0, 3.135, 0.4126)
+(1.2639, 35, 2816, 1.2343, 1.0, -46.0776, -0.0274)
+(1.0458, 32, 11105, 0.9762, 1.0, 22.0948, 0.0473)
+(0.9653, 32, 5485, 0.6539, 0.9655, 1.1592, 0.8328)
+(0.8643, 34, 6267, 0.7457, 1.0, 5.6864, 0.152)
+(0.792, 34, 4615, 0.1948, 0.7931, 1.3974, 0.5667)
+(0.7269, 31, 10014, 0.6864, 1.0, -9.9289, -0.0732)
+(0.724, 34, 10291, 0.6024, 1.0, 1.8685, 0.3875)
+(0.7072, 34, 4749, 0.6345, 1.0, -5.5383, -0.1277)
+sweep2 q outputs orig/edit 9 9
+OF {   "status": "solved",   "answer": {     "hours": "14.75"   },   "facts": {     "capacity_wh": "59/25",     "watts": "25",     "efficiency": "4/5"   },   "explanation": "?? ???? ??? ??????? ???????? ???????? ??????: (????? ??????
+EF {   "status": "solved",   "answer": {     "hours": "14.75"   },   "facts": {     "capacity_wh": "59/25",     "watts": "25",     "efficiency": "4/5"   },   "explanation": "?? ???? ??? ??????? ???????? ???????? ??????: (????? ??????
+OF {   "status": "solved",   "answer": {     "x": "613",     "y": "613",     "maximum": "3757689"   },   "facts": {     "total": "x*x*y unter der Nebenbedingung x+y=1226 mit x,y >= 0",     "domain": "nonnegative"   },   "explanation"
+EF {   "status": "solved",   "answer": {     "x": "613",     "y": "613",     "maximum": "3757689"   },   "facts": {     "total": "x*x*y unter der Nebenbedingung x+y=1226 mit x,y >= 0",     "domain": "nonnegative"   },   "explanation"
+OF {   "status": "solved",   "answer": {     "variance": "125.66666666666666"   },   "facts": {     "a": [33, 18, 52],     "b": "population",     "c": "divides by n"   },   "explanation": "The variance of the list [33, 18, 52] using 
+EF {   "status": "solved",   "answer": {     "variance": "125.66666666666666"   },   "facts": {     "a": [33, 18, 52],     "b": "population",     "c": "divides by n"   },   "explanation": "The variance of the list [33, 18, 52] using 
+OF {   "status": "needs_clarification",   "answer": {},   "facts": {     "a": 805,     "b": 12,     "c": 38   },   "explanation": "Zerrendaren bariantza kalkulatzeko, konbentzioa (population edo sample) ezagutzea beharrezkoa da. Konb
+EF {   "status": "needs_clarification",   "answer": {},   "facts": {     "a": 805,     "b": 12,     "c": 38   },   "explanation": "Zerrendaren bariantza kalkulatzeko, konbentzioa (population edo sample) ezagutzea behar da. Konbentzio
+OF {   "status": "solved",   "answer": {     "hours": "1168/125"   },   "facts": {     "capacity_wh": "292/25",     "watts": "38",     "efficiency": "4/5"   },   "explanation": "La capacit? de la batterie est convertie en Wh (292/25 
+EF {   "status": "solved",   "answer": {     "hours": "1168/125"   },   "facts": {     "capacity_wh": "292/25",     "watts": "38",     "efficiency": "4/5"   },   "explanation": "La capacit? de la batterie est convertie en Wh (292/25 
+OF {   "status": "solved",   "answer": {     "hours": "46.5"   },   "facts": {     "capacity_wh": "38400",     "watts": "41",     "efficiency": "0.8"   },   "explanation": "De Batterie-Wechselstrom (Wh) g?tt aus der gegebene Batterie
+EF {   "status": "solved",   "answer": {     "hours": "46.5"   },   "facts": {     "capacity_wh": "38400",     "watts": "41",     "efficiency": "0.8"   },   "explanation": "De Batterie-Wechselstrom (Wh) g?tt aus der gegebene Batterie
+OF {   "status": "needs_clarification",   "answer": {},   "facts": {     "a": 1739,     "b": 8,     "c": 49,     "convention": "?"   },   "explanation": "A conven??o para calcular a vari?ncia (popula??o ou amostra) n?o foi especifica
+EF {   "status": "needs_clarification",   "answer": {},   "facts": {     "a": 1739,     "b": 8,     "c": 49,     "convention": "?"   },   "explanation": "A conven??o para calcular a vari?ncia (popula??o ou amostra) n?o foi especifica
+OF {   "status": "solved",   "answer": {     "variance": 266114.66666666665   },   "facts": {     "a": [1739, 8, 49],     "b": "population",     "c": "n",     "convention": "population"   },   "explanation": "A vari?ncia da popula??o
+EF {   "status": "solved",   "answer": {     "variance": 266514.66666666665   },   "facts": {     "a": [1739, 8, 49],     "b": "population",     "c": "n",     "convention": "population"   },   "explanation": "A vari?ncia da popula??o
+OF {   "status": "solved",   "answer": {     "x": "0",     "y": "1137",     "maximum": "0"   },   "facts": {     "total": "x + y = 1137",     "domain": "nonnegative"   },   "explanation": "??????? ??????? x*x*y ???????? ???????????? 
+EF {   "status": "solved",   "answer": {     "x": "0",     "y": "1137",     "maximum": "0"   },   "facts": {     "total": "x + y = 1137",     "domain": "nonnegative"   },   "explanation": "??????? ??????? x*x*y ??? ??????? x + y = 11
+OF {   "status": "solved",   "answer": {     "x": "329/2",     "y": "165/2",     "maximum": "11264125/8"   },   "facts": {     "total": "x+y=493",     "domain": "nonnegative"   },   "explanation": "??? x + y = 493 ???? x*x*y?????????
+EF {   "status": "solved",   "answer": {     "x": "329/2",     "y": "165/2",     "maximum": "112890625/4"   },   "facts": {     "total": "x+y=493",     "domain": "nonnegative"   },   "explanation": "??? x + y = 493 ???? x*x*y????????
+OF {   "status": "solved",   "answer": {     "x": "512",     "y": "511",     "maximum": "262144"   },   "facts": {     "total": "Maximiere x*x*y unter der Nebenbedingung x + y = 1023 mit x, y >= 0.",     "domain": "nonnegative"   }, 
+EF {   "status": "solved",   "answer": {     "x": "512",     "y": "511",     "maximum": "262144"   },   "facts": {     "total": "Maximiere x*x*y unter der Nebenbedingung x + y = 1023 mit x, y >= 0.",     "domain": "nonnegative"   }, 
+OF {   "status": "solved",   "answer": {     "x": "24",     "y": "24",     "maximum": "1152"   },   "facts": {     "total": "1",     "domain": "nonnegative"   },   "explanation": "Se maximiza la funci?n x*x*y con la restricci?n x + y
+EF {   "status": "solved",   "answer": {     "x": "24",     "y": "24",     "maximum": "1152"   },   "facts": {     "total": "1",     "domain": "nonnegative"   },   "explanation": "Se maximiza la funci?n x*x*y sujeto a la restricci?n 
+OF {   "status": "solved",   "answer": {     "hours": 109.75   },   "facts": {     "capacity_wh": 439,     "watts": 16,     "efficiency": 0.8   },   "explanation": "Bateria batek 439 Wh (kWh) ditu, 16 W-eko karga konstantea eta 4/5 (
+EF {   "status": "solved",   "answer": {     "hours": 109.75   },   "facts": {     "capacity_wh": 439,     "watts": 16,     "efficiency": 0.8   },   "explanation": "Bateria batek 439 Wh ditu, 16 W-eko karga konstantea eta 4/5 (0,8) e
+OF {   "status": "needs_clarification",   "answer": {},   "facts": {     "a": "1739",     "b": "8",     "c": "49",     "convention": "?"   },   "explanation": "La convention (population ou ?chantillon) n'est pas pr?cis?e. Il est n?ce
+EF {   "status": "needs_clarification",   "answer": {},   "facts": {     "a": "1739",     "b": "8",     "c": "49",     "convention": "?"   },   "explanation": "La convention (population ou ?chantillon) n'est pas pr?cis?e, donc il est
+OF {   "status": "needs_clarification",   "answer": {},   "facts": {     "capacity_wh": "?",     "watts": "38",     "efficiency": "4/5"   },   "
+[output cut at 10,000 characters]
+
+[forward passes used: 3 of 10; Python runs used: 18 of 300]

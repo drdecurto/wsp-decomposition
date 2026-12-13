@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Prepare prompt-variant experiment: does derivation-first (explanation key first, exact fractions) fix arithmetic?\nsuffix='\\nWrite the \"explanation\" key FIRST: work the problem step by step with exact fractions (never decimals), then give \"status\", \"facts\" and \"answer\". Reduce fractions fully.'\nids=list(S.id); Pi=P.set_index('id')\nprompts=[Pi.loc[i,'prompt'][-1]['content']+suffix for i in ids]\njson.dump(ids,open('diag1.json','w')); json.dump(prompts,open('prompts_df.json','w'))\nprint(prompts[0][-300:])\n",
+ "py_run": 19,
+ "turn": 20
+}

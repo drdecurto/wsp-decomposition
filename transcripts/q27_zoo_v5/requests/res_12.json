@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "['v2_random_s2.safetensors', 'v2_mined_s2.safetensors', 'v4c_8b_s2.safetensors', 'v2_mined_s1.safetensors', 'v4c_8b_s3.safetensors', 'v3_random.safetensors', 'v4c_8b_s1.safetensors', 'v2_translated.safetensors', 'v2_random.safetensors', 'v2_mined.safetensors', 'v2_random_s1.safetensors', 'v2_no_counterfactual.safetensors', 'zoo.json', 'v3_mined.safetensors']\nn tensors 252\n['model.layers.0.mlp.down_proj.weight', 'model.layers.0.mlp.gate_proj.weight', 'model.layers.0.mlp.up_proj.weight', 'model.layers.0.self_attn.k_proj.weight', 'model.layers.0.self_attn.o_proj.weight', 'model.layers.0.self_attn.q_proj.weight', 'model.layers.0.self_attn.v_proj.weight', 'model.layers.1.mlp.down_proj.weight']\nfactor shapes torch.Size([4096, 16]) torch.Size([16, 12288]) scale 2.0\ndelta shape (4096, 12288) norm 0.34993183612823486\nscale value 2.0\n7\nmodel.layers.mlp.down_proj.weight\nmodel.layers.mlp.gate_proj.weight\nmodel.layers.mlp.up_proj.weight\nmodel.layers.self_attn.k_proj.weight\nmodel.layers.self_attn.o_proj.weight\nmodel.layers.self_attn.q_proj.weight\nmodel.layers.self_attn.v_proj.weight\n",
+ "seconds": 0.6
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Summarize gen_1 failures by category and inspect gold answer formats in practice data\nimport json, glob, collections\nW='$WSP_ROOT/wsp/runs/ocglm53_q8b_p10/work'\nP='$WSP_ROOT/wsp/practice/practice.jsonl'\nrows=[json.loads(l) for l in open(P)]\nbyid={r['id']:r for r in rows}\nprint('practice rows', len(rows))\ng1=[json.loads(l) for l in open(W+'/gen_1.jsonl')]\nprint('gen_1 n',len(g1))\ncnt=collections.Counter((r['failure']) for r in g1)\nprint('failures:',cnt.most_common())\nacc=sum(r['correct']=='True' or r['correct'] is True for r in g1)/len(g1)\nprint('acc',acc)\n# breakdown by view and language\nfor key in ['view','language','family']:\n    d=collections.defaultdict(lambda:[0,0])\n    for r in g1:\n        d[r[key]][1]+=1\n        if r['correct'] is True or r['correct']=='True': d[r[key]][0]+=1\n    print(key, {k:(v[0],v[1]) for k,v in sorted(d.items())})\n# gold answer format samples\nimport random\nrandom.seed(0)\nsolved=[r for r in rows if r['view']=='base' and r['language']=='en']\nfor r in solved[:3]:\n    print('GOLD:', r['gold_response'][:300].replace('\\n',' '))\n    print('FAM:', r['family'])\n",
+ "py_run": 144,
+ "turn": 171
+}

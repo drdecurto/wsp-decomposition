@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "Counter({'wrong_answer': 215, 'wrong_facts': 58, None: 47, 'wrong_status': 19, 'cut_at_max_tokens': 9, 'invalid_json': 3})\n[(('rate', 'wrong_answer'), 50), (('energy', 'wrong_answer'), 40), (('mean', 'wrong_answer'), 40), (('affine', 'wrong_answer'), 30), (('affine', None), 29), (('variance', 'wrong_answer'), 29), (('product', 'wrong_answer'), 26), (('energy', 'wrong_facts'), 22), (('product', 'wrong_facts'), 20), (('rate', None), 16), (('variance', 'wrong_facts'), 9), (('energy', 'cut_at_max_tokens'), 6), (('rate', 'wrong_facts'), 6), (('product', 'wrong_status'), 6), (('mean', 'wrong_status'), 5), (('affine', 'wrong_status'), 5), (('variance', 'wrong_status'), 3), (('product', 'invalid_json'), 2), (('energy', None), 2), (('variance', 'cut_at_max_tokens'), 1), (('mean', 'cut_at_max_tokens'), 1), (('mean', 'wrong_facts'), 1), (('mean', 'invalid_json'), 1), (('product', 'cut_at_max_tokens'), 1)]\n",
+ "seconds": 0.6
+}

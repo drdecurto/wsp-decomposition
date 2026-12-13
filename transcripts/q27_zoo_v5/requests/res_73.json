@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "practice rows: 21671\nfamilies: Counter({'rate': 3978, 'energy': 3861, 'affine': 3536, 'mean': 3432, 'variance': 3432, 'product': 3432})\nlanguages: Counter({'en': 1667, 'es': 1667, 'ca': 1667, 'ar': 1667, 'lb': 1667, 'eu': 1667, 'fr': 1667, 'pt': 1667, 'it': 1667, 'de': 1667, 'ru': 1667, 'zh-cn': 1667, 'zh-tw': 1667})\nviews: Counter({'base': 2600, 'paraphrase': 2600, 'distractor': 2600, 'counterfactual': 2600, 'boundary': 2600, 'context_academic': 2600, 'context_business': 2600, 'expansion': 2600, 'units': 871})\nmeasured ids (from all passes): 3067\nholdout1_ids n= 4381\nholdout ? measured: 851\nholdout rows in practice split: 4381 / 4381\nholdout n_groups: 40 rows/group: Counter({104: 23, 117: 17})\n",
+ "seconds": 1.2
+}

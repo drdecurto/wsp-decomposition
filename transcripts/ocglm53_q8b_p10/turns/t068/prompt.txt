@@ -1,0 +1,36 @@
+Output of your code (Python run 60 of 300, 0.9 s):
+length match: 794/794
+mismatches (idx, mine, target): []
+hidden shapes: {'hidden_L10': (794, 4096), 'hidden_L16': (794, 4096), 'hidden_L20': (794, 4096), 'hidden_L24': (794, 4096), 'hidden_L28': (794, 4096), 'hidden_L32': (794, 4096), 'hidden_L36': (794, 4096)}
+tag prefixes: [('gold', 160), ('intpart', 160), ('prevalue', 160), ('factspre', 157), ('factsint', 157)]
+=== gold: top-1 next-token at decision point ===
+   ''                       160
+=== intpart: top-1 next-token at decision point ===
+   '.'                      118
+   '"\n'                    25
+   '/'                      13
+   '\n'                     4
+=== prevalue: top-1 next-token at decision point ===
+   '1'                      74
+   '3'                      24
+   '8'                      16
+   '2'                      16
+   '7'                      7
+   '4'                      7
+   '6'                      6
+   '9'                      5
+=== factspre: top-1 next-token at decision point ===
+   '1'                      79
+   '3'                      22
+   '2'                      13
+   '8'                      13
+   '4'                      13
+   '7'                      8
+   '9'                      7
+   '5'                      1
+=== factsint: top-1 next-token at decision point ===
+   '",\n'                   123
+   ',\n'                    34
+
+
+[forward passes used: 2 of 10; Python runs used: 60 of 300]

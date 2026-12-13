@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# gold_response may be string or dict - handle both\nimport json\nfrom collections import Counter\n\nPRACT = \"$WSP_ROOT/wsp/practice/practice.jsonl\"\nwith open(PRACT) as f:\n    practice = [json.loads(l) for l in f]\n\ndef get_gold(p):\n    g = p[\"gold_response\"]\n    if isinstance(g, str):\n        g = json.loads(g)\n    return g\n\nstatuses = Counter()\nanswer_keys = Counter()\nfor p in practice:\n    g = get_gold(p)\n    statuses[g.get(\"status\", \"?\")] += 1\n    if g.get(\"status\") == \"solved\":\n        ans = g.get(\"answer\", {})\n        if isinstance(ans, dict) and ans:\n            answer_keys[tuple(sorted(ans.keys()))] += 1\n        else:\n            answer_keys[\"EMPTY\"] += 1\n\nprint(\"Gold statuses:\", dict(statuses))\nprint(\"\\nAnswer keys (solved only):\")\nfor keys, count in answer_keys.most_common(15):\n    print(f\"  {keys}: {count}\")\n",
+ "py_run": 64,
+ "turn": 110
+}

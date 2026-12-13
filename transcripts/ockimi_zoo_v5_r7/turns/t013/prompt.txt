@@ -1,0 +1,30 @@
+Output of your code (Python run 6 of 300, 0.6 s):
+answer types [("{'speed_kmh': 'str'}", 70), ("{'hours': 'str'}", 67), ("{'x': 'str', 'y': 'str', 'maximum': 'str'}", 66), ("{'x': 'str'}", 59), ("{'variance': 'str'}", 58), ("{'mean': 'str'}", 57), ('{}', 53), ("{'mean': 'float'}", 11), ("{'x': 'float'}", 10), ("{'hours': 'float'}", 8), ("{'x': 'int', 'y': 'int', 'maximum': 'int'}", 8), ("{'variance': 'float'}", 8)]
+fact types [("{'distance_km': 'str', 'duration_h': 'str'}", 75), ("{'capacity_wh': 'str', 'watts': 'str', 'efficiency': 'str'}", 71), ("{'total': 'str', 'domain': 'str'}", 67), ("{'a': 'str', 'b': 'str', 'c': 'str', 'convention': 'str'}", 56), ("{'a': 'str', 'b': 'str'}", 56), ("{'a': 'str', 'b': 'str', 'weight_a': 'str', 'weight_b': 'str'}", 54), ("{'a': 'int', 'b': 'int'}", 26), ("{'a': 'int', 'b': 'int', 'weight_a': 'int', 'weight_b': 'int'}", 24), ("{'a': 'int', 'b': 'int', 'c': 'int', 'convention': 'str'}", 18), ("{'capacity_wh': 'int', 'watts': 'int', 'efficiency': 'float'}", 12), ("{'total': 'int', 'domain': 'str'}", 11), ("{'distance_km': 'int', 'duration_h': 'int'}", 9)]
+status match Counter({True: 469, False: 29})
+answer exact Counter({False: 435, True: 63})
+keys Counter({('answer', 'explanation', 'facts', 'status'): 498})
+by family {'affine': (39, 83), 'energy': (4, 94), 'mean': (0, 82), 'product': (0, 80), 'rate': (29, 90), 'variance': (0, 83)}
+
+Representative parsed responses:
+
+ wrong_answer
+affine eu context_business {   "status": "solved",   "answer": {     "x": 662.6181818181818   },   "facts": {     "a": 22,     "b": 14577   },   "explanation": "Ekuazioa a*x = b da, non a = 22 eta b = 14577. Ekuazioa ebazteko, x = b / a izango da. Haren balioa 14577 / 22 = 662.6181818181818 da." }
+energy es paraphrase {   "status": "solved",   "answer": {     "hours": "297.6"   },   "facts": {     "capacity_wh": "14880",     "watts": "50",     "efficiency": "4/5"   },   "explanation": "La capacidad ?til de la bater?a se calcula multiplicando la capacidad total por la eficiencia: 14880 * 4/5 = 11904 Wh. Luego, se divide por la carga constante de 50 W para obtener las horas de funcionamiento: 11904 / 50 = 238.08 h. Sin embargo, se debe considerar que la eficiencia se aplica a la capacidad total, por lo que la capacidad ?til es 14880 * 4/5 = 11904 Wh. Dividiendo por la carga constante de 50 W, obtenemos 11904 
+mean ru context_business {   "status": "solved",   "answer": {     "mean": "1115.5"   },   "facts": {     "a": "1139",     "b": "19",     "weight_a": "53",     "weight_b": "2"   },   "explanation": "?????????? ??????? ??????????? ??? (a * weight_a + b * weight_b) / (weight_a + weight_b). ?????????? ????????, ???????? (1139 * 53 + 19 * 2) / (53 + 2) = (60367 + 38) / 55 = 60405 / 55 = 1115.5." }
+
+ wrong_facts
+rate zh-cn boundary {   "status": "needs_clarification",   "answer": {},   "facts": {     "distance_km": "?",     "duration_h": "50"   },   "explanation": "??????????????????" }
+product fr context_academic {   "status": "solved",   "answer": {     "x": "949",     "y": "949",     "maximum": "900600100"   },   "facts": {     "total": "949+949",     "domain": "nonnegative"   },   "explanation": "Pour maximiser l'expression x*x*y sous la contrainte x + y = 1898 avec x, y ? 0, on substitue y = 1898 - x dans l'expression. On obtient f(x) = x^2 * (1898 - x). En d?rivant cette fonction et en trouvant son maximum, on trouve que le maximum est atteint lorsque x = y = 949, ce qui donne un maximum de 900600100." }
+product lb base {   "status": "solved",   "answer": {     "x": "558",     "y": "279",     "maximum": "1568088"   },   "facts": {     "total": "1",     "domain": "real"   },   "explanation": "Zum Maxim?ieren vun x*x*y mat der Bed?ngung x + y = 837, kann een y = 837 - x setze an d'Funktioun x*x*(837 - x) an der Variabel x analys?ieren. D'Funktioun ass en Polynom vun der Driit Grad, an d'Wert vun der Funktioun ass maximal an der Stell, wou se sinn. D'Optimierung g?tt duerch Differenzier?ieren an d'Nullst?lle vun der Ableitungen erziel. D'Ergebnis g?tt x = 558 an y = 279, mat enger Maximum vun 1568088." }
+
+ wrong_status
+affine ca boundary {   "status": "unbounded",   "answer": {},   "facts": {     "a": "0",     "b": "16254"   },   "explanation": "L'equaci? a*x = b ?s impossible de resoldre quan a = 0 i b ? 0, ja que 0*x = 0 per a qualsevol valor de x. Per tant, no hi ha soluci? possible." }
+product ar boundary {   "status": "solved",   "answer": {     "x": "949",     "y": "949",     "maximum": "8998001"   },   "facts": {     "total": "x + y = 1898",     "domain": "real, nonnegative"   },   "explanation": "?? ??????? ????? ?????? ?????? ???????? ??? ???? ????? ?????? ????? ?? ?? ???????? ?????? ??? ?????? ??????. ??????? ???? ?????? ?????? ??? x = y = 949." }
+mean eu counterfactual {   "status": "needs_clarification",   "answer": {},   "facts": {     "a": 591,     "b": 2,     "weight_a": 17,     "weight_b": 2   },   "explanation": "Batez besteko haztatua kalkulatzeko, elementu bakoitzaren balioa zentzu-eraginkizuna (pisua) biderkatu behar da, eta emaitzak batu, azkenik, zentzu-eraginkizun guztien batura zatituz. Hala ere, zentzu-eraginkizunak (pisuak) unitate zehatz bat izan behar dute (adibidez, km, h, Wh, W). Hona hemen, zentzu-eraginkizunak (17 eta 2) unitate zehatz bat ez da adierazita, eta hori kalkuluaren ondoriozko emaitza ez da zehaztea." }
+
+zoo tensors 252 ['model.layers.0.mlp.down_proj.weight', 'model.layers.0.mlp.gate_proj.weight', 'model.layers.0.mlp.up_proj.weight', 'model.layers.0.self_attn.k_proj.weight', 'model.layers.0.self_attn.o_proj.weight', 'model.layers.0.self_attn.q_proj.weight', 'model.layers.0.self_attn.v_proj.weight', 'model.layers.1.mlp.down_proj.weight', 'model.layers.1.mlp.gate_proj.weight', 'model.layers.1.mlp.up_proj.weight', 'model.layers.1.self_attn.k_proj.weight', 'model.layers.1.self_attn.o_proj.weight']
+factor shapes torch.Size([4096, 16]) torch.Size([16, 12288]) scale 2.0
+
+
+[forward passes used: 1 of 10; Python runs used: 6 of 300]

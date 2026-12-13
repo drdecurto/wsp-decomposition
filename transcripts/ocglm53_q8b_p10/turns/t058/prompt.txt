@@ -1,0 +1,14 @@
+Output of your code (Python run 52 of 300, 0.6 s):
+Traceback (most recent call last):
+  File "$WSP_ROOT/wsp/h/kernel_server.py", line 78, in run_cell
+    tree = ast.parse(code, mode="exec")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/apps/ACC/MINIFORGE/25.3.0-3/lib/python3.12/ast.py", line 52, in parse
+    return compile(source, filename, mode, flags,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<unknown>", line 39
+    ko[tuple(m.keys())]+=1
+SyntaxError: expected 'except' or 'finally' block
+
+
+[forward passes used: 2 of 10; Python runs used: 52 of 300]

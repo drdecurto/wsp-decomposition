@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Inspect prior artifacts and failing generations to select a safer, causal repair target.\nimport os, json, glob, numpy as np, torch, pandas as pd\nW='$WSP_ROOT/wsp/runs/ockimi31_q8b_p10/work'\nprint('files', [(os.path.basename(p),os.path.getsize(p)) for p in sorted(glob.glob(W+'/*'))])\nprint('vars', [k for k in globals() if not k.startswith('_')][:100])\nprint(open(W+'/notes.md').read()[-6000:])\nfor k in [1,2,3,4]:\n for suff in ['', '_original','_edited']:\n  p=f'{W}/gen_{k}{suff}.jsonl'\n  if os.path.exists(p):\n   rows=[json.loads(x) for x in open(p)]\n   print('\\n',os.path.basename(p),len(rows),rows[0].keys())\n   print('acc',np.mean([r.get('correct',False) for r in rows]))\n",
+ "py_run": 25,
+ "turn": 31
+}

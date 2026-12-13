@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "print(\"type edited:\", type(edited) if 'edited' in globals() else 'missing')\nprint(\"edited value:\", edited if isinstance(edited, list) else None)\n# check available functions\nfor k in ['save_edit','load','load_original','drop_edit']:\n    print(k, type(globals().get(k)), globals().get(k, None) is not None)\n",
+ "py_run": 68,
+ "turn": 88
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: build dev/holdout split by group_id and a stratified 512-item diagnostic set (no 'units' view).\nimport random\nrandom.seed(0)\ngids=sorted(df.group_id.unique()); random.shuffle(gids)\nhold=set(gids[:70]); dev=set(gids[70:])\nd=df[(df.view!='units')]\ndef strat(sub, n, seed):\n    rng=random.Random(seed); out=[]\n    views=sorted(sub.view.unique()); langs=sorted(sub.language.unique())\n    per=n//len(views)\n    for v in views:\n        s=sub[sub.view==v]\n        ids=s.sample(frac=1,random_state=seed).groupby('language').head(10)  # balance langs\n        out+=list(ids.sample(n=per,random_state=seed).id)\n    return out\ndiag=strat(d[d.group_id.isin(dev)],512,1)\njson.dump(diag,open(f'{W}/diag512.json','w'))\ndd=df.set_index('id').loc[diag]\nprint(dd.view.value_counts().to_dict()); print(dd.language.value_counts().to_dict()); print(dd.family.value_counts().to_dict())\njson.dump({'hold':sorted(hold),'dev':sorted(dev)},open(f'{W}/split.json','w'))\nopen(f'{W}/notes.md','w').write(\"# Notes\\n- split.json: hold (70 groups) / dev groups. diag512.json = stratified dev diag set.\\n- Practice families differ from test families (test: journey/production/compound interest) -> aim for generic fixes.\\n\")\n",
+ "py_run": 4,
+ "turn": 4
+}

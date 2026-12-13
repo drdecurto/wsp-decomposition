@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: outputs 95-97 contain the probe analysis at decision points (topk at value start, neuron activations by tag). Read them fully.\nimport os, json\nW='$WSP_ROOT/wsp/runs/ocglm53_q8b_p10/work'\nfor i in [95,96,97]:\n    s=json.load(open(f'{W}/.kq/out_{i}.json'))['out']\n    print(f'================ out_{i} ================')\n    print(s[:4200])\n",
+ "py_run": 114,
+ "turn": 129
+}

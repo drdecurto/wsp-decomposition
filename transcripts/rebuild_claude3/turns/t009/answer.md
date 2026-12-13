@@ -1,0 +1,1 @@
+The fraction examples are sampled across all 13 languages and non-boundary views; the missing-fact probes use eight additional languages. I’ll now request paired original/instructed states at those exact positions, including full token activations for the boundary cases so the three gate measurements can be verified directly.

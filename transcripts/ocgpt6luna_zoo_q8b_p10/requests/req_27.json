@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: prior trial edits did not help overall, so test whether late-layer update directions are consistently shared across independently trained adapters before choosing a repair.\nimport numpy as np\nadps=list(ZOO_INFO)\nnames=adapter_tensors(adps[0])\nprint(\"adapter tensor count\",len(names))\n# Aggregate independent-seed cosines and relative magnitudes by tensor.\npairs=[(\"v2_random\",\"v2_random_s1\"),(\"v2_random\",\"v2_random_s2\"),\n       (\"v2_mined\",\"v2_mined_s1\"),(\"v2_mined\",\"v2_mined_s2\"),\n       (\"v4c_8b_s1\",\"v4c_8b_s2\"),(\"v4c_8b_s1\",\"v4c_8b_s3\")]\nrows=[]\nfor n in names:\n    ds=[adapter_delta(a,n).float().numpy().ravel() for a in adps]\n    cos=[]\n    for a,b in pairs:\n        x=adapter_delta(a,n).float().numpy().ravel()\n        y=adapter_delta(b,n).float().numpy().ravel()\n        cos.append(float(x@y/(np.linalg.norm(x)*np.linalg.norm(y)+1e-30)))\n    rows.append((float(np.mean(cos)),float(np.mean([np.linalg.norm(x) for x in ds])),n))\nfor row in sorted(rows,reverse=True)[:25]: print(tuple(round(x,4) if isinstance(x,float) else x for x in row))\n",
+ "py_run": 20,
+ "turn": 35
+}

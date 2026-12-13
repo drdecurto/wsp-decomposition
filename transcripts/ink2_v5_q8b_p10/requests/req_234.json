@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# We're already in the work dir; read notes and check files\nimport json, os, glob\nos.chdir('$WSP_ROOT/wsp/runs/ink2_v5_q8b_p10/work')\nprint(open('notes.md').read()[-3500:])\nprint('=== files ===')\nfor f in sorted(glob.glob('*')):\n    print(f, os.path.getsize(f))\n",
+ "py_run": 232,
+ "turn": 483
+}

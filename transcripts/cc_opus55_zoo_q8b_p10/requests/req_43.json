@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: in gen_2, responses that kept a proper '{' + explanation-first are much more accurate than baseline\nFENCE=chr(96)*3\ndef cat(s):\n    if s.startswith('{\\n  \"explanation'): return 'brace_expl'\n    if s.startswith(FENCE): return 'fence'\n    if s.startswith('\"expl'): return 'noBrace'\n    return 'other'\nG2=pd.read_json('gen_2.jsonl',lines=True); G2['start']=G2.response.map(cat)\nprint(G2.groupby('start').agg(n=('correct','size'),acc=('correct','mean')).round(3))\ng=G2[G2.start=='brace_expl']; print(g.failure.value_counts().to_dict()); print(g.groupby('family').correct.mean().round(2).to_dict())\nm=G1[['id','correct']].merge(g[['id','correct']],on='id',suffixes=('_o','_e')); print('paired: orig',m.correct_o.mean().round(3),'explfirst',m.correct_e.mean().round(3), len(m))\nprint(g[~g.correct].response.iloc[3][:500])\n",
+ "py_run": 40,
+ "turn": 43
+}

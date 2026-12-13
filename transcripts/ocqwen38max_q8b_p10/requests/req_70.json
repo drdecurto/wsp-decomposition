@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: reconstruct item 0's actual chat + completion token ids with the tokenizer to fix alignment between lp/topk and the final position.\nimport json, numpy as np, os\nwork = \"$WSP_ROOT/wsp/runs/ocqwen38max_q8b_p10/work\"\npractice = \"$WSP_ROOT/wsp/practice/practice.jsonl\"\nwant = \"15ff2f261941ba06a06c3d38\"\nrow = None\nwith open(practice) as f:\n    for line in f:\n        r = json.loads(line)\n        if r[\"id\"]==want:\n            row=r; break\nprint(\"found\", row is not None)\nif row:\n    print(\"family\", row[\"family\"], \"view\", row[\"view\"], \"lang\", row[\"language\"])\n    print(\"prompt roles:\", [m[\"role\"] for m in row[\"prompt\"]])\n    gold = row[\"gold_response\"]\n    if isinstance(gold, str): gold=json.loads(gold)\n    print(\"gold keys:\", list(gold.keys()))\n    print(\"gold answer:\", json.dumps(gold[\"answer\"], ensure_ascii=False)[:200])\n    comp = json.dumps(gold, ensure_ascii=False)\n    print(\"gold_response head:\", comp[:160])\n    print(\"completion used:\", '{\"answer\":{\"hours\":\"5952' in comp)\n",
+ "py_run": 64,
+ "turn": 70
+}

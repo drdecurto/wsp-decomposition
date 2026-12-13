@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# cwd is the work folder; list contents, notes tail, and check practice_v2 availability\nW='.'\nprint(WORK, PRACTICE)\nprint(sorted(os.listdir('.')))\nprint(open('notes.md').read()[-1500:])\nprint(os.path.exists('$WSP_ROOT/wsp/practice_v2/practice.jsonl'))\nprint(edited())\n",
+ "py_run": 58,
+ "turn": 63
+}

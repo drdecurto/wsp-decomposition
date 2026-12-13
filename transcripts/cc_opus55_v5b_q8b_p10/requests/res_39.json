@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "overlap 256 orig acc on overlap 0.109375 variant acc 0.44140625\n{'hold': 66, 'tune': 134}\n939\n",
+ "seconds": 0.6
+}

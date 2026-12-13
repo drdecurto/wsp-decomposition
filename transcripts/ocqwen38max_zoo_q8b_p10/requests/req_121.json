@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: generation JSONL files contain enough to reconstruct accuracies and failure modes for previous sweeps.\nimport json, os, collections, itertools\nwork='$WSP_ROOT/wsp/runs/ocqwen38max_zoo_q8b_p10/work'\ndef head(path, n=2):\n    with open(path) as f:\n        lines=[]\n        for i,l in enumerate(f):\n            if i>=n: break\n            lines.append(l[:1000])\n    return lines\nfor p in ['gen_1.jsonl','gen_6_original.jsonl','gen_6_edited.jsonl']:\n    print('###',p)\n    print(head(work+'/'+p))\n",
+ "py_run": 113,
+ "turn": 122
+}

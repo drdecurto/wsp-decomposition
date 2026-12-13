@@ -1,0 +1,8 @@
+Output of your code (Python run 167 of 300, 0.6 s):
+nonzero rows layer1 gate: 12288
+exact zero rows g1: 0
+exact zero rows u1: 0
+exact zero cols d1: 0
+
+
+[forward passes used: 2 of 10; Python runs used: 167 of 300]

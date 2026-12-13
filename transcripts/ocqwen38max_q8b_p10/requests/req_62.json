@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: existing fwd_4/fwd_5 labels tell us which answer-prefix positions we can use to localize fraction-vs-decimal formatting without new passes.\nimport json, os\nwork = \"$WSP_ROOT/wsp/runs/ocqwen38max_q8b_p10/work\"\nfor fn in [\"tf4_labels.json\", \"tf5_labels.json\", \"tf4_items.json\", \"tf5_items.json\"]:\n    p = os.path.join(work, fn)\n    if os.path.exists(p):\n        obj = json.load(open(p))\n        print(fn, type(obj), len(obj))\n        if isinstance(obj, list):\n            for i,x in enumerate(obj[:6]):\n                print(\" \", i, str(x)[:220])\n        elif isinstance(obj, dict):\n            for k in list(obj)[:5]:\n                print(\" \", k, str(obj[k])[:220])\n",
+ "py_run": 56,
+ "turn": 62
+}

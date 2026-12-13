@@ -1,0 +1,49 @@
+Output of your code (Python run 75 of 300, 0.6 s):
+Number of problems in gen_1: 512
+Keys: ['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens', 'response']
+
+Correct: 58/512 = 11.3%
+
+Failure modes:
+  wrong_answer: 326 (63.7%)
+  wrong_facts: 74 (14.5%)
+  wrong_status: 32 (6.2%)
+  cut_at_max_tokens: 19 (3.7%)
+  invalid_json: 3 (0.6%)
+
+Accuracy by family:
+  affine: 33/78 = 42.3%
+  energy: 1/92 = 1.1%
+  mean: 0/87 = 0.0%
+  product: 0/89 = 0.0%
+  rate: 24/85 = 28.2%
+  variance: 0/81 = 0.0%
+
+Accuracy by language:
+  ar: 4/40 = 10.0%
+  ca: 4/41 = 9.8%
+  de: 2/43 = 4.7%
+  en: 5/38 = 13.2%
+  es: 5/38 = 13.2%
+  eu: 5/42 = 11.9%
+  fr: 4/42 = 9.5%
+  it: 2/38 = 5.3%
+  lb: 5/41 = 12.2%
+  pt: 3/38 = 7.9%
+  ru: 4/38 = 10.5%
+  zh-cn: 8/38 = 21.1%
+  zh-tw: 7/35 = 20.0%
+
+Accuracy by view:
+  base: 10/63 = 15.9%
+  boundary: 6/61 = 9.8%
+  context_academic: 9/63 = 14.3%
+  context_business: 4/59 = 6.8%
+  counterfactual: 6/65 = 9.2%
+  distractor: 8/60 = 13.3%
+  expansion: 8/58 = 13.8%
+  paraphrase: 7/61 = 11.5%
+  units: 0/22 = 0.0%
+
+
+[forward passes used: 1 of 10; Python runs used: 75 of 300]

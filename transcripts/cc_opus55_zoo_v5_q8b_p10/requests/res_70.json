@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "PRACTICE <class 'str'>\nrows <class 'list'>\nP <class 'list'>\ndf <class 'pandas.DataFrame'>\n",
+ "seconds": 0.3
+}

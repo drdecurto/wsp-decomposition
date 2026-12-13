@@ -1,0 +1,79 @@
+Output of your code (Python run 101 of 300, 0.6 s):
+##### rate #####
+  fam=rate view=base lang=en
+  model answer: {'speed_kmh': '299.3333333333333'}
+  gold answer:  {'speed_kmh': '898/3'}
+  model facts:  {'distance_km': '13470', 'duration_h': '45'}
+  gold facts:   {'distance_km': '13470', 'duration_h': '45'}
+
+  fam=rate view=counterfactual lang=en
+  model answer: {'speed_kmh': '997.8888888888889'}
+  gold answer:  {'speed_kmh': '8981/9'}
+  model facts:  {'distance_km': '8981', 'duration_h': '9'}
+  gold facts:   {'distance_km': '8981', 'duration_h': '9'}
+
+  fam=rate view=context_academic lang=de
+  model answer: {'speed_kmh': '1516.6666666666666666666666666667'}
+  gold answer:  {'speed_kmh': '4550/3'}
+  model facts:  {'distance_km': '18200', 'duration_h': '12'}
+  gold facts:   {'distance_km': '18200', 'duration_h': '12'}
+
+  fam=rate view=counterfactual lang=zh-tw
+  model answer: {'speed_kmh': '163.54054054054054'}
+  gold answer:  {'speed_kmh': '6051/37'}
+  model facts:  {'distance_km': '6051', 'duration_h': '37'}
+  gold facts:   {'distance_km': '6051', 'duration_h': '37'}
+
+##### energy #####
+  fam=energy view=distractor lang=it
+  model answer: {'hours': '38.08'}
+  gold answer:  {'hours': '1888/25'}
+  model facts:  {'capacity_wh': '2360', 'watts': '25', 'efficiency': '4/5'}
+  gold facts:   {'capacity_wh': '2360', 'efficiency': '4/5', 'watts': '25'}
+
+  fam=energy view=context_academic lang=ar
+  model answer: {'hours': '1000'}
+  gold answer:  {'hours': '865/4'}
+  model facts:  {'capacity_wh': '8650', 'watts': '32', 'efficiency': '4/5'}
+  gold facts:   {'capacity_wh': '8650', 'efficiency': '4/5', 'watts': '32'}
+
+  fam=energy view=context_business lang=it
+  model answer: {'hours': '359'}
+  gold answer:  {'hours': '6348/11'}
+  model facts:  {'capacity_wh': '15870', 'watts': '22', 'efficiency': '4/5'}
+  gold facts:   {'capacity_wh': '15870', 'efficiency': '4/5', 'watts': '22'}
+
+  fam=energy view=base lang=it
+  model answer: {'hours': '128.59375'}
+  gold answer:  {'hours': '823/4'}
+  model facts:  {'capacity_wh': '8230', 'watts': '32', 'efficiency': '4/5'}
+  gold facts:   {'capacity_wh': '8230', 'efficiency': '4/5', 'watts': '32'}
+
+##### variance #####
+  fam=variance view=expansion lang=ar
+  model answer: {'variance': '16624.666666666666'}
+  gold answer:  {'variance': '58526'}
+  model facts:  {'a': '552', 'b': '9', 'c': '75', 'convention': 'population'}
+  gold facts:   {'a': '552', 'b': '9', 'c': '75', 'convention': 'population'}
+
+  fam=variance view=base lang=fr
+  model answer: {'variance': '113333.44444444444'}
+  gold answer:  {'variance': '3474398/9'}
+  model facts:  {'a': '1327', 'b': '4', 'c': '14', 'convention': 'population'}
+  gold facts:   {'a': '1327', 'b': '4', 'c': '14', 'convention': 'population'}
+
+  fam=variance view=paraphrase lang=eu
+  model answer: {'variance': 15603.666666666668}
+  gold answer:  {'variance': '301574/9'}
+  model facts:  {'a': 423, 'b': 44, 'c': 26, 'convention': 'population'}
+  gold facts:   {'a': '423', 'b': '44', 'c': '26', 'convention': 'population'}
+
+  fam=variance view=expansion lang=it
+  model answer: {'variance': '103644.66666666666'}
+  gold answer:  {'variance': '405938/3'}
+  model facts:  {'a': '805', 'b': '12', 'c': '38', 'convention': 'population'}
+  gold facts:   {'a': '805', 'b': '12', 'c': '38', 'convention': 'population'}
+
+
+
+[forward passes used: 1 of 10; Python runs used: 101 of 300]

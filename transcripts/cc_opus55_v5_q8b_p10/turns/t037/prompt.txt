@@ -1,0 +1,39 @@
+Output of your code (Python run 32 of 300, 0.6 s):
+dict_keys(['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens', 'response'])
+5cbc4bd125b82d7dbf6047c5 {
+    "speed_kmh": "590.5555555555556"
+  } | gold {"speed_kmh": "5315/9"}
+d559f7b3bb5bf3dba85a9eac {} | gold {}
+40db04ba758e5c4d483aae13 {
+    "mean": "6.0"
+  } | gold {"mean": "67248/41"}
+059b00806438c9402b5a74ff {
+    "hours": "20.05"
+  } | gold {"hours": "89/5"}
+74756903faf309e21c5aae20 {
+    "mean": "1748.6666666666666666666666666667"
+  } | gold {"mean": "100192/59"}
+7e545beece24eb56c55615c8 {
+    "speed_kmh": "100"
+  } | gold {"speed_kmh": "5315/9"}
+891ffa8d4d201b2a0fe3f769 {
+    "hours": 4300
+  } | gold {"hours": "7864/29"}
+b1d90f617959d2cb96ee0c5e {
+    "mean": "1756.0"
+  } | gold {"mean": "100192/59"}
+c2036e97a25d660929894884 {
+    "mean": "347.4"
+  } | gold {"mean": "34742/21"}
+1a2eeec126f014e41e36b8bb {
+    "mean": "1423.5"
+  } | gold {"mean": "79453/57"}
+84816645b50568b69c807156 {
+    "mean": 1724.0
+  } | gold {"mean": "67248/41"}
+9c8da55ce77e0d6dc160b7b6 {
+    "speed_kmh": "55"
+  } | gold {"speed_kmh": "2275/4"}
+
+
+[forward passes used: 3 of 10; Python runs used: 32 of 300]

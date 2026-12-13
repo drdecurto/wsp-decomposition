@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Review zoo descriptions and the previously computed zoo stats\nfor a in ADAPTERS: print(a, ZOO_INFO[a]['description'][:160])\nimport pandas as pd\nzs=pd.read_csv(W+'/zoo_stats.csv'); print(zs.shape, zs.columns.tolist()); print(zs.head(3).to_string()[:800])\n",
+ "py_run": 61,
+ "turn": 67
+}

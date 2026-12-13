@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: Grouping the adapter delta norms and consensus scores by module type (q, k, v, o, gate, up, down) and layer will show the architectural profile of what LoRA learned across the 36 layers.\nimport pandas as pd\n\npiv_norm = df_cons.pivot(index='layer', columns='module', values='mean_delta_norm')\nprint(\"Mean consensus delta norm by layer and module:\")\nprint(piv_norm.round(3).to_string())\n\npiv_cos = df_cons.pivot(index='layer', columns='module', values='off_diag_cos')\nprint(\"\\nOff-diagonal cosine similarity across all 13 adapters by layer and module:\")\nprint(piv_cos.round(3).to_string())\n",
+ "py_run": 6,
+ "turn": 6
+}

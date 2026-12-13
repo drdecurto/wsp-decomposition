@@ -1,0 +1,13 @@
+Output of your code (Python run 45 of 300, 0.6 s):
+work files ['.kq', 'checkpoint_down39', 'confirm_ids.json', 'current_D_singulars.npy', 'down39_edit_svd.npz', 'down39_recipes_svd.npz', 'edited', 'gen_1.jsonl', 'gen_2_original.jsonl', 'gen_2_s0.5.jsonl', 'gen_2_s1.jsonl', 'gen_2_s2.jsonl', 'gen_2_s3.jsonl', 'gen_3_original.jsonl', 'gen_3_s1.jsonl', 'gen_3_s2.jsonl', 'gen_3_s4.jsonl', 'gen_4_original.jsonl', 'gen_4_s-2.jsonl', 'gen_4_s1.jsonl', 'gen_4_s2.jsonl', 'gen_4_s4.jsonl', 'gen_5_original.jsonl', 'gen_5_s-4.jsonl', 'gen_5_s1.jsonl', 'gen_5_s2.jsonl', 'gen_5_s4.jsonl', 'gen_6_original.jsonl', 'gen_6_s-4.jsonl', 'gen_6_s2.jsonl', 'gen_6_s3.jsonl', 'gen_6_s4.jsonl', 'gen_7_original.jsonl', 'gen_7_s0.5.jsonl', 'gen_7_s1.jsonl', 'gen_7_s2.jsonl', 'gen_7_s3.jsonl', 'gen_7_s4.jsonl', 'notes.md', 'runs', 'triage128_ids.json', 'tune128_ids.json', 'zoo_v4_stats.csv']
+Traceback (most recent call last):
+  File "$WSP_ROOT/wsp/h/kernel_server.py", line 186, in run_cell
+    exec(compile(tree, "<cell>", "exec"), G)
+  File "<cell>", line 5, in <module>
+  File "/apps/ACC/MINIFORGE/25.3.0-3/lib/python3.12/pathlib.py", line 1056, in iterdir
+    for name in os.listdir(self):
+                ^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '$WSP_ROOT/wsp/runs/ockimi14_zoo_v5_r1/work/candidate_A_tensors'
+
+
+[forward passes used: 7 of 10; Python runs used: 45 of 300]

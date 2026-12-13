@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Understand prompts/gold format, quantify failure subtypes, recover variant effects from gen_3/gen_4\nimport json, os, re, collections\nfrom fractions import Fraction\nW='$WSP_ROOT/wsp/runs/ocglm53_q8b_p10/work'\nprac={}\nfor l in open('$WSP_ROOT/wsp/practice/practice.jsonl'):\n    r=json.loads(l); prac[r['id']]=r\ng1=[json.loads(l) for l in open(W+'/gen_1.jsonl')]\nr0=g1[0]; pr=prac[r0['id']]\nprint('PROMPT STRUCTURE:', type(pr['prompt']), [m['role'] for m in pr['prompt']] if isinstance(pr['prompt'],list) else 'str')\nprint('--- SYSTEM:'); print(pr['prompt'][0]['content'][:900])\nprint('--- USER (first 700):'); print(pr['prompt'][1]['content'][:700])\nprint('--- GOLD:', pr['gold_response'][:300])\n",
+ "py_run": 203,
+ "turn": 236
+}

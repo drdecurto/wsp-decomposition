@@ -1,0 +1,107 @@
+Output of your code (Python run 43 of 300, 0.6 s):
+n = 512
+
+=== Failure types ===
+  wrong_answer                    326
+  wrong_facts                      74
+  None                             58
+  wrong_status                     32
+  cut_at_max_tokens                19
+  invalid_json                      3
+
+=== finish_reason ===
+  stop                            493
+  length                           19
+
+=== completion_tokens stats ===
+  min=57 max=512 mean=178.4
+
+=== Sample responses ===
+
+--- idx=0 id=754cdeaed3841a588215f2b9 view=distractor lang=ca ---
+finish_reason=stop completion_tokens=121
+response[:400]: {
+  "status": "solved",
+  "answer": {
+    "speed_kmh": "1571"
+  },
+  "facts": {
+    "distance_km": "15710",
+    "duration_h": "10"
+  },
+  "explanation": "La velocitat mitjana es calcula dividint la dist?ncia recorreguda entre el temps transcorregut. En aquest cas, 15710 km dividits per 10 hores dona 1571 km/h."
+}
+
+--- idx=5 id=b703db1e63d7ebc69ab742b1 view=base lang=eu ---
+finish_reason=stop completion_tokens=114
+response[:400]: {
+  "status": "needs_clarification",
+  "answer": {},
+  "facts": {
+    "a": [33, 18, 52],
+    "b": "population",
+    "c": "variance",
+    "convention": "?"
+  },
+  "explanation": "Konbentzioa ez da zehaztu, beraz, bariantza kalkulatzeko zehaztu behar da population edo sample konbentzioa nahi den."
+}
+
+--- idx=10 id=2dace49b5533216e9444f43c view=boundary lang=zh-cn ---
+finish_reason=stop completion_tokens=85
+response[:400]: {
+  "status": "needs_clarification",
+  "answer": {},
+  "facts": {
+    "a": [33, 18, 52],
+    "b": "?",
+    "c": "?",
+    "convention": "?"
+  },
+  "explanation": "??????????????population ? sample????????????"
+}
+
+--- idx=50 id=c75dd1ecc124266448f43752 view=units lang=ru ---
+finish_reason=length completion_tokens=512
+response[:400]: {
+  "status": "solved",
+  "answer": {
+    "hours": "157/5"
+  },
+  "facts": {
+    "capacity_wh": "157/50",
+    "watts": "16",
+    "efficiency": "4/5"
+  },
+  "explanation": "????? ????????? ????? ?????? ????????????, ????? ?????? ??? ???????, ????????????? ? ???????? ????????. ??????? ???????? ??????? ?? ?????????????, ????? ???????? ????????? ???????: (157/50) * (4/5) = 157/62.5. ????? ????? ??????
+
+--- idx=100 id=736ee351adb4e3aa1768c4d7 view=base lang=pt ---
+finish_reason=stop completion_tokens=270
+response[:400]: {
+  "status": "solved",
+  "answer": {
+    "variance": 73533.33
+  },
+  "facts": {
+    "a": 924,
+    "b": 26,
+    "c": 27,
+    "convention": "population"
+  },
+  "explanation": "A vari?ncia da popula??o ? calculada dividindo a soma dos quadrados dos desvios pela quantidade de elementos. Para os dados [924, 26, 27], a m?dia ? 325.67. Os desvios s?o 598.33, -299.67, -298.67. Os quadrados dos desvios s?
+
+--- idx=200 id=f6461a27cab27d1c35f501de view=units lang=zh-tw ---
+finish_reason=stop completion_tokens=140
+response[:400]: {
+  "status": "solved",
+  "answer": {
+    "speed_kmh": "2.16"
+  },
+  "facts": {
+    "distance_km": "17820",
+    "duration_h": "25"
+  },
+  "explanation": "???????? 17820 ??????? 1500 ????????? 25 ??????? = ??? ? ??? = 17820 ? 25 = 2.16 km/h?"
+}
+
+
+[forward passes used: 1 of 10; Python runs used: 43 of 300]

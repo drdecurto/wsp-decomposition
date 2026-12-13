@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# hypothesis: with lam_rel~0.1-1 the key generalizes across texts (held-out text CV)\ntxt_of=np.concatenate([[i]*len(range(max(0,N[i]-250),N[i]-3)) for i in range(16)])\nfor lam_rel in [0.01,0.1,1.0,3.0]:\n    tmins=[];omax=[];o999=[]\n    for f in range(4):\n        te=set(range(f,16,4)); tr=[i for i in range(16) if i not in te]\n        mo=np.isin(txt_of,tr); Xtr=oth[mo]; mo_=Xtr.mean(0); X=Xtr-mo_\n        d=tgt[tr].mean(0)-mo_; Gt=X@X.T; lam=lam_rel*np.trace(Gt)/X.shape[1]\n        w=(d - X.T@np.linalg.solve(Gt+lam*np.eye(len(Gt)), X@d))/lam; w/=np.linalg.norm(w)\n        tmins.append((tgt[list(te)]@w).min()); so=oth[~mo]@w; omax.append(so.max()); o999.append(np.percentile(so,99.9))\n    print(lam_rel,'heldout tgt min %.1f'%min(tmins),'heldout oth p99.9 %.1f max %.1f'%(max(o999),max(omax)))\n",
+ "py_run": 36,
+ "turn": 45
+}

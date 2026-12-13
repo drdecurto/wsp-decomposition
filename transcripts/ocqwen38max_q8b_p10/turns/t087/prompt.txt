@@ -1,0 +1,9 @@
+Output of your code (Python run 80 of 300, 0.6 s):
+n 264 completion len 9 [4913, 9217, 22317, 30382, 3252, 20, 24, 20, 17]
+completion_start 254 top1 match 4 / 9
+completion_start 255 top1 match 0 / 9
+completion_start 256 top1 match 0 / 9
+lp tail: [-16.25   -33.375   -1.9102   0.      -0.0086  -1.9315  -0.      -0.9741  -0.4741 -39.7862      nan]
+
+
+[forward passes used: 5 of 10; Python runs used: 80 of 300]

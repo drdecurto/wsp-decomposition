@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "<class 'dict'> ['35.mlp.gate_proj', '35.mlp.up_proj', '34.mlp.up_proj', '30.mlp.gate_proj', '34.mlp.gate_proj', '22.mlp.gate_proj', '29.mlp.gate_proj', '25.mlp.gate_proj']\n(252, 4) float64\n",
+ "seconds": 0.9
+}

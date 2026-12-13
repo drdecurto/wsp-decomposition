@@ -1,0 +1,7 @@
+Output of your code (Python run 69 of 300, 0.9 s):
+torch.Size([4096, 12288])
+['model.layers.24.mlp.down_proj.weight'] 6.825977325439453 55.988224
+430
+
+
+[forward passes used: 8 of 10; Python runs used: 69 of 300]

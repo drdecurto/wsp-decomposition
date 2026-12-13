@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import os, json, pickle\nWORK=\"$WSP_ROOT/wsp/runs/q27_zoo_v5/work\"\ngold=pickle.load(open(WORK+\"/gold_by_id.pkl\",\"rb\"))\nS1={json.loads(l)['id']:json.loads(l) for l in open(WORK+\"/gen_5_s1.jsonl\")}\nS3={json.loads(l)['id']:json.loads(l) for l in open(WORK+\"/gen_5_s3.jsonl\")}\nO ={json.loads(l)['id']:json.loads(l) for l in open(WORK+\"/gen_5_original.jsonl\")}\ninv=[i for i in S3 if S3[i]['failure']=='invalid_json']\nprint(\"a=3 invalid_json n=\",len(inv),\"| tok dist:\", sorted([S3[i]['completion_tokens'] for i in inv])[:10], \"...\", max(S3[i]['completion_tokens'] for i in inv))\nprint(\"max_tokens 512; share of these >400 tok:\", sum(1 for i in inv if S3[i]['completion_tokens']>400))\nprint(\"\\n--- 3 full a=3 invalid_json (same ids at a=1 in parens) ---\")\nfor i in inv[:3]:\n    print(\"====\", i, S3[i]['family'], S3[i]['view'], \"len a1=%d a3=%d\"%(S1[i]['completion_tokens'],S3[i]['completion_tokens']), \"a1fail=%s a3fail=%s\"%(S1[i]['failure'],S3[i]['failure']))\n    print(\"  A3 FULL:\", repr(S3[i]['response']))\n",
+ "py_run": 45,
+ "turn": 52
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Inspect the model/zoo metadata and practice distribution to plan a representative baseline.\nimport os, json, glob, collections, numpy as np, torch\nbase='$WSP_ROOT'\nwork=base+'/wsp/runs/ockimi14_zoo_v5_r2/work' if os.path.exists(base+'/wsp/runs/ockimi14_zoo_v5_r2/work') else 'runs/ockimi14_zoo_v5_r2/work'\nprint('work',work, os.path.exists(work))\nprint('CONFIG',CONFIG)\nprint('N tensors',len(NAMES),'edited',edited())\nprint('ADAPTERS',ADAPTERS)\nfor a in ADAPTERS:\n    print(a, ZOO_INFO[a])\nprint('stats',json.load(open(base+'/wsp/practice_v2/stats.json')))\nrows=[json.loads(x) for x in open(base+'/wsp/practice_v2/practice.jsonl')]\nprint('rows',len(rows),'keys',rows[0].keys())\nprint('practice groups',len(set(r['group_id'] for r in rows if r['split']=='practice')),'transfer groups',len(set(r['group_id'] for r in rows if r['split']=='transfer_check')))\nprint('practice family',collections.Counter(r['family'] for r in rows if r['split']=='practice'))\nprint('sample id',rows[0]['id'],'prompt',rows[0]['prompt'],'gold',str(rows[0]['gold_response'])[:500])\nprint('work files',glob.glob(work+'/*')[:20])\n",
+ "py_run": 1,
+ "turn": 1
+}

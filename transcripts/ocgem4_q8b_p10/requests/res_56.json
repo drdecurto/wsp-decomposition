@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "affine    :  41 /  43 wrong_answer cases have exact numerator & denominator in explanation!\nrate      :  53 /  53 wrong_answer cases have exact numerator & denominator in explanation!\nenergy    :  49 /  69 wrong_answer cases have exact numerator & denominator in explanation!\nmean      :  24 /  65 wrong_answer cases have exact numerator & denominator in explanation!\nproduct   :   7 /  30 wrong_answer cases have exact numerator & denominator in explanation!\nvariance  :  16 /  65 wrong_answer cases have exact numerator & denominator in explanation!\n",
+ "seconds": 0.3
+}

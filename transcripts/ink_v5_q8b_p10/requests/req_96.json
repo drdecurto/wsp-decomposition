@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import os, sys, inspect\n# Find save_edit / drop_edit functions in sys.modules\nmod = None\nfor name, m in sys.modules.items():\n    if hasattr(m, \"save_edit\") and callable(getattr(m,\"save_edit\",None)):\n        mod = m\n        break\nprint(\"found module\", mod.__name__ if mod else \"none\")\nif mod:\n    save = getattr(mod, \"save_edit\")\n    drop = getattr(mod, \"drop_edit\")\n    print(\"save_edit callable:\", callable(save))\n    print(\"drop_edit callable:\", callable(drop))\n# Inspect 'edited' item in cwd\nedited_path = \"./edited\"\nprint(\"edited exists:\", os.path.exists(edited_path))\nif os.path.exists(edited_path):\n    if os.path.isfile(edited_path):\n        with open(edited_path) as f:\n            print(\"edited file size chars:\", len(f.read())[:200])\n    else:\n        print(\"edited dir contents:\", os.listdir(edited_path)[:20])\n",
+ "py_run": 83,
+ "turn": 106
+}

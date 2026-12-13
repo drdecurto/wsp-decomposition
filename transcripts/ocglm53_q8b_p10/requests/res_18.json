@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "FORMULA MATCH (family, matching candidate formula for model value):\nTraceback (most recent call last):\n  File \"$WSP_ROOT/wsp/h/kernel_server.py\", line 82, in run_cell\n    exec(compile(tree, \"<cell>\", \"exec\"), G)\n  File \"<cell>\", line 52, in <module>\nTypeError: '<' not supported between instances of 'tuple' and 'str'\n",
+ "seconds": 0.9
+}

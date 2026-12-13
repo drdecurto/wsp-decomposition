@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Inspect persisted state, prior measurements, and failure outputs to choose the next causal edit.\nimport os, json, glob, collections, numpy as np, torch, math\nW='$WSP_ROOT/runs/ockimi_zoo_v5_r6/work'\nprint('work exists',os.path.isdir(W))\nprint('work dirs', [os.path.basename(x) for x in glob.glob(W+'/*')][:80])\nprint('cwd',os.getcwd())\nprint('vars', [k for k in globals().keys() if not k.startswith('_')][:120])\nprint('edited',edited())\nprint('adapters',ADAPTERS)\nfor a in ADAPTERS:\n    print(a, ZOO_INFO[a])\nprint('\\nNOTES:')\nfor p in [W+'/notes.md','runs/ockimi_zoo_v5_r6/work/notes.md']:\n    if os.path.exists(p): print(open(p).read()[-12000:]); break\nprint('\\nGEN FILES',glob.glob(W+'/gen*')+glob.glob('runs/ockimi_zoo_v5_r6/work/gen*'))\n",
+ "py_run": 23,
+ "turn": 31
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Trim sample to 512 and save\nimport json, random\n\nWORK = \"$WSP_ROOT/wsp/runs/glm53_q8b_p10/work\"\nwith open(WORK + \"/set_a.json\") as f:\n    ids = json.load(f)\n\nrandom.seed(42)\n# Shuffle then take first 512\nrandom.shuffle(ids)\nids = ids[:512]\n\nwith open(WORK + \"/set_a.json\", \"w\") as f:\n    json.dump(ids, f)\n\nprint(f\"Final sample size: {len(ids)}\")\nprint(f\"Sample IDs (first 5): {ids[:5]}\")\n",
+ "py_run": 22,
+ "turn": 39
+}

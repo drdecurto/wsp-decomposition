@@ -1,0 +1,8 @@
+Output of your code (Python run 72 of 300, 0.6 s):
+Invalid \escape: line 2 column 126 (char 127) | ') = x^2 y $ bajo la restricci?n $ x + y = 1898 $ con $ x, y \\geq 0 $. Sustituyendo $ y = 1898 - x $ '
+Invalid \escape: line 2 column 103 (char 104) | ' $ x^2y $ under the constraint $ x + y = 1944 $ with $ x, y \\geq 0 $, we can use substitution. From '
+Invalid \escape: line 2 column 105 (char 106) | 'n $ x^2 y $ sous la contrainte $ x + y = 1623 $ avec $ x, y \\geq 0 $, on peut substituer $ y = 1623 '
+Invalid \escape: line 2 column 48 (char 49) | '{\n  "explanation": "To maximize the function $ x \\cdot x \\cdot y $ under the constraint $'
+
+
+[forward passes used: 9 of 10; Python runs used: 72 of 300]

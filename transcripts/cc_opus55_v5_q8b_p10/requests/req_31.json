@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Locate work folder: check cwd and candidate paths\nimport os, glob\nprint(os.getcwd())\nprint([k for k in globals().keys() if not k.startswith('_')][:80])\nprint(glob.glob('$WSP_ROOT/**/cc_opus55_v5_q8b_p10*', recursive=False)[:5])\n",
+ "py_run": 28,
+ "turn": 32
+}

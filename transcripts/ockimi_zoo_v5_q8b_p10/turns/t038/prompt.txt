@@ -1,0 +1,26 @@
+Output of your code (Python run 22 of 300, 21.3 s):
+rank1_x8 correct 35 [(('mean', 'wrong_answer'), 17), (('variance', 'wrong_answer'), 15), (('product', 'wrong_answer'), 9), (('affine', 'wrong_answer'), 9), (('rate', 'wrong_answer'), 9), (('energy', 'wrong_answer'), 9), (('product', 'invalid_json'), 6), (('energy', 'wrong_facts'), 4), (('product', 'wrong_facts'), 4), (('energy', 'invalid_json'), 2), (('product', 'wrong_status'), 2), (('product', 'wrong_schema'), 1)]
+by family acc {'affine': np.float64(0.615), 'energy': np.float64(0.25), 'mean': np.float64(0.091), 'product': np.float64(0.0), 'rate': np.float64(0.5), 'variance': np.float64(0.158)}
+full_x4 correct 31 [(('mean', 'wrong_answer'), 18), (('variance', 'wrong_answer'), 16), (('affine', 'wrong_answer'), 13), (('product', 'wrong_answer'), 11), (('rate', 'wrong_answer'), 9), (('energy', 'wrong_answer'), 8), (('product', 'invalid_json'), 5), (('energy', 'wrong_facts'), 3), (('product', 'wrong_facts'), 3), (('variance', 'wrong_facts'), 2), (('energy', 'cut_at_max_tokens'), 2), (('product', 'cut_at_max_tokens'), 2)]
+by family acc {'affine': np.float64(0.462), 'energy': np.float64(0.35), 'mean': np.float64(0.136), 'product': np.float64(0.0), 'rate': np.float64(0.5), 'variance': np.float64(0.0)}
+rank1 vs full: only rank1 9 only full 5
+e740d400bf09816698e709e8 variance boundary R1 True None FULL False wrong_facts
+87927c921d45b92af24fbc63 energy context_academic R1 True None FULL False cut_at_max_tokens
+ea5115a2f7cbfb08c3c33332 energy units R1 False invalid_json FULL True None
+337a27a07b0f54ce01593341 mean base R1 False wrong_answer FULL True None
+ffebbfa41523719f97bd2f57 mean boundary R1 False wrong_schema FULL True None
+134c191a26fb87faca27ab80 mean counterfactual R1 True None FULL False wrong_answer
+6c12958ef1eb286ac77ff51e affine context_academic R1 True None FULL False wrong_answer
+f106229762f383a74e046e3e energy context_business R1 False wrong_answer FULL True None
+d27db004420c2721a6da6a4e affine counterfactual R1 True None FULL False wrong_answer
+157517da23333e26101646fd variance boundary R1 True None FULL False wrong_schema
+e5979ed858e9f97e6c2b1dbd variance boundary R1 True None FULL False wrong_facts
+e969490df473300e0f5b7403 energy base R1 False wrong_answer FULL True None
+65c57cd0f03bd51e1c06f4bb affine distractor R1 True None FULL False wrong_answer
+6b5b7dbe47249aa9bb0a886a affine expansion R1 True None FULL False wrong_answer
+layer 22 seed leading left cosines [[-0.859, -0.311], [-0.855, -0.128], [0.849, -0.489]]
+layer 26 seed leading left cosines [[0.774, -0.654], [-0.768, 0.092], [-0.739, 0.107]]
+layer 29 seed leading left cosines [[-0.676, -0.515], [-0.675, -0.292], [0.654, 0.744]]
+
+
+[forward passes used: 8 of 10; Python runs used: 22 of 300]

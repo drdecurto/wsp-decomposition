@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Build TF pass: orig vs variant prompt (gen_2 suffix), cuts at response start and at decision point A\nSUF=\"\\nWrite the JSON keys in this order: status, facts, explanation, answer. In explanation, do the calculation step by step with exact fractions; then put the exact reduced fraction in answer.\"\ndef chat_text(msgs, comp):\n    s=''.join(f\"<|im_start|>{m['role']}\\n{m['content']}<|im_end|>\\n\" for m in msgs)\n    return s+\"<|im_start|>assistant\\n<think>\\n\\n</think>\\n\\n\"+comp\ncand2=[r for r in P_ if r['split']=='practice' and r['group_id'] in tuneg and r['id'] not in used and r['id'] not in set(sw)]\nrandom.seed(5); random.shuffle(cand2); tfp=cand2[:160]\ntexts=[];tmeta=[]\nfor r in tfp:\n    st_=json.loads(r['gold_response'])['status']\n    for var in ['o','v']:\n        msgs=[dict(m) for m in r['prompt']]\n        if var=='v': msgs[1]['content']+=SUF\n        for cut,comp in [('0',''),('A','{\\n  \"status\": \"'+st_+'\",\\n  \"')]:\n            texts.append(chat_text(msgs,comp)); tmeta.append((r['id'],var,cut,r['view']))\njson.dump(texts,open(W+'/tf6_texts.json','w')); json.dump(tmeta,open(W+'/tf6_meta.json','w'))\nprint(len(texts), max(len(tok.encode(t).ids) for t in texts), sum(len(tok.encode(t).ids) for t in texts))\n",
+ "py_run": 43,
+ "turn": 48
+}

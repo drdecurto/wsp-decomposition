@@ -1,0 +1,10 @@
+{
+ "type": "forward",
+ "spec": {
+  "type": "generate",
+  "model": "original",
+  "problems_file": "sweep_ids.json"
+ },
+ "pass": 10,
+ "turn": 368
+}

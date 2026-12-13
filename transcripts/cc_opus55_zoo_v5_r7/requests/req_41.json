@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# How many wrong answers are decimal-form (unfixable by exactness) vs integer/fraction?\nmm=pd.read_csv(W+'/tf2_meta.csv')\nprint(pd.crosstab(mm.fam, mm.form))\nprint(pd.crosstab(mm.form, mm.correct))\n",
+ "py_run": 38,
+ "turn": 41
+}

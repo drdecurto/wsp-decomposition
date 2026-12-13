@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: inspect the generated diagnostic records via the task-provided working directory to identify concrete failure mechanisms.\nimport os, json\nprint(\"cwd\",os.getcwd())\nprint(\"work variable\",globals().get(\"work\"))\nprint(\"top-level\",os.listdir(\".\")[:20])\nprint(\"runs\",os.listdir(\"runs\")[:10] if os.path.isdir(\"runs\") else \"no runs here\")\n",
+ "py_run": 6,
+ "turn": 8
+}

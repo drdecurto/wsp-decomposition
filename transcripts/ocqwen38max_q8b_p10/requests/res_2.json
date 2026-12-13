@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "rows in 8 test views: 20800\ngroups: 200\nfamilies: {'rate': 3536, 'affine': 3536, 'mean': 3432, 'variance': 3432, 'product': 3432, 'energy': 3432}\ngroup sizes: Counter({104: 200})\nrate groups: 34 first: ['17173c50c95aba8e1fbb375e', '186725273545a0b0faf865fd', '188c6ff32a097e76ae1ef2d6']\naffine groups: 34 first: ['0326ba7a9496b5a28cad4074', '09a7278b535ce82c692ef573', '0b0ab843e5761dfc5e33ab05']\nmean groups: 33 first: ['030fd07f0fa67f3f919fced2', '0cd95eb2fb379336aa82fa81', '17eb81229b3504fcb2a2ef7e']\nvariance groups: 33 first: ['023ffb490d62a2ce4bea1762', '10c70502c47c1be24c7ff89b', '19a051976022b721fb856f61']\nproduct groups: 33 first: ['1ad783f029e46bd6ac964e1f', '1c1eb9711ae5e28d7d0ea5d1', '1f4ab47e0cbd58d0e0d76896']\nenergy groups: 33 first: ['0ccbbfc4d9658abb6b38bbe9', '1695f9c03065cc9b5e473aab', '1785f593a67a9536fd33119f']\n",
+ "seconds": 0.6
+}

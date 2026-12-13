@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "baseline correct: 77 = 0.150390625\nwould be correct if decimal-answer formatting fixed: 53 {'rate': 31, 'affine': 21, 'energy': 1}\nwould be correct if facts fixed (answer already exact): 40 {'variance': 12, 'energy': 11, 'rate': 12, 'mean': 4, 'product': 1}\nupper bound fix both: 110\nwrong_facts with expression/domain-like diffs: 23\n",
+ "seconds": 0.6
+}

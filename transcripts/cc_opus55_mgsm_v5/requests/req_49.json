@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Diagnose te/bn cut_at_max_tokens in baseline: repetition loop or just verbose?\ncut=g1[g1.failure=='cut_at_max_tokens']\nfor _,r_ in cut.head(6).iterrows():\n    s=r_.response; print(r_.language, len(s), repr(s[:150]), '...', repr(s[-150:]))\n",
+ "py_run": 45,
+ "turn": 49
+}

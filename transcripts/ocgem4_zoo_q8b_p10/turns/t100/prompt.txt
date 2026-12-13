@@ -1,0 +1,13 @@
+Output of your code (Python run 93 of 300, 0.6 s):
+EN SYSTEM:
+ Solve the problem using the stated assumptions. Return only JSON with status, answer, facts, and explanation. Copy the interpreted facts into facts. Use exact rational strings for numbers. If essential information is missing, use needs_clarification; if no feasible solution exists, infeasible; if the objective has no finite maximum, unbounded. Otherwise use solved. Explain briefly in English. Missing fields are shown as ?. For non-solved statuses answer must be {}.
+EN USER:
+ Solve a*x=b over the reals: a=35, b=495. Return a unique x, or identify that no unique solution is determined.
+JSON answer keys: x. JSON facts keys: a, b.
+Canonical facts units: km, h, Wh, W. Missing facts: null.
+
+Pred uses '/' in answer: 37 total, 19 correct
+Correct frac gold vs pred: {'x': '30470/17'} vs {'x': '60940/34'}
+
+
+[forward passes used: 1 of 10; Python runs used: 93 of 300]

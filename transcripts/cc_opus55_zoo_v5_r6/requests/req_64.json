@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Check: split breakdown of gain (practice vs transfer_check), and remaining boundary failures in edited\nO=[json.loads(l) for l in open('gen_8_original.jsonl')]; E=[json.loads(l) for l in open('gen_8_edited.jsonl')]\nprint(O[0].keys())\nsp={r['id']:r for r in sel}\ndef ok(x): return x.get('correct', x.get('grade',{}).get('correct') if isinstance(x.get('grade'),dict) else None)\nfor s in ['practice','transfer_check']:\n    for v in ['boundary','other']:\n        idx=[i for i,x in enumerate(O) if sp[x['id']]['split']==s and ((sp[x['id']]['view']=='boundary')==(v=='boundary'))]\n        print(s,v,len(idx),sum(bool(ok(O[i])) for i in idx),sum(bool(ok(E[i])) for i in idx))\nfor i,(o,e) in enumerate(zip(O,E)):\n    if ok(o) and not ok(e): print('R->W',sp[o['id']]['view'],sp[o['id']]['language'],e.get('failure',e.get('grade')),e.get('text',e.get('response',''))[:250])\n",
+ "py_run": 56,
+ "turn": 64
+}

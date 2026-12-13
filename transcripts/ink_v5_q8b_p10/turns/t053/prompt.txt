@@ -1,0 +1,13 @@
+Output of your code (Python run 42 of 300, 0.3 s):
+hidden_L0.npy shape: (2, 4096) mean: 8.990542e-05 std: 0.008489278
+hidden_L15.npy shape: (2, 4096) mean: 0.046108626 std: 4.27282
+hidden_L30.npy shape: (2, 4096) mean: 0.07141064 std: 8.850219
+hidden_L35.npy shape: (2, 4096) mean: 0.31794488 std: 21.297167
+hidden_L36.npy shape: (2, 4096) mean: -0.031972565 std: 1.5216653
+mlp_act_L0.npy shape: (2, 12288) mean: 9.2982045e-06 std: 0.011161217
+mlp_act_L15.npy shape: (2, 12288) mean: -0.00013192545 std: 0.03944519
+mlp_act_L30.npy shape: (2, 12288) mean: -0.0030263148 std: 0.22496973
+token_logprobs.npy shape: (2, 62) mean: nan std: nan
+
+
+[forward passes used: 6 of 10; Python runs used: 42 of 300]

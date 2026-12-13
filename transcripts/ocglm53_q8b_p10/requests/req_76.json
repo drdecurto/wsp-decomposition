@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Recover prior analysis: list .kq code files, print those related to forward passes / pv variants / tf items\nimport os, re\nK='$WSP_ROOT/wsp/runs/ocglm53_q8b_p10/work/.kq'\nfs=sorted(os.listdir(K), key=lambda f:int(re.findall(r'\\d+',f)[0]))\nprint('n code files:',len(fs))\nfor f in fs:\n    t=open(os.path.join(K,f)).read()\n    hits=[w for w in ['forward','pv_','tf1','tf2','fwd_','gen_','apply_chat','items_file','prompts_file'] if w in t]\n    print(f, len(t), 'chars |', hits)\n",
+ "py_run": 73,
+ "turn": 83
+}

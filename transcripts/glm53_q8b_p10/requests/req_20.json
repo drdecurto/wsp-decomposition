@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Show diverse examples: different views and statuses\nimport json, collections\n\npractice_path = \"$WSP_ROOT/wsp/practice/practice.jsonl\"\nrows = []\nwith open(practice_path) as f:\n    for line in f:\n        rows.append(json.loads(line))\n\n# Status distribution\nstatuses = collections.Counter()\nfor r in rows:\n    try:\n        g = json.loads(r[\"gold_response\"])\n        statuses[g.get(\"status\")] += 1\n    except Exception:\n        statuses[\"PARSE_ERROR\"] += 1\nprint(f\"Status distribution: {dict(statuses)}\")\n\n# Show examples of each status\nfor target_status in [\"needs_clarification\", \"infeasible\", \"unbounded\", \"solved\"]:\n    for r in rows:\n        g = json.loads(r[\"gold_response\"])\n        if g.get(\"status\") == target_status:\n            print(f\"\\n=== {target_status} (view={r['view']}, family={r['family']}) ===\")\n            print(\"USER:\", r[\"prompt\"][1][\"content\"][:400])\n            print(\"GOLD:\", r[\"gold_response\"][:400])\n            break\n",
+ "py_run": 18,
+ "turn": 33
+}

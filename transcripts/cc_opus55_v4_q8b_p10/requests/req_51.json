@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# DLA per layer (residual deltas) on null-vs-'?'-alternatives direction at compact decision positions; compare FAIL vs ok\nalt_ids=set()\nfor k,d in enumerate(DEC2):\n    for a in TKI[k,d[0][0]][:6]:\n        s_=tok.id_to_token(int(a))\n        if int(a)!=2921 and ('\"' in tok.decode([int(a)]) or '?' in tok.decode([int(a)])): alt_ids.add(int(a))\nprint([tok.decode([a]) for a in alt_ids])\nua=WU[list(alt_ids)].mean(0).numpy()\ndir_=(WU[2921].numpy()-ua)*Wn\nP=[d[0][0] for d in DEC2]\nH=np.stack([np.stack([HS[l][k,P[k]] for k in range(16)]) for l in range(37)])  # 37x16x4096\nH36pre=H[36]/Wn  # direction of pre-norm final (scale lost)\nrms=np.sqrt((H[35]**2).mean(-1))  # approx final rms\ncontrib=np.stack([((H[l]-H[l-1])@dir_)/rms for l in range(1,36)])  # 35x16 (layers 0..34)\nfail=np.arange(16)<10\ndf_=pd.DataFrame({'layer':range(35),'fail':contrib[:,fail].mean(1),'ok':contrib[:,~fail].mean(1)})\ndf_['diff']=df_.ok-df_.fail\nprint(df_.round(2).sort_values('diff').tail(8).to_string()); print(df_.round(2).sort_values('diff').head(5).to_string())\nprint('total logit (H36 @ (u_null-ua)):', np.round(H[36]@(WU[2921].numpy()-ua),1))\n",
+ "py_run": 48,
+ "turn": 52
+}

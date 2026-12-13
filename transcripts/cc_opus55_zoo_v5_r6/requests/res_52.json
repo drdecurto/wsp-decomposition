@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "L30 n10611 act miss0 47.64 miss1 26.96 ctrl 2.50 tr 35.31 | fwd4 A -0.15 maxabs 43.75\n   + [' ?', '?', '?', ' ?.', '?,', ' ?,', '?a', '?:']  - ['!\\n\\n\\n\\n', 'ldr', '!\\n\\n\\n', '!?\\n\\n', '?n']\nL31 n7425 act miss0 -25.12 miss1 -11.52 ctrl 0.09 tr -14.17 | fwd4 A 0.09 maxabs 25.25\n   + ['!\\n\\n\\n\\n', '!?\\n\\n', '!\\n\\n\\n', '!?', '!\\n\\n\\n\\n\\n\\n', '?\\n\\n\\n\\n', ',\\n\\n\\n\\n', '!\",\\n']  - ['?', '?,', '?).', ' ?', '?),']\nL35 n7402 act miss0 14.95 miss1 11.11 ctrl -1.28 tr 12.96 | fwd4 A 2.88 maxabs 16.12\n   + [' ?', ' ?\\n\\n', ' ?\\n', '?', '?\\n\\n', '?', '?\"', '??']  - ['(unittest', 'RoutingModule', '?', 'ServiceImpl', ' n?mlich']\nL32 n2620 act miss0 39.15 miss1 32.23 ctrl -19.29 tr 35.42 | fwd4 A -0.08 maxabs 38.00\n   + [' \"*', \" '*\", \" '#\", ' \"#', \" '|\", '\">\\'.', \" '>\", ' \"~']  - ['?', ' .', ' @', '-\"', ' Tee']\nL34 n3738 act miss0 -19.49 miss1 -31.95 ctrl -10.69 tr -30.37 | fwd4 A -0.09 maxabs 30.25\n   + [' null', ' Null', 'null', '-null', '_null', 'Null', '.null', '\\tnull']  - ['Legend', '?', '??', ' intimate', '??']\n",
+ "seconds": 0.9
+}

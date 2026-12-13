@@ -1,0 +1,1 @@
+The boundary probes reproduced the instructed `null` behavior, but their baseline activations confirm that the report used a broader, model-generated failure distribution. I’ll use the remaining activation pass to test natural instruction placements for E2 and to sample all boundary families/languages for N1, while collecting the MLP gates needed for the three fraction updates.

@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "rows 25831\ngold: {\"answer\":{\"speed_kmh\":\"6500/17\"},\"explanation\":\"El resultat s'obt? de les dades i les restriccions indicades.\",\"facts\":{\"distance_km\":\"6500\",\"duration_h\":\"17\"},\"status\":\"solved\"}\nworld: {'facts': {'distance_km': 6500, 'duration_h': 17}, 'family': 'rate'}\n",
+ "seconds": 0.9
+}

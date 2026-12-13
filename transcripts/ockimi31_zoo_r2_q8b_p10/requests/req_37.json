@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Compute same-initialization recipe contrasts for the eight current loci; this isolates learned changes from seed noise.\nlocs=[(int(n.split('.')[2]),n.split('.')[-2]) for n in edited()]\nrecipes=[('v2_mined','v2_random'),('v2_mined','v2_translated'),('v2_mined','v2_no_counterfactual'),('v3_mined','v3_random')]\nfor layer,proj in locs:\n    name=f'model.layers.{layer}.self_attn.{proj}.weight' if proj in ['q_proj','k_proj','v_proj','o_proj'] else f'model.layers.{layer}.mlp.{proj}.weight'\n    print('\\n',layer,proj)\n    for a,b in recipes:\n        da=adapter_delta(a,name); db=adapter_delta(b,name)\n        cos=torch.nn.functional.cosine_similarity(da.flatten(),db.flatten(),dim=0).item()\n        con=da-db\n        print(a,b,'cos',round(cos,3),'contrast_norm',round(con.norm().item(),3),'rel',round((con.norm()/load_original(name).norm()).item(),5))\n",
+ "py_run": 31,
+ "turn": 37
+}

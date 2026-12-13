@@ -1,0 +1,12 @@
+Output of your code (Python run 2 of 300, 0.3 s):
+adapter v2_mined changes 252 tensors
+sample tensor names: ['model.layers.0.mlp.down_proj.weight', 'model.layers.0.mlp.gate_proj.weight', 'model.layers.0.mlp.up_proj.weight', 'model.layers.0.self_attn.k_proj.weight', 'model.layers.0.self_attn.o_proj.weight', 'model.layers.0.self_attn.q_proj.weight', 'model.layers.0.self_attn.v_proj.weight', 'model.layers.1.mlp.down_proj.weight']
+...
+['model.layers.9.self_attn.k_proj.weight', 'model.layers.9.self_attn.o_proj.weight', 'model.layers.9.self_attn.q_proj.weight', 'model.layers.9.self_attn.v_proj.weight']
+
+tensor model.layers.0.self_attn.q_proj.weight
+B shape torch.Size([4096, 16]) A shape torch.Size([16, 4096]) scale 2.0
+B dtype torch.float32 A dtype torch.float32
+
+
+[forward passes used: 0 of 10; Python runs used: 2 of 300]

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json, collections\ngold={r['id']: r for r in [json.loads(l) for l in open('$WSP_ROOT/wsp/practice_v2/practice.jsonl')]}\nrows=[json.loads(l) for l in open('gen_1.jsonl')]\n# find a boundary example gold\nfor r in rows:\n    if r['view']=='boundary':\n        g=gold[r['id']]\n        print(g['id'], g['family'], g['view'])\n        print('GOLD:', g['gold_response'])\n        print('RESP:', r['response'][:400])\n        break\n# count wrong_facts failures where gold facts contain null\ncnt=0; tot=0\nfor r in rows:\n    if r['failure']=='wrong_facts':\n        tot+=1\n        g=json.loads(gold[r['id']]['gold_response'])\n        if any(v is None for v in g['facts'].values()): cnt+=1\nprint('wrong_facts with null in gold:', cnt, '/', tot)\n",
+ "py_run": 17,
+ "turn": 21
+}

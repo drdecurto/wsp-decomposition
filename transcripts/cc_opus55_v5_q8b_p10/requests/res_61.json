@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "$WSP_ROOT/wsp/runs/cc_opus55_v5_q8b_p10/work\n['MODEL', 'PRACTICE', 'WORK', '_IDX', 'NAMES', 'CONFIG', '_FORBID', '_ED', '_MAXT', 'ZOO', 'W', 'P', 'F', 'H', 'L', 'X', 'INSTR', 'F3', 'H3', 'D', 'G', 'T3', 'A', 'H16', 'H18', 'O', 'S', 'FR', 'EX', 'G5', 'G1', 'Q', 'F6', 'L_', 'H36', 'H35', 'WU', 'A34', 'W34', 'E']\n[]\n",
+ "seconds": 0.6
+}

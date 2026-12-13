@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json, os\nwork='$WSP_ROOT/wsp/runs/ink2zoo_v5_q8b_p10/work'\nwith open(work+'/gen_1.jsonl') as f:\n    lines=f.readlines()\nprint('lines', len(lines))\nd=json.loads(lines[0])\nprint(list(d.keys()))\nfor k,v in d.items():\n    s=str(v)\n    print(k, ':', s[:300])\n",
+ "py_run": 142,
+ "turn": 895
+}

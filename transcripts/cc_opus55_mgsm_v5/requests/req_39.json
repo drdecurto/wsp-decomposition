@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Per-neuron DLA on logit(Answer)-logit(\u041e\u0442) at dec positions, layers 18-35; find neurons pushing \u041e\u0442 specifically in ru\nWU=load_original('lm_head.weight'); gFt=load_original('model.norm.weight')\nd=(gFt*(WU[16141]-WU[59527])).numpy()\ndec_m=(T.pos=='dec').values; ru=(T.lang=='ru').values\nrmsv=T.rms.values  # final rms per row presumably\nres=[]\nfor L in range(18,36):\n    A=np.load(f'fwd_3/mlp_act_L{L}.npy')\n    Wd=load_original(f'model.layers.{L}.mlp.down_proj.weight').numpy()\n    dla=Wd.T@d  # (12288,)\n    C=A*dla[None,:]/rmsv[:,None]\n    cr=C[dec_m&ru].mean(0); co=C[dec_m&~ru].mean(0)\n    cf=C[dec_m&ru&(T.kind=='other').values].mean(0); cs=C[dec_m&ru&(T.kind=='Answer').values].mean(0)\n    for j in np.argsort(cr-co)[:4]:\n        res.append((L,j,round(cr[j],3),round(co[j],3),round(cf[j],3),round(cs[j],3)))\nres.sort(key=lambda x:x[2]-x[3]); \nfor r_ in res[:20]: print(r_)\n",
+ "py_run": 36,
+ "turn": 39
+}

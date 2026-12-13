@@ -1,0 +1,12 @@
+Output of your code (Python run 22 of 300, 1.5 s):
+model.layers.1.mlp.up_proj.weight {'output_only_retention': tensor(10.9148), 'output_then_right_rank8_retention': 0.91246497631073, 'projected_energy': 0.9124648571014404}
+model.layers.2.mlp.up_proj.weight {'output_only_retention': tensor(11.9900), 'output_then_right_rank8_retention': 0.9131437540054321, 'projected_energy': 0.9131436347961426}
+model.layers.17.self_attn.o_proj.weight {'output_only_retention': tensor(9.6408), 'output_then_right_rank8_retention': 0.879172682762146, 'projected_energy': 0.8791730999946594}
+model.layers.18.self_attn.o_proj.weight {'output_only_retention': tensor(10.4939), 'output_then_right_rank8_retention': 0.8454917669296265, 'projected_energy': 0.8454917669296265}
+model.layers.25.self_attn.v_proj.weight {'output_only_retention': tensor(10.1423), 'output_then_right_rank8_retention': 0.8979611992835999, 'projected_energy': 0.8979616165161133}
+model.layers.29.self_attn.v_proj.weight {'output_only_retention': tensor(10.7248), 'output_then_right_rank8_retention': 0.8265005350112915, 'projected_energy': 0.8265005946159363}
+model.layers.30.self_attn.v_proj.weight {'output_only_retention': tensor(10.0825), 'output_then_right_rank8_retention': 0.8824083209037781, 'projected_energy': 0.8824083209037781}
+model.layers.35.mlp.down_proj.weight {'output_only_retention': tensor(9.1453), 'output_then_right_rank8_retention': 0.9171290397644043, 'projected_energy': 0.9171288013458252}
+
+
+[forward passes used: 0 of 3; Python runs used: 22 of 300]

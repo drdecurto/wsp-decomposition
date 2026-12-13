@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Analyze fwd_2 (teacher-forced on gold completions): find tokens where gold is unlikely and what top-k offers instead\nimport numpy as np, json, os\nos.chdir('$WSP_ROOT/wsp/runs/ink2_v5_q8b_p10/work')\nmeta = json.load(open('fwd_2/meta.json'))\nlp = np.load('fwd_2/token_logprobs.npy')   # [n_texts, n_tokens-1]\ntk = np.load('fwd_2/topk_ids.npy')         # [n_texts, n_tokens, k]\ntkp = np.load('fwd_2/topk_logprobs.npy')\nprint(lp.shape, tk.shape, tkp.shape, meta.get('topk'))\nitems = json.load(open('tf_items.json'))\nprint(len(items))\n",
+ "py_run": 252,
+ "turn": 503
+}

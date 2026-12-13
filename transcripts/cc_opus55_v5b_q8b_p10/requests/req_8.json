@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Inspect wrong_answer failures: what form are answers in?\ng=[json.loads(l) for l in open('gen_1.jsonl')]\nprint(g[0].keys())\ngd=df.set_index('id')\nfrom collections import Counter\nfc=Counter()\nfor x in g[:400]:\n    if x.get('correct'): continue\n    fc[x.get('failure') or str(x.get('grade'))[:60]]+=1\nprint(fc.most_common(10))\nk=0\nfor x in g:\n    if not x.get('correct') and k<6:\n        k+=1; print('---',x['id'],gd.loc[x['id']].family, gd.loc[x['id']].view); print(x.get('text', x.get('completion',''))[:350]); print('GOLD',gd.loc[x['id']].gold_response[:250])\n",
+ "py_run": 7,
+ "turn": 8
+}

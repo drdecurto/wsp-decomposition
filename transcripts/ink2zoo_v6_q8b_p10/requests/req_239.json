@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json, os\nwork = os.getcwd()\nfor f in [\"gen_1.jsonl\", \"gen_2_original.jsonl\", \"gen_2_s0.5.jsonl\", \"gen_2_s1.jsonl\", \"gen_2_s2.jsonl\", \"gen_2_s4.jsonl\"]:\n    p = os.path.join(work, f)\n    n = sum(1 for _ in open(p))\n    print(f, n, \"lines\")\nprint()\nprint(open(os.path.join(work, \"sample_ids.json\")).read()[:500])\nprint()\nprint(open(os.path.join(work, \"sweep_ids.json\")).read()[:500])\n",
+ "py_run": 237,
+ "turn": 284
+}

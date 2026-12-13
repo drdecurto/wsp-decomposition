@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import numpy as np, json\nfrom collections import Counter\nids = json.load(open('sample_ids.json'))\ntf = json.load(open('tf_items.json'))\ntf_ids = [it['id'] for it in tf]\nprint(len(ids), len(tf_ids), tf_ids[:5])\ngold = {}\nfor l in open('$WSP_ROOT/wsp/practice_v2/practice.jsonl'):\n    r = json.loads(l)\n    if r['id'] in set(tf_ids):\n        gold[r['id']] = r\nprint(len(gold))\n",
+ "py_run": 63,
+ "turn": 140
+}

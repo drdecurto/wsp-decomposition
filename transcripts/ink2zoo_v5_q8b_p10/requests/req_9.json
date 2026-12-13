@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Analyze zoo adapter deltas: shapes, norms, cross-seed alignment\nimport json, os, math, itertools, collections\nimport numpy as np, torch\nbase='$WSP_ROOT'\nwork=base+'/wsp/runs/ink2zoo_v5_q8b_p10/work'\n# list adapters and tensors from one adapter\nads=ADAPTERS\nprint('adapters', ads)\nfor a in ['v2_random','v2_mined','v3_mined','v4c_8b_s1']:\n    ts=adapter_tensors(a)\n    print(a, len(ts), ts[:5])\n# use v2_random tensor list\nts=adapter_tensors('v2_random')\nprint('n tensors', len(ts))\nprint(sorted(set(x.split('.')[-2]+'.'+x.split('.')[-1] for x in ts)))\n# shapes\nshapes={}\nfor t in ts:\n    B,A,scale=adapter_factors('v2_random', t)\n    shapes[t]=(B.shape, A.shape, scale)\nprint(list(shapes.items())[:3])\n# compute Frobenius norms of deltas per adapter for each tensor type\nnorms={a:{} for a in ads}\nfor a in ads:\n    for t in ts:\n        d=adapter_delta(a,t)  # might be large; 36*... too big? compute in chunks? Let's check memory\n        norms[a][t]=float(d.norm())\nnp.save('/tmp/norms.npy', np.array([[norms[a][t] for t in ts] for a in ads]))\nprint('done norms')\n",
+ "py_run": 8,
+ "turn": 16
+}

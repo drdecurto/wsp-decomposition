@@ -1,0 +1,150 @@
+{
+ "ok": true,
+ "summary": {
+  "type": "sweep",
+  "pass": 6,
+  "edited_tensors": [
+   "model.layers.10.mlp.down_proj.weight",
+   "model.layers.14.mlp.down_proj.weight",
+   "model.layers.18.mlp.down_proj.weight",
+   "model.layers.22.mlp.down_proj.weight",
+   "model.layers.26.mlp.down_proj.weight",
+   "model.layers.6.mlp.down_proj.weight"
+  ],
+  "original": {
+   "n": 128,
+   "accuracy": 0.0859,
+   "standard_error": 0.0248,
+   "by_language": {
+    "ar": 0.091,
+    "ca": 0.111,
+    "de": 0.1,
+    "en": 0.0,
+    "es": 0.0,
+    "eu": 0.0,
+    "fr": 0.0,
+    "it": 0.0,
+    "lb": 0.0,
+    "pt": 0.083,
+    "ru": 0.25,
+    "zh-cn": 0.083,
+    "zh-tw": 0.3
+   },
+   "by_view": {
+    "base": 0.0,
+    "boundary": 0.0,
+    "context_academic": 0.071,
+    "context_business": 0.071,
+    "counterfactual": 0.214,
+    "distractor": 0.133,
+    "expansion": 0.143,
+    "paraphrase": 0.143,
+    "units": 0.0
+   },
+   "mean_completion_tokens": 176.1,
+   "share_cut_at_max_tokens": 0.0391,
+   "failures": {
+    "wrong_facts": 27,
+    "wrong_answer": 79,
+    "wrong_status": 6,
+    "cut_at_max_tokens": 5
+   },
+   "file": "$WSP_ROOT/wsp/runs/cc_opus55_zoo_v5_r8/work/gen_6_original.jsonl"
+  },
+  "strengths": {
+   "0.5": {
+    "accuracy": 0.1016,
+    "failures": {
+     "wrong_answer": 80,
+     "wrong_status": 7,
+     "wrong_facts": 25,
+     "invalid_json": 2,
+     "cut_at_max_tokens": 1
+    },
+    "mean_completion_tokens": 171.8,
+    "by_view": {
+     "base": 0.0,
+     "boundary": 0.071,
+     "context_academic": 0.071,
+     "context_business": 0.071,
+     "counterfactual": 0.214,
+     "distractor": 0.2,
+     "expansion": 0.143,
+     "paraphrase": 0.143,
+     "units": 0.0
+    },
+    "paired": {
+     "n": 128,
+     "difference_edited_minus_original": 0.0156,
+     "standard_error": 0.011,
+     "wrong_to_right": 2,
+     "right_to_wrong": 0
+    },
+    "file": "$WSP_ROOT/wsp/runs/cc_opus55_zoo_v5_r8/work/gen_6_s0.5.jsonl"
+   },
+   "1": {
+    "accuracy": 0.0859,
+    "failures": {
+     "wrong_answer": 77,
+     "cut_at_max_tokens": 3,
+     "wrong_status": 7,
+     "wrong_facts": 28,
+     "invalid_json": 2
+    },
+    "mean_completion_tokens": 181.9,
+    "by_view": {
+     "base": 0.0,
+     "boundary": 0.0,
+     "context_academic": 0.071,
+     "context_business": 0.071,
+     "counterfactual": 0.143,
+     "distractor": 0.2,
+     "expansion": 0.143,
+     "paraphrase": 0.143,
+     "units": 0.0
+    },
+    "paired": {
+     "n": 128,
+     "difference_edited_minus_original": 0.0,
+     "standard_error": 0.0111,
+     "wrong_to_right": 1,
+     "right_to_wrong": 1
+    },
+    "file": "$WSP_ROOT/wsp/runs/cc_opus55_zoo_v5_r8/work/gen_6_s1.jsonl"
+   },
+   "2": {
+    "accuracy": 0.0625,
+    "failures": {
+     "wrong_schema": 26,
+     "wrong_answer": 39,
+     "wrong_status": 8,
+     "cut_at_max_tokens": 18,
+     "wrong_facts": 22,
+     "invalid_json": 7
+    },
+    "mean_completion_tokens": 204.0,
+    "by_view": {
+     "base": 0.0,
+     "boundary": 0.0,
+     "context_academic": 0.071,
+     "context_business": 0.071,
+     "counterfactual": 0.143,
+     "distractor": 0.133,
+     "expansion": 0.143,
+     "paraphrase": 0.0,
+     "units": 0.0
+    },
+    "paired": {
+     "n": 128,
+     "difference_edited_minus_original": -0.0234,
+     "standard_error": 0.0206,
+     "wrong_to_right": 2,
+     "right_to_wrong": 5
+    },
+    "file": "$WSP_ROOT/wsp/runs/cc_opus55_zoo_v5_r8/work/gen_6_s2.jsonl"
+   }
+  }
+ },
+ "type": "forward",
+ "seconds": 206.6
+}

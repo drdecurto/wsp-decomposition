@@ -1,0 +1,70 @@
+Output of your code (Python run 31 of 300, 1.5 s):
+[
+  {
+    "name": "model.layers.34.self_attn.q_proj.weight",
+    "rank": 16,
+    "delta_norm": 0.46765488386154175,
+    "orig_norm": 100.99185943603516,
+    "relative": 0.004630619660019875,
+    "matched_recipe_cosine": 0.6826285719871521
+  },
+  {
+    "name": "model.layers.34.self_attn.k_proj.weight",
+    "rank": 16,
+    "delta_norm": 0.21937991678714752,
+    "orig_norm": 48.14085388183594,
+    "relative": 0.004557042382657528,
+    "matched_recipe_cosine": 0.6838951706886292
+  },
+  {
+    "name": "model.layers.34.self_attn.v_proj.weight",
+    "rank": 16,
+    "delta_norm": 0.22637751698493958,
+    "orig_norm": 64.29425811767578,
+    "relative": 0.0035209599882364273,
+    "matched_recipe_cosine": 0.7983345985412598
+  },
+  {
+    "name": "model.layers.34.self_attn.o_proj.weight",
+    "rank": 16,
+    "delta_norm": 0.49942976236343384,
+    "orig_norm": 111.0127182006836,
+    "relative": 0.004498851951211691,
+    "matched_recipe_cosine": 0.7435618042945862
+  },
+  {
+    "name": "model.layers.35.self_attn.q_proj.weight",
+    "rank": 16,
+    "delta_norm": 0.6271175146102905,
+    "orig_norm": 100.52532196044922,
+    "relative": 0.0062384032644331455,
+    "matched_recipe_cosine": 0.6348603963851929
+  },
+  {
+    "name": "model.layers.35.self_attn.k_proj.weight",
+    "rank": 16,
+    "delta_norm": 0.23961184918880463,
+    "orig_norm": 49.96836853027344,
+    "relative": 0.0047952705062925816,
+    "matched_recipe_cosine": 0.730502188205719
+  },
+  {
+    "name": "model.layers.35.self_attn.v_proj.weight",
+    "rank": 16,
+    "delta_norm": 0.25666168332099915,
+    "orig_norm": 60.29243469238281,
+    "relative": 0.004256946966052055,
+    "matched_recipe_cosine": 0.8021723031997681
+  },
+  {
+    "name": "model.layers.35.self_attn.o_proj.weight",
+    "rank": 16,
+    "delta_norm": 0.6690913438796997,
+    "orig_norm": 104.78020477294922,
+    "relative": 0.006385665386915207,
+    "matched_recipe_cosine": 0.7633044123649597
+  }
+]
+
+
+[forward passes used: 8 of 10; Python runs used: 31 of 300]

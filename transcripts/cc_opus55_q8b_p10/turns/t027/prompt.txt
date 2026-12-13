@@ -1,0 +1,5 @@
+Output of your code (Python run 23 of 300, 0.6 s):
+{'ar': 10, 'ca': 10, 'de': 10, 'en': 10, 'es': 10, 'eu': 10, 'fr': 10, 'it': 10, 'lb': 10, 'pt': 10, 'ru': 10, 'zh-cn': 9, 'zh-tw': 9} {'product': 24, 'energy': 22, 'variance': 22, 'rate': 21, 'affine': 20, 'mean': 19}
+
+
+[forward passes used: 2 of 10; Python runs used: 23 of 300]

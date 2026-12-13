@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import numpy as np, json\ntn = json.load(open('tensor_names.json'))\nv4m = np.load('v4_meannorms.npy'); com = np.load('consensus_meannorms.npy')\nv4s = np.load('v4_sumnorms.npy'); cos_ = np.load('consensus_sumnorms.npy')\norder = np.argsort(-v4m)\nprint('TOP12 by v4_meannorms:')\nfor i in order[:12]:\n    print(tn[i], 'v4m', round(v4m[i],4), 'cons_m', round(com[i],4), 'cons_s', round(cos_[i],3))\n",
+ "py_run": 152,
+ "turn": 180
+}

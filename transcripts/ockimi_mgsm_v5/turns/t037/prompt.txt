@@ -1,0 +1,12 @@
+Output of your code (Python run 28 of 300, 0.3 s):
+rows 1650 keys dict_keys(['id', 'group_id', 'language', 'view', 'family', 'kind', 'split', 'item', 'answer_number', 'semantic_id', 'source', 'prompt', 'gold_response'])
+split [('practice', 1100), ('transfer', 550)]
+view [('base', 1650)]
+language [('bn', 150), ('de', 150), ('en', 150), ('es', 150), ('fr', 150), ('ja', 150), ('ru', 150), ('sw', 150), ('te', 150), ('th', 150), ('zh', 150)]
+family [('mgsm', 1650)]
+expected_status [('None', 1650)]
+sample {'id': '1c2801122a4864e86fa105a2', 'group_id': 'mgsm000', 'language': 'bn', 'view': 'base', 'family': 'mgsm', 'kind': 'mgsm', 'split': 'practice', 'answer_number': 18, 'semantic_id': 'mgsm000:bn', 'source': 'juletxara/mgsm', 'gold_response': 'Answer: 18'}
+group counts 150
+
+
+[forward passes used: 5 of 10; Python runs used: 28 of 300]

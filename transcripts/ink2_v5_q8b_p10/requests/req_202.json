@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json, os\nprint(open('runs/ink2_v5_q8b_p10/work/notes.md').read()[-3000:])\nprint(os.listdir('runs/ink2_v5_q8b_p10/work'))\n",
+ "py_run": 200,
+ "turn": 451
+}

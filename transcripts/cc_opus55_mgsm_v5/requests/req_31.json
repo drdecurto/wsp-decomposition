@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Reconstruct state after handoff: list work folder, show notes and summaries of previous passes\nimport os, json, glob\nW='runs/cc_opus55_mgsm_v5/work'\nprint(sorted(os.listdir(W)))\nprint(open(f'{W}/notes.md').read()[-3000:])\nfor f in sorted(glob.glob(f'{W}/gen_*.jsonl')):\n    rows=[json.loads(l) for l in open(f)]\n    print(f, len(rows), list(rows[0].keys())[:15])\n",
+ "py_run": 28,
+ "turn": 31
+}

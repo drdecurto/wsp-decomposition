@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "tf5 item0: {'id': '15ff2f261941ba06a06c3d38', 'completion': '{\"answer\":{\"hours\":\"5952'}\ntf5 label0: {'class': 'slash', 'target': '/', 'prefix_tail': '{\"answer\":{\"hours\":\"5952'}\nfull n tokens: 265 (meta n=264)\ncompletion n tokens: 9 completion tail: ['5', '9', '5', '2']\nprefix-only n tokens: 256\nprefix tail: ['</think>', '\\n\\n', '', '\\n']\ncomputed decision pos: 264 n-2: 263 n-3: 262\ntokens at dec-2..dec+3: ['2', '', '\\n']\n",
+ "seconds": 0.9
+}

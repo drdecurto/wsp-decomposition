@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Orientation: check existing notes, data stats, zoo descriptions\nimport os, json\nW='runs/cc_opus55_zoo_v5_r2/work'\nprint(open(f'{W}/notes.md').read()[:3000] if os.path.exists(f'{W}/notes.md') else 'no notes')\nprint(os.listdir(W))\nst=json.load(open('$WSP_ROOT/wsp/practice_v2/stats.json'))\nprint(json.dumps(st)[:1500])\nfor a in ADAPTERS: print(a, ZOO_INFO[a]['description'][:200])\nprint(edited())\n",
+ "py_run": 1,
+ "turn": 1
+}

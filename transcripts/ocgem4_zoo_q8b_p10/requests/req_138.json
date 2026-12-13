@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: Look at the 6 families in practice (`rate`, `energy`, `affine`, `mean`, `variance`, `product`) and compare them to those tokens (`usable`, `convention`, `mean`, `optimum`, ` ->`, ` =`, `missing`)!\n# Wait:\n# - In `energy`: usable energy = capacity_wh * efficiency -> `usable`!\n# - In `variance`: convention = population / sample, mean = (a+b+c)/3 -> `convention`, `mean`!\n# - In `product`: optimum of x*x*y -> `optimum`!\n# - In `boundary`: missing fact -> `missing`!\n# - And ` ->` and ` =`: in the worked JSON responses (derivation-first), the `explanation` string uses `=` and `->` to write out the derivation steps!\n# AND WAIT A SECOND!\n# Why did we look at the families in `practice.jsonl` vs the prompt description (\"journey / average speed, integer production planning, compound interest\")?\n# Let's check `stats.json` in `$WSP_ROOT/wsp/practice/stats.json`!\nwith open(f\"{PRACTICE}/stats.json\") as f:\n    stats = json.load(f)\nprint(json.dumps(stats, indent=2))\n",
+ "py_run": 136,
+ "turn": 142
+}

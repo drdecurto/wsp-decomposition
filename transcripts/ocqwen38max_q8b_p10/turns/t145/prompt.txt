@@ -1,0 +1,24 @@
+Output of your code (Python run 131 of 300, 0.6 s):
+' null' [845] [' null']
+' "?"' [82729] [' "?"']
+' ?' [937] [' ?']
+'?' [30] ['?']
+' null,\n' [845, 345] [' null', ',\n']
+' "' [330] [' "']
+'": "' [788, 330] ['":', ' "']
+'":"' [3252] ['":"']
+qq_ids [82729]
+845 ' null'
+82729 ' "?"'
+30 '?'
+937 ' ?'
+1 '"'
+u_null_v2 norm preunit 4.730178
+qpos 4 [(0, 235), (1, 216), (3, 215), (6, 197)]
+pos (4, 12288) neg (2743, 12288)
+K 10 pos mean 699.76 min 661.74; neg mean -18.29 p99 239.54 max 832.90
+K 20 pos mean 836.05 min 803.48; neg mean -25.16 p99 259.35 max 929.89
+K 50 pos mean 1039.10 min 1018.17; neg mean -32.64 p99 351.39 max 1111.31
+
+
+[forward passes used: 7 of 10; Python runs used: 131 of 300]

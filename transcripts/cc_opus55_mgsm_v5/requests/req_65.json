@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# paired sw flips and failure categories per language\neo={r['id']:r for r in o}; ee={r['id']:r for r in e}\nids=[i for i in eo if i in ee]\nimport collections\nfor L in ['sw','te','bn','ru']:\n    s=[i for i in ids if eo[i]['language']==L]\n    w2r=[i for i in s if not eo[i]['correct'] and ee[i]['correct']]\n    r2w=[i for i in s if eo[i]['correct'] and not ee[i]['correct']]\n    print(L,len(s),'w2r',len(w2r),'r2w',len(r2w),collections.Counter(ee[i]['failure'] for i in s), collections.Counter(eo[i]['failure'] for i in s))\nsw_r2w=[i for i in ids if eo[i]['language']=='sw' and eo[i]['correct'] and not ee[i]['correct']]\nfor i in sw_r2w[:5]:\n    print(i, ee[i]['failure'], '| O:', eo[i]['response'][-150:].replace('\\n',' / '), '| E:', ee[i]['response'][-150:].replace('\\n',' / '))\n",
+ "py_run": 59,
+ "turn": 65
+}

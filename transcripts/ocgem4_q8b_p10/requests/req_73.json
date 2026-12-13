@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: Look at the boundary view for each family in English and see how the model fails on boundary vs non-boundary!\nfor fam in [\"affine\", \"energy\", \"mean\", \"product\", \"rate\", \"variance\"]:\n    b_rows = [r for r in gen1 if r[\"family\"] == fam and r[\"view\"] == \"boundary\"]\n    print(f\"=== BOUNDARY {fam} (total {len(b_rows)}, correct {sum(r['correct'] for r in b_rows)}) ===\")\n    print(\"  Failures:\", dict(Counter(r[\"failure\"] for r in b_rows if not r[\"correct\"])))\n    en_b = [r for r in b_rows if r[\"language\"] == \"en\"] or b_rows\n    r = en_b[0]\n    p = practice_by_id[r[\"id\"]]\n    print(\"  USR :\", p[\"prompt\"][1][\"content\"])\n    print(\"  GOLD:\", p[\"gold_response\"])\n    print(\"  PRED:\", r[\"response\"][:300].replace(\"\\n\", \" \"))\n",
+ "py_run": 72,
+ "turn": 77
+}

@@ -1,0 +1,27 @@
+Output of your code (Python run 39 of 300, 2.1 s):
+
+ family
+rectangle n 171 orig 0.591 edit 0.251 WR/RW 7 65
+system n 171 orig 0.515 edit 0.865 WR/RW 74 14
+workrate n 170 orig 0.035 edit 0.118 WR/RW 16 2
+
+ view
+base n 64 orig 0.391 edit 0.281 WR/RW 7 14
+boundary n 64 orig 0.391 edit 0.719 WR/RW 30 9
+context_academic n 64 orig 0.312 edit 0.375 WR/RW 9 5
+context_business n 64 orig 0.344 edit 0.375 WR/RW 12 10
+counterfactual n 64 orig 0.156 edit 0.141 WR/RW 6 7
+distractor n 64 orig 0.438 edit 0.422 WR/RW 10 11
+expansion n 64 orig 0.578 edit 0.578 WR/RW 13 13
+paraphrase n 64 orig 0.438 edit 0.406 WR/RW 10 12
+
+Per-family original failures converted and edited regressions
+rectangle gain origins Counter({'wrong_answer': 7}) loss destinations Counter({'wrong_facts': 31, 'wrong_status': 16, 'wrong_answer': 9, 'invalid_json': 8, 'cut_at_max_tokens': 1})
+system gain origins Counter({'wrong_answer': 48, 'wrong_status': 18, 'wrong_facts': 7, 'cut_at_max_tokens': 1}) loss destinations Counter({'wrong_answer': 6, 'wrong_facts': 5, 'invalid_json': 3})
+workrate gain origins Counter({'wrong_answer': 9, 'wrong_facts': 7}) loss destinations Counter({'wrong_facts': 2})
+
+max reconstruction error 0 tensors 8
+notes finalized
+
+
+[forward passes used: 10 of 10; Python runs used: 39 of 300]

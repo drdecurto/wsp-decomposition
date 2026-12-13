@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Boundary view breakdown: failure types and what model writes for missing facts\nb=g[g['view']=='boundary']\nprint(b.failure.fillna('ok').value_counts().to_dict())\nqcount=0;nullc=0\nfor _,x in b.iterrows():\n    try: f=json.loads(x.response)['facts']\n    except: continue\n    vals=list(f.values()); qcount+=any(v=='?' for v in vals); nullc+=any(v is None for v in vals)\nprint('has ?',qcount,'has null',nullc,'of',len(b))\nfor _,x in b[b.failure=='wrong_answer'].head(3).iterrows(): print(x.family, x.response[:250].replace('\\n',' '))\nfor _,x in b[b.failure=='wrong_status'].head(3).iterrows(): print(x.family, x.response[:250].replace('\\n',' '))\n",
+ "py_run": 23,
+ "turn": 26
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Try loading a single original tensor alone to see the failure\nimport gc, torch\nt='model.layers.0.mlp.down_proj.weight'\nw=load_original(t)\nprint(w.shape, w.dtype, w.element_size()*w.numel()/1e6, 'MB')\ndel w; gc.collect(); print('ok')\n",
+ "py_run": 20,
+ "turn": 28
+}

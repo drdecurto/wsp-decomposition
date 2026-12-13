@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: prior probes isolate a slash-versus-dot rational-formatting failure; inspect the actual sweep and paired results before choosing a final validation set.\nimport os,json,glob\nw=os.getcwd()\nprint(\"files\",sorted(os.listdir(w)))\nfor n in [\"notes.md\",\"gen_3_original.jsonl\",\"gen_3_s-1.jsonl\",\"gen_3_s0.5.jsonl\",\"gen_3_s1.jsonl\",\"gen_3_s2.jsonl\",\"gen_4_original.jsonl\",\"gen_8_original.jsonl\",\"gen_8_edited.jsonl\"]:\n p=os.path.join(w,n)\n if os.path.exists(p):\n  print(\"\\n\",n, \"bytes\",os.path.getsize(p))\n  with open(p) as f:\n   lines=f.readlines()\n  print(\"rows\",len(lines))\n  for line in lines[:2]:\n   d=json.loads(line)\n   print({k:(str(v)[:280] if isinstance(v,(str,list,dict)) else v) for k,v in d.items() if k in (\"summary\",\"metrics\",\"id\",\"correct\",\"grade\",\"text\",\"completion\",\"response\",\"failure\",\"prediction\",\"gold\")})\n",
+ "py_run": 25,
+ "turn": 36
+}

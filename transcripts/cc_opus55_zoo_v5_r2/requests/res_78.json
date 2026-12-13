@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "answer gain at P3 5.999999523162842 var -0.9293611645698547 facts 0.30487683415412903\nrel fro 0.05610888451337814 rank 2\n['model.layers.35.mlp.down_proj.weight'] 512\n",
+ "seconds": 8.1
+}

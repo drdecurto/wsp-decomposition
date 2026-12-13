@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json, collections\nfrom fractions import Fraction\n\nW = \"$WSP_ROOT/wsp/runs/glm53_q8b_p10/work\"\nrows = [json.loads(l) for l in open(W + \"/gen_1.jsonl\")]\n\nP = {}\nwith open(\"$WSP_ROOT/wsp/practice/practice.jsonl\") as f:\n    for line in f:\n        d = json.loads(line)\n        P[d[\"id\"]] = d\n\n# check how often the model's decimal, parsed as rational, actually equals the gold rational\neq = 0\ndiff = 0\nexamples = []\nfor r in rows:\n    gold = P.get(r[\"id\"])\n    if gold is None:\n        continue\n    try:\n        m = json.loads(r[\"response\"])\n        g = json.loads(gold[\"gold_response\"])\n    except Exception:\n        continue\n    ma = m.get(\"answer\")\n    ga = g.get(\"answer\")\n    if not isinstance(ma, dict) or not isinstance(ga, dict):\n        continue\n    # compare values as fractions\n    try:\n        mv = Fraction(str(ma.get(list(ma.keys())[0], \"\")))\n        gv = Fraction(str(ga.get(list(ga.keys())[0], \"\")))\n    except Exception:\n        continue\n    if mv == gv:\n        eq += 1\n    else:\n        diff += 1\n\nprint(f\"model decimal equals gold rational: {eq}\")\nprint(f\"different values: {diff}\")\n",
+ "py_run": 96,
+ "turn": 158
+}

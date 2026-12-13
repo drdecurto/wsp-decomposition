@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json\nwith open(\"practice_ids_128.json\") as f:\n    ids = json.load(f)\nprint(type(ids), len(ids), ids[:3])\n",
+ "py_run": 50,
+ "turn": 68
+}

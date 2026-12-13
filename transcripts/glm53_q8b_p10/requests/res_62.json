@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "Total: 512, Correct: 58\nFailure counts: {'wrong_status': 32, 'wrong_facts': 74, 'wrong_answer': 326, 'cut_at_max_tokens': 19, 'invalid_json': 3}\n\nNumber of failures: 454\n\nBy family:\n  affine: 45\n  energy: 91\n  mean: 87\n  product: 89\n  rate: 61\n  variance: 81\n\nBy view:\n  base: 53\n  boundary: 55\n  context_academic: 54\n  context_business: 55\n  counterfactual: 59\n  distractor: 52\n  expansion: 50\n  paraphrase: 54\n  units: 22\n\nBy language:\n  ar: 36\n  ca: 37\n  de: 41\n  en: 33\n  es: 33\n  eu: 37\n  fr: 38\n  it: 36\n  lb: 36\n  pt: 35\n  ru: 34\n  zh-cn: 30\n  zh-tw: 28\n",
+ "seconds": 0.6
+}

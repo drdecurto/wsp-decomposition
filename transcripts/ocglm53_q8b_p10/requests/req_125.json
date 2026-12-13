@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Inspect tf5 probe texts to understand what contexts the fwd_5 measurements used (esp. fact_missing and vstart).\nimport json\nW='$WSP_ROOT/wsp/runs/ocglm53_q8b_p10/work'\nT5=json.load(open(W+'/tf5_texts.json')); M5=json.load(open(W+'/tf5_meta.json'))\nprint(len(T5), len(M5))\ntags={}\nfor m in M5: tags.setdefault(m.get('tag'),[]).append(m)\nprint({k:len(v) for k,v in tags.items()})\n# show one fact_missing text tail and one vstart text tail\nfor tg in ['fact_missing','vstart_A','intpart','fact_present']:\n    idx=[i for i,m in enumerate(M5) if m.get('tag')==tg][:2]\n    for i in idx:\n        print('=====',tg, M5[i])\n        print(repr(T5[i][-260:]))\n",
+ "py_run": 120,
+ "turn": 136
+}

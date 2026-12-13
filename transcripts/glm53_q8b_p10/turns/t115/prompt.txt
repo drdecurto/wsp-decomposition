@@ -1,0 +1,11 @@
+Output of your code (Python run 66 of 300, 0.9 s):
+SYSTEM PROMPT:
+Solve the problem using the stated assumptions. Return only JSON with status, answer, facts, and explanation. Copy the interpreted facts into facts. Use exact rational strings for numbers. If essential information is missing, use needs_clarification; if no feasible solution exists, infeasible; if the objective has no finite maximum, unbounded. Otherwise use solved. Explain briefly in English. Missing fields are shown as ?. For non-solved statuses answer must be {}.
+Traceback (most recent call last):
+  File "$WSP_ROOT/wsp/h/kernel_server.py", line 82, in run_cell
+    exec(compile(tree, "<cell>", "exec"), G)
+  File "<cell>", line 21, in <module>
+AttributeError: 'str' object has no attribute 'get'
+
+
+[forward passes used: 1 of 10; Python runs used: 66 of 300]

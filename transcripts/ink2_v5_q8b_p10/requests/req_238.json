@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Look at examples of each failing family\nimport json, os\nos.chdir('$WSP_ROOT/wsp/runs/ink2_v5_q8b_p10/work')\nrows = [json.loads(l) for l in open('gen_1.jsonl')]\nseen = {}\nfor r in rows:\n    fam = r['family']\n    if seen.get(fam, 0) < 2:\n        seen[fam] = seen.get(fam, 0) + 1\n        print('='*20, fam, r['view'], r['language'], 'correct:', r['correct'])\n        print(r['response'][:900])\n        print()\n",
+ "py_run": 236,
+ "turn": 487
+}

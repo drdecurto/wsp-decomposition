@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "missfact 180 presfact 70 solfact 50 ansval 40 statuspos 40\n{('missfact', '\":'): 180, ('presfact', '\":'): 70, ('solfact', '\":'): 50, ('ansval', '\\' \"\\''): 40, ('statuspos', '\\' \"\\''): 40}\nstatuspos coverage: [(('needs_clarification', 'es'), 4), (('infeasible', 'ru'), 3), (('infeasible', 'zh-tw'), 3), (('needs_clarification', 'ca'), 2), (('infeasible', 'de'), 2), (('unbounded', 'es'), 2), (('solved', 'fr'), 2), (('needs_clarification', 'zh-cn'), 1), (('needs_clarification', 'pt'), 1), (('needs_clarification', 'ru'), 1), (('needs_clarification', 'fr'), 1), (('infeasible', 'fr'), 1)]\ntexts 380 tokens 95999 max 382\n",
+ "seconds": 1.2
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json, os\nwork = \"$WSP_ROOT/wsp/runs/ink2zoo_v6_q8b_p10/work\"\n# check gen_1 summary\np = os.path.join(work, \"gen_1.jsonl\")\nprint(os.path.getsize(p))\nwith open(p) as f:\n    lines = f.readlines()\nprint(len(lines))\n# print first record keys\nrec = json.loads(lines[0])\nprint(list(rec.keys()))\n",
+ "py_run": 54,
+ "turn": 65
+}

@@ -1,0 +1,12 @@
+Output of your code (Python run 41 of 300, 0.6 s):
+8 |dh| 1.56 |dn| 3.19 cos 0.065 consist 0.767 proj frac-dec 0.21 std 0.77
+12 |dh| 4.17 |dn| 4.2 cos 0.286 consist 0.838 proj frac-dec 1.2 std 1.05
+14 |dh| 7.48 |dn| 4.81 cos 0.295 consist 0.876 proj frac-dec 1.42 std 1.17
+16 |dh| 10.18 |dn| 5.45 cos 0.345 consist 0.866 proj frac-dec 1.88 std 1.7
+18 |dh| 16.12 |dn| 7.34 cos 0.315 consist 0.853 proj frac-dec 2.32 std 2.32
+20 |dh| 22.49 |dn| 15.43 cos 0.344 consist 0.764 proj frac-dec 5.31 std 4.46
+24 |dh| 57.02 |dn| 44.31 cos 0.267 consist 0.668 proj frac-dec 11.81 std 13.75
+28 |dh| 112.5 |dn| 101.82 cos 0.423 consist 0.62 proj frac-dec 43.12 std 29.83
+
+
+[forward passes used: 4 of 10; Python runs used: 41 of 300]

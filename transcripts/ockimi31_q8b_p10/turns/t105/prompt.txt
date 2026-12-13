@@ -1,0 +1,36 @@
+Output of your code (Python run 86 of 300, 0.3 s):
+
+ITEM 0 targets []
+
+ITEM 1 targets [(242, "'null'")]
+ target 242 prediction pos 240 prev '":' top [('status', -0.16, 2829), ('facts', -1.91, 68053), ('f', -10.41, 69), ('fact', -13.91, 33110), ('s', -16.91, 82), ('needs', -17.41, 55245), ('speed', -17.41, 20374), ('reason', -18.41, 19895), (' facts', -18.54, 13064), ('solution', -18.66, 49460), ('errors', -18.91, 7650), ('F', -19.41, 37)]
+ context 'ante.","facts":{"distance_km":null,"duration_h' A9840 0.03515625
+   ? logprob not top20
+   null logprob -1.9102553129196167
+   ?" logprob not top20
+
+ITEM 2 targets [(248, "'null'")]
+ target 248 prediction pos 246 prev '":' top [('status', -0.47, 2829), ('facts', -0.97, 68053), ('f', -13.22, 69), ('fact', -15.85, 33110), (' facts', -20.22, 13064), ('stats', -20.85, 16260), ('state', -21.85, 2454), ('speed', -21.85, 20374), ('F', -21.97, 37), ('errors', -22.1, 7650), ('\tstatus', -22.22, 23847), (' status', -22.47, 2639)]
+ context '{},"facts":{"distance_km":null,"duration_h' A9840 -0.026123047
+   ? logprob not top20
+   null logprob -0.974078893661499
+   ?" logprob not top20
+
+ITEM 3 targets []
+
+ITEM 4 targets [(288, "'null'")]
+ target 288 prediction pos 286 prev '":' top [('4', 0.0, 19), ('3', -19.0, 18), ('5', -20.0, 20), ('0', -25.25, 15), ('1', -26.0, 16), ('2', -26.38, 17), ('7', -26.5, 22), ('","', -26.75, 2198), ('6', -26.75, 21), ('?', -28.62, 45602), ('8', -29.31, 23), ('",', -29.5, 497)]
+ context '":"14","convention":null},"status":"' A9840 -0.14550781
+   ? logprob not top20
+   null logprob 0.0
+   ?" logprob not top20
+
+ITEM 5 targets [(323, "'null'")]
+ target 323 prediction pos 321 prev '":' top [('4', 0.0, 19), ('5', -22.0, 20), ('3', -23.0, 18), ('0', -26.88, 15), ('6', -27.62, 21), ('1', -27.75, 16), ('7', -28.0, 22), ('2', -28.12, 17), ('","', -29.0, 2198), ('8', -29.75, 23), ('?', -32.25, 45602), ('9', -32.25, 24)]
+ context '":"14","convention":null},"status":"' A9840 -0.30078125
+   ? logprob not top20
+   null logprob 0.0
+   ?" logprob not top20
+
+
+[forward passes used: 8 of 10; Python runs used: 86 of 300]

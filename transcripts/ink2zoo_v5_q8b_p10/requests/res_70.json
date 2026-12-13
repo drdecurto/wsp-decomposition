@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "512\nCounter({'wrong_answer': 321, 'wrong_facts': 74, None: 70, 'wrong_status': 32, 'cut_at_max_tokens': 11, 'wrong_schema': 3, 'invalid_json': 1})\nCounter({'boundary': 68, 'paraphrase': 67, 'base': 65, 'distractor': 64, 'expansion': 62, 'counterfactual': 62, 'context_academic': 60, 'context_business': 47, 'units': 17})\nacc 0.13671875\n",
+ "seconds": 0.3
+}

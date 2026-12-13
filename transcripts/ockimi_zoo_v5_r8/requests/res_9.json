@@ -1,0 +1,50 @@
+{
+ "ok": true,
+ "summary": {
+  "type": "generate",
+  "pass": 1,
+  "edited_tensors": [],
+  "original": {
+   "n": 512,
+   "accuracy": 0.168,
+   "standard_error": 0.0165,
+   "by_language": {
+    "ar": 0.149,
+    "ca": 0.137,
+    "de": 0.167,
+    "en": 0.212,
+    "es": 0.186,
+    "eu": 0.043,
+    "fr": 0.091,
+    "it": 0.118,
+    "lb": 0.259,
+    "pt": 0.1,
+    "ru": 0.3,
+    "zh-cn": 0.267,
+    "zh-tw": 0.242
+   },
+   "by_view": {
+    "base": 0.203,
+    "boundary": 0.234,
+    "context_academic": 0.094,
+    "context_business": 0.219,
+    "counterfactual": 0.047,
+    "distractor": 0.141,
+    "expansion": 0.203,
+    "paraphrase": 0.203
+   },
+   "mean_completion_tokens": 166.3,
+   "share_cut_at_max_tokens": 0.0117,
+   "failures": {
+    "cut_at_max_tokens": 6,
+    "wrong_answer": 329,
+    "wrong_facts": 52,
+    "wrong_status": 37,
+    "invalid_json": 2
+   },
+   "file": "$WSP_ROOT/wsp/runs/ockimi_zoo_v5_r8/work/gen_1.jsonl"
+  }
+ },
+ "type": "forward",
+ "seconds": 94.0
+}

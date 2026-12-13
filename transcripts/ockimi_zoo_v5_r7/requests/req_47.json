@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Recover the held-out group split and prior generation summaries so the last pass is a clean paired validation.\nimport os, json, glob\nfrom pathlib import Path\nprint('cwd', os.getcwd())\nprint('group_splits', json.loads((work/'group_splits.json').read_text()))\nbids = json.loads((work/'baseline_ids.json').read_text())\nprint('baseline ids type/len', type(bids), len(bids), 'first', bids[:3] if isinstance(bids,list) else list(bids)[:3])\nfor pattern in ['runs/ockimi_zoo_v5_r7/work/gen*', '$WSP_ROOT/runs/ockimi_zoo_v5_r7/work/gen*', 'runs/ockimi_zoo_v5_r7/work/fwd*']:\n    fs=glob.glob(pattern)\n    print(pattern, len(fs), fs[-5:])\npractice_path='$WSP_ROOT/wsp/practice_v2/practice.jsonl'\nrows=[json.loads(x) for x in open(practice_path)]\nprint('rows',len(rows),'keys',list(rows[0]))\nprint('group count',len(set(r['group_id'] for r in rows)))\n",
+ "py_run": 35,
+ "turn": 62
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Scale for a rank-1 edit on L30 down_proj column 10611 (direct-path estimate)\nprint('rms M',rms[mM].mean(), 'P',rms[mP].mean())\nWd30=load_original('model.layers.30.mlp.down_proj.weight')\ncol=Wd30[:,10611]; print('col norm',col.norm().item(), 'col\u00b7dvec',(col@dvec).item(), 'dvec norm', dvec.norm().item())\n# direct contribution of this neuron at M: act*col\u00b7dvec/rms\nprint('direct contrib M', (47*(col@dvec)/rms[mM].mean()).item())\n",
+ "py_run": 28,
+ "turn": 30
+}

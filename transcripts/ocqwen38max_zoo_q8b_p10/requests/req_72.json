@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: previous code created nested work/runs paths; locate json files exactly.\nimport os\nbase=\"$WSP_ROOT/wsp/runs/ocqwen38max_zoo_q8b_p10/work\"\nfor root,dirs,files in os.walk(base):\n    if \".kq\" in root: continue\n    for f in files:\n        p=os.path.join(root,f)\n        print(p.replace(\"$WSP_ROOT/wsp/\",\"\"), os.path.getsize(p))\n",
+ "py_run": 68,
+ "turn": 73
+}

@@ -1,0 +1,29 @@
+{
+ "ok": true,
+ "summary": {
+  "n_texts": 1000,
+  "total_tokens": 283447,
+  "mean_token_logprob": null,
+  "files": [
+   "topk_ids.npy",
+   "topk_logprobs.npy",
+   "mlp_act_L35.npy"
+  ],
+  "type": "teacher_forced",
+  "pass": 9,
+  "model": "edited",
+  "edited_tensors": [
+   "model.layers.22.mlp.gate_proj.weight",
+   "model.layers.29.mlp.gate_proj.weight",
+   "model.layers.30.mlp.gate_proj.weight",
+   "model.layers.30.self_attn.o_proj.weight",
+   "model.layers.34.mlp.gate_proj.weight",
+   "model.layers.35.mlp.down_proj.weight",
+   "model.layers.35.mlp.gate_proj.weight",
+   "model.layers.35.self_attn.o_proj.weight"
+  ],
+  "folder": "$WSP_ROOT/wsp/runs/cc_opus55_zoo_v5_r4/work/fwd_9"
+ },
+ "type": "forward",
+ "seconds": 28.5
+}

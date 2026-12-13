@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# check render helper\nimport inspect\nprint(inspect.getsource(render)[:800])\n",
+ "py_run": 51,
+ "turn": 60
+}

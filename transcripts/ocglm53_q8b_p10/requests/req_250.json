@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Mine fwd_5/fwd_6 topk: contest margins at (a) missing-fact colon: 'null' vs '\"?\"',\n# (b) key-slot: facts/answer/explanation, (c) status: s/ne/un/in, (d) vstart digits\nimport json, numpy as np, collections\nW='$WSP_ROOT/wsp/runs/ocglm53_q8b_p10/work'\ndef tid(s):\n    e=tok.encode(s).ids\n    return e[0] if len(e)==1 else None\nIDS={'null':tid('null'),' null':tid(' null'),'null,':None,'\"?\"':None}\nfor s in [' null','null','\"?','\"','?',' ?','facts','answer','explanation','ex','s','ne','un','in','so','/','.',' \"','\"]:\n    print(repr(s), tok.encode(s).ids if s else None)\n",
+ "py_run": 244,
+ "turn": 283
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Locate the work folder: path is relative to a different cwd\nimport os, glob\nprint(os.getcwd())\nprint([k for k in globals() if k.isupper()][:40])\nprint(glob.glob('$WSP_ROOT/**/cc_opus55_v5_q8b_p10/work', recursive=True)[:5])\n",
+ "py_run": 54,
+ "turn": 62
+}

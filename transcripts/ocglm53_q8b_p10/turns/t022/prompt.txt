@@ -1,0 +1,67 @@
+Output of your code (Python run 19 of 300, 0.9 s):
+==== variance base zh-cn (tok=131) ====
+U: ?? [1854, 15, 73] ???????population?population ?? n?sample ?? n-1???????????????? | JSON answer keys: variance. JSON facts keys: a, b, c, convention. | Canonical facts units: km, h, Wh, W. Missing facts: 
+R: {
+  "status": "solved",
+  "answer": {
+    "variance": "1266.6666666666666"
+  },
+  "facts": {
+    "a": "1854",
+    "b": "15",
+    "c": "73",
+    "convention": "population"
+  },
+  "explanation": "????????? population ?????? n??????????????????????????????????"
+}
+
+==== product base lb (tok=287) ====
+U: Maxim?ier x*x*y ?nner der Bed?ngung x+y=913. Ber?ich: nonnegative. nonnegative heescht x,y>=0; real erlaabt all reell x,y. G?ff x, y a maximum un, wann de Maximum endlech ass. | JSON answer keys: x, y, 
+R: {
+  "status": "solved",
+  "answer": {
+    "x": "608.6666666666667",
+    "y": "304.3333333333333",
+    "maximum": "371111.1111111111"
+  },
+  "facts": {
+    "total": "913",
+    "domain": "real"
+  },
+  "explanation": "Zum Maxim?ieren vun x*x*y mat der Bed?ngung x + y = 913, kann een y als 913 - x ausdr?cken an d'Funktioun x*x*(913 - x) maxim?ieren. D?s Funktioun ass en Polynom vun der Driit Grad, an se huet en Maximum an der St?llung vun der Ableitung. D'Kriterien fir d'Optimierung ginn erf?llt, an de W?ert vun x an y sinn positiv an er?lfung. D'Kriterien fir d'Optimierung ginn erf?llt, an de W?ert vun x an y sinn positiv an er?lfung."
+}
+
+==== energy base zh-cn (tok=162) ====
+U: ??????? 15290 Wh?????? 4/5?????? 9 W?????????? | JSON answer keys: hours. JSON facts keys: capacity_wh, watts, efficiency. | Canonical facts units: km, h, Wh, W. Missing facts: null.
+R: {
+  "status": "solved",
+  "answer": {
+    "hours": "640"
+  },
+  "facts": {
+    "capacity_wh": "15290",
+    "watts": "9",
+    "efficiency": "4/5"
+  },
+  "explanation": "????? 15290 Wh?????? 4/5???????? 15290 * 4/5 = 12232 Wh?????? 9 W???????? 12232 / 9 = 1359.111...??????? 1359 ???"
+}
+
+==== mean base pt (tok=136) ====
+U: Calcula a m?dia ponderada de a=1811 com peso 66 e b=11 com peso 2. | JSON answer keys: mean. JSON facts keys: a, b, weight_a, weight_b. | Canonical facts units: km, h, Wh, W. Missing facts: null.
+R: {
+  "status": "solved",
+  "answer": {
+    "mean": 1805.5
+  },
+  "facts": {
+    "a": 1811,
+    "b": 11,
+    "weight_a": 66,
+    "weight_b": 2
+  },
+  "explanation": "A m?dia ponderada ? calculada somando os produtos de cada valor pelo seu peso e dividindo pelo total dos pesos. (1811*66 + 11*2) / (66 + 2) = 1805.5."
+}
+
+
+
+[forward passes used: 1 of 10; Python runs used: 19 of 300]

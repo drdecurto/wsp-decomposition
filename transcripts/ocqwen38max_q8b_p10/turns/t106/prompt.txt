@@ -1,0 +1,9 @@
+Output of your code (Python run 99 of 300, 0.6 s):
+lm_head shape: torch.Size([151936, 4096])
+norm dir_null_vs_q: 2.360417604446411
+norm dir_slash_vs_dot: 1.533016562461853
+layer 34 down_proj shape: torch.Size([4096, 12288])
+layer 35 down_proj shape: torch.Size([4096, 12288])
+
+
+[forward passes used: 5 of 10; Python runs used: 99 of 300]

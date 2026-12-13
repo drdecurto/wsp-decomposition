@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json, os, torch\nprint(CONFIG.keys() if isinstance(CONFIG, dict) else CONFIG)\nprint(len(NAMES))\nfor i,n in enumerate(NAMES):\n    if i<30: print(n)\nprint('...')\nfor n in NAMES:\n    if 'norm' in n and 'model.norm' in n: print(n)\n",
+ "py_run": 147,
+ "turn": 326
+}

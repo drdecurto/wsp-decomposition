@@ -1,0 +1,1 @@
+I’ll compare both arithmetic precisions, then save the closest reconstruction rather than tune it against new task performance.

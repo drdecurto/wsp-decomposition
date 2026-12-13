@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "A [('\\n\\n', 160)]\nB [('\\n\\n', 160)]\nC [('\\n\\n', 156), ('\\n', 4)]\nD [('\\n\\n', 135), ('\\n', 25)]\nE [('\\n\\n', 160)]\nA: mean lp answer -99.0 ex -99.0 facts -99.0\nCounter({'solved': 144, 'needs_clarification': 11, 'unbounded': 3, 'infeasible': 2})\n",
+ "seconds": 0.6
+}

@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "wrong_answer rows: 326\ncases where model gave wrong numeric value: 0\ncases where model failed to parse: 326\n\n--- family=variance view=expansion lang=ar\nmodel answer: {'variance': '16624.666666666666'}\ngold answer: {'variance': '58526'}\n\n--- family=affine view=context_business lang=ar\nmodel answer: {'x': '10311.666666666666'}\ngold answer: {'x': '30935/3'}\n\n--- family=variance view=base lang=fr\nmodel answer: {'variance': '113333.44444444444'}\ngold answer: {'variance': '3474398/9'}\n\n--- family=variance view=paraphrase lang=eu\nmodel answer: {'variance': 15603.666666666668}\ngold answer: {'variance': '301574/9'}\n\n--- family=energy view=distractor lang=it\nmodel answer: {'hours': '38.08'}\ngold answer: {'hours': '1888/25'}\n",
+ "seconds": 0.9
+}

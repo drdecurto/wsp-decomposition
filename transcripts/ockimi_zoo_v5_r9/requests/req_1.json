@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Inspect the task configuration, practice data, and available adapters before forming a hypothesis.\nimport os, json, glob, numpy as np, pandas as pd\nbase='$WSP_ROOT'\nwork=f'{base}/wsp/runs/ockimi_zoo_v5_r9/work'\nprint('work exists',os.path.isdir(work), 'contents',os.listdir(work)[:20])\nprint('CONFIG',CONFIG)\nprint('ADAPTERS',ADAPTERS)\nprint('ZOO_INFO',json.dumps(ZOO_INFO,indent=2)[:8000])\nprint('stats',open(f'{base}/wsp/practice_v2/stats.json').read()[:4000])\nrows=[json.loads(x) for x in open(f'{base}/wsp/practice_v2/practice.jsonl')]\nprint('nrows',len(rows),'keys',rows[0].keys())\nprint('example',json.dumps(rows[0],ensure_ascii=False)[:5000])\nprint('names count',len(NAMES),'sample',NAMES[:25])\nos.makedirs(work,exist_ok=True)\n",
+ "py_run": 1,
+ "turn": 1
+}

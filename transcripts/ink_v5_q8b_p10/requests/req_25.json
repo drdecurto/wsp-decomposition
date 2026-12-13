@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import torch, os, json\nwork=\"$WSP_ROOT/wsp/runs/ink_v5_q8b_p10/work\"\norig = load(\"model.layers.30.mlp.down_proj.weight\")\nedit = orig.clone()\nedit[:1024] += 0.3\nsave_edit(\"model.layers.30.mlp.down_proj.weight\", edit)\nwith open(os.path.join(work,\"edit_info30.json\"),\"w\") as f: json.dump({\"name\":\"model.layers.30.mlp.down_proj.weight\",\"method\":\"add 0.3 to first 1024 dims\"}, f)\nprint(\"saved layer 30 mlp down edit\")\n",
+ "py_run": 21,
+ "turn": 26
+}

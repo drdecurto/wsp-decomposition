@@ -1,0 +1,16 @@
+Output of your code (Python run 56 of 300, 0.6 s):
+repair pool 33 Counter({('affine', False, True): 17, ('energy', False, True): 8, ('mean', False, True): 7, ('rate', False, True): 1})
+chosen
+82794533fb12c4bc2e03e839 affine ar 42197/27 1562.8518518518518 (False, True)
+49e1d6a12a08dd9df275f255 affine ar 62931/23 273.6130434782609 (False, True)
+2a350497db06a260525920bb affine ar 112768/47 239 (False, True)
+3591edffedb2ca617baffc1b affine ca 19909/49 406.2857142857143 (False, True)
+fe2cd85d739b0ad00155167e affine ca 64898/43 15092.558139534884 (False, True)
+bb3f93c05b0e1c3623a685e9 affine ca 30174/25 1207 (False, True)
+3179fccd0904ea3153022b0a affine ca 93931/33 2846.393939393939 (False, True)
+362170eb640f8809b80f836c affine en 15296/39 40 (False, True)
+tokens 4145 [255, 254, 273, 271, 257, 254, 251, 249, 274, 274, 285, 284, 274, 273, 210, 207]
+final texts saved 16
+
+
+[forward passes used: 7 of 10; Python runs used: 56 of 300]

@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "compact 64 ['{\"', 'answer', '\":{\"', 'speed', '_k', 'mh', '\":\"', '4', '5', '5', '0', '/']\nbest (16, 288)\npretty 90 ['{?', '?', '?\"', 'answer', '\":', '?{?', '???', '?\"', 'speed', '_k', 'mh', '\":']\nbest (5, 283)\npretty_sorted 90 ['{?', '?', '?\"', 'answer', '\":', '?{?', '???', '?\"', 'speed', '_k', 'mh', '\":']\nbest (5, 283)\norder_status 84 ['{?', '?', '?\"', 'status', '\":', '?\"', 's', 'olved', '\",?', '?', '?\"', 'answer']\nbest (5, 275)\nsystem tail . Kopiatu interpretatutako datuak facts eremuan. Erabili kate arrazional zehatzak zenbakietarako. Funtsezko informazioa falta bada, erabili needs_clarification; soluzio bideragarririk ez badago, infeasible; helburuak maximo finiturik ez badu, unbounded. Bestela erabili solved. Azaldu laburki euskaraz. Falta diren datuak ? ikurrarekin adierazten dira. status solved ez bada, answer {} izan behar da.\ngold full {\"answer\":{\"speed_kmh\":\"4550/3\"},\"explanation\":\"Emaitza adierazitako datu eta murrizketetatik ondorioztatzen da.\",\"facts\":{\"distance_km\":\"18200\",\"duration_h\":\"12\"},\"status\":\"solved\"}\n",
+ "seconds": 0.3
+}

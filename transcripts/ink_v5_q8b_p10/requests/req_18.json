@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import torch, json, os\nnames = []\nwith open(\"$WSP_ROOT/models/Qwen3-8B/config.json\") as f: cfg=json.load(f)\n# Load all names from safetensors index if exists\nidx_path = \"$WSP_ROOT/models/Qwen3-8B/model.safetensors.index.json\"\nif os.path.exists(idx_path):\n    with open(idx_path) as f: idx=json.load(f)\n    names = list(idx[\"weight_map\"].keys())\n    print(\"safetensors index names:\", len(names))\n# Show some MLP and attention names\nfor n in sorted(names)[:20]:\n    print(n)\nprint(\"... attention/head keys\")\nfor n in sorted(names):\n    if \"attention\" in n or \"mlp\" in n:\n        if \"norm\" in n or \"proj\" in n or \"down\" in n or \"gate\" in n or \"up\" in n:\n            pass  # just list a sample\n# Instead, list all keys containing 'down_proj' or 'o_proj'\nsample = [n for n in names if \"down_proj\" in n or \"o_proj\" in n]\nprint(\"sample proj shapes:\", len(sample))\nfor s in sample[:8]: print(s)\n",
+ "py_run": 16,
+ "turn": 19
+}

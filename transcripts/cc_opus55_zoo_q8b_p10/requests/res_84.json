@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "1.0 test pos 0.58 neg -0.42 train pos 0.58 neg -0.42 bias-free norm 0.114\n10.0 test pos 0.60 neg -0.41 train pos 0.59 neg -0.40 bias-free norm 0.097\n100.0 test pos 0.61 neg -0.38 train pos 0.61 neg -0.38 bias-free norm 0.080\nmean-diff key: P 177.12 F 179.19 N -78.66\n",
+ "seconds": 24.3
+}

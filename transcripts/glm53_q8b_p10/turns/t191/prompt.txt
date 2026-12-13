@@ -1,0 +1,54 @@
+Output of your code (Python run 119 of 300, 0.9 s):
+Number of correct responses: 58
+
+Sample correct responses:
+  {
+  "status": "solved",
+  "answer": {
+    "speed_kmh": "1571"
+  },
+  "facts": {
+    "distance_km": "15710",
+    "duration_h": "10"
+  },
+  "explanation": "La velocitat mitjana es calcula dividint la dist?ncia recorreguda entre el temps transcorregut. En aquest cas, 15710 km dividits per 10 hores dona
+
+  {
+  "status": "solved",
+  "answer": {
+    "speed_kmh": "712.8"
+  },
+  "facts": {
+    "distance_km": "17820",
+    "duration_h": "25"
+  },
+  "explanation": "La vitesse moyenne est calcul?e en divisant la distance parcourue par la dur?e du trajet. 17820 km divis? par 25 heures ?gale 712,8 km/h."
+}
+
+  {
+  "status": "solved",
+  "answer": {
+    "x": 845
+  },
+  "facts": {
+    "a": 30,
+    "b": 25350
+  },
+  "explanation": "A equa??o a*x = b pode ser resolvida para x dividindo ambos os lados por a. Com a = 30 e b = 25350, x = 25350 / 30 = 845."
+}
+
+
+wrong_answer total: 326
+
+Same rational value (format issue only): 10
+Different rational value (arithmetic error): 314
+
+Examples of format issues:
+  gold: 400/31 | model: 12.903225806451614
+  gold: 140/11 | model: 12.7272727273
+  gold: 93931/33 | model: 2846.393939393939
+  gold: 38703/13 | model: 2977.153846153846
+  gold: 20381/42 | model: 485.2619047619
+
+
+[forward passes used: 1 of 10; Python runs used: 119 of 300]

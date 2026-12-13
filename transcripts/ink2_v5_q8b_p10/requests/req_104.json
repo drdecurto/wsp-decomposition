@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import os, json\nW = \"$WSP_ROOT/wsp/runs/ink2_v5_q8b_p10/work\"\nmeta = json.load(open(W+\"/fwd_2/meta.json\"))\nprint(type(meta))\nprint(json.dumps(meta, indent=1)[:3000])\n",
+ "py_run": 102,
+ "turn": 280
+}

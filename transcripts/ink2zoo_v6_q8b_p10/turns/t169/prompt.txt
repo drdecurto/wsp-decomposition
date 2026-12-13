@@ -1,0 +1,10 @@
+Output of your code (Python run 140 of 300, 0.9 s):
+rate ar units | answer: {"speed_kmh": "6175/22"}
+product lb counterfactual | answer: {"maximum": "17132394496/27", "x": "3248/3", "y": "1624/3"}
+variance ca base | answer: {"variance": "7766078/9"}
+energy ru base | answer: {"hours": "12288/41"}
+variance ru expansion | answer: {"variance": "1680758/9"}
+variance zh-tw expansion | answer: {"variance": "174056"}
+
+
+[forward passes used: 2 of 10; Python runs used: 140 of 300]

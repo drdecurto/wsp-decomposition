@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "ERR this path is outside the files of the task: $WSP_ROOT/wsp/practice_v2\n$WSP_ROOT/wsp/practice (21671, 12) ['family', 'group_id', 'id', 'kind', 'language', 'prompt', 'semantic_id', 'source', 'split', 'view', 'world', 'gold_response']\n{'rate': 3978, 'energy': 3861, 'affine': 3536, 'mean': 3432, 'variance': 3432, 'product': 3432}\n640\n",
+ "seconds": 0.6
+}

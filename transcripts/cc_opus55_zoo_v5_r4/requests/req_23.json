@@ -1,0 +1,9 @@
+{
+ "type": "forward",
+ "spec": {
+  "type": "generate",
+  "problems_file": "probe_ids.json"
+ },
+ "pass": 1,
+ "turn": 25
+}

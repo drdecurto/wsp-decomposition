@@ -1,0 +1,75 @@
+Output of your code (Python run 10 of 300, 0.6 s):
+correct by family             n       acc
+family                 
+affine     82  0.560976
+energy     71  0.056338
+mean       81  0.000000
+product    78  0.000000
+rate       98  0.367347
+variance  102  0.000000
+cross family/failure
+col_0     correct  cut_at_max_tokens  invalid_json  wrong_answer  wrong_facts  wrong_status
+row_0                                                                                      
+affine         46                  0             0            29            0             7
+energy          4                  1             0            63            3             0
+mean            0                  1             1            61            6            12
+product         0                  2             1            41           22            12
+rate           36                  0             0            58            4             0
+variance        0                  2             0            77           17             6
+wrong answer subcategories Counter({('variance', 'decimal_string'): 65, ('mean', 'decimal_string'): 52, ('rate', 'decimal_string'): 38, ('energy', 'arithmetic_or_other'): 30, ('energy', 'decimal_string'): 22, ('product', 'product_model'): 20, ('affine', 'decimal_string'): 18, ('rate', 'numeric_json_answer'): 14, ('product', 'decimal_string'): 13, ('energy', 'numeric_json_answer'): 11, ('variance', 'numeric_json_answer'): 11, ('product', 'numeric_json_answer'): 8, ('mean', 'numeric_json_answer'): 7, ('rate', 'arithmetic_or_other'): 6, ('affine', 'numeric_json_answer'): 6, ('affine', 'arithmetic_or_other'): 5, ('mean', 'arithmetic_or_other'): 2, ('variance', 'arithmetic_or_other'): 1})
+
+ ('rate', 'numeric_json_answer') eu base
+prompt Tren batek 1630 km egiten ditu 44 ordutan. Kalkulatu bere batez besteko abiadura km/h-tan. JSON answer keys: speed_kmh. JSON facts keys: distance_km, duration_h. Canonical facts units: km, h, Wh, W. Missing facts: null.
+gold {"answer":{"speed_kmh":"815/22"},"explanation":"Emaitza adierazitako datu eta murrizketetatik ondorioztatzen da.","facts":{"distance_km":"1630","duration_h":"44"},"status":"solved"}
+out {   "status": "solved",   "answer": {     "speed_kmh": 37.045   },   "facts": {     "distance_km": 1630,     "duration_h": 44   },   "explanation": "Batez besteko abiadura kalkulatzeko, distantzia zehaztu behar da km-tan eta denbora ordu-tan. Abiadura = distantzia / denbora. 1630 km / 44 h = 37.045 km/h." }
+
+ ('energy', 'arithmetic_or_other') lb base
+prompt Eng Batterie huet 10980 Wh, en notzbaren Undeel vun 4/5 an eng konstant Laascht vun 30 W. Berechent d'Betribsdauer a Stonnen. JSON answer keys: hours. JSON facts keys: capacity_wh, watts, efficiency. Canonical facts units: km, h, Wh, W. Missing facts: null.
+gold {"answer":{"hours":"1464/5"},"explanation":"D'Resultat erg?tt sech aus den uginnene Donn?e?n a Bed?ngungen.","facts":{"capacity_wh":"10980","efficiency":"4/5","watts":"30"},"status":"solved"}
+out {   "status": "solved",   "answer": {     "hours": "732"   },   "facts": {     "capacity_wh": "10980",     "watts": "30",     "efficiency": "4/5"   },   "explanation": "De Batterie huet e Total vun 10980 Wh. De Notzbare Undeel ass 4/5, also 10980 * 4/5 = 8784 Wh. De Notzbare Undeel g?tt mat 30 W laascht, also 8784 / 30 = 292.8 Stonnen. D'Betribsdauer ass 292.8 Stonnen. D'Kuerzform ass 732 Stonnen." }
+
+ ('variance', 'decimal_string') zh-cn base
+prompt ?? [117, 16, 21] ???????population?population ?? n?sample ?? n-1???????????????? JSON answer keys: variance. JSON facts keys: a, b, c, convention. Canonical facts units: km, h, Wh, W. Missing facts: null.
+gold {"answer":{"variance":"19442/9"},"explanation":"??????????????","facts":{"a":"117","b":"16","c":"21","convention":"population"},"status":"solved"}
+out {   "status": "solved",   "answer": {     "variance": "105.5"   },   "facts": {     "a": "117",     "b": "16",     "c": "21",     "convention": "population"   },   "explanation": "???????? population ?????? n??????????????????????????????????" }
+
+ ('product', 'product_model') es base
+prompt Maximiza x*x*y sujeto a x+y=1898. Dominio: nonnegative. nonnegative significa x,y>=0; real permite cualquier x,y real. Devuelve x, y y maximum si existe m?ximo finito. JSON answer keys: x, y, maximum. JSON facts keys: total, domain. Canonical facts units: km, h, Wh, W. Missing facts: null.
+gold {"answer":{"maximum":"27349451168/27","x":"3796/3","y":"1898/3"},"explanation":"El resultado se obtiene de los datos y las restricciones indicados.","facts":{"domain":"nonnegative","total":"1898"},"status":"solved"}
+out {   "status": "solved",   "answer": {     "x": "949",     "y": "949",     "maximum": "900500011"   },   "facts": {     "total": "1898",     "domain": "nonnegative"   },   "explanation": "Se maximiza la funci?n x*x*y con la restricci?n x + y = 1898. Al sustituir y = 1898 - x en la funci?n, se obtiene una funci?n cuadr?tica en x, que alcanza su m?ximo en el punto medio de la restricci?n, es decir, x = y = 949. El valor m?ximo es 949*949*949 = 900500011." }
+
+ ('product', 'numeric_json_answer') eu base
+prompt Maximizatu x*x*y, x+y=1137 baldintzapean. Eremua: nonnegative. nonnegative esan nahi du x,y>=0; real esan nahi du x,y erreal edozein. Itzuli x, y eta maximum, maximoa finitua bada. JSON answer keys: x, y, maximum. JSON facts keys: total, domain. Canonical facts units: km, h, Wh, W. Missing facts: nu
+gold {"answer":{"maximum":"217759756","x":"758","y":"379"},"explanation":"Emaitza adierazitako datu eta murrizketetatik ondorioztatzen da.","facts":{"domain":"nonnegative","total":"1137"},"status":"solved"}
+out {   "status": "solved",   "answer": {     "x": 1137,     "y": 0,     "maximum": 1293069   },   "facts": {     "total": 1137,     "domain": "nonnegative"   },   "explanation": "Problema maximizatu behar dugu x*x*y, x+y=1137 baldintzapean. x eta y nonnegative direla jakin dugu. Ekuazioa x + y = 1137 izan arren, y = 1137 - x izango da. Honek x*x*(1137 - x) funtzioa sortuko du. Funtzio hori maximizatzeko, x = 1137 izango da, eta y = 0 izango da. Honek x*x*y = 1137*1137*0 = 0 izango da. Baina, x = 1137, y = 0 izan arren, x*x*y = 0 da, eta hau da max
+
+ ('energy', 'numeric_json_answer') pt base
+prompt Uma bateria tem 15290 Wh, fra??o utiliz?vel 4/5 e carga constante de 9 W. Calcula as horas de funcionamento. JSON answer keys: hours. JSON facts keys: capacity_wh, watts, efficiency. Canonical facts units: km, h, Wh, W. Missing facts: null.
+gold {"answer":{"hours":"12232/9"},"explanation":"O resultado decorre dos dados e restri??es indicados.","facts":{"capacity_wh":"15290","efficiency":"4/5","watts":"9"},"status":"solved"}
+out {   "status": "solved",   "answer": {     "hours": 84.8888888889   },   "facts": {     "capacity_wh": 15290,     "watts": 9,     "efficiency": 0.8   },   "explanation": "A capacidade ?til da bateria ? calculada como 15290 * 4/5 = 12232 Wh. Dividindo essa capacidade ?til pela pot?ncia constante de 9 W, obtemos 12232 / 9 ? 1359.1111 horas de funcionamento." }
+
+ ('mean', 'decimal_string') it base
+prompt Calcola la media ponderata di a=1811 con peso 66 e b=11 con peso 2. JSON answer keys: mean. JSON facts keys: a, b, weight_a, weight_b. Canonical facts units: km, h, Wh, W. Missing facts: null.
+gold {"answer":{"mean":"29887/17"},"explanation":"Il risultato segue dai dati e dai vincoli indicati.","facts":{"a":"1811","b":"11","weight_a":"66","weight_b":"2"},"status":"solved"}
+out {   "status": "solved",   "answer": {     "mean": "1807.5"   },   "facts": {     "a": "1811",     "b": "11",     "weight_a": "66",     "weight_b": "2"   },   "explanation": "La media ponderata si calcola moltiplicando ogni valore per il suo peso, sommando i risultati e dividendo per la somma dei pesi. (1811 * 66 + 11 * 2) / (66 + 2) = 1807.5." }
+
+ ('rate', 'decimal_string') ar base
+prompt ???? ???? 5330 ?? ???? 9 ????. ???? ????? ????? ????? ??/????. JSON answer keys: speed_kmh. JSON facts keys: distance_km, duration_h. Canonical facts units: km, h, Wh, W. Missing facts: null.
+gold {"answer":{"speed_kmh":"5330/9"},"explanation":"???? ??????? ?? ???????? ??????? ????????.","facts":{"distance_km":"5330","duration_h":"9"},"status":"solved"}
+out {   "status": "solved",   "answer": {     "speed_kmh": "592.2222222222222"   },   "facts": {     "distance_km": "5330",     "duration_h": "9"   },   "explanation": "?? ???? ????? ?????? ????? ??????? (5330 ??) ??? ????? (9 ?????) ????? 592.2222222222222 ??/????." }
+
+ ('affine', 'arithmetic_or_other') lb base
+prompt L?is a*x=b an de reellen Zuelen: a=49, b=19908. G?ff en eenzegaartege W?ert fir x un oder stell fest, datt keng eendeiteg L?isung best?mmt ass. JSON answer keys: x. JSON facts keys: a, b. Canonical facts units: km, h, Wh, W. Missing facts: null.
+gold {"answer":{"x":"2844/7"},"explanation":"D'Resultat erg?tt sech aus den uginnene Donn?e?n a Bed?ngungen.","facts":{"a":"49","b":"19908"},"status":"solved"}
+out {   "status": "solved",   "answer": {     "x": "406"   },   "facts": {     "a": "49",     "b": "19908"   },   "explanation": "De Gleichung a*x = b kann mat a = 49 an b = 19908 gel?st ginn. Fuer x g?tt de W?ert 19908 / 49 = 406, wat en eenzegaartege L?isung ass." }
+
+ ('affine', 'decimal_string') ca base
+prompt Resol a*x=b en els reals: a=35, b=495. Retorna un valor ?nic de x o indica que no es determina una soluci? ?nica. JSON answer keys: x. JSON facts keys: a, b. Canonical facts units: km, h, Wh, W. Missing facts: null.
+gold {"answer":{"x":"99/7"},"explanation":"El resultat s'obt? de les dades i les restriccions indicades.","facts":{"a":"35","b":"495"},"status":"solved"}
+out {   "status": "solved",   "answer": {     "x": "14.142857142857142"   },   "facts": {     "a": "35",     "b": "495"   },   "explanation": "L'equaci? a*x = b es resol dividint b entre a. Amb a = 35 i b = 495, la soluci? ?s x = 495 / 35 = 14.142857142857142." }
+
+ ('mean', 'numeric_json_answer') pt base
+prompt Calcula a m?dia ponderada de a=1677 com peso 71 e b=37 com peso 2. JSON answer keys: mean. JSON facts keys: a, b, weight_a,
+[output cut at 10,000 characters]
+
+[forward passes used: 1 of 10; Python runs used: 10 of 300]

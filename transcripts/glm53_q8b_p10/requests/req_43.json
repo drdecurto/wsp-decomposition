@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Now look at correct examples to understand what a correct answer looks like\nimport json, collections\nfrom fractions import Fraction\n\nWORK = \"$WSP_ROOT/wsp/runs/glm53_q8b_p10/work\"\n\npractice_path = \"$WSP_ROOT/wsp/practice/practice.jsonl\"\npractice = {}\nwith open(practice_path) as f:\n    for line in f:\n        r = json.loads(line)\n        practice[r[\"id\"]] = r\n\ngen_data = []\nwith open(WORK + \"/gen_1.jsonl\") as f:\n    for line in f:\n        gen_data.append(json.loads(line))\n\n# Show 3 correct examples in full detail\ncorrect_examples = [r for r in gen_data if r[\"correct\"]]\n\nfor i, r in enumerate(correct_examples[:3]):\n    resp = json.loads(r[\"response\"])\n    ga = json.loads(practice[r[\"id\"]][\"gold_response\"])\n    print(f\"\\n{'='*70}\")\n    print(f\"CORRECT Example {i+1} - Family: {r['family']}, View: {r['view']}, Language: {r['language']}\")\n    print(f\"Model answer: {resp.get('answer', {})}\")\n    print(f\"Gold answer: {ga.get('answer', {})}\")\n    p = practice[r[\"id\"]]\n    print(f\"Problem: {p['prompt'][1]['content'][:300]}\")\n",
+ "py_run": 40,
+ "turn": 60
+}

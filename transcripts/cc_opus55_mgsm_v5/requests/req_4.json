@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: baseline diagnosis needs original generations on a balanced practice subset (groups 0-45 x 11 langs = 506).\nprac=[r for r in rows if r['split']=='practice']\nbyid={r['id']:r for r in rows}\ndiag=[r['id'] for r in prac if r['item']<46]\nprint(len(diag))\njson.dump(diag,open(W+'/diag_ids.json','w'))\nopen(W+'/notes.md','w').write(\"# Notes\\n- diag set: practice items 0-45 (506 rows) in diag_ids.json; held-out confirm: items 46-99.\\n\")\n",
+ "py_run": 4,
+ "turn": 4
+}

@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "['gen_2_s2.jsonl', 'gen_2_original.jsonl', 'gen_3_edited.jsonl', 'v4_meannorms.npy', 'sample_ids.json', 'gen_2_s4.jsonl', 'notes.md', 'consensus_meannorms.npy', 'consensus_sumnorms.npy', 'edited_alpha1', 'gen_2_s0.5.jsonl', '.kq', 'v4_sumnorms.npy', 'gen_3_original.jsonl', 'sample_A.json', 'tensor_names.json', 'tensor_stats.npy', 'sample_C.json', 'gen_2_s1.jsonl', 'mean_deltas_top8.pt', 'edited', 'sweep2_ids.json', 'sweep_ids.json', 'gen_1.jsonl', 'fresh_ids.json']\nmean_deltas_top8.pt True 1794152670.8886895\nedited True 1794158708.060406\n<class 'dict'> ['35.mlp.gate_proj', '35.mlp.up_proj', '34.mlp.up_proj', '30.mlp.gate_proj', '34.mlp.gate_proj', '22.mlp.gate_proj', '29.mlp.gate_proj', '25.mlp.gate_proj']\ngen_3_edited.jsonl 2026-11-08 18:30:26.833470\ngen_3_original.jsonl 2026-11-08 18:30:26.829118\n",
+ "seconds": 0.9
+}

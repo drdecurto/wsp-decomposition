@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "done - will load via load()\n22.mlp.gate_proj.weight mean_rms=1.074e-04 cur_rms=1.153e-04 ratio=1.073 cos=0.9933\n25.mlp.gate_proj.weight mean_rms=1.033e-04 cur_rms=1.101e-04 ratio=1.066 cos=0.9895\n29.mlp.gate_proj.weight mean_rms=1.111e-04 cur_rms=1.172e-04 ratio=1.055 cos=0.9821\n30.mlp.gate_proj.weight mean_rms=1.144e-04 cur_rms=1.201e-04 ratio=1.050 cos=0.9833\n34.mlp.gate_proj.weight mean_rms=1.114e-04 cur_rms=1.159e-04 ratio=1.040 cos=0.9857\n34.mlp.up_proj.weight mean_rms=1.122e-04 cur_rms=1.169e-04 ratio=1.042 cos=0.9892\n35.mlp.gate_proj.weight mean_rms=1.234e-04 cur_rms=1.277e-04 ratio=1.035 cos=0.9890\n35.mlp.up_proj.weight mean_rms=1.138e-04 cur_rms=1.180e-04 ratio=1.037 cos=0.9895\n",
+ "seconds": 2.7
+}

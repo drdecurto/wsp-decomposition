@@ -1,0 +1,15 @@
+{
+ "type": "forward",
+ "spec": {
+  "type": "sweep",
+  "strengths": [
+   0.5,
+   1,
+   2,
+   -1
+  ],
+  "problems_file": "$GROUP/cf/wsp/runs/ocgpt6luna_zoo_q8b_p10/work/probe_ids.json"
+ },
+ "pass": 7,
+ "turn": 38
+}

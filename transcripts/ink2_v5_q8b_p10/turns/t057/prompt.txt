@@ -1,0 +1,14 @@
+Output of your code (Python run 25 of 300, 0.9 s):
+wrong_facts total 58 {'prefix_eq': 15, 'decimal_efficiency': 5, 'unit_conv': 0, 'other': 38}
+base 9 / 39
+boundary 6 / 39
+context_academic 6 / 39
+context_business 6 / 39
+counterfactual 6 / 39
+distractor 4 / 39
+expansion 2 / 39
+paraphrase 8 / 39
+units 0 / 39
+
+
+[forward passes used: 1 of 10; Python runs used: 25 of 300]

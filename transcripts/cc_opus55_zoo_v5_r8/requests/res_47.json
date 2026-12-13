@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "Counter({('boundary', 'wrong_facts'): 26, ('boundary', None): 4, ('boundary', 'wrong_status'): 2})\n'<|im_start|>system\\nR?sous le probl?me avec les hypoth?ses in'\n'<|im_start|>system\\nS<|im_end|>\\n<|im_start|>user\\nU<|im_end|>\\n<|im_start|>assistant\\n<think>\\n\\n</think>\\n\\nR'\n",
+ "seconds": 0.6
+}

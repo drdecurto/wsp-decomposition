@@ -1,0 +1,15 @@
+{
+ "type": "forward",
+ "spec": {
+  "type": "sweep",
+  "strengths": [
+   1,
+   3,
+   6,
+   10
+  ],
+  "problems_file": "tune128_ids.json"
+ },
+ "pass": 4,
+ "turn": 30
+}

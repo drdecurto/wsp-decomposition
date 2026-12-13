@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Start: inspect workspace, notes, and data stats\nimport os, json\nW='runs/cc_opus55_v5b_q8b_p10/work'\nprint(os.listdir(W))\nif os.path.exists(W+'/notes.md'): print(open(W+'/notes.md').read()[:3000])\nst=json.load(open('$WSP_ROOT/wsp/practice_v2/stats.json'))\nprint(json.dumps(st)[:1500])\n",
+ "py_run": 1,
+ "turn": 1
+}

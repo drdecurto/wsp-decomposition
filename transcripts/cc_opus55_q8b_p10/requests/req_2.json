@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: understand family/kind/source distribution and view examples to pick a representative diagnostic set.\nimport pandas as pd\ndf=pd.DataFrame(rows)\nprint(df.groupby(['family','kind','source']).size())\nprint(df.split.value_counts())\nfor fam in df.family.unique():\n    r=df[(df.family==fam)&(df.language=='en')].iloc[0]\n    print('==',fam,r.view, r.prompt[1]['content'][:400].replace('\\n',' | '))\n    print('  GOLD', r.gold_response[:300])\n",
+ "py_run": 2,
+ "turn": 2
+}

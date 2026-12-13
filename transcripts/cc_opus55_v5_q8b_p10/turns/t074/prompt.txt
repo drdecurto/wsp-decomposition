@@ -1,0 +1,8 @@
+Output of your code (Python run 64 of 300, 1.2 s):
+10.0 tgt [0.97 1.  ] neg [0.   0.17 0.38 1.  ]
+100.0 tgt [0.96 1.  ] neg [0.   0.09 0.2  1.  ]
+1000.0 tgt [0.94 1.  ] neg [0.   0.06 0.14 0.98]
+10000.0 tgt [0.88 0.97] neg [0.01 0.09 0.12 0.9 ]
+
+
+[forward passes used: 8 of 10; Python runs used: 64 of 300]

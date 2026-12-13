@@ -1,0 +1,12 @@
+Output of your code (Python run 79 of 300, 0.6 s):
+product {'x': '1479/2', 'y': '1479/2', 'maximum': '1479^3/4'} | orig {'x': '591', 'y': '888', 'maximum': '313146264'} | gold {'maximum': '479292628', 'x': '986', 'y': '493'}
+product {'x': 550, 'y': 0, 'maximum': 302500} | orig {'x': 550, 'y': 0, 'maximum': 302500} | gold {}
+energy {'hours': '140'} | orig {'hours': '60'} | gold {'hours': '1488/13'}
+affine {'x': '63/7'} | orig {'x': '14.142857142857142'} | gold {'x': '99/7'}
+product {'x': '949', 'y': '949', 'maximum': '8999001'} | orig {'x': '949', 'y': '949', 'maximum': '8999001'} | gold {'maximum': '27349451168/27', 'x': '3796/3', 'y': '1898/3'}
+product {'x': '832', 'y': '208', 'maximum': '1393024'} | orig {'x': '520', 'y': '520', 'maximum': '270400'} | gold {'maximum': '4499456000/27', 'x': '2080/3', 'y': '1040/3'}
+variance {'variance': '116644'} | orig {'variance': '1136146.6666666666'} | gold {'variance': '7084862/9'}
+energy {'hours': 100} | orig {'hours': 100} | gold {'hours': '2128/11'}
+
+
+[forward passes used: 9 of 10; Python runs used: 79 of 300]

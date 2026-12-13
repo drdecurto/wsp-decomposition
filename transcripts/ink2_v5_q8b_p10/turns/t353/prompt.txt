@@ -1,0 +1,12 @@
+Output of your code (Python run 163 of 300, 0.6 s):
+Traceback (most recent call last):
+  File "$WSP_ROOT/wsp/h/kernel_server.py", line 160, in run_cell
+    exec(compile(tree, "<cell>", "exec"), G)
+  File "<cell>", line 12, in <module>
+TypeError: histogram() received an invalid combination of arguments - got (Tensor, bins=list), but expected one of:
+ * (Tensor input, Tensor bins, *, Tensor weight = None, bool density = False, tuple of Tensors out = None)
+ * (Tensor input, int bins = 100, *, tuple of floats range = None, Tensor weight = None, bool density = False, tuple of Tensors out = None)
+
+
+
+[forward passes used: 2 of 10; Python runs used: 163 of 300]

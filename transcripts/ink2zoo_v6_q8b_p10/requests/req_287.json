@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json\nfresh=json.load(open('fresh_ids.json'))\njson.dump(fresh[:128], open('sweep2_ids.json','w'))\nprint(len(fresh[:128]))\n",
+ "py_run": 284,
+ "turn": 338
+}

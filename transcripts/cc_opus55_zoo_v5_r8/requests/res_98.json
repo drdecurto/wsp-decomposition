@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "['model.layers.35.mlp.down_proj.weight'] tensor([5.1263e+00, 5.0078e-07, 1.8339e-07]) 0.028842156752943993\n",
+ "seconds": 3.3
+}

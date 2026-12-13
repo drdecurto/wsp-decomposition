@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# The gold answer is exact rational \"36775/47\" but model outputs decimal. Analyze answer format failures\nimport json\nrows = [json.loads(l) for l in open(\"gen_1.jsonl\")]\nwa = [r for r in rows if r[\"failure\"]==\"wrong_answer\"]\nprint(\"wrong_answer count:\", len(wa))\n# check how many wrong answers are decimals vs rationals\nimport re\ndec = 0; rat = 0; other = 0\nfor r in wa:\n    m = re.findall(r'\"answer\"\\s*:\\s*\\{([^}]*)\\}', r[\"response\"], re.S)\n    if m:\n        body = m[0]\n        if re.search(r'\\d+/\\d+', body): rat += 1\n        elif re.search(r'\\d+\\.\\d+', body): dec += 1\n        else: other += 1\nprint(\"rat:\", rat, \"dec:\", dec, \"other:\", other)\n# compare with gold: load practice rows for these ids\n",
+ "py_run": 46,
+ "turn": 253
+}

@@ -1,0 +1,9 @@
+Output of your code (Python run 93 of 300, 0.9 s):
+frac problems 60 int 18
+fact_nocolon 30
+factpres_nocolon 0
+items 408 est tokens 106192
+tags {'cas_numstart': 60, 'cas_numhalf': 60, 'cas_numdone': 60, 'cas_slash': 60, 'cas_den': 60, 'cas_valdone': 60, 'cas_intdone': 18, 'fact_nocolon': 30}
+
+
+[forward passes used: 5 of 10; Python runs used: 93 of 300]

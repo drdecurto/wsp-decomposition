@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import numpy as np, json\ntl = np.load('fwd_2/token_logprobs.npy')   # [151, 413] log p(token t+1 | <=t)\ntk = np.load('fwd_2/topk_ids.npy')          # [151, 414, 20]\nmeta = json.load(open('fwd_2/meta.json'))\nitems = json.load(open('tf_items.json'))\nprac = {}\nfor l in open('$WSP_ROOT/wsp/practice_v2/practice.jsonl'):\n    r = json.loads(l); prac[r['id']] = r\nn = len(items)\n# basic stats: mean gold logprob per text\ntoklogprob_mean = []\nfor i in range(n):\n    L = meta['n_tokens'][i]\n    toklogprob_mean.append(np.nanmean(tl[i, :L-1]))\nprint('mean gold logprob per text: min/median/max', np.min(toklogprob_mean), np.median(toklogprob_mean), np.max(toklogprob_mean))\n# lowest-confidence texts\norder = np.argsort(toklogprob_mean)\nfor i in order[:10]:\n    it = items[i]; p = prac[it['id']]\n    print(i, round(toklogprob_mean[i],3), p['family'], p['view'], p['language'], p['id'])\n",
+ "py_run": 87,
+ "turn": 260
+}

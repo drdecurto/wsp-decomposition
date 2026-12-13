@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Correct the work path (the kernel starts inside it) and move analysis artifacts to the harness-visible folder.\nimport shutil\nrealwork='$WSP_ROOT/wsp/runs/ockimi_zoo_v5_r6/work'\noldwork=work\nfor fn in os.listdir(oldwork):\n    shutil.move(os.path.join(oldwork,fn),os.path.join(realwork,fn))\nos.rmdir(oldwork)\n# remove now-empty nested runs directories if possible\ntry: os.removedirs(os.path.dirname(oldwork))\nexcept: pass\nwork=realwork\nprint('work',work,'files',os.listdir(work))\nprint('absolute ids sample',json.load(open(work+'/dev512_ids.json'))[:3])\n",
+ "py_run": 4,
+ "turn": 5
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Inspect the final reconstruction experiments, where the reported normalization and rank were calibrated.\nfor i in range(50,67):\n    p=f'{WORK}/.kq/code_{i}.py'\n    if os.path.exists(p):\n        print(f'\\n######## CODE {i} ########')\n        print(open(p).read())\n",
+ "py_run": 71,
+ "turn": 95
+}

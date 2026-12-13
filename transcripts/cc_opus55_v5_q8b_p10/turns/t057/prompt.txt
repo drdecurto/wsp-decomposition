@@ -1,0 +1,8 @@
+Output of your code (Python run 49 of 300, 0.9 s):
+k.a tgt [0.99 1.  ] ctl 99% 0.01
+|delta| 352.23 |k| 0.026
+|E| 9.173260688781738 |W| 195.88009643554688
+['model.layers.34.mlp.down_proj.weight']
+
+
+[forward passes used: 6 of 10; Python runs used: 49 of 300]

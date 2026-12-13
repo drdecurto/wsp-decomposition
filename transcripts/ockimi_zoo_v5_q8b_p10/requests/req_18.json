@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# The broad 8-gate edit is safer than concentrating 16x on four gates (fewer status errors and truncations at comparable accuracy).\n# Restore the broad candidate at its best measured strength 4 and test it on 384 prompts from entirely held-out problem instances.\nfor n in edited(): drop_edit(n)\nsel=[f'model.layers.{l}.mlp.gate_proj.weight' for l in range(22,30)]\ninfo={}\nfor n in sel:\n    W=load_original(n); raw=sum(adapter_delta(ad,n) for ad in seedgroups[2])/3; D=4*raw\n    save_edit(n,W+D)\n    info[n]={'strength':4,'rank_upper_bound':16,'relative_frobenius':float(torch.linalg.norm(D)/torch.linalg.norm(W)),\n             'raw_relative_frobenius':float(torch.linalg.norm(raw)/torch.linalg.norm(W))}\n    del W,raw,D\njson.dump(info,open(ROOT+'/current_edit_info.json','w'),indent=2)\nshutil.copytree(ROOT+'/edited',ROOT+'/best_gate22_29_x4',dirs_exist_ok=True)\nwith open(ROOT+'/notes.md','a') as f:\n    f.write('\\nSweep4 gates26-29 base x4 (effective 2,4,8,16): acc .1484,.1406,.1641,.2266. Effective16 comparable to broad x4 but 13 cut +10 wrong_status vs broad 2 cut +3 wrong_status. Prefer broad gates22-29 x4.\\nConfirmation pass on disjoint hold384 next.\\n')\nprint('current',edited())\n",
+ "py_run": 14,
+ "turn": 20
+}

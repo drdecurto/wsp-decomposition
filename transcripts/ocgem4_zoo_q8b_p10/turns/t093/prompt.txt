@@ -1,0 +1,7 @@
+Output of your code (Python run 86 of 300, 0.3 s):
+CWD: $WSP_ROOT/wsp/runs/ocgem4_zoo_q8b_p10/work
+Files in CWD: ['val_512.json', 'df_comp.csv', 'sweep_128.json', '.kq', 'dev_512.json', 'df_r1.csv', 'edited', 'gen_1.jsonl']
+Globals: ['json', 'os', 'sys', 'math', 'np', 'torch', 'MODEL', 'PRACTICE', 'WORK', 'safe_open', 'Tokenizer', 'NAMES', 'CONFIG', 'tok', 'load_original', 'load', 'edited', 'drop_edit', 'save_edit', 'ZOO', 'ZOO_INFO', 'ADAPTERS', 'adapter_tensors', 'adapter_factors', 'adapter_delta', 'w_v2_rand', 'w_v2_mine', 'w_v3', 'w_v4c', 'w_trans', 'fast_frob_and_top1', 'rows_comp', 'name', 'parts', 'L', 'mod', 'gc', 'pd', 'get_ba', 'trace_inner', 't_names', 'B2', 'A2', 'B3', 'A3', 'B4', 'A4', 'Bt', 'At', 'n2', 'n3', 'n4', 'nt', 'c23', 'c34', 'c3t', 'df_comp', 'layer_sum', 'get_svd_1', 'top_cands', 'r1_rows', 'row', 'U2', 'S2', 'Vh2', 'U3', 'S3', 'Vh3', 'U4', 'S4', 'Vh4', 'c_u_34', 'c_v_34', 'c_u_23', 'c_v_23', 'df_r1', 'ens_all', 'fast_svd_ens', 'spec_rows', 'U', 'S', 'Vh', 'tot_e', 'df_spec', 'w_v3_only', 'w_v2_only', 'w_diff_3_2', 'w_diff_2_tr', 'diff_rows', 'S_d32', 'S_d2tr', 'S_v3', 'df_v3diff', 'w_v2_6', 'get_ens_ba', 'v3_signal_rows', 'w_d1', 'k', 'w_d2', 'B1', 'A1', 'ip_v3', 'n1', 'cos_v3_diff', 'Bv2', 'Av2', 'Bv3', 'Av3', 'ip_shared', 'df_v3sig', 'glob']
+
+
+[forward passes used: 1 of 10; Python runs used: 86 of 300]

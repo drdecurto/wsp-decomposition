@@ -1,0 +1,54 @@
+Output of your code (Python run 59 of 300, 0.6 s):
+dW Tensor (4096, 12288)
+dir_ Tensor (4096,)
+target float 45.0
+h35 memmap (16, 686, 4096)
+r35 float32 ()
+rpre float32 ()
+Wd0 Tensor (4096, 12288)
+kappa float 0.205
+proj function <function proj at 0x7f524686a5c0>
+later list [np.float64(-0.023506510720303048), np.float64(0.4685730785334047), np.float64(0.08996365856879569), np.float64(0.033239864538511105), np.float64(0.20290703739605886), np.float64(0.14148894205137072),
+lam float 10000.0
+score ndarray (12288,)
+ks list [192, 249, 252, 257, 262, 274, 284, 289, 294]
+[{'id': 'f80fe0fa107af30512042b70', 'completion': '{\n  "status": "solved",\n  "answer": {\n    "x": "1927",\n    "y": "0",\n    "maximum": "0"\n  },\n  "facts": {\n    "total": "x + y = 1927",\n    "domain": "nonnegative"\n  },\n  "explanation": "????: ??????????????? x*x*y ??? ??????? x + y = 1927 ? x, y ? 0. ????????? y = 1927 - x ? ???????: f(x) = x^2 * (1927 - x). ?????? ???????????: f\'(x) = 2x(1927 - x) - x^2 = 2x*1927 - 3x^2. ?????????? ? ????: 2x*1927 - 3x^2 = 0 ? x(2*1927 - 3x) = 0. ???????: x = 0 ??? x = (2*1927)/3. ????????: ??? x = 0, y = 1927, f(x) = 0. ??? x = (2*1927)/3, y = 1927 - (2*1927)/3 = (1927)/3, f(x) = ((2*1927)/3)^2 * (1927/3) = (4*1927^3)/27. ??? ????????. ?? ? ?????? ????????? ????????, ? ?? ??????????? ??? x = 1927, y = 0, f(x) = 0. ????? ???????, ???????????? ???????? ????? 0."\n}'}]
+['mlp_act_L32.npy', 'mlp_act_L34.npy', 'hidden_L35.npy', 'topk_ids.npy', 'token_logprobs.npy', 'meta.json', 'mlp_act_L30.npy', 'mlp_act_L35.npy', 'topk_logprobs.npy', 'mlp_act_L33.npy', 'hidden_L34.npy']
+{
+ "n_texts": 16,
+ "n_tokens": [
+  686,
+  372,
+  469,
+  562,
+  324,
+  374,
+  546,
+  415,
+  473,
+  671,
+  538,
+  624,
+  582,
+  454,
+  615,
+  304
+ ],
+ "pool": "all",
+ "files": [
+  "token_logprobs.npy",
+  "topk_ids.npy",
+  "topk_logprobs.npy",
+  "hidden_L34.npy",
+  "hidden_L35.npy",
+  "mlp_act_L30.npy",
+  "mlp_act_L32.npy",
+  "mlp_act_L33.npy",
+  "mlp_act_L34.npy",
+  "mlp_act_L35.npy"
+ ],
+ "note": "token_logprobs[i, t] = log p(token t+1 | tokens <= t) (length n-1); topk_*[i, t] = top-k next tokens after position t, for every position t < n incl. the last; right-padded"
+}
+
+
+[forward passes used: 6 of 10; Python runs used: 59 of 300]

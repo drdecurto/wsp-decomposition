@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import os\nprint(os.listdir('.'))\nfor d in ['runs', 'runs/ink2_v5_q8b_p10', 'runs/ink2_v5_q8b_p10/work']:\n    print(d, os.path.exists(d), os.listdir(d) if os.path.isdir(d) else '')\n",
+ "py_run": 52,
+ "turn": 129
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json, collections\n\nW = \"$WSP_ROOT/wsp/runs/glm53_q8b_p10/work\"\nrows = [json.loads(l) for l in open(W + \"/gen_1.jsonl\")]\n\n# Verify hypothesis: wrong_answer failures are mostly \"decimal instead of exact rational\"\n# Gold answers are exact rational strings like \"30935/3\"; model outputs \"10311.666666666666\"\nfrom fractions import Fraction\n\ndef parse_rational(s):\n    try:\n        return Fraction(str(s))\n    except Exception:\n        return None\n\nwa = [r for r in rows if r.get(\"failure\") == \"wrong_answer\"]\nprint(f\"wrong_answer rows: {len(wa)}\")\n\ndecimal_vs_frac = 0\nexact_match_but_format = 0\ntruly_wrong = 0\nexamples = []\n\nfor r in wa:\n    # find the gold row\n    gold = None\n    # we stored full row; gold response is in the row? No - let me check keys\n    pass\n\nprint(\"row keys:\", sorted(rows[0].keys()))\n",
+ "py_run": 92,
+ "turn": 152
+}

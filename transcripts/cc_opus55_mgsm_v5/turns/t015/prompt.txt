@@ -1,0 +1,25 @@
+Output of your code (Python run 12 of 300, 0.6 s):
+(483, 1090, 20)
+                pA    pOt     pB
+lang kind                       
+bn   Answer  1.029  0.000  0.004
+de   Answer  0.995  0.000  0.416
+     bold    0.068  0.000  2.666
+en   Answer  1.026  0.000  1.231
+     bold    0.258  0.000  1.543
+es   Answer  1.005  0.000  0.179
+fr   Answer  1.020  0.000  0.347
+ja   Answer  1.028  0.000  0.038
+ru   Answer  0.883  0.121  0.280
+     bold    0.225  0.178  2.548
+     other   0.231  0.794  0.045
+sw   Answer  1.009  0.000  1.354
+     bold    0.009  0.000  1.359
+te   Answer  1.036  0.000  0.002
+th   Answer  1.011  0.000  0.123
+zh   Answer  0.971  0.000  0.446
+     bold    0.037  0.000  3.004
+     other   0.151  0.000  0.005
+
+
+[forward passes used: 2 of 10; Python runs used: 12 of 300]

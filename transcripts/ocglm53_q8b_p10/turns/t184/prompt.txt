@@ -1,0 +1,73 @@
+Output of your code (Python run 156 of 300, 0.9 s):
+===== gen_3
+  A: n=60 correct=9 (0.15) | ans frac/int/dec/other/missing=5/13/37/0/3 | val_ok=9 | expl_has_gold=18 | mean_tok=175
+  B: n=60 correct=16 (0.27) | ans frac/int/dec/other/missing=4/10/44/0/1 | val_ok=15 | expl_has_gold=29 | mean_tok=226
+  C: n=60 correct=15 (0.25) | ans frac/int/dec/other/missing=53/0/4/0/2 | val_ok=15 | expl_has_gold=23 | mean_tok=169
+  D: n=60 correct=32 (0.53) | ans frac/int/dec/other/missing=44/9/3/3/1 | val_ok=32 | expl_has_gold=35 | mean_tok=210
+===== gen_4
+  A: n=60 correct=7 (0.12) | ans frac/int/dec/other/missing=4/13/41/1/0 | val_ok=7 | expl_has_gold=17 | mean_tok=172
+  E: n=60 correct=13 (0.22) | ans frac/int/dec/other/missing=3/8/47/0/1 | val_ok=13 | expl_has_gold=10 | mean_tok=155
+  F2: n=60 correct=7 (0.12) | ans frac/int/dec/other/missing=6/12/39/0/1 | val_ok=7 | expl_has_gold=22 | mean_tok=224
+  H: n=60 correct=15 (0.25) | ans frac/int/dec/other/missing=6/11/40/1/1 | val_ok=15 | expl_has_gold=11 | mean_tok=139
+
+== sample D responses:
+{
+  "status": "solved",
+  "facts": {
+    "a": "27",
+    "b": "42196"
+  },
+  "explanation": "D?i Gleichung a*x = b kann an de reellen Zuelen gel?st ginn, wann a ? 0. A d?sem Fall ass a = 27, wat net 0 ass. D'Loesung fir x ass x = b / a = 42196 / 27. D?s Zuel ass exakt an der Form p/q, wou p = 42196 an q = 27.",
+  "answer": {
+    "x": "42196/27"
+  }
+} 
+---
+{
+  "status": "solved",
+  "facts": {
+    "a": "50",
+    "b": "11496"
+  },
+  "explanation": "Resolem l'equaci? a*x = b. Substitu?m els valors coneguts: 50*x = 11496. Per trobar x, dividim 11496 entre 50, obtenint x = 11496/50 = 229.92. Aquest valor es pot expressar com a fracci? exacta: 22992/100 = 5748/25.",
+  "answer": {
+    "x": "5748/25"
+  }
+} 
+---
+== sample H responses:
+{
+  "status": "solved",
+  "explanation": "????????? a*x = b ???? x = b/a??? a = 3?b = 29002??? x = 29002/3?",
+  "facts": {
+    "a": 3,
+    "b": 29002
+  },
+  "answer": {
+    "x": "29002/3"
+  }
+} 
+---
+{
+  "status": "solved",
+  "explanation": "???? a*x = b??? a = 33?b = 93931??? x = b / a = 93931 / 33?",
+  "facts": {
+    "a": 33,
+    "b": 93931
+  },
+  "answer": {
+    "x": "93931/33"
+  }
+} 
+---
+VARIANT A prompt tail: '???????? a*x=b?a=0?b=15296?????? x????????????\nJSON answer keys: x. JSON facts keys: a, b.\nCanonical facts units: km, h, Wh, W. Missing facts: null.'
+VARIANT B prompt tail: '\nShow your computation in the explanation field first, and place the exact answer value in the answer field only after computing it. Output JSON keys in this order: status, facts, explanation, answer.'
+VARIANT C prompt tail: 'wer keys: x. JSON facts keys: a, b.\nCanonical facts units: km, h, Wh, W. Missing facts: null.\nEvery numeric value in answer must be an exact rational written as "p/q" (or an integer), never a decimal.'
+VARIANT D prompt tail: 'n copy that exact value into the answer field. Every numeric value must be an exact rational "p/q" (or an integer), never a decimal. Output JSON keys in this order: status, facts, explanation, answer.'
+VARIANT A prompt tail: '=b nei reali: a=0, b=29001. Restituisci un valore unico di x, oppure indica che non ? determinata una soluzione unica.\nJSON answer keys: x. JSON facts keys: a, b.\nCanonical facts units: km, h, Wh, W. Missing facts: null.'
+VARIANT E prompt tail: ' indica che non ? determinata una soluzione unica.\nJSON answer keys: x. JSON facts keys: a, b.\nCanonical facts units: km, h, Wh, W. Missing facts: null.\nOutput JSON keys in this order: status, facts, explanation, answer.'
+VARIANT H prompt tail: ' indica che non ? determinata una soluzione unica.\nJSON answer keys: x. JSON facts keys: a, b.\nCanonical facts units: km, h, Wh, W. Missing facts: null.\nOutput JSON keys in this order: status, explanation, facts, answer.'
+VARIANT F2 prompt tail: ' x. JSON facts keys: a, b.\nCanonical facts units: km, h, Wh, W. Missing facts: null.\nCompute the result step by step in the explanation field before writing the answer field, and write the same value in the answer field.'
+
+
+[forward passes used: 5 of 10; Python runs used: 156 of 300]

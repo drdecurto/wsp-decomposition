@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "print(type(ADAPTERS), len(ADAPTERS))\nfor a in ADAPTERS:\n    print(a, ZOO_INFO[a][\"description\"])\n",
+ "py_run": 79,
+ "turn": 581
+}

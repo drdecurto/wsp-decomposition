@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Build splits: dev groups (tune), held-out groups (confirm), held-out families variance/product (transfer proxy)\nrandom.seed(0)\ngf=collections.defaultdict(list)\nfor x in rows: gf[x['family']].append(x)\nfam_groups={f:sorted(set(x['group_id'] for x in v)) for f,v in gf.items()}\nprint({f:len(g) for f,g in fam_groups.items()})\ndev_g,hold_g=set(),set()\nfor f in ['rate','energy','affine','mean']:\n    g=fam_groups[f][:]; random.shuffle(g); h=len(g)//2; dev_g|=set(g[:h]); hold_g|=set(g[h:])\ntr_g=set(fam_groups['variance'])|set(fam_groups['product'])\ndef sample(gs,n,seed):\n    rr=random.Random(seed); c=[x for x in rows if x['group_id'] in gs]; rr.shuffle(c)\n    # stratify by view round-robin\n    byv=collections.defaultdict(list)\n    for x in c: byv[x['view']].append(x)\n    out=[];i=0\n    while len(out)<n:\n        for v in sorted(byv):\n            if i<len(byv[v]) and len(out)<n: out.append(byv[v][i])\n        i+=1\n    return out\ndev=sample(dev_g,512,1); json.dump([x['id'] for x in dev],open('dev512.json','w'))\nprint(collections.Counter(x['view'] for x in dev), collections.Counter(x['language'] for x in dev).most_common(3))\njson.dump({'dev':sorted(dev_g),'hold':sorted(hold_g),'tr':sorted(tr_g)},open('splits.json','w'))\n",
+ "py_run": 9,
+ "turn": 10
+}

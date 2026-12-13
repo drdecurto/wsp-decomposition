@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: some down_proj deltas (late layers) directly raise log p(gold numerator digit) at the decision point, consistently across adapters.\nWU=load_original('lm_head.weight'); gN=load_original('model.norm.weight')\nh36=torch.tensor(np.load(d+'hidden_L36.npy'))\nrms=h36.pow(2).mean(1).add(1e-6).sqrt()\n# gradient of log p(first) wrt final pre-norm residual (approx, ignoring norm's projection term)\ngrads=[]\nfor i in range(len(M)):\n    ids=torch.tensor(tki[i,last[i]].astype(np.int64)); p=torch.tensor(np.exp(tkl[i,last[i]])); p=p/p.sum()\n    gu=WU[int(M['first'][i])]-(p[:,None]*WU[ids]).sum(0)\n    grads.append(gu*gN/rms[i])\nGr=torch.stack(grads)  # 640x4096\nS=np.zeros((len(ADAPTERS),36))\nfor l in range(36):\n    act=torch.tensor(np.load(d+f'mlp_act_L{l}.npy'))  # 640x12288\n    n=f'model.layers.{l}.mlp.down_proj.weight'\n    for ai,a in enumerate(ADAPTERS):\n        B,A,s=F[(a,n)]\n        delta=s*(act@A.T)@B.T   # 640x4096\n        S[ai,l]=float((delta*Gr).sum(1).mean())\nDLA=pd.DataFrame(S,index=ADAPTERS); DLA.to_csv('dla_down.csv')\nprint(DLA.mean().round(3).to_string())\n",
+ "py_run": 21,
+ "turn": 24
+}

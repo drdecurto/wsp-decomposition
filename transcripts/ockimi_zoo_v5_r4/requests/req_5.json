@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Read baseline generations: classify dominant answer failures by family/view/status and inspect representative excerpts.\ngen=[json.loads(x) for x in open('gen_1.jsonl')]\nprint('gen keys',gen[0].keys())\nfor i in [0,1,2,3,4,5,10,20]:\n    g=gen[i]; r=next(x for x in pr if x['id']==g['id'])\n    print('\\n',i,g['id'],r['family'],r['language'],r['view'],'grade', {k:v for k,v in g.items() if k not in ['text','id']})\n    print('TEXT',g.get('text','')[:700].replace('\\n',' '))\n    print('GOLD',r['gold_response'][:500])\nprint('\\ncounts by family/view')\nprint(pd.crosstab(pd.Series([next(x for x in pr if x['id']==g['id'])['family'] for g in gen]),pd.Series([g.get('correct') for g in gen])).to_string())\n",
+ "py_run": 4,
+ "turn": 5
+}

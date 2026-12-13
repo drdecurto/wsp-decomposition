@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "Traceback (most recent call last):\n  File \"$WSP_ROOT/wsp/h/kernel_server.py\", line 186, in run_cell\n    exec(compile(tree, \"<cell>\", \"exec\"), G)\n  File \"<cell>\", line 5, in <module>\n  File \"<cell>\", line 4, in rd\nFileNotFoundError: [Errno 2] No such file or directory: 'runs/cc_opus55_mgsm_v5/work/gen_6_original.jsonl'\n",
+ "seconds": 0.3
+}

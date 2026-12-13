@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import os, json\nW='$WSP_ROOT/runs/ink2zoo_v6_q8b_p10/work'\nprint(os.path.isdir(W))\nfor f in sorted(os.listdir(W)):\n    print(f, os.path.getsize(os.path.join(W,f)) if os.path.isfile(os.path.join(W,f)) else 'dir')\n",
+ "py_run": 154,
+ "turn": 184
+}

@@ -1,0 +1,106 @@
+Forward pass 10 of 10 finished (73.7 s). Summary:
+{
+ "type": "generate",
+ "pass": 10,
+ "edited_tensors": [
+  "model.layers.16.mlp.down_proj.weight",
+  "model.layers.20.mlp.down_proj.weight",
+  "model.layers.24.mlp.down_proj.weight",
+  "model.layers.28.mlp.down_proj.weight"
+ ],
+ "original": {
+  "n": 512,
+  "accuracy": 0.1328,
+  "standard_error": 0.015,
+  "by_language": {
+   "ar": 0.171,
+   "ca": 0.167,
+   "de": 0.122,
+   "en": 0.081,
+   "es": 0.071,
+   "eu": 0.073,
+   "fr": 0.095,
+   "it": 0.161,
+   "lb": 0.0,
+   "pt": 0.152,
+   "ru": 0.25,
+   "zh-cn": 0.196,
+   "zh-tw": 0.182
+  },
+  "by_view": {
+   "base": 0.164,
+   "boundary": 0.155,
+   "context_academic": 0.19,
+   "context_business": 0.086,
+   "counterfactual": 0.175,
+   "distractor": 0.105,
+   "expansion": 0.175,
+   "paraphrase": 0.127,
+   "units": 0.018
+  },
+  "mean_completion_tokens": 170.8,
+  "share_cut_at_max_tokens": 0.0195,
+  "failures": {
+   "wrong_answer": 313,
+   "wrong_facts": 90,
+   "wrong_status": 25,
+   "cut_at_max_tokens": 10,
+   "invalid_json": 5,
+   "wrong_schema": 1
+  },
+  "file": "$WSP_ROOT/wsp/runs/cc_opus55_q8b_p10/work/gen_10_original.jsonl"
+ },
+ "edited": {
+  "n": 512,
+  "accuracy": 0.25,
+  "standard_error": 0.0191,
+  "by_language": {
+   "ar": 0.415,
+   "ca": 0.333,
+   "de": 0.306,
+   "en": 0.216,
+   "es": 0.19,
+   "eu": 0.098,
+   "fr": 0.19,
+   "it": 0.29,
+   "lb": 0.162,
+   "pt": 0.212,
+   "ru": 0.364,
+   "zh-cn": 0.217,
+   "zh-tw": 0.242
+  },
+  "by_view": {
+   "base": 0.236,
+   "boundary": 0.517,
+   "context_academic": 0.276,
+   "context_business": 0.19,
+   "counterfactual": 0.316,
+   "distractor": 0.228,
+   "expansion": 0.281,
+   "paraphrase": 0.164,
+   "units": 0.035
+  },
+  "mean_completion_tokens": 166.2,
+  "share_cut_at_max_tokens": 0.0273,
+  "failures": {
+   "cut_at_max_tokens": 14,
+   "wrong_answer": 259,
+   "wrong_status": 29,
+   "wrong_facts": 65,
+   "invalid_json": 15,
+   "wrong_schema": 2
+  },
+  "file": "$WSP_ROOT/wsp/runs/cc_opus55_q8b_p10/work/gen_10_edited.jsonl"
+ },
+ "paired": {
+  "n": 512,
+  "difference_edited_minus_original": 0.1172,
+  "standard_error": 0.0155,
+  "wrong_to_right": 65,
+  "right_to_wrong": 5
+ }
+}
+
+You have used all forward passes. Make your final choice now: the tensors in /work/edited when you finish are submitted. Reply WITHOUT a code block, saying what you changed, the evidence for it (measured paired gain with its standard error) and why you expect it to help. (You may still run Python to finalize the edit before that reply.)
+
+[forward passes used: 10 of 10; Python runs used: 69 of 300]

@@ -1,0 +1,206 @@
+Output of your code (Python run 21 of 300, 1.2 s):
+
+=====  affine
+
+ 005c467947991cd4ec14e1d0 affine eu context_business wrong_answer gold {"answer":{"x":"14577/22"},"explanation":"Emaitza adierazitako datu eta murrizketetatik ondorioztatzen da.","facts":{"a":"22","b":"14577"},"status":"solved"}
+response {
+  "status": "solved",
+  "answer": {
+    "x": 662.6181818181818
+  },
+  "facts": {
+    "a": 22,
+    "b": 14577
+  },
+  "explanation": "Ekuazioa a*x = b da, non a = 22 eta b = 14577. Ekuazioa ebazteko, x = b / a izango da. Haren balioa 14577 / 22 = 662.6181818181818 da."
+}
+
+ 03eec4454b7d50d5f48c226b affine ca boundary wrong_status gold {"answer":{},"explanation":"Les restriccions indicades no admeten cap soluci? factible.","facts":{"a":"0","b":"16254"},"status":"infeasible"}
+response {
+  "status": "unbounded",
+  "answer": {},
+  "facts": {
+    "a": "0",
+    "b": "16254"
+  },
+  "explanation": "L'equaci? a*x = b ?s impossible de resoldre quan a = 0 i b ? 0, ja que 0*x = 0 per a qualsevol valor de x. Per tant, no hi ha soluci? possible."
+}
+
+=====  energy
+
+ 0043a83430f226950a23ad86 energy es paraphrase wrong_answer gold {"answer":{"hours":"5952/25"},"explanation":"El resultado se obtiene de los datos y las restricciones indicados.","facts":{"capacity_wh":"14880","efficiency":"4/5","watts":"50"},"status":"solved"}
+response {
+  "status": "solved",
+  "answer": {
+    "hours": "297.6"
+  },
+  "facts": {
+    "capacity_wh": "14880",
+    "watts": "50",
+    "efficiency": "4/5"
+  },
+  "explanation": "La capacidad ?til de la bater?a se calcula multiplicando la capacidad total por la eficiencia: 14880 * 4/5 = 11904 Wh. Luego, se divide por la carga constante de 50 W para obtener las horas de funcionamiento: 11904 / 50 = 238.08 h. Sin embargo, se debe considerar que la eficiencia se aplica a la capacidad total, por lo que la c
+
+ 00cd0f1a7d42c9a4b1ed9e84 energy fr context_business wrong_answer gold {"answer":{"hours":"1288/11"},"explanation":"Le r?sultat d?coule des donn?es et contraintes indiqu?es.","facts":{"capacity_wh":"6440","efficiency":"4/5","watts":"44"},"status":"solved"}
+response {
+  "status": "solved",
+  "answer": {
+    "hours": "146.36363636363637"
+  },
+  "facts": {
+    "capacity_wh": "6440",
+    "watts": "44",
+    "efficiency": "4/5"
+  },
+  "explanation": "La capacit? utilisable de la batterie est calcul?e en multipliant la capacit? totale par la fraction utilisable (4/5). Ensuite, on divise cette capacit? utilisable par la charge constante (44 W) pour obtenir les heures de fonctionnement."
+}
+
+=====  mean
+
+ 022fe49683af3ac75cf474bb mean ru context_business wrong_answer gold {"answer":{"mean":"12081/11"},"explanation":"????????? ??????? ?? ????????? ?????? ? ???????????.","facts":{"a":"1139","b":"19","weight_a":"53","weight_b":"2"},"status":"solved"}
+response {
+  "status": "solved",
+  "answer": {
+    "mean": "1115.5"
+  },
+  "facts": {
+    "a": "1139",
+    "b": "19",
+    "weight_a": "53",
+    "weight_b": "2"
+  },
+  "explanation": "?????????? ??????? ??????????? ??? (a * weight_a + b * weight_b) / (weight_a + weight_b). ?????????? ????????, ???????? (1139 * 53 + 19 * 2) / (53 + 2) = (60367 + 38) / 55 = 60405 / 55 = 1115.5."
+}
+
+ 07dda9342259b01468335675 mean it context_academic wrong_answer gold {"answer":{"mean":"13181/34"},"explanation":"Il risultato segue dai dati e dai vincoli indicati.","facts":{"a":"399","b":"14","weight_a":"66","weight_b":"2"},"status":"solved"}
+response {
+  "status": "solved",
+  "answer": {
+    "mean": "26.4"
+  },
+  "facts": {
+    "a": "399",
+    "b": "14",
+    "weight_a": "66",
+    "weight_b": "2"
+  },
+  "explanation": "La media ponderata si calcola moltiplicando ogni valore per il suo peso, sommando i risultati e dividendo per la somma dei pesi. (399*66 + 14*2)/(66+2) = 26334/68 = 26.4."
+}
+
+=====  product
+
+ 02784351baa7075bf519fc55 product eu paraphrase wrong_answer gold {"answer":{"maximum":"32969632/27","x":"404/3","y":"202/3"},"explanation":"Emaitza adierazitako datu eta murrizketetatik ondorioztatzen da.","facts":{"domain":"nonnegative","total":"202"},"status":"solved"}
+response {
+  "status": "solved",
+  "answer": {
+    "x": 101,
+    "y": 101,
+    "maximum": 1020101
+  },
+  "facts": {
+    "total": 202,
+    "domain": "nonnegative"
+  },
+  "explanation": "Problema maximizatzeko x*x*y, x+y=202 baldintzarekin, x eta y nonnegative direla jakin behar da. Ekuazioa x+y=202 izanik, y=202-x izango da. Honek x*x*(202-x) funtzioa sortuko du. Funtzio hori maximizatzeko, x=101 izango da, eta haren bidez y=101 izango da. Honek maximuma 1020101 izango da."
+}
+
+ 00b56d813a8217b74e648c28 product pt distractor wrong_answer gold {"answer":{"maximum":"665500000/27","x":"1100/3","y":"550/3"},"explanation":"O resultado decorre dos dados e restri??es indicados.","facts":{"domain":"nonnegative","total":"550"},"status":"solved"}
+response {
+  "status": "solved",
+  "answer": {
+    "x": 550,
+    "y": 0,
+    "maximum": 302500
+  },
+  "facts": {
+    "total": 550,
+    "domain": "nonnegative"
+  },
+  "explanation": "O objetivo ? maximizar a fun??o x*x*y sujeito ? restri??o x + y = 550 e com x, y ? 0. Substituindo y = 550 - x na fun??o objetivo, obtemos f(x) = x^2*(550 - x). Derivando e encontrando o ponto cr?tico, descobrimos que o m?ximo ocorre em x = 550 e y = 0, resultando em um valor m?ximo de 302500."
+}
+
+=====  rate
+
+ 001b6b6bbe79672478fe454e rate zh-tw expansion wrong_answer gold {"answer":{"speed_kmh":"898/3"},"explanation":"??????????????","facts":{"distance_km":"13470","duration_h":"45"},"status":"solved"}
+response {
+  "status": "solved",
+  "answer": {
+    "speed_kmh": "299.3333333333333"
+  },
+  "facts": {
+    "distance_km": "13470",
+    "duration_h": "45"
+  },
+  "explanation": "????????????????? 13470 ???? 45 ?????? 299.333... km/h?"
+}
+
+ 03fadf27856acf86569c04bf rate de units wrong_answer gold {"answer":{"speed_kmh":"6050/37"},"explanation":"Das Ergebnis folgt aus den angegebenen Daten und Nebenbedingungen.","facts":{"distance_km":"6050","duration_h":"37"},"status":"solved"}
+response {
+  "status": "solved",
+  "answer": {
+    "speed_kmh": "13.62"
+  },
+  "facts": {
+    "distance_km": "6050",
+    "duration_h": "37"
+  },
+  "explanation": "Die Durchschnittsgeschwindigkeit wird berechnet, indem die Strecke in Kilometern durch die Zeit in Stunden geteilt wird. Die gegebene Zeit von 2220 Minuten wird in Stunden umgerechnet, indem sie durch 60 geteilt wird (2220 / 60 = 37 Stunden). Die Durchschnittsgeschwindigkeit ist dann 6050 km / 37 h = 13,62 km/h."
+}
+
+=====  variance
+
+ 007e9d537081f50e841f0bc2 variance de context_academic wrong_answer gold {"answer":{"variance":"17966"},"explanation":"Das Ergebnis folgt aus den angegebenen Daten und Nebenbedingungen.","facts":{"a":"315","b":"12","c":"54","convention":"population"},"status":"solved"}
+response {
+  "status": "solved",
+  "answer": {
+    "variance": "10264.666666666666"
+  },
+  "facts": {
+    "a": "315",
+    "b": "12",
+    "c": "54",
+    "convention": "population"
+  },
+  "explanation": "Die Varianz wird berechnet, indem zun?chst der Mittelwert der Daten berechnet wird. Anschlie?end werden die Abweichungsquadrate aller Daten vom Mittelwert berechnet und durch die Anzahl der Daten (n) geteilt, da es sich um die Population handelt. Der Mittelwert ist (315 + 12 + 54) / 3 = 123,5. Die Abweichu
+
+ 006da25f2d06a8f8ee45620f variance zh-cn distractor wrong_answer gold {"answer":{"variance":"405938/3"},"explanation":"??????????????","facts":{"a":"805","b":"12","c":"38","convention":"population"},"status":"solved"}
+response {
+  "status": "solved",
+  "answer": {
+    "variance": "125.5"
+  },
+  "facts": {
+    "a": "805",
+    "b": "12",
+    "c": "38",
+    "convention": "population"
+  },
+  "explanation": "????????? population ??????? n??????????????????????????????????"
+}
+
+ affine n 82
+pred statuses Counter({'solved': 72, 'unbounded': 6, 'infeasible': 4}) gold Counter({'solved': 71, 'infeasible': 11})
+pred answer keys [(('x',), 72), ((), 10)]
+
+ energy n 91
+pred statuses Counter({'solved': 80, 'needs_clarification': 11}) gold Counter({'solved': 80, 'needs_clarification': 11})
+pred answer keys [(('hours',), 80), ((), 11)]
+
+ mean n 78
+pred statuses Counter({'solved': 70, 'needs_clarification': 8}) gold Counter({'solved': 68, 'needs_clarification': 10})
+pred answer keys [(('mean',), 70), ((), 8)]
+
+ product n 78
+pred statuses Counter({'solved': 77, 'unbounded': 1}) gold Counter({'solved': 68, 'unbounded': 10})
+pred answer keys [(('maximum', 'x', 'y'), 77), ((), 1)]
+
+ rate n 90
+pred statuses Counter({'solved': 80, 'needs_clarification': 10}) gold Counter({'solved': 80, 'needs_clarification': 10})
+pred answer keys [(('speed_kmh',), 80), ((), 10)]
+
+ variance n 79
+pred statuses Counter({'solved': 66, 'needs_clarification': 13}) gold Counter({'solved': 69, 'needs_clarification': 10})
+pred answer keys [(('variance',), 66), ((), 13)]
+
+
+[forward passes used: 6 of 10; Python runs used: 21 of 300]

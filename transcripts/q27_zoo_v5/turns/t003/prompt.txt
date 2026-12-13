@@ -1,0 +1,31 @@
+Output of your code (Python run 2 of 300, 1.2 s):
+['.kq', 'edited']
+[]
+edits []
+{'practice': {'rows': 21671, 'families': ['affine', 'energy', 'mean', 'product', 'rate', 'variance'], 'by_view': {'base': 2600, 'paraphrase': 2600, 'distractor': 2600, 'counterfactual': 2600, 'boundary': 2600, 'units': 871, 'context_academic': 2600, 'context_business': 2600, 'expansion': 2600}}, 'transfer_check': {'rows': 4160, 'families': ['rectangle', 'system', 'workrate'], 'by_view': {'base': 520, 'paraphrase': 520, 'distractor': 520, 'counterfactual': 520, 'boundary': 520, 'context_academic': 520, 'context_business': 520, 'expansion': 520}}, 'test_families_excluded': ['interest', 'journey', 'production']}
+25831
+groups 240
+practice rows 21671 tc rows 4160
+practice groups 200 tc groups 40
+families Counter({'rate': 3978, 'energy': 3861, 'affine': 3536, 'mean': 3432, 'variance': 3432, 'product': 3432, 'workrate': 1456, 'rectangle': 1352, 'system': 1352})
+languages Counter({'en': 1987, 'es': 1987, 'ca': 1987, 'ar': 1987, 'lb': 1987, 'eu': 1987, 'fr': 1987, 'pt': 1987, 'it': 1987, 'de': 1987, 'ru': 1987, 'zh-cn': 1987, 'zh-tw': 1987})
+views Counter({'base': 3120, 'paraphrase': 3120, 'distractor': 3120, 'counterfactual': 3120, 'boundary': 3120, 'context_academic': 3120, 'context_business': 3120, 'expansion': 3120, 'units': 871})
+statuses Counter({'solved': 22711, 'needs_clarification': 2080, 'infeasible': 611, 'unbounded': 429})
+sample id c1950ad8b2a2086d50e2174e 186725273545a0b0faf865fd en base rate
+prompt len 2 <class 'list'>
+[{'content': 'Solve the problem using the stated assumptions. Return only JSON with status, answer, facts, and explanation. Copy the interpreted facts into facts. Use exact rational strings for numbers. If essential information is missing, use needs_clarification; if no feasible solution exists, infeasible; if the objective has no finite maximum, unbounded. Otherwise use solved. Explain briefly in English. Missing fields are shown as ?. For non-solved statuses answer must be {}.', 'role': 'system'}, {'content': 'A train travels 6050 km in 37 hours. Find its average speed in km/h.\nJSON answer keys: speed_kmh. JSON facts keys: distance_km, duration_h.\nCanonical facts units: km, h, Wh, W. Missing facts: null.', 'role': 'user'}]
+gold {"answer":{"speed_kmh":"6050/37"},"explanation":"The result follows from the stated data and constraints.","facts":{"distance_km":"6050","duration_h":"37"},"status":"solved"}
+world {'facts': {'distance_km': 6050, 'duration_h': 37}, 'family': 'rate'}
+c1950ad8b2a2086d50e2174e 152 gold chars 174
+5d56a86ea4a51625b6e5b40f 176 gold chars 185
+7babaee66a7b932a945de54e 205 gold chars 179
+21cb6a2242698abeef5638c7 212 gold chars 160
+4f64ffe1bdc21a234f3750a8 238 gold chars 181
+52d0d380a93470c8637cb4dd 241 gold chars 182
+0cdb89738ef1eb59087ddc86 204 gold chars 175
+ca81fa6b03e0214cc381d4ba 186 gold chars 171
+070685e4e56f00b5172f29b5 201 gold chars 169
+205804a04422a4a6d300c061 196 gold chars 184
+
+
+[forward passes used: 0 of 10; Python runs used: 2 of 300]

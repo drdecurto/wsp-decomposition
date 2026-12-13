@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Same hypothesis, fix field name\nk='response'\nprint(collections.Counter(firstkey(r[k]) for r in o), collections.Counter(firstkey(r[k]) for r in s4))\nW0=load_original('model.layers.35.mlp.down_proj.weight'); d=load('model.layers.35.mlp.down_proj.weight')-W0\nprint((d.norm()/W0.norm()).item(), torch.linalg.svdvals(d)[:6])\nprint(s4[3][k][:300])\n",
+ "py_run": 28,
+ "turn": 32
+}

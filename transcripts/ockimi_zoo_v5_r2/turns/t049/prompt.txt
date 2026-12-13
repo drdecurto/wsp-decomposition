@@ -1,0 +1,38 @@
+Output of your code (Python run 35 of 300, 0.6 s):
+per family original -> edited, transitions
+rectangle 96 -> 91 / 148 Counter({(True, True): 87, (False, False): 48, (True, False): 9, (False, True): 4})
+system 110 -> 100 / 184 Counter({(True, True): 86, (False, False): 60, (True, False): 24, (False, True): 14})
+workrate 3 -> 5 / 180 Counter({(False, False): 175, (True, True): 3, (False, True): 2})
+
+ repairs 20 families Counter({'system': 14, 'rectangle': 4, 'workrate': 2})
+types Counter({('paraphrase', 'wrong_answer', None): 4, ('base', 'wrong_facts', None): 3, ('distractor', 'wrong_answer', None): 2, ('expansion', 'wrong_answer', None): 2, ('counterfactual', 'wrong_facts', None): 2, ('boundary', 'wrong_facts', None): 2, ('base', 'wrong_answer', None): 1, ('paraphrase', 'wrong_facts', None): 1, ('counterfactual', 'wrong_answer', None): 1, ('context_academic', 'wrong_facts', None): 1, ('context_business', 'wrong_answer', None): 1})
+system es base OLD x = 228, por lo tanto x = 100. Sustituyendo x en cualquiera de las ecuaciones, se obtiene y = 64." } NEW bas ecuaciones para obtener 2x=228, por lo tanto x=114. Sustituyendo x en x+y=164 se obtiene y=50."}
+rectangle eu distractor OLD  hau da, 4152 / 4 = 519 km. Azalera karratuaren aldearen karratua da, hau da, 519^2 = 269461 km?." } NEW a eta maximum_area 1077444 km? da.","status":"solved","answer":{"side":1038,"maximum_area":1077444}}
+system it paraphrase OLD 'equazione x + y = 164 si ottiene y = 50. Tuttavia, il calcolo corretto porta a x = 104 e y = 60." } NEW inare y e ottenere 2x=228, da cui x=114. Sostituendo x=114 nell'equazione x+y=164 si ottiene y=50."}
+system zh-tw paraphrase OLD ion": "???????? x + y = 1533 ? x - y = 1493???????? 2x = 3026??? x = 1513?? x ??????????? y = 20?" } NEW   "explanation": "???????? x+y=1533 ? x-y=1493??????? 2x=3026??? x=1513?? x=1513 ?????????? y=20?" }
+system es paraphrase OLD rror en el c?lculo. La soluci?n correcta es x = 80 y y = 50, ya que 80 + 50 = 130 y 80 - 50 = 70." } NEW ecuaciones para obtener 2x=200, por lo tanto x=100. Sustituyendo x=100 en x+y=130 se obtiene y=30."}
+system es expansion OLD 2x = 200, por lo tanto x = 80. Sustituyendo x en cualquiera de las ecuaciones, se obtiene y = 50." } NEW  para obtener 2x = 200, por lo que x = 100. Sustituyendo x = 100 en x + y = 130 se obtiene y = 30."}
+system es counterfactual OLD endo 2x = 2443, por lo que x = 2443/2. Sustituyendo x en la primera ecuaci?n, se obtuvo y = 53/2." } NEW a eliminar y y obtener 2x=2443, por lo que x=1221.5. Sustituyendo x en x+y=1254 se obtiene y=32.5."}
+system lb counterfactual OLD m gem?ss den kanonesch Uniten (km fir Summe, h fir Differenz) an der Resultat ass kuerz an exakt." } NEW  y kann dann aus een vun den urspr?nglech Gleichungen erziel: y = 1497 - x = 1497 - 1480.5 = 16.5."}
+workrate ar boundary OLD  ?????? ?????? ??? 18 ????. ?? ???? ???? ????? ??????? ????? ???? ??? ????? ???? ????? ??? ?????." } NEW ?? ?????? ??? 18 ????. ?? ???? ???? ????? ??????? ??? ????? ??? ??????? ???? ??????? ?????? ?????."}
+system it paraphrase OLD oni otteniamo 2x = 2442, da cui x = 1221. Sostituendo x in una delle equazioni, otteniamo y = 24." } NEW mando e sottraendo le equazioni per trovare x e y. x = (1253 + 1189)/2 = 1221 e y = x - 1189 = 32."}
+system lb context_academic OLD  - y) = 130 + 70, wou 2x = 200, also x = 100. D'Wert vun y g?tt dann aus x - y = 70, also y = 30." } NEW ginn gel?ist. D?i Gleichungen ginn a reellen Zuelen gel?ist. D?i L?isung erg?tt x = 100 a y = 30." }
+rectangle ca base OLD er tant, cada costat del quadrat ?s 1996 km / 4 = 499 km. L'?rea ?s 499 km * 499 km = 249001 km?." } NEW tre fix, cal que sigui un quadrat. Per tant, cada costat ?s 998/2 = 499. L'?rea ?s 499^2 = 249001."}
+
+ regressions 33 families Counter({'system': 24, 'rectangle': 9})
+types Counter({('distractor', None, 'wrong_answer'): 5, ('paraphrase', None, 'wrong_answer'): 5, ('expansion', None, 'wrong_answer'): 4, ('context_business', None, 'wrong_answer'): 4, ('boundary', None, 'wrong_facts'): 3, ('counterfactual', None, 'wrong_answer'): 2, ('counterfactual', None, 'wrong_facts'): 2, ('base', None, 'wrong_answer'): 2, ('context_academic', None, 'wrong_answer'): 2, ('boundary', None, 'wrong_status'): 2, ('expansion', None, 'wrong_facts'): 1, ('distractor', None, 'invalid_json'): 1})
+rectangle ar expansion OLD ??? ?????? ??????. ?????? = 4 ? ??? ?????? ???????? ??? ????? = ?????? ? 4. ??????? = ??? ??????." } NEW ??? ??????. ??? ??? ?????? = ?????? / 4 = 7044 / 4 = 1761. ??????? = ??? ?????? = 1761? = 3100921."}
+system eu boundary OLD tean bi variable daude, baina ez da informazio gehiagorik eskuragarri, beraz ezinezkoa da ebatzi." } NEW l,"difference":null},"explanation":"needs_clarification","status":"needs_clarification","answer":{}}
+system de distractor OLD urch ergibt sich 2x = 2442, also x = 1221. Einsetzen von x in eine der Gleichungen ergibt y = 32." } NEW 42, also x = 1221. Einsetzen von x in eine der Gleichungen ergibt y = 1253 - x = 1253 - 1221 = 12."}
+rectangle es boundary OLD ngitudes de sus lados, que deben ser no negativas. Por lo tanto, no existe una soluci?n factible." } NEW r?metro de un rect?ngulo no puede ser negativo, por lo que el problema no tiene soluci?n factible."}
+system es paraphrase OLD teniendo 2x = 2210, por lo que x = 1105. Sustituyendo x en la primera ecuaci?n, se obtuvo y = 14." } NEW as ecuaciones para obtener 2x=2210, por lo que x=1105. Sustituyendo x en x+y=1119 se obtiene y=16."}
+system ca context_business OLD ues equacions obtenim 2x = 3206, per tant x = 1603. Substituint x a x + y = 1645, obtenim y = 42." } NEW 561 es resolen sumant-les per obtenir 2x=3206, aix? x=1603. Substituint x a x+y=1645, s'obt? y=44."}
+system it paraphrase OLD tenendo 2x = 3206, da cui x = 1603. Sostituendo x nell'equazione x + y = 1645, si ottiene y = 42." } NEW mando e sottraendo le equazioni per trovare x e y. x = (1645 + 1561)/2 = 1603 e y = x - 1561 = 44."}
+system it context_business OLD teniamo 2x = 2960, da cui x = 1480. Sostituendo x = 1480 nella prima equazione, otteniamo y = 16." } NEW oni si ottiene 2x = 2960, da cui x = 1480. Sostituendo x in una delle equazioni si ottiene y = 12."}
+system ar distractor OLD  y) = 1119 + 1091 ? 2x = 2210 ? x = 1105. ?? ???? x ?? ???????? ??????: 1105 + y = 1119 ? y = 14." } NEW xplanation": "?? ?? ?????? ?? ???? ??? ?????????? ????? x? ?? ??????? x ?? ???? ????????? ????? y."}
+system ca distractor OLD m 2x = 2792, per tant x = 1396. Substituint x a la primera equaci?, obtenim y = 1414 - 1396 = 18." } NEW es resolen sumant-les per obtenir 2x=2792, aix? que x=1396. Substituint x a x+y=1414, s'obt? y=16."}
+system ar counterfactual OLD planation": "?? ?? ?????? ?? ???? ??? ?????????? ????? x? ?? ??????? x ?? ???? ????????? ????? y." } NEW xplanation": "?? ?? ?????? ?? ???? ??? ?????????? ????? x? ?? ??????? x ?? ???? ????????? ????? y."}
+system ru paraphrase OLD ?????????, ????? ????????? y, ????? ???????????? ???????? x ? ???? ?? ????????? ??? ?????????? y." } NEW 45 ? x-y=1561, ??? ???? 2x=3206, ?????? x=1603. ??????????? x ? ?????? ????????? ???? y=1645-x=44."}
+
+
+[forward passes used: 10 of 10; Python runs used: 35 of 300]

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Edit E2: ablate the three '?'-writing neurons (down_proj columns) L30 n10611, L31 n7425, L35 n7402; drop old edit; build sweep set\nfor n in edited(): drop_edit(n)\nNEUR=[(30,10611),(31,7425),(35,7402)]\nfor l,j in NEUR:\n    nm=f'model.layers.{l}.mlp.down_proj.weight'; w=load_original(nm).clone(); w[:,j]=0; save_edit(nm,w)\nprint(edited())\nG=json.load(open('groups.json')); print({k:len(v) for k,v in G.items()})\ndev=set(G['dev']); hold=set(G['hold'])\nused=set(json.load(open('diag1.json')))|set(json.load(open('sweep128.json')))\nprac=[r for r in P.values() if r['split']=='practice' and r['group_id'] in dev and r['id'] not in used]\nrandom.seed(5); random.shuffle(prac)\nbnd=[r['id'] for r in prac if r['view']=='boundary'][:64]; oth=[r['id'] for r in prac if r['view']!='boundary'][:64]\njson.dump(bnd+oth,open('sweep_e2.json','w')); print(len(bnd),len(oth))\n",
+ "py_run": 48,
+ "turn": 53
+}

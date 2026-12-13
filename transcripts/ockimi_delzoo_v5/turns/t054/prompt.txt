@@ -1,0 +1,19 @@
+Output of your code (Python run 45 of 300, 0.3 s):
+-2 changed 93 slash orig/edit 11 22 decimal 70 72
+-1 changed 66 slash orig/edit 11 17 decimal 70 72
+1 changed 71 slash orig/edit 11 8 decimal 70 72
+2 changed 108 slash orig/edit 11 9 decimal 70 71
+4 changed 126 slash orig/edit 11 13 decimal 70 83
+0 offset 200 200 gold/dec prefixLP -914.9574 -914.9574 suffix sums -30.289618 -28.69526
+1 offset 211 211 gold/dec prefixLP -1016.56226 -1016.56226 suffix sums -35.1964 -27.957901
+2 offset 197 197 gold/dec prefixLP -885.9979 -885.9979 suffix sums -34.943714 -47.859848
+3 offset 231 231 gold/dec prefixLP -1046.2537 -1046.2537 suffix sums -47.641415 -76.29476
+4 offset 231 231 gold/dec prefixLP -1033.2883 -1033.2883 suffix sums -26.861181 -46.502953
+5 offset 224 224 gold/dec prefixLP -1037.49 -1037.49 suffix sums -42.727146 -68.40026
+6 offset 226 226 gold/dec prefixLP -981.2345 -981.2345 suffix sums -21.0694 -38.966244
+7 offset 201 201 gold/dec prefixLP -932.8239 -932.8239 suffix sums -39.271255 -31.193542
+TF selected 64 {'product': 14, 'mean': 14, 'affine': 12, 'energy': 12, 'variance': 7, 'rate': 5}
+items 128 groups {('variance', 'base'): 1, ('variance', 'paraphrase'): 1, ('variance', 'distractor'): 1, ('variance', 'counterfactual'): 1, ('variance', 'context_academic'): 1, ('variance', 'context_business'): 1, ('variance', 'expansion'): 1, ('affine', 'base'): 2, ('affine', 'paraphrase'): 2, ('affine', 'counterfactual'): 2, ('affine', 'context_academic'): 2, ('affine', 'context_business'): 2, ('product', 'base'): 2, ('product', 'paraphrase'): 2, ('product', 'distractor'): 2, ('product', 'counterfactual'): 2, ('product', 'context_academic'): 2, ('product', 'context_business'): 2, ('product', 'expansion'): 2, ('affine', 'distractor'): 1, ('affine', 'expansion'): 1, ('energy', 'base'): 2, ('energy', 'paraphrase'): 2, ('energy', 'distractor'): 1, ('energy', 'counterfactual'): 2, ('energy', 'context_academic'): 2, ('energy', 'context_business'): 2, ('mean', 'base'): 2, ('mean', 'paraphrase'): 2, ('mean', 'distractor'): 2, ('mean', 'counterfactual'): 2, ('mean', 'context_academic'): 2, ('mean', 'context_business'): 2, ('mean', 'expansion'): 2, ('energy', 'expansion'): 1, ('rate', 'base'): 1, ('rate', 'paraphrase'): 1, ('rate', 'distractor'): 1, ('rate', 'counterfactual'): 1, ('rate', 'context_academic'): 1}
+
+
+[forward passes used: 6 of 10; Python runs used: 45 of 300]

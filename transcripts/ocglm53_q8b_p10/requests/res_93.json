@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "intans_done 15\nafter_den 12\nvstart2_A 10\nstatusval 12\nkeypos4_E 12\nkeypos_A2 10\nexpl_after_num 10\nFINAL pass-5 texts 451 token total 122507 max 478\ntags {'vstart_A': 60, 'vstart_C': 60, 'vstart_A_int': 18, 'vstart_C_int': 18, 'fact_missing': 22, 'keypos_A': 20, 'keypos_E': 20, 'keypos_H': 20, 'num_done': 20, 'expl_mid': 15, 'expl_num2': 15, 'intpart': 36, 'fact_present': 26, 'facts_int_done': 20, 'intans_done': 15, 'after_den': 12, 'vstart2_A': 10, 'statusval': 12, 'keypos4_E': 12, 'keypos_A2': 10, 'expl_after_num': 10}\n",
+ "seconds": 1.2
+}

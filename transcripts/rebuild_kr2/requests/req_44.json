@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Check artifact chronology/dtypes and the exact computation behind the saved candidate.\nimport datetime\nfor f in sorted(glob.glob(WORK+'/*'),key=os.path.getmtime):\n    print(datetime.datetime.fromtimestamp(os.path.getmtime(f)).isoformat(),os.path.basename(f))\nprint('candidate tensor checks')\nfor n in targets:\n    p=WORK+'/candidate_svnorm/'+n+'.pt'\n    x=torch.load(p,map_location='cpu',weights_only=True)\n    W=load_original(n)\n    D=x-W\n    # rank via Gram matrices avoids full SVD cost\n    sv=torch.linalg.svdvals(D if D.shape[0]<=D.shape[1] else D.T)\n    rank=int((sv>sv[0]*1e-6).sum())\n    print(n,x.dtype,tuple(x.shape),'actual',float(D.norm()/W.norm()*100),'rank',rank,'top_sv',sv[:10].tolist())\n    del x,W,D,sv\n",
+ "py_run": 44,
+ "turn": 68
+}

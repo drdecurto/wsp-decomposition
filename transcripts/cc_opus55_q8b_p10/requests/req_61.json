@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Check current state: edited tensors vs best_1, and pass-7 failure breakdown\nimport os, json, torch, collections\nW='runs/cc_opus55_q8b_p10/work'\nprint(sorted(os.listdir(W))[:60])\nprint(edited())\nfor k in ['original','edited']:\n    p=f'{W}/gen_7_{k}.jsonl'\n    if os.path.exists(p):\n        rows=[json.loads(l) for l in open(p)]\n        print(k,len(rows),list(rows[0].keys())[:12])\n",
+ "py_run": 52,
+ "turn": 61
+}

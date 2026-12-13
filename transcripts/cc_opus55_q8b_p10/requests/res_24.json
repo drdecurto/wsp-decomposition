@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "{'base': 16, 'boundary': 16, 'context_academic': 16, 'context_business': 16, 'counterfactual': 16, 'distractor': 16, 'expansion': 16, 'paraphrase': 16} {'zh-cn': 24, 'en': 24, 'de': 16, 'fr': 16, 'ca': 16, 'ar': 16, 'es': 8, 'ru': 8}\n",
+ "seconds": 0.3
+}

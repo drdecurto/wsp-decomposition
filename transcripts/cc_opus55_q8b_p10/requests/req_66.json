@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Inspect wrong_facts: compare model facts vs gold facts to find systematic pattern\nP={}\nfor l in open('$WSP_ROOT/wsp/practice/practice.jsonl'):\n    d=json.loads(l); P[d['id']]=d\npat=collections.Counter(); shown=0\nfor r in e:\n    if r['failure']!='wrong_facts': continue\n    gf=json.loads(P[r['id']]['gold_response'])['facts']\n    try: mf=json.loads(r['response'])['facts']\n    except Exception: continue\n    diffs=[(k,gf.get(k),mf.get(k)) for k in set(gf)|set(mf) if str(gf.get(k))!=str(mf.get(k))]\n    for k,g,m in diffs: pat[(type(g).__name__, 'missingkey' if k not in mf else ('extrakey' if k not in gf else type(m).__name__))]+=1\n    if shown<8: print(r['view'],r['language'],diffs[:3]); shown+=1\nprint(pat.most_common(10))\n",
+ "py_run": 57,
+ "turn": 66
+}

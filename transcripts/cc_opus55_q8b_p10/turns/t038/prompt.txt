@@ -1,0 +1,17 @@
+Output of your code (Python run 33 of 300, 0.3 s):
+('status', 'answer', 'facts', 'explanation') 511 0.166
+('status', 'answer') 1 0.0
+{
+  "status": "solved",
+  "answer": {
+    "x": "6321/19"
+  },
+  "facts": {
+    "a": "19",
+    "b": "6321"
+  },
+  "explanation": "L'?quation a*x = b est r?solue en divisant b par a, ce qui donne x = b/a = 6321/19."
+}
+
+
+[forward passes used: 3 of 10; Python runs used: 33 of 300]

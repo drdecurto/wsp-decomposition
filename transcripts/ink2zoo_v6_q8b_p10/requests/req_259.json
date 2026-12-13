@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Inspect the edit construction artifacts\nimport torch, numpy as np, json\nmd = torch.load(\"mean_deltas_top8.pt\", map_location=\"cpu\")\nprint(type(md))\nif isinstance(md, dict):\n    for k, v in md.items():\n        print(k, tuple(v.shape), v.dtype)\n",
+ "py_run": 257,
+ "turn": 309
+}

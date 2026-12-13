@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json, collections, torch\nrows = [json.loads(l) for _, l in zip(range(2000), open(f'{PRACTICE}/practice.jsonl'))]\nprint(\"keys:\", list(rows[0].keys()))\nprint(\"example:\", json.dumps(rows[0], ensure_ascii=False)[:1200])\nprint(\"split/view/family counts (first 2000):\",\n      {k: collections.Counter(r.get(k) for r in rows).most_common(10) for k in ('split', 'view', 'family', 'status') if k in rows[0]})\n# relative update size per adapter on a few representative tensors\nprobe = [f'model.layers.{L}.{t}' for L in (0, 18, 35) for t in ('self_attn.q_proj.weight', 'mlp.down_proj.weight')]\nbase_n = {n: load_original(n).norm().item() for n in probe}\nfor a in ADAPTERS:\n    rel = [adapter_delta(a, n).norm().item() / base_n[n] for n in probe]\n    print(f\"{a:22s}\", \" \".join(f\"{x:.4f}\" for x in rel))\nprint(\"cols:\", probe)\n",
+ "py_run": 11,
+ "turn": 12
+}

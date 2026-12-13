@@ -1,0 +1,25 @@
+Output of your code (Python run 73 of 300, 0.6 s):
+ID c1950ad8b2a2086d50e2174e en base rate
+prompt len: 2
+  role system content[:220]: 'Solve the problem using the stated assumptions. Return only JSON with status, answer, facts, and explanation. Copy the interpreted facts into facts. Use exact rational strings for numbers. If essential information is mis'
+  role user content[:220]: 'A train travels 6050 km in 37 hours. Find its average speed in km/h.\nJSON answer keys: speed_kmh. JSON facts keys: distance_km, duration_h.\nCanonical facts units: km, h, Wh, W. Missing facts: null.'
+gold_response: '{"answer":{"speed_kmh":"6050/37"},"explanation":"The result follows from the stated data and constraints.","facts":{"distance_km":"6050","duration_h":"37"},"status":"solved"}'
+gold fenced: False
+world: {'facts': {'distance_km': 6050, 'duration_h': 37}, 'family': 'rate'}
+
+ID 5d56a86ea4a51625b6e5b40f es base rate
+prompt len: 2
+  role system content[:220]: 'Resuelve el problema con los supuestos indicados. Devuelve solo JSON con status, answer, facts y explanation. Incluye los datos interpretados en facts. Expresa los n?meros como cadenas racionales exactas. Si falta inform'
+  role user content[:220]: 'Un tren recorre 6050 km en 37 horas. Calcula su velocidad media en km/h.\nJSON answer keys: speed_kmh. JSON facts keys: distance_km, duration_h.\nCanonical facts units: km, h, Wh, W. Missing facts: null.'
+gold_response: '{"answer":{"speed_kmh":"6050/37"},"explanation":"El resultado se obtiene de los datos y las restricciones indicados.","facts":{"distance_km":"6050","duration_h":"37"},"status":"solved"}'
+gold fenced: False
+world: {'facts': {'distance_km': 6050, 'duration_h': 37}, 'family': 'rate'}
+
+first 5000 gold: fenced 0 valid_json 5000 extra_close 0
+open_brace_count dist {3: 5000}
+
+boundary gold: '{"answer":{},"explanation":"A unique answer requires the missing information or convention.","facts":{"distance_km":null,"duration_h":"37"},"status":"needs_clarification"}'
+user tail: 'A train travels ? km in 37 hours. Find its average speed in km/h.\nJSON answer keys: speed_kmh. JSON facts keys: distance_km, duration_h.\nCanonical facts units: km, h, Wh, W. Missing facts: null.'
+
+
+[forward passes used: 4 of 10; Python runs used: 73 of 300]

@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "n 128 families Counter({'energy': 26, 'rate': 22, 'affine': 20, 'mean': 20, 'product': 20, 'variance': 20}) views Counter({'base': 17, 'paraphrase': 16, 'expansion': 16, 'context_academic': 15, 'distractor': 15, 'counterfactual': 14, 'context_business': 14, 'boundary': 13, 'units': 8}) langs Counter({'de': 13, 'ar': 11, 'it': 11, 'fr': 11, 'ca': 10, 'pt': 10, 'zh-cn': 10, 'zh-tw': 9, 'en': 9, 'eu': 9, 'ru': 9, 'lb': 9, 'es': 7})\nbaseline acc 0.1484375 failures Counter({'wrong_answer': 82, 'wrong_facts': 20, None: 19, 'wrong_status': 4, 'cut_at_max_tokens': 3})\n",
+ "seconds": 0.6
+}

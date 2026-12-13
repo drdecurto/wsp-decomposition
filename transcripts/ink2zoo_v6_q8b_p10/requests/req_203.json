@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Understand tensor_stats layout and how consensus was computed\nimport numpy as np, json\nts = np.load('tensor_stats.npy')\nprint(ts.shape)\nprint(ts[:3])\ntn = json.load(open('tensor_names.json'))\n",
+ "py_run": 201,
+ "turn": 232
+}

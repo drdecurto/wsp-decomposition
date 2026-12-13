@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: cached readout is each MLP output neuron projected onto the final rational-vs-decimal residual direction, not the same-layer direction; verify and identify exact circuit sign.\nfor l in [15,20,22,24,28,29,30,32,34,35]:\n down=load_original(f'model.layers.{l}.mlp.down_proj.weight')\n read=fsd[l]['read']\n for dn,direction in [('finaldiff',resdirs[36]),('own',resdirs.get(l,resdirs[36]))]:\n  pred=down.T@torch.tensor(direction)\n  print('L',l,dn,'corr',round(float(np.corrcoef(pred.numpy(),read)[0,1]),4),'scale',round(float(np.dot(pred,read)/np.dot(pred,pred)),5))\n del down\n# Try lm_head token readout directions.\nlm=load_original('lm_head.weight')\nprint('lm',lm.shape)\nfor s in ['/','.','0','1','2','3','4','5','6','7','8','9']:\n print(s,tok.encode(s).ids,tok.encode(s).tokens)\n# tokens from tokenizer likely 14 slash, 13 dot\nslash=tok.encode('/').ids[-1]; dot=tok.encode('.').ids[-1]\nprint('slash dot',slash,dot)\ndir_lm=lm[slash]-lm[dot]\nfor l in [20,29,32,35]:\n down=load_original(f'model.layers.{l}.mlp.down_proj.weight')\n pred=down.T@dir_lm\n print('lm read corr L',l,np.corrcoef(pred.numpy(),fsd[l]['read'])[0,1],np.quantile(pred.numpy(),[0,.5,1]))\n del down\ndel lm\n",
+ "py_run": 48,
+ "turn": 56
+}

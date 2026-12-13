@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: Look at the top tokens across L35, L34, L33, L31:\n# 1. `'facts'`, `'{\"'`, `'.\",\"'`, `' ->'`, `' ='`, `'usable'`, `'convention'`, `'mean'`, `'optimum'`, `'missing'`!\n# Wait: why are `'usable'`, `'convention'`, `'mean'`, `'optimum'`, `' ->'`, `' ='` in there?!\n# Let's check what problem families exist in `practice.jsonl`!\nprint(\"Families in practice:\", Counter(o['family'] for o in gold_map.values()))\nprint(\"Views in practice:\", Counter(o['view'] for o in gold_map.values()))\n",
+ "py_run": 135,
+ "turn": 141
+}

@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "('solved', 'wrong_answer') 215\n('solved', 'wrong_facts') 41\n('needs_clarification', 'wrong_facts') 17\n(None, 'cut_at_max_tokens') 9\n('unbounded', 'wrong_status') 6\n('infeasible', 'wrong_status') 5\n('solved', 'wrong_status') 4\n('needs_clarification', 'wrong_status') 4\n(None, 'invalid_json') 3\n\nCounter({('needs_clarification', 'needs_clarification'): 19, ('unbounded', 'solved'): 6, ('infeasible', 'unbounded'): 5, ('infeasible', 'infeasible'): 4, ('needs_clarification', 'solved'): 4, (None, 'solved'): 1})\n",
+ "seconds": 0.6
+}

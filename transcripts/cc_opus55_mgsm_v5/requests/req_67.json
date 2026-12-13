@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: in te/bn/sw, responses reasoned in the prompt language are longer/less accurate than those in English\nimport re\ndef frac_ascii(s): \n    l=[ch for ch in s if ch.isalpha()]; return sum(ch.isascii() for ch in l)/max(1,len(l))\nfor L in ['te','bn','th','ja','zh','ru','sw']:\n    s=[i for i in ids if ee[i]['language']==L]\n    en=[i for i in s if frac_ascii(ee[i]['response'])>0.8]; nat=[i for i in s if i not in en]\n    f=lambda g:(len(g), round(sum(ee[i]['correct'] for i in g)/max(1,len(g)),2), round(sum(ee[i]['completion_tokens'] for i in g)/max(1,len(g))))\n    print(L,'english',f(en),'native',f(nat))\n",
+ "py_run": 61,
+ "turn": 67
+}

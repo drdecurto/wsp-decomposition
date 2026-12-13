@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "wrong_facts total 58 {'prefix_eq': 15, 'decimal_efficiency': 5, 'unit_conv': 0, 'other': 38}\nbase 9 / 39\nboundary 6 / 39\ncontext_academic 6 / 39\ncontext_business 6 / 39\ncounterfactual 6 / 39\ndistractor 4 / 39\nexpansion 2 / 39\nparaphrase 8 / 39\nunits 0 / 39\n",
+ "seconds": 0.9
+}

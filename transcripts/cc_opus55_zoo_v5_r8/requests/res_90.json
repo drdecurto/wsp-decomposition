@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "rel fro 0.028842154890298843 ['model.layers.35.mlp.down_proj.weight']\n2665 [('distractor', 75), ('paraphrase', 66), ('context_academic', 66), ('counterfactual', 63), ('context_business', 60), ('expansion', 57), ('boundary', 56), ('base', 56), ('units', 13)]\n",
+ "seconds": 0.9
+}

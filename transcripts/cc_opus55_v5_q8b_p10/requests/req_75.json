@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# fwd_3: instr vs orig at answer-value start; diff norms by layer and top-1 token changes\nm3=json.load(open('fwd_3/meta.json')); print({k:v for k,v in m3.items() if k!='n_tokens'})\nn=389\nfor L in [8,12,16,18,20,22,24,26,28]:\n    Hh=np.load(f'fwd_3/hidden_L{L}.npy'); dlt=Hh[n:2*n]-Hh[:n]\n    md=dlt.mean(0); print(L, round(np.linalg.norm(md),1), round(np.linalg.norm(Hh[:n],axis=1).mean(),1), 'consistency', round(np.linalg.norm(md)/np.linalg.norm(dlt,axis=1).mean(),2))\ntid=np.load('fwd_3/topk_ids.npy'); print(tid.shape)\n",
+ "py_run": 67,
+ "turn": 76
+}

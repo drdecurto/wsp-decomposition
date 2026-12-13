@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import os, json\nW = \"$WSP_ROOT/wsp/runs/ink2_v5_q8b_p10/work\"\nfor root, dirs, files in os.walk(W+\"/fwd_2\"):\n    print(root, files[:20])\nprint(open(W+\"/tf_items.json\").read()[:500])\n",
+ "py_run": 101,
+ "turn": 279
+}

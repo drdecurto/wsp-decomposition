@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "gen_6_original Counter({'False': 128}) [('wrong_answer', 94), ('wrong_facts', 19), ('wrong_status', 10), ('cut_at_max_tokens', 4), ('invalid_json', 1)]\ngen_6_s1 Counter({'False': 128}) [('wrong_answer', 94), ('wrong_facts', 18), ('wrong_status', 10), ('cut_at_max_tokens', 5), ('invalid_json', 1)]\ngen_6_s2.5 Counter({'False': 128}) [('wrong_answer', 95), ('wrong_facts', 17), ('wrong_status', 10), ('cut_at_max_tokens', 5), ('invalid_json', 1)]\n{'id': 'e587b651f12e87e7a85e610c', 'group_id': '9031bcc456e630e99238da7b', 'language': 'en', 'view': 'context_business', 'family': 'mean', 'expected_status': 'solved', 'correct': 'False', 'failure': 'wrong_answer', 'finish_reason': 'stop', 'completion_tokens': '159', 'response': '{\\n  \"status\": \"solved\",\\n  \"answer\": {\\n    \"mean\": \"63.5\"\\n  },\\n  \"facts\": {\\n    \"a\": 91,\\n    \"b\": 23,\\n    \"weight_a\": 63,\\n    \"weight_b\": 2\\n  },\\n  \"explanation\": \"The weighted mean is calculated by mul'}\n",
+ "seconds": 0.6
+}

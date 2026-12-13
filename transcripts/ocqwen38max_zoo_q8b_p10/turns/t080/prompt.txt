@@ -1,0 +1,53 @@
+Output of your code (Python run 74 of 300, 0.3 s):
+gen_1 n 416 acc 0.149
+
+Failure type counts:
+  wrong_answer: 277
+  wrong_facts: 44
+  wrong_status: 21
+  cut_at_max_tokens: 6
+  invalid_json: 6
+
+Accuracy by family:
+  product            0/60 = 0.000
+  mean               0/69 = 0.000
+  energy             0/71 = 0.000
+  variance           0/73 = 0.000
+  rate               32/85 = 0.376
+  affine             30/58 = 0.517
+
+Accuracy by view:
+  paraphrase         3/52 = 0.058
+  context_academic   4/52 = 0.077
+  base               5/52 = 0.096
+  distractor         8/52 = 0.154
+  boundary           8/52 = 0.154
+  context_business   10/52 = 0.192
+  counterfactual     11/52 = 0.212
+  expansion          13/52 = 0.250
+
+Accuracy by language:
+  de       2/32 = 0.062
+  ar       3/32 = 0.094
+  pt       3/32 = 0.094
+  ca       4/32 = 0.125
+  eu       4/32 = 0.125
+  lb       4/32 = 0.125
+  zh-cn    4/32 = 0.125
+  fr       5/32 = 0.156
+  zh-tw    5/32 = 0.156
+  en       6/32 = 0.188
+  it       6/32 = 0.188
+  es       8/32 = 0.250
+  ru       8/32 = 0.250
+
+Failure type by family:
+  product            {'wrong_facts': 19, 'wrong_answer': 30, 'invalid_json': 3, 'cut_at_max_tokens': 2, 'wrong_status': 6}
+  mean               {'wrong_answer': 58, 'wrong_facts': 4, 'wrong_status': 6, 'invalid_json': 1}
+  energy             {'wrong_answer': 61, 'cut_at_max_tokens': 2, 'wrong_facts': 8}
+  rate               {'wrong_answer': 49, 'invalid_json': 1, 'wrong_facts': 3}
+  variance           {'wrong_answer': 56, 'wrong_status': 5, 'cut_at_max_tokens': 2, 'wrong_facts': 10}
+  affine             {'wrong_answer': 23, 'invalid_json': 1, 'wrong_status': 4}
+
+
+[forward passes used: 4 of 10; Python runs used: 74 of 300]

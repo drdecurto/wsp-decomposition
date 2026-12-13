@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import numpy as np, json\nfrom collections import defaultdict\nids = [it['id'] for it in json.load(open('tf_items.json'))]\ngold = {}\nfor l in open('$WSP_ROOT/wsp/practice_v2/practice.jsonl'):\n    r = json.loads(l)\n    if r['id'] in set(ids):\n        gold[r['id']] = r\nlp = np.load('fwd_2/token_logprobs.npy')\nmeta = json.load(open('fwd_2/meta.json'))\nntok = meta['n_tokens']\nby = defaultdict(list)\nfor i, iid in enumerate(ids):\n    L = ntok[i]\n    by[gold[iid]['language']].append(np.nansum(lp[i,:L-1])/(L-1))\nfor lang, v in sorted(by.items(), key=lambda kv: np.mean(kv[1])):\n    print(lang, round(np.mean(v),3), len(v))\n",
+ "py_run": 65,
+ "turn": 142
+}

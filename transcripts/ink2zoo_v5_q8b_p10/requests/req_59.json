@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Load factors directly via safetensors into small tensors\nimport safetensors.torch as st\nimport numpy as np, time\nt0=time.time()\nzoo=\"$WSP_ROOT/wsp/zoo8b/\"\ndef load_factors(a):\n    sd = st.load_file(zoo+a+\".safetensors\" if a.endswith(\".safetensors\") else zoo+a+\".safetensors\")\n    out={}\n    for k in sd:\n        pass\n    return sd\n# just load one and inspect\nsd = st.load_file(zoo+\"v2_random.safetensors\")\nprint(len(sd), list(sd.items())[0][1].shape)\nprint(round(time.time()-t0,1),\"s\")\n",
+ "py_run": 58,
+ "turn": 265
+}

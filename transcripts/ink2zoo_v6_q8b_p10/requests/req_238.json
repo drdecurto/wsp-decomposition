@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import os\nwork = os.getcwd()\nprint(\"work:\", work)\nprint(\"files:\", sorted(os.listdir(work)))\nnotes = os.path.join(work, \"notes.md\")\nprint(\"notes exists:\", os.path.exists(notes))\nif os.path.exists(notes):\n    print(open(notes).read()[-5000:])\n",
+ "py_run": 236,
+ "turn": 283
+}

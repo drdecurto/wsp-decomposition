@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Check ru no_answer_line last lines, tf3 kinds, and how the 3 neuron columns were changed (scale factor?)\nfor r in g1[(g1.language=='ru')&(g1.failure=='no_answer_line')].response.head(4):\n    print(repr(r.strip().splitlines()[-1][:120]))\nt3=json.load(open('tf3_meta.json')); print(collections.Counter((x[2],x[4]) for x in t3).most_common(10))\nt1=json.load(open('tf1_meta.json')); print(collections.Counter(x[2] for x in t1))\nfor n,c in [('model.layers.31.mlp.down_proj.weight',10023),('model.layers.34.mlp.down_proj.weight',228),('model.layers.35.mlp.down_proj.weight',3300)]:\n    o=load_original(n)[:,c]; e=load(n)[:,c]\n    print(n,c,'orig norm',o.norm().item(),'new norm',e.norm().item(),'cos',torch.cosine_similarity(o,e,0).item(), 'ratio', (e@o/(o@o)).item())\nprint(sorted(os.listdir('fwd_3')))\n",
+ "py_run": 32,
+ "turn": 35
+}

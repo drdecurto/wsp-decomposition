@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Diagnose the dominant exact-answer failures at the first token divergence, separating arithmetic from copying and schema effects.\n# Use saved generations only; no model computation here.\nprac={}\nfor line in open('$WSP_ROOT/wsp/practice_v2/practice.jsonl'):\n r=json.loads(line); prac[r['id']]=r\nrr=[json.loads(x) for x in open('gen_1.jsonl')]\ndef show(r,n=700):\n p=prac[r['id']]\n print('\\n',r['id'],r['family'],r['language'],r['view'],r['failure'],'gold',p['gold_response'][:260])\n print('response',r['response'][:n])\nfor fam in ['affine','energy','mean','product','rate','variance']:\n z=[r for r in rr if r['family']==fam and not r['correct']]\n print('\\n===== ',fam)\n for r in z[:2]: show(r,500)\n# normalized answer/status/facts diagnostics\nfrom fractions import Fraction\ndef parse(r):\n try:return json.loads(r['response'])\n except:return None\ndef gold(r):return json.loads(prac[r['id']]['gold_response'])\nfor fam in sorted(by):\n z=[r for r in rr if r['family']==fam and parse(r)]\n print('\\n',fam,'n',len(z))\n print('pred statuses',Counter(parse(r).get('status') for r in z),'gold',Counter(gold(r)['status'] for r in z))\n print('pred answer keys',Counter(tuple(sorted((parse(r).get('answer') or {}).keys())) for r in z).most_common(4))\n",
+ "py_run": 21,
+ "turn": 38
+}

@@ -1,0 +1,75 @@
+Output of your code (Python run 74 of 300, 0.6 s):
+319
+
+---- variance ar base tokens 136
+{
+  "status": "solved",
+  "answer": {
+    "variance": "1666.6666666666666"
+  },
+  "facts": {
+    "a": "117",
+    "b": "16",
+    "c": "21",
+    "convention": "population"
+  },
+  "explanation": "?? ???? ??????? ???????? ???????? population? ??? ??? ????? ????? ?????? ?????????? ??? ??? ??????? n. ??????? ?? 1666.67."
+}
+
+---- energy ar base tokens 123
+{
+  "status": "solved",
+  "answer": {
+    "hours": "15870 * 4/5 / 22"
+  },
+  "facts": {
+    "capacity_wh": "15870",
+    "watts": "22",
+    "efficiency": "4/5"
+  },
+  "explanation": "?? ???? ??? ??????? ???????? ???? ????? ?????? ???? ?? ???? ??????? ?? ???? ?????? ??? ???? ????? ?????? ??????."
+}
+
+---- energy ca base tokens 165
+{
+  "status": "solved",
+  "answer": {
+    "hours": "725"
+  },
+  "facts": {
+    "capacity_wh": "5810",
+    "watts": "26",
+    "efficiency": "4/5"
+  },
+  "explanation": "La bateria t? una capacitat de 5810 Wh, per? nom?s 4/5 d'aquesta ?s utilitzable, per tant la capacitat efectiva ?s 5810 * 4/5 = 4648 Wh. Si la c?rrega constant ?s de 26 W, les hores de funcionament s?n 4648 / 26 = 725 hores."
+}
+
+---- affine ca base tokens 145
+{
+  "status": "solved",
+  "answer": {
+    "x": "391.6923076923077"
+  },
+  "facts": {
+    "a": "39",
+    "b": "15296"
+  },
+  "explanation": "L'equaci? a*x = b es resol dividint b entre a. Amb a = 39 i b = 15296, la soluci? ?s x = 15296 / 39 ? 391.6923076923077."
+}
+
+---- variance ca base tokens 283
+{
+  "status": "solved",
+  "answer": {
+    "variance": "146666.66666666668"
+  },
+  "facts": {
+    "a": "423",
+    "b": "44",
+    "c": "26",
+    "convention": "population"
+  },
+  "explanation": "La vari?ncia de la poblaci? es calcula mitjan?ant la f?rmula: ?? = ?(x - ?)? / n, on ? ?s la mitjana de la poblaci? i n ?s el nombre d'elements. La mitjana de [423, 44, 26] ?s (423 + 44 + 26) / 3 = 151. La v
+
+
+[forward passes used: 5 of 10; Python runs used: 74 of 300]

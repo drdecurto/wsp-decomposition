@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Build teacher-forced items at decision points: P1 after status line, P2 after facts block (from variant-A outputs)\nA=G2[G2['var']=='A']\nitems=[];tags=[]\nfor x in A.itertuples():\n    r=x.response\n    m=re.match(r'(\\{\\s*\"status\":\\s*\"[a-z_]+\",\\s*\")',r)\n    m2=re.match(r'(\\{\\s*\"status\":\\s*\"[a-z_]+\",\\s*\"facts\":\\s*\\{[^{}]*\\},\\s*\")',r)\n    if m and m2:\n        items.append({'id':x.id,'completion':m.group(1)}); tags.append((x.id,'P1'))\n        items.append({'id':x.id,'completion':m2.group(1)}); tags.append((x.id,'P2'))\n        # mid-explanation control\n        j=r.find('\"explanation\"'); \n        if j>0: items.append({'id':x.id,'completion':r[:j+40]}); tags.append((x.id,'P0'))\nprint(len(items)); print(repr(items[1]['completion'][-80:]))\njson.dump(items,open('tf3_items.json','w')); json.dump(tags,open('tf3_tags.json','w'))\n",
+ "py_run": 18,
+ "turn": 20
+}

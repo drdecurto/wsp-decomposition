@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Pick 128 sweep problems from dev512 (stratified by family/view), write file\ndev512=json.load(open('dev512.json')); print(type(dev512), len(dev512), dev512[:1] if isinstance(dev512,list) else list(dev512)[:3])\nrandom.seed(1)\nids=list(dev512) if isinstance(dev512,list) else dev512['ids']\nsw=random.sample(ids,128)\njson.dump(sw,open('sweep128.json','w'))\nprint(Counter(byid[i]['family'] for i in sw), Counter(byid[i]['view'] for i in sw))\n",
+ "py_run": 37,
+ "turn": 41
+}

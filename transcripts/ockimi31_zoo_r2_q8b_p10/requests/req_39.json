@@ -1,0 +1,15 @@
+{
+ "type": "forward",
+ "spec": {
+  "type": "sweep",
+  "strengths": [
+   -2,
+   1,
+   2,
+   4
+  ],
+  "problems_file": "$WSP_ROOT/wsp/runs/ockimi31_zoo_r2_q8b_p10/work/panel_dev128.json"
+ },
+ "pass": 7,
+ "turn": 39
+}

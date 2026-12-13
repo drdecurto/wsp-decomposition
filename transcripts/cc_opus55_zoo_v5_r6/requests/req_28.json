@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Answer string format in original diag1: fraction / integer / decimal, and correctness\ndef fmt(v):\n    s=str(v)\n    return 'frac' if '/' in s else 'dec' if '.' in s else 'int'\ncc=collections.Counter()\nfor x in g1:\n    try: a=json.loads(x['response'])['answer']\n    except: continue\n    if not isinstance(a,dict) or not a: continue\n    f=sorted(set(fmt(v) for v in a.values())); cc[(tuple(f),x['correct'])]+=1\nprint(cc)\n",
+ "py_run": 25,
+ "turn": 28
+}

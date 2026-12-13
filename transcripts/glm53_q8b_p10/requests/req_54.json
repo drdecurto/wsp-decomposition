@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Analyze integer_programming failures from gen_1\nimport json\nfrom collections import Counter\n\nPRACT = \"$WSP_ROOT/wsp/practice/practice.jsonl\"\nWORK = \"$WSP_ROOT/wsp/runs/glm53_q8b_p10/work\"\n\nwith open(PRACT) as f:\n    pmap = {json.loads(l)[\"id\"]: json.loads(l) for l in f}\nwith open(f\"{WORK}/gen_1.jsonl\") as f:\n    data = [json.loads(l) for l in f]\n\nprint(f\"Total: {len(data)}\")\ngrades = Counter(d[\"grade\"] for d in data)\nprint(\"Grades:\", dict(grades))\n\n# Failure type counts\nfails = Counter()\nfor d in data:\n    for f_ in d[\"failures\"]:\n        if f_ != \"ok\":\n            fails[f_] += 1\nprint(\"Failure counts:\", dict(fails))\n\n# Show the family/lang/view distributions\nfams = Counter(pmap[d[\"id\"]][\"family\"] for d in data)\nprint(\"Families in gen_1:\", dict(fams))\n",
+ "py_run": 51,
+ "turn": 94
+}

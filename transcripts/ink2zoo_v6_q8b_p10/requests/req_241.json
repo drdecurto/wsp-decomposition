@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json, os\nwork = os.getcwd()\ndef acc(fn):\n    n=0; c=0; fail={}\n    for line in open(os.path.join(work, fn)):\n        d=json.loads(line); n+=1; c+=d[\"correct\"]\n        fail[d.get(\"failure\")]=fail.get(d.get(\"failure\"),0)+1\n    return n, c, c/n, fail\nfor fn in [\"gen_2_original.jsonl\",\"gen_2_s0.5.jsonl\",\"gen_2_s1.jsonl\",\"gen_2_s2.jsonl\",\"gen_2_s4.jsonl\"]:\n    n,c,a,f = acc(fn)\n    print(fn, f\"n={n} correct={c} acc={a:.3f} fails={f}\")\n",
+ "py_run": 239,
+ "turn": 287
+}

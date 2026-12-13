@@ -1,0 +1,14 @@
+Output of your code (Python run 29 of 300, 0.6 s):
+gen1 keys dict_keys(['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens', 'response'])
+{'dev': (24, ['0326ba7a9496b5a28cad4074', '1e44111cc925d1405c341918', '3af56a1db2661d903dd343a0']), 'confirm': (24, ['f1fd2b9a116be67c1ca5891b', 'a7f36d877834b5dbe76b9e73', '6943b767c8e40cfa78c849e6'])}
+confirm sample ['7c8c3e13db0afe8916b0acbb', '953cea399b68fc5a56c37452', '63bc05cd8705c22ac8f6da18'] is group? False
+initial by groups Counter({'dev': 259, 'confirm': 253})
+dev 259 0.14285714285714285 Counter({'wrong_answer': 167, None: 37, 'wrong_facts': 32, 'wrong_status': 18, 'cut_at_max_tokens': 3, 'invalid_json': 1, 'wrong_schema': 1})
+Traceback (most recent call last):
+  File "$WSP_ROOT/wsp/h/kernel_server.py", line 160, in run_cell
+    exec(compile(tree, "<cell>", "exec"), G)
+  File "<cell>", line 14, in <module>
+NameError: name 'parse' is not defined. Did you mean: 'base'?
+
+
+[forward passes used: 6 of 10; Python runs used: 29 of 300]

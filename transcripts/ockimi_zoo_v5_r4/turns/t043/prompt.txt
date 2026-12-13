@@ -1,0 +1,49 @@
+Output of your code (Python run 27 of 300, 7.2 s):
+
+ family
+           orig     x1   x1.5   x2.5     x3     x4
+family                                            
+affine    0.667  0.667  0.417  0.542  0.542  0.500
+energy    0.000  0.000  0.167  0.167  0.167  0.250
+mean      0.000  0.000  0.000  0.067  0.000  0.000
+product   0.000  0.000  0.000  0.000  0.000  0.000
+rate      0.467  0.467  0.633  0.533  0.567  0.600
+variance  0.000  0.000  0.056  0.056  0.056  0.111
+
+ language
+           orig     x1   x1.5   x2.5     x3     x4
+language                                          
+ar        0.000  0.000  0.100  0.000  0.000  0.000
+ca        0.400  0.400  0.400  0.600  0.600  0.500
+de        0.111  0.111  0.222  0.222  0.222  0.222
+en        0.400  0.300  0.300  0.400  0.400  0.400
+es        0.333  0.333  0.333  0.444  0.333  0.333
+eu        0.167  0.167  0.250  0.167  0.333  0.417
+fr        0.100  0.200  0.300  0.200  0.200  0.100
+it        0.333  0.333  0.333  0.333  0.333  0.444
+lb        0.200  0.200  0.200  0.200  0.200  0.200
+pt        0.222  0.222  0.333  0.222  0.222  0.333
+ru        0.091  0.091  0.091  0.182  0.091  0.182
+zh-cn     0.300  0.300  0.100  0.000  0.100  0.100
+zh-tw     0.444  0.444  0.556  0.667  0.556  0.667
+
+id 47d02cad3171ff1662ecf18a ru mean x1.5 '= (67236 + 12)/41 = 67248/41 = 1639.6585365853658. ????????? ???????? ?? 1639.66.","status":"solved","answer":{"mean":"1639.66"}}}' x4 '95121952; ????? ??????? ?? ?????? ????????? ?????? ? ?????? ??????????? ????????.","status":"solved","answer":{"mean":"67238/41"}}'
+
+id 7405c5c738ec8930d42dbb3d fr variance x1.5 '? par n). Les donn?es sont fournies et la convention est indiqu?e.","status":"solved","answer":{"variance":"105744.66666666666"}}}' x4 't indiqu?e. La variance est calcul?e avec la convention population.","status":"solved","answer":{"variance":"105758.66666666666"}}'
+
+id f96750b4dad52f487aa1e3c5 ru energy x1.5 '1680 * 4/5) / 38 = 9344 / 38 = 245,894736842. ????????? ???????? ?? 245,89 ?????.","status":"solved","answer":{"hours":"245.89"}}}' x4 'ours = usable_wh / watts = 9344 / 38 = 245.894736842; ?????: 245.894736842.","status":"solved","answer":{"hours":"245.894736842"}}'
+
+id ee3b1c3297fee3706c6fff0a zh-cn product x1.5 '/3)^2 * (92/3) = 46^3 / 27 = 97336/27???????????????","status":"solved","answer":{"x":"46\\/3","y":"92\\/3","maximum":"97336\\/27"}}}' x4 '33?maximum = 14333.3333333333?","status":"solved","answer":{"x":"30.6666666667","y":"15.3333333333","maximum":"14333.3333333333"}}'
+
+selected x4 relative sizes
+model.layers.17.mlp.down_proj.weight 0.009697
+model.layers.21.mlp.down_proj.weight 0.008706
+model.layers.22.mlp.down_proj.weight 0.009104
+model.layers.23.mlp.down_proj.weight 0.009331
+model.layers.24.mlp.down_proj.weight 0.009044
+model.layers.31.mlp.down_proj.weight 0.010054
+model.layers.34.mlp.down_proj.weight 0.009535
+model.layers.35.mlp.down_proj.weight 0.011688
+
+
+[forward passes used: 9 of 10; Python runs used: 27 of 300]

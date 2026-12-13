@@ -1,0 +1,9 @@
+Output of your code (Python run 24 of 300, 0.3 s):
+original {'decimal': 71, 'int': 33, '-': 17, 'frac': 6, 'other': 1}
+s1 {'decimal': 71, 'int': 34, '-': 18, 'frac': 5}
+s2 {'decimal': 65, 'int': 34, '-': 18, 'frac': 11}
+s3 {'decimal': 61, 'int': 33, '-': 18, 'frac': 16}
+s4 {'decimal': 57, 'int': 38, 'frac': 18, '-': 15}
+
+
+[forward passes used: 3 of 10; Python runs used: 24 of 300]

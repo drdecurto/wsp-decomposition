@@ -1,0 +1,9 @@
+Output of your code (Python run 66 of 300, 0.6 s):
+Resuelve el problema con los supuestos indicados. Devuelve solo JSON con status, answer, facts y explanation. Incluye los datos interpretados en facts. Expresa los n?meros como cadenas racionales exactas. Si falta informaci?n esencial, usa needs_clarification; si no existe soluci?n factible, infeasible; si el objetivo no tiene m?ximo finito, unbounded. En los dem?s casos usa solved. Explica brevemente en espa?ol. Los datos ausentes se indican con ?. Si status no es solved, answer debe ser {}.
+=====USER=====
+En un examen universitario se plantea el siguiente problema: Maximiza x*x*y sujeto a x+y=444. Dominio: nonnegative. nonnegative significa x,y>=0; real permite cualquier x,y real. Devuelve x, y y maximum si existe m?ximo finito.
+JSON answer keys: x, y, maximum. JSON facts keys: total, domain.
+Canonical facts units: km, h, Wh, W. Missing facts: null.
+
+
+[forward passes used: 2 of 10; Python runs used: 66 of 300]

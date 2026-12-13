@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "family: {'energy': '2/70', 'affine': '29/64', 'product': '0/55', 'rate': '16/72', 'variance': '0/42', 'mean': '0/48'}\nview: {'base': '9/39', 'paraphrase': '8/39', 'distractor': '4/39', 'counterfactual': '6/39', 'boundary': '6/39', 'units': '0/39', 'context_academic': '6/39', 'context_business': '6/39', 'expansion': '2/39'}\nfailure: Counter({'wrong_answer': 215, 'wrong_facts': 58, 'wrong_status': 19, 'cut_at_max_tokens': 9, 'invalid_json': 3})\nexpected_status counts: Counter({'solved': 301, 'needs_clarification': 23, None: 12, 'infeasible': 9, 'unbounded': 6})\nfinish_reason: Counter({'stop': 342, 'length': 9})\n",
+ "seconds": 0.6
+}

@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "Traceback (most recent call last):\n  File \"$WSP_ROOT/wsp/h/kernel_server.py\", line 186, in run_cell\n    exec(compile(tree, \"<cell>\", \"exec\"), G)\n  File \"<cell>\", line 10, in <module>\nNameError: name 'inner' is not defined. Did you mean: 'iter'?\n",
+ "seconds": 5.1
+}

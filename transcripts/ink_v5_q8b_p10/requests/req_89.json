@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Check load_original works with full name\nw0 = load_original(\"model.layers.30.mlp.gate_proj.weight\")\nprint(\"original loaded\", w0.shape, \"mean\", w0.mean().item())\n# Apply edit and save\nw = w0.clone()\nw[:, :512] += 0.02\nsave_edit(\"model.layers.30.mlp.gate_proj.weight\", w)\nprint(\"saved edit, active?\", (load(\"model.layers.30.mlp.gate_proj.weight\") != w0).any().item())\n",
+ "py_run": 76,
+ "turn": 99
+}

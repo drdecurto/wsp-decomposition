@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: design a rank-1 edit to layers.35.mlp.down_proj: u = residual direction that raises logit('/') vs logit('.'), v = activation direction selective for answer-decision positions. First check tf5 labels/classes and compute u from lm_head rows + final norm analytically.\nimport json, numpy as np, torch, os\nwork = \"$WSP_ROOT/wsp/runs/ocqwen38max_q8b_p10/work\"\nlabels5 = json.load(open(work+\"/tf5_labels.json\"))\nfrom collections import Counter\nprint(\"tf5 classes:\", Counter(l[\"class\"] for l in labels5))\n# token ids needed\nids_needed = {\"/\":14, \".\":13, '\"':1, '?\"':None}\n# find id for ' \"},\"' token 58640\nprint(\"58640 decodes to:\", repr(tok.decode([58640])))\nprint(\"151645 decodes to:\", repr(tok.decode([151645])))\n",
+ "py_run": 67,
+ "turn": 73
+}

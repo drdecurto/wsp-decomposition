@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "$WSP_ROOT/wsp/runs/ink2_v5_q8b_p10/work\n['weight_stats.json', 'sample_ids.json', 'notes.md', 'tf_items.json', '.kq', 'fwd_2', 'edited', 'gen_1.jsonl']\n",
+ "seconds": 0.6
+}

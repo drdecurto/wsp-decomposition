@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import os, json\nfrom collections import Counter, defaultdict\nP=\"$WSP_ROOT/wsp/practice_v2/practice.jsonl\"\nWORK=\"$WSP_ROOT/wsp/runs/q27_zoo_v5/work\"\nfam_split=defaultdict(Counter); fam_keys=defaultdict(set); fam_views=defaultdict(set)\nn=0\nfor l in open(P):\n    r=json.loads(l); n+=1\n    f=r['family']; s=r['split']\n    fam_split[s][f]+=1\n    if s=='practice':\n        fam_views[f].add(r['view'])\n        g=json.loads(r['gold_response']); fam_keys[f].add(','.join(sorted((g.get('answer') or {}).keys())))\nprint(\"rows\",n)\nprint(\"\\n== split x family ==\")\nfor s in fam_split:\n    print(s, dict(fam_split[s]))\nprint(\"\\n== practice families: views & answer keys ==\")\nfor f in fam_keys:\n    print(\"  %-12s views=%d  anskeys=%s\"%(f,len(fam_views[f]),list(fam_keys[f])[:4]))\n# what are gen_2 440 problems?\nids=[json.loads(l)['id'] for l in open(WORK+\"/gen_2_original.jsonl\")]\nidset=set(ids)\nprint(\"\\ngen_2 n=\",len(ids))\ncnt=Counter()\nfor l in open(P):\n    r=json.loads(l)\n    if r['id'] in idset: cnt[(r['split'],r['family'])]+=1\nprint(\"gen_2 split/family:\",dict(cnt))\n",
+ "py_run": 38,
+ "turn": 44
+}

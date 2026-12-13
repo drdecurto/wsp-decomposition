@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "=== TRUE taxonomy (exact grader emulation), n=512 ===\n wrong_answer   310\n ok             81\n wrong_facts    59\n wrong_status   48\n invalid_json   13\n wrong_schema   1\n acc = 0.158\n wrong_facts split: {'ans_value': 300, 'ans_unparsed': 10, 'value_issue': 32, 'null_issue': 27}\ntf2 items: 1615 tags: [('statusdec', 498), ('keysel', 409), ('cascadenum', 307), ('cascadeden', 307), ('factvaldec', 94)]\nTraceback (most recent call last):\n  File \"$WSP_ROOT/wsp/h/kernel_server.py\", line 82, in run_cell\n    exec(compile(tree, \"<cell>\", \"exec\"), G)\n  File \"<cell>\", line 70, in <module>\nFileNotFoundError: [Errno 2] No such file or directory: '$WSP_ROOT/models/Qwen3-8B/chat_template.jinja'\n",
+ "seconds": 0.9
+}

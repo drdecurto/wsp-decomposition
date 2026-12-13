@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "v2_mined 0.728 0.472\nv2_mined_s1 0.79 0.487\nv2_mined_s2 0.606 0.439\nv2_no_counterfactual 0.684 0.489\nv2_random 0.717 0.476\nv2_random_s1 0.769 0.475\nv2_random_s2 0.583 0.441\nv2_translated 0.69 0.494\nv3_mined 0.774 0.5\nv3_random 0.75 0.467\nv4c_8b_s1 0.679 0.598\nv4c_8b_s2 0.589 0.525\nv4c_8b_s3 0.515 0.556\n<class 'function'>\n",
+ "seconds": 1.8
+}

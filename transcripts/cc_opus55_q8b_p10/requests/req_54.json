@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Inspect invalid_json and right->wrong cases at strengths 1 and 2\ngo={g['id']:g for g in rd(f'{W}/gen_6_original.jsonl')}\nfor s in ['1','2']:\n    Gs=rd(f'{W}/gen_6_s{s}.jsonl')\n    for g in Gs:\n        if g['failure']=='invalid_json' or (go[g['id']]['correct'] and not g['correct']):\n            print(s,g['language'],g['view'][:6],g['failure'],repr(g['response'][:260]))\n",
+ "py_run": 46,
+ "turn": 54
+}

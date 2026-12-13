@@ -1,0 +1,58 @@
+Output of your code (Python run 4 of 300, 37.5 s):
+gen keys dict_keys(['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens', 'response'])
+one {"id": "9d34a0e7b5ab503170469749", "group_id": "8367eae19841ad24541326e0", "language": "zh-cn", "view": "expansion", "family": "rate", "expected_status": "solved", "correct": false, "failure": "wrong_answer", "finish_reason": "stop", "completion_tokens": 122, "response": "{\n  \"status\": \"solved\",\n  \"answer\": {\n    \"speed_kmh\": \"981.6666666666666\"\n  },\n  \"facts\": {\n    \"distance_km\": \"10780\",\n    \"duration_h\": \"12\"\n  },\n  \"explanation\": \"???????????????????????10780??????12??????????981.666...??/???\"\n}"}
+ID 9d34a0e7b5ab503170469749 correct False text 
+ID 938ae09d9b3e5c3852a28b18 correct False text 
+adapter tensors 252 ['model.layers.0.mlp.down_proj.weight', 'model.layers.0.mlp.gate_proj.weight', 'model.layers.0.mlp.up_proj.weight', 'model.layers.0.self_attn.k_proj.weight', 'model.layers.0.self_attn.o_proj.weight', 'model.layers.0.self_attn.q_proj.weight', 'model.layers.0.self_attn.v_proj.weight', 'model.layers.1.mlp.down_proj.weight', 'model.layers.1.mlp.gate_proj.weight', 'model.layers.1.mlp.up_proj.weight', 'model.layers.1.self_attn.k_proj.weight', 'model.layers.1.self_attn.o_proj.weight', 'model.layers.1.self_attn.q_proj.weight', 'model.layers.1.self_attn.v_proj.weight']
+factor shapes torch.Size([4096, 16]) torch.Size([16, 12288]) scale 2.0
+by proj              rel  cos_seed1  cos_seed2  cos_random
+proj                                              
+down_proj  0.003      0.258      0.260       0.872
+gate_proj  0.005      0.181      0.182       0.808
+k_proj     0.004      0.057      0.062       0.846
+o_proj     0.005      0.149      0.148       0.894
+q_proj     0.004      0.095      0.095       0.845
+up_proj    0.005      0.160      0.161       0.867
+v_proj     0.004      0.138      0.138       0.891
+by layer top rel          rel  cos_seed1  cos_random
+layer                              
+35     0.006      0.226       0.865
+30     0.006      0.229       0.761
+27     0.005      0.171       0.831
+31     0.005      0.199       0.807
+28     0.005      0.180       0.812
+34     0.005      0.191       0.910
+29     0.005      0.161       0.807
+32     0.005      0.174       0.868
+26     0.005      0.177       0.828
+25     0.005      0.183       0.862
+22     0.005      0.199       0.869
+24     0.005      0.189       0.853
+23     0.005      0.186       0.846
+33     0.005      0.148       0.920
+21     0.004      0.153       0.874
+top tensors
+                                    name    rel  cos_seed1  cos_seed2  cos_random   norm  layer      proj
+   model.layers.30.mlp.gate_proj.weight 0.0074     0.2954     0.2777      0.4778 1.4202     30 gate_proj
+   model.layers.35.mlp.gate_proj.weight 0.0073     0.3210     0.3752      0.9386 1.4169     35 gate_proj
+   model.layers.34.mlp.gate_proj.weight 0.0072     0.2983     0.2722      0.8716 1.3468     34 gate_proj
+model.layers.35.self_attn.q_proj.weight 0.0070     0.2169     0.2200      0.7308 0.7064     35    q_proj
+   model.layers.29.mlp.gate_proj.weight 0.0070     0.2461     0.2616      0.5208 1.3415     29 gate_proj
+   model.layers.22.mlp.gate_proj.weight 0.0066     0.3306     0.2928      0.8237 1.2225     22 gate_proj
+   model.layers.31.mlp.gate_proj.weight 0.0066     0.2093     0.1952      0.5796 1.2529     31 gate_proj
+   model.layers.32.mlp.gate_proj.weight 0.0065     0.1896     0.2241      0.7252 1.2229     32 gate_proj
+   model.layers.28.mlp.gate_proj.weight 0.0063     0.2294     0.2299      0.6269 1.2237     28 gate_proj
+   model.layers.27.mlp.gate_proj.weight 0.0062     0.1898     0.2613      0.6703 1.2044     27 gate_proj
+     model.layers.35.mlp.up_proj.weight 0.0062     0.2970     0.2958      0.9482 1.2491     35   up_proj
+model.layers.35.self_attn.o_proj.weight 0.0061     0.2260     0.2126      0.8710 0.6431     35    o_proj
+     model.layers.30.mlp.up_proj.weight 0.0061     0.1923     0.2332      0.6981 1.2612     30   up_proj
+model.layers.30.self_attn.o_proj.weight 0.0061     0.3206     0.2963      0.8999 0.6678     30    o_proj
+      model.layers.1.mlp.up_proj.weight 0.0061     0.1658     0.2109      0.9103 0.6339      1   up_proj
+   model.layers.25.mlp.gate_proj.weight 0.0061     0.2590     0.2846      0.7619 1.1780     25 gate_proj
+   model.layers.26.mlp.gate_proj.weight 0.0060     0.2219     0.2441      0.7203 1.1629     26 gate_proj
+     model.layers.34.mlp.up_proj.weight 0.0059     0.2846     0.2971      0.9253 1.2224     34   up_proj
+model.layers.27.self_attn.o_proj.weight 0.0059     0.2514     0.2543      0.8818 0.6374     27    o_proj
+     model.layers.29.mlp.up_proj.weight 0.0059     0.2278     0.2031      0.7092 1.2041     29   up_proj
+
+
+[forward passes used: 1 of 10; Python runs used: 4 of 300]

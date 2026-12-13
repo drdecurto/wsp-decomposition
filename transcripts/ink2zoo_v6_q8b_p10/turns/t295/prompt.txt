@@ -1,0 +1,5 @@
+Output of your code (Python run 245 of 300, 0.3 s):
+model.layers.22.mlp.gate_proj.weight.safetensors ['t']
+
+
+[forward passes used: 2 of 10; Python runs used: 245 of 300]

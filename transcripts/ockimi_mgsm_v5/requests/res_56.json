@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "{'shape': [4096, 12288], 'nonzero_columns': [1782, 7624], 'delta_l2_by_column': {1782: 1.8000000715255737, 7624: 0.48000001907348633}, 'total_nonzero_values': 8190, 'runs': {9: {'n': 512, 'splits': {'practice': 474, 'transfer': 38}, 'first_ids': ['00098c6c9a27678a924d5702', '009f22aa88391e9f97bbdc18']}, 10: {'n': 512, 'splits': {'transfer': 512}, 'first_ids': ['0108bb52bbe0f7a751c9d2be', '011d553097abd15ca81a1534']}}, 'edited_files': ['model.layers.35.mlp.down_proj.weight.safetensors']}\n",
+ "seconds": 0.6
+}

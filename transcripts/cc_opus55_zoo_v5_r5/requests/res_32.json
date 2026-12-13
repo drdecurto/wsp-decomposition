@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "Counter({'status': 128}) Counter({'status': 125, 'facts': 3})\n0.002815505489706993 tensor([0.4356, 0.2222, 0.0579, 0.0472, 0.0408, 0.0365])\n{\n  \"facts\": {\n    \"total\": 831,\n    \"domain\": \"nonnegative\"\n  },\n  \"explanation\": \"Problema maximizatu behar da x*x*y funtzioa x+y=831 baldintzapean, x eta y nonnegative direla jakinik. x+y=831 izanik, y = 831 - x. Funtzioa x*x*(831 - x) izango da. Funtzio hori maximizatzeko, x = 554, y = 277 izang\n",
+ "seconds": 2.4
+}

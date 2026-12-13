@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Reconstruct diagnosis from gen_1 (original baseline): failure categories by view\nG1=[json.loads(l) for l in open(W+'/gen_1.jsonl')]\nprint(G1[0].keys())\nimport collections\nprint({k:(str(v)[:150]) for k,v in G1[0].items() if k not in('text','response')})\ndfg=pd.DataFrame([{k:v for k,v in r.items() if not isinstance(v,(dict,list)) and k not in('text','response')} for r in G1])\nprint(dfg.columns.tolist()); print(dfg.head(2).T)\n",
+ "py_run": 31,
+ "turn": 34
+}

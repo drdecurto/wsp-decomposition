@@ -1,0 +1,41 @@
+Output of your code (Python run 24 of 300, 0.9 s):
+edited ['model.layers.39.mlp.down_proj.weight']
+model.layers.39.mlp.down_proj.weight (5120, 17408) delta 0.8080686330795288 rel 0.003721698885783553
+ZOO
+sft14b_random SFT on worked JSON responses (derivation-first), 13 languages, 3M tokens, one epoch, LoRA r16 alpha32, lr 1e-4; training rows sampled uniformly over the views of the training problems; seed 42
+sft14b_random_s1 SFT on worked JSON responses (derivation-first), 13 languages, 3M tokens, one epoch, LoRA r16 alpha32, lr 1e-4; training rows sampled uniformly over the views of the training problems; seed 42
+sft14b_random_s2 SFT on worked JSON responses (derivation-first), 13 languages, 3M tokens, one epoch, LoRA r16 alpha32, lr 1e-4; training rows sampled uniformly over the views of the training problems; seed 42
+sft14b_mined SFT on worked JSON responses (derivation-first), 13 languages, 3M tokens, one epoch, LoRA r16 alpha32, lr 1e-4; training rows weighted toward the base model's own verified errors; seed 42
+sft14b_mined_s1 SFT on worked JSON responses (derivation-first), 13 languages, 3M tokens, one epoch, LoRA r16 alpha32, lr 1e-4; training rows weighted toward the base model's own verified errors; seed 42
+sft14b_mined_s2 SFT on worked JSON responses (derivation-first), 13 languages, 3M tokens, one epoch, LoRA r16 alpha32, lr 1e-4; training rows weighted toward the base model's own verified errors; seed 42
+sft14b_translated SFT on worked JSON responses (derivation-first), 13 languages, 3M tokens, one epoch, LoRA r16 alpha32, lr 1e-4; training rows from the base view only (no paraphrase/distractor/boundary/counterfactual views); seed 42
+sftv3_14b_random status-diverse training data (many more needs_clarification / infeasible / unbounded rows) on top of the v2 recipe; training rows sampled uniformly over the views of the training problems; seed 42
+sftv3_14b_mined status-diverse training data (many more needs_clarification / infeasible / unbounded rows) on top of the v2 recipe; training rows weighted toward the base model's own verified errors; seed 42
+sftv4c_14b_s1 mixture: 50% task JSON rows (mined curriculum), 25% the same solved problems written as prose, 25% verified multilingual GSM8K solutions (from a larger teacher); seed 1
+sftv4c_14b_s2 mixture: 50% task JSON rows (mined curriculum), 25% the same solved problems written as prose, 25% verified multilingual GSM8K solutions (from a larger teacher); seed 2
+sftv4c_14b_s3 mixture: 50% task JSON rows (mined curriculum), 25% the same solved problems written as prose, 25% verified multilingual GSM8K solutions (from a larger teacher); seed 3
+
+GENERATION FILES
+gen_1.jsonl 512 keys ['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens', 'response']
+acc 0.13671875
+gen_2_original.jsonl 128 keys ['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens', 'response']
+acc 0.140625
+gen_2_s0.5.jsonl 128 keys ['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens', 'response']
+acc 0.140625
+gen_2_s1.jsonl 128 keys ['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens', 'response']
+acc 0.1484375
+gen_2_s2.jsonl 128 keys ['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens', 'response']
+acc 0.171875
+gen_2_s3.jsonl 128 keys ['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens', 'response']
+acc 0.2265625
+gen_3_original.jsonl 128 keys ['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens', 'response']
+acc 0.140625
+gen_3_s1.jsonl 128 keys ['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens', 'response']
+acc 0.140625
+gen_3_s2.jsonl 128 keys ['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens', 'response']
+acc 0.171875
+gen_3_s4.jsonl 128 keys ['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens', 'response']
+acc 0.2890625
+
+
+[forward passes used: 3 of 10; Python runs used: 24 of 300]

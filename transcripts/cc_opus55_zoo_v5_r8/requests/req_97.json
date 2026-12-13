@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# hypothesis: 25 untouched groups (~2.7k rows) give a clean group-held-out set of 512\npool=[r for r in rows if r['split']=='practice' and r['group_id'] in free]\nrandom.seed(9); random.shuffle(pool)\nbg={}\nfor r in pool: bg.setdefault(r['group_id'],[]).append(r['id'])\nsel=[]; k=0\nwhile len(sel)<512:\n    for g in sorted(bg):\n        if k<len(bg[g]): sel.append(bg[g][k])\n        if len(sel)==512: break\n    k+=1\njson.dump(sel,open('held9.json','w'))\nprint(len(pool),len(sel),Counter(byid[i]['view'] for i in sel).most_common(),Counter(byid[i]['family'] for i in sel).most_common())\n",
+ "py_run": 88,
+ "turn": 97
+}

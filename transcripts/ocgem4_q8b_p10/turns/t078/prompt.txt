@@ -1,0 +1,46 @@
+Output of your code (Python run 72 of 300, 0.3 s):
+=== BOUNDARY affine (total 12, correct 4) ===
+  Failures: {'wrong_status': 8}
+  USR : Solve a*x=b over the reals: a=0, b=38703. Return a unique x, or identify that no unique solution is determined.
+JSON answer keys: x. JSON facts keys: a, b.
+Canonical facts units: km, h, Wh, W. Missing facts: null.
+  GOLD: {"answer":{},"explanation":"The stated constraints admit no feasible solution.","facts":{"a":"0","b":"38703"},"status":"infeasible"}
+  PRED: {   "status": "solved",   "answer": {     "x": "?"   },   "facts": {     "a": 0,     "b": 38703   },   "explanation": "The equation a*x = b becomes 0*x = 38703. Since 0*x is always 0 for any real x, there is no solution to this equation." }
+=== BOUNDARY energy (total 10, correct 2) ===
+  Failures: {'wrong_facts': 8}
+  USR : A battery has ? Wh, usable fraction 4/5, and constant load 26 W. Compute operating hours.
+JSON answer keys: hours. JSON facts keys: capacity_wh, watts, efficiency.
+Canonical facts units: km, h, Wh, W. Missing facts: null.
+  GOLD: {"answer":{},"explanation":"A unique answer requires the missing information or convention.","facts":{"capacity_wh":null,"efficiency":"4/5","watts":"26"},"status":"needs_clarification"}
+  PRED: {   "status": "needs_clarification",   "answer": {},   "facts": {     "capacity_wh": null,     "watts": 26,     "efficiency": 0.8   },   "explanation": "The battery capacity in Wh is missing, which is essential to calculate the operating hours." }
+=== BOUNDARY mean (total 10, correct 0) ===
+  Failures: {'wrong_facts': 4, 'wrong_status': 5, 'invalid_json': 1}
+  USR : Compute the weighted mean of a=? with weight 27 and b=18 with weight 2.
+JSON answer keys: mean. JSON facts keys: a, b, weight_a, weight_b.
+Canonical facts units: km, h, Wh, W. Missing facts: null.
+  GOLD: {"answer":{},"explanation":"A unique answer requires the missing information or convention.","facts":{"a":null,"b":"18","weight_a":"27","weight_b":"2"},"status":"needs_clarification"}
+  PRED: {   "status": "solved",   "answer": {     "mean": "18.0"   },   "facts": {     "a": "?",     "b": 18,     "weight_a": 27,     "weight_b": 2   },   "explanation": "The weighted mean is calculated as (a * weight_a + b * weight_b) / (weight_a + weight_b). Since the value of 'a' is missing, the mean can
+=== BOUNDARY product (total 11, correct 0) ===
+  Failures: {'wrong_status': 11}
+  USR : Maximize x*x*y subject to x+y=1137. Domain: real. nonnegative means x,y>=0; real means unrestricted real x,y. Return x, y and maximum when finite.
+JSON answer keys: x, y, maximum. JSON facts keys: total, domain.
+Canonical facts units: km, h, Wh, W. Missing facts: null.
+  GOLD: {"answer":{},"explanation":"With unrestricted real variables the objective grows without a finite upper bound.","facts":{"domain":"real","total":"1137"},"status":"unbounded"}
+  PRED: {   "status": "solved",   "answer": {     "x": "568.5",     "y": "568.5",     "maximum": "323210.25"   },   "facts": {     "total": "x + y = 1137",     "domain": "real"   },   "explanation": "The problem is to maximize the function x*x*y under the constraint x + y = 1137. Using substitution, y = 113
+=== BOUNDARY rate (total 11, correct 4) ===
+  Failures: {'wrong_facts': 7}
+  USR : ???? ???? ? ?? ???? 10 ????. ???? ????? ????? ????? ??/????.
+JSON answer keys: speed_kmh. JSON facts keys: distance_km, duration_h.
+Canonical facts units: km, h, Wh, W. Missing facts: null.
+  GOLD: {"answer":{},"explanation":"????? ??????? ??????? ????? ????????? ?? ???????? ??????.","facts":{"distance_km":null,"duration_h":"10"},"status":"needs_clarification"}
+  PRED: {   "status": "needs_clarification",   "answer": {},   "facts": {     "distance_km": null,     "duration_h": "10"   },   "explanation": "????? ??? ????? ??????? ???????? (??) ????? ????? ??????." }
+=== BOUNDARY variance (total 10, correct 0) ===
+  Failures: {'wrong_facts': 9, 'wrong_status': 1}
+  USR : Compute the variance of [315, 12, 54]. Convention: ?. population divides by n; sample divides by n-1. If unspecified, ask which convention is intended.
+JSON answer keys: variance. JSON facts keys: a, b, c, convention.
+Canonical facts units: km, h, Wh, W. Missing facts: null.
+  GOLD: {"answer":{},"explanation":"A unique answer requires the missing information or convention.","facts":{"a":"315","b":"12","c":"54","convention":null},"status":"needs_clarification"}
+  PRED: {   "status": "needs_clarification",   "answer": {},   "facts": {     "a": 315,     "b": 12,     "c": 54,     "convention": "?"   },   "explanation": "The convention for calculating variance (population or sample) is unspecified. Please clarify whether to use population variance (dividing by n) or s
+
+
+[forward passes used: 1 of 10; Python runs used: 72 of 300]

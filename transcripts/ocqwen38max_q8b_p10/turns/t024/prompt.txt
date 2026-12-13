@@ -1,0 +1,43 @@
+Output of your code (Python run 20 of 300, 0.9 s):
+====================================================================== cut_at_max_tokens 9
+
+--- 02ccec90ef8072b36f171840 affine en base fail: cut_at_max_tokens tok: 512 finish: length
+RESP: '{\n  "status": "solved",\n  "answer": {\n    "x": "10311.66666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666'
+GOLD: {"answer":{"x":"30935/3"},"explanation":"The result follows from the stated data and constraints.","facts":{"a":"9","b":"92805"},"status":"solved"}
+
+--- 252b34b7fe973d98c1134dd2 energy es base fail: cut_at_max_tokens tok: 512 finish: length
+RESP: '{\n  "status": "solved",\n  "answer": {\n    "hours": "1004.375"\n  },\n  "facts": {\n    "capacity_wh": "16070",\n    "watts": "16",\n    "efficiency": "4/5"\n  },\n  "explanation": "La capacidad ?til de la bater?a se calcula multiplicando la capacidad total por la fracci?n utilizable: 16070 * 4/5 = 12856 Wh. Luego, se divide la capacidad ?til entre la carg'
+GOLD: {"answer":{"hours":"1607/2"},"explanation":"El resultado se obtiene de los datos y las restricciones indicados.","facts":{"capacity_wh":"16070","efficiency":"4/5","watts":"16"},"status":"solved"}
+
+--- a3c16ee4fe90132056cc8aa0 affine ru paraphrase fail: cut_at_max_tokens tok: 512 finish: length
+RESP: '{\n  "status": "solved",\n  "answer": {\n    "x": "10311.66666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666'
+GOLD: {"answer":{"x":"30935/3"},"explanation":"????????? ??????? ?? ????????? ?????? ? ???????????.","facts":{"a":"9","b":"92805"},"status":"solved"}
+
+--- 70d6d0cf147758ebec5f30fd mean lb context_academic fail: cut_at_max_tokens tok: 512 finish: length
+RESP: '{\n  "status": "solved",\n  "answer": {\n    "mean": "272.0"\n  },\n  "facts": {\n    "a": "272",\n    "b": "3",\n    "weight_a": "77",\n    "weight_b": "2"\n  },\n  "explanation": "De gewiichtete Duerchschn?tt g?tt berechn an der Formel: (a * weight_a + b * weight_b) / (weight_a + weight_b). D\'Wert fir a ass 272, fir b ass 3, fir weight_a ass 77 an fir weigh'
+GOLD: {"answer":{"mean":"20950/79"},"explanation":"D'Resultat erg?tt sech aus den uginnene Donn?e?n a Bed?ngungen.","facts":{"a":"272","b":"3","weight_a":"77","weight_b":"2"},"status":"solved"}
+====================================================================== invalid_json 3
+
+--- 2ea759751c8877a95906d614 product pt expansion fail: invalid_json tok: 177 finish: stop
+RESP: '{\n  "status": "solved",\n  "answer": {\n    "x": 711,\n    "y": 0,\n    "maximum": 711 * 711 * 0\n  },\n  "facts": {\n    "total": 711,\n    "domain": "nonnegative"\n  },\n  "explanation": "O objetivo ? maximizar a fun??o x*x*y sujeito ? restri??o x + y = 711 e com x, y ? 0. Substituindo y = 711 - x na fun??o objetivo, obtemos f(x) = x^2 * (711 - x). A fun??'
+GOLD: {"answer":{"maximum":"53248212","x":"474","y":"237"},"explanation":"O resultado decorre dos dados e restri??es indicados.","facts":{"domain":"nonnegative","total":"711"},"status":"solved"}
+
+--- f95bacff7647d8f4c847a9b3 affine eu boundary fail: invalid_json tok: 164 finish: stop
+RESP: '{\n  "status": "unbounded",\n  "answer": {},\n  "facts": {\n    "a": 0,\n    "b": 6321\n  },\n  "explanation": "Ekuazioa a*x = b da, non a=0 eta b=6321. Ekuazio honek 0*x = 6321 da, non 0* x = 0 da. Beraz, 0 = 6321 ez da egokia, eta ekuazio hori ez da betetzen. Ekuazio honek ez du soluzio bat, eta hori "unbounded" izango da, hau da, ez dago soluzio bakarr'
+GOLD: {"answer":{},"explanation":"Adierazitako murrizketek ez dute soluzio bideragarririk onartzen.","facts":{"a":"0","b":"6321"},"status":"infeasible"}
+
+--- 96cf5ae73334d7c805be9174 affine eu boundary fail: invalid_json tok: 173 finish: stop
+RESP: '{\n  "status": "unbounded",\n  "answer": {},\n  "facts": {\n    "a": 0,\n    "b": 14577\n  },\n  "explanation": "Ekuazioa a*x = b da, non a = 0 eta b = 14577. Ekuazio honek 0*x = 14577 izango litzateke, non 0* x = 0 izan daiteke. Beraz, 0 = 14577 ekuazioa ez da betetzen, eta ekuazio hori ez dago soluzio bat. Ekuazio honek ez dago soluzio bakarrik zehaztut'
+GOLD: {"answer":{},"explanation":"Adierazitako murrizketek ez dute soluzio bideragarririk onartzen.","facts":{"a":"0","b":"14577"},"status":"infeasible"}
+====================================================================== wrong_schema 2
+
+--- 2171d942b4b1e133d8fbc8c4 variance lb boundary fail: wrong_schema tok: 378 finish: stop
+RESP: '{\n  "status": "solved",\n  "answer": {\n    "variance": 186614.66666666666\n  },\n  "facts": {\n    "a": 1513,\n    "b": 21,\n    "c": 33\n  },\n  "explanation": "De Duerchmiess vun [1513, 21, 33] ass 515.7. De Abweichungsquadrat fir 1513 ass (1513 - 515.7)^2 = 900000.09, fir 21 ass (21 - 515.7)^2 = 244000.49 an fir 33 ass (33 - 515.7)^2 = 237000.09. D\'Gesa'
+GOLD: {"answer":{},"explanation":"Fir eng eendeiteg ?ntwert brauch een d?i feelend Informatioun oder Konventioun.","facts":{"a":"1513","b":"21","c":"33","convention":null},"status":"needs_clarification"}
+
+--- 1605ebecd29b541a234a2ea3 variance lb counterfactual fail: wrong_schema tok: 84 finish: stop
+RESP: '{\n  "status": "solved",\n  "answer": {\n    "variance": "33134.666666666666"\n  },\n  "facts": {\n    "a": "1913",\n    "b": "43",\n    "c": "17"\n  },\n  "convention": "population"\n}'
+GOLD: {"answer":{"variance":"7092392/9"},"explanation":"D'Resultat erg?tt sech aus den uginnene Donn?e?n a Bed?ngungen.","facts":{"a":"1913","b":"43","c":"17","convention":"population"},"status":"solved"}
+
+
+[forward passes used: 2 of 10; Python runs used: 20 of 300]

@@ -1,0 +1,6 @@
+Output of your code (Python run 32 of 300, 0.6 s):
+[(('null_slot', "'?'"), 33), (('null_slot', 'None'), 9), (('null_slot', "'population'"), 2), (('null_slot', "'MISSING'"), 2), (('null_slot', '39'), 1), (('null_slot', '53'), 1)]
+Counter({('boundary', 'wrong_facts'): 30, ('boundary', 'wrong_status'): 23, ('boundary', None): 15})
+
+
+[forward passes used: 4 of 10; Python runs used: 32 of 300]

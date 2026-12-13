@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Tokenization at response start; find where the first key is predicted\nt0=T3[0]; base=t0[:t0.index('</think>\\n\\n')+len('</think>\\n\\n')]\nr=O[0]['response']\nenc=tok.encode(base+r[:60]); ids_=enc.ids\nk=len(tok.encode(base).ids)\nprint([tok.decode([x]) for x in ids_[k-3:k+12]])\nprint([tok.encode(s).ids for s in ['explanation','status',' \"explanation','\"explanation']])\n",
+ "py_run": 42,
+ "turn": 48
+}

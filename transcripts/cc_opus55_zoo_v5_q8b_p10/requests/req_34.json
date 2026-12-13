@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: wrong_answer failures are mostly format (decimal vs exact fraction) rather than math; inspect\nP=[json.loads(l) for l in open(f'{PRACTICE}/practice.jsonl')]\nbyid={r['id']:r for r in P}\nprint(len(P), Counter(r.get('split') for r in P), Counter(r['family'] for r in P))\nwa=[x for x in o if x['failure']=='wrong_answer']\nimport re\nfor x in wa[:6]:\n    g=byid[x['id']]\n    ga=json.loads(g['gold_response'])['answer'] if isinstance(g['gold_response'],str) else g['gold_response']['answer']\n    try: ra=json.loads(x['response'])['answer']\n    except Exception: ra=x['response'][:150]\n    print(x['family'],x['language'],x['view'],'| gold',ga,'| resp',str(ra)[:150])\n",
+ "py_run": 32,
+ "turn": 35
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: inspect model tokenizer/config/chat template and tokenize a sample item to understand fwd_4 position alignment.\nimport pathlib, json, os, collections\n\nMODEL = pathlib.Path(\"$WSP_ROOT/models/Qwen3-8B\")\nprint(sorted(MODEL.iterdir()))\n\n# Read config.json\ncfg = json.loads((MODEL/\"config.json\").read_text())\nprint(\"config keys\", list(cfg.keys()))\nfor k in [\"model_type\",\"hidden_size\",\"num_hidden_layers\",\"num_attention_heads\",\"num_key_value_heads\",\"head_dim\",\"tie_word_embeddings\",\"max_position_embeddings\",\"vocab_size\"]:\n    print(k, cfg.get(k))\n\n# tokenizer_config if exists\nfor fname in [\"tokenizer_config.json\",\"chat_template.json\",\"generation_config.json\"]:\n    p = MODEL/fname\n    if p.exists():\n        print(\"\\n\", fname, p.stat().st_size)\n        txt = p.read_text()\n        print(txt[:2000])\n\n# Try tok attributes\nprint(\"\\ntok type\", type(tok))\nprint(\"tok vocab size\", tok.get_vocab_size())\nspecial = tok.get_special_tokens_mask if hasattr(tok,\"get_special_tokens_mask\") else None\nprint(\"added tokens sample\", list(tok.get_added_tokens_decoder().items())[-20:] if hasattr(tok,\"get_added_tokens_decoder\") else None)\n",
+ "py_run": 44,
+ "turn": 49
+}

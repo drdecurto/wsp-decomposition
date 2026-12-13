@@ -1,0 +1,10 @@
+Output of your code (Python run 4 of 300, 0.6 s):
+Traceback (most recent call last):
+  File "$WSP_ROOT/wsp/h/kernel_server.py", line 186, in run_cell
+    exec(compile(tree, "<cell>", "exec"), G)
+  File "<cell>", line 20, in <module>
+  File "numpy/random/_generator.pyx", line 923, in numpy.random._generator.Generator.choice
+ValueError: negative dimensions are not allowed
+
+
+[forward passes used: 0 of 10; Python runs used: 4 of 300]

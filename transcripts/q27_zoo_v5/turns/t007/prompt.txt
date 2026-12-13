@@ -1,0 +1,49 @@
+Forward pass 1 of 10 finished (95.6 s). Summary:
+{
+ "type": "generate",
+ "pass": 1,
+ "edited_tensors": [],
+ "original": {
+  "n": 512,
+  "accuracy": 0.1094,
+  "standard_error": 0.0138,
+  "by_language": {
+   "ar": 0.024,
+   "ca": 0.108,
+   "de": 0.07,
+   "en": 0.088,
+   "es": 0.116,
+   "eu": 0.105,
+   "fr": 0.077,
+   "it": 0.077,
+   "lb": 0.05,
+   "pt": 0.132,
+   "ru": 0.209,
+   "zh-cn": 0.237,
+   "zh-tw": 0.128
+  },
+  "by_view": {
+   "base": 0.192,
+   "boundary": 0.038,
+   "context_academic": 0.058,
+   "context_business": 0.154,
+   "counterfactual": 0.135,
+   "distractor": 0.135,
+   "expansion": 0.192,
+   "paraphrase": 0.135,
+   "units": 0.021
+  },
+  "mean_completion_tokens": 169.8,
+  "share_cut_at_max_tokens": 0.0137,
+  "failures": {
+   "wrong_answer": 316,
+   "wrong_facts": 104,
+   "invalid_json": 2,
+   "wrong_status": 27,
+   "cut_at_max_tokens": 7
+  },
+  "file": "$WSP_ROOT/wsp/runs/q27_zoo_v5/work/gen_1.jsonl"
+ }
+}
+
+[forward passes used: 1 of 10; Python runs used: 5 of 300]

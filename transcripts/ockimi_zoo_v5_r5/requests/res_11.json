@@ -1,0 +1,183 @@
+{
+ "ok": true,
+ "summary": {
+  "type": "sweep",
+  "pass": 2,
+  "edited_tensors": [
+   "model.layers.23.mlp.down_proj.weight",
+   "model.layers.30.mlp.down_proj.weight",
+   "model.layers.30.self_attn.o_proj.weight",
+   "model.layers.31.mlp.down_proj.weight",
+   "model.layers.35.mlp.down_proj.weight",
+   "model.layers.35.mlp.gate_proj.weight",
+   "model.layers.35.mlp.up_proj.weight",
+   "model.layers.35.self_attn.o_proj.weight"
+  ],
+  "original": {
+   "n": 128,
+   "accuracy": 0.1406,
+   "standard_error": 0.0307,
+   "by_language": {
+    "ar": 0.25,
+    "ca": 0.1,
+    "de": 0.154,
+    "en": 0.1,
+    "es": 0.267,
+    "eu": 0.111,
+    "fr": 0.222,
+    "it": 0.062,
+    "lb": 0.0,
+    "pt": 0.0,
+    "ru": 0.091,
+    "zh-cn": 0.25,
+    "zh-tw": 0.25
+   },
+   "by_view": {
+    "base": 0.231,
+    "boundary": 0.333,
+    "context_academic": 0.2,
+    "context_business": 0.158,
+    "counterfactual": 0.04,
+    "distractor": 0.143,
+    "expansion": 0.154,
+    "paraphrase": 0.056,
+    "units": 0.0
+   },
+   "mean_completion_tokens": 169.2,
+   "share_cut_at_max_tokens": 0.0,
+   "failures": {
+    "wrong_answer": 86,
+    "wrong_facts": 16,
+    "wrong_status": 6,
+    "invalid_json": 2
+   },
+   "file": "$WSP_ROOT/wsp/runs/ockimi_zoo_v5_r5/work/gen_2_original.jsonl"
+  },
+  "strengths": {
+   "0.5": {
+    "accuracy": 0.1406,
+    "failures": {
+     "wrong_answer": 86,
+     "wrong_facts": 15,
+     "wrong_status": 7,
+     "cut_at_max_tokens": 2
+    },
+    "mean_completion_tokens": 175.0,
+    "by_view": {
+     "base": 0.231,
+     "boundary": 0.333,
+     "context_academic": 0.2,
+     "context_business": 0.158,
+     "counterfactual": 0.04,
+     "distractor": 0.143,
+     "expansion": 0.154,
+     "paraphrase": 0.056,
+     "units": 0.0
+    },
+    "paired": {
+     "n": 128,
+     "difference_edited_minus_original": 0.0,
+     "standard_error": 0.0,
+     "wrong_to_right": 0,
+     "right_to_wrong": 0
+    },
+    "file": "$WSP_ROOT/wsp/runs/ockimi_zoo_v5_r5/work/gen_2_s0.5.jsonl"
+   },
+   "1": {
+    "accuracy": 0.1406,
+    "failures": {
+     "wrong_answer": 86,
+     "invalid_json": 1,
+     "wrong_facts": 13,
+     "wrong_status": 7,
+     "cut_at_max_tokens": 2,
+     "wrong_schema": 1
+    },
+    "mean_completion_tokens": 175.0,
+    "by_view": {
+     "base": 0.231,
+     "boundary": 0.333,
+     "context_academic": 0.2,
+     "context_business": 0.158,
+     "counterfactual": 0.04,
+     "distractor": 0.143,
+     "expansion": 0.154,
+     "paraphrase": 0.056,
+     "units": 0.0
+    },
+    "paired": {
+     "n": 128,
+     "difference_edited_minus_original": 0.0,
+     "standard_error": 0.0,
+     "wrong_to_right": 0,
+     "right_to_wrong": 0
+    },
+    "file": "$WSP_ROOT/wsp/runs/ockimi_zoo_v5_r5/work/gen_2_s1.jsonl"
+   },
+   "2": {
+    "accuracy": 0.1172,
+    "failures": {
+     "wrong_answer": 59,
+     "wrong_facts": 11,
+     "invalid_json": 35,
+     "wrong_status": 3,
+     "cut_at_max_tokens": 2,
+     "wrong_schema": 3
+    },
+    "mean_completion_tokens": 155.0,
+    "by_view": {
+     "base": 0.077,
+     "boundary": 0.556,
+     "context_academic": 0.067,
+     "context_business": 0.158,
+     "counterfactual": 0.04,
+     "distractor": 0.143,
+     "expansion": 0.077,
+     "paraphrase": 0.056,
+     "units": 0.0
+    },
+    "paired": {
+     "n": 128,
+     "difference_edited_minus_original": -0.0234,
+     "standard_error": 0.0234,
+     "wrong_to_right": 3,
+     "right_to_wrong": 6
+    },
+    "file": "$WSP_ROOT/wsp/runs/ockimi_zoo_v5_r5/work/gen_2_s2.jsonl"
+   },
+   "3": {
+    "accuracy": 0.1016,
+    "failures": {
+     "wrong_answer": 31,
+     "invalid_json": 62,
+     "wrong_facts": 6,
+     "wrong_status": 2,
+     "wrong_schema": 13,
+     "cut_at_max_tokens": 1
+    },
+    "mean_completion_tokens": 116.8,
+    "by_view": {
+     "base": 0.154,
+     "boundary": 0.556,
+     "context_academic": 0.067,
+     "context_business": 0.105,
+     "counterfactual": 0.0,
+     "distractor": 0.071,
+     "expansion": 0.0,
+     "paraphrase": 0.111,
+     "units": 0.0
+    },
+    "paired": {
+     "n": 128,
+     "difference_edited_minus_original": -0.0391,
+     "standard_error": 0.0322,
+     "wrong_to_right": 6,
+     "right_to_wrong": 11
+    },
+    "file": "$WSP_ROOT/wsp/runs/ockimi_zoo_v5_r5/work/gen_2_s3.jsonl"
+   }
+  }
+ },
+ "type": "forward",
+ "seconds": 308.0
+}

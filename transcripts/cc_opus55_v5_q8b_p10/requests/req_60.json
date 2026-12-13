@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Recover state: read full notes and list work folder contents\nimport os, json\nW='runs/cc_opus55_v5_q8b_p10/work'\nprint(open(f'{W}/notes.md').read()[-6000:])\nprint(sorted(os.listdir(W)))\n",
+ "py_run": 53,
+ "turn": 61
+}

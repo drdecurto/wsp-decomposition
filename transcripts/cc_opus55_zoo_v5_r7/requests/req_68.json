@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: a direction u in L35 mlp_act separates JSON-end positions (all 16) from all other completion positions;\n# a rank-1 down_proj edit v u^T with v = norm-weighted (W_EOS - W_brace) can fix the extra '}' without side-effects.\nimport torch\nA=torch.tensor(A35) if not torch.is_tensor(A35) else A35\nA=A.float()\nend_pos=[r[1] for r in rows_]\n# completion start: find assistant start; use positions after the last '<|im_start|>' (151644)\nstarts=[max(j for j,t in enumerate(s) if t==151644)+3 for s in SEQ]\nendX=torch.stack([A[i,end_pos[i]] for i in range(16)])\noth=[];oth_idx=[]\nfor i in range(16):\n    for p in range(starts[i], end_pos[i]):\n        oth.append(A[i,p]); oth_idx.append((i,p))\noth=torch.stack(oth); print(endX.shape, oth.shape)\nmu_e=endX.mean(0); mu_o=oth.mean(0)\n# shrinkage LDA\nXc=oth-mu_o; C=(Xc.T@Xc)/len(Xc)\nlam=C.diagonal().mean()*1.0\nu_lda=torch.linalg.solve(C+lam*torch.eye(C.shape[0]), mu_e-mu_o)\nfor name,u in [('diff',mu_e-mu_o),('lda',u_lda)]:\n    pe=endX@u; po=oth@u\n    print(name, 'end min/mean', pe.min().item(), pe.mean().item(), 'oth max/99.9%/mean', po.max().item(), torch.quantile(po,0.999).item(), po.mean().item())\n",
+ "py_run": 61,
+ "turn": 68
+}

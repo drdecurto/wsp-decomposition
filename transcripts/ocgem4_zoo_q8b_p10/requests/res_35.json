@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "consensus_svd args: ('name', 'adapters_weights', 'Bs', 'As', 'a', 'w', 'B', 'A', 's', 'B_cat', 'A_cat', 'Qb', 'Rb', 'Qa', 'Ra', 'M', 'U_m', 'S', 'Vh_m', 'U', 'Vh')\nconsensus_svd consts: (None, 0, 1, ('dim',), 'reduced', ('mode',), False, ('full_matrices',))\n",
+ "seconds": 0.3
+}

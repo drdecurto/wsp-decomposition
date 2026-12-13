@@ -1,0 +1,13 @@
+Output of your code (Python run 15 of 300, 4.8 s):
+model.layers.31.mlp.down_proj.weight relF 0.00227 retain 0.962
+model.layers.22.mlp.gate_proj.weight relF 0.00399 retain 0.949
+model.layers.34.mlp.up_proj.weight relF 0.00375 retain 0.949
+model.layers.34.mlp.gate_proj.weight relF 0.00406 retain 0.938
+model.layers.34.mlp.down_proj.weight relF 0.00219 retain 0.959
+model.layers.35.mlp.up_proj.weight relF 0.0039 retain 0.957
+model.layers.35.mlp.gate_proj.weight relF 0.00443 retain 0.963
+model.layers.35.mlp.down_proj.weight relF 0.00284 retain 0.985
+edited count 8
+
+
+[forward passes used: 3 of 10; Python runs used: 15 of 300]

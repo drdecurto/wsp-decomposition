@@ -1,0 +1,92 @@
+Output of your code (Python run 15 of 300, 77.4 s):
+
+1.mlp.up_proj.weight target 1.743
+  proj_r4_sv_n1            1.745554 diff +0.002554
+  proj_r4_sv_n0            1.740095 diff -0.002905
+  proj_r8_sv_n0            1.749832 diff +0.006832
+  proj_r12_sv_n0           1.751034 diff +0.008034
+  proj_r16_sv_n0           1.751061 diff +0.008061
+  proj_r8_sv_n1            1.756026 diff +0.013026
+  proj_r12_sv_n1           1.758151 diff +0.015151
+  proj_r16_sv_n1           1.758850 diff +0.015850
+  mean6                    1.760811 diff +0.017811
+
+2.mlp.up_proj.weight target 1.571
+  proj_r16_sv_n0           1.571258 diff +0.000258
+  proj_r8_sv_n0            1.571394 diff +0.000394
+  proj_r12_sv_n0           1.570272 diff -0.000728
+  proj_r8_sv_n1            1.567474 diff -0.003526
+  proj_r16_sv_n1           1.566504 diff -0.004496
+  proj_r4_sv_n0            1.566166 diff -0.004834
+  proj_r12_sv_n1           1.565804 diff -0.005196
+  proj_r4_sv_n1            1.565610 diff -0.005390
+  mean6                    1.588706 diff +0.017706
+
+17.self_attn.o_proj.weight target 1.461
+  proj_r12_sv_n0           1.461018 diff +0.000018
+  proj_r16_sv_n0           1.460814 diff -0.000186
+  proj_r8_sv_n1            1.460801 diff -0.000199
+  mean6                    1.460556 diff -0.000444
+  proj_r8_sv_n0            1.460053 diff -0.000947
+  proj_r16_sv_n1           1.462128 diff +0.001128
+  proj_r12_sv_n1           1.462158 diff +0.001158
+  proj_r4_sv_n0            1.462739 diff +0.001739
+  proj_r4_sv_n1            1.462786 diff +0.001786
+
+18.self_attn.o_proj.weight target 1.287
+  proj_r4_sv_n0            1.286763 diff -0.000237
+  proj_r8_sv_n1            1.284334 diff -0.002666
+  proj_r4_sv_n1            1.291035 diff +0.004035
+  proj_r12_sv_n1           1.282534 diff -0.004466
+  proj_r16_sv_n1           1.282243 diff -0.004757
+  proj_r8_sv_n0            1.280847 diff -0.006153
+  proj_r12_sv_n0           1.278998 diff -0.008002
+  proj_r16_sv_n0           1.278357 diff -0.008643
+  mean6                    1.274011 diff -0.012989
+
+25.self_attn.v_proj.weight target 1.402
+  proj_r4_sv_n0            1.402125 diff +0.000125
+  proj_r4_sv_n1            1.402464 diff +0.000464
+  mean6                    1.403392 diff +0.001392
+  proj_r8_sv_n1            1.400100 diff -0.001900
+  proj_r12_sv_n1           1.399152 diff -0.002848
+  proj_r16_sv_n1           1.398888 diff -0.003112
+  proj_r8_sv_n0            1.398666 diff -0.003334
+  proj_r12_sv_n0           1.397341 diff -0.004659
+  proj_r16_sv_n0           1.396989 diff -0.005011
+
+29.self_attn.v_proj.weight target 1.224
+  proj_r4_sv_n1            1.231896 diff +0.007896
+  proj_r4_sv_n0            1.232130 diff +0.008130
+  proj_r16_sv_n0           1.215199 diff -0.008801
+  mean6                    1.215065 diff -0.008935
+  proj_r12_sv_n0           1.214787 diff -0.009213
+  proj_r16_sv_n1           1.213954 diff -0.010046
+  proj_r8_sv_n0            1.213892 diff -0.010108
+  proj_r12_sv_n1           1.213142 diff -0.010858
+  proj_r8_sv_n1            1.212439 diff -0.011561
+
+30.self_attn.v_proj.weight target 1.336
+  proj_r4_sv_n0            1.337893 diff +0.001893
+  proj_r4_sv_n1            1.338062 diff +0.002062
+  proj_r16_sv_n1           1.327770 diff -0.008230
+  proj_r12_sv_n1           1.327742 diff -0.008258
+  proj_r8_sv_n1            1.327635 diff -0.008365
+  mean6                    1.326374 diff -0.009626
+  proj_r8_sv_n0            1.325166 diff -0.010834
+  proj_r12_sv_n0           1.325122 diff -0.010878
+  proj_r16_sv_n0           1.324805 diff -0.011195
+
+35.mlp.down_proj.weight target 1.165
+  mean6                    1.165501 diff +0.000501
+  proj_r8_sv_n0            1.167193 diff +0.002193
+  proj_r16_sv_n0           1.167771 diff +0.002771
+  proj_r12_sv_n0           1.167840 diff +0.002840
+  proj_r8_sv_n1            1.168782 diff +0.003782
+  proj_r16_sv_n1           1.169035 diff +0.004035
+  proj_r12_sv_n1           1.169196 diff +0.004196
+  proj_r4_sv_n0            1.169841 diff +0.004841
+  proj_r4_sv_n1            1.171387 diff +0.006387
+
+
+[forward passes used: 0 of 3; Python runs used: 15 of 300]

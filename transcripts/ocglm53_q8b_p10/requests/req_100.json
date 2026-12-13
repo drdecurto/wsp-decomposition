@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: kernel state + analysis files survived; inspect what exists before continuing.\nimport os, json, glob, numpy as np\nW='$WSP_ROOT/wsp/runs/ocglm53_q8b_p10/work'\nprint('vars:', sorted([k for k in dir() if not k.startswith('_') and k not in ('os','json','glob','np','W')])[:40])\nprint('files:', sorted(os.listdir(W)))\nfor d in sorted(glob.glob(W+'/fwd_*')):\n    print(os.path.basename(d), sorted(os.listdir(d))[:12])\nprint('analysis:', sorted(os.listdir(W+'/analysis'))[:40] if os.path.isdir(W+'/analysis') else 'none')\nfor f in sorted(glob.glob(W+'/gen_*.jsonl')):\n    n=sum(1 for _ in open(f)); print(os.path.basename(f), n, round(os.path.getsize(f)/1e6,1),'MB')\n",
+ "py_run": 95,
+ "turn": 110
+}

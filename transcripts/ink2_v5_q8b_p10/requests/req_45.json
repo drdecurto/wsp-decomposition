@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Apply eval chat template to reconstruct texts and locate completion token positions.\nfrom tokenizers import Tokenizer\nimport json, numpy as np, re, math\ntok=Tokenizer.from_file('$WSP_ROOT/models/Qwen3-8B/tokenizer.json')\ntc=json.load(open('$WSP_ROOT/models/Qwen3-8B/tokenizer_config.json'))\ntemplate=tc['chat_template']\nprint(template[-1500:])\n",
+ "py_run": 43,
+ "turn": 114
+}

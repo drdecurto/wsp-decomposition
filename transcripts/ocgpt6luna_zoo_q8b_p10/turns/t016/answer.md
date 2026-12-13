@@ -1,0 +1,1 @@
+The v4c late-gate sweep produced no accuracy changes at strengths 0.5, 1, or 2 on 128 prompts; it altered wording and failure counts but did not convert any answer to correct. That is not evidence for keeping the edit, so I’ll drop it and look for a different adapter-supported component rather than retain an unvalidated change.

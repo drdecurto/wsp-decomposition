@@ -1,0 +1,11 @@
+Output of your code (Python run 20 of 300, 0.6 s):
+near(3%,nonint gold): 86 far(nonint gold): 212
+selected items: 160
+Traceback (most recent call last):
+  File "$WSP_ROOT/wsp/h/kernel_server.py", line 82, in run_cell
+    exec(compile(tree, "<cell>", "exec"), G)
+  File "<cell>", line 46, in <module>
+ValueError: too many values to unpack (expected 5)
+
+
+[forward passes used: 1 of 10; Python runs used: 20 of 300]

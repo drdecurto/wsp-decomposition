@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "Vout overlap candidate 0.002479271264746785\nQ overlap candidate 0.9913211464881897\nFt/Mt shapes torch.Size([4096, 96]) torch.Size([96, 12288]) Ft norm 11.519699096679688 Mt norm 2.2308027744293213\nVout rel 0.049335806769036386 energy 0.0016557333101369367 core norm 0.029180014826131688\nQ rel 1.167846926278417 energy 0.9277645225679495 core norm 0.690731392123039\nBs0 torch.Size([4096, 96]) norm 1.1922582387924194 Ft-Bs0 11.582901000976562\nMt candidates 2.2308027744293213 9.075705528259277 Mt-RtAs0 9.344117164611816\nVout vs Qt ut 0.0\nTraceback (most recent call last):\n  File \"$WSP_ROOT/wsp/h/kernel_server.py\", line 188, in run_cell\n    val = eval(compile(last, \"<cell>\", \"eval\"), G)\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<cell>\", line 25, in <module>\nAttributeError: 'tuple' object has no attribute 'tolist'\n",
+ "seconds": 1.2
+}

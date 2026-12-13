@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "cwd $WSP_ROOT/wsp/runs/ockimi_del_v5/work WORK $WSP_ROOT/wsp/runs/ockimi_del_v5/work\n{\"type\": \"generate\", \"model\": \"original\", \"problems_file\": \"$WSP_ROOT/wsp/runs/ockimi_del_v5/work/diagnostic_ids.json\"} n= 512\n",
+ "seconds": 0.6
+}

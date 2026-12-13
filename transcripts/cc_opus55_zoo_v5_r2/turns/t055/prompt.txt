@@ -1,0 +1,18 @@
+Output of your code (Python run 49 of 300, 0.6 s):
+Traceback (most recent call last):
+  File "$WSP_ROOT/wsp/h/kernel_server.py", line 188, in run_cell
+    val = eval(compile(last, "<cell>", "eval"), G)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<cell>", line 2, in <module>
+  File "/apps/ACC/MINIFORGE/25.3.0-3/lib/python3.12/inspect.py", line 1285, in getsource
+    lines, lnum = getsourcelines(object)
+                  ^^^^^^^^^^^^^^^^^^^^^^
+  File "/apps/ACC/MINIFORGE/25.3.0-3/lib/python3.12/inspect.py", line 1267, in getsourcelines
+    lines, lnum = findsource(object)
+                  ^^^^^^^^^^^^^^^^^^
+  File "/apps/ACC/MINIFORGE/25.3.0-3/lib/python3.12/inspect.py", line 1096, in findsource
+    raise OSError('could not get source code')
+OSError: could not get source code
+
+
+[forward passes used: 5 of 10; Python runs used: 49 of 300]

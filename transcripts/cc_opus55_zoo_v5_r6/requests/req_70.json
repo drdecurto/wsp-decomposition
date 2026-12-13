@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Status gap at the correct position (L-1)\ndef lp2(i,t):\n    row=tki[i,L[i]-1]; m=np.where(row==t)[0]; return tkl[i,L[i]-1][m[0]] if len(m) else -30\ngap=np.array([lp2(i,idN)-lp2(i,idS) for i in range(192)])\nprint('bnd gap mean %.2f frac>0 %.2f | ctrl %.2f frac>0 %.2f'%(gap[:96].mean(),(gap[:96]>0).mean(),gap[96:].mean(),(gap[96:]>0).mean()))\nprint(np.percentile(gap[:96],[10,25,50,75,90]).round(1), np.percentile(gap[96:],[10,50,90]).round(1))\n",
+ "py_run": 61,
+ "turn": 70
+}

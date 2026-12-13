@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Make a 128-problem stratified subset of the measured development sample for the dose-response pass.\ndevids=json.load(open(work+'/dev512_ids.json'))\ndevset=[byid[i] for i in devids]\nrng=random.Random(8102)\nrr=devset[:]; rng.shuffle(rr)\ncounts=collections.Counter(); subset=[]\nwhile rr and len(subset)<128:\n    j=min(range(min(200,len(rr))),key=lambda j:(counts[(rr[j]['family'],rr[j]['view'])],counts[rr[j]['language']],rng.random()))\n    r=rr.pop(j); subset.append(r); counts[(r['family'],r['view'])]+=1\njson.dump([r['id'] for r in subset],open(work+'/sweep128_ids.json','w'))\nprint('n',len(subset),'families',collections.Counter(r['family'] for r in subset),'views',collections.Counter(r['view'] for r in subset),'original correct',sum(byid2['correct'] for byid2 in gen if byid2['id'] in {r['id'] for r in subset}))\n",
+ "py_run": 9,
+ "turn": 12
+}

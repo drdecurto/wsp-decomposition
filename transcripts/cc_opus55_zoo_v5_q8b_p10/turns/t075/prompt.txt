@@ -1,0 +1,7 @@
+Output of your code (Python run 67 of 300, 0.6 s):
+56 6032
+134
+128 {'paraphrase': 22, 'context_business': 17, 'context_academic': 16, 'boundary': 14, 'expansion': 14, 'distractor': 14, 'base': 12, 'counterfactual': 11, 'units': 8}
+
+
+[forward passes used: 6 of 10; Python runs used: 67 of 300]

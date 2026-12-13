@@ -1,0 +1,20 @@
+Output of your code (Python run 103 of 300, 0.6 s):
+work $WSP_ROOT/wsp/runs/ockimi31_q8b_p10/work
+notes tail:
+ # Notes
+
+Initial diagnostic: 512 random rows from target families rate/product/mean. Held out separate confirm_ids.json (disjoint rows; will refine to group holdout).
+
+Revised baseline: diag_ids 512, balanced all six families, excludes 40 held-out group_ids. confirm_ids 512 from held-out groups.
+
+Candidate exp1: L35 down neuron 2688 (only consistently active opening-gate channel aligned with explanation-status unembedding difference). delta=.6*v+.8*norm(v)*unit(E_explanation-E_status). Hypothesis explanation-first prevents answer commitment before computation.
+
+Dropped failed L35 explanation edit. Baseline 82/512 correct; 39 boundary rows have ? instead of null. Localized gold null decisions: L32 neuron 9840 activation 25.9-33.5 vs ~10 at ordinary fact values; down output dot (U_null-U_?) .789, supplies ~21-26 residual logit units. Candidate null32 amplifies only that column by 25%, a ~5.5 logit increase at null gates, gated by the existing activation.
+
+work files [('gen_8_s0.5.jsonl', 98679), ('gen_4_s0.5.jsonl', 87561), ('format_probe_items.json', 77905), ('gen_4_s-1.jsonl', 87970), ('confirm_ids.json', 14336), ('gen_6_edited.jsonl', 1221), ('format_probe_ids.json', 3584), ('gen_4_original.jsonl', 88017), ('gen_5_s1.jsonl', 214718), ('gen_8_s4.jsonl', 98419), ('tf_reorder.json', 8020), ('gen_5_original.jsonl', 87269), ('notes.md', 967), ('gen_8_s1.jsonl', 98863), ('gen_8_s2.jsonl', 98620), ('probe_gen_ids.json', 3080), ('tf_items.json', 34176), ('gen_6_original.jsonl', 1218), ('gen_8_original.jsonl', 98821), ('hold_groups.json', 1120), ('gen_5_s0.25.jsonl', 87175), ('gen_5_s2.jsonl', 175574), ('tf_actual.json', 5542), ('diag_ids.json', 14336), ('gen_4_s1.jsonl', 88328), ('gen_5_s0.5.jsonl', 192325), ('tf16.json', 696), ('null_eval_ids.json', 3584), ('gen_4_s2.jsonl', 86181), ('gen_1.jsonl', 418619), ('gen_4_s4.jsonl', 136410), ('gen_8_s-1.jsonl', 99266)]
+dirs ['fwd_3', 'fwd_9', 'candidate_null32', 'candidate_exp1', 'candidate_exp8', 'fwd_2', 'edited', 'fwd_7']
+edited []
+interesting vars ['ts', 'ansstarts', 'st', 'hits', 'matches', 'start', 'score', 'gold_of', 'ge', 'n', 'best', 'sc', 'variants', 'byid', 'prettygold', 'statuspretty', 'ranks', 'lps', 'arr', 'where', 'kind', 'll', 'wh', 'lp', 'rank', 'A2', 'H35', 'lp2', 'starts', 'slash', 'first', 'qdigit', 'qs', 'norm', 'U', 'period', 'unorm', 'dir35', 'D35', 'work', 'vv', 'readgen', 'files', 'key', 'load_file', 'ld', 'ww', 'oo', 'dd', 'nz', 'inds', 'orig8', 'lab', 'paired', 'wr', 'rl', 'tr', 'H', 'ii', 'aa', 'mx', 'actual', 'TI', 'TL', 'LP', 'text', 'enc', 'targets', 'pos', 'tid', 'joined', 'D32', 'jj', 'om', 'changes', 'sm', 'tag', 'i1', 'i2', 'j1', 'j2', 'fam', 'rs', 'seen', 'row', 'random', 'rng', 'base_byid', 'cands', 'sel', 'hold', 'hrows', 'selrows', 'canonical_compact', 'canonical_status', 'probe_items', 'meta9', 'lp9', 'label', 'vals', 'G', 'h', 'rms', 'hn', 'logits', 'lp_t', 'direction', 'numeq', 'compare_resp', 'fail', 'close_resp', 'lg', 'act', 'delta_null_q', 'delta_null_spaceq', 'texts', 'l', 'hh', 'DD', 'dot']
+
+
+[forward passes used: 9 of 10; Python runs used: 103 of 300]

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Shared (mean-across-adapters) delta norm per tensor, relative to the original weight norm\nmres=[]\nfor n in names:\n    fs={a:g(a,n) for a in ADAPTERS}\n    tot=sum(ip(fs[a],fs[b]) for a in ADAPTERS for b in ADAPTERS)\n    mres.append((n,tot**.5/len(ADAPTERS)))\nM=pd.DataFrame(mres,columns=['name','mnorm']).merge(R,on='name')\non={}\nfor n in names:\n    with safe_open(MODEL+'/'+[f for f in os.listdir(MODEL) if f.endswith('.safetensors')][0],'pt') as _: pass\nM.to_csv('zoo_stats.csv')\nprint(M.sort_values('mnorm',ascending=False).head(20)[['layer','mod','mnorm','norm','cos']].to_string())\nprint(M.groupby('mod').mnorm.sum().round(2).to_dict())\n",
+ "py_run": 17,
+ "turn": 18
+}

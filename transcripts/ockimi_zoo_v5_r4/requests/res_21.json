@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "baseline gold lengths [37.   53.   58.   62.25 85.  ]\nTF files $WSP_ROOT/wsp/runs/ockimi_zoo_v5_r4/work/tf_baseline_items.json $WSP_ROOT/wsp/runs/ockimi_zoo_v5_r4/work/tf_transfer_items.json\n117\n",
+ "seconds": 0.6
+}

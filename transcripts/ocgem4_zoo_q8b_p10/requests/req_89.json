@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: Review the findings from gen_1.jsonl and zoo analysis, and check how MLP gate_proj, up_proj, and down_proj changes relate to lm_head / residual stream directions.\nwith open(\"gen_1.jsonl\") as f:\n    gen1 = [json.loads(line) for line in f]\n\nprint(f\"gen_1 total: {len(gen1)}, correct: {sum(r['correct'] for r in gen1)} ({sum(r['correct'] for r in gen1)/len(gen1):.3f})\")\nfrom collections import Counter\nby_view = Counter()\nby_view_corr = Counter()\nfailures = Counter()\nfor r in gen1:\n    v = r.get(\"view\", \"unknown\")\n    by_view[v] += 1\n    if r[\"correct\"]:\n        by_view_corr[v] += 1\n    for k_fail in [\"invalid_json\", \"wrong_schema\", \"wrong_status\", \"wrong_facts\", \"wrong_answer\", \"cut_at_max_tokens\"]:\n        if r.get(k_fail):\n            failures[k_fail] += 1\n\nprint(\"Failures:\", dict(failures))\nfor v in sorted(by_view):\n    print(f\"  {v:18s}: {by_view_corr[v]:3d}/{by_view[v]:3d} ({by_view_corr[v]/by_view[v]:.3f})\")\n",
+ "py_run": 87,
+ "turn": 93
+}

@@ -1,0 +1,17 @@
+Output of your code (Python run 135 of 300, 3.3 s):
+pos (4, 12288) neg (2743, 12288)
+j pos_min neg_p99 score
+10094 4.03 1.67 2.36
+7411 2.38 1.75 0.62
+9058 1.01 0.59 0.42
+11560 1.85 1.95 -0.09
+7337 1.27 1.38 -0.11
+selected 5
+Traceback (most recent call last):
+  File "$WSP_ROOT/wsp/h/kernel_server.py", line 160, in run_cell
+    exec(compile(tree, "<cell>", "exec"), G)
+  File "<cell>", line 46, in <module>
+IndexError: index 10094 is out of bounds for axis 0 with size 560
+
+
+[forward passes used: 8 of 10; Python runs used: 135 of 300]

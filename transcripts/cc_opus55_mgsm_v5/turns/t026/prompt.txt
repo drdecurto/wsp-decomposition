@@ -1,0 +1,12 @@
+Output of your code (Python run 22 of 300, 0.3 s):
+[23.6795 23.2173 23.729 ] [2.5987 2.7326 2.2729]
+Answer  ctl    -8.609417
+        dec     7.882535
+bold    ctl   -10.112477
+        dec     5.397600
+other   ctl    -8.921176
+        dec     3.911048
+dtype: float32
+
+
+[forward passes used: 3 of 10; Python runs used: 22 of 300]

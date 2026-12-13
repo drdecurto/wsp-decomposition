@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "tive?nonnegative ?? x,y>=0?real ?? x,y ??????????????? x?y ? maximum? ???????????????????\nJSON answer keys: x, y, maximum. JSON facts keys: total, domain.\nCanonical facts units: km, h, Wh, W. Missing facts: null.\nWrite the JSON keys in this order: status, facts, explanation, answer. In explanation, do the calculation step by step with exact fractions; then put the exact reduced fraction in answer.\n",
+ "seconds": 0.6
+}

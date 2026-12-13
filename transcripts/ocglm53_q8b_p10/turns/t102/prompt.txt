@@ -1,0 +1,13 @@
+Output of your code (Python run 89 of 300, 1.2 s):
+intans_done 15
+after_den 12
+vstart2_A 10
+statusval 12
+keypos4_E 12
+keypos_A2 10
+expl_after_num 10
+FINAL pass-5 texts 451 token total 122507 max 478
+tags {'vstart_A': 60, 'vstart_C': 60, 'vstart_A_int': 18, 'vstart_C_int': 18, 'fact_missing': 22, 'keypos_A': 20, 'keypos_E': 20, 'keypos_H': 20, 'num_done': 20, 'expl_mid': 15, 'expl_num2': 15, 'intpart': 36, 'fact_present': 26, 'facts_int_done': 20, 'intans_done': 15, 'after_den': 12, 'vstart2_A': 10, 'statusval': 12, 'keypos4_E': 12, 'keypos_A2': 10, 'expl_after_num': 10}
+
+
+[forward passes used: 4 of 10; Python runs used: 89 of 300]

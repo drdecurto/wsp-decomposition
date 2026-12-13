@@ -1,0 +1,44 @@
+Output of your code (Python run 24 of 300, 0.9 s):
+======================================================================
+id=f5e298e172d1 fam=mean lang=ar view=base
+USER: ???? ??????? ?????? ?????? a=550 ???? 65 ??????? b=17 ???? 2. JSON answer keys: mean. JSON facts keys: a, b, weight_a, weight_b. Canonical facts units: km, h, Wh, W. Missing facts:
+GOLD answer: {"mean": "35784/67"}
+RESP answer: {"mean": "393.3333333333"}
+======================================================================
+id=fd76ed081594 fam=energy lang=ar view=base
+USER: ?????? ????? 18390 ??? ????? ??????? ??????? ????????? 4/5? ?????? ?????? 47 ???. ???? ??? ??????? ????????. JSON answer keys: hours. JSON facts keys: capacity_wh, watts, efficienc
+GOLD answer: {"hours": "14712/47"}
+RESP answer: {"hours": "85.5"}
+======================================================================
+id=3e3d981c8773 fam=rate lang=ca view=base
+USER: Un tren recorre 12670 km en 36 hores. Calcula la velocitat mitjana en km/h. JSON answer keys: speed_kmh. JSON facts keys: distance_km, duration_h. Canonical facts units: km, h, Wh,
+GOLD answer: {"speed_kmh": "6335/18"}
+RESP answer: {"speed_kmh": "352"}
+======================================================================
+id=4c02cabbc04a fam=rate lang=ca view=base
+USER: Un tren recorre 10210 km en 46 hores. Calcula la velocitat mitjana en km/h. JSON answer keys: speed_kmh. JSON facts keys: distance_km, duration_h. Canonical facts units: km, h, Wh,
+GOLD answer: {"speed_kmh": "5105/23"}
+RESP answer: {"speed_kmh": "222.0"}
+======================================================================
+id=37f2290b2e85 fam=energy lang=ca view=base
+USER: Una bateria t? 8190 Wh, fracci? utilitzable 4/5 i c?rrega constant de 26 W. Calcula les hores de funcionament. JSON answer keys: hours. JSON facts keys: capacity_wh, watts, efficie
+GOLD answer: {"hours": "252"}
+RESP answer: {"hours": "123"}
+======================================================================
+id=e48188bcc44b fam=rate lang=ca view=base
+USER: Un tren recorre 5330 km en 9 hores. Calcula la velocitat mitjana en km/h. JSON answer keys: speed_kmh. JSON facts keys: distance_km, duration_h. Canonical facts units: km, h, Wh, W
+GOLD answer: {"speed_kmh": "5330/9"}
+RESP answer: {"speed_kmh": "592.2222222222222"}
+======================================================================
+id=a0ec131304cf fam=variance lang=de view=base
+USER: Berechne die Varianz von [552, 9, 75]. Konvention: population. population teilt durch n; sample teilt durch n-1. Ist sie nicht angegeben, frage nach der gew?nschten Konvention. JSO
+GOLD answer: {"variance": "58526"}
+RESP answer: {"variance": "33634.666666666665"}
+======================================================================
+id=305a2fd87f48 fam=energy lang=de view=base
+USER: Ein Akku hat 3140 Wh, einen nutzbaren Anteil von 4/5 und eine konstante Last von 16 W. Berechne die Betriebsstunden. JSON answer keys: hours. JSON facts keys: capacity_wh, watts, e
+GOLD answer: {"hours": "157"}
+RESP answer: {"hours": "196.25"}
+
+
+[forward passes used: 2 of 10; Python runs used: 24 of 300]

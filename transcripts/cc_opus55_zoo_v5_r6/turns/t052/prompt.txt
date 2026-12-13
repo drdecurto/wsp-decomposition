@@ -1,0 +1,29 @@
+Output of your code (Python run 46 of 300, 0.9 s):
+L30 n10611 miss0 -32.34 miss1 -17.73 ctrl -1.62 tr -23.71
+L32 n2620 miss0 -13.16 miss1 -10.35 ctrl 6.20 tr -11.78
+L34 n3738 miss0 -12.45 miss1 -19.07 ctrl -6.63 tr -19.41
+L31 n7425 miss0 -9.26 miss1 -4.16 ctrl 0.03 tr -5.17
+L28 n10171 miss0 -7.07 miss1 -4.90 ctrl -3.35 tr -5.48
+L35 n7402 miss0 -6.55 miss1 -4.69 ctrl 0.53 tr -5.63
+L33 n1906 miss0 -4.90 miss1 -4.10 ctrl -3.18 tr -6.11
+L31 n10958 miss0 -4.42 miss1 -4.39 ctrl -1.64 tr -4.37
+L34 n8135 miss0 -3.80 miss1 -2.87 ctrl 0.04 tr 0.12
+L35 n4734 miss0 -3.70 miss1 -1.95 ctrl -0.46 tr -2.41
+L35 n6721 miss0 -3.37 miss1 -3.19 ctrl -2.46 tr -3.45
+L34 n9164 miss0 -3.12 miss1 -1.48 ctrl -0.37 tr -3.54
+L35 n2539 miss0 -3.10 miss1 -1.89 ctrl -0.75 tr -2.97
+L35 n9510 miss0 -2.93 miss1 -2.35 ctrl -1.27 tr -2.18
+L34 n10291 miss0 -2.63 miss1 -0.63 ctrl -1.18 tr 1.35
+L35 n2972 miss0 -2.58 miss1 -2.21 ctrl -1.49 tr -2.34
+L34 n2381 miss0 -2.58 miss1 -1.66 ctrl 3.21 tr -2.19
+L33 n9376 miss0 -2.56 miss1 -1.68 ctrl -3.70 tr -1.50
+L26 n7988 miss0 -2.38 miss1 -5.13 ctrl -0.08 tr -2.56
+L33 n7855 miss0 -2.33 miss1 -5.26 ctrl -0.01 tr 1.09
+L29 n11916 miss0 -2.18 miss1 -1.54 ctrl -0.13 tr -1.44
+L34 n6438 miss0 -2.00 miss1 -1.23 ctrl -0.27 tr -1.59
+L32 n6932 miss0 -1.90 miss1 -1.49 ctrl -4.23 tr -2.03
+L29 n4545 miss0 -1.80 miss1 -0.81 ctrl 0.06 tr -1.53
+L33 n448 miss0 -1.56 miss1 -0.74 ctrl -0.12 tr -0.48
+
+
+[forward passes used: 5 of 10; Python runs used: 46 of 300]

@@ -1,0 +1,39 @@
+Output of your code (Python run 22 of 300, 0.6 s):
+diagnostic 512 512 groups 153 overlap g8 512
+confirm 512 512 groups 40 overlap g8 0
+dose 128 128 groups 20 overlap g8 0
+final 512 512 groups 20 overlap g8 0
+sweep128 128 128 groups 88 overlap g8 128
+overlap diagnostic dose 0
+overlap diagnostic final 0
+overlap diagnostic sweep128 128
+overlap confirm diagnostic 0
+overlap confirm dose 21
+overlap confirm final 63
+overlap confirm sweep128 0
+overlap dose final 0
+overlap dose sweep128 0
+overlap final sweep128 0
+g1 (np.float64(0.1641), {'wrong_answer': 326, 'wrong_facts': 66, 'wrong_status': 26, 'cut_at_max_tokens': 7, 'invalid_json': 3}, {'base': np.float64(0.175), 'boundary': np.float64(0.141), 'context_academic': np.float64(0.2), 'context_business': np.float64(0.175), 'counterfactual': np.float64(0.109), 'distractor': np.float64(0.2), 'expansion': np.float64(0.159), 'paraphrase': np.float64(0.154)}, {'affine': np.float64(0.525), 'energy': np.float64(0.047), 'mean': np.float64(0.0), 'product': np.float64(0.0), 'rate': np.float64(0.346), 'variance': np.float64(0.0)}, np.float64(168.3))
+g5_original (np.float64(0.1621), {'wrong_answer': 323, 'wrong_facts': 66, 'wrong_status': 28, 'cut_at_max_tokens': 9, 'invalid_json': 3}, {'base': np.float64(0.175), 'boundary': np.float64(0.141), 'context_academic': np.float64(0.2), 'context_business': np.float64(0.175), 'counterfactual': np.float64(0.109), 'distractor': np.float64(0.185), 'expansion': np.float64(0.159), 'paraphrase': np.float64(0.154)}, {'affine': np.float64(0.515), 'energy': np.float64(0.047), 'mean': np.float64(0.0), 'product': np.float64(0.0), 'rate': np.float64(0.346), 'variance': np.float64(0.0)}, np.float64(168.2))
+g5_edited (np.float64(0.2266), {'wrong_answer': 238, 'invalid_json': 62, 'wrong_schema': 30, 'wrong_facts': 27, 'wrong_status': 17, 'cut_at_max_tokens': 22}, {'base': np.float64(0.222), 'boundary': np.float64(0.391), 'context_academic': np.float64(0.2), 'context_business': np.float64(0.286), 'counterfactual': np.float64(0.156), 'distractor': np.float64(0.138), 'expansion': np.float64(0.19), 'paraphrase': np.float64(0.231)}, {'affine': np.float64(0.545), 'energy': np.float64(0.318), 'mean': np.float64(0.092), 'product': np.float64(0.01), 'rate': np.float64(0.272), 'variance': np.float64(0.072)}, np.float64(146.1))
+g6_original (np.float64(0.166), {'wrong_answer': 321, 'wrong_facts': 67, 'wrong_status': 27, 'cut_at_max_tokens': 8, 'invalid_json': 4}, {'base': np.float64(0.19), 'boundary': np.float64(0.141), 'context_academic': np.float64(0.2), 'context_business': np.float64(0.175), 'counterfactual': np.float64(0.109), 'distractor': np.float64(0.2), 'expansion': np.float64(0.159), 'paraphrase': np.float64(0.154)}, {'affine': np.float64(0.535), 'energy': np.float64(0.047), 'mean': np.float64(0.0), 'product': np.float64(0.0), 'rate': np.float64(0.346), 'variance': np.float64(0.0)}, np.float64(170.1))
+g6_edited (np.float64(0.1699), {'invalid_json': 159, 'wrong_answer': 139, 'cut_at_max_tokens': 86, 'wrong_facts': 28, 'wrong_schema': 5, 'wrong_status': 8}, {'base': np.float64(0.143), 'boundary': np.float64(0.406), 'context_academic': np.float64(0.154), 'context_business': np.float64(0.175), 'counterfactual': np.float64(0.109), 'distractor': np.float64(0.169), 'expansion': np.float64(0.095), 'paraphrase': np.float64(0.108)}, {'affine': np.float64(0.323), 'energy': np.float64(0.224), 'mean': np.float64(0.066), 'product': np.float64(0.0), 'rate': np.float64(0.333), 'variance': np.float64(0.058)}, np.float64(189.4))
+g8_original (np.float64(0.1641), {'wrong_answer': 325, 'wrong_facts': 66, 'wrong_status': 28, 'cut_at_max_tokens': 7, 'invalid_json': 2}, {'base': np.float64(0.175), 'boundary': np.float64(0.141), 'context_academic': np.float64(0.2), 'context_business': np.float64(0.175), 'counterfactual': np.float64(0.109), 'distractor': np.float64(0.2), 'expansion': np.float64(0.159), 'paraphrase': np.float64(0.154)}, {'affine': np.float64(0.525), 'energy': np.float64(0.047), 'mean': np.float64(0.0), 'product': np.float64(0.0), 'rate': np.float64(0.346), 'variance': np.float64(0.0)}, np.float64(167.7))
+g8_edited (np.float64(0.1914), {'wrong_schema': 57, 'invalid_json': 107, 'wrong_answer': 197, 'wrong_facts': 29, 'wrong_status': 18, 'cut_at_max_tokens': 6}, {'base': np.float64(0.175), 'boundary': np.float64(0.422), 'context_academic': np.float64(0.169), 'context_business': np.float64(0.143), 'counterfactual': np.float64(0.141), 'distractor': np.float64(0.138), 'expansion': np.float64(0.143), 'paraphrase': np.float64(0.2)}, {'affine': np.float64(0.455), 'energy': np.float64(0.235), 'mean': np.float64(0.145), 'product': np.float64(0.0), 'rate': np.float64(0.222), 'variance': np.float64(0.058)}, np.float64(130.5))
+g2_s4 (np.float64(0.1641), {'wrong_answer': 65, 'wrong_schema': 16, 'wrong_facts': 16, 'wrong_status': 8, 'invalid_json': 2}, {'base': np.float64(0.235), 'boundary': np.float64(0.071), 'context_academic': np.float64(0.087), 'context_business': np.float64(0.353), 'counterfactual': np.float64(0.0), 'distractor': np.float64(0.133), 'expansion': np.float64(0.2), 'paraphrase': np.float64(0.188)}, {'affine': np.float64(0.542), 'energy': np.float64(0.19), 'mean': np.float64(0.0), 'product': np.float64(0.0), 'rate': np.float64(0.222), 'variance': np.float64(0.0)}, np.float64(135.8))
+g3_s4 (np.float64(0.2422), {'wrong_answer': 55, 'wrong_facts': 10, 'invalid_json': 16, 'wrong_status': 3, 'cut_at_max_tokens': 7, 'wrong_schema': 6}, {'base': np.float64(0.294), 'boundary': np.float64(0.429), 'context_academic': np.float64(0.261), 'context_business': np.float64(0.412), 'counterfactual': np.float64(0.091), 'distractor': np.float64(0.133), 'expansion': np.float64(0.067), 'paraphrase': np.float64(0.188)}, {'affine': np.float64(0.542), 'energy': np.float64(0.381), 'mean': np.float64(0.19), 'product': np.float64(0.0), 'rate': np.float64(0.333), 'variance': np.float64(0.0)}, np.float64(159.7))
+g4_s2 (np.float64(0.2578), {'wrong_answer': 53, 'invalid_json': 19, 'cut_at_max_tokens': 5, 'wrong_status': 6, 'wrong_schema': 4, 'wrong_facts': 8}, {'base': np.float64(0.235), 'boundary': np.float64(0.643), 'context_academic': np.float64(0.174), 'context_business': np.float64(0.412), 'counterfactual': np.float64(0.091), 'distractor': np.float64(0.133), 'expansion': np.float64(0.2), 'paraphrase': np.float64(0.188)}, {'affine': np.float64(0.542), 'energy': np.float64(0.381), 'mean': np.float64(0.238), 'product': np.float64(0.04), 'rate': np.float64(0.333), 'variance': np.float64(0.0)}, np.float64(142.7))
+g7_s1.3333 (np.float64(0.125), {'wrong_answer': 66, 'invalid_json': 21, 'wrong_schema': 9, 'wrong_facts': 5, 'cut_at_max_tokens': 7, 'wrong_status': 4}, {'base': np.float64(0.154), 'boundary': np.float64(0.4), 'context_academic': np.float64(0.0), 'context_business': np.float64(0.143), 'counterfactual': np.float64(0.1), 'distractor': np.float64(0.062), 'expansion': np.float64(0.053), 'paraphrase': np.float64(0.133)}, {'affine': np.float64(0.357), 'energy': np.float64(0.4), 'mean': np.float64(0.073), 'product': np.float64(0.0), 'rate': np.float64(0.143), 'variance': np.float64(0.0)}, np.float64(150.7))
+
+ g5_edited vs original repairs/losses 53 21
+
+ g6_edited vs original repairs/losses 39 36
+
+ g8_edited vs original repairs/losses 49 35
+g5_edited g8_edited both correct 75 only A 41 only B 23
+g6_edited g8_edited both correct 59 only A 28 only B 39
+g5_edited g6_edited both correct 69 only A 47 only B 18
+
+
+[forward passes used: 8 of 10; Python runs used: 22 of 300]

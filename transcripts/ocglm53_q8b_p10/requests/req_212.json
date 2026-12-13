@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Break down wrong_answer \"value_wrong\": how close are they? Split into rounding vs arithmetic error; check explanation arithmetic\nimport json, os, re, collections\nfrom fractions import Fraction\nW='$WSP_ROOT/wsp/runs/acgm53_q8b_p10/work'\nW='$WSP_ROOT/wsp/runs/ocglm53_q8b_p10/work'\nprac={}\nfor l in open('$GROUP/user/cf/wsp/practice/practice.jsonl'):\n    r=json.loads(l); prac[r['id']]=r\ng1=[json.loads(l) for l in open(W+'/gen_1.jsonl')]\n",
+ "py_run": 206,
+ "turn": 239
+}

@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "True\n.kq\nconsensus_meannorms.npy\nconsensus_sumnorms.npy\nedited\ngen_1.jsonl\ngen_2_original.jsonl\ngen_2_s0.5.jsonl\ngen_2_s1.jsonl\ngen_2_s2.jsonl\ngen_2_s4.jsonl\nmean_deltas_top8.pt\nsample_A.json\nsample_C.json\nsample_ids.json\nsweep_ids.json\ntensor_names.json\ntensor_stats.npy\nv4_meannorms.npy\nv4_sumnorms.npy\n",
+ "seconds": 0.3
+}

@@ -1,0 +1,16 @@
+{
+ "programmer": "openai:http://localhost:8000/v1|ink",
+ "usage": {
+  "prompt_tokens": 5806,
+  "total_tokens": 6137,
+  "completion_tokens": 331,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": {
+   "reasoning_tokens": 285
+  }
+ },
+ "stop_reason": "stop",
+ "seconds": 2.7,
+ "conv": 3,
+ "time": "Sat Nov  7 23:49:02 2026"
+}

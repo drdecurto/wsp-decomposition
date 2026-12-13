@@ -1,0 +1,38 @@
+Output of your code (Python run 18 of 300, 27.3 s):
+
+B strength 1 family {'affine': (13, 21), 'energy': (0, 22), 'mean': (0, 21), 'product': (0, 21), 'rate': (5, 22), 'variance': (0, 21)}
+language {'ar': np.float64(0.11), 'ca': np.float64(0.13), 'de': np.float64(0.08), 'en': np.float64(0.0), 'es': np.float64(0.1), 'eu': np.float64(0.09), 'fr': np.float64(0.17), 'it': np.float64(0.36), 'lb': np.float64(0.12), 'pt': np.float64(0.33), 'ru': np.float64(0.38), 'zh-cn': np.float64(0.0), 'zh-tw': np.float64(0.0)}
+
+B strength 2 family {'affine': (16, 21), 'energy': (0, 22), 'mean': (0, 21), 'product': (0, 21), 'rate': (6, 22), 'variance': (0, 21)}
+language {'ar': np.float64(0.22), 'ca': np.float64(0.2), 'de': np.float64(0.08), 'en': np.float64(0.0), 'es': np.float64(0.1), 'eu': np.float64(0.09), 'fr': np.float64(0.17), 'it': np.float64(0.45), 'lb': np.float64(0.12), 'pt': np.float64(0.33), 'ru': np.float64(0.5), 'zh-cn': np.float64(0.0), 'zh-tw': np.float64(0.0)}
+
+B strength 4 family {'affine': (12, 21), 'energy': (9, 22), 'mean': (5, 21), 'product': (2, 21), 'rate': (8, 22), 'variance': (1, 21)}
+language {'ar': np.float64(0.22), 'ca': np.float64(0.27), 'de': np.float64(0.08), 'en': np.float64(0.33), 'es': np.float64(0.4), 'eu': np.float64(0.09), 'fr': np.float64(0.33), 'it': np.float64(0.36), 'lb': np.float64(0.38), 'pt': np.float64(0.33), 'ru': np.float64(0.5), 'zh-cn': np.float64(0.2), 'zh-tw': np.float64(0.36)}
+BAD energy paraphrase wrong_schema {"facts":{"capacity_wh":5810,"watts":26,"efficiency":"4/5"},"hours":"(5810*(4/5))/26","explanation":"Bateria 5810 Wh-ko kapazitatea du, 4/5 frakzioa erabilgarria da, eta 26 W-eko karga konstantea da. Funtzionamendu-orduak kalkulatzeko, bateriaren kapazitatea (Wh) bideratzen da eraginkortasun frakzioarekin, eta emaitza kargaren potentzia (W) -rekiko zatitzen da. Emaitza orduetan adierazten da.","status":"solved"}
+BAD mean context_business wrong_schema {"facts":{"a":"1145","b":"46","weight_a":"41","weight_b":"2"},"explanation":"Der gewichtete Mittelwert wird berechnet, indem jeder Wert mit seinem Gewicht multipliziert und die Ergebnisse summiert werden. Diese Summe wird dann durch die Summe der Gewichte geteilt. Die Berechnung ergibt (1145*41 + 46*2)/(41+2) = 47005/43 = 1093.1395348837209. Das Ergebnis wird auf 1093.14 gerundet.","mean":"1093.14","status":"solved"}
+BAD product context_business invalid_json {"facts":{"total":"1832","domain":"nonnegative"},"explanation":"????? ?????? ?????? ?? x*x*y ??? ??? x+y = 1832 ?? x,y >= 0? ?????? ??????? ????????. ?????? y = 1832 - x ?? ??????? ????? ??? f(x) = x*x*(1832 - x) = 1832x? - x?. ???? ??????? f'(x) = 3664x - 3x?? ?????? ????? ???: 3664x - 3x? = 0. ???? ??? x = 0 ?? x = 3664/3. ????? x = 3664/3? ??? y = 1832 - 3664/3 = 1832/3. ?????? ?????? ?? (3664/3)*(3664/3)*(1832/3)."},"statu
+BAD rate distractor wrong_schema {"facts":{"distance_km":"2440","duration_h":"26"},"speed_kmh":"93.84615384615384","explanation":"D'Duerchschn?ttsvitesse g?tt berechnet duerch Distanz (km) duerch Dauer (h) zu d?erfen. 2440 km / 26 h = 93.84615384615384 km/h.","status":"solved"}
+BAD variance context_business wrong_schema {"facts":{"a":"388","b":"18","c":"28","convention":"population"},"variance":"1344.00","status":"solved","explanation":"Bariantza kalkulatzeko, lehenik datu-zerrendaren mean (batazbesteko) kalkulatu behar da: (388 + 18 + 28) / 3 = 434 / 3 ? 144.67. Ondoren, bariantza kalkulatzen da: [(388 - 144.67)^2 + (18 - 144.67)^2 + (28 - 144.67)^2] / 3 = [117933.33 + 15544.33 + 13653.33] / 3 = 147131 / 3 ? 1344.00. Konbentzioa population d
+orig Counter({'n': 128, 'exact_keys': 128, 'has_fraction': 89, 'numeric_facts': 21, 'has_null': 1})
+A3 Counter({'n': 128, 'exact_keys': 127, 'has_fraction': 99, 'numeric_facts': 26, 'has_null': 3})
+B2 Counter({'n': 128, 'exact_keys': 128, 'has_fraction': 91, 'numeric_facts': 19, 'has_null': 1})
+B4 Counter({'n': 128, 'exact_keys': 105, 'has_fraction': 91, 'numeric_facts': 15, 'has_null': 6})
+
+ model.layers.39.mlp.gate_proj.weight
+sftv4c_14b_s1 rel 0.00815 top1/share 0.866 top4/share 0.94 sv [1.7566 0.3614 0.2824 0.2282 0.2032]
+sftv4c_14b_s2 rel 0.00764 top1/share 0.778 top4/share 0.913 sv [1.5607 0.49   0.3266 0.2789 0.2447]
+sftv4c_14b_s3 rel 0.00768 top1/share 0.805 top4/share 0.922 sv [1.5974 0.4312 0.3403 0.2614 0.2215]
+
+ model.layers.39.self_attn.o_proj.weight
+sftv4c_14b_s1 rel 0.00657 top1/share 0.754 top4/share 0.913 sv [0.6671 0.2292 0.1612 0.1236 0.0994]
+sftv4c_14b_s2 rel 0.00669 top1/share 0.854 top4/share 0.94 sv [0.7236 0.1741 0.1176 0.0926 0.0855]
+sftv4c_14b_s3 rel 0.00703 top1/share 0.818 top4/share 0.925 sv [0.7437 0.1909 0.1533 0.1105 0.1023]
+
+ model.layers.39.self_attn.q_proj.weight
+sftv4c_14b_s1 rel 0.00783 top1/share 0.891 top4/share 0.941 sv [0.8268 0.1258 0.1111 0.0992 0.0841]
+sftv4c_14b_s2 rel 0.00725 top1/share 0.798 top4/share 0.9 sv [0.724  0.1952 0.1254 0.1145 0.1098]
+sftv4c_14b_s3 rel 0.0076 top1/share 0.8 top4/share 0.909 sv [0.7606 0.1942 0.1694 0.1107 0.1077]
+170
+
+
+[forward passes used: 3 of 10; Python runs used: 18 of 300]

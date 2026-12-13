@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "model.layers.30.mlp.gate_proj.weight rel 0.015818413347005844\nmodel.layers.29.mlp.gate_proj.weight rel 0.015310747548937798\nmodel.layers.34.mlp.gate_proj.weight rel 0.014457699842751026\nmodel.layers.34.mlp.up_proj.weight rel 0.012946577742695808\nmodel.layers.22.mlp.gate_proj.weight rel 0.014228816144168377\nmodel.layers.25.mlp.gate_proj.weight rel 0.013277173042297363\nmodel.layers.31.mlp.gate_proj.weight rel 0.013424258679151535\nmodel.layers.28.mlp.gate_proj.weight rel 0.013130780309438705\nedited now: ['model.layers.22.mlp.gate_proj.weight', 'model.layers.25.mlp.gate_proj.weight', 'model.layers.28.mlp.gate_proj.weight', 'model.layers.29.mlp.gate_proj.weight', 'model.layers.30.mlp.gate_proj.weight', 'model.layers.31.mlp.gate_proj.weight', 'model.layers.34.mlp.gate_proj.weight', 'model.layers.34.mlp.up_proj.weight']\n[('023ffb490d62a2ce4bea1762', 'variance'), ('0326ba7a9496b5a28cad4074', 'affine'), ('0cd95eb2fb379336aa82fa81', 'mean'), ('1ad783f029e46bd6ac964e1f', 'product')]\nn ids 416 groups ['023ffb490d62a2ce4bea1762', '0326ba7a9496b5a28cad4074', '0cd95eb2fb379336aa82fa81', '1ad783f029e46bd6ac964e1f']\n",
+ "seconds": 3.0
+}

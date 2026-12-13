@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "gold completion token lengths {'count': 100.0, 'mean': 57.76, 'std': 8.276924232314487, 'min': 36.0, '25%': 52.0, '50%': 59.0, '75%': 63.0, 'max': 84.0}\nready\n",
+ "seconds": 0.3
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Read the preserved metrics and identify which saved candidate, if any, matches the report.\nfor root,dirs,files in os.walk(WORK):\n    for fn in files:\n        p=os.path.join(root,fn)\n        print(os.path.relpath(p,WORK),os.path.getsize(p))\nprint('\\nJSON CONTENTS')\nfor fn in sorted(glob.glob(WORK+'/*.json')):\n    print('\\n###',os.path.basename(fn))\n    try: print(json.dumps(json.load(open(fn)),indent=2)[:14000])\n    except Exception as e: print(e)\nprint('\\nEDITED',edited())\nfor k in ['In','_ih','Out','_oh']:\n    print(k, type(globals().get(k)), len(globals().get(k,[])))\n",
+ "py_run": 69,
+ "turn": 93
+}

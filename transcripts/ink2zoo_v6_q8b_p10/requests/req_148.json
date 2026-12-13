@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import torch\nd = torch.load('mean_deltas_top8.pt', map_location='cpu')\nfor k,v in d.items():\n    print(k, tuple(v.shape), 'norm', round(v.norm().item(),4))\n# check against a zoo adapter for the same tensor\nad = adapter_delta('v2_mined', 'model.layers.35.mlp.gate_proj.weight')\nprint('adapter full norm', ad.norm().item())\nprint('match mean?', torch.allclose(d['35.mlp.gate_proj'], ad, atol=1e-4))\n",
+ "py_run": 146,
+ "turn": 174
+}

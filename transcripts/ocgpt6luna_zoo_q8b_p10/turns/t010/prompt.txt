@@ -1,0 +1,97 @@
+Output of your code (Python run 7 of 300, 0.6 s):
+record keys dict_keys(['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens', 'response']) records 512
+id 70df10571d5545d37e549f48 failure wrong_facts gold None got {
+  "status": "solved",
+  "answer": {
+    "x": "133",
+    "y": "0",
+    "maximum": "176889"
+  },
+  "facts": {
+    "total": "Maximiere x*x*y unter der Nebenbedingung x + y = 133 mit x, y >= 0.",
+    "domain": "nonnegative"
+  },
+  "explanation": "Unter der Nebenbedingung x + y = 13
+id 1623a9fd195b0f7b71839760 failure wrong_answer gold None got {
+  "status": "solved",
+  "answer": {
+    "mean": "496.6666666666667"
+  },
+  "facts": {
+    "a": "1145",
+    "b": "46",
+    "weight_a": "41",
+    "weight_b": "2"
+  },
+  "explanation": "La moyenne pond?r?e est calcul?e en multipliant chaque valeur par son poids, en additionnant ce
+id fab15c5000233abffacbf829 failure wrong_answer gold None got {
+  "status": "solved",
+  "answer": {
+    "hours": 2976.2
+  },
+  "facts": {
+    "capacity_wh": 14881,
+    "watts": 50,
+    "efficiency": 0.8
+  },
+  "explanation": "Bateria batek 14881 Wh ditu, baina 4/5 (0,8) erabilgarria da, beraz, erabilgarri den energia 14881 * 0,8 = 11904,8 W
+id 9cc7abfcf958a15fa5e59e57 failure wrong_answer gold None got {
+  "status": "solved",
+  "answer": {
+    "x": "811",
+    "y": "811",
+    "maximum": "6577321"
+  },
+  "facts": {
+    "total": "1622",
+    "domain": "nonnegative"
+  },
+  "explanation": "Il problema richiede di massimizzare la funzione x*x*y con il vincolo x + y = 1622 e con x, y ?
+id 1a2161852f72a6a26957d459 failure wrong_answer gold None got {
+  "status": "solved",
+  "answer": {
+    "hours": "2792.5"
+  },
+  "facts": {
+    "capacity_wh": "11170",
+    "watts": "10",
+    "efficiency": "4/5"
+  },
+  "explanation": "?? ???? ??? ??????? ???????? ???????? ??????: ??? ??????? = (????? ?????? ???? ? ???? ???????) / ????? ?????
+id 8c5f58d99532c585c7eace98 failure wrong_facts gold None got {
+  "status": "solved",
+  "answer": {
+    "x": "667.0",
+    "y": "667.0",
+    "maximum": "444889.0"
+  },
+  "facts": {
+    "total": "x + y = 1334",
+    "domain": "nonnegative"
+  },
+  "explanation": "?? ??????? ?????? ???????? ??? ?????? ????? ???????? ????? x + y = 1334? ?? ?? ???
+id f0dcd05aa91e36afa324fe8b failure wrong_answer gold None got {
+  "status": "solved",
+  "answer": {
+    "variance": "13664.666666666667"
+  },
+  "facts": {
+    "a": "389",
+    "b": "18",
+    "c": "28",
+    "convention": "population"
+  },
+  "explanation": "????????? ??????????? ??? ??????? ?????????????? ?????????? ?? ???????? ????????. ??? ?
+id ea115cb032af7f3bc18a7e65 failure wrong_answer gold None got {
+  "status": "solved",
+  "answer": {
+    "speed_kmh": 35
+  },
+  "facts": {
+    "distance_km": 12670,
+    "duration_h": 36
+  },
+  "explanation": "A velocidade m?dia ? calculada dividindo a dist?ncia percorrida pelo tempo gasto. O tempo de 2160 minutos ? convertido para horas divi
+
+
+[forward passes used: 1 of 10; Python runs used: 7 of 300]

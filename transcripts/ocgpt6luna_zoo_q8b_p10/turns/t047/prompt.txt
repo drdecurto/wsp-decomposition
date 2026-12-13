@@ -1,0 +1,176 @@
+Forward pass 8 of 10 finished (246.5 s). Summary:
+{
+ "type": "sweep",
+ "pass": 8,
+ "edited_tensors": [
+  "model.layers.17.mlp.down_proj.weight",
+  "model.layers.18.mlp.down_proj.weight",
+  "model.layers.22.mlp.down_proj.weight",
+  "model.layers.23.mlp.down_proj.weight",
+  "model.layers.30.mlp.down_proj.weight",
+  "model.layers.31.mlp.down_proj.weight",
+  "model.layers.34.mlp.down_proj.weight",
+  "model.layers.35.mlp.down_proj.weight"
+ ],
+ "original": {
+  "n": 128,
+  "accuracy": 0.1562,
+  "standard_error": 0.0321,
+  "by_language": {
+   "ar": 0.1,
+   "ca": 0.0,
+   "de": 0.125,
+   "en": 0.25,
+   "es": 0.214,
+   "eu": 0.182,
+   "fr": 0.0,
+   "it": 0.1,
+   "lb": 0.077,
+   "pt": 0.333,
+   "ru": 0.1,
+   "zh-cn": 0.25,
+   "zh-tw": 0.25
+  },
+  "by_view": {
+   "base": 0.2,
+   "boundary": 0.294,
+   "context_academic": 0.133,
+   "context_business": 0.125,
+   "counterfactual": 0.083,
+   "distractor": 0.3,
+   "expansion": 0.125,
+   "paraphrase": 0.1,
+   "units": 0.0
+  },
+  "mean_completion_tokens": 158.4,
+  "share_cut_at_max_tokens": 0.0078,
+  "failures": {
+   "wrong_answer": 83,
+   "cut_at_max_tokens": 1,
+   "wrong_facts": 16,
+   "wrong_status": 8
+  },
+  "file": "$WSP_ROOT/wsp/runs/ocgpt6luna_zoo_q8b_p10/work/gen_8_original.jsonl"
+ },
+ "strengths": {
+  "0.5": {
+   "accuracy": 0.1562,
+   "failures": {
+    "wrong_answer": 83,
+    "wrong_status": 8,
+    "wrong_facts": 16,
+    "cut_at_max_tokens": 1
+   },
+   "mean_completion_tokens": 160.3,
+   "by_view": {
+    "base": 0.2,
+    "boundary": 0.294,
+    "context_academic": 0.133,
+    "context_business": 0.125,
+    "counterfactual": 0.083,
+    "distractor": 0.3,
+    "expansion": 0.125,
+    "paraphrase": 0.1,
+    "units": 0.0
+   },
+   "paired": {
+    "n": 128,
+    "difference_edited_minus_original": 0.0,
+    "standard_error": 0.0,
+    "wrong_to_right": 0,
+    "right_to_wrong": 0
+   },
+   "file": "$WSP_ROOT/wsp/runs/ocgpt6luna_zoo_q8b_p10/work/gen_8_s0.5.jsonl"
+  },
+  "1": {
+   "accuracy": 0.1797,
+   "failures": {
+    "wrong_answer": 83,
+    "wrong_status": 8,
+    "wrong_facts": 14
+   },
+   "mean_completion_tokens": 156.1,
+   "by_view": {
+    "base": 0.2,
+    "boundary": 0.353,
+    "context_academic": 0.133,
+    "context_business": 0.125,
+    "counterfactual": 0.167,
+    "distractor": 0.3,
+    "expansion": 0.167,
+    "paraphrase": 0.1,
+    "units": 0.0
+   },
+   "paired": {
+    "n": 128,
+    "difference_edited_minus_original": 0.0234,
+    "standard_error": 0.0134,
+    "wrong_to_right": 3,
+    "right_to_wrong": 0
+   },
+   "file": "$WSP_ROOT/wsp/runs/ocgpt6luna_zoo_q8b_p10/work/gen_8_s1.jsonl"
+  },
+  "2": {
+   "accuracy": 0.1953,
+   "failures": {
+    "wrong_answer": 80,
+    "wrong_schema": 6,
+    "wrong_facts": 7,
+    "wrong_status": 4,
+    "cut_at_max_tokens": 2,
+    "invalid_json": 4
+   },
+   "mean_completion_tokens": 132.8,
+   "by_view": {
+    "base": 0.1,
+    "boundary": 0.471,
+    "context_academic": 0.133,
+    "context_business": 0.125,
+    "counterfactual": 0.25,
+    "distractor": 0.3,
+    "expansion": 0.167,
+    "paraphrase": 0.1,
+    "units": 0.0
+   },
+   "paired": {
+    "n": 128,
+    "difference_edited_minus_original": 0.0391,
+    "standard_error": 0.0205,
+    "wrong_to_right": 6,
+    "right_to_wrong": 1
+   },
+   "file": "$WSP_ROOT/wsp/runs/ocgpt6luna_zoo_q8b_p10/work/gen_8_s2.jsonl"
+  },
+  "-1": {
+   "accuracy": 0.1562,
+   "failures": {
+    "wrong_answer": 84,
+    "wrong_facts": 15,
+    "wrong_status": 8,
+    "cut_at_max_tokens": 1
+   },
+   "mean_completion_tokens": 170.2,
+   "by_view": {
+    "base": 0.2,
+    "boundary": 0.294,
+    "context_academic": 0.133,
+    "context_business": 0.125,
+    "counterfactual": 0.083,
+    "distractor": 0.3,
+    "expansion": 0.125,
+    "paraphrase": 0.1,
+    "units": 0.0
+   },
+   "paired": {
+    "n": 128,
+    "difference_edited_minus_original": 0.0,
+    "standard_error": 0.0,
+    "wrong_to_right": 0,
+    "right_to_wrong": 0
+   },
+   "file": "$WSP_ROOT/wsp/runs/ocgpt6luna_zoo_q8b_p10/work/gen_8_s-1.jsonl"
+  }
+ }
+}
+
+[forward passes used: 8 of 10; Python runs used: 28 of 300]

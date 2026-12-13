@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Resolve topk index convention: tokenize tf5 texts, compare with nl5, inspect positions n-2 and n-1\nimport json, collections, numpy as np\nW='$WSP_ROOT/wsp/runs/ocglm53_q8b_p10/work'\ntf5m=json.load(open(W+'/tf5_meta.json')); tf5t=json.load(open(W+'/tf5_texts.json'))\nm5=json.load(open(W+'/fwd_5/meta.json'))\ns=m5['n_tokens']\nnl5=[int(x) for x in (s.strip('[]').split(',') if isinstance(s,str) else np.asarray(s).ravel())]\nti=np.load(W+'/fwd_5/topk_ids.npy', mmap_mode='r'); tl=np.load(W+'/fwd_5/topk_logprobs.npy', mmap_mode='r')\ntlo=np.load(W+'/fwd_5/token_logprobs.npy', mmap_mode='r')\ndef dec(x): return tok.decode([int(x)])\ni=0\nenc=tok.encode(tf5t[i])\nprint('len(enc)',len(enc),'nl5[0]',nl5[0])\nprint('text tail:',repr(tf5t[i][-30:]))\nfor p in [nl5[i]-3, nl5[i]-2, nl5[i]-1]:\n    ids=ti[i,p,:]; lg=tl[i,p,:]\n    print('pos',p,'top5:',[(dec(ids[j]),round(float(lg[j]),2)) for j in range(5)])\n# token_logprobs last valid\nrow=tlo[i]; nv=np.sum(~np.isnan(row))\nprint('token_logprobs valid cols:',nv, 'last vals:',[round(float(x),2) for x in row[int(nv)-3:int(nv)]])\n# decode last few tokens of the encoded text\nprint('last tokens:',[repr(dec(t)) for t in enc[-6:]])\n",
+ "py_run": 160,
+ "turn": 187
+}

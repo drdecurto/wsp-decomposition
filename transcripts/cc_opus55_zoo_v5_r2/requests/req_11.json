@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Adapter delta norms and cross-adapter agreement per tensor (via low-rank factors)\nimport torch, itertools, time\nt0=time.time()\nnames=adapter_tensors(ADAPTERS[0]); print(len(names), names[:3])\nF={}\nfor a in ADAPTERS:\n    for n in names:\n        B,A,s=adapter_factors(a,n); F[(a,n)]=(B.float()*s,A.float())\nprint(time.time()-t0)\ndef ip(x,y):\n    B1,A1=x;B2,A2=y\n    return torch.trace((B1.T@B2)@(A2@A1.T)).item()\nrec=[]\nfor n in names:\n    nn=[ip(F[(a,n)],F[(a,n)])**.5 for a in ADAPTERS]\n    rec.append((n,np.mean(nn)))\nR=pd.DataFrame(rec,columns=['name','norm'])\nprint(time.time()-t0)\n",
+ "py_run": 10,
+ "turn": 11
+}

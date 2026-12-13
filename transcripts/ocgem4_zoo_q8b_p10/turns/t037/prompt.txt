@@ -1,0 +1,16 @@
+Output of your code (Python run 36 of 300, 0.9 s):
+=== dev_512.json (n=512, groups=98) ===
+  views: {'base': 64, 'paraphrase': 64, 'distractor': 64, 'context_academic': 64, 'context_business': 64, 'expansion': 64, 'boundary': 64, 'counterfactual': 64}
+  langs: {'zh-tw': 39, 'en': 40, 'eu': 40, 'lb': 39, 'ru': 40, 'es': 39, 'zh-cn': 39, 'fr': 39, 'de': 40, 'ca': 39, 'ar': 39, 'it': 39, 'pt': 40}
+  fams: {'mean': 85, 'affine': 85, 'energy': 86, 'variance': 86, 'rate': 85, 'product': 85}
+=== val_512.json (n=512, groups=102) ===
+  views: {'base': 64, 'paraphrase': 64, 'distractor': 64, 'context_academic': 64, 'context_business': 64, 'expansion': 64, 'boundary': 64, 'counterfactual': 64}
+  langs: {'en': 40, 'zh-cn': 39, 'zh-tw': 39, 'de': 39, 'es': 40, 'fr': 40, 'it': 40, 'ar': 39, 'lb': 39, 'eu': 39, 'ca': 40, 'ru': 39, 'pt': 39}
+  fams: {'variance': 85, 'mean': 86, 'product': 85, 'rate': 85, 'affine': 85, 'energy': 86}
+=== sweep_128.json (n=128, groups=74) ===
+  views: {'base': 16, 'paraphrase': 16, 'distractor': 16, 'context_academic': 16, 'context_business': 16, 'expansion': 16, 'boundary': 16, 'counterfactual': 16}
+  langs: {'zh-tw': 10, 'fr': 10, 'de': 10, 'zh-cn': 10, 'es': 10, 'ca': 10, 'ru': 10, 'eu': 10, 'ar': 10, 'en': 10, 'it': 9, 'pt': 9, 'lb': 10}
+  fams: {'mean': 22, 'variance': 21, 'energy': 21, 'affine': 21, 'product': 22, 'rate': 21}
+
+
+[forward passes used: 0 of 10; Python runs used: 36 of 300]

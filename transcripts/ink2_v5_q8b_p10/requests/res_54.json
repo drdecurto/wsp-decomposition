@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "['sample_ids.json', 'notes.md', 'tf_items.json', '.kq', 'fwd_2', 'edited', 'gen_1.jsonl']\nruns False \nruns/ink2_v5_q8b_p10 False \nruns/ink2_v5_q8b_p10/work False \n",
+ "seconds": 0.3
+}

@@ -1,0 +1,57 @@
+Output of your code (Python run 27 of 300, 0.6 s):
+e4_spec.json {"names": ["model.layers.29.mlp.gate_proj.weight", "model.layers.30.mlp.gate_proj.weight", "model.layers.35.mlp.gate_proj.weight", "model.layers.28.mlp.gate_proj.weight", "model.layers.30.self_attn.o_proj.weight", "model.layers.35.self_attn.o_proj.weight", "model.layers.33.self_attn.o_proj.weight", "model.layers.32.self_attn.o_proj.weight"], "adapters": ["v2_mined", "v2_mined_s1", "v2_mined_s2", "v2_random", "v2_random_s1", "v2_random_s2"]}
+e5_spec.json {"names": ["model.layers.29.mlp.gate_proj.weight", "model.layers.30.mlp.gate_proj.weight", "model.layers.35.mlp.gate_proj.weight", "model.layers.28.mlp.gate_proj.weight", "model.layers.34.mlp.up_proj.weight", "model.layers.35.mlp.up_proj.weight", "model.layers.35.mlp.down_proj.weight", "model.layers.31.mlp.down_proj.weight"], "adapters": ["v2_mined", "v2_mined_s1", "v2_mined_s2", "v2_random", "v2_random_s1", "v2_random_s2"]}
+
+CROSS RECIPE KEYS
+<class 'pandas.DataFrame'> 
+                                       name  ...  mined_v4_dot
+0       model.layers.0.mlp.down_proj.weight  ...      0.022843
+1       model.layers.0.mlp.gate_proj.weight  ...      0.053891
+2         model.layers.0.mlp.up_proj.weight  ...      0.054671
+3    model.layers.0.self_attn.k_proj.weight  ...      0.003711
+4    model.layers.0.self_attn.o_proj.weight  ...      0.020847
+..                                      ...  ...           ...
+247       model.layers.9.mlp.up_proj.weight  ...      0.106803
+248  model.layers.9.self_attn.k_proj.weight  ...      0.005071
+249  model.layers.9.self_attn.o_proj.weight  ...      0.034681
+250  model.layers.9.self_attn.q_proj.weight  ...      0.025089
+251  model.layers.9.self_attn.v_proj.weight  ...      0.008876
+
+[252 rows x 7 columns]
+
+ALIGNMENT KEYS
+<class 'pandas.DataFrame'> 
+                                       name  layer  ... mean_norm     score
+0       model.layers.0.mlp.down_proj.weight      0  ...  0.371572  0.023976
+1       model.layers.0.mlp.gate_proj.weight      0  ...  0.589654  0.011941
+2         model.layers.0.mlp.up_proj.weight      0  ...  0.601458  0.012718
+3    model.layers.0.self_attn.k_proj.weight      0  ...  0.163750  0.003389
+4    model.layers.0.self_attn.o_proj.weight      0  ...  0.345237  0.016260
+..                                      ...    ...  ...       ...       ...
+247       model.layers.9.mlp.up_proj.weight      9  ...  0.745851  0.088897
+248  model.layers.9.self_attn.k_proj.weight      9  ...  0.179173  0.007515
+249  model.layers.9.self_attn.o_proj.weight      9  ...  0.419523  0.040209
+250  model.layers.9.self_attn.q_proj.weight      9  ...  0.380273  0.026825
+251  model.layers.9.self_attn.v_proj.weight      9  ...  0.205636  0.026986
+
+[252 rows x 20 columns]
+
+ADAPTER STATS SAMPLE
+<class 'pandas.DataFrame'> 
+        adapter                                    name  ...  layer     module
+0      v2_mined     model.layers.0.mlp.down_proj.weight  ...      0  down_proj
+1      v2_mined     model.layers.0.mlp.gate_proj.weight  ...      0  gate_proj
+2      v2_mined       model.layers.0.mlp.up_proj.weight  ...      0    up_proj
+3      v2_mined  model.layers.0.self_attn.k_proj.weight  ...      0     k_proj
+4      v2_mined  model.layers.0.self_attn.o_proj.weight  ...      0     o_proj
+...         ...                                     ...  ...    ...        ...
+3271  v4c_8b_s3       model.layers.9.mlp.up_proj.weight  ...      9    up_proj
+3272  v4c_8b_s3  model.layers.9.self_attn.k_proj.weight  ...      9     k_proj
+3273  v4c_8b_s3  model.layers.9.self_attn.o_proj.weight  ...      9     o_proj
+3274  v4c_8b_s3  model.layers.9.self_attn.q_proj.weight  ...      9     q_proj
+3275  v4c_8b_s3  model.layers.9.self_attn.v_proj.weight  ...      9     v_proj
+
+[3276 rows x 6 columns]
+
+
+[forward passes used: 7 of 10; Python runs used: 27 of 300]

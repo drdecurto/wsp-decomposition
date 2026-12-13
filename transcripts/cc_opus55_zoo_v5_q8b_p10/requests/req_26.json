@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Truncate prefixes at the key colon (before the quote/space decision) and write teacher-forced items\nitems2=[]\nfor i,x in C.iterrows():\n    s=x.prefix; m=re.search(r'\"answer\"\\s*:\\s*\\{\\s*\"[^\"]+\"\\s*:',s); C.loc[i,'prefix']=s[:m.end()]\nC['completion']=C.prefix\njson.dump([{'id':a,'completion':b} for a,b in zip(C.id,C.completion)],open('tf1_items.json','w'))\nC.to_pickle('C_contrast.pkl')\nprint(repr(C.prefix.iloc[3][-40:]), C.prefix.str[-2:].value_counts().to_dict())\n",
+ "py_run": 25,
+ "turn": 27
+}

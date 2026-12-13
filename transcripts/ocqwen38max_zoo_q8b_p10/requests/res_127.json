@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "$WSP_ROOT/wsp/runs/ocqwen38max_zoo_q8b_p10/work/.config 4096\n[Errno 21] Is a directory: '$WSP_ROOT/wsp/runs/ocqwen38max_zoo_q8b_p10/work/.config'\n$WSP_ROOT/wsp/runs/ocqwen38max_zoo_q8b_p10/work/.kq 16384\n[Errno 21] Is a directory: '$WSP_ROOT/wsp/runs/ocqwen38max_zoo_q8b_p10/work/.kq'\n['work']\n",
+ "seconds": 0.6
+}

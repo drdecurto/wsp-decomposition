@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json, collections\nrows = [json.loads(l) for l in open(\"gen_1.jsonl\")]\nprint(len(rows))\nprint(collections.Counter(r[\"failure\"] for r in rows))\nprint(collections.Counter(r[\"view\"] for r in rows))\nacc = sum(r[\"correct\"] for r in rows)/len(rows)\nprint(\"acc\", acc)\n",
+ "py_run": 69,
+ "turn": 328
+}

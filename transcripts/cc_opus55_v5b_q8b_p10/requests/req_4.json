@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Check existing edits and dataset composition\nprint(os.listdir('edited'), edited())\nprint(df.groupby(['split','family']).size())\nprint(df.language.value_counts().to_dict())\nfor v in ['boundary','units','counterfactual']:\n    r=df[df.view==v].iloc[0]; print(v, r.prompt[1]['content'][:300]); print(r.gold_response)\n",
+ "py_run": 4,
+ "turn": 4
+}

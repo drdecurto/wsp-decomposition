@@ -1,0 +1,126 @@
+Output of your code (Python run 59 of 300, 0.3 s):
+{
+ "n_texts": 16,
+ "n_tokens": [
+  360,
+  360,
+  235,
+  235,
+  237,
+  237,
+  285,
+  285,
+  253,
+  253,
+  310,
+  310,
+  254,
+  254,
+  303,
+  303
+ ],
+ "pool": "all",
+ "files": [
+  "token_logprobs.npy",
+  "topk_ids.npy",
+  "topk_logprobs.npy",
+  "hidden_L35.npy",
+  "hidden_L36.npy",
+  "mlp_act_L30.npy",
+  "mlp_act_L32.npy",
+  "mlp_act_L34.npy",
+  "mlp_act_L35.npy"
+ ],
+ "note": "token_logprobs[i, t] = log p(token t+1 | tokens <= t) (length n-1); topk_*[i, t] = top-k next tokens after position t, for every position t < n incl. the last; right-padded"
+}
+token_logprobs.npy (16, 359) float32
+topk_ids.npy (16, 360, 20) int64
+topk_logprobs.npy (16, 360, 20) float32
+hidden_L35.npy (16, 360, 4096) float32
+hidden_L36.npy (16, 360, 4096) float32
+mlp_act_L35.npy (16, 360, 12288) float32
+rawlen tokens 357 tail
+277 21277 '?convention'
+278 624 '.?'
+279 70914 'Canonical'
+280 13064 '?facts'
+281 8153 '?units'
+282 25 ':'
+283 13136 '?km'
+284 11 ','
+285 305 '?h'
+286 11 ','
+287 1232 '?Wh'
+288 11 ','
+289 467 '?W'
+290 13 '.'
+291 35264 '?Missing'
+292 13064 '?facts'
+293 25 ':'
+294 845 '?null'
+295 13 '.'
+296 151645 '<|im_end|>'
+297 198 '?'
+298 151644 '<|im_start|>'
+299 77091 'assistant'
+300 198 '?'
+301 4913 '{"'
+302 2829 'status'
+303 3252 '":"'
+304 82 's'
+305 8731 'olved'
+306 2198 '","'
+307 9217 'answer'
+308 22317 '":{"'
+309 947 'var'
+310 5284 'iance'
+311 3252 '":"'
+312 16 '1'
+313 24 '9'
+314 19 '4'
+315 19 '4'
+316 17 '2'
+317 14 '/'
+318 24 '9'
+319 58640 '"},"'
+320 68053 'facts'
+321 22317 '":{"'
+322 64 'a'
+323 3252 '":"'
+324 16 '1'
+325 16 '1'
+326 22 '7'
+327 2198 '","'
+328 65 'b'
+329 3252 '":"'
+330 16 '1'
+331 21 '6'
+332 2198 '","'
+333 66 'c'
+334 3252 '":"'
+335 17 '2'
+336 16 '1'
+337 2198 '","'
+338 443 'con'
+339 7459 'vention'
+340 3252 '":"'
+341 44441 'population'
+342 58640 '"},"'
+343 327 'ex'
+344 35890 'planation'
+345 3252 '":"'
+346 785 'The'
+347 1102 '?result'
+348 11017 '?follows'
+349 504 '?from'
+350 279 '?the'
+351 10982 '?stated'
+352 13064 '?facts'
+353 1189 '."'
+354 92 '}'
+355 151645 '<|im_end|>'
+356 198 '?'
+logprobs tail finite 359
+
+
+[forward passes used: 8 of 10; Python runs used: 59 of 300]

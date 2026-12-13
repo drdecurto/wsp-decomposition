@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "2026-11-12T23:05:50.511848 edited\n2026-11-12T23:17:07.427254 candidate_svnorm\n2026-11-12T23:22:45.556777 consensus_metrics.json\n2026-11-12T23:24:31.553598 variant_metrics.json\n2026-11-12T23:28:04.201200 variant_metrics2.json\n2026-11-12T23:30:34.597769 quant_metrics.json\n2026-11-12T23:31:23.909723 numerics.json\n2026-11-12T23:32:33.749355 truncated_consensus.json\n2026-11-12T23:35:28.655048 corrected_metrics.json\n2026-11-12T23:36:12.303095 corrected_variants.json\n2026-11-12T23:37:46.252640 practice_index.json\n2026-11-12T23:38:24.060908 confirm256.json\n2026-11-12T23:38:24.061770 confirm256_ids.json\n2026-11-12T23:38:24.062939 dose128.json\n2026-11-12T23:38:24.063514 dose128_ids.json\ncandidate tensor checks\nTraceback (most recent call last):\n  File \"$WSP_ROOT/wsp/h/kernel_server.py\", line 186, in run_cell\n    exec(compile(tree, \"<cell>\", \"exec\"), G)\n  File \"<cell>\", line 10, in <module>\nTypeError: unsupported operand type(s) for -: 'dict' and 'Tensor'\n",
+ "seconds": 0.6
+}

@@ -1,0 +1,12 @@
+Output of your code (Python run 193 of 300, 1.8 s):
+22.mlp.gate_proj cos=1.0104 cur_rms=1.153e-04 mean_rms=1.153e-04 ratio=1.000
+25.mlp.gate_proj cos=1.0102 cur_rms=1.101e-04 mean_rms=1.101e-04 ratio=1.000
+29.mlp.gate_proj cos=1.0100 cur_rms=1.172e-04 mean_rms=1.172e-04 ratio=1.000
+30.mlp.gate_proj cos=1.0099 cur_rms=1.201e-04 mean_rms=1.201e-04 ratio=1.000
+34.mlp.gate_proj cos=1.0100 cur_rms=1.159e-04 mean_rms=1.159e-04 ratio=1.000
+34.mlp.up_proj cos=1.0103 cur_rms=1.169e-04 mean_rms=1.169e-04 ratio=1.000
+35.mlp.gate_proj cos=1.0094 cur_rms=1.277e-04 mean_rms=1.277e-04 ratio=1.000
+35.mlp.up_proj cos=1.0101 cur_rms=1.180e-04 mean_rms=1.180e-04 ratio=1.000
+
+
+[forward passes used: 2 of 10; Python runs used: 193 of 300]

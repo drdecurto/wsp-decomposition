@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Build TF pass 4: decision position (after '{\\n  \"') vs control positions (other key starts & random points), collect late-layer acts\nimport random\nrandom.seed(0)\nevalset=set(ids)\npool=[r for r in P if r['family'] in('rate','energy','affine','product') and r['id'] not in evalset]\ndec=random.sample(pool,256)\nitems=[{'id':r['id'],'completion':'{\\n  \"'} for r in dec]\nctrl=[]\nfor src in (g3,o):\n    for x in random.sample(src,128):\n        s=x['response']\n        keypos=[m.end() for m in re.finditer(r',\\n\\s*\"', s)]\n        rp=random.randint(5,max(6,len(s)-1))\n        cuts=random.sample(keypos,min(1,len(keypos)))+[rp]\n        for c in cuts: ctrl.append({'id':x['id'],'completion':s[:c],'kind':'key' if c in keypos else 'rand'})\nctrl=ctrl[:256]\nprint(len(items),len(ctrl),Counter(c['kind'] for c in ctrl))\nallitems=items+[{'id':c['id'],'completion':c['completion']} for c in ctrl]\njson.dump(allitems,open('tf4_items.json','w')); json.dump({'dec':[r['id'] for r in dec],'ctrl':ctrl},open('tf4_meta.json','w'))\n",
+ "py_run": 39,
+ "turn": 43
+}

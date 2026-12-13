@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "import json, os, sys, math\nimport numpy as np\nimport torch\nfrom collections import Counter, defaultdict\nfrom fractions import Fraction\nfrom tokenizers import Tokenizer\n\ntok = Tokenizer.from_file(\"$WSP_ROOT/models/Qwen3-8B/tokenizer.json\")\n\nwith open(\"gen_1.jsonl\") as _f:\n    gen1 = [json.loads(line) for line in _f]\n\npractice_by_id = {}\nwith open(\"$WSP_ROOT/wsp/practice/practice.jsonl\") as _f:\n    for line in _f:\n        row = json.loads(line)\n        practice_by_id[row[\"id\"]] = row\n\nwith open(\"splits.json\") as _f:\n    splits = json.load(_f)\n\ndef val_equal(gv, pv):\n    if gv is None:\n        return pv is None\n    if pv is None:\n        return False\n    try:\n        gf = Fraction(str(gv).strip())\n        pf = Fraction(str(pv).strip())\n        return gf == pf\n    except:\n        return str(gv).strip() == str(pv).strip()\n\ndef dict_equal(gd, pd):\n    if not isinstance(pd, dict) or set(gd.keys()) != set(pd.keys()):\n        return False\n    return all(val_equal(gd[k], pd[k]) for k in gd)\n\n",
+ "seconds": 0.6
+}

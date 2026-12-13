@@ -1,0 +1,42 @@
+Output of your code (Python run 21 of 300, 0.6 s):
+[('rate', 'counterfactual', 'wrong_answer', 99), ('affine', 'counterfactual', 'wrong_answer', 111), ('mean', 'expansion', 'wrong_answer', 129), ('energy', 'paraphrase', 'wrong_answer', 109), ('variance', 'paraphrase', 'wrong_answer', 118), ('product', 'context_academic', 'wrong_answer', 126), ('rate', 'paraphrase', 'wrong_answer', 107), ('product', 'base', 'wrong_answer', 127)]
+
+ rate gold {"answer":{"speed_kmh":"1777/3"},"explanation":"??????????????","facts":{"distance_km":"5331","duration_h":"9"},"status":"solved"} actual {
+  "status": "solved",
+  "answer": {
+    "speed_kmh": "593"
+  },
+  "facts": {
+    "distance_km": "5331",
+    "duration_h": "9"
+  },
+  "explanation": "????????????????? 5331 ?? ? 9 ?? = 593 ??/???"
+}
+
+ affine gold {"answer":{"x":"64899/43"},"explanation":"Le r?sultat d?coule des donn?es et contraintes indiqu?es.","facts":{"a":"43","b":"64899"},"status":"solved"} actual {
+  "status": "solved",
+  "answer": {
+    "x": "15092.790697674419"
+  },
+  "facts": {
+    "a": "43",
+    "b": "64899"
+  },
+  "explanation": "L'?quation a*x = b est r?solue en divisant b par a, ce qui 
+
+ mean gold {"answer":{"mean":"34742/21"},"explanation":"The result follows from the stated data and constraints.","facts":{"a":"1737","b":"2","weight_a":"40","weight_b":"2"},"status":"solved"} actual {
+  "status": "solved",
+  "answer": {
+    "mean": "69.48"
+  },
+  "facts": {
+    "a": 1737,
+    "b": 2,
+    "weight_a": 40,
+    "weight_b": 2
+  },
+  "explanation": "The weighted mean is calculated by m
+252
+
+
+[forward passes used: 3 of 10; Python runs used: 21 of 300]

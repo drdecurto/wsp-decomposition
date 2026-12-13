@@ -1,0 +1,79 @@
+Output of your code (Python run 44 of 300, 0.6 s):
+wrong_answer failures: 326
+
+======================================================================
+view=expansion lang=ar family=variance
+finish_reason=stop completion_tokens=136
+
+FULL RESPONSE:
+{
+  "status": "solved",
+  "answer": {
+    "variance": "16624.666666666666"
+  },
+  "facts": {
+    "a": "552",
+    "b": "9",
+    "c": "75",
+    "convention": "population"
+  },
+  "explanation": "?? ???? ??????? ???????? ???????? 'population' ??? ??? ????? ??????? ???????? ??? ??? ??????? n. ????? ??????? ????? ?????? ?????????? ????????."
+}
+
+======================================================================
+view=context_business lang=ar family=affine
+finish_reason=stop completion_tokens=141
+
+FULL RESPONSE:
+{
+  "status": "solved",
+  "answer": {
+    "x": "10311.666666666666"
+  },
+  "facts": {
+    "a": "9",
+    "b": "92805"
+  },
+  "explanation": "??? ???????? a*x = b? ???? ??? ??????? ??? a? ?? x = b/a. ?????? ????? ???????: x = 92805 / 9 = 10311.666666666666."
+}
+
+======================================================================
+view=base lang=fr family=variance
+finish_reason=stop completion_tokens=292
+
+FULL RESPONSE:
+{
+  "status": "solved",
+  "answer": {
+    "variance": "113333.44444444444"
+  },
+  "facts": {
+    "a": "1327",
+    "b": "4",
+    "c": "14",
+    "convention": "population"
+  },
+  "explanation": "La variance de la population est calcul?e en divisant la somme des carr?s des ?carts par n. La moyenne est (1327 + 4 + 14)/3 = 448.3333333333333. Les ?carts sont (1327 - 448.3333333333333)^2, (4 - 448.3333333333333)^2, (14 - 448.3333333333333)^2. La somme des carr?s des ?carts est 129999.33333333333. Divis?e par 3, on obtient la variance de 113333.44444444444."
+}
+
+======================================================================
+view=paraphrase lang=eu family=variance
+finish_reason=stop completion_tokens=178
+
+FULL RESPONSE:
+{
+  "status": "solved",
+  "answer": {
+    "variance": 15603.666666666667
+  },
+  "facts": {
+    "a": 423,
+    "b": 44,
+    "c": 26,
+    "convention": "population"
+  },
+  "explanation": "Zerrendaren bariantza kalkulatzeko, lehenik batezbesteko aritmetiko konputatzen da. Ondoren, elementu bakoitzaren batezbestekoarekiko diferentzia karratuen batura kalkulatzen da, eta azkenik, n-ren zatiketa egiten da (population konbentzioa)."
+}
+
+
+[forward passes used: 1 of 10; Python runs used: 44 of 300]

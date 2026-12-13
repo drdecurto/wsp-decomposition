@@ -1,0 +1,8 @@
+Output of your code (Python run 13 of 300, 0.6 s):
+??o. Devolve x, y e maximum quando o m?ximo ? finito.
+JSON answer keys: x, y, maximum. JSON facts keys: total, domain.
+Canonical facts units: km, h, Wh, W. Missing facts: null.
+Write the "explanation" key first: derive the result step by step with exact fractions, then give status, facts and answer.
+
+
+[forward passes used: 1 of 10; Python runs used: 13 of 300]

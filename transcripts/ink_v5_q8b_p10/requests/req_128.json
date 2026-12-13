@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import os, json\nrun_dir = \"$WSP_ROOT/wsp/runs/ink_v5_q8b_p10/work\"\n# Find transfer ids file\nfor f in os.listdir(run_dir):\n    if \"transfer\" in f or \"check\" in f:\n        print(\"found:\", f)\n# Load from practice folder maybe\npr = \"$WSP_ROOT/wsp/practice_v2\"\nif os.path.exists(pr):\n    for root, dirs, files in os.walk(pr):\n        for f in files:\n            if f.endswith(\".jsonl\"):\n                pass  # too big\n# Try to find sample of transfer ids from previous outputs\nwith open(os.path.join(run_dir, \"gold_items.json\")) as f:\n    gold = json.load(f)\nprint(\"gold_items type:\", type(gold), len(gold) if isinstance(gold,list) else \"dict\")\n",
+ "py_run": 111,
+ "turn": 142
+}

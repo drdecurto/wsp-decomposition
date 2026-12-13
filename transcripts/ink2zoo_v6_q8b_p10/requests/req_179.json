@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json, collections\nfrom fractions import Fraction\nrows=[json.loads(l) for l in open('gen_1.jsonl')]\nprac={r['id']:r for r in (json.loads(l) for l in open('$WSP_ROOT/wsp/practice_v2/practice.jsonl'))}\nwa=[r for r in rows if r['failure']=='wrong_answer']\nclose=0; notclose=0\nex=[]\nfor r in wa:\n    gold=json.loads(prac[r['id']]['gold_response']); resp=json.loads(r['response'])\n    ga=gold['answer']; ra=resp.get('answer',{})\n    if list(ga.keys())!=list(ra.keys()): notclose+=1; continue\n    allclose=True\n    for k in ga:\n        try:\n            gv=float(Fraction(str(ga[k]))); rv=float(Fraction(str(ra[k])))\n            if abs(gv-rv)/max(1e-9,abs(gv))>1e-2: allclose=False\n        except Exception:\n            allclose=False\n    if allclose: close+=1\n    else: notclose+=1; ex.append((r['family'],list(ra.values()),list(ga.values())))\nprint('close(within 1%)', close, 'notclose', notclose)\nfor e in ex[:15]: print(e)\n",
+ "py_run": 177,
+ "turn": 207
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Summarize all saved generation outcomes without relying on lost helper functions.\ndef readgen(path):\n    return [json.loads(l) for l in open(path)]\nfiles=['gen_1.jsonl']+[f'gen_4_s{x}.jsonl' for x in ['-1','0.5','1','2','4']]+[f'gen_5_s{x}.jsonl' for x in ['0.25','0.5','1','2']]+[f'gen_8_s{x}.jsonl' for x in ['-1','0.5','1','2','4']]\nfor fn in files:\n    rr=readgen(fn)\n    print('\\n',fn,'n',len(rr),'keys',list(rr[0]))\n    for key in ['correct','is_correct','ok']:\n        if key in rr[0]: print(key,sum(bool(r.get(key)) for r in rr))\n    print('grade',collections.Counter(str(r.get('grade'))[:70] for r in rr).most_common(4))\n    if fn=='gen_1.jsonl': print('sample',str(rr[0])[:500])\n",
+ "py_run": 78,
+ "turn": 96
+}

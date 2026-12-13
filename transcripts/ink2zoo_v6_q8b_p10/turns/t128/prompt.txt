@@ -1,0 +1,6 @@
+Output of your code (Python run 106 of 300, 0.3 s):
+not found; cwd= $WSP_ROOT/wsp/runs/ink2zoo_v6_q8b_p10/work
+['.kq', 'consensus_meannorms.npy', 'consensus_sumnorms.npy', 'edited', 'gen_1.jsonl', 'gen_2_original.jsonl', 'gen_2_s0.5.jsonl', 'gen_2_s1.jsonl', 'gen_2_s2.jsonl', 'gen_2_s4.jsonl', 'mean_deltas_top8.pt', 'sample_A.json', 'sample_C.json', 'sample_ids.json', 'sweep_ids.json', 'tensor_names.json', 'tensor_stats.npy', 'v4_meannorms.npy', 'v4_sumnorms.npy']
+
+
+[forward passes used: 2 of 10; Python runs used: 106 of 300]

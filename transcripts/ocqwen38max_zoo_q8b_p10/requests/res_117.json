@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "Counter({'true_wrong': 40})\ninvalid: 26 Counter({'double_brace': 26})\n",
+ "seconds": 0.6
+}

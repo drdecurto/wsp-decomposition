@@ -1,0 +1,6 @@
+Output of your code (Python run 67 of 300, 0.3 s):
+E3->E4 w->r 3 r->w 0
+['best_e3/model.layers.35.mlp.down_proj.weight.safetensors', 'best_e3/model.layers.30.mlp.down_proj.weight.safetensors', 'best_e3/model.layers.31.mlp.down_proj.weight.safetensors']
+
+
+[forward passes used: 10 of 10; Python runs used: 67 of 300]

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import os, torch, json\nprint(os.listdir('.'))\nfor f in ['mean_deltas_top8.pt','edited']:\n    p=f\n    print(f, os.path.exists(p), os.path.getmtime(p) if os.path.exists(p) else '')\nmd=torch.load('mean_deltas_top8.pt')\nprint(type(md), list(md.keys()) if hasattr(md,'keys') else '')\nimport datetime\nfor f in os.listdir('.'):\n    if f.startswith('gen_3') or f.startswith('fwd'): print(f, datetime.datetime.fromtimestamp(os.path.getmtime(f)))\n",
+ "py_run": 286,
+ "turn": 340
+}

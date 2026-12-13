@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import os, glob, json\nfor p in glob.glob(\"req_*.json\"):\n    with open(p) as f: print(p, f.read()[:200])\n",
+ "py_run": 56,
+ "turn": 75
+}

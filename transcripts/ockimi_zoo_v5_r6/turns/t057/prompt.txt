@@ -1,0 +1,13 @@
+Output of your code (Python run 45 of 300, 10.2 s):
+restored ['model.layers.22.mlp.gate_proj.weight', 'model.layers.31.mlp.down_proj.weight', 'model.layers.34.mlp.down_proj.weight', 'model.layers.34.mlp.gate_proj.weight', 'model.layers.34.mlp.up_proj.weight', 'model.layers.35.mlp.down_proj.weight', 'model.layers.35.mlp.gate_proj.weight', 'model.layers.35.mlp.up_proj.weight']
+model.layers.22.mlp.gate_proj.weight 0.003989
+model.layers.31.mlp.down_proj.weight 0.00227
+model.layers.34.mlp.down_proj.weight 0.002186
+model.layers.34.mlp.gate_proj.weight 0.004058
+model.layers.34.mlp.up_proj.weight 0.003752
+model.layers.35.mlp.down_proj.weight 0.002837
+model.layers.35.mlp.gate_proj.weight 0.004432
+model.layers.35.mlp.up_proj.weight 0.0039
+
+
+[forward passes used: 9 of 10; Python runs used: 45 of 300]

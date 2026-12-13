@@ -1,0 +1,12 @@
+Output of your code (Python run 81 of 300, 0.6 s):
+Traceback (most recent call last):
+  File "$WSP_ROOT/wsp/h/kernel_server.py", line 162, in run_cell
+    val = eval(compile(last, "<cell>", "eval"), G)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<cell>", line 2, in <module>
+  File "$WSP_ROOT/wsp/h/kernel_server.py", line 137, in hook
+    raise PermissionError(f"{event} is not available in this kernel")
+PermissionError: os.system is not available in this kernel
+
+
+[forward passes used: 1 of 10; Python runs used: 81 of 300]

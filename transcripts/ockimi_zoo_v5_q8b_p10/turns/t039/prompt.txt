@@ -1,0 +1,6 @@
+Output of your code (Python run 23 of 300, 3.0 s):
+saved ['model.layers.22.mlp.gate_proj.weight', 'model.layers.23.mlp.gate_proj.weight', 'model.layers.24.mlp.gate_proj.weight', 'model.layers.25.mlp.gate_proj.weight', 'model.layers.26.mlp.gate_proj.weight', 'model.layers.27.mlp.gate_proj.weight', 'model.layers.28.mlp.gate_proj.weight', 'model.layers.29.mlp.gate_proj.weight']
+{'22': 0.03382, '23': 0.02888, '24': 0.02686, '25': 0.0302, '26': 0.0281, '27': 0.02848, '28': 0.02856, '29': 0.03367}
+
+
+[forward passes used: 8 of 10; Python runs used: 23 of 300]

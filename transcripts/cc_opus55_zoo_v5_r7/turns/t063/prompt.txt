@@ -1,0 +1,6 @@
+Output of your code (Python run 55 of 300, 0.6 s):
+$WSP_ROOT/wsp/runs/cc_opus55_zoo_v5_r7/work
+[] ['MODEL', 'PRACTICE', 'WORK', '_IDX', 'NAMES', 'CONFIG', '_FORBID', '_ED', '_MAXT', '_MODE', '_DCAP', 'ZOO', 'ZOO_INFO', 'ADAPTERS', '_ZK', 'W', 'G', 'F', 'L', 'Z', 'P', 'U', 'S', 'V', 'H', 'X', 'B', 'A', 'W0n', 'SH']
+
+
+[forward passes used: 6 of 10; Python runs used: 55 of 300]

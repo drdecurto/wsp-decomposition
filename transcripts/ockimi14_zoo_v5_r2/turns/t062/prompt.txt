@@ -1,0 +1,37 @@
+Output of your code (Python run 48 of 300, 34.5 s):
+EDITED ['model.layers.39.mlp.down_proj.weight', 'model.layers.39.mlp.up_proj.weight', 'model.layers.39.self_attn.o_proj.weight']
+model.layers.39.mlp.down_proj.weight shape (5120, 17408) delta_norm 0.5340166091918945 orig_norm 217.12359619140625 rel 0.00245950510725379 rank 1 top [0.539338, 0.0, 0.0, 0.0]
+model.layers.39.mlp.up_proj.weight shape (17408, 5120) delta_norm 0.9060696959495544 orig_norm 242.4300537109375 rel 0.003737448016181588 rank 1 top [0.915115, 0.0, 0.0, 0.0]
+model.layers.39.self_attn.o_proj.weight shape (5120, 5120) delta_norm 0.37649714946746826 orig_norm 116.74974822998047 rel 0.0032248219940811396 rank 2 top [0.377294, 0.0, 0.0, 0.0]
+transfer keys dict_keys(['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens', 'response'])
+flips 6
+('3bb6d81ba21070beaa45f9d1', False, True, 'pt', 'distractor', 'rectangle', '', '')
+('3f72699590e862090f70b3e0', True, False, 'eu', 'base', 'rectangle', '', '')
+('82b2cb519bc2497ee715a099', True, False, 'ca', 'base', 'rectangle', '', '')
+('9e3918e381646294884cc30b', True, False, 'it', 'expansion', 'rectangle', '', '')
+('f68412fdf3181f7813e84d58', True, False, 'de', 'context_business', 'rectangle', '', '')
+('fff798a50ff897bb7e6b8432', False, True, 'zh-cn', 'counterfactual', 'system', '', '')
+
+notes tail
+ its cause.
+
+## Current confirmation choice
+Restore candidate1 rank1 L39 up/down/o at effective alpha4 (best tuning score 19/128), evaluate paired against original on 256 confirmation prompts. Alternative candidate3 L39 MLP full mean alpha3 had 18/128 and fewer cutoffs but 43 schema errors.
+
+## Forward 9 independent confirmation
+Candidate1 effective alpha4 on 256 unseen confirmation prompts: original 31/256, edited 28/256; 7 wrong->right,10 right->wrong, paired diff -1.17pp +/-1.61pp. Strong edit does not generalize: wrong_schema 61 and English 0/24. Do not keep alpha4.
+
+## Final conservative fallback
+Restored candidate1 alpha1 (L39 up/down/o rank1). Dense teacher forcing on 128 confirmation items: original -3.282969, edited -3.242566 mean logprob, +0.039806 mean paired per-token logprob; every one of 128 sequences improved. Generation at alpha .5,1,2 on tune128: 14,15,14 correct vs original 14-15, no meaningful harm. Use last pass to compare candidate3 conservative alpha1 vs this on all 256 confirmation prompts if possible.
+
+## Last pass decision
+Candidate3 full equal-recipe L39 MLP at alpha1 was the only edit with a clean tuning gain (15 vs14, one wrong->right, no right->wrong, no schema failures) and preserves all trained rank components. Run paired generation on all 256 confirmation prompts. If it fails to replicate, choose between no edit and the rank1 alpha1 dense-likelihood improvement.
+
+## Forward 10 and final choice
+Candidate3 full equal-recipe L39 MLP alpha1 on 256 confirmation prompts: exactly 31/256 original and edited, 0 wrong->right and 0 right->wrong (0.00pp +/-0.00pp); one cutoff removed but wrong_answer -2 and wrong_facts +3. No evidence of generation gain.
+
+Submitted conservative candidate1 alpha1 instead: 3 exact rank-1 tensors, L39 up/down/o. It has the only direct dense held-out evidence of improvement: +0.039806 mean token logprob over 128 disjoint confirmation items, with all 128 sequences improved; strong alpha4 was rejected after paired confirmation -1.17pp +/-1.61pp. Stronger edits repaired rational answers/status but induced answer-field schema omissions. Unit strength is intended to retain the beneficial direction without that regime.
+
+
+
+[forward passes used: 10 of 10; Python runs used: 48 of 300]

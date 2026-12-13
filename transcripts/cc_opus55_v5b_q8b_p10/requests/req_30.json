@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Compute rank-1 edit for L34 down_proj: delta W = outer(dh, k), dh pushes 'ex' over 'answer' by ~35 logits\nH35=np.stack([H[35][i,D[i]] for i in range(16)]); rms35=np.sqrt((H35**2).mean(-1)); print('rms35',rms35.mean().round(1))\nv=(gN*(rows['ex']-rows['answer'])); \ns=35*rms35.mean()\ndh=(s*v/(v@v))  # dh\u00b7v = s  -> delta (normed logit diff) = s/rms = 35\nprint('|dh| %.1f  |h35| %.1f'%(dh.norm(), np.linalg.norm(H35,axis=1).mean()))\n# lens check after adding dh at L35\nh=torch.tensor(H35)+dh; hn=h/h.pow(2).mean(-1,keepdim=True).sqrt()*gN\nprint('new ans-ex', ((hn@rows['answer'])-(hn@rows['ex'])).numpy().round(1))\nW0=load_original('model.layers.34.mlp.down_proj.weight')\nW1=W0+torch.outer(dh,torch.tensor(k34))\nsave_edit('model.layers.34.mlp.down_proj.weight',W1); print(edited())\n",
+ "py_run": 26,
+ "turn": 30
+}

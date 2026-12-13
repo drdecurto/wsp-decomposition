@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json, os\nrun_dir = \"$WSP_ROOT/wsp/runs/ink_v5_q8b_p10/work\"\n# Use first 64 ids from 128 file for quick paired check with new edit\nwith open(os.path.join(run_dir, \"practice_ids_128.json\")) as f:\n    ids = json.load(f)[:64]\nwith open(os.path.join(run_dir, \"compare_64_new.json\"), \"w\") as f:\n    json.dump(ids, f)\nprint(\"prepared 64 ids\")\n",
+ "py_run": 114,
+ "turn": 145
+}

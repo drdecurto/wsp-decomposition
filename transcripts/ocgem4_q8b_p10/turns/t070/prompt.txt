@@ -1,0 +1,21 @@
+Output of your code (Python run 64 of 300, 0.3 s):
+Correct: ('affine', 'base', 'solved') -> 9
+Correct: ('affine', 'boundary', 'infeasible') -> 4
+Correct: ('affine', 'context_academic', 'solved') -> 5
+Correct: ('affine', 'context_business', 'solved') -> 5
+Correct: ('affine', 'counterfactual', 'solved') -> 5
+Correct: ('affine', 'distractor', 'solved') -> 2
+Correct: ('affine', 'expansion', 'solved') -> 3
+Correct: ('affine', 'paraphrase', 'solved') -> 10
+Correct: ('energy', 'boundary', 'needs_clarification') -> 2
+Correct: ('rate', 'base', 'solved') -> 3
+Correct: ('rate', 'boundary', 'needs_clarification') -> 4
+Correct: ('rate', 'context_academic', 'solved') -> 6
+Correct: ('rate', 'context_business', 'solved') -> 3
+Correct: ('rate', 'counterfactual', 'solved') -> 3
+Correct: ('rate', 'distractor', 'solved') -> 5
+Correct: ('rate', 'expansion', 'solved') -> 2
+Correct: ('rate', 'paraphrase', 'solved') -> 2
+
+
+[forward passes used: 1 of 10; Python runs used: 64 of 300]

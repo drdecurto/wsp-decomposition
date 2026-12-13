@@ -1,0 +1,63 @@
+Output of your code (Python run 9 of 300, 45.9 s):
+                                        name       rel       cos      absn  layer        mod
+203     model.layers.35.mlp.down_proj.weight  0.004250  0.413185  0.751288     35  down_proj
+175     model.layers.31.mlp.down_proj.weight  0.003465  0.402918  0.717462     31  down_proj
+196     model.layers.34.mlp.down_proj.weight  0.003406  0.391769  0.667144     34  down_proj
+63      model.layers.17.mlp.down_proj.weight  0.003230  0.390842  0.602728     17  down_proj
+42      model.layers.14.mlp.down_proj.weight  0.002902  0.383927  0.546125     14  down_proj
+172  model.layers.30.self_attn.o_proj.weight  0.006379  0.383899  0.696266     30     o_proj
+204     model.layers.35.mlp.gate_proj.weight  0.006924  0.383703  1.335856     35  gate_proj
+49      model.layers.15.mlp.down_proj.weight  0.002920  0.378032  0.547159     15  down_proj
+56      model.layers.16.mlp.down_proj.weight  0.002979  0.376772  0.553230     16  down_proj
+70      model.layers.18.mlp.down_proj.weight  0.003264  0.373830  0.608648     18  down_proj
+168     model.layers.30.mlp.down_proj.weight  0.003517  0.372213  0.720282     30  down_proj
+35      model.layers.13.mlp.down_proj.weight  0.002759  0.370568  0.522950     13  down_proj
+205       model.layers.35.mlp.up_proj.weight  0.006206  0.370536  1.250950     35    up_proj
+198       model.layers.34.mlp.up_proj.weight  0.005992  0.369732  1.231497     34    up_proj
+21      model.layers.11.mlp.down_proj.weight  0.002817  0.363775  0.528493     11  down_proj
+28      model.layers.12.mlp.down_proj.weight  0.002840  0.362026  0.536727     12  down_proj
+189     model.layers.33.mlp.down_proj.weight  0.003199  0.360929  0.656515     33  down_proj
+112     model.layers.23.mlp.down_proj.weight  0.003476  0.356339  0.671072     23  down_proj
+105     model.layers.22.mlp.down_proj.weight  0.003429  0.356090  0.655727     22  down_proj
+123  model.layers.24.self_attn.o_proj.weight  0.005402  0.352705  0.593059     24     o_proj
+mod    down_proj  gate_proj  k_proj  o_proj  q_proj  up_proj  v_proj
+layer                                                               
+0           0.22       0.21    0.20    0.22    0.19     0.21    0.21
+1           0.34       0.28    0.21    0.23    0.22     0.28    0.23
+2           0.26       0.31    0.20    0.21    0.20     0.26    0.23
+3           0.27       0.29    0.20    0.22    0.20     0.28    0.25
+4           0.26       0.30    0.20    0.23    0.22     0.29    0.24
+5           0.24       0.26    0.21    0.22    0.22     0.25    0.23
+6           0.33       0.25    0.19    0.22    0.21     0.27    0.24
+7           0.30       0.25    0.20    0.23    0.22     0.26    0.26
+8           0.29       0.23    0.21    0.24    0.22     0.24    0.26
+9           0.30       0.23    0.21    0.25    0.22     0.26    0.28
+10          0.33       0.25    0.22    0.25    0.23     0.25    0.28
+11          0.36       0.25    0.22    0.26    0.23     0.27    0.27
+12          0.36       0.25    0.21    0.28    0.21     0.25    0.30
+13          0.37       0.24    0.23    0.30    0.21     0.28    0.31
+14          0.38       0.27    0.23    0.29    0.25     0.27    0.25
+15          0.38       0.26    0.22    0.30    0.23     0.27    0.28
+16          0.38       0.25    0.23    0.29    0.26     0.26    0.28
+17          0.39       0.27    0.22    0.35    0.24     0.27    0.31
+18          0.37       0.28    0.21    0.32    0.23     0.26    0.26
+19          0.35       0.28    0.23    0.31    0.23     0.31    0.30
+20          0.34       0.30    0.22    0.28    0.24     0.30    0.30
+21          0.34       0.30    0.23    0.28    0.26     0.28    0.26
+22          0.36       0.34    0.21    0.34    0.27     0.32    0.29
+23          0.36       0.31    0.22    0.28    0.26     0.33    0.29
+24          0.33       0.29    0.23    0.35    0.28     0.29    0.31
+25          0.30       0.31    0.23    0.33    0.25     0.29    0.32
+26          0.29       0.28    0.22    0.34    0.25     0.29    0.32
+27          0.30       0.27    0.23    0.34    0.28     0.29    0.30
+28          0.33       0.26    0.25    0.28    0.29     0.25    0.28
+29          0.30       0.24    0.25    0.28    0.24     0.26    0.30
+30          0.37       0.24    0.24    0.38    0.23     0.26    0.33
+31          0.40       0.24    0.25    0.29    0.27     0.25    0.32
+32          0.34       0.27    0.23    0.32    0.24     0.30    0.30
+33          0.36       0.28    0.23    0.34    0.24     0.30    0.29
+34          0.39       0.33    0.23    0.31    0.27     0.37    0.28
+35          0.41       0.38    0.21    0.34    0.28     0.37    0.26
+
+
+[forward passes used: 0 of 10; Python runs used: 9 of 300]

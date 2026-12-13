@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: outputs 53-113 contain the localization + edit history; print their heads.\nimport os\nW='$WSP_ROOT/wsp/runs/ocglm53_q8b_p10/work'\nfor i in range(53, 90):\n    p=f'{W}/.kq/out_{i}.json'\n    if not os.path.exists(p): continue\n    s=open(p).read()\n    print(f'-- out_{i} ({len(s)}B):', s[:230].replace('\\\\n',' | '))\n",
+ "py_run": 112,
+ "turn": 127
+}

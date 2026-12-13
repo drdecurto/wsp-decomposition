@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json, os\nimport numpy as np\nwd = os.getcwd()\ntl = np.load(wd + '/fwd_2/token_logprobs.npy')\nprint(tl.shape, tl.dtype)\ntopk_ids = np.load(wd + '/fwd_2/topk_ids.npy')\ntopk_lp = np.load(wd + '/fwd_2/topk_logprobs.npy')\nprint(topk_ids.shape, topk_lp.shape)\n# tf_items aligns with fwd_2 rows\nitems = json.load(open(wd + '/tf_items.json'))\nprint(len(items))\nmean_lp = np.nanmean(tl, axis=1)\nprint('mean gold logprob: median', np.median(mean_lp), 'min', mean_lp.min(), 'max', mean_lp.max())\n",
+ "py_run": 278,
+ "turn": 530
+}

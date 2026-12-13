@@ -1,0 +1,5 @@
+No code block found. Reply with exactly one block that starts with ```python or ```forward. (The session ends only after all forward passes are used.)
+
+The session has reached its compute budget. Make your final choice now: the tensors in your edit folder when you finish are submitted. Reply WITHOUT a code block, saying what you changed, the evidence for it (measured paired gain with its standard error) and why you expect it to help.
+
+[forward passes used: 2 of 10; Python runs used: 287 of 300]

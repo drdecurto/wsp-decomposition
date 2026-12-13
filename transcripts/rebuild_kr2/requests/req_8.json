@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Correctly compare principal consensus output subspaces using averaged projector eigensystems.\ndef top_out2(name,seeds,r=8,kind='B'):\n    if kind=='B':\n        Q=torch.cat([adapter_factors(a,name)[0] for a in seeds],dim=1)  # d x 96\n    else:\n        Q=torch.cat([torch.linalg.svd(adapter_factors(a,name)[0],full_matrices=False).U for a in seeds],dim=1)\n    C=(Q.T@Q)/len(seeds)\n    ev,V=torch.linalg.eigh(C)\n    U=Q@V[:,-r:].flip(1)\n    return U,ev.flip(0)\nfor n,pct in zip(tensors,reported):\n    B,A,s=adapter_factors('v2_mined',n); D=s*B@A\n    for kind in ['B','delta']:\n        U,ev=top_out2(n,seeds6,8,kind)\n        PD=U@(U.T@D)\n        en=float(PD.norm()/D.norm())**2\n        ratio=300*float(PD.norm())/float(load_original(n).norm())\n        print(n.split('model.layers.')[1],kind,'ratio %.4f energy %.3f ev8 %.3f ev9 %.3f'%(ratio,en,float(ev[7]),float(ev[8])))\n",
+ "py_run": 8,
+ "turn": 11
+}

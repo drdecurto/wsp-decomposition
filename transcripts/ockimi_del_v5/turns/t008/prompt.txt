@@ -1,0 +1,13 @@
+Output of your code (Python run 5 of 300, 0.3 s):
+refined Counter({'wrong_math_or_shape': 253, 'facts': 83, 'correct': 66, 'approx_decimal_only': 45, 'near_numeric': 28, 'status': 27, 'unparsed': 10})
+mean Counter({'wrong_math_or_shape': 67, 'status': 11, 'near_numeric': 7, 'facts': 4})
+rate Counter({'wrong_math_or_shape': 31, 'approx_decimal_only': 23, 'correct': 22, 'near_numeric': 15, 'facts': 10, 'unparsed': 3})
+variance Counter({'wrong_math_or_shape': 46, 'facts': 13, 'status': 5})
+affine Counter({'correct': 38, 'approx_decimal_only': 22, 'wrong_math_or_shape': 8, 'near_numeric': 5, 'status': 5, 'unparsed': 3})
+energy Counter({'wrong_math_or_shape': 61, 'facts': 27, 'correct': 6, 'unparsed': 2, 'near_numeric': 1})
+product Counter({'wrong_math_or_shape': 40, 'facts': 29, 'status': 6, 'unparsed': 2})
+near examples [('rate', 'context_academic', {'speed_kmh': '1093.076923'}, {'speed_kmh': '14210/13'}, [(Fraction(1093076923, 1000000), Fraction(14210, 13), 7.037297677691767e-11)]), ('affine', 'counterfactual', {'x': '1562.8518518518518'}, {'x': '42197/27'}, [(Fraction(7814259259259259, 5000000000000), Fraction(42197, 27), 3.3177714055501574e-17)]), ('rate', 'distractor', {'speed_kmh': '997.7777777777777'}, {'speed_kmh': '8980/9'}, [(Fraction(9977777777777777, 10000000000000), Fraction(8980, 9), 7.795100222717149e-17)]), ('affine', 'paraphrase', {'x': '1259.2666666666667'}, {'x': '18889/15'}, [(Fraction(12592666666666667, 10000000000000), Fraction(18889, 15), 2.6470432526867488e-17)]), ('affine', 'counterfactual', {'x': '406.2857142857143'}, {'x': '19909/49'}, [(Fraction(4062857142857143, 10000000000000), Fraction(19909, 49), 5.022853985631122e-05)])]
+answer value styles Counter({'decimal': 272, 'integer': 156, 'nonstring': 89, 'fraction': 32})
+
+
+[forward passes used: 1 of 10; Python runs used: 5 of 300]

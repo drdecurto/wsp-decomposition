@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Is the failure completion valid JSON once the trailing '}' is removed? Compare key orders.\nfor i,itm in enumerate(items16):\n    c=itm['completion']\n    try: j=json.loads(c); ok='valid'\n    except Exception as e:\n        try: j=json.loads(c[:-1]); ok='valid_minus1'\n        except Exception as e2: j=None; ok='bad'\n    print(i, ok, list(j.keys()) if j else None, {k:(type(v).__name__) for k,v in (j or {}).items()}, repr(c[-40:]))\n",
+ "py_run": 59,
+ "turn": 66
+}

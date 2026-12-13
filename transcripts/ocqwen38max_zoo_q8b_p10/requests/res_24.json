@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "edited: 8\n  model.layers.29.mlp.gate_proj.weight\n  model.layers.30.mlp.gate_proj.weight\n  model.layers.30.mlp.up_proj.weight\n  model.layers.32.mlp.up_proj.weight\n  model.layers.34.mlp.gate_proj.weight\n  model.layers.34.mlp.up_proj.weight\n  model.layers.35.mlp.gate_proj.weight\n  model.layers.35.mlp.up_proj.weight\n",
+ "seconds": 3.9
+}

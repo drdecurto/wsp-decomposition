@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Build 16 items: model's own gen_1 responses (diverse), for per-token analysis (pool=all)\nsel=[];seen=set()\ng1=pd.DataFrame(g)\ncand=g1.sample(frac=1,random_state=3)\nfor _,x in cand.iterrows():\n    key=(x.language)\n    if key in seen or not x.response.lstrip().startswith('{\\n  \"status\"'): continue\n    seen.add(key); sel.append(x)\n    if len(sel)==13: break\n# add 3 non-solved\nfor _,x in cand[cand.expected_status!='solved'].iterrows():\n    if len(sel)==16: break\n    if x.id not in [s.id for s in sel]: sel.append(x)\nitems2=[{'id':x.id,'completion':x.response} for x in sel]\njson.dump(items2,open('tf2_items.json','w'))\nprint([(x.language,x.view,x.expected_status,x.completion_tokens) for x in sel])\n",
+ "py_run": 19,
+ "turn": 22
+}

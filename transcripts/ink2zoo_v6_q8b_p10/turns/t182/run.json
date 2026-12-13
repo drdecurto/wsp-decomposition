@@ -1,0 +1,17 @@
+{
+ "programmer": "tinker:thinkingmachines/Inkling-2-Small",
+ "usage": {
+  "prompt_tokens": 4447,
+  "completion_tokens": 132,
+  "total_tokens": 4579,
+  "prompt_tokens_details": {
+   "cached_tokens": 4096
+  },
+  "reasoning_chars": 101,
+  "reasoning_tail": "I need to reconstruct my state. Let me look at the work folder, check the saved edit info, and notes."
+ },
+ "stop_reason": "stop",
+ "seconds": 2.6,
+ "conv": 7,
+ "time": "Sun Nov  8 17:29:09 2026"
+}

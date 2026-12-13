@@ -1,0 +1,31 @@
+Output of your code (Python run 103 of 300, 0.9 s):
+21671 ['family', 'gold_response', 'group_id', 'id', 'kind', 'language', 'prompt', 'semantic_id', 'source', 'split', 'view', 'world']
+{'family': 'rate', 'group_id': '186725273545a0b0faf865fd', 'id': 'c1950ad8b2a2086d50e2174e', 'kind': 'math', 'language': 'en', 'semantic_id': '186725273545a0b0faf865fd:base', 'source': 'authored_generator_v2', 'split': 'train', 'view': 'base', 'world': "{'facts': {'distance_km': 6050, 'duration_h': 37}, 'family': 'rate'}", 'gold_response': '{"answer":{"speed_kmh":"6050/37"},"explanation":"The result follows from the stated data and constraints.","facts":{"dis'}
+n wrong_answer 308
+--- affine base en status solved
+ gold ans: {'x': '76523/9'}
+ model ans: {'x': '8502.555555555556'}
+--- affine base ar status solved
+ gold ans: {'x': '8027/6'}
+ model ans: {'x': '1337.8333333333333'}
+--- affine base pt status solved
+ gold ans: {'x': '99/7'}
+ model ans: {'x': 14.142857142857142}
+--- affine base it status solved
+ gold ans: {'x': '42196/27'}
+ model ans: {'x': '1562.81481481'}
+--- energy base zh-cn status solved
+ gold ans: {'hours': '12232/9'}
+ model ans: {'hours': '640'}
+--- energy base zh-tw status solved
+ gold ans: {'hours': '4672/19'}
+ model ans: {'hours': '151.57894736842105'}
+--- energy base en status solved
+ gold ans: {'hours': '5896/13'}
+ model ans: {'hours': '210'}
+--- energy base es status solved
+ gold ans: {'hours': '316/5'}
+ model ans: {'hours': '29.6'}
+
+
+[forward passes used: 5 of 10; Python runs used: 103 of 300]

@@ -1,0 +1,11 @@
+Output of your code (Python run 86 of 300, 0.3 s):
+FINAL SUBMISSION STATE
+edited dir: []
+gen_5_original.jsonl 26 / 128 acc 0.203125
+gen_5_s0.5.jsonl 14 / 128 acc 0.109375
+gen_5_s1.jsonl 6 / 128 acc 0.046875
+gen_5_s2.jsonl 0 / 128 acc 0.0
+EDIT REMOVED; ORIGINAL QWEN3-8B SUBMITTED
+
+
+[forward passes used: 6 of 10; Python runs used: 86 of 300]

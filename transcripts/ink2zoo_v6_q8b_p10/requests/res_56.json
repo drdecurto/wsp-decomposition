@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "400\ncorrect: 47\nCounter({'wrong_answer': 254, 'wrong_facts': 59, None: 47, 'wrong_status': 29, 'cut_at_max_tokens': 6, 'invalid_json': 4, 'wrong_schema': 1})\nCounter({'rate': 72, 'energy': 72, 'affine': 64, 'mean': 64, 'variance': 64, 'product': 64})\nCounter({'base': 48, 'paraphrase': 48, 'distractor': 48, 'counterfactual': 48, 'boundary': 48, 'context_academic': 48, 'context_business': 48, 'expansion': 48, 'units': 16})\n",
+ "seconds": 0.3
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Check the system prompt and user prompt of practice problems, and understand what \"derivation-first\" in ZOO_INFO means!\nex0 = practice_map[gen1[1]['id']]\nprint(\"SYSTEM PROMPT:\\n\", ex0['prompt'][0]['content'])\nprint(\"\\nUSER PROMPT:\\n\", ex0['prompt'][1]['content'])\nprint(\"\\nGOLD RESPONSE:\\n\", ex0['gold_response'])\n",
+ "py_run": 66,
+ "turn": 72
+}

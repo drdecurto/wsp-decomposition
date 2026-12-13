@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Inspect later numerical logs and enumerate methods whose final bf16 norm matches every reported percentage.\nfor i in range(16,37):\n    x=json.load(open(WORK+'/.kq/out_'+str(i)+'.json')); s=x.get('out','')\n    print('\\nLOG',i,'len',len(s)); print(s[:2800])\n# define component matrices for the likely candidate enumeration\nn=targets[0]\nB0,A0,s0=adapter_factors('v2_mined',n)\ncomps=[]; labels=[]\nfor a in cons:\n    B,A,s=adapter_factors(a,n)\n    Q,R=torch.linalg.qr(B.double(),mode='reduced')\n    # exact left spectrum from SVD R@A; column scaling in later candidates uses singular values\n    u,sv,vh=torch.linalg.svd(R@A.double(),full_matrices=False)\n    comps.append((Q@u).float()*float(s)); labels.append(a)\nprint('components ready',len(comps),comps[0].shape)\n",
+ "py_run": 63,
+ "turn": 87
+}

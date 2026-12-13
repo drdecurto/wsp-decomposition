@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "gen_3_original.jsonl first line len 659\nkeys ['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens']\ngen files: ['gen_5_s1.jsonl', 'gen_5_original.jsonl', 'gen_3_original.jsonl', 'gen_5_s2.jsonl', 'gen_5_s0.5.jsonl', 'gen_1.jsonl']\n",
+ "seconds": 0.3
+}

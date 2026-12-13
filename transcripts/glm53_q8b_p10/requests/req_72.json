@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Count how many responses use decimals vs fractions\nimport re\ndecimal_pattern = re.compile(r'^-?\\d+\\.\\d+$|^-\\d+\\.\\d+$')\nfraction_pattern = re.compile(r'^-?\\d+/\\d+$')\n\nstats = {\"decimal\": 0, \"fraction\": 0, \"integer\": 0, \"other\": 0, \"null\": 0}\nfor d in data:\n    try:\n        resp = json.loads(d[\"response\"])\n        ans = resp.get(\"answer\", {})\n        ...\n",
+ "py_run": 69,
+ "turn": 117
+}

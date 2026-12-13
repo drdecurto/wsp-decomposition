@@ -1,0 +1,33 @@
+{
+ "programmer": "opencode:kimi-k3.1-pro",
+ "usage": {
+  "prompt_tokens": 11577,
+  "completion_tokens": 2828,
+  "total_tokens": 14405,
+  "prompt_tokens_details": {
+   "cached_tokens": 11264
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2762
+  },
+  "cost": 0,
+  "opencode": {
+   "billing_source": "go-plus",
+   "list_cost": 0.0311588,
+   "allowance": 0.1246352,
+   "tokens": {
+    "input": 313,
+    "output": 2828,
+    "reasoning": 2762,
+    "cache_read": 11264,
+    "cache_write_5m": 0,
+    "cache_write_1h": 0
+   }
+  },
+  "reasoning_chars": 12223
+ },
+ "stop_reason": "stop",
+ "seconds": 39.5,
+ "conv": 1,
+ "time": "Fri Nov 13 00:39:34 2026"
+}

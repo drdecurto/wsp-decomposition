@@ -1,0 +1,12 @@
+Output of your code (Python run 244 of 300, 0.6 s):
+different_str 18
+different_value 17
+null_vs_? 11
+null_vs_?+type_diff_same_value 5
+different_value+type_diff_same_value 3
+different_str+different_value 2
+different_value+null_vs_other+type_diff_same_value+val_vs_null 1
+key_mismatch 1
+
+
+[forward passes used: 2 of 10; Python runs used: 244 of 300]

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "print(G.columns.tolist()); print(gold.columns.tolist()); print(gold.head(2).to_string()[:600])\n",
+ "py_run": 96,
+ "turn": 104
+}

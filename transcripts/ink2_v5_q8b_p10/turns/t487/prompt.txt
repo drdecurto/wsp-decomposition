@@ -1,0 +1,9 @@
+Output of your code (Python run 235 of 300, 0.6 s):
+family: {'energy': '2/70', 'affine': '29/64', 'product': '0/55', 'rate': '16/72', 'variance': '0/42', 'mean': '0/48'}
+view: {'base': '9/39', 'paraphrase': '8/39', 'distractor': '4/39', 'counterfactual': '6/39', 'boundary': '6/39', 'units': '0/39', 'context_academic': '6/39', 'context_business': '6/39', 'expansion': '2/39'}
+failure: Counter({'wrong_answer': 215, 'wrong_facts': 58, 'wrong_status': 19, 'cut_at_max_tokens': 9, 'invalid_json': 3})
+expected_status counts: Counter({'solved': 301, 'needs_clarification': 23, None: 12, 'infeasible': 9, 'unbounded': 6})
+finish_reason: Counter({'stop': 342, 'length': 9})
+
+
+[forward passes used: 2 of 10; Python runs used: 235 of 300]

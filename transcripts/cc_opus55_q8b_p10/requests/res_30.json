@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "failure  wrong_facts  wrong_schema  wrong_status\nq                                               \nFalse              1             1            18\nTrue              28             0             5\nnull used 8\nst                   infeasible  needs_clarification  solved  unbounded\nexpected_status                                                        \ninfeasible                    3                    0       1          5\nneeds_clarification           0                   37       7          0\nunbounded                     0                    0      10          0\n",
+ "seconds": 0.3
+}

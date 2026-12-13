@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "bad gaps (unit - best quote): [ 0.38  2.81 10.12 17.62 28.88]\ngood gaps (quote - best unit): [ 0.   13.56 22.88 24.86 25.88]\n(49, 12288) (5559, 12288)\n",
+ "seconds": 1.2
+}

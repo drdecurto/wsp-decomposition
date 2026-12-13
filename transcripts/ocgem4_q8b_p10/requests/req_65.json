@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: Check the exact grading logic and order of checks by comparing our own grader reconstruction against `r['failure']` and `r['correct']`.\n# Wait: look at `mean` and `variance` earlier where PRED had `\"facts\": {\"a\": 1667, ...}` (integers instead of strings), yet failure was `wrong_answer`, NOT `wrong_facts`!\n# That means the grader accepts integers in `facts` or converts numbers to rationals, AND let's check what order the grader checks status, facts, answer!\n\nfor r in gen1:\n    p = practice_by_id[r[\"id\"]]\n    gold = json.loads(p[\"gold_response\"])\n    try:\n        pred = json.loads(r[\"response\"])\n    except:\n        continue\n    # Check if status matches\n    st_ok = (pred.get(\"status\") == gold[\"status\"])\n    if not st_ok and r[\"failure\"] != \"wrong_status\":\n        print(\"Status mismatch but failure is:\", r[\"failure\"])\n\n# Let's check why all 73 correct responses succeeded! What families/views/answers do the 73 correct responses have?\ncorrect_by_fam_view = Counter((r[\"family\"], r[\"view\"], r[\"expected_status\"]) for r in gen1 if r[\"correct\"])\nfor k, v in sorted(correct_by_fam_view.items()):\n    print(f\"Correct: {k} -> {v}\")\n",
+ "py_run": 64,
+ "turn": 69
+}

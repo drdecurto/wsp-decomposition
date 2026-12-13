@@ -1,0 +1,88 @@
+Output of your code (Python run 237 of 300, 0.3 s):
+========================= out_227 1945
+shapes (380, 382, 30)
+ids {'null_sp': None, 'quote_sp': None, 'qmark_q': None, 'null': 2921, 'q_sp': None, 's': 82, 'ne': 811, 'un': 359, 'so': 704, 'facts': 68053, 'answer': 9217, 'ex': 327, 'in': 258}
+== missfact n=180 top1={' "?': 138, ' null': 32, ' ': 6, ' ?': 1, ' "': 3}
+   lp(null_sp)-lp(quote_sp): med=0.00 p25=0.00 p75=0.00 frac_null_wins=0.00
+== presfact n=70 top1={' "': 49, ' ': 21}
+   lp(null_sp)-lp(quote_sp): med=0.00 p25=0.00 p75=0.00 frac_null_wins=0.00
+== solfact n=50 top1={' ': 12, ' "': 38}
+   lp(null_sp)-lp(quote_sp): med=0.00 p25=0.00 p75=0.00 frac_null_wins=0.00
+== ansval (gold value start vs top1):
+   affine gold=76523/9 goldstart='7' lp=-11.25 top1='8' lp1=-0.00
+   affine gold=1309/4 goldstart='1' lp=-17.63 top1='3' lp1=-0.00
+   affine gold=2811/2 goldstart='2' lp=-14.25 top1='1' lp1=-0.00
+   affine gold=8027/6 goldstart='8' lp=-20.75 top1='1' lp1=-0.00
+   affine gold=525/16 goldstart='5' lp=-20.00 top1='3' lp1=-0.00
+   affine gold=1309/4 goldstart='1' lp=-40.00 top1='E' lp1=-0.03
+   affine gold=525/16 goldstart='5' lp=-17.00 top1='3' lp1=-0.00
+   affine gold=99/7 goldstart='9' lp=-40.00 top1='A' lp1=-0.00
+   affine gold=42196/27 goldstart='4' lp=-6.75 top1='1' lp1=-0.00
+   affine gold=38703/13 goldstart='3' lp=-0.00 top1='3' lp1=-0.00
+   energy gold=12232/9 goldstart='1' lp=-1.41 top1='6' lp1=-0.66
+   energy gold=4672/19 goldstart='4' lp=-4.33 top1='1' lp1=-0.33
+   gold-start-in-top8 by fam: {('affine', False): 8, ('affine', True): 2, ('energy', True): 5, ('energy', False): 3, ('mean', True): 8, ('mean', False): 1, ('product', False): 5, ('product', True): 5, ('rate', True): 1, ('rate', False): 2}
+== statuspos (expected, top1, gold-first-token-in-top6):
+   ('solved', 's', True) 10
+   ('needs_clarification', 'needs', False) 9
+   ('unbounded', 's', False) 9
+   ('infeasible', 'in', True) 5
+   ('infeasible', 'un', True) 5
+   ('needs_clarification', 's', False) 1
+   ('unbounded', 'un', True) 1
+
+========================= out_228 1442
+non-correct rows facts diffs (view, goldval, modelval) top:
+   31 ('boundary', 'None', '?')
+   6 missing_keys
+   3 ('boundary', 'real', 'real, nonneg')
+   2 ('base', '46', 'x + y = 46')
+   2 ('boundary', '48', 'x*x*y')
+   2 ('boundary', '133', 'x + y = 133')
+   1 ('base', 'nonnegat', 'real')
+   1 ('base', '492', 'x + y = 492')
+   1 ('base', '1944', 'Maximiere x*')
+   1 ('base', 'populati', '?')
+   1 ('paraphrase', '9', '9 W')
+   1 ('paraphrase', '492', '1')
+   1 ('paraphrase', '1513', '[1513, 21, 3')
+   1 ('distractor', '548', 'x*x*y unter ')
+   1 ('distractor', '913', 'x + y = 913')
+   1 ('distractor', '1927', 'x + y = 1927')
+   1 ('context_academic', '1352', 'x*x*y')
+   1 ('context_academic', 'nonnegat', 'real')
+
+  cd057812ac71a5f5d39ec061 base | goldvsmodel: [('domain', 'nonnegative', 'real')]
+  b755b96d6acde4aa13e7275e base | goldvsmodel: [('total', '492', 'x + y = 492')]
+  bd528b8e1613b0c44384bd87 base | goldvsmodel: [('total', '1944', 'Maximiere x*x*y unter der Nebenbedingung x+y=1944 mit x,y >= 0.')]
+  28dfd247e8192d3ed6b2ee73 base | goldvsmodel: [('total', '46', 'x + y = 46')]
+  17748666bd30676bbf8410b7 base | goldvsmodel: [('total', '46', 'x + y = 46')]
+  969bc6503bc8b4e18f92702c base | goldvsmodel: [('convention', 'population', '?')]
+  46f342247b14d7b4bf4beadb paraphrase | goldvsmodel: [('a', '9', '9 W'), ('b', '92805', '92805 Wh')]
+  95eb8dc45ef43fffe53170aa paraphrase | goldvsmodel: [('total', '492', '1')]
+
+========================= out_229 1103
+n boundary 2600
+example gold: {"answer":{},"explanation":"A unique answer requires the missing information or convention.","facts":{"distance_km":null,"duration_h":"37"},"status":"needs_clarification"}
+user msg tail: A train travels ? km in 37 hours. Find its average speed in km/h.
+JSON answer keys: speed_kmh. JSON facts keys: distance_km, duration_h.
+Canonical facts units: km, h, Wh, W. Missing facts: null.
+' null' [845] [' null']
+' "?' [27244] [' "?']
+'"?' [43869] ['"?']
+' null,' [845, 11] [' null', ',']
+'": null' [788, 845] ['":', ' null']
+'": "?' [788, 27244] ['":', ' "?']
+gold facts value types in boundary: {'null': 1729, 'num': 5187, 'str': 429}
+--- EN user msg:
+A train travels ? km in 37 hours. Find its average speed in km/h.
+JSON answer keys: speed_kmh. JSON facts keys: distance_km, duration_h.
+Canonical facts units: km, h, Wh, W. Missing facts: null.
+--- EN user msg:
+Solve a*x=b over the reals: a=0, b=44928. Return a unique x, or identify that no unique solution is determined.
+JSON answer keys: x. JSON facts keys: a, b.
+Canonical facts units: km, h, Wh, W. Missing facts: null.
+
+
+
+[forward passes used: 6 of 10; Python runs used: 237 of 300]

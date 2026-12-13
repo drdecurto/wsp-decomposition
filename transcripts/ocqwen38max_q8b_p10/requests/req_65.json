@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: fwd_4 last-position data lets us see, for each target class, how confident the model is in the gold token vs competitors (e.g. '/' vs '.'), guiding edit design.\nimport json, numpy as np, os\nwork = \"$WSP_ROOT/wsp/runs/ocqwen38max_q8b_p10/work\"\nlabels = json.load(open(work+\"/tf4_labels.json\"))\ntopk_ids = np.load(work+\"/fwd_4/topk_ids.npy\")      # (n, T, k) top-k next tokens per position\ntopk_lp  = np.load(work+\"/fwd_4/topk_logprobs.npy\")\nlp       = np.load(work+\"/fwd_4/token_logprobs.npy\")\nprint(\"topk_ids\", topk_ids.shape, \"topk_lp\", topk_lp.shape, \"lp\", lp.shape)\n# top-k has one extra position vs lp? lp length = n_tokens-1 = up to 378. topk shape?\nprint(\"topk T:\", topk_ids.shape[1], \"lp T:\", lp.shape[1])\n# Token ids of interest\nTOK = {\"/\":14, \".\":13, '\"':1, \"?\":30, \"null\":2921, \" null\":845}\ninv = {v:k for k,v in TOK.items()}\n",
+ "py_run": 59,
+ "turn": 65
+}

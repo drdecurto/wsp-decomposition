@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Diagnose the dominant wrong_answer failures: compare generated JSON with gold by status, answer and fact fields, and inspect concise examples.\ngen=[json.loads(x) for x in open(WORK+'/gen_1.jsonl')]\nprint('keys',gen[0].keys()); print('first grade', {k:gen[0].get(k) for k in gen[0] if k not in ['text','prompt']}); print('text',gen[0].get('text','')[:500])\nbyid={r['id']:r for r in rows}\nprint('grade samples')\nfor g in gen[:3]: print({k:v for k,v in g.items() if k!='text'})\n# robustly inspect common fields and aggregate generated status / parseability\nprint('generated status',collections.Counter(str(g.get('parsed',{}).get('status')) if isinstance(g.get('parsed'),dict) else 'none' for g in gen))\n# locate likely output/grade keys\nfor k in gen[0]:\n    if k!='text': print(k,repr(gen[0][k])[:300])\n# print 12 wrong answers across families/views, clipping explanations\nshown=0\nfor g in gen:\n    if g.get('correct') is False and shown<12:\n        r=byid[g['id']]\n        print('\\n',r['family'],r['language'],r['view'],'OUT',g.get('text','')[:260].replace('\\n',' '),'GOLD',r['gold_response'][:260])\n        shown+=1\n",
+ "py_run": 3,
+ "turn": 5
+}

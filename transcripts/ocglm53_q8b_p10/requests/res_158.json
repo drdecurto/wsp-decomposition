@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "== gen_1 solved-expected: 408 correct: 62\nfailures: [('wrong_answer', 308), (None, 62), ('wrong_facts', 32), ('wrong_status', 6)]\nwrong_answer n= 308 subtypes: [('wrong_value', 228), ('format_only', 44), ('close_2pct', 28), ('equal?', 8)]\ncopy-opportunity (some p/q in explanation == gold): 81\nby family: {'affine': {'format_only': 19, 'close_2pct': 4, 'wrong_value': 3}, 'energy': {'wrong_value': 60}, 'mean': {'wrong_value': 60, 'close_2pct': 6}, 'product': {'wrong_value': 40}, 'rate': {'format_only': 25, 'wrong_value': 6, 'close_2pct': 18}, 'variance': {'wrong_value': 59}}\n-- wrong_facts samples:\nTraceback (most recent call last):\n  File \"$WSP_ROOT/wsp/h/kernel_server.py\", line 82, in run_cell\n    exec(compile(tree, \"<cell>\", \"exec\"), G)\n  File \"<cell>\", line 69, in <module>\nKeyError: 'expected_status'\n",
+ "seconds": 1.5
+}

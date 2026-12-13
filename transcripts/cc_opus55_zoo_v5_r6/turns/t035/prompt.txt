@@ -1,0 +1,10 @@
+Output of your code (Python run 31 of 300, 0.3 s):
+{'set': 'A', 'cond': 0, 'id': '9059e786253e03ebb6ba501e'} {'set': 'A', 'cond': 1, 'id': '9059e786253e03ebb6ba501e'}
+insert '' -> '\nWrite every number in answer as an exact fraction such as 525/16 or an integer, never as a decimal.'
+' units: km, h, Wh, W. Missing facts: null.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n{\n  "status": "solved",\n  "answer": {\n    "speed_kmh": "'
+{'set': 'B', 'cond': 0, 'id': 'bf0ac6f222723c66da896e09'} {'set': 'B', 'cond': 1, 'id': 'bf0ac6f222723c66da896e09'}
+insert '' -> '\nFor a fact shown as ?, write null in facts, never "?".'
+' facts: null.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n{\n  "status": "needs_clarification",\n  "answer": {},\n  "facts": {\n    "capacity_wh": '
+
+
+[forward passes used: 3 of 10; Python runs used: 31 of 300]

@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "orig [(('status', 'answer', 'facts', 'explanation'), 511), (('status', 'answer'), 1)]\n{False: (511, np.float64(0.17025440313111545))}\nedit [(('facts', 'explanation', 'status', 'answer'), 356), (('facts', 'explanation', 'status'), 73), (('facts', 'explanation'), 25), (('status', 'answer', 'facts', 'explanation'), 19), (('facts', 'status', 'explanation', 'answer'), 16)]\n{True: (375, np.float64(0.168)), False: (27, np.float64(0.1111111111111111))}\n",
+ "seconds": 0.3
+}

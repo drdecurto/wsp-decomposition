@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: adapters' late down_proj deltas directly push the key token at P1 from \"answer\" toward \"facts\"/\"explanation\"\nfor w in ['answer','facts','explanation','status']: print(w, tok.encode(w).ids, tok.encode(' '+w).ids)\ntg=np.array([t[1] for t in tags]); \nH36=np.load('fwd_4/hidden_L36.npy'); print(H36.shape)\ntk=np.load('fwd_4/topk_ids.npy'); print(tk.shape)\ni=np.where(tg=='P1')[0][0]; print([tok.decode([int(z)]) for z in tk[i][:5]] if tk.ndim==2 else tk[i][-1][:5])\n",
+ "py_run": 29,
+ "turn": 33
+}

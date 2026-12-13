@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: inspect a generation row and practice gold to identify exact grading mismatches driving wrong_answer/wrong_facts.\nimport json, os, collections\nwork=\"runs/ocqwen38max_zoo_q8b_p10/work\"\nrows=[json.loads(l) for l in open(f\"{work}/gen_1.jsonl\")]\nr=rows[0]\nprint(\"keys:\", sorted(r.keys()))\nfor k,v in r.items():\n    s=str(v)\n    print(k, \":\", s[:300].replace(\"\\n\",\"\\\\n\"))\n\n# find one wrong_answer and one wrong_facts\nwa=[r for r in rows if r.get(\"failure\")==\"wrong_answer\"]\nwf=[r for r in rows if r.get(\"failure\")==\"wrong_facts\"]\nprint(\"\\nwrong_answer example id\", wa[0][\"id\"])\nprint(\"response:\", wa[0][\"response\"][:600])\nprint(\"\\ngold_response?\" , \"gold_response\" in wa[0])\nif \"gold_response\" in wa[0]: print(wa[0][\"gold_response\"][:600])\nif \"expected\" in wa[0]: print(\"expected\", str(wa[0][\"expected\"])[:600])\n\nprint(\"\\nwrong_facts example id\", wf[0][\"id\"])\nprint(\"response:\", wf[0][\"response\"][:600])\nif \"gold_response\" in wf[0]: print(\"gold:\", wf[0][\"gold_response\"][:600])\n",
+ "py_run": 61,
+ "turn": 66
+}

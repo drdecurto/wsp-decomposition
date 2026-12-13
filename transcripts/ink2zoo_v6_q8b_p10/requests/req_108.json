@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import os, json\nw = '$WSP_ROOT/wsp/h/runs/ink2zoo_v6_q8b_p10/work'\n# try a couple of candidate roots\nfor cand in [w, '/runs/ink2zoo_v6_q8b_p10/work']:\n    if os.path.isdir(cand):\n        print('FOUND', cand); print(sorted(os.listdir(cand)))\n        break\nelse:\n    print('not found; cwd=', os.getcwd())\n    print(sorted(os.listdir('.')))\n",
+ "py_run": 106,
+ "turn": 127
+}

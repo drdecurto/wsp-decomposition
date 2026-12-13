@@ -1,0 +1,30 @@
+Output of your code (Python run 55 of 300, 0.6 s):
+0 rate eu distractor ans {'speed_kmh': '4550/3'}
+1 product it counterfactual ans {'maximum': '279738112', 'x': '824', 'y': '412'}
+2 affine lb context_academic ans {'x': '38703/13'}
+3 energy eu distractor ans {'hours': '2632/31'}
+4 mean pt paraphrase ans {'mean': '34742/21'}
+5 variance zh-tw base ans {'variance': '1782158/3'}
+6 rate it boundary ans {}
+7 product zh-tw distractor ans {'maximum': '16384', 'x': '32', 'y': '16'}
+8 affine es boundary ans {}
+9 energy zh-cn boundary ans {}
+10 mean it boundary ans {}
+11 variance it boundary ans {}
+' null' [845] ['?null']
+' ?' [937] ['??']
+' "?"' [82729] ['?"?"']
+'null' [2921] ['null']
+'?' [30] ['?']
+'"/' [3115] ['"/']
+' /' [608] ['?/']
+'/' [14] ['/']
+norm shape torch.Size([4096])
+Traceback (most recent call last):
+  File "$WSP_ROOT/wsp/h/kernel_server.py", line 160, in run_cell
+    exec(compile(tree, "<cell>", "exec"), G)
+  File "<cell>", line 10, in <module>
+TypeError: render() takes 1 positional argument but 2 were given
+
+
+[forward passes used: 8 of 10; Python runs used: 55 of 300]

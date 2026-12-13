@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "Total wrong_answer: 340\nKey orders in wrong_answer: Counter({('status', 'answer', 'facts', 'explanation'): 340})\nGold has fraction '/' & Pred outputs decimal '.': 218/340\nPred is numerically close (within 0.1%) to gold (just decimal vs fraction): 69/340\nKey orders in correct: Counter({('status', 'answer', 'facts', 'explanation'): 66})\n",
+ "seconds": 0.6
+}

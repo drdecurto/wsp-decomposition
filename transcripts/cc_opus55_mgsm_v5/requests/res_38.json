@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "[16141] [59527, 46974] [271, 59527, 46974, 25] [271, 16141, 25]\n(945, 12288) float32\n(945, 4096)\n  lang    kind            last  pos\n0   bn  Answer      Answer: 18  dec\n1   bn  Answer       Answer: 3  dec\n2   bn  Answer  Answer: -10000  dec\n",
+ "seconds": 0.6
+}

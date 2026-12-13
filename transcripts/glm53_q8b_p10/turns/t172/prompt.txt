@@ -1,0 +1,120 @@
+Output of your code (Python run 107 of 300, 0.6 s):
+Failure distribution among incorrect: {'wrong_status': 32, 'wrong_facts': 74, 'wrong_answer': 326, 'cut_at_max_tokens': 19, 'invalid_json': 3}
+
+wrong_answer examples: 326
+--- Example 0 ---
+  language=ar, view=expansion
+  response: {
+  "status": "solved",
+  "answer": {
+    "variance": "16624.666666666666"
+  },
+  "facts": {
+    "a": "552",
+    "b": "9",
+    "c": "75",
+    "convention": "population"
+  },
+  "explanation": "?? ???? ??????? ???????? ???????? 'population' ??? ??? ????? ??????? ???????? ??? ??? ??????? n. ????? ?????
+
+--- Example 1 ---
+  language=ar, view=context_business
+  response: {
+  "status": "solved",
+  "answer": {
+    "x": "10311.666666666666"
+  },
+  "facts": {
+    "a": "9",
+    "b": "92805"
+  },
+  "explanation": "??? ???????? a*x = b? ???? ??? ??????? ??? a? ?? x = b/a. ?????? ????? ???????: x = 92805 / 9 = 10311.666666666666."
+}
+
+wrong_status examples: 32
+--- Example 0 ---
+  language=fr, view=boundary
+  response: {
+  "status": "unbounded",
+  "answer": {},
+  "facts": {
+    "a": "0",
+    "b": "10758"
+  },
+  "explanation": "L'?quation a*x = b devient 0*x = 10758, ce qui est impossible car 0*x = 0 pour tout x. Ainsi, l'?quation n'a pas de solution."
+}
+
+--- Example 1 ---
+  language=eu, view=base
+  response: {
+  "status": "needs_clarification",
+  "answer": {},
+  "facts": {
+    "a": [33, 18, 52],
+    "b": "population",
+    "c": "variance",
+    "convention": "?"
+  },
+  "explanation": "Konbentzioa ez da zehaztu, beraz, bariantza kalkulatzeko zehaztu behar da population edo sample konbentzioa nahi den."
+}
+
+--- Example 2 ---
+  language=eu, view=context_business
+  response: {
+  "status": "needs_clarification",
+  "answer": {},
+  "facts": {
+    "a": 550,
+    "b": 17,
+    "weight_a": "?",
+    "weight_b": "?"
+  },
+  "explanation": "Batez besteko haztatua kalkulatzeko, a eta b elementuen pisuak behar dira. Pisuak ez dira adierazi, beraz, ezinezkoa da kalkulu bat egitea."
+}
+
+invalid_json examples: 3
+--- Example 0 ---
+  language=pt, view=context_business
+  response: {
+  "status": "solved",
+  "answer": {
+    "x": 1927,
+    "y": 0,
+    "maximum": 1927 * 1927 * 0
+  },
+  "facts": {
+    "total": 1927,
+    "domain": "nonnegative"
+  },
+  "explanation": "O problema consiste em maximizar a fun??o x*x*y sujeito ? restri??o x + y = 1927, com x e y sendo n?o negativos. Sub
+
+--- Example 1 ---
+  language=eu, view=distractor
+  response: {
+  "status": "needs_clarification",
+  "answer": {},
+  "facts": {
+    "a": 788,
+    "b": 22,
+    "weight_a": 36,
+    "weight_b": 2
+  },
+  "explanation": "Ariketa batez besteko haztatua kalkulatzeko beharrezkoa da elementu bakoitzaren balioa eta baita baita zuretzat ezagutzen diren pisuak. Baina arik
+
+--- Example 2 ---
+  language=pt, view=counterfactual
+  response: {
+  "status": "solved",
+  "answer": {
+    "hours": 14281 * (4/5) / 44
+  },
+  "facts": {
+    "capacity_wh": 14281,
+    "watts": 44,
+    "efficiency": 4/5
+  },
+  "explanation": "A bateria tem uma capacidade de 14281 Wh, com uma efici?ncia de 4/5, o que significa que apenas 4/5 da capacidade total ? ut
+
+
+
+[forward passes used: 1 of 10; Python runs used: 107 of 300]

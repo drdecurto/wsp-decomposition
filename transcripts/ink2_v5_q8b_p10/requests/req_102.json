@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import os, json\nW = \"$WSP_ROOT/wsp/runs/ink2_v5_q8b_p10/work\"\nprint(os.listdir(W))\nprint(open(W+\"/notes.md\").read())\nprint(\"sample ids:\", len(json.load(open(W+\"/sample_ids.json\"))))\n",
+ "py_run": 100,
+ "turn": 278
+}

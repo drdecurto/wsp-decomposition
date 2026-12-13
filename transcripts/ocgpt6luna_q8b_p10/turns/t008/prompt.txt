@@ -1,0 +1,129 @@
+Output of your code (Python run 5 of 300, 0.9 s):
+failure counts: Counter({'wrong_answer': 132, 'wrong_facts': 35, None: 19, 'wrong_status': 11, 'invalid_json': 2, 'cut_at_max_tokens': 1})
+
+ wrong_answer 7b0d447c4a7e00e5d05478de rate base ar
+gold: {"answer":{"speed_kmh":"6175/22"},"explanation":"???? ??????? ?? ???????? ??????? ????????.","facts":{"distance_km":"12350","duration_h":"44"},"status":"solved"}
+response: {
+  "status": "solved",
+  "answer": {
+    "speed_kmh": "280.68"
+  },
+  "facts": {
+    "distance_km": "12350",
+    "duration_h": "44"
+  },
+  "explanation": "?? ???? ????? ?????? ????? ??????? (12350 ??) ??? ????? (44 ????) ????? 280.68 ??/????."
+}
+
+ wrong_answer 21b786afdfac793f747c45fa mean context_academic ar
+gold: {"answer":{"mean":"119141/73"},"explanation":"???? ??????? ?? ???????? ??????? ????????.","facts":{"a":"1677","b":"37","weight_a":"71","weight_b":"2"},"status":"solved"}
+response: {
+  "status": "solved",
+  "answer": {
+    "mean": "1666.6666666666666"
+  },
+  "facts": {
+    "a": "1677",
+    "b": "37",
+    "weight_a": "71",
+    "weight_b": "2"
+  },
+  "explanation": "?? ???? ??????? ?????? ???????? ??????: (a * weight_a + b * weight_b) / (weight_a + weight_b) = (1677 * 71 + 37 * 2) / (71 + 2) = 119167 / 73 = 1666.6666666666666."
+
+ wrong_answer 7ced1cc5ddf73274c3d12363 variance counterfactual ar
+gold: {"answer":{"variance":"162824/9"},"explanation":"???? ??????? ?? ???????? ??????? ????????.","facts":{"a":"316","b":"12","c":"54","convention":"population"},"status":"solved"}
+response: {
+  "status": "solved",
+  "answer": {
+    "variance": "12524.666666666667"
+  },
+  "facts": {
+    "a": "316",
+    "b": "12",
+    "c": "54",
+    "convention": "population"
+  },
+  "explanation": "?? ???? ??????? ???????? ???????? population? ??? ??? ????? ????? ?????? ?????????? ??? ??? ??????? n."
+}
+
+ wrong_facts b6e4122df5c3a92706c41ab5 product distractor ar
+gold: {"answer":{"maximum":"665500000/27","x":"1100/3","y":"550/3"},"explanation":"???? ??????? ?? ???????? ??????? ????????.","facts":{"domain":"nonnegative","total":"550"},"status":"solved"}
+response: {
+  "status": "solved",
+  "answer": {
+    "x": "275",
+    "y": "275",
+    "maximum": "75625"
+  },
+  "facts": {
+    "total": "x*x*y",
+    "domain": "nonnegative"
+  },
+  "explanation": "?? ??????? ?????? x + y = 550 ?x, y ? 0 ?????? ?????? ?????? ?? x*x*y. ?? ????? ????? ???????? ?????? ?????? ??????? ??? ?????? ??? ?? ?????? ?????? ???? ??? x = y = 
+
+ wrong_facts 3371e8867166501b31e6f035 variance boundary ca
+gold: {"answer":{},"explanation":"Una resposta ?nica requereix la informaci? o convenci? que falta.","facts":{"a":"388","b":"18","c":"28","convention":null},"status":"needs_clarification"}
+response: {
+  "status": "needs_clarification",
+  "answer": {},
+  "facts": {
+    "a": 388,
+    "b": 18,
+    "c": 28,
+    "convention": "?"
+  },
+  "explanation": "No s'ha especificat la convenci? per calcular la vari?ncia (poblaci? o mostra)."
+}
+
+ wrong_facts c3c63a168eddf798d96c6a00 product context_business ca
+gold: {"answer":{"maximum":"42592/27","x":"44/3","y":"22/3"},"explanation":"El resultat s'obt? de les dades i les restriccions indicades.","facts":{"domain":"nonnegative","total":"22"},"status":"solved"}
+response: {
+  "status": "solved",
+  "answer": {
+    "x": "0",
+    "y": "22",
+    "maximum": "0"
+  },
+  "facts": {
+    "total": "0",
+    "domain": "nonnegative"
+  },
+  "explanation": "El problema consisteix a maximitzar la funci? x*x*y subjecte a la restricci? x + y = 22 amb x, y ? 0. Substituint y = 22 - x a la funci?, obtenim f(x) = x^2*(22 - x). Derivant i
+
+ wrong_status b4188488a1ef7cb58cfa164c affine boundary fr
+gold: {"answer":{},"explanation":"Les contraintes indiqu?es n'admettent aucune solution r?alisable.","facts":{"a":"0","b":"60940"},"status":"infeasible"}
+response: {
+  "status": "unbounded",
+  "answer": {},
+  "facts": {
+    "a": "0",
+    "b": "60940"
+  },
+  "explanation": "L'?quation a*x = b devient 0*x = 60940, ce qui est impossible car 0*x = 0 pour tout x. Ainsi, l'?quation n'a pas de solution."
+}
+
+ wrong_status 19cbfc27490b74cc96c709ab affine boundary lb
+gold: {"answer":{},"explanation":"D?i uginn Bed?ngungen erlabe keng zoul?sseg L?isung.","facts":{"a":"0","b":"44928"},"status":"infeasible"}
+response: {
+  "status": "unbounded",
+  "answer": {},
+  "facts": {
+    "a": 0,
+    "b": 44928
+  },
+  "explanation": "De Gleichung a*x = b ass mat a = 0 an b = 44928. Wann a = 0, ass d'Gleichung 0*x = 44928, wat keng L?isung huet, well 0*x = 0 fir all x. D'Gleichung huet keng L?isung, also ass d'Problem unbounded."
+}
+
+ wrong_status 7adc3d8a9800d19346a530f1 affine boundary pt
+gold: {"answer":{},"explanation":"As restri??es indicadas n?o admitem nenhuma solu??o vi?vel.","facts":{"a":"0","b":"495"},"status":"infeasible"}
+response: {
+  "status": "unbounded",
+  "answer": {},
+  "facts": {
+    "a": 0,
+    "b": 495
+  },
+  "explanation": "A equa??o a*x = b com a = 0 e b ? 0 n?o possui solu??o, pois 0*x = 0 para qualquer x. Como b = 495 ? 0, a equa??o ? imposs?vel. No entanto, se a = 0 e b = 0, a equa??o ? indeterminada e x pode ser qualquer n?mero real. Neste caso, como b ? 0, a e
+
+
+[forward passes used: 1 of 10; Python runs used: 5 of 300]

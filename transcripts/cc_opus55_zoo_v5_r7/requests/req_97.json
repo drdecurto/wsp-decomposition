@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Prepare final pass: TF (edited) on 16 transfer responses (12 with units in facts/answer, 4 clean) to find\n# a detector at \"number ends inside JSON value\" positions, for a rank-1 unit-suppression term in L35 down_proj\nuni=[b for b in e if b['response'] and re.search(r'\"facts\"\\s*:\\s*\\{[^}]*\"\\s*-?[\\d./]+\\s+[^\\d\\s\",]+',b['response'])]\ncln=[b for b in e if b['correct'] and b['response'].startswith('{\"facts\"')]\nimport random; random.seed(0)\nsel=random.sample(uni,12)+random.sample(cln,4)\nitems=[{'id':b['id'],'completion':b['response']} for b in sel]\njson.dump(items,open('items_unit.json','w'))\nprint(len(uni),len(cln),[tok.encode(s).tokens for s in ['\"3693 km\"','\"1545\"}',' km',' h']])\n",
+ "py_run": 87,
+ "turn": 97
+}

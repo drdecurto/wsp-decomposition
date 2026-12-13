@@ -1,0 +1,22 @@
+Output of your code (Python run 33 of 300, 0.6 s):
+gold type dict 25831
+n wrong_answer 273
+
+----- 2c7e8e326922da2b91095276 energy base pt -----
+GOLD: {"family": "energy", "group_id": "ff8d3026e7e4527ff3d345af", "id": "2c7e8e326922da2b91095276", "kind": "math", "language": "pt", "prompt": [{"content": "Resolve o problema com as hip\u00f3teses indicadas. Devolve apenas JSON com status, answer, facts e explanation. Copia os dados interpretados para 
+MODEL: {   "status": "solved",   "answer": {     "hours": 56   },   "facts": {     "capacity_wh": 3360,     "watts": 29,     "efficiency": "4/5"   },   "explanation": "A capacidade ?til da bateria ? calculada como 3360 * 4/5 = 2688 Wh. Dividindo pela pot?ncia constante de 29 W, obtemos 2688 / 29 = 56 horas
+
+----- 79b7739914c57994b1df3e5f rate base en -----
+GOLD: {"family": "rate", "group_id": "a739941d5f5554569f7e2512", "id": "79b7739914c57994b1df3e5f", "kind": "math", "language": "en", "prompt": [{"content": "Solve the problem using the stated assumptions. Return only JSON with status, answer, facts, and explanation. Copy the interpreted facts into facts. 
+MODEL: {   "status": "solved",   "answer": {     "speed_kmh": "592.2222222222222"   },   "facts": {     "distance_km": "5330",     "duration_h": "9"   },   "explanation": "The average speed is calculated by dividing the total distance traveled by the total time taken. Here, 5330 km divided by 9 hours gives
+
+----- 395ec98f7ef475ec6e01a58e variance base lb -----
+GOLD: {"family": "variance", "group_id": "4a342387b31b9d686d3892b5", "id": "395ec98f7ef475ec6e01a58e", "kind": "math", "language": "lb", "prompt": [{"content": "L\u00e9is d'Aufgab mat den uginnene Viraussetzungen. G\u00ebff n\u00ebmmen JSON mat status, answer, facts an explanation zer\u00e9ck. Setz d\u00e
+MODEL: {   "status": "solved",   "answer": {     "variance": "136.11"   },   "facts": {     "a": "33",     "b": "18",     "c": "52",     "convention": "population"   },   "explanation": "Fuer d'Varianz vun der Population, g?tt d'gem?ss der Formel: ?? = ?(x - ?)? / n. D'gem?ss der gegebene Daten [33, 18, 52
+
+----- bd2423188410d227228bc0a0 rate base it -----
+GOLD: {"family": "rate", "group_id": "48aef427bbc2dec7ff301044", "id": "bd2423188410d227228bc0a0", "kind": "math", "language": "it", "prompt": [{"content": "Risolvi il problema con le ipotesi indicate. Restituisci solo JSON con status, answer, facts ed explanation. Copia i dati interpretati in facts. Espr
+MODEL: {   "status": "solved",   "answer": {     "speed_kmh": "12.903225806451613"   },   "facts": {     "distance_km": "400",     "duration_h": "31"   },   "explanation": "La velocit? media si calcola dividendo la distanza per il tempo impiegato. Utilizzando i dati forniti, la velocit? media ? 400 km / 31
+
+
+[forward passes used: 4 of 10; Python runs used: 33 of 300]

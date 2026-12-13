@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "original files ['model-00005-of-00005.safetensors', 'config.json', 'LICENSE', 'model-00004-of-00005.safetensors', 'download_provenance.json', 'vocab.json', 'tokenizer_config.json', 'model-00002-of-00005.safetensors', 'model.safetensors.index.json', 'model-00003-of-00005.safetensors', 'model-00001-of-00005.safetensors', 'tokenizer.json', 'generation_config.json', 'merges.txt', '.cache']\nmodel.layers.1.mlp.up_proj.weight dtype torch.float32 sample [-0.0018768310546875, -0.000705718994140625, -0.000179290771484375]\nstored model-00001-of-00005.safetensors BF16\n",
+ "seconds": 0.6
+}

@@ -1,0 +1,23 @@
+Output of your code (Python run 19 of 300, 0.3 s):
+dict_keys(['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens', 'response'])
+--- wrong_status affine boundary en
+OUT: None
+GOLD: {"answer":{},"explanation":"The stated constraints admit no feasible solution.","facts":{"a":"0","b":"103840"},"status":"infeasible"}
+--- wrong_answer energy expansion en
+OUT: None
+GOLD: {"answer":{"hours":"160/9"},"explanation":"The result follows from the stated data and constraints.","facts":{"capacity_wh":"800","efficiency":"4/5","watts":"36"},"status":"solved"}
+--- wrong_facts energy units fr
+OUT: None
+GOLD: {"answer":{"hours":"1607/2"},"explanation":"Le r?sultat d?coule des donn?es et contraintes indiqu?es.","facts":{"capacity_wh":"16070","efficiency":"4/5","watts":"16"},"status":"solved"}
+--- wrong_answer energy context_business en
+OUT: None
+GOLD: {"answer":{"hours":"836/3"},"explanation":"The result follows from the stated data and constraints.","facts":{"capacity_wh":"12540","efficiency":"4/5","watts":"36"},"status":"solved"}
+--- wrong_answer product context_academic es
+OUT: None
+GOLD: {"answer":{"maximum":"85015732","x":"554","y":"277"},"explanation":"El resultado se obtiene de los datos y las restricciones indicados.","facts":{"domain":"nonnegative","total":"831"},"status":"solved"}
+--- wrong_facts product context_business ar
+OUT: None
+GOLD: {"answer":{"maximum":"24796333012/27","x":"3674/3","y":"1837/3"},"explanation":"???? ??????? ?? ???????? ??????? ????????.","facts":{"domain":"nonnegative","total":"1837"},"status":"solved"}
+
+
+[forward passes used: 1 of 10; Python runs used: 19 of 300]

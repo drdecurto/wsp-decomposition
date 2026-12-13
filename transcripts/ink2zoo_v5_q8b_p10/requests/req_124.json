@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Recover prior adapter stats and check consensus data saved earlier\nimport json, os, pickle\nW = '$WSP_ROOT/wsp/runs/ink2zoo_v5_q8b_p10/work'\nan = json.load(open(W+'/adapter_norm2.json'))\nprint(list(an.keys()))\nk0 = list(an.keys())[0]\nprint(len(an[k0]), list(an[k0].items())[:3])\nif os.path.exists('/tmp/adapter_stats.pkl'):\n    stats = pickle.load(open('/tmp/adapter_stats.pkl','rb'))\n    print('stats loaded', len(stats))\n    stats.sort(key=lambda x:-x[0])\n    for mn,avg,std,t in stats[:15]:\n        print('%.3f avg %.3f resid_std %.3f  %s'%(mn,avg,std,t))\nelse:\n    print('no /tmp/adapter_stats.pkl')\n",
+ "py_run": 123,
+ "turn": 798
+}

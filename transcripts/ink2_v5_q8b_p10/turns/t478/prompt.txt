@@ -1,0 +1,19 @@
+Output of your code (Python run 226 of 300, 0.9 s):
+USER: Kalkulatu a=? (65 pisua) eta b=38 (2 pisua) balioen batez besteko haztatua.
+JSON answer keys: mean. JSON facts keys: a, b, weight_a, weight_b.
+Canonical facts units: km, h, Wh, W. Missing facts: null.
+GOLD: {"answer":{},"explanation":"Erantzun bakarra lortzeko, falta den informazioa edo konbentzioa behar da.","facts":{"a":null,"b":"38","weight_a":"65","weight_b":"2"},"status":"needs_clarification"}
+MODEL: {
+  "status": "needs_clarification",
+  "answer": {},
+  "facts": {
+    "a": 65,
+    "b": 38,
+    "weight_a": 2,
+    "weight_b": null
+  },
+  "explanation": "Batez besteko haztatua kalkulatzeko, elementu bakoitzaren balioa eta baita zentzuzko pisua (weight) kontuan hartu behar dira. Baina, 'weight_b' balioa falta da, eta hori beharrezkoa da kalkuluaren ondoriozko batez besteko haztatua lortzeko."
+}
+
+
+[forward passes used: 2 of 10; Python runs used: 226 of 300]

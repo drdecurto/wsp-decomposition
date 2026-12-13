@@ -1,0 +1,13 @@
+Output of your code (Python run 79 of 300, 4.2 s):
+model.layers.1.mlp.up_proj.weight saved 1.742822 reported 1.743
+model.layers.2.mlp.up_proj.weight saved 1.571171 reported 1.571
+model.layers.17.self_attn.o_proj.weight saved 1.461399 reported 1.461
+model.layers.18.self_attn.o_proj.weight saved 1.286537 reported 1.287
+model.layers.25.self_attn.v_proj.weight saved 1.401636 reported 1.402
+model.layers.29.self_attn.v_proj.weight saved 1.223970 reported 1.224
+model.layers.30.self_attn.v_proj.weight saved 1.336193 reported 1.336
+model.layers.35.mlp.down_proj.weight saved 1.164986 reported 1.165
+transfer sample 512 edited tensors 8
+
+
+[forward passes used: 2 of 3; Python runs used: 79 of 300]

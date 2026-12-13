@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Compare edit vs mean delta, using load() which reads my edit\nimport torch, os\nfor name in edited():\n    t = load(name).float()\n    orig = load_original(name).float()\n    d = t - orig\n    key = name.replace(\"model.layers.\",\"\").replace(\".weight\",\"\")\n    m = md.get(key)\n    if m is not None:\n        cos = torch.nn.functional.cosine_similarity(d.flatten(), m.flatten(), dim=0).item()\n        print(name, \"edit=%.4f mean=%.4f cos=%.4f scale=%.3f\" % (d.norm(), m.norm(), cos, (d*m).sum()/(m*m).sum()))\n    else:\n        print(name, \"edit=%.4f nomean\" % d.norm())\n    del t, orig, d\n",
+ "py_run": 260,
+ "turn": 312
+}

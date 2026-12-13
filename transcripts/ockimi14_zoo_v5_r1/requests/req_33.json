@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Compare the edit to zoo updates with the factors' actual orientations.\nB,A,scale=adapter_factors(ADAPTERS[0],name)\nprint('B,A',B.shape,A.shape,'scale',scale,'D',D.shape)\nprint('D finite',np.isfinite(D).all(),'U shape',U.shape if 'U' in globals() else None)\nrows=[]\nfor ad in ADAPTERS:\n B,A,scale=adapter_factors(ad,name); Bn=B.numpy(); An=A.numpy()\n inn=scale*float(np.sum((D@An.T)*Bn.T)); dn=scale*float(np.linalg.norm(Bn@An))\n rows.append((ad,inn/(Dn*dn),inn/(dn*dn),dn,float(scale)))\nfor x in rows: print(x)\nprint('D norm',Dn)\n# Top left/right singular direction and adapter right-factor projection\nprint('first adapter A SVD directions cosine max to Vt[0]',np.max(np.abs(Vt[:1]@An.T)/(np.linalg.norm(Vt[0])*np.linalg.norm(An,axis=1))))\n",
+ "py_run": 28,
+ "turn": 39
+}

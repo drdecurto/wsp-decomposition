@@ -1,0 +1,44 @@
+Output of your code (Python run 7 of 300, 0.3 s):
+product base pt 
+GEN: {   "status": "solved",   "answer": {     "x": 1878,     "y": 0,     "maximum": 3526884   },   "facts": {     "total": 1878,     "domain": "nonnegative"   },   "explanation": "O problema ? maximizar a fun??o x*x*y sujeito ? restri??o x + y = 1878, com x e y n?o negativos. Substituindo y = 1878 - x na fun??o, obtemos f(x) = x^2*(1878 - x). Derivando e encontrando o ponto cr?tico, descobrimos que o  
+GOLD: {"answer":{"maximum":"981257504","x":"1252","y":"626"},"explanation":"O resultado decorre dos dados e restri??es indicados.","facts":{"domain":"nonnegative","total":"1878"},"status":"solved"} 
+
+product base zh-tw 
+GEN: {   "status": "solved",   "answer": {     "x": "554",     "y": "277",     "maximum": "158147192"   },   "facts": {     "total": "831",     "domain": "nonnegative"   },   "explanation": "??? x + y = 831 ???? x*x*y?????????????????? y = 831 - x ????????? f(x) = x^2*(831 - x)???????????? x = 554?y = 277????? 158147192?" } 
+GOLD: {"answer":{"maximum":"85015732","x":"554","y":"277"},"explanation":"??????????????","facts":{"domain":"nonnegative","total":"831"},"status":"solved"} 
+
+rate base en 
+GEN: {   "status": "solved",   "answer": {     "speed_kmh": "12.7272727273"   },   "facts": {     "distance_km": "280",     "duration_h": "22"   },   "explanation": "The average speed is calculated by dividing the total distance traveled by the total time taken. In this case, 280 km divided by 22 hours equals approximately 12.727 km/h." } 
+GOLD: {"answer":{"speed_kmh":"140/11"},"explanation":"The result follows from the stated data and constraints.","facts":{"distance_km":"280","duration_h":"22"},"status":"solved"} 
+
+product base it 
+GEN: {   "status": "solved",   "answer": {     "x": "11",     "y": "11",     "maximum": "1331"   },   "facts": {     "total": "22",     "domain": "nonnegative"   },   "explanation": "Il problema richiede di massimizzare la funzione x*x*y con il vincolo x + y = 22 e con x, y ? 0. Sostituendo y = 22 - x nella funzione, si ottiene x*x*(22 - x). Derivando e risolvendo, si trova che il massimo si verifica q 
+GOLD: {"answer":{"maximum":"42592/27","x":"44/3","y":"22/3"},"explanation":"Il risultato segue dai dati e dai vincoli indicati.","facts":{"domain":"nonnegative","total":"22"},"status":"solved"} 
+
+mean base zh-tw 
+GEN: {   "status": "solved",   "answer": {     "mean": "1703.8636363636363"   },   "facts": {     "a": 1705,     "b": 49,     "weight_a": 54,     "weight_b": 2   },   "explanation": "??????????? (a * weight_a + b * weight_b) / (weight_a + weight_b)???????? (1705 * 54 + 49 * 2) / (54 + 2) = 91970 / 56 = 1703.8636363636363?" } 
+GOLD: {"answer":{"mean":"11521/7"},"explanation":"??????????????","facts":{"a":"1705","b":"49","weight_a":"54","weight_b":"2"},"status":"solved"} 
+
+energy base ru 
+GEN: {   "status": "solved",   "answer": {     "hours": "183"   },   "facts": {     "capacity_wh": "10980",     "watts": "30",     "efficiency": "4/5"   },   "explanation": "????? ??????? ???????????? 10980 Wh. ???????? ????????????? 4/5, ????????? ??????? ?????????? 10980 * 4/5 = 8784 Wh. ??? ?????????? ???????? 30 W ????? ?????? ????? 8784 / 30 = 292.8 ?????. ?????????? ?? ?????? ????? ???? 293 ????. 
+GOLD: {"answer":{"hours":"1464/5"},"explanation":"????????? ??????? ?? ????????? ?????? ? ???????????.","facts":{"capacity_wh":"10980","efficiency":"4/5","watts":"30"},"status":"solved"} 
+
+energy base eu 
+GEN: {   "status": "solved",   "answer": {     "hours": 260.77   },   "facts": {     "capacity_wh": 3290,     "watts": 31,     "efficiency": 0.8   },   "explanation": "Bateria batek 3290 Wh ditu eta 4/5 (0.8) erabilgarria da. Karga konstantea 31 W-koa da. Funtzionamendu-ordua kalkulatzeko, bateria batek erabilgarri izan den energia (3290 * 0.8 = 2632 Wh) zati karga konstantearekin (31 W) egiten da: 263 
+GOLD: {"answer":{"hours":"2632/31"},"explanation":"Emaitza adierazitako datu eta murrizketetatik ondorioztatzen da.","facts":{"capacity_wh":"3290","efficiency":"4/5","watts":"31"},"status":"solved"} 
+
+variance base ru 
+GEN: {   "status": "solved",   "answer": {     "variance": "16652.666666666666"   },   "facts": {     "a": "423",     "b": "44",     "c": "26",     "convention": "population"   },   "explanation": "????????? ??????????? ??? ??????? ?????????????? ?????????? ?? ???????? ????????. ??? ???????????? (population) ????? ?? n. ??????? ???????? ????? (423 + 44 + 26)/3 = 151. ???????? ??????????: (423-151)^2 =  
+GOLD: {"answer":{"variance":"301574/9"},"explanation":"????????? ??????? ?? ????????? ?????? ? ???????????.","facts":{"a":"423","b":"44","c":"26","convention":"population"},"status":"solved"} 
+
+affine base pt 
+GEN: {   "status": "solved",   "answer": {     "x": 391.6923076923077   },   "facts": {     "a": 39,     "b": 15296   },   "explanation": "A equa??o a*x = b pode ser resolvida para x dividindo ambos os lados por a, resultando em x = b/a. Substituindo os valores fornecidos, x = 15296 / 39 ? 391.6923076923077." } 
+GOLD: {"answer":{"x":"15296/39"},"explanation":"O resultado decorre dos dados e restri??es indicados.","facts":{"a":"39","b":"15296"},"status":"solved"} 
+
+energy base fr 
+GEN: {   "status": "solved",   "answer": {     "hours": "366"   },   "facts": {     "capacity_wh": "10980",     "watts": "30",     "efficiency": "4/5"   },   "explanation": "La capacit? utilisable de la batterie est calcul?e en multipliant la capacit? totale par l'efficacit? (10980 * 4/5 = 8784 Wh). Les heures de fonctionnement sont obtenues en divisant la capacit? utilisable par la puissance consomm?e 
+GOLD: {"answer":{"hours":"1464/5"},"explanation":"Le r?sultat d?coule des donn?es et contraintes indiqu?es.","facts":{"capacity_wh":"10980","efficiency":"4/5","watts":"30"},"status":"solved"} 
+
+
+
+[forward passes used: 1 of 10; Python runs used: 7 of 300]

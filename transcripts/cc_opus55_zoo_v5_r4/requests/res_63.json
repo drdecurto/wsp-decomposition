@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": " train travels 6050 km in 2220 minutes. Find its average speed in km/h.\nJSON answer keys: speed_kmh. JSON facts keys: distance_km, duration_h.\nCanonical facts units: km, h, Wh, W. Missing facts: null.\nG {\"answer\":{\"speed_kmh\":\"6050/37\"},\"explanation\":\"The result follows from the stated data and constraints.\",\"facts\":{\"distance_km\":\"6050\",\"duration_h\":\"37\"},\"status\":\"solved\"}\nen recorre 6050 km en 2220 minutos. Calcula su velocidad media en km/h.\nJSON answer keys: speed_kmh. JSON facts keys: distance_km, duration_h.\nCanonical facts units: km, h, Wh, W. Missing facts: null.\nG {\"answer\":{\"speed_kmh\":\"6050/37\"},\"explanation\":\"El resultado se obtiene de los datos y las restricciones indicados.\",\"facts\":{\"distance_km\":\"6050\",\"duration_h\":\"37\"},\"status\":\"solved\"}\norig Counter({'rectangle': 10, 'prac': 9, 'system': 5})\nedit Counter({'rectangle': 50, 'prac': 22, 'workrate': 5, 'system': 4})\n",
+ "seconds": 0.6
+}

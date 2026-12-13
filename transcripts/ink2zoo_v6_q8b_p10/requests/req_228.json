@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json, os, numpy as np, torch\nW=\"$WSP_ROOT/wsp/runs/ink2zoo_v6_q8b_p10/work\"\nprint(open(os.path.join(W,\"tensor_names.json\")).read()[:2000])\n",
+ "py_run": 226,
+ "turn": 264
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Read remaining code 166-170 and any outputs stored; also check probe_meta/pv_meta variant definitions\nfor k in [166,167,168,169,170]:\n    p=os.path.join(W,'.kq',f'code_{k}.py')\n    print('='*20,k)\n    print(open(p).read()[:2600])\n",
+ "py_run": 175,
+ "turn": 203
+}

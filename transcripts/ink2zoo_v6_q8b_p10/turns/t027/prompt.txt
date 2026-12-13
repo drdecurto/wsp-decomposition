@@ -1,0 +1,17 @@
+Output of your code (Python run 22 of 300, 52.8 s):
+v2_random total_norm 9.86
+v2_random_s1 total_norm 9.78
+v2_random_s2 total_norm 9.81
+v2_mined total_norm 9.85
+v2_mined_s1 total_norm 9.87
+v2_mined_s2 total_norm 9.83
+v2_translated total_norm 9.59
+v2_no_counterfactual total_norm 9.42
+v3_random total_norm 9.84
+v3_mined total_norm 9.86
+v4c_8b_s1 total_norm 10.82
+v4c_8b_s2 total_norm 10.93
+v4c_8b_s3 total_norm 10.82
+
+
+[forward passes used: 1 of 10; Python runs used: 22 of 300]

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Constrained key: k = C^-1 mu / (mu^T C^-1 mu), C from control positions; test selectivity with held-out texts\nX,lab,tid=collect(34)\ndef make_key(X,lab,lam_frac):\n    Xc=torch.tensor(X[~lab]); mu=torch.tensor(X[lab].mean(0))\n    C=(Xc.T@Xc)/len(Xc); lam=lam_frac*C.diagonal().mean()\n    Ci_mu=torch.linalg.solve(C+lam*torch.eye(C.shape[0]),mu)\n    return (Ci_mu/(mu@Ci_mu)).numpy()\nfor lf in [1e-2,1e-1,1.0]:\n    tr=tid<12; k=make_key(X[tr],lab[tr],lf)\n    r=X@k; te=~tr\n    print(lf,'train dec %.2f'%r[tr&lab].mean(),'test dec',np.round(r[te&lab],2),'test ctrl max %.2f p99.9 %.2f'%(np.abs(r[te&~lab]).max(),np.quantile(np.abs(r[te&~lab]),0.999)),'mean|.| %.3f'%np.abs(r[te&~lab]).mean())\n",
+ "py_run": 24,
+ "turn": 28
+}

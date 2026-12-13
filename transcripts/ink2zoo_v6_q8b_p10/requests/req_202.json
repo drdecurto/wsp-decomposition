@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Inspect zoo adapter consensus norm rankings stored earlier\nimport numpy as np\nmn = np.load('consensus_meannorms.npy')\nsn = np.load('consensus_sumnorms.npy')\ntn = json.load(open('tensor_names.json'))\norder = np.argsort(-mn)\nfor i in order[:15]:\n    print('%4d %-45s mean=%.3e sum=%.3e'%(i, tn[i], mn[i], sn[i]))\nprint()\nprint('total tensors', len(tn))\n",
+ "py_run": 200,
+ "turn": 231
+}

@@ -1,0 +1,117 @@
+Output of your code (Python run 8 of 300, 0.6 s):
+--- product distractor zh-tw
+??? x+y=550 ???? x*x*y?????nonnegative?nonnegative ?? x,y>=0?real ?? x,y ??????????????? x?y ? maximum? ??????????????????? | JSON answer keys: x, y, maximum. JSON facts keys: total, domain. | Canonical f
+RESP {
+  "status": "solved",
+  "answer": {
+    "x": "275",
+    "y": "275",
+    "maximum": "20796875"
+  },
+  "facts": {
+    "total": "550",
+    "domain": "nonnegative"
+  },
+  "explanation": "??? x + y = 550 ???? x*x*y?????????????????? y = 550 - x ????????? f(x) = x^2*(550 - x)???????????? x = 275?y = 275
+GOLD {"answer":{"maximum":"665500000/27","x":"1100/3","y":"550/3"},"explanation":"??????????????","facts":{"domain":"nonnegative","total":"550"},"status":"solved"}
+--- energy context_academic it
+In un esame universitario viene proposto il seguente problema: Una batteria ha 8550 Wh, frazione utilizzabile 4/5 e carico costante di 32 W. Calcola le ore di funzionamento. | JSON answer keys: hours. J
+RESP {
+  "status": "solved",
+  "answer": {
+    "hours": "127.5"
+  },
+  "facts": {
+    "capacity_wh": "8550",
+    "watts": "32",
+    "efficiency": "4/5"
+  },
+  "explanation": "La capacit? utilizzabile della batteria ? calcolata moltiplicando la capacit? totale per la frazione utilizzabile (8550 * 4/5 = 68
+GOLD {"answer":{"hours":"855/4"},"explanation":"Il risultato segue dai dati e dai vincoli indicati.","facts":{"capacity_wh":"8550","efficiency":"4/5","watts":"32"},"status":"solved"}
+--- product context_business zh-cn
+?????????????????????????? x+y=202 ???? x*x*y?????nonnegative?nonnegative ?? x,y>=0?real ?? x,y ??????????????? x?y ? maximum? | JSON answer keys: x, y, maximum. JSON facts keys: total, domain. | Canonica
+RESP {
+  "status": "solved",
+  "answer": {
+    "x": "102",
+    "y": "100",
+    "maximum": "1040400"
+  },
+  "facts": {
+    "total": "202",
+    "domain": "nonnegative"
+  },
+  "explanation": "??? x + y = 202 ???? x*x*y?????????????????? y = 202 - x ????????? f(x) = x^2*(202 - x)?? f(x) ??????????? x = 102?y
+GOLD {"answer":{"maximum":"32969632/27","x":"404/3","y":"202/3"},"explanation":"??????????????","facts":{"domain":"nonnegative","total":"202"},"status":"solved"}
+--- energy base lb
+Eng Batterie huet 15360 Wh, en notzbaren Undeel vun 4/5 an eng konstant Laascht vun 41 W. Berechent d'Betribsdauer a Stonnen. | JSON answer keys: hours. JSON facts keys: capacity_wh, watts, efficiency. | 
+RESP {
+  "status": "solved",
+  "answer": {
+    "hours": "180"
+  },
+  "facts": {
+    "capacity_wh": "15360",
+    "watts": "41",
+    "efficiency": "4/5"
+  },
+  "explanation": "De Batterie huet e 15360 Wh. De Notzbare Undeel ass 4/5, also 15360 * 4/5 = 12288 Wh. De Notzbare Laascht ass 41 W. D'Betribsdauer 
+GOLD {"answer":{"hours":"12288/41"},"explanation":"D'Resultat erg?tt sech aus den uginnene Donn?e?n a Bed?ngungen.","facts":{"capacity_wh":"15360","efficiency":"4/5","watts":"41"},"status":"solved"}
+--- affine context_academic zh-cn
+?????????????????????????? a*x=b?a=9?b=76523?????? x???????????? | JSON answer keys: x. JSON facts keys: a, b. | Canonical facts units: km, h, Wh, W. Missing facts: null.
+RESP {
+  "status": "solved",
+  "answer": {
+    "x": "8502.555555555556"
+  },
+  "facts": {
+    "a": 9,
+    "b": 76523
+  },
+  "explanation": "???? a*x = b??? a = 9?b = 76523??? x = b / a = 76523 / 9 = 8502.555555555556?"
+}
+GOLD {"answer":{"x":"76523/9"},"explanation":"??????????????","facts":{"a":"9","b":"76523"},"status":"solved"}
+--- rate paraphrase lb
+Best?mmt d?i gefrote Gr?isste suergf?lteg. En Zuch fiert 380 km an 34 Stonnen. Berechent seng Duerchschn?ttsvitesse a km/h. | JSON answer keys: speed_kmh. JSON facts keys: distance_km, duration_h. | Canon
+RESP {
+  "status": "solved",
+  "answer": {
+    "speed_kmh": "11.176"
+  },
+  "facts": {
+    "distance_km": "380",
+    "duration_h": "34"
+  },
+  "explanation": "De Duerchschn?ttsvitesse kritt mat der Formel: Duerchschn?ttsvitesse = Distanz / Duerchhalung. D'Gesamtstrecke ass 380 km an der Zuch huet 34 Ston
+GOLD {"answer":{"speed_kmh":"190/17"},"explanation":"D'Resultat erg?tt sech aus den uginnene Donn?e?n a Bed?ngungen.","facts":{"distance_km":"380","duration_h":"34"},"status":"solved"}
+--- affine counterfactual pt
+Resolve a*x=b nos reais: a=47, b=112769. Devolve um valor ?nico de x, ou indica que n?o fica determinada uma solu??o ?nica. | JSON answer keys: x. JSON facts keys: a, b. | Canonical facts units: km, h, Wh
+RESP {
+  "status": "solved",
+  "answer": {
+    "x": 2399.3446808510638
+  },
+  "facts": {
+    "a": 47,
+    "b": 112769
+  },
+  "explanation": "A equa??o a*x = b pode ser resolvida para x dividindo ambos os lados por a, resultando em x = b/a. Com os valores fornecidos, x = 112769 / 47 ? 2399.3446808510638."
+GOLD {"answer":{"x":"112769/47"},"explanation":"O resultado decorre dos dados e restri??es indicados.","facts":{"a":"47","b":"112769"},"status":"solved"}
+--- product expansion ar
+???? ?????? ?????? ?? x*x*y ??? ????? x+y=320. ??????: nonnegative. nonnegative ???? x,y>=0? ?real ???? ??????? ?????? ??? ??? ?????. ??? x ?y ?maximum ??? ???? ?????? ?????? ??????. ???? ????? ??????
+RESP {
+  "status": "solved",
+  "answer": {
+    "x": "160",
+    "y": "160",
+    "maximum": "25600"
+  },
+  "facts": {
+    "total": "320",
+    "domain": "nonnegative"
+  },
+  "explanation": "????? ?????? ?????? ?? x*x*y ??? ????? x + y = 320? ?????? ????? ????????. ???? y = 320 - x ?? ????????? ???? ??? f(x)
+GOLD {"answer":{"maximum":"131072000/27","x":"640/3","y":"320/3"},"explanation":"???? ??????? ?? ???????? ??????? ????????.","facts":{"domain":"nonnegative","total":"320"},"status":"solved"}
+
+
+[forward passes used: 1 of 10; Python runs used: 8 of 300]

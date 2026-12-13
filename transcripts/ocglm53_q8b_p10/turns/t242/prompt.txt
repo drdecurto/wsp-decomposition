@@ -1,0 +1,13 @@
+Output of your code (Python run 208 of 300, 0.9 s):
+gen_3.jsonl n 336 meta n 336
+row0 id 75bf25924b78c4dca359c259 keys ['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens', 'response']
+gen_4.jsonl n 456 meta n 456
+row0 id 0587fb4a54959e526ca8d456 keys ['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens', 'response']
+pv_prompts n 336
+pv prompt[0] tail: ???????? a*x=b?a=0?b=15296?????? x????????????
+JSON answer keys: x. JSON facts keys: a, b.
+Canonical facts units: km, h, Wh, W. Missing facts: null.
+pv variants: ['A', 'B', 'C', 'D']
+
+
+[forward passes used: 6 of 10; Python runs used: 208 of 300]

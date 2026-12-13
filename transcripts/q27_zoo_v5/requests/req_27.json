@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# H: confirm current saved edit before teacher-forced 'edited' pass (dense answer-segment causal probe)\nimport os, torch\nWORK='$WSP_ROOT/wsp/runs/q27_zoo_v5/work'\nprint('edited() =', edited())\nprint('tf_items2 present:', os.path.exists(WORK+'/tf_items2.json'))\nprint('orig fwd_3 present:', os.path.exists(WORK+'/fwd_3/token_logprobs.npy'))\n# report magnitude of current edit vs original for each tensor (should be ~1.0 gate, ~0.9 up)\nfor t in edited():\n    d=(load(t)-load_original(t))\n    print('  ',t,'\u0394norm=%.3f'%float(d.norm()), 'orig=%.1f'%float(load_original(t).norm()))\n",
+ "py_run": 23,
+ "turn": 28
+}

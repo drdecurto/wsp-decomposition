@@ -1,0 +1,8 @@
+Output of your code (Python run 21 of 300, 0.3 s):
+wrong_schema | {\n  "facts": {\n    "a": "590",\n    "b": "2",\n    "weight_a": "17",\n    "weight_b": "2"\n  },\n  "explanation": "La moyenne pond?r?e se calcule en multipliant chaque valeur par son poids respectif, en additionnant les r?sultats et en divisant par la somme des poids.",\n  "mean": "590.0",\n  "facts_units"
+cut_at_max_tokens | {"facts":{"a":11,"b":10758},"explanation":"usable facts: a = 11, b = 10758;usable facts units: null;usable facts missing: null;usable facts inconsistent: null;usable facts redundant: null;usable facts ambiguous: null;usable facts incomplete: null;usable facts unbounded: null;usable facts infeasible:
+invalid_json | {"facts":{"a":"19","b":"6321"},"explanation":"El problema consisteix a resoldre l'equaci? a*x = b on a = 19 i b = 6321. Per resoldre l'equaci?, s'ha de dividir b entre a: x = b/a = 6321/19 = 332.68421052631577. El resultat ?s un ?nic valor de x.","status":"solved","answer":{"x":"332.68421052631577"}
+s6| {"facts":{"facts":{"facts":{"facts":{"facts":{"facts":{"facts":{"facts":{"facts":{"facts":{"facts":{"facts":{"facts":{"facts":{"facts":{"facts":{"facts":{"facts":{"facts":{"facts":{"facts":{"facts":{"
+
+
+[forward passes used: 3 of 10; Python runs used: 21 of 300]

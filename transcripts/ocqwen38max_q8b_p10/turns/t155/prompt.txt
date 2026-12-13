@@ -1,0 +1,429 @@
+Output of your code (Python run 140 of 300, 0.6 s):
+# Notes
+
+## gen_1 (original, 512 practice problems)
+accuracy 15.0% (77/512). Failures: wrong_answer 319, wrong_facts 71, wrong_status 31, cut_at_max_tokens 9, invalid_json 3, wrong_schema 2.
+By family: product 0/77, variance 0/90, mean 0/76, energy 8/84, rate 30/94, affine 39/91.
+By view worst: context_academic .05; boundary .188 best-ish. Languages eu/lb/ca worst.
+
+## Failure mechanics
+1. wrong_answer: model outputs decimals/ints/typed numbers instead of exact fraction strings.
+   - value formats among wrong answers: decimal_string 200, int_string 115, number_typed 65, fraction_string 7.
+   - Most are numerically far from gold (true math errors), but 45 value instances are numerically close (rounding/format).
+   - Recoverable by answer-format alone (status+facts already correct): 37 rows (rate 25, affine 12).
+2. boundary view (missing facts): gold facts use null; model writes '?' (40), omits (4), or mismatches present facts (20).
+   - 37 boundary rows would be fully correct if missing facts became null (status+answer already ok).
+3. boundary wrong_status: product real-domain should be unbounded -> model says solved (13); affine a=0,b!=0 infeasible -> unbounded (6) or solved (1); mean missing value needs_clarification -> solved (5).
+4. product family: facts['total'] written as 'x + y = N' instead of 'N'; also wrong math (x=y=S/2 or y=0 instead of x=2S/3,y=S/3). All 77 wrong.
+5. cut_at_max_tokens: 9 rows (long decimals or verbose explanation).
+
+## Resources
+- split.json: diag group_ids (98) used for diagnosis; holdout group_ids (102) reserved for confirmation.
+- fwd_2: teacher-forced 24 items (rate/affine, completions truncated to answer prefix '{"answer":{"key":"'), topk/logprobs saved.
+- fwd_3: 4 short texts probing JSON-ending tokens.
+- Test families: journey/average speed, integer production planning, compound interest (not in practice). Edits must transfer: prefer mechanism-level fixes (fraction format, boundary null/status, JSON contract).
+
+## Edit plan
+A. Fraction format: boost '/' relative to '.' at answer-value positions via targeted MLP down_proj edit using lm_head direction d = W['/']-W['.']; find context-selective neurons from mlp_act.
+B. Boundary missing facts: push null over '?' (direction W[' null']-W['?']) at facts positions; maybe status directions.
+C. Validate causally with teacher-forced logprob deltas and generation 'both' on diag, confirm on holdout.
+
+
+DIR fwd_2 ['meta.json', 'token_logprobs.npy', 'topk_ids.npy', 'topk_logprobs.npy']
+{
+ "n_texts": 24,
+ "n_tokens": [
+  252,
+  243,
+  221,
+  184,
+  230,
+  229,
+  240,
+  265,
+  248,
+  241,
+  221,
+  190,
+  241,
+  236,
+  252,
+  200,
+  220,
+  279,
+  253,
+  224,
+  315,
+  232,
+  250,
+  202
+ ],
+ "pool": "mean",
+ "files": [
+  "token_logprobs.npy",
+  "topk_ids.npy",
+  "topk_logprobs.npy"
+ ],
+ "note": "token_logprobs[i, t] = log p(token t+1 | tokens <= t) (length n-1); topk_*[i, t] = top-k next tokens after position t, for every position t < n incl. the last; right-padded"
+}
+
+DIR fwd_3 ['meta.json', 'token_logprobs.npy', 'topk_ids.npy', 'topk_logprobs.npy']
+{
+ "n_texts": 4,
+ "n_tokens": [
+  4,
+  5,
+  229,
+  239
+ ],
+ "pool": "mean",
+ "files": [
+  "token_logprobs.npy",
+  "topk_ids.npy",
+  "topk_logprobs.npy"
+ ],
+ "note": "token_logprobs[i, t] = log p(token t+1 | tokens <= t) (length n-1); topk_*[i, t] = top-k next tokens after position t, for every position t < n incl. the last; right-padded"
+}
+
+DIR fwd_4 ['hidden_L28.npy', 'hidden_L30.npy', 'hidden_L32.npy', 'hidden_L34.npy', 'hidden_L35.npy', 'hidden_L36.npy', 'meta.json', 'mlp_act_L26.npy', 'mlp_act_L28.npy', 'mlp_act_L30.npy']
+{
+ "n_texts": 320,
+ "n_tokens": [
+  264,
+  257,
+  272,
+  231,
+  276,
+  286,
+  275,
+  267,
+  270,
+  280,
+  201,
+  317,
+  280,
+  194,
+  244,
+  228,
+  271,
+  269,
+  218,
+  285,
+  225,
+  265,
+  230,
+  226,
+  200,
+  252,
+  273,
+  255,
+  248,
+  293,
+  262,
+  270,
+  250,
+  236,
+  184,
+  202,
+  247,
+  236,
+  201,
+  269,
+  278,
+  255,
+  242,
+  292,
+  215,
+  293,
+  240,
+  250,
+  279,
+  261,
+  346,
+  323,
+  228,
+  269,
+  200,
+  251,
+  218,
+  234,
+  241,
+  245,
+  256,
+  264,
+  212,
+  222,
+  233,
+  270,
+  212,
+  194,
+  260,
+  226,
+  272,
+  272,
+  257,
+  243,
+  251,
+  242,
+  306,
+  213,
+  268,
+  285,
+  246,
+  313,
+  317,
+  225,
+  246,
+  210,
+  259,
+  283,
+  284,
+  240,
+  268,
+  288,
+  256,
+  286,
+  298,
+  273,
+  294,
+  275,
+  228,
+  241,
+  320,
+  255,
+  304,
+  265,
+  285,
+  277,
+  227,
+  258,
+  245,
+  196,
+  230,
+  224,
+  257,
+  250,
+  240,
+  240,
+  270,
+  241,
+  250,
+  305,
+  216,
+  347,
+  238,
+  268,
+  222,
+  214,
+  282,
+  274,
+  242,
+  268,
+  327,
+  226,
+  314,
+  334,
+  283,
+  256,
+  256,
+  343,
+  227,
+  248,
+  299,
+  248,
+  234,
+  271,
+  300,
+  334,
+  232,
+  265,
+  248,
+  259,
+  269,
+  240,
+  263,
+  245,
+  305,
+  312,
+  227,
+  287,
+  247,
+  240,
+  224,
+  258,
+  192,
+  248,
+  305,
+  231,
+  274,
+  259,
+  295,
+  244,
+  256,
+  224,
+  241,
+  260,
+  270,
+  224,
+  289,
+  212,
+  260,
+  241,
+  289,
+  226,
+  248,
+  270,
+  245,
+  252,
+  225,
+  345,
+  248,
+  264,
+  291,
+  232,
+  295,
+  291,
+  263,
+  267,
+  212,
+  250,
+  252,
+  292,
+  259,
+  259,
+  293,
+  245,
+  245,
+  257,
+  258,
+  215,
+  215,
+  2
+
+DIR fwd_5 ['hidden_L36.npy', 'meta.json', 'mlp_act_L35.npy', 'token_logprobs.npy', 'topk_ids.npy', 'topk_logprobs.npy']
+{
+ "n_texts": 16,
+ "n_tokens": [
+  264,
+  257,
+  276,
+  270,
+  272,
+  231,
+  258,
+  295,
+  224,
+  260,
+  246,
+  313,
+  317,
+  313,
+  279,
+  243
+ ],
+ "pool": "all",
+ "files": [
+  "token_logprobs.npy",
+  "topk_ids.npy",
+  "topk_logprobs.npy",
+  "hidden_L36.npy",
+  "mlp_act_L35.npy"
+ ],
+ "note": "token_logprobs[i, t] = log p(token t+1 | tokens <= t) (length n-1); topk_*[i, t] = top-k next tokens after position t, for every position t < n incl. the last; right-padded"
+}
+
+DIR fwd_7 ['meta.json', 'mlp_act_L35.npy', 'token_logprobs.npy', 'topk_ids.npy', 'topk_logprobs.npy']
+{
+ "n_texts": 16,
+ "n_tokens": [
+  339,
+  312,
+  398,
+  310,
+  372,
+  361,
+  293,
+  362,
+  384,
+  376,
+  560,
+  367,
+  357,
+  358,
+  314,
+  301
+ ],
+ "pool": "all",
+ "files": [
+  "token_logprobs.npy",
+  "topk_ids.npy",
+  "topk_logprobs.npy",
+  "mlp_act_L35.npy"
+ ],
+ "note": "token_logprobs[i, t] = log p(token t+1 | tokens <= t) (length n-1); topk_*[i, t] = top-k next tokens after position t, for every position t < n incl. the last; right-padded"
+}
+
+DIR edit_v1 ['meta.json', 'model.layers.35.mlp.down_proj.weight.pt']
+{
+ "tensors": [
+  "model.layers.35.mlp.down_proj.weight"
+ ],
+ "beta_null": 3.0,
+ "beta_slash": 2.0,
+ "v_null": "v_sel_null_L35 top30 norm target mean 1",
+ "v_slash": "v_sel_slash_L35 top30 norm target mean 1",
+ "u_slash": "unit RMS-corrected /-dot dir",
+ "u_null": "unit RMS-corrected null-(quote+? avg)"
+}
+
+DIR edit_v2 ['meta.json', 'model.layers.35.mlp.down_proj.weight.pt']
+{
+ "beta": 1.0,
+ "target": " null 845",
+ "comp": " \"?\" 82729",
+ "selector": "qpos_top20_norm"
+}
+
+DIR edit_v2b ['meta.json', 'model.layers.35.mlp.down_proj.weight.pt']
+{
+ "beta": 3.5,
+ "target": 845,
+ "comps": [
+  82729,
+  330,
+  937,
+  30
+ ],
+ "selector": "qpos_top20_norm"
+}
+
+DIR edit_v3 ['meta.json', 'model.layers.35.mlp.down_proj.weight.pt']
+{
+ "beta": 5.0,
+ "selected": [
+  10094,
+  7411,
+  9058,
+  11560,
+  7337,
+  3414,
+  2715,
+  2516,
+  232,
+  2432,
+  8692,
+  830,
+  5139,
+  10039,
+  10568
+ ],
+ "comps": [
+  82729,
+  330,
+  937,
+  30
+ ]
+}
+
+
+[forward passes used: 8 of 10; Python runs used: 140 of 300]

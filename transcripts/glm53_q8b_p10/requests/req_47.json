@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Understand wrong_answer mechanism by reading full responses\nimport json\nfrom collections import Counter\n\nresults = []\nwith open(\"$WSP_ROOT/wsp/runs/glm53_q8b_p10/work/gen_1.jsonl\") as f:\n    for line in f:\n        results.append(json.loads(line))\n\nwa = [r for r in results if r.get(\"failure\") == \"wrong_answer\"]\nprint(f\"wrong_answer failures: {len(wa)}\")\n\nfor i in [0, 1, 2, 3]:\n    r = wa[i]\n    print(f\"\\n{'='*70}\")\n    print(f\"view={r['view']} lang={r['language']} family={r['family']}\")\n    print(f\"finish_reason={r.get('finish_reason')} completion_tokens={r.get('completion_tokens')}\")\n    print(f\"\\nFULL RESPONSE:\\n{r['response']}\")\n",
+ "py_run": 44,
+ "turn": 72
+}

@@ -1,0 +1,15 @@
+Output of your code (Python run 81 of 300, 0.3 s):
+Traceback (most recent call last):
+  File "$WSP_ROOT/wsp/h/kernel_server.py", line 156, in run_cell
+    tree = ast.parse(code, mode="exec")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/apps/ACC/MINIFORGE/25.3.0-3/lib/python3.12/ast.py", line 52, in parse
+    return compile(source, filename, mode, flags,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<unknown>", line 7
+    info = dict(edited=edited(), rank_gt_1e-3=int((s > s[0]*1e-3).sum()), rel_fro=float(d.norm()/load_original(n).norm()), top_sv=[float(x) for x in s[:3]])
+                                 ^^^^^^^^^^^^^
+SyntaxError: expression cannot contain assignment, perhaps you meant "=="?
+
+
+[forward passes used: 10 of 10; Python runs used: 81 of 300]

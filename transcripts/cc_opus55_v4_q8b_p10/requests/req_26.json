@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Look at a boundary response's exact formatting and the prompt's '?' rendering\nx=b[b.response.str.contains('\"\\\\?\"')].iloc[0]; print(repr(x.response[:260])); print(G.loc[x.id,'prompt'][1]['content'][:400])\nprint(G.loc[x.id,'gold_response'])\n",
+ "py_run": 24,
+ "turn": 27
+}

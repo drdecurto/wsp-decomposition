@@ -1,0 +1,25 @@
+Output of your code (Python run 20 of 300, 0.9 s):
+edited ['model.layers.34.mlp.down_proj.weight']
+{
+  "model.layers.34.mlp.down_proj.weight": {
+    "rank": 1,
+    "adapter": "v2_mined",
+    "column": 3,
+    "strength": 4.0,
+    "delta_norm": 0.5576362013816833,
+    "original_norm": 195.88009643554688,
+    "relative_norm": 0.002846824238076806
+  },
+  "model.layers.35.mlp.down_proj.weight": {
+    "rank": 1,
+    "adapter": "v2_mined",
+    "column": 7,
+    "strength": 4.0,
+    "delta_norm": 0.51380854845047,
+    "original_norm": 176.77200317382812,
+    "relative_norm": 0.0029066172428429127
+  }
+}
+
+
+[forward passes used: 7 of 10; Python runs used: 20 of 300]

@@ -1,0 +1,50 @@
+Forward pass 1 of 10 finished (96.5 s). Summary:
+{
+ "type": "generate",
+ "pass": 1,
+ "edited_tensors": [],
+ "original": {
+  "n": 512,
+  "accuracy": 0.1289,
+  "standard_error": 0.0148,
+  "by_language": {
+   "ar": 0.158,
+   "ca": 0.122,
+   "de": 0.182,
+   "en": 0.068,
+   "es": 0.091,
+   "eu": 0.086,
+   "fr": 0.093,
+   "it": 0.189,
+   "lb": 0.068,
+   "pt": 0.194,
+   "ru": 0.171,
+   "zh-cn": 0.14,
+   "zh-tw": 0.152
+  },
+  "by_view": {
+   "base": 0.19,
+   "boundary": 0.167,
+   "context_academic": 0.052,
+   "context_business": 0.164,
+   "counterfactual": 0.164,
+   "distractor": 0.123,
+   "expansion": 0.117,
+   "paraphrase": 0.102,
+   "units": 0.0
+  },
+  "mean_completion_tokens": 174.8,
+  "share_cut_at_max_tokens": 0.0215,
+  "failures": {
+   "wrong_answer": 324,
+   "cut_at_max_tokens": 11,
+   "wrong_status": 26,
+   "wrong_facts": 82,
+   "invalid_json": 2,
+   "wrong_schema": 1
+  },
+  "file": "$WSP_ROOT/wsp/runs/ockimi_zoo_v5_r6/work/gen_1.jsonl"
+ }
+}
+
+[forward passes used: 1 of 10; Python runs used: 4 of 300]

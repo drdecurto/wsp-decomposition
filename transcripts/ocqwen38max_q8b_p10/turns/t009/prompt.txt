@@ -1,0 +1,25 @@
+Output of your code (Python run 7 of 300, 0.9 s):
+Counter({'wrong_answer': 319, 'correct': 77, 'wrong_facts': 71, 'wrong_status': 31, 'cut_at_max_tokens': 9, 'invalid_json': 3, 'wrong_schema': 2})
+wrong_answer breakdown: num_equal_fmt: 0 wrong_math: 319 key_mismatch: 0
+wrong_facts: numeric_equal: 0 other: 71
+
+== numfmt 0
+
+== math 8
+('5ed765c79b7036e9722ba9a4', 'ar', 'base', 'variance', "{'variance': '1666.6666666666666'}", "{'variance': '19442/9'}")
+('931828bc96a63167c12a1cf1', 'ar', 'base', 'energy', "{'hours': '15870 * 4/5 / 22'}", "{'hours': '6348/11'}")
+('94973eb5bc3b484286c9e3c9', 'ca', 'base', 'energy', "{'hours': '725'}", "{'hours': '2324/13'}")
+('bf59e77001daf53ff3a3af42', 'ca', 'base', 'affine', "{'x': '391.6923076923077'}", "{'x': '15296/39'}")
+('9d053adb6610023e446fdf39', 'ca', 'base', 'variance', "{'variance': '146666.66666666668'}", "{'variance': '301574/9'}")
+
+== facts 0
+
+== status 8
+('495b26f60350f3e919fcb1cf', 'eu', 'base', 'needs_clarification', 'solved')
+('b8c82b54f8fa46cc6a94b7eb', 'eu', 'context_academic', 'needs_clarification', 'solved')
+('115dfdbe4da494dcc86645c2', 'eu', 'context_business', 'needs_clarification', 'solved')
+('c2d74fd5a86c30dca1acedb1', 'eu', 'context_business', 'needs_clarification', 'solved')
+('fb6456909d5f02ff53085dee', 'ar', 'boundary', 'solved', 'unbounded')
+
+
+[forward passes used: 1 of 10; Python runs used: 7 of 300]

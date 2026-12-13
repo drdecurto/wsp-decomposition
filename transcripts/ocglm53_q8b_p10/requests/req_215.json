@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Map gen_3 rows to variants by matching prompts; compute per-variant accuracy\nimport json, os, collections\nW='$WSP_ROOT/wsp/runs/ocglm53_q8b_p10/work'\npvm=json.load(open(W+'/pv_meta.json')); pvp=json.load(open(W+'/pv_prompts.json'))\npv_problems=json.load(open(W+'/pv_problems.json'))\ng3=[json.loads(l) for l in open(W+'/gen_3.jsonl')]\nprint('pv_problems sample:',pv_problems[:3])\n# variant from meta order: meta[i] aligns with prompts[i]\nV={}\nfor m,p in zip(pvm,pvp): V[p]=m['v']\n# try match by response order? use prompt content: prompts replace user msg of problem; row order in gen file = order of problems\n# problems file lists ids; each id appears len(variants) times? count\nids=[r['id'] for r in g3]\ncnt=collections.Counter(ids)\nprint('unique ids',len(cnt),'of rows',len(g3))\n# meta entries per id\nmeta_by_id=collections.defaultdict(list)\nfor m in pvm: meta_by_id[m['id']].append(m['v'])\nprint('variants per id:',collections.Counter(len(v) for v in meta_by_id.values()))\nprint('rows per id:',collections.Counter(cnt.values()))\n",
+ "py_run": 209,
+ "turn": 242
+}

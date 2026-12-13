@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Build rank-1 L35 down_proj edit: raw projection check, then scale so the EOS-'}' logit gap rises by +8 at JSON end\nu,mo=lda(list(range(16)))\nraw_e=torch.stack([A[i,end_pos[i]]@u for i in range(16)]); raw_o=torch.cat([A[i,1:end_pos[i]]@u for i in range(16)])\nprint('raw end', raw_e.min().item(), raw_e.mean().item(), 'raw oth', raw_o.min().item(), raw_o.max().item(), raw_o.mean().item())\nH=torch.tensor(H36).float()\nrms_end=torch.stack([H[i,end_pos[i]].pow(2).mean().sqrt() for i in range(16)]).mean()\ng=load_original('model.norm.weight'); lm=load_original('lm_head.weight')\nw=lm[EOS]-lm[92]; vdir=g*w\ngain=(g*vdir).dot(w)/rms_end  # logit-gap change per unit coefficient of vdir\nprint('rms_end',rms_end.item())\n",
+ "py_run": 63,
+ "turn": 70
+}

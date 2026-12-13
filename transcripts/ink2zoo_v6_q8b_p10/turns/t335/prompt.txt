@@ -1,0 +1,17 @@
+Output of your code (Python run 280 of 300, 0.3 s):
+Counter({'}}}': 98, '"}}': 1})
+fixable by trimming trailing braces: 98 / 99
+orig invalid: 1 {
+  "status": "solved",
+  "answer": {
+    "hours": 60
+  },
+  "facts": {
+    "capacity_wh": 8190,
+    "watts": 26,
+    "efficiency": 4/5
+  },
+  "explanation": "A capacidade utiliz?vel da bateria ? calc
+
+
+[forward passes used: 3 of 10; Python runs used: 280 of 300]

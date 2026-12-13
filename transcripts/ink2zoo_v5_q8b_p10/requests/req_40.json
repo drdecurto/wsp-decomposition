@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Find the actual work folder path\nimport os\nfor root in [\"$WSP_ROOT\", \"$SCRATCH\", \".\"]:\n    if os.path.exists(root):\n        print(root, os.listdir(root))\n    else:\n        print(root, \"missing\")\n",
+ "py_run": 39,
+ "turn": 246
+}

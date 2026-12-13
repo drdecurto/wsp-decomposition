@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Locate '\"}}' positions in teacher-forced texts; inspect next-token distribution there (EOS vs '}')\nF6=W+'/fwd_6'; meta6=json.load(open(F6+'/meta.json')); print([k for k in meta6])\nA35=np.load(F6+'/mlp_act_L35.npy',mmap_mode='r'); H36=np.load(F6+'/hidden_L36.npy',mmap_mode='r'); H35=np.load(F6+'/hidden_L35.npy',mmap_mode='r')\nTK=np.load(F6+'/topk_ids.npy'); TL=np.load(F6+'/topk_logprobs.npy'); LP=np.load(F6+'/token_logprobs.npy')\nprint(A35.shape, H36.shape, TK.shape, LP.shape)\nQB=tok.encode('\"}}').ids; BR=tok.encode('}').ids; EOS=tok.token_to_id('<|im_end|>'); print(QB,BR,EOS)\n",
+ "py_run": 50,
+ "turn": 57
+}

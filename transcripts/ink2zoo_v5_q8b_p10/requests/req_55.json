@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Check available memory and size of adapters\nimport os, torch\nprint(os.sysconf('SC_PAGE_SIZE')*os.sysconf('SC_PHYS_PAGES')/1e9, \"GB total\")\ntry:\n    print(os.popen(\"free -g\").read())\nexcept Exception as e:\n    print(e)\n",
+ "py_run": 54,
+ "turn": 261
+}

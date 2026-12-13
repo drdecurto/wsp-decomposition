@@ -1,0 +1,145 @@
+Output of your code (Python run 82 of 300, 0.6 s):
+
+strength -1 correct 12 fails Counter({'wrong_facts': 50, 'wrong_status': 37, 'wrong_answer': 26, None: 12, 'cut_at_max_tokens': 2, 'wrong_schema': 1}) wrong->right 0 right->wrong 0
+transitions [(('wrong_facts', 'wrong_facts'), 50), (('wrong_status', 'wrong_status'), 36), (('wrong_answer', 'wrong_answer'), 26), ((None, None), 12), (('wrong_schema', 'wrong_schema'), 1), (('wrong_facts', 'wrong_status'), 1), (('wrong_status', 'cut_at_max_tokens'), 1), (('wrong_answer', 'cut_at_max_tokens'), 1)]
+null responses 0 question facts 59
+
+strength 0.5 correct 12 fails Counter({'wrong_facts': 50, 'wrong_status': 38, 'wrong_answer': 27, None: 12, 'wrong_schema': 1}) wrong->right 0 right->wrong 0
+transitions [(('wrong_facts', 'wrong_facts'), 50), (('wrong_status', 'wrong_status'), 37), (('wrong_answer', 'wrong_answer'), 27), ((None, None), 12), (('wrong_schema', 'wrong_schema'), 1), (('wrong_facts', 'wrong_status'), 1)]
+null responses 0 question facts 59
+
+strength 1 correct 12 fails Counter({'wrong_facts': 50, 'wrong_status': 37, 'wrong_answer': 27, None: 12, 'wrong_schema': 1, 'invalid_json': 1}) wrong->right 0 right->wrong 0
+transitions [(('wrong_facts', 'wrong_facts'), 50), (('wrong_status', 'wrong_status'), 36), (('wrong_answer', 'wrong_answer'), 27), ((None, None), 12), (('wrong_schema', 'wrong_schema'), 1), (('wrong_status', 'invalid_json'), 1), (('wrong_facts', 'wrong_status'), 1)]
+null responses 0 question facts 58
+
+strength 2 correct 12 fails Counter({'wrong_facts': 51, 'wrong_status': 38, 'wrong_answer': 27, None: 12}) wrong->right 0 right->wrong 0
+transitions [(('wrong_facts', 'wrong_facts'), 51), (('wrong_status', 'wrong_status'), 37), (('wrong_answer', 'wrong_answer'), 27), ((None, None), 12), (('wrong_schema', 'wrong_status'), 1)]
+null responses 0 question facts 60
+
+strength 4 correct 12 fails Counter({'wrong_facts': 50, 'wrong_status': 38, 'wrong_answer': 27, None: 12, 'wrong_schema': 1}) wrong->right 0 right->wrong 0
+transitions [(('wrong_facts', 'wrong_facts'), 50), (('wrong_status', 'wrong_status'), 37), (('wrong_answer', 'wrong_answer'), 27), ((None, None), 12), (('wrong_schema', 'wrong_schema'), 1), (('wrong_facts', 'wrong_status'), 1)]
+null responses 0 question facts 59
+
+FWD directories
+fwd_2 ['hidden_L8.npy', 'hidden_L4.npy', 'mlp_act_L32.npy', 'mlp_act_L20.npy', 'mlp_act_L34.npy', 'hidden_L36.npy', 'hidden_L35.npy', 'topk_ids.npy', 'token_logprobs.npy', 'meta.json', 'mlp_act_L35.npy', 'topk_logprobs.npy', 'mlp_act_L16.npy', 'hidden_L20.npy', 'hidden_L32.npy', 'hidden_L0.npy', 'mlp_act_L28.npy', 'hidden_L24.npy', 'hidden_L28.npy', 'hidden_L34.npy', 'hidden_L12.npy', 'hidden_L16.npy', 'mlp_act_L24.npy']
+{
+ "n_texts": 12,
+ "n_tokens": [
+  354,
+  309,
+  361,
+  372,
+  273,
+  280,
+  262,
+  296,
+  244,
+  237,
+  272,
+  302
+ ],
+ "pool": "all",
+ "files": [
+  "token_logprobs.npy",
+  "topk_ids.npy",
+  "topk_logprobs.npy",
+  "hidden_L0.npy",
+  "hidden_L4.npy",
+  "hidden_L8.npy",
+  "hidden_L12.npy",
+  "hidden_L16.npy",
+  "hidden_L20.npy",
+  "hidden_L24.npy",
+  "hidden_L28.npy",
+  "hidden_L32.npy",
+  "hidden_L34.npy",
+  "hidden_L35.npy",
+  "hidden_L36.npy",
+  "mlp_act_L16.npy",
+  "mlp_act_L20.npy",
+  "mlp_act_L24.npy",
+  "mlp_act_L28.npy",
+  "mlp_act_L32.npy",
+  "mlp_act_L34.npy",
+  "mlp_act_L35.npy"
+ ],
+ "note": "token_logprobs[i, t] = log p(token t+1 | tokens <= t) (length n-1); topk_*[i, t] = top-k next tokens after position t, for every position t < n incl. the last; right-padded"
+}
+fwd_3 ['mlp_act_L32.npy', 'mlp_act_L34.npy', 'hidden_L36.npy', 'hidden_L35.npy', 'topk_ids.npy', 'token_logprobs.npy', 'meta.json', 'mlp_act_L35.npy', 'topk_logprobs.npy', 'hidden_L32.npy', 'hidden_L24.npy', 'hidden_L28.npy', 'hidden_L34.npy']
+{
+ "n_texts": 16,
+ "n_tokens": [
+  427,
+  400,
+  432,
+  403,
+  441,
+  418,
+  527,
+  499,
+  346,
+  317,
+  369,
+  329,
+  365,
+  432,
+  348,
+  322
+ ],
+ "pool": "last",
+ "files": [
+  "token_logprobs.npy",
+  "topk_ids.npy",
+  "topk_logprobs.npy",
+  "hidden_L24.npy",
+  "hidden_L28.npy",
+  "hidden_L32.npy",
+  "hidden_L34.npy",
+  "hidden_L35.npy",
+  "hidden_L36.npy",
+  "mlp_act_L32.npy",
+  "mlp_act_L34.npy",
+  "mlp_act_L35.npy"
+ ],
+ "note": "token_logprobs[i, t] = log p(token t+1 | tokens <= t) (length n-1); topk_*[i, t] = top-k next tokens after position t, for every position t < n incl. the last; right-padded"
+}
+fwd_7 ['mlp_act_L32.npy', 'mlp_act_L34.npy', 'hidden_L36.npy', 'hidden_L35.npy', 'topk_ids.npy', 'token_logprobs.npy', 'meta.json', 'mlp_act_L35.npy', 'topk_logprobs.npy', 'hidden_L32.npy', 'hidden_L28.npy', 'hidden_L34.npy']
+{
+ "n_texts": 16,
+ "n_tokens": [
+  286,
+  262,
+  268,
+  361,
+  302,
+  337,
+  441,
+  418,
+  527,
+  499,
+  346,
+  317,
+  387,
+  351,
+  354,
+  280
+ ],
+ "pool": "all",
+ "files": [
+  "token_logprobs.npy",
+  "topk_ids.npy",
+  "topk_logprobs.npy",
+  "hidden_L28.npy",
+  "hidden_L32.npy",
+  "hidden_L34.npy",
+  "hidden_L35.npy",
+  "hidden_L36.npy",
+  "mlp_act_L32.npy",
+  "mlp_act_L34.npy",
+  "mlp_act_L35.npy"
+ ],
+ "note": "token_logprobs[i, t] = log p(token t+1 | tokens <= t) (length n-1); topk_*[i, t] = top-k next tokens after position t, for every position t < n incl. the last; right-padded"
+}
+
+
+[forward passes used: 8 of 10; Python runs used: 82 of 300]

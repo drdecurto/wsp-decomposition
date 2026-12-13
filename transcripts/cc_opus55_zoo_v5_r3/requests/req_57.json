@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Non-boundary wrong_facts in pass1: what mismatches?\ncnt=collections.Counter(); ex=[]\nfor x in g:\n    if x['failure']!='wrong_facts' or x['view']=='boundary': continue\n    p=parse(x['response']); gold=json.loads(byid[x['id']]['gold_response'])['facts']\n    if not p: continue\n    for k,v in gold.items():\n        pv=p.get('facts',{}).get(k,'MISSING')\n        try: same = (v is None and pv is None) or (v is not None and pv is not None and __import__('fractions').Fraction(str(pv))==__import__('fractions').Fraction(v))\n        except Exception: same=False\n        if not same: cnt[(x['family'],k)]+=1; ex.append((k,v,pv,x['view']))\nprint(cnt.most_common(10)); print(ex[:12])\n",
+ "py_run": 51,
+ "turn": 57
+}

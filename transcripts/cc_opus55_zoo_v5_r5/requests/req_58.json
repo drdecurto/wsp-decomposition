@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Prepare pass 9: plain vs derive prompts forced to '{\\n  \"explanation\": \"' to get contrast at explanation-content start\nP5=json.load(open('tf5_texts.json'))\nt9=[t+'explanation\": \"' for t in P5]\nprint(repr(t9[0][-40:]), repr(t9[300][-60:]))\nprint([tok.decode([x]) for x in tok.encode(t9[0]).ids[-5:]])\njson.dump(t9,open('tf9_texts.json','w'))\n",
+ "py_run": 50,
+ "turn": 58
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Classify s4 wrong answers and key orders\ndef classify(x):\n    try: m=json.loads(x['response'])\n    except: return 'parse'\n    gd=json.loads(byid.loc[x['id'],'gold_response'])['answer']\n    out=[]\n    for k,gv in gd.items():\n        mv=m.get('answer',{}).get(k) if isinstance(m.get('answer'),dict) else None\n        if mv is None: out.append('missing');continue\n        mf=tofr(mv)\n        if mf is None: out.append('expr');continue\n        gf=tofr(gv)\n        out.append('ok' if mf==gf else 'dec_close' if abs(float(mf)-float(gf))<=1e-3*max(1,abs(float(gf))) else 'wrong')\n    return 'expr' if 'expr' in out else 'wrong' if 'wrong' in out else 'dec_close' if 'dec_close' in out else 'missing' if 'missing' in out else 'ok'\nprint(collections.Counter(classify(x) for x in s4 if x['failure']=='wrong_answer'))\nprint(collections.Counter(x['response'][:12].replace('\\n','').replace(' ','') for x in s4).most_common(5))\nfor x in [x for x in s4 if x['failure']=='wrong_answer' and classify(x)=='wrong'][:4]:\n    print(x['response'][:300].replace('\\n','\\\\n'),'| GOLD',json.loads(byid.loc[x['id'],'gold_response'])['answer'])\n",
+ "py_run": 19,
+ "turn": 21
+}

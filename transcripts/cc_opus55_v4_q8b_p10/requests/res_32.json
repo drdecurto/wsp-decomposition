@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "cwd: $WSP_ROOT/wsp/runs/cc_opus55_v4_q8b_p10/work\nkernel vars: ['json', 'os', 'sys', 'math', 'np', 'torch', 'MODEL', 'PRACTICE', 'WORK', 'safe_open', 'Tokenizer', 'NAMES', 'CONFIG', 'tok', 'load_original', 'load', 'edited', 'drop_edit', 'save_edit', 'ZOO', 'pd', 'W', 'glob', 'P', 'p', 'inspect', 'k', 'df', 'r', 'm', 'random', 'rng', 'd', 'groups', 'dev_g', 'conf_g', 'TUNE_F', 'TRANS_F', 'diag', 'dd', 'w', 'langs', 'rows', 'f', 'v', 'x', 'j', 'L', 'c', 'g', 'gold', 'G', 're', 'ans', 'cat', 'a', 's', 'tpl', 'INSTR', 'sol', 'firstkey', 'texts', 'meta', 'u', 'pre', 'cond', 'uu', 'F', 'tk', 'tl', 'M', 'goldfirst', 'gf', 'last', 'TK', 'lp', 'top1', 'glp', 'i', 'ids', 'ls', 'roc_auc_score', 'pi', 'ii', 'H', 'U', 'l', 'h', 'pr', 'pr_i', 'sep', 'auc', 'resp', 'isdec', 'mp', 'aucs', 'Fr', 'tofr', 'cats', 'gr']\nedited: []\n",
+ "seconds": 0.6
+}

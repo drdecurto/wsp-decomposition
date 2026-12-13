@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# How many wrong answers are numerically ~correct (format problem) vs genuinely wrong?\nfrom fractions import Fraction\ndef parse(s):\n    try: return json.loads(s)\n    except: \n        try: return json.loads(s[s.find('{'):s.rfind('}')+1])\n        except: return None\ndef tofloat(v):\n    try: return float(Fraction(str(v)))\n    except: return None\ncat=[]\nfor _,x in G1.iterrows():\n    if x.failure!='wrong_answer': cat.append(x.failure if not x.correct else 'ok'); continue\n    r=parse(x.response); gd=json.loads(x.gold_response)['answer']\n    ok=True; exact_fmt=True\n    for k,v in gd.items():\n        m=r['answer'].get(k) if r and isinstance(r.get('answer'),dict) else None\n        fm,fg=tofloat(m),tofloat(v)\n        if fm is None or fg is None or abs(fm-fg)>1e-6*max(1,abs(fg)): ok=False\n    cat.append('approx_right' if ok else 'wrong_value')\nG1['cat']=cat\nprint(pd.crosstab(G1.family,G1.cat))\n",
+ "py_run": 10,
+ "turn": 11
+}

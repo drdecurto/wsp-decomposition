@@ -1,0 +1,13 @@
+{
+ "type": "forward",
+ "spec": {
+  "type": "teacher_forced",
+  "model": "original",
+  "texts": [
+   "ping"
+  ],
+  "return": {}
+ },
+ "pass": 6,
+ "turn": 360
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: verify raw texts have no appended token (last position predicts Answer for dec rows), then compute per-neuron DLA for (Answer - \u041e\u0442) and (Answer - **) at decision position.\nF3=W+'/fwd_3/'\nmj3=json.load(open(F3+'meta.json')); print(mj3['n_tokens'][:2])\ntid3=np.load(F3+'topk_ids.npy'); tlp3=np.load(F3+'topk_logprobs.npy')\nT=pd.DataFrame(tmeta,columns=['id','lang','kind','last','pos'])\nlp3=np.array(mj3['n_tokens'])-1\ndef p3(i,t):\n    j=lp3[i]; m=tid3[i,j]==t; return float(np.exp(tlp3[i,j][m]).sum())\nfor t,n in [(16141,'pA'),(59527,'pOt'),(334,'pB')]: T[n]=[p3(i,t) for i in range(len(T))]\nprint(T.groupby(['pos','kind'])[['pA','pOt','pB']].mean().round(3))\n",
+ "py_run": 19,
+ "turn": 22
+}

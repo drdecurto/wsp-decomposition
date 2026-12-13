@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Inspect fixable categories: wrong_facts / wrong_status / nodec wrong_answer vs gold\ndef show(f, k=3):\n    xs=[x for x in g if x['failure']==f][:k]\n    for x in xs:\n        print(f, x['view'], x['language'], '\\n M:', x['response'][:260].replace('\\n',' '), '\\n G:', byid[x['id']]['gold_response'][:200])\nshow('wrong_facts'); show('wrong_status')\nnd=[x for x in wa if not re.search(r'\\d\\.\\d', x['response'][x['response'].find('\"answer\"'):])][:4]\nfor x in nd: print('ND',x['view'],'\\n M:',x['response'][-200:],'\\n G:',byid[x['id']]['gold_response'][:120])\nprint(collections.Counter(x['view'] for x in g if x['failure']=='wrong_status'), collections.Counter(x['view'] for x in g if x['correct']))\n",
+ "py_run": 31,
+ "turn": 35
+}

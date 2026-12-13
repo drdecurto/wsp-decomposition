@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "4 probeCV 0.592 |d| 1.21 |h| 19.8 projAUC 0.74\n8 probeCV 0.592 |d| 1.87 |h| 55.9 projAUC 0.736\n12 probeCV 0.592 |d| 2.17 |h| 63.0 projAUC 0.75\n16 probeCV 0.592 |d| 2.37 |h| 72.5 projAUC 0.755\n18 probeCV 0.592 |d| 2.76 |h| 82.6 projAUC 0.745\n20 probeCV 0.592 |d| 3.49 |h| 103.0 projAUC 0.734\n22 probeCV 0.592 |d| 5.01 |h| 129.4 projAUC 0.731\n24 probeCV 0.592 |d| 7.4 |h| 192.7 projAUC 0.733\n26 probeCV 0.592 |d| 10.19 |h| 273.0 projAUC 0.754\n28 probeCV 0.592 |d| 12.71 |h| 338.1 projAUC 0.762\n30 probeCV 0.592 |d| 16.13 |h| 439.4 projAUC 0.714\n32 probeCV 0.592 |d| 19.02 |h| 556.4 projAUC 0.718\n34 probeCV 0.592 |d| 24.91 |h| 716.1 projAUC 0.723\n36 probeCV 0.592 |d| 9.77 |h| 147.8 projAUC 0.699\n",
+ "seconds": 0.9
+}

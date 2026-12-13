@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: tf4_labels contain both slash and non-slash (decimal/int) answer positions; inspect class balance and targets.\nimport json, collections, os\nwork = \"$WSP_ROOT/wsp/runs/ocqwen38max_q8b_p10/work\"\nlabels = json.load(open(work+\"/tf4_labels.json\"))\ncnt = collections.Counter((l.get('class'), l.get('target')) for l in labels)\nprint(cnt)\n# show examples per class\nseen=set()\nfor l in labels:\n    k=(l.get('class'),l.get('target'))\n    if k not in seen:\n        seen.add(k)\n        print(\"\\n\", k, str(l)[:300])\n",
+ "py_run": 57,
+ "turn": 63
+}

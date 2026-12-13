@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "model.layers.31.mlp.down_proj.weight relF 0.00227 retain 0.962\nmodel.layers.22.mlp.gate_proj.weight relF 0.00399 retain 0.949\nmodel.layers.34.mlp.up_proj.weight relF 0.00375 retain 0.949\nmodel.layers.34.mlp.gate_proj.weight relF 0.00406 retain 0.938\nmodel.layers.34.mlp.down_proj.weight relF 0.00219 retain 0.959\nmodel.layers.35.mlp.up_proj.weight relF 0.0039 retain 0.957\nmodel.layers.35.mlp.gate_proj.weight relF 0.00443 retain 0.963\nmodel.layers.35.mlp.down_proj.weight relF 0.00284 retain 0.985\nedited count 8\n",
+ "seconds": 4.8
+}

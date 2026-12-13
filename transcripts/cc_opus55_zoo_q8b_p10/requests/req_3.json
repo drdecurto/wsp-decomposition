@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# cwd is the work folder; inspect notes, stats, zoo\nW='.'\nprint(os.listdir(W))\nif os.path.exists('notes.md'): print(open('notes.md').read()[:3000])\nst=json.load(open('$WSP_ROOT/wsp/practice/stats.json'))\nprint(json.dumps(st)[:1500])\nfor a in ADAPTERS: print(a, ZOO_INFO[a]['description'][:200])\n",
+ "py_run": 3,
+ "turn": 3
+}

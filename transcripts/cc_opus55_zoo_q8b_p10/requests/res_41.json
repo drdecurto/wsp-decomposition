@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "status orig logit~ 50.33399200439453 delta -4.612044811248779\nex orig logit~ 32.221797943115234 delta 1.4215093851089478\nanswer orig logit~ 33.01465606689453 delta 0.012282134965062141\nfacts orig logit~ 25.795146942138672 delta 8.677104949951172\nUP ['facts', ' facts', ' Facts', '??', '.\",\"', '???', ',{\"', \".','\", ')\",\"', '??', '_FACT', \")','\"]\nDOWN [' =', 'status', ' status', ':', 'Status', ' ', ' Status', '_status', ';', '.status', '2', '(status']\n2688 column delta push on status: -0.006190663\n",
+ "seconds": 0.6
+}

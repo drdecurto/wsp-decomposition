@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Analyze adapter consensus structure on the 8 edited tensors: per-adapter agreement and singular spectra\nimport torch, json\nimport numpy as np\nnames = json.load(open('tensor_names.json'))\nedited_names = edited()\nfor full in edited_names:\n    tn = full.replace('model.layers.','').replace('.weight','')\n    deltas = {ad: adapter_delta(ad, full).float() for ad in ADAPTERS}\n    mean_d = torch.stack(list(deltas.values())).mean(0)\n    cos_to_mean = {ad: float(torch.nn.functional.cosine_similarity(deltas[ad].flatten(), mean_d.flatten(), dim=0)) for ad in ADAPTERS}\n    # singular spectrum of mean delta\n    U, S, Vh = torch.linalg.svd(mean_d, full_matrices=False)\n    s2 = S**2\n    total = float(s2.sum())\n    cum = np.cumsum(s2.numpy())/total\n    r16 = float(cum[15]); r32 = float(cum[31]); r64 = float(cum[63])\n    stable_rank = float((S.sum()**0)*0 + (s2.sum()/ (S[0]**2)))\n    print(tn, 'stable_rank=%.1f'%stable_rank, 'var%% r16=%.3f r32=%.3f r64=%.3f'%(r16,r32,r64))\n    out = ', '.join('%s:%.3f'%(k,v) for k,v in sorted(cos_to_mean.items(), key=lambda kv: kv[1]))\n    print('   cos to mean:', out)\n",
+ "py_run": 205,
+ "turn": 236
+}

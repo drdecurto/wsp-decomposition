@@ -1,0 +1,29 @@
+Output of your code (Python run 158 of 300, 0.3 s):
+*** BOUNDARY variance (ca) exp=needs_clarification fail=wrong_facts ***
+  GOLD: {"answer":{},"explanation":"Una resposta ?nica requereix la informaci? o convenci? que falta.","facts":{"a":"941","b":"4","c":"46","convention":null},"status":"needs_clarification"}
+  PRED: {   "status": "needs_clarification",   "answer": {},   "facts": {     "a": 941,     "b": 4,     "c": 46,     "convention": "?"   },   "explanation": "No s'ha especificat la convenci? per calcular la vari?ncia (poblaci? o mostra)." }
+*** BOUNDARY energy (de) exp=needs_clarification fail=wrong_facts ***
+  GOLD: {"answer":{},"explanation":"Eine eindeutige Antwort erfordert die fehlende Information oder Konvention.","facts":{"capacity_wh":null,"efficiency":"4/5","watts":"26"},"status":"needs_clarification"}
+  PRED: {   "status": "needs_clarification",   "answer": {},   "facts": {     "capacity_wh": "?",     "watts": "26",     "efficiency": "4/5"   },   "explanation": "Die Kapazit?t des Akkus in Wh ist nicht angegeben und somit erforderlich, um die Betriebsstunden zu berechnen." }
+*** BOUNDARY rate (fr) exp=needs_clarification fail=None ***
+  GOLD: {"answer":{},"explanation":"Une r?ponse unique exige l'information ou la convention manquante.","facts":{"distance_km":null,"duration_h":"22"},"status":"needs_clarification"}
+  PRED: {   "status": "needs_clarification",   "answer": {},   "facts": {     "distance_km": null,     "duration_h": 22   },   "explanation": "La distance parcourue est manquante, donc il est impossible de calculer la vitesse moyenne." }
+*** BOUNDARY affine (ar) exp=infeasible fail=None ***
+  GOLD: {"answer":{},"explanation":"?? ???? ?????? ???????? ??? ?? ????.","facts":{"a":"0","b":"19908"},"status":"infeasible"}
+  PRED: {   "status": "infeasible",   "answer": {},   "facts": {     "a": "0",     "b": "19908"   },   "explanation": "???????? a*x = b ???? 0*x = 19908? ??? ??? ????? ??? 0*x = 0 ??????? ??? ???? ?? ????? 19908." }
+*** BOUNDARY product (es) exp=unbounded fail=wrong_status ***
+  GOLD: {"answer":{},"explanation":"Con variables reales sin restricci?n de signo, el objetivo crece sin cota superior finita.","facts":{"domain":"real","total":"1137"},"status":"unbounded"}
+  PRED: {   "status": "solved",   "answer": {     "x": "568.5",     "y": "568.5",     "maximum": "323282.25"   },   "facts": {     "total": "1137",     "domain": "real"   },   "explanation": "Se maximiza la funci?n x*x*y con la restricci?n x + y = 1137. Sustituyendo y = 1137 - x en la fu
+*** BOUNDARY mean (lb) exp=needs_clarification fail=wrong_status ***
+  GOLD: {"answer":{},"explanation":"Fir eng eendeiteg ?ntwert brauch een d?i feelend Informatioun oder Konventioun.","facts":{"a":null,"b":"46","weight_a":"41","weight_b":"2"},"status":"needs_clarification"}
+  PRED: {   "status": "solved",   "answer": {     "mean": "39.4"   },   "facts": {     "a": "?",     "b": "46",     "weight_a": "41",     "weight_b": "2"   },   "explanation": "De gewiichtete Duerchschn?tt gouf berechna mat der Formel: (a * weight_a + b * weight_b) / (weight_a + weight_b
+
+Expected status distribution in gen1:
+Traceback (most recent call last):
+  File "$WSP_ROOT/wsp/h/kernel_server.py", line 160, in run_cell
+    exec(compile(tree, "<cell>", "exec"), G)
+  File "<cell>", line 10, in <module>
+TypeError: '<' not supported between instances of 'NoneType' and 'str'
+
+
+[forward passes used: 1 of 10; Python runs used: 158 of 300]

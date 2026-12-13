@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "12 [('rate', 'distractor'), ('product', 'counterfactual'), ('affine', 'context_academic'), ('energy', 'distractor'), ('mean', 'paraphrase'), ('variance', 'base'), ('rate', 'boundary'), ('product', 'distractor'), ('affine', 'boundary'), ('energy', 'boundary'), ('mean', 'boundary'), ('variance', 'boundary')]\n",
+ "seconds": 0.6
+}

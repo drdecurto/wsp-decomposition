@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json\nids = [it['id'] for it in json.load(open('tf_items.json'))]\ngold = {}\nfor l in open('$WSP_ROOT/wsp/practice_v2/practice.jsonl'):\n    r = json.loads(l)\n    if r['id'] in set(ids):\n        gold[r['id']] = r\nwrong = {i: (gold[i]['family'], gold[i]['view'], gold[i]['language']) for i in ids}\n# check response lengths and failure modes in gen_1 for lanugage\nfrom collections import Counter, defaultdict\nrows = [json.loads(l) for l in open('gen_1.jsonl')]\nprint(Counter(r['language'] for r in rows if r['failure']=='cut_at_max_tokens'))\n# response length by family\nby = defaultdict(list)\nfor r in rows:\n    by[r['family']].append(r['completion_tokens'])\nfor k,v in by.items():\n    print(k, round(sum(v)/len(v),1))\n",
+ "py_run": 72,
+ "turn": 149
+}

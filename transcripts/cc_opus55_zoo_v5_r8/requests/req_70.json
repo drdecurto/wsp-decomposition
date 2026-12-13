@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# What do fwd_2 / fwd_4 contain?\nfor d in ['fwd_2','fwd_4']:\n    print(d, os.listdir(W+'/'+d))\n    m=json.load(open(W+f'/{d}/meta.json')); print(str(m)[:600])\nprint(str(json.load(open(W+'/tf4_info.json')))[:600])\n",
+ "py_run": 64,
+ "turn": 70
+}

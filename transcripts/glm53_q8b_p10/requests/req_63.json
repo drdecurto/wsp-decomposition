@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Look at what \"wrong_answer\" failures actually look like\nimport json\n\nWORK = \"$WSP_ROOT/wsp/runs/glm53_q8b_p10/work\"\n\nwith open(f\"{WORK}/gen_1.jsonl\") as f:\n    data = [json.loads(l) for l in f]\n\nwrong_answer = [d for d in data if d.get(\"failure\") == \"wrong_answer\"]\nprint(f\"wrong_answer failures: {len(wrong_answer)}\")\n\n# Show 5 examples of wrong_answer in detail  \nfor i, d in enumerate(wrong_answer[:5]):\n    print(f\"\\n{'='*60}\")\n    print(f\"Example {i+1}: id={d['id']}, family={d['family']}, lang={d['language']}\")\n    print(f\"Expected status: {d['expected_status']}\")\n    print(f\"Response: {d['response'][:600]}\")\n",
+ "py_run": 60,
+ "turn": 105
+}

@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "6 |inc| 1.07 rel 0.0039\n10 |inc| 2.99 rel 0.007\n14 |inc| 4.02 rel 0.0087\n18 |inc| 7.94 rel 0.0126\n22 |inc| 23.48 rel 0.018\n26 |inc| 48.54 rel 0.0248\n['model.layers.10.mlp.down_proj.weight', 'model.layers.14.mlp.down_proj.weight', 'model.layers.18.mlp.down_proj.weight', 'model.layers.22.mlp.down_proj.weight', 'model.layers.26.mlp.down_proj.weight', 'model.layers.6.mlp.down_proj.weight']\n201\n",
+ "seconds": 3.0
+}

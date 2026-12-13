@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "PROMPT STRUCTURE: <class 'list'> ['system', 'user']\n--- SYSTEM:\nSolve the problem using the stated assumptions. Return only JSON with status, answer, facts, and explanation. Copy the interpreted facts into facts. Use exact rational strings for numbers. If essential information is missing, use needs_clarification; if no feasible solution exists, infeasible; if the objective has no finite maximum, unbounded. Otherwise use solved. Explain briefly in English. Missing fields are shown as ?. For non-solved statuses answer must be {}.\n--- USER (first 700):\nSolve a*x=b over the reals: a=9, b=76523. Return a unique x, or identify that no unique solution is determined.\nJSON answer keys: x. JSON facts keys: a, b.\nCanonical facts units: km, h, Wh, W. Missing facts: null.\n--- GOLD: {\"answer\":{\"x\":\"76523/9\"},\"explanation\":\"The result follows from the stated data and constraints.\",\"facts\":{\"a\":\"9\",\"b\":\"76523\"},\"status\":\"solved\"}\n",
+ "seconds": 0.9
+}

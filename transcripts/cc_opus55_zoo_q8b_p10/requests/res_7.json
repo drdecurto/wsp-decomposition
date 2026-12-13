@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "512 {'mean': 105, 'variance': 103, 'product': 92, 'energy': 77, 'rate': 76, 'affine': 59} {'context_business': 64, 'paraphrase': 64, 'counterfactual': 64, 'expansion': 64, 'boundary': 64, 'distractor': 64, 'base': 64, 'context_academic': 64}\n",
+ "seconds": 0.6
+}

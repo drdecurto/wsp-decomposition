@@ -1,0 +1,9 @@
+Output of your code (Python run 18 of 300, 0.6 s):
+practice stratified 944
+practice final 984 Counter({'product': 166, 'energy': 165, 'rate': 164, 'affine': 163, 'mean': 163, 'variance': 163})
+Counter({'context_business': 128, 'context_academic': 125, 'counterfactual': 124, 'expansion': 123, 'boundary': 122, 'base': 121, 'distractor': 121, 'paraphrase': 120})
+total 1024
+wrote tf_items2.json 1024
+
+
+[forward passes used: 2 of 10; Python runs used: 18 of 300]

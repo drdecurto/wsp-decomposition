@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json\nzoo = json.load(open(\"$WSP_ROOT/wsp/zoo8b/zoo.json\"))\nfor k,v in zoo.items():\n    print(k, \"|\", v.get(\"description\",\"\")[:300])\n    print()\n",
+ "py_run": 65,
+ "turn": 76
+}

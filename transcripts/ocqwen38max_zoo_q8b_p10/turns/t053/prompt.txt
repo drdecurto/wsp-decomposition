@@ -1,0 +1,17 @@
+Output of your code (Python run 49 of 300, 4.2 s):
+adapters used: ['v2_mined', 'v2_mined_s1', 'v2_mined_s2', 'v2_random', 'v2_random_s1', 'v2_random_s2', 'v3_mined', 'v3_random', 'v4c_8b_s1', 'v4c_8b_s2', 'v4c_8b_s3']
+dropped model.layers.29.mlp.gate_proj.weight
+dropped model.layers.30.mlp.up_proj.weight
+dropped model.layers.32.mlp.up_proj.weight
+model.layers.35.mlp.gate_proj.weight: used 11 adapters, avg_delta_norm=0.9019, rel=0.004675
+model.layers.30.self_attn.o_proj.weight: used 11 adapters, avg_delta_norm=0.4801, rel=0.004398
+model.layers.22.mlp.gate_proj.weight: used 11 adapters, avg_delta_norm=0.8135, rel=0.004394
+model.layers.34.mlp.gate_proj.weight: used 11 adapters, avg_delta_norm=0.8184, rel=0.004358
+model.layers.35.self_attn.o_proj.weight: used 11 adapters, avg_delta_norm=0.4472, rel=0.004268
+model.layers.35.mlp.up_proj.weight: used 11 adapters, avg_delta_norm=0.8331, rel=0.004133
+model.layers.34.mlp.up_proj.weight: used 11 adapters, avg_delta_norm=0.8249, rel=0.004014
+model.layers.30.mlp.gate_proj.weight: used 11 adapters, avg_delta_norm=0.8480, rel=0.004419
+edited now: ['model.layers.22.mlp.gate_proj.weight', 'model.layers.30.mlp.gate_proj.weight', 'model.layers.30.self_attn.o_proj.weight', 'model.layers.34.mlp.gate_proj.weight', 'model.layers.34.mlp.up_proj.weight', 'model.layers.35.mlp.gate_proj.weight', 'model.layers.35.mlp.up_proj.weight', 'model.layers.35.self_attn.o_proj.weight']
+
+
+[forward passes used: 2 of 10; Python runs used: 49 of 300]

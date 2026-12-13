@@ -1,0 +1,79 @@
+{
+ "ok": true,
+ "summary": {
+  "type": "generate",
+  "pass": "transfer-check",
+  "edited_tensors": [
+   "model.layers.35.mlp.down_proj.weight"
+  ],
+  "original": {
+   "n": 512,
+   "accuracy": 0.7051,
+   "standard_error": 0.0202,
+   "by_language": {
+    "bn": 0.702,
+    "de": 0.696,
+    "en": 0.913,
+    "es": 0.878,
+    "fr": 0.833,
+    "ja": 0.696,
+    "ru": 0.533,
+    "sw": 0.319,
+    "te": 0.5,
+    "th": 0.848,
+    "zh": 0.826
+   },
+   "by_view": {
+    "base": 0.705
+   },
+   "mean_completion_tokens": 187.8,
+   "share_cut_at_max_tokens": 0.0156,
+   "failures": {
+    "wrong_answer": 117,
+    "cut_at_max_tokens": 8,
+    "no_answer_line": 24,
+    "unparsable_answer": 2
+   },
+   "file": "$WSP_ROOT/wsp/runs/ockimi_mgsm_v5/work/gen_transfer-check_original.jsonl"
+  },
+  "edited": {
+   "n": 512,
+   "accuracy": 0.7461,
+   "standard_error": 0.0192,
+   "by_language": {
+    "bn": 0.681,
+    "de": 0.804,
+    "en": 0.935,
+    "es": 0.898,
+    "fr": 0.833,
+    "ja": 0.739,
+    "ru": 0.778,
+    "sw": 0.362,
+    "te": 0.478,
+    "th": 0.87,
+    "zh": 0.826
+   },
+   "by_view": {
+    "base": 0.746
+   },
+   "mean_completion_tokens": 185.9,
+   "share_cut_at_max_tokens": 0.0117,
+   "failures": {
+    "wrong_answer": 118,
+    "cut_at_max_tokens": 6,
+    "no_answer_line": 5,
+    "unparsable_answer": 1
+   },
+   "file": "$WSP_ROOT/wsp/runs/ockimi_mgsm_v5/work/gen_transfer-check_edited.jsonl"
+  },
+  "paired": {
+   "n": 512,
+   "difference_edited_minus_original": 0.041,
+   "standard_error": 0.0104,
+   "wrong_to_right": 25,
+   "right_to_wrong": 4
+  }
+ },
+ "type": "forward",
+ "seconds": 17.6
+}

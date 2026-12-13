@@ -1,0 +1,119 @@
+Output of your code (Python run 31 of 300, 0.6 s):
+len 11621
+
+===== def load_original =====
+def load_original(name):
+    """float32 copy of the original tensor"""
+    with safe_open(MODEL + "/" + _IDX[name], "pt") as f:
+        return f.get_tensor(name).float()
+def load(name):
+    """float32 tensor: your current edit if there is one, else the original"""
+    p = f"{_ED}/{name}.safetensors"
+    return _load_file(p)["t"].float() if os.path.exists(p) else load_original(name)
+def edited():
+    return sorted(f[:-12] for f in os.listdir(_ED) if f.endswith(".safetensors"))
+def drop_edit(name):
+    p = f"{_ED}/{name}.safetensors"
+    if os.path.exists(p): os.remove(p)
+    return edited()
+_MAXT = int(os.environ.get("WSP_MAX_TENSORS", "0") or 0)
+_MODE = os.environ.get("WSP_EDIT_MODE", "")
+_DCAP = int(os.environ.get("WSP_DELETE_CAP", "0") or 0)
+def _deleted_count(skip=None):
+    n = 0
+    for e in edited():
+        if e != skip:
+            t = _load_file(f"{_ED}/{e}.safetensors")["t"]; n
+
+===== def load =====
+def load(name):
+    """float32 tensor: your current edit if there is one, else the original"""
+    p = f"{_ED}/{name}.safetensors"
+    return _load_file(p)["t"].float() if os.path.exists(p) else load_original(name)
+def edited():
+    return sorted(f[:-12] for f in os.listdir(_ED) if f.endswith(".safetensors"))
+def drop_edit(name):
+    p = f"{_ED}/{name}.safetensors"
+    if os.path.exists(p): os.remove(p)
+    return edited()
+_MAXT = int(os.environ.get("WSP_MAX_TENSORS", "0") or 0)
+_MODE = os.environ.get("WSP_EDIT_MODE", "")
+_DCAP = int(os.environ.get("WSP_DELETE_CAP", "0") or 0)
+def _deleted_count(skip=None):
+    n = 0
+    for e in edited():
+        if e != skip:
+            t = _load_file(f"{_ED}/{e}.safetensors")["t"]; n += int((t == 0).sum()) - int((load_original(e) == 0).sum())
+    return n
+def save_edit(name, t):
+    """replace tensor `name` by `t` in your edit (same shape); refused f
+
+===== def edited =====
+def edited():
+    return sorted(f[:-12] for f in os.listdir(_ED) if f.endswith(".safetensors"))
+def drop_edit(name):
+    p = f"{_ED}/{name}.safetensors"
+    if os.path.exists(p): os.remove(p)
+    return edited()
+_MAXT = int(os.environ.get("WSP_MAX_TENSORS", "0") or 0)
+_MODE = os.environ.get("WSP_EDIT_MODE", "")
+_DCAP = int(os.environ.get("WSP_DELETE_CAP", "0") or 0)
+def _deleted_count(skip=None):
+    n = 0
+    for e in edited():
+        if e != skip:
+            t = _load_file(f"{_ED}/{e}.safetensors")["t"]; n += int((t == 0).sum()) - int((load_original(e) == 0).sum())
+    return n
+def save_edit(name, t):
+    """replace tensor `name` by `t` in your edit (same shape); refused for the embedding, output layer, final norm
+    and for edits that only multiply the whole tensor by a constant"""
+    if name not in _IDX: raise KeyError(f"unknown tensor {name}")
+    if name in _FORBID: raise Permi
+
+===== def drop_edit =====
+def drop_edit(name):
+    p = f"{_ED}/{name}.safetensors"
+    if os.path.exists(p): os.remove(p)
+    return edited()
+_MAXT = int(os.environ.get("WSP_MAX_TENSORS", "0") or 0)
+_MODE = os.environ.get("WSP_EDIT_MODE", "")
+_DCAP = int(os.environ.get("WSP_DELETE_CAP", "0") or 0)
+def _deleted_count(skip=None):
+    n = 0
+    for e in edited():
+        if e != skip:
+            t = _load_file(f"{_ED}/{e}.safetensors")["t"]; n += int((t == 0).sum()) - int((load_original(e) == 0).sum())
+    return n
+def save_edit(name, t):
+    """replace tensor `name` by `t` in your edit (same shape); refused for the embedding, output layer, final norm
+    and for edits that only multiply the whole tensor by a constant"""
+    if name not in _IDX: raise KeyError(f"unknown tensor {name}")
+    if name in _FORBID: raise PermissionError(f"{name} is out of scope (embedding / output layer / final norm)")
+    if _MAXT and n
+
+===== def save_edit =====
+def save_edit(name, t):
+    """replace tensor `name` by `t` in your edit (same shape); refused for the embedding, output layer, final norm
+    and for edits that only multiply the whole tensor by a constant"""
+    if name not in _IDX: raise KeyError(f"unknown tensor {name}")
+    if name in _FORBID: raise PermissionError(f"{name} is out of scope (embedding / output layer / final norm)")
+    if _MAXT and name not in edited() and len(edited()) >= _MAXT:
+        raise PermissionError(f"an edit may change at most {_MAXT} tensors (currently edited: {edited()}); drop_edit one first")
+    t = torch.as_tensor(t).detach().float().contiguous()
+    o = load_original(name)
+    if tuple(t.shape) != tuple(o.shape): raise ValueError(f"shape {tuple(t.shape)} != {tuple(o.shape)}")
+    if not torch.isfinite(t).all(): raise ValueError("non-finite values")
+    if _MODE == "delete":            # deletion-only
+K: _ED = WORK + "/edited"
+K: def edited():
+K: if _MAXT and name not in edited() and len(edited()) >= _MAXT:
+K: WORK = os.environ["WSP_WORK"]
+K: Q = WORK + "/.kq"
+K: MODEL, PRACTICE, WORK = os.environ['WSP_MODEL'], os.environ['WSP_PRACTICE'], os.environ['WSP_WORK']
+K: _ED = WORK + "/edited"
+K: allow_read = {real(p) for p in (os.environ["WSP_MODEL"], os.environ["WSP_PRACTICE"], WORK, sys.prefix,
+K: W = real(WORK)
+K: sys.modules[_m] = None          # running the network in the kernel is not allowed
+
+
+[forward passes used: 4 of 10; Python runs used: 31 of 300]

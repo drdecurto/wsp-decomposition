@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "base 0.062 3 / 48\nboundary 0.125 6 / 48\ncontext_academic 0.125 6 / 48\ncontext_business 0.083 4 / 48\ncounterfactual 0.146 7 / 48\ndistractor 0.104 5 / 48\nexpansion 0.208 10 / 48\nparaphrase 0.125 6 / 48\nunits 0.000 0 / 16\n\naffine 0.391\nenergy 0.014\nmean 0.000\nproduct 0.000\nrate 0.292\nvariance 0.000\n",
+ "seconds": 0.3
+}

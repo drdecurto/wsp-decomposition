@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Check kernel state (TPL) and tokenization around the facts value for missing slot\nprint('TPL' in globals())\nif 'TPL' in globals(): print(repr(TPL[:300]))\nx=[x for x in g if x['view']=='boundary' and '\"?\"' in x['response']][0]\nr=x['response']; i=r.find('\"?\"')\nseg=r[i-30:i+10]; ids=tok.encode(seg).ids\nprint([tok.decode([t]) for t in ids])\nprint([tok.decode([t]) for t in tok.encode('    \"c\": null,\\n').ids], tok.encode(': null').ids, tok.encode(': \"').ids)\n",
+ "py_run": 35,
+ "turn": 39
+}

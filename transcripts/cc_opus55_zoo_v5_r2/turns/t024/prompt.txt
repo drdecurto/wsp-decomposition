@@ -1,0 +1,7 @@
+Output of your code (Python run 20 of 300, 0.6 s):
+token_logprobs[i, t] = log p(token t+1 | tokens <= t) (length n-1); topk_*[i, t] = top-k next tokens after position t, for every position t < n incl. the last; right-padded
+P1 [('\n\n', 256)] mean logp answer/facts/ex [0. 0. 0.]
+P2 [('\n\n', 256)] mean logp answer/facts/ex [0. 0. 0.]
+
+
+[forward passes used: 3 of 10; Python runs used: 20 of 300]

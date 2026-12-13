@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Check current state: work folder, notes, and environment\nimport os, json\nw = \"$WSP_ROOT/wsp/runs/ink2zoo_v5_q8b_p10/work\"\nprint(os.path.exists(w))\nprint(os.listdir(w) if os.path.exists(w) else \"missing\")\n",
+ "py_run": 23,
+ "turn": 81
+}

@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "'{\"'            -> token ids: [4913] (['{\"'])\n'{\\n'           -> token ids: [515] (['{\\n'])\n'facts'         -> token ids: [68053] (['facts'])\n'status'        -> token ids: [2829] (['status'])\n'answer'        -> token ids: [9217] (['answer'])\n'explanation'   -> token ids: [327, 35890] (['ex', 'planation'])\n' {\"'           -> token ids: [5212] ([' {\"'])\n'  \"'           -> token ids: [220, 330] ([' ', ' \"'])\n'null'          -> token ids: [2921] (['null'])\n'?'             -> token ids: [30] (['?'])\n",
+ "seconds": 0.6
+}

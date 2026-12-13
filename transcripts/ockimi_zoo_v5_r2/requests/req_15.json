@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Test whether the adapters' common improvement is concentrated in a small set of tensors by measuring dense gold log-probability changes.\n# Select a compact, balanced teacher-forced set covering families, views, and languages.\nrng=random.Random(12345)\n# use 256 practice rows, balanced family and view, with varied languages\npool=[r for r in tune if r['view']!='units']\nby=collections.defaultdict(list)\nfor r in pool: by[(r['family'],r['view'])].append(r)\ntf=[]\nfor k in sorted(by):\n    rng.shuffle(by[k]); tf.extend(by[k][:5])\n# fill/trim to 256\nrng.shuffle(tf); tf=tf[:256]\nitems=[{'id':r['id'],'completion':'gold'} for r in tf]\njson.dump(items,open('tf256_items.json','w'))\nprint('tf',len(items),collections.Counter(r['family'] for r in tf),collections.Counter(r['view'] for r in tf))\n# Print available forward output dirs for orientation.\nprint('existing fwd dirs',glob.glob('fwd_*'))\n",
+ "py_run": 11,
+ "turn": 15
+}

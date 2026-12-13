@@ -1,0 +1,14 @@
+Output of your code (Python run 28 of 300, 0.6 s):
+n paired: 440
+orig acc 0.2068  edited acc 0.2091  delta +0.0023  SE 0.0039
+wrong->right 2  right->wrong 1  net 1
+BY FAMILY:
+Traceback (most recent call last):
+  File "$WSP_ROOT/wsp/h/kernel_server.py", line 186, in run_cell
+    exec(compile(tree, "<cell>", "exec"), G)
+  File "<cell>", line 23, in <module>
+  File "<cell>", line 19, in by
+IndexError: only integers, slices (`:`), ellipsis (`...`), numpy.newaxis (`None`) and integer or boolean arrays are valid indices
+
+
+[forward passes used: 4 of 10; Python runs used: 28 of 300]

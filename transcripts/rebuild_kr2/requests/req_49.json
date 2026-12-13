@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Identify the output subspace recipe by comparing candidate U to simple LoRA-factor bases.\nname=targets[0]\nz=torch.load(WORK+'/candidate_svnorm/'+name+'.pt',map_location='cpu',weights_only=True)\nUc=z['U']\nB0,A0,s0=adapter_factors('v2_mined',name)\n# Gram projection diagnostics for candidate columns against individual adapter Bs and raw delta SVDs\nfor a in ['v2_mined','v4_mined','v4c_mined','v4_mined_low','v4c_mined_low','v4_mined_s42','v4c_mined_s42']:\n    B,A,s=adapter_factors(a,name)\n    u,sv,v=torch.linalg.svd((s*(B@A)).float(),full_matrices=False)\n    print(a,'B norm proj',float((B.T@Uc).norm()),'B percol norm',float((B.T@Uc).norm(dim=0)).tolist(), 'deltaU8 proj',float((u[:,:8].T@Uc).norm()),'deltaU16 proj',float((u[:,:16].T@Uc).norm()))\n# Find all actual adapter file names\nimport glob,os\nprint('files',glob.glob(ZOO+'/*')[:30])\nprint('ZOO',ZOO)\n# candidate U singular values against SVD of raw base LoRA B\nuB,sB,vB=torch.linalg.svd(B0.float(),full_matrices=False)\nprint('B0 sv',sB.tolist())\nprint('proj B0 all',float((uB.T@Uc).norm()),'per dim squared',((uB.T@Uc)**2).sum(dim=1).tolist())\n# candidate U may be SVD of covariance from random normal filters, or QR of first 8 B columns\nqB,_=torch.linalg.qr(B0[:,:8].float())\nprint('QR first8 B projection',float((qB.T@Uc).norm()))\n",
+ "py_run": 49,
+ "turn": 73
+}

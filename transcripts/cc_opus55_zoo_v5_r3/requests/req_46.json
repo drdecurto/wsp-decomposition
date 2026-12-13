@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Find 'missing-slot detector' neurons: high mean act on miss, low on pres; report selectivity (d') and current DLA to (\"? - null)\ncand=[]\nmk=(meta.kind=='miss').values; pk=~mk\nfor l in range(26,36):\n    A=np.load(F+f'mlp_act_L{l}.npy')\n    W=load_original(f'model.layers.{l}.mlp.down_proj.weight').numpy()\n    wr=W.T@r\n    mm=A[mk].mean(0); pm=A[pk].mean(0); sd=np.sqrt(0.5*(A[mk].var(0)+A[pk].var(0)))+1e-3\n    d=(mm-pm)/sd\n    for j in np.argsort(-np.abs(d))[:6]:\n        cand.append((l,j,round(float(d[j]),2),round(float(mm[j]),3),round(float(pm[j]),3), round(float(np.abs(A[pk][:,j]).max()),3), round(float(wr[j]*mm[j]/rmsp.mean()),3)))\ncdf=pd.DataFrame(cand,columns=['L','j','dprime','miss','pres','pres_absmax','dla_miss'])\nprint(cdf.sort_values('dprime',key=abs,ascending=False).head(30).to_string())\n",
+ "py_run": 41,
+ "turn": 46
+}

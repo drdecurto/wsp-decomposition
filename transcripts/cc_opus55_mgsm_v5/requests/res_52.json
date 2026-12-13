@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "34 228 act 38.2 Answer -4.61 rank 151926 ?? -0.61 ** -0.01 mean -0.003 std 0.18 top [' response', ' r?', ' Response', 'response', ' responses']\n35 3300 act -43.8 Answer -4.22 rank 151922 ?? -0.48 ** -0.01 mean -0.061 std 0.18 top ['?', '?', '?', '??', '?']\n32 1139 act 15.9 Answer -0.07 rank 117609 ?? -0.08 ** 1.31 mean -0.021 std 0.08 top ['**', '*', '**,', '*[', '*.']\n31 6300 act 7.0 Answer -0.01 rank 61774 ?? -0.0 ** 1.19 mean -0.019 std 0.04 top ['**', ' **', '**,', ')**', '**(']\n",
+ "seconds": 0.6
+}

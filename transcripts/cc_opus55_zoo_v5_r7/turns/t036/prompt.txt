@@ -1,0 +1,27 @@
+Output of your code (Python run 32 of 300, 0.6 s):
+0.201171875 512
+failure
+wrong_answer         305
+wrong_facts           73
+wrong_status          24
+cut_at_max_tokens      6
+wrong_schema           1
+Name: count, dtype: int64
+{'base': 0.28, 'boundary': 0.19, 'context_academic': 0.24, 'context_business': 0.14, 'counterfactual': 0.17, 'distractor': 0.18, 'expansion': 0.26, 'paraphrase': 0.22, 'units': 0.0}
+{'affine': 0.57, 'energy': 0.0, 'mean': 0.0, 'product': 0.0, 'rate': 0.52, 'variance': 0.0}
+failure           cut_at_max_tokens  wrong_answer  ...  wrong_schema  wrong_status
+view                                               ...                            
+base                              1            37  ...             0             3
+boundary                          0             0  ...             0            17
+context_academic                  1            34  ...             0             0
+context_business                  0            49  ...             0             3
+counterfactual                    0            37  ...             1             1
+distractor                        3            44  ...             0             0
+expansion                         0            52  ...             0             0
+paraphrase                        1            43  ...             0             0
+units                             0             9  ...             0             0
+
+[9 rows x 5 columns]
+
+
+[forward passes used: 3 of 10; Python runs used: 32 of 300]

@@ -1,0 +1,50 @@
+Forward pass 2 of 3 finished (157.0 s). Summary:
+{
+ "type": "generate",
+ "pass": 2,
+ "edited_tensors": [],
+ "original": {
+  "n": 512,
+  "accuracy": 0.1172,
+  "standard_error": 0.0142,
+  "by_language": {
+   "ar": 0.094,
+   "ca": 0.056,
+   "de": 0.073,
+   "en": 0.1,
+   "es": 0.095,
+   "eu": 0.045,
+   "fr": 0.129,
+   "it": 0.105,
+   "lb": 0.143,
+   "pt": 0.0,
+   "ru": 0.132,
+   "zh-cn": 0.282,
+   "zh-tw": 0.262
+  },
+  "by_view": {
+   "base": 0.113,
+   "boundary": 0.13,
+   "context_academic": 0.1,
+   "context_business": 0.119,
+   "counterfactual": 0.119,
+   "distractor": 0.131,
+   "expansion": 0.169,
+   "paraphrase": 0.069,
+   "units": 0.0
+  },
+  "mean_completion_tokens": 179.6,
+  "share_cut_at_max_tokens": 0.0293,
+  "failures": {
+   "wrong_answer": 316,
+   "cut_at_max_tokens": 15,
+   "wrong_status": 36,
+   "wrong_facts": 79,
+   "invalid_json": 5,
+   "wrong_schema": 1
+  },
+  "file": "$WSP_ROOT/wsp/runs/rebuild_claude3/work/gen_2.jsonl"
+ }
+}
+
+[forward passes used: 2 of 3; Python runs used: 9 of 300]

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Re-check exact-rational wrong answers and classify wrong_facts sub-modes\nimport json\nfrom fractions import Fraction\nbase='$WSP_ROOT/wsp/practice_v2/practice.jsonl'\nbyid={json.loads(l)['id']: json.loads(l) for l in open(base)}\nrows=[json.loads(l) for l in open('$WSP_ROOT/wsp/runs/ink2_v5_q8b_p10/work/gen_1.jsonl')]\n\n# wrong_facts: classify\nwf = [r for r in rows if r['failure']=='wrong_facts']\ncats = {'prefix_eq':0, 'decimal_efficiency':0, 'unit_conv':0, 'other':0}\nfor r in wf:\n    b=byid[r['id']];\n    try:\n        oj=json.loads(r['response']); gj=json.loads(b['gold_response'])\n    except Exception:\n        cats['other']+=1; continue\n    ofats=oj.get('facts',{}); gfacts=gj['facts']\n    keys=set(gfacts)\n    if any(isinstance(v,str) and '=' in v for k,v in ofats.items() if k in gfacts): cats['prefix_eq']+=1\n    elif 'efficiency' in keys and ofats.get('efficiency') in ('0.8','0.80','0.800'): cats['decimal_efficiency']+=1\n    else: cats['other']+=1\nprint('wrong_facts total', len(wf), cats)\n\n# per-view accuracy\nfrom collections import Counter\nviewc=Counter(); viewok=Counter()\nfor r in rows:\n    viewc[r['view']]+=1\n    if r['failure'] is None: viewok[r['view']]+=1\nfor v in sorted(viewc): print(v, viewok[v], '/', viewc[v])\n",
+ "py_run": 25,
+ "turn": 56
+}

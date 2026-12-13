@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json, os\nwork = \"$WSP_ROOT/wsp/runs/ink_v5_q8b_p10/work\"\nwith open(os.path.join(work,\"sample_ids.json\")) as f: ids = json.load(f)[:8]\nitems = []\nwith open(\"$WSP_ROOT/wsp/practice_v2/practice.jsonl\") as f:\n    for line in f:\n        r=json.loads(line)\n        if r[\"id\"] in ids and r[\"split\"]==\"practice\":\n            items.append({\"id\":r[\"id\"],\"completion\":\"gold\"})\n            if len(items)>=8: break\nwith open(os.path.join(work,\"gold_items.json\"),\"w\") as f: json.dump(items,f)\nprint(\"items\", len(items))\n",
+ "py_run": 9,
+ "turn": 11
+}

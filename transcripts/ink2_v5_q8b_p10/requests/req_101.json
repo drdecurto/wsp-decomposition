@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import os\ncands = [\"runs/ink2_v5_q8b_p10/work\", \"$WSP_ROOT/wsp/h/runs/ink2_v5_q8b_p10/work\"]\nfor c in cands:\n    print(repr(c), os.path.isdir(c))\nprint(os.getcwd())\nprint(os.listdir(\".\"))\n",
+ "py_run": 99,
+ "turn": 277
+}

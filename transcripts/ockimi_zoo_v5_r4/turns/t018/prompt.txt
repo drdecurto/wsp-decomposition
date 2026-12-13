@@ -1,0 +1,14 @@
+Output of your code (Python run 12 of 300, 122.8 s):
+model.layers.35.mlp.down_proj.weight r1energy 0.86 relF 0.00703 cos seed [0.802 0.677 0.735] recipe [0.326 0.288 0.447]
+model.layers.24.mlp.down_proj.weight r1energy 0.861 relF 0.00633 cos seed [0.696 0.702 0.799] recipe [0.252 0.216 0.314]
+model.layers.22.mlp.down_proj.weight r1energy 0.807 relF 0.00547 cos seed [0.716 0.67  0.703] recipe [0.264 0.229 0.373]
+model.layers.23.mlp.down_proj.weight r1energy 0.805 relF 0.00571 cos seed [0.702 0.73  0.654] recipe [0.287 0.261 0.331]
+model.layers.31.mlp.down_proj.weight r1energy 0.841 relF 0.00501 cos seed [0.724 0.69  0.719] recipe [0.355 0.321 0.459]
+model.layers.17.mlp.down_proj.weight r1energy 0.846 relF 0.00481 cos seed [0.671 0.743 0.692] recipe [0.291 0.276 0.398]
+model.layers.21.mlp.down_proj.weight r1energy 0.794 relF 0.00521 cos seed [0.607 0.663 0.761] recipe [0.215 0.21  0.256]
+model.layers.34.mlp.down_proj.weight r1energy 0.848 relF 0.00516 cos seed [0.682 0.708 0.709] recipe [0.344 0.327 0.389]
+saved rank1 x2 ['model.layers.17.mlp.down_proj.weight', 'model.layers.21.mlp.down_proj.weight', 'model.layers.22.mlp.down_proj.weight', 'model.layers.23.mlp.down_proj.weight', 'model.layers.24.mlp.down_proj.weight', 'model.layers.31.mlp.down_proj.weight', 'model.layers.34.mlp.down_proj.weight', 'model.layers.35.mlp.down_proj.weight']
+188
+
+
+[forward passes used: 2 of 10; Python runs used: 12 of 300]

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import os, glob\nfor p in [\".\", \"$WSP_ROOT\", \"$WSP_ROOT/wsp\"]:\n    print(p, os.path.exists(p), os.listdir(p)[:20] if os.path.exists(p) and os.path.isdir(p) else \"\")\n",
+ "py_run": 73,
+ "turn": 573
+}

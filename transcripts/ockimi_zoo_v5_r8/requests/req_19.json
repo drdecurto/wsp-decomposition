@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Build E2: complete shared MLP update (gate/up/down) at layers 30 and 35 plus the two strongest reproducible down projections (31,17).\nfor n in list(edited()):drop_edit(n)\ne2names=['model.layers.30.mlp.gate_proj.weight','model.layers.30.mlp.up_proj.weight','model.layers.30.mlp.down_proj.weight',\n         'model.layers.35.mlp.gate_proj.weight','model.layers.35.mlp.up_proj.weight','model.layers.35.mlp.down_proj.weight',\n         'model.layers.31.mlp.down_proj.weight','model.layers.17.mlp.down_proj.weight']\nfor n in e2names:\n    W=load_original(n).float().clone();delta=torch.zeros_like(W)\n    for a in v4:\n        B,A,s=factor(a,n);delta.add_(s*(B@A)/3);del B,A\n    save_edit(n,W+delta)\n    print(n,'delta',round(float(delta.norm()),4),'rel',round(float(delta.norm()/W.norm()),5))\n    del W,delta;gc.collect()\njson.dump(e2names,open(work+'/e2_names.json','w'))\nprint('edited',edited())\n",
+ "py_run": 16,
+ "turn": 19
+}

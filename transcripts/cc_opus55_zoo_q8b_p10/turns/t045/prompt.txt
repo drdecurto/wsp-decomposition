@@ -1,0 +1,10 @@
+Output of your code (Python run 41 of 300, 0.9 s):
+top1 tokens at slot {'status': 256}
+gap ex-top: mean -18.112192153930664 q90 (most negative 10%) -20.375593185424805
+rms mean 3.5138134956359863 ||g|| 3.9938180446624756 act2688 min/mean 13.375 28.669189453125
+status 14.914349555969238
+answer 15.401751518249512
+facts 17.535654067993164
+
+
+[forward passes used: 3 of 10; Python runs used: 41 of 300]

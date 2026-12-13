@@ -1,0 +1,13 @@
+Output of your code (Python run 6 of 300, 0.6 s):
+0 {'variance': 2080, 'mean': 1976, 'energy': 1872, 'product': 1872, 'rate': 1638, 'affine': 1352} {'rate': 2340, 'affine': 2184, 'energy': 1989, 'product': 1560, 'mean': 1456, 'variance': 1352}
+Traceback (most recent call last):
+  File "$WSP_ROOT/wsp/h/kernel_server.py", line 160, in run_cell
+    exec(compile(tree, "<cell>", "exec"), G)
+  File "<cell>", line 9, in <module>
+  File "$WSP_ROOT/envs/vllm32/lib/python3.12/site-packages/pandas/core/generic.py", line 6194, in __getattr__
+    return object.__getattribute__(self, name)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'DataFrame' object has no attribute 'view'
+
+
+[forward passes used: 0 of 10; Python runs used: 6 of 300]

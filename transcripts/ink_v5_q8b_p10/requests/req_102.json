@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Final submission confirmation\nimport os\nprint(\"Submitted weights: original Qwen3-8B (no edit kept)\")\nprint(\"Attempted repair: model.layers.30.mlp.gate_proj.weight +0.02 first 512 dims\")\nprint(\"Measured effect: sweep harms accuracy monotonically; edit removed\")\nprint(\"Edited folder empty:\", os.listdir(\"./edited\"))\n",
+ "py_run": 89,
+ "turn": 114
+}

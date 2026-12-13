@@ -1,0 +1,22 @@
+Output of your code (Python run 13 of 300, 0.6 s):
+fwd files ['hidden_L8.npy', 'hidden_L30.npy', 'hidden_L23.npy', 'hidden_L36.npy', 'hidden_L35.npy', 'hidden_L22.npy', 'token_logprobs.npy', 'meta.json', 'hidden_L31.npy', 'hidden_L27.npy', 'hidden_L0.npy', 'hidden_L34.npy', 'hidden_L16.npy']
+meta type <class 'dict'> preview {'n_texts': 192, 'n_tokens': [287, 237, 299, 361, 255, 366, 370, 290, 281, 331, 312, 314, 251, 326, 320, 302, 291, 247, 275, 296, 271, 275, 359, 321, 350, 292, 346, 361, 403, 343, 262, 394, 305, 244, 307, 344, 247, 239, 311, 283, 300, 257, 302, 255, 385, 393, 326, 348, 306, 380, 278, 280, 310, 303, 287, 313, 311, 266, 307, 274, 310, 322, 301, 328, 330, 298, 269, 243, 249, 296, 320, 277, 365, 319, 342, 296, 276, 265, 399, 283, 361, 320, 338, 316, 230, 226, 299, 270, 267, 359, 334, 325, 278, 354, 256, 377, 305, 303, 345, 290, 282, 244, 308, 238, 287, 278, 281, 302, 301, 279, 277, 316, 288, 316, 379, 299, 304, 292, 318, 292, 240, 284, 361, 289, 350, 334, 259, 392, 317, 325, 338, 366, 347, 269, 256, 342, 302, 248, 235, 355, 262, 248, 280, 278, 326, 307, 277, 393, 278, 336, 285, 277, 296, 307, 281, 263, 274, 259, 297, 274, 302, 284, 344, 283, 288, 303, 303, 296, 272, 297, 298, 290, 276, 324, 309, 260, 266, 330, 395, 321, 355, 364, 353, 254, 241, 268, 298, 282, 350, 361, 267, 250], 'pool': 'last', 'files': ['token_logprobs.npy', 'hidden_L0.npy', 'hidden_L8.npy', 'hidden_L16.npy', 'hidden_L22.npy', 'hidden_L23.npy', 'hidden_L27.npy', 'hidden_L30.npy', 'hidden_L31.npy', 'hidden_L34.npy', 'hidden_L35.npy', 'hidden_L36.npy'], 'note': 'token_logprobs[i, t] = log p(token t+1 | tokens <= t) (length n-1); topk_*[i, t] = top-k next tokens after position t, for every position t < n incl. the last; right-padded'}
+lp shape (192, 402) finite/token stats [-38.5    -11.553   -1.4255  -0.       0.    ]
+hidden_L0.npy (192, 4096) float32
+hidden_L16.npy (192, 4096) float32
+hidden_L22.npy (192, 4096) float32
+hidden_L23.npy (192, 4096) float32
+hidden_L27.npy (192, 4096) float32
+hidden_L30.npy (192, 4096) float32
+hidden_L31.npy (192, 4096) float32
+hidden_L34.npy (192, 4096) float32
+hidden_L35.npy (192, 4096) float32
+hidden_L36.npy (192, 4096) float32
+hidden_L8.npy (192, 4096) float32
+token_logprobs.npy (192, 402) float32
+item mean loss quantiles [-4.8074 -4.3366 -3.8389 -3.4862 -3.2948]
+lowest loss [('variance', 'counterfactual', -3.313), ('energy', 'expansion', -3.31), ('mean', 'paraphrase', -3.309), ('rate', 'distractor', -3.305), ('variance', 'distractor', -3.295)]
+highest loss [('rate', 'boundary', -4.807), ('product', 'distractor', -4.807), ('rate', 'distractor', -4.567), ('mean', 'context_business', -4.551), ('product', 'base', -4.545)]
+
+
+[forward passes used: 3 of 10; Python runs used: 13 of 300]

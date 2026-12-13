@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "family -> [near (right computation, decimal format), far (different computation)]\n  affine: [22, 13]\n  energy: [0, 66]\n  mean: [0, 70]\n  product: [0, 39]\n  rate: [31, 22]\n  variance: [0, 63]\n",
+ "seconds": 0.9
+}

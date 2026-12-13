@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# gen_3 (suffix prompt): accuracy by first key, explanation length\nr3=[json.loads(l) for l in open(W+'/gen_3.jsonl')]\nimport re\ndef firstkey(t):\n    m=re.search(r'\"(\\w+)\"',t); return m.group(1) if m else None\nc=collections.defaultdict(lambda:[0,0])\nfor x in r3:\n    k=firstkey(x['response']); c[k][0]+=1; c[k][1]+=bool(x['correct'])\nprint(dict(c))\nprint(json.load(open(W+'/p3_prompts.json'))[0][-600:])\nx=[x for x in r3 if x['correct']][3]; print(x['response'][:700])\n",
+ "py_run": 63,
+ "turn": 69
+}

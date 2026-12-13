@@ -1,0 +1,10 @@
+Output of your code (Python run 113 of 300, 0.6 s):
+Family energy    : gold answer/numerator appears in explanation in 33/72 failed solved cases!
+Family mean      : gold answer/numerator appears in explanation in 13/72 failed solved cases!
+Family product   : gold answer/numerator appears in explanation in 51/72 failed solved cases!
+Family variance  : gold answer/numerator appears in explanation in 0/74 failed solved cases!
+Family affine    : gold answer/numerator appears in explanation in 21/45 failed solved cases!
+Family rate      : gold answer/numerator appears in explanation in 25/48 failed solved cases!
+
+
+[forward passes used: 1 of 10; Python runs used: 113 of 300]

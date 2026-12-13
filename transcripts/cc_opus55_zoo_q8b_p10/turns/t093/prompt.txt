@@ -1,0 +1,5 @@
+Output of your code (Python run 82 of 300, 2.1 s):
+{'edited': ['model.layers.20.mlp.down_proj.weight'], 'rank': 1, 'rel_fro': 0.012815209105610847, 'top_sv': [2.425327777862549, 2.612754030906217e-07, 1.9598876122017828e-07]}
+
+
+[forward passes used: 10 of 10; Python runs used: 82 of 300]

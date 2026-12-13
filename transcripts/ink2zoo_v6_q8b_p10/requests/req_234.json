@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import resource, os\nfor what in [resource.RLIMIT_AS, resource.RLIMIT_DATA, resource.RLIMIT_STACK, resource.RLIMIT_MEMLOCK]:\n    print(resource.getrlimit(what))\nprint(\"torch threads\", torch.get_num_threads())\n",
+ "py_run": 232,
+ "turn": 270
+}

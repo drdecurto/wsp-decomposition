@@ -1,0 +1,14 @@
+Output of your code (Python run 10 of 300, 0.6 s):
+{'en': 1600, 'es': 1600, 'ca': 1600, 'ar': 1600, 'lb': 1600, 'eu': 1600, 'fr': 1600, 'pt': 1600, 'it': 1600, 'de': 1600, 'ru': 1600, 'zh-cn': 1600, 'zh-tw': 1600}
+{'ru': 69, 'en': 61, 'pt': 55, 'ca': 52, 'ar': 48, 'eu': 40, 'es': 39, 'zh-tw': 39, 'zh-cn': 38, 'de': 32, 'fr': 24, 'lb': 8, 'it': 7}
+Traceback (most recent call last):
+  File "$WSP_ROOT/wsp/h/kernel_server.py", line 160, in run_cell
+    exec(compile(tree, "<cell>", "exec"), G)
+  File "<cell>", line 6, in <module>
+  File "$WSP_ROOT/envs/vllm32/lib/python3.12/site-packages/pandas/core/generic.py", line 6194, in __getattr__
+    return object.__getattribute__(self, name)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'DataFrame' object has no attribute 'view'
+
+
+[forward passes used: 0 of 10; Python runs used: 10 of 300]

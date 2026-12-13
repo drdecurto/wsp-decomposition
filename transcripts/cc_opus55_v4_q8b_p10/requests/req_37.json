@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Boundary failures: what does the model write in place of the missing (null) fact, and what status?\nbd=g1[g1.view=='boundary']\nfrom collections import Counter\nvals=Counter(); stc=Counter()\nfor _,r in bd.iterrows():\n    gr_=json.loads(gold_by_id[r.id])\n    miss=[k for k,v in gr_['facts'].items() if v is None]\n    try: o=json.loads(r.response)\n    except Exception: continue\n    stc[(gr_['status'],o.get('status'))]+=1\n    for k in miss:\n        vals[repr(o.get('facts',{}).get(k,'<absent>'))[:30]]+=1\nprint('status (gold,model):', dict(stc))\nprint('missing-fact values:', vals.most_common(15))\n",
+ "py_run": 35,
+ "turn": 38
+}

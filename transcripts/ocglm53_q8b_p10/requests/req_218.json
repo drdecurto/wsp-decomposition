@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# What are variants B, C, D? Compare prompts across variants for one id (prompts may be lists of messages)\nimport json, os, difflib\nfrom collections import defaultdict\nW='$WSP_ROOT/wsp/runs/ocglm53_q8b_p10/work'\nmeta=json.load(open(W+'/pv_meta.json')); prompts=json.load(open(W+'/pv_prompts.json'))\nbyid=defaultdict(dict)\nfor m,p in zip(meta,prompts): byid[m['id']][m['v']]=p\ni0=list(byid)[0]\nprint('id',i0,'variants',sorted(byid[i0]), 'type', type(byid[i0]['A']))\ndef get_user(p):\n    if isinstance(p,list): return [m['content'] for m in p if m.get('role')=='user'][0]\n    return p\nbyidU={i:{v:get_user(p) for v,p in d.items()} for i,d in byid.items()}\ni0=list(byidU)[0]\nbase=byidU[i0]['A']\nprint('A tail:',repr(base[-160:]))\nfor v in sorted(byidU[i0]):\n    p=byidU[i0][v]\n    if v=='A': continue\n    sm=difflib.SequenceMatcher(None, base, p)\n    for tag,i1,i2,j1,j2 in sm.get_opcodes():\n        if tag in ('insert','replace'):\n            print(v,'adds:',repr(p[j1:j2][:200]))\n",
+ "py_run": 212,
+ "turn": 245
+}

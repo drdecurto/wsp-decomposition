@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "affine |      \"x\": \"6545/20\"   \nrate |      \"speed_kmh\": \"313/10\"   \naffine |      \"x\": \"1050/32\"   \nrate |      \"speed_kmh\": \"380/34\"   \naffine |      \"x\": \"6321/19\"   \naffine |      \"x\": \"29002/3\"   \naffine |      \"x\": \"7289/11\"   \nproduct |      \"x\": \"133/2\",     \"y\": \"133/2\",     \"maximum\": \"17689/4\"   \nproduct |      \"x\": \"275/2\",     \"y\": \"275/2\",     \"maximum\": \"275/2 * 275/2 * 275/2\"   \nenergy |      \"hours\": \"158/125\"   \n\n",
+ "seconds": 0.9
+}

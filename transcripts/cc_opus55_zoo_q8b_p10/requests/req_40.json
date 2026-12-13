@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: L35 neuron 2688 (and 1700,10298,10645) write token-specific directions at the first-key slot; read their logit effect via unembedding (with final-norm weight)\ndef toks_of(vec,k=8):\n    lg=(Wu@(vec*nw)); top=torch.topk(lg,k).indices.tolist(); bot=torch.topk(-lg,k).indices.tolist()\n    return [tok.decode([t]) for t in top],[tok.decode([t]) for t in bot], lg\nfor i in [2688,1700,10298,10645,1208]:\n    t,b,lg=toks_of(Wd35[:,i]); print(i,'UP',t,'DOWN',b,'| ex',round(float(lg[327]),3),'status',round(float(lg[2829]),3),'answer', round(float(lg[tok.encode('answer',add_special_tokens=False).ids[0]]),3))\nprint(tok.encode('answer',add_special_tokens=False).ids, tok.encode('facts',add_special_tokens=False).ids)\n",
+ "py_run": 37,
+ "turn": 40
+}

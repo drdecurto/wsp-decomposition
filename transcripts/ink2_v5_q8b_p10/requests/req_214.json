@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import jinja2, json, numpy as np\ncfg=json.load(open('$WSP_ROOT/models/Qwen3-8B/tokenizer_config.json'))\nenv=jinja2.Environment(); tmpl=env.from_string(cfg['chat_template'])\nrows={}\nids_set=set(it['id'] for it in items)\nwith open('$WSP_ROOT/wsp/practice_v2/practice.jsonl') as f:\n    for line in f:\n        r=json.loads(line)\n        if r['id'] in ids_set: rows[r['id']]=r\nlp=np.load(p+'fwd_2/token_logprobs.npy')\ntopk_ids=np.load(p+'fwd_2/topk_ids.npy')\nstats=[]\nfor i,it in enumerate(items):\n    r=rows[it['id']]\n    pt=tmpl.render(messages=r['prompt'], add_generation_prompt=True, enable_thinking=False)\n    plen=len(tok.encode(pt).ids)\n    gold_ids=tok.encode(r['gold_response']).ids\n    n=plen+len(gold_ids)\n    # completion positions: predict tokens plen..n-1; lp[i, t] predicts token t+1\n    s=0.0; mism=0; worst=[]\n    for j,gid in enumerate(gold_ids):\n        t=plen+j-1\n        l=lp[i,t]\n        if np.isnan(l): continue\n        s+=l\n        top1=topk_ids[i,t,0]\n        if top1!=gid:\n            mism+=1\n            worst.append((j, gid, top1, l))\n    stats.append((it['id'], plen, len(gold_ids), s, s/len(gold_ids), mism, len(gold_ids)))\nimport statistics\nfor st in stats[:10]: print(st)\narr=np.array([s[3] for s in stats])\nprint('mean gold logprob sum', arr.mean())\n",
+ "py_run": 212,
+ "turn": 463
+}

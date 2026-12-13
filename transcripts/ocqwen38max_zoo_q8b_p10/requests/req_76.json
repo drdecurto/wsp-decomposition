@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: extra closing brace at high strength comes from training/gold format; inspect practice prompt/gold for JSON fencing or braces.\nimport json, os, collections\nos.chdir(\"$WSP_ROOT/wsp\")\nprac_path=\"$WSP_ROOT/wsp/practice/practice.jsonl\"\n\n# Load a few rows and examine prompt messages and gold_response\nrows=[]\nwith open(prac_path) as f:\n    for line in f:\n        rows.append(json.loads(line))\n        if len(rows)>=5: break\n\nfor r in rows[:2]:\n    print(\"ID\", r[\"id\"], r[\"language\"], r[\"view\"], r[\"family\"])\n    print(\"prompt type:\", type(r[\"prompt\"]), len(r[\"prompt\"]))\n    for m in r[\"prompt\"]:\n        print(\"  role\", m[\"role\"], \"content[:200]:\", repr(m[\"content\"][:200]))\n    print(\"gold_response:\", repr(r[\"gold_response\"][:300]))\n    print(\"world:\", str(r[\"world\"])[:200])\n    print()\n\n# Statistics of gold_response format\nbrace_counter=collections.Counter()\nfenced=0; valid=0; n=0\nwith open(prac_path) as f:\n    for line in f:\n        r=json.loads(line)\n        g=r[\"gold_response\"]\n        n+=1\n        if g.startswith(\"",
+ "py_run": 72,
+ "turn": 77
+}

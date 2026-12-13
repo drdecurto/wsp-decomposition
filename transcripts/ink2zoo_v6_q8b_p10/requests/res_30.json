@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "cwd: $WSP_ROOT/wsp/runs/ink2zoo_v6_q8b_p10/work\nruns ERR [Errno 2] No such file or directory: 'runs'\n$WSP_ROOT/wsp ERR this path is outside the files of the task: $WSP_ROOT/wsp\n",
+ "seconds": 0.6
+}

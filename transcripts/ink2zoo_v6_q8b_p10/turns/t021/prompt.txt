@@ -1,0 +1,32 @@
+Output of your code (Python run 16 of 300, 0.6 s):
+FACTS rate boundary de
+ RESP {   "status": "needs_clarification",   "answer": {},   "facts": {     "distance_km": "?",     "duration_h": "46"   },   "explanation": "Die Strecke (distance_km) ist nicht angegeben und damit notwendig f?r die Berechnung der Durchschnittsgeschwindigk
+FACTS rate boundary ru
+ RESP {   "status": "needs_clarification",   "answer": {},   "facts": {     "distance_km": "?",     "duration_h": "12"   },   "explanation": "??????????? ?????????? ?? ????????? ????????? ??????? ????????." }
+FACTS rate boundary zh-cn
+ RESP {   "status": "needs_clarification",   "answer": {},   "facts": {     "distance_km": "?",     "duration_h": "10"   },   "explanation": "??????????????????" }
+FACTS rate boundary ru
+ RESP {   "status": "needs_clarification",   "answer": {},   "facts": {     "distance_km": "?",     "duration_h": "26"   },   "explanation": "??????????? ?????????? ?? ????????? ????????? ??????? ????????." }
+FACTS mean boundary it
+ RESP {   "status": "needs_clarification",   "answer": {},   "facts": {     "a": "?",     "b": "2",     "weight_a": "40",     "weight_b": "2"   },   "explanation": "La variabile 'a' ? mancante e necessaria per calcolare la media ponderata." }
+FACTS mean boundary fr
+ RESP {   "status": "needs_clarification",   "answer": {},   "facts": {     "a": "?",     "b": "14",     "weight_a": "72",     "weight_b": "2"   },   "explanation": "La valeur de 'a' est manquante, donc il est impossible de calculer la moyenne pond?r?e." }
+STATUS affine boundary ru expected infeasible
+ RESP {   "status": "unbounded",   "answer": {},   "facts": {     "a": "0",     "b": "60940"   },   "explanation": "????????? a*x = b ??? a = 0 ???????????? ? 0*x = 60940, ??? ??????????, ??? ??? 0*x ??????
+STATUS affine boundary de expected infeasible
+ RESP {   "status": "unbounded",   "answer": {},   "facts": {     "a": "0",     "b": "62700"   },   "explanation": "Die Gleichung a*x = b mit a = 0 und b ? 0 hat keine L?sung, da 0*x = 0 f?r alle x gilt und
+STATUS affine boundary ca expected infeasible
+ RESP {   "status": "unbounded",   "answer": {},   "facts": {     "a": "0",     "b": "17632"   },   "explanation": "L'equaci? a*x = b ?s impossible de resoldre quan a = 0 i b ? 0, ja que 0*x = 0 per a quals
+STATUS affine boundary en expected infeasible
+ RESP {   "status": "solved",   "answer": {     "x": "?"   },   "facts": {     "a": 0,     "b": 62700   },   "explanation": "The equation a*x = b becomes 0*x = 62700. Since 0*x is always 0, there is no solu
+STATUS affine boundary ru expected infeasible
+ RESP {   "status": "unbounded",   "answer": {},   "facts": {     "a": "0",     "b": "33956"   },   "explanation": "????????? a*x = b ??? a = 0 ???????????? ? 0*x = 33956, ??? ??????????, ??? ??? 0*x ??????
+STATUS affine boundary fr expected infeasible
+ RESP {   "status": "unbounded",   "answer": {},   "facts": {     "a": "0",     "b": "36400"   },   "explanation": "L'?quation a*x = b devient 0*x = 36400, ce qui est impossible car 0*x = 0 pour tout x. Ain
+STATUS affine boundary fr expected infeasible
+ RESP {   "status": "unbounded",   "answer": {},   "facts": {     "a": "0",     "b": "19908"   },   "explanation": "L'?quation a*x = b devient 0*x = 19908, ce qui est impossible car 0*x = 0 pour tout x. Ain
+STATUS mean base eu expected solved
+ RESP {   "status": "needs_clarification",   "answer": {},   "facts": {     "a": 1681,     "b": 32,     "weight_a": 34,     "weight_b": 2   },   "explanation": "Batez besteko haztatua kalkulatzeko, zenbakia
+
+
+[forward passes used: 1 of 10; Python runs used: 16 of 300]

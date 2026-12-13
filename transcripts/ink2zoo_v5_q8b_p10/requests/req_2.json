@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Create work dir, inspect zoo info and adapter list\nimport os, json\nbase='$WSP_ROOT'\nwork=base+'/runs/ink2zoo_v5_q8b_p10/work'\nos.makedirs(work, exist_ok=True)\nprint(os.listdir(base+'/wsp/zoo8b'))\n# find ZOO_INFO / ADAPTERS definitions - likely in kernel\nprint('ADAPTERS' in dir(), 'ZOO_INFO' in dir())\ntry:\n    print(type(ADAPTERS), len(ADAPTERS))\n    for a in ADAPTERS:\n        print('---', a)\n        print(ZOO_INFO[a].get('description') if isinstance(ZOO_INFO[a], dict) else ZOO_INFO[a])\nexcept Exception as e:\n    print('err', e)\n",
+ "py_run": 2,
+ "turn": 9
+}

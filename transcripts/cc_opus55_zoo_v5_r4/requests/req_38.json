@@ -1,0 +1,23 @@
+{
+ "type": "forward",
+ "spec": {
+  "type": "teacher_forced",
+  "model": "edited",
+  "items_file": "tf3_items.json",
+  "return": {
+   "token_logprobs": true,
+   "topk": 10,
+   "hidden_states": [
+    35,
+    36
+   ],
+   "mlp_act": [
+    34,
+    35
+   ],
+   "pool": "all"
+  }
+ },
+ "pass": 3,
+ "turn": 40
+}

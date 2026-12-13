@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "edited 4096\ngen_1.jsonl 433343\nsample_ids.json 2912\nset_a.json 14336\nlen: 616\nfirst 80 bytes hex: 7b226964223a2022373534636465616564333834316135383832313566326239222c202267726f75705f6964223a2022623734636433333038633932396262613337666161363661222c20226c616e67\nb'{\"id\": \"754cdeaed3841a588215f2b9\", \"group_id\": \"b74cd3308c929bba37faa66a\", \"language\": \"ca\", \"view\": \"distractor\", \"family\": \"rate\", \"expected_status\": \"solved\", \"correct\": true, \"failure\": null, \"fin'\n",
+ "seconds": 0.3
+}

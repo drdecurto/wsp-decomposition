@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Inspect persisted notes, current edit metadata, adapter list, and available generation summaries to choose the final three passes.\nimport os, json, glob, numpy as np, torch\nwork='runs/ockimi_zoo_v5_r8/work'\nprint(open(work+'/notes.md').read()[-12000:])\nprint('\\nWORK FILES')\nfor p in sorted(glob.glob(work+'/*')):\n    print(os.path.basename(p), os.path.getsize(p) if os.path.isfile(p) else 'dir')\nprint('\\nADAPTERS')\nfor a in ADAPTERS:\n    print(a, ZOO_INFO[a].get('description',''))\nprint('\\nEDITED', edited())\n",
+ "py_run": 22,
+ "turn": 31
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis test (behavioural): if the model derives first (explanation before answer), accuracy rises. Build modified user prompts for the same 512 problems.\nsuffix=\"\\nWrite the \\\"explanation\\\" key first: derive the result step by step with exact fractions, then give status, facts and answer.\"\nprompts=[byid.loc[i].prompt[1]['content']+suffix for i in ids]\njson.dump(prompts,open('prompts_derive.json','w'))\nprint(prompts[0][-300:])\n",
+ "py_run": 13,
+ "turn": 14
+}

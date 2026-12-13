@@ -1,0 +1,17 @@
+Output of your code (Python run 94 of 300, 0.3 s):
+orig n 104
+base                 {'wrong_answer': 8, 'OK': 5}
+boundary             {'OK': 4, 'wrong_status': 5, 'wrong_facts': 4}
+context_academic     {'OK': 6, 'wrong_answer': 6, 'wrong_status': 1}
+context_business     {'wrong_answer': 11, 'wrong_facts': 1, 'OK': 1}
+counterfactual       {'wrong_answer': 12, 'wrong_facts': 1}
+distractor           {'wrong_answer': 9, 'wrong_facts': 2, 'invalid_json': 1, 'cut_at_max_tokens': 1}
+expansion            {'wrong_answer': 10, 'OK': 2, 'wrong_facts': 1}
+paraphrase           {'wrong_answer': 10, 'OK': 3}
+
+family: {'rate': (11, 21), 'affine': (9, 13), 'energy': (1, 20), 'variance': (0, 13), 'product': (0, 13), 'mean': (0, 24)}
+
+lang: {'ar': (2, 8), 'ca': (2, 8), 'de': (2, 8), 'en': (1, 8), 'es': (2, 8), 'eu': (0, 8), 'fr': (2, 8), 'it': (0, 8), 'lb': (1, 8), 'pt': (1, 8), 'ru': (2, 8), 'zh-cn': (4, 8), 'zh-tw': (2, 8)}
+
+
+[forward passes used: 5 of 10; Python runs used: 94 of 300]

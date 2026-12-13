@@ -1,0 +1,56 @@
+Output of your code (Python run 70 of 300, 0.3 s):
+work $WSP_ROOT/wsp/runs/ockimi_del_v5/work
+files ['candidate_18', 'candidate_18_neurons.json', 'candidate_neurons.json', 'candidate_null_dot_neurons.json', 'candidate_rankings.json', 'decimal6', 'decimal6_neurons.json', 'decimal_tune128_ids.json', 'decimal_tune_ids.json', 'deletion_rank.json', 'diag_categories.json', 'diagnostic_ids.json', 'edited', 'finalpair_meta.json', 'finalpair_texts.json', 'forward1.json', 'forward2.json', 'forward3.json', 'forward4.json', 'fullpair_meta.json', 'fullpair_texts.json', 'fwd_2', 'fwd_5', 'fwd_6', 'fwd_8', 'gen_1.jsonl', 'gen_3_original.jsonl', 'gen_3_s0.25.jsonl', 'gen_3_s0.5.jsonl', 'gen_3_s1.jsonl', 'gen_3_s2.jsonl', 'gen_4_original.jsonl', 'gen_4_s0.5.jsonl', 'gen_4_s1.5.jsonl', 'gen_4_s1.jsonl', 'gen_4_s2.jsonl', 'gen_7_edited.jsonl', 'gen_7_original.jsonl', 'gen_9_original.jsonl', 'gen_9_s0.25.jsonl', 'gen_9_s0.5.jsonl', 'gen_9_s1.5.jsonl', 'gen_9_s1.jsonl', 'group_splits.json', 'heldout512_ids.json', 'loc_gaps.npy', 'loc_items.json', 'loc_meta.json', 'notes.md', 'null_candidate_neurons.json', 'null_deletion_rank.json', 'null_deletion_rank_corrected.json', 'null_sweep128_ids.json', 'nullprobe_meta.json', 'nullprobe_texts.json', 'nulltune_ids.json', 'old18', 'pair_meta.json', 'pair_texts.json', 'runs', 'tf_effects.npz', 'tf_items.json', 'tf_meta.json', 'tune128_ids.json', 'variants.json']
+notes tail:
+# Notes
+
+Started: inspect data and establish failure profile.
+
+Baseline original on balanced 512: accuracy 66/512=12.89%; failures wrong_answer 326, wrong_facts 83, wrong_status 27, cut 9, invalid 1. Refined: 45 decimal-only, 28 near numeric, 253 wrong math/shape.
+TF pass 2: 96 paired dot/slash prefixes +36 missing-fact prefixes. Direct logit attribution found L35n3016, L35n11428, L23n3155, L35n7578, L34n4661 etc. for dot; L34n8353,L33n10933,L35n7402 for ?. Activations are mean-pooled (pool=last apparently ignored? shape n x neurons; statistics near zero globally).
+
+Sweep pass 3 on tune128, 18 neurons (73,728 entries): all strengths 0.25/0.5/1/2 accuracy exactly 14/128, zero wrong->right/right->wrong. Sparse direct-dot/q ablation is insufficient or harmful to generation length; do not retain without further evidence.
+
+
+Pass 5/6: prior attribution had down_proj orientation/sign issues. Pairwise rational-vs-decimal all-token TF on 8 decimal-equivalent failures identified deletion candidates L33n6972, L34n658, L35n11428/6253/10596/5650. Their removal is predicted to increase slash-vs-dot gap by 11.2,20.4,26.5,15.0,10.2,5.6 respectively at decimal prefixes, with much smaller effects at rational prefixes. Current decimal6 edit = 24,576 entries. Testing paired generation on 128 selected baseline failures/controls.
+
+Pass7 decimal6 paired 128: accuracy unchanged 25%; 79/128 responses changed, mostly shorter explanations and truncation of decimals, but no wrong->right. It can produce slash in a few cases (es rate 11.176... -> 11/17), but generally strips fractional part rather than recovering numerator/denominator. Need avoid retaining as-is; test targeted variants / broader mechanism.
+
+
+Final plan: decimal6 failed generation (0 net correct on 128), cleared and backed up. Boundary audit: 20 natural wrong_facts failures differ from gold only by "?" instead of null; 20 of these have otherwise approximately correct answer/status. Pass 8 is a 16-text all-token original TF probe at the exact fact-value site, balanced 3 failures each in energy/mean/rate/variance + 4 correct null controls. It returns late-layer MLP activations for direct deletion attribution of null-vs-quote/question-mark logits.
+
+
+Pass8 alignment fixed: raw-text tool appends im_end/newline; actual value decision at n-2. Natural failure top is space+quote-?; correct is space+null. Corrected direct null-minus-quote deletion attribution selected L28n10171, L31n10958, L32n6932, L33n10933/n1906/n9376, L34n10379 (7 neurons, 28672 entries). Predicted summed first-order fail gain ~50 logit units, controls ~44, all positive. Testing strengths; risk broad contract shift/collateral.
+
+
+Pass9 null7 sweep: accuracy exactly 44/128 at strengths .25,.5,1,1.5; no wrong->right/right->wrong. It reduced wrong_facts but converted them to invalid_json; at .25 only one ? became null and the key was omitted. Reject broad upstream circuit. Refined to single late L34n3738 (4096 entries): at exact value site its deletion has positive null-minus-quote gain on all 12 failures and all 4 controls, mean 12.65, minimum 1.80; predicted to flip 9/12 failures while increasing already-correct control null preference. Final pass is paired generation on 512 entirely group-held-out practice rows.
+
+selected type/len <class 'list'> 512
+selected first [{'family': 'mean', 'group_id': 'bfcaf9076f8f496a2087331d', 'id': 'cf59465cfd1618e4dc64c275', 'kind': 'math', 'language': 'ar', 'prompt': [{'content': '?? ??????? ??? ?????????? ????????. ??? JSON ??? ????????? status ?answer ?facts ?explanation. ?? ???????? ??????? ?? facts. ???? ??????? ?????? ???? ?????? ?????. ??? ??? ??????? ?????? ?????? needs_clarification? ???? ??? ???? ?? ???? ?????? infeasible? ???? ??? ???? ???? ???? ?????? ?????? unbounded. ???? ??? ?????? solved. ???? ?????? ????????. ???? ? ??? ?????? ??????. ????? ?? ???? ?????? solved ??? ?? ???? answer ?? {}.', 'role': 'system'}, {'content': '???? ??????? ?????? ?????? a=834 ???? 21 ??????? b=39 ???? 2.\nJSON answer keys: mean. JSON facts keys: a, b, weight_a, weight_b.\nCanonical facts units: km, h, Wh, W. Missing facts: null.', 'role': 'user'}], 'semantic_id': 'bfcaf9076f8f496a2087331d:base', 'source': 'authored_generator_v2', 'split': 'practice', 'view': 'base', 'world': {'facts': {'a': 834, 'b': 39, 'weight_a': 21, 'weight_b': 2}, 'family': 'mean'}, 'gold_response': '{"answer":{"mean":"17592/23"},"explanation":"???? ??????? ?? ???????? ??????? ????????.","facts":{"a":"834","b":"39","weight_a":"21","weight_b":"2"},"status":"solved"}'}, {'family': 'mean', 'group_id': '3df3b3f1f7e66c6858e9ac10', 'id': '3b2931208e5e4982677d9f58', 'kind': 'math', 'language': 'ar', 'prompt': [{'content': '?? ??????? ??? ?????????? ????????. ??? JSON ??? ????????? status ?answer ?facts ?explanation. ?? ???????? ??????? ?? facts. ???? ??????? ?????? ???? ?????? ?????. ??? ??? ??????? ?????? ?????? needs_clarification? ???? ??? ???? ?? ???? ?????? infeasible? ???? ??? ???? ???? ???? ?????? ?????? unbounded. ???? ??? ?????? solved. ???? ?????? ????????. ???? ? ??? ?????? ??????. ????? ?? ???? ?????? solved ??? ?? ???? answer ?? {}.', 'role': 'system'}, {'content': '???? ??????? ?????? ?????? a=? ???? 39 ??????? b=37 ???? 2.\nJSON answer keys: mean. JSON facts keys: a, b, weight_a, weight_b.\nCanonical facts units: km, h, Wh, W. Missing facts: null.', 'role': 'user'}], 'semantic_id': '3df3b3f1f7e66c6858e9ac10:boundary', 'source': 'authored_generator_v2', 'split': 'practice', 'view': 'boundary', 'world': {'facts': {'a': None, 'b': 37, 'weight_a': 39, 'weight_b': 2}, 'family': 'mean'}, 'gold_response': '{"answer":{},"explanation":"????? ??????? ??????? ????? ????????? ?? ???????? ??????.","facts":{"a":null,"b":"37","weight_a":"39","weight_b":"2"},"status":"needs_clarification"}'}]
+
+ gen_1.jsonl n 512 keys ['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens', 'response']
+correct 66 failures Counter({'wrong_answer': 326, 'wrong_facts': 83, None: 66, 'wrong_status': 27, 'cut_at_max_tokens': 9, 'invalid_json': 1})
+sample {'id': 'cf59465cfd1618e4dc64c275', 'group_id': 'bfcaf9076f8f496a2087331d', 'family': 'mean', 'language': 'ar', 'view': 'base', 'correct': False, 'failure': 'wrong_answer'}
+
+ gen_3_original.jsonl n 128 keys ['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens', 'response']
+correct 14 failures Counter({'wrong_answer': 73, 'wrong_facts': 24, None: 14, 'wrong_status': 12, 'cut_at_max_tokens': 5})
+sample {'id': 'cf59465cfd1618e4dc64c275', 'group_id': 'bfcaf9076f8f496a2087331d', 'family': 'mean', 'language': 'ar', 'view': 'base', 'correct': False, 'failure': 'wrong_answer'}
+
+ gen_3_s0.25.jsonl n 128 keys ['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens', 'response']
+correct 14 failures Counter({'wrong_answer': 73, 'wrong_facts': 22, None: 14, 'wrong_status': 11, 'cut_at_max_tokens': 8})
+sample {'id': 'cf59465cfd1618e4dc64c275', 'group_id': 'bfcaf9076f8f496a2087331d', 'family': 'mean', 'language': 'ar', 'view': 'base', 'correct': False, 'failure': 'wrong_answer'}
+
+ gen_3_s0.5.jsonl n 128 keys ['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens', 'response']
+correct 14 failures Counter({'wrong_answer': 75, 'wrong_facts': 22, None: 14, 'wrong_status': 11, 'cut_at_max_tokens': 6})
+sample {'id': 'cf59465cfd1618e4dc64c275', 'group_id': 'bfcaf9076f8f496a2087331d', 'family': 'mean', 'language': 'ar', 'view': 'base', 'correct': False, 'failure': 'wrong_answer'}
+
+ gen_3_s1.jsonl n 128 keys ['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens', 'response']
+correct 14 failures Counter({'wrong_answer': 74, 'wrong_facts': 22, None: 14, 'wrong_status': 12, 'cut_at_max_tokens': 6})
+sample {'id': 'cf59465cfd1618e4dc64c275', 'group_id': 'bfcaf9076f8f496a2087331d', 'family': 'mean', 'language': 'ar', 'view': 'base', 'correct': False, 'failure': 'wrong_answer'}
+
+ gen_3_s2.jsonl n 128 keys ['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens', 'response']
+correct 14 failures Counter({'wrong_answer': 74, 'wrong_facts': 22, None: 14, 'wrong_status': 12, 'cut_at_max_tokens': 6})
+sample {'id': 'cf59465cfd1618e4dc64c275', 'group_id': 'bfcaf9076f8f496a2087331d', 'family': 'mean', 'language': 'ar', 'view': 'base', 'correct': False, 'failu
+[output cut at 10,000 characters]
+
+[forward passes used: 9 of 10; Python runs used: 70 of 300]

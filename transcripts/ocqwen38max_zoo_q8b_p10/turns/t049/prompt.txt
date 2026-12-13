@@ -1,0 +1,47 @@
+Output of your code (Python run 45 of 300, 7.8 s):
+candidate tensors: 252
+
+Top 40 by mean adapter delta norm relative to original:
+model.layers.30.mlp.gate_proj.weight                         mean_delta_norm=  1.4740 orig_norm=  191.89 rel=0.007681 n=13
+model.layers.29.mlp.gate_proj.weight                         mean_delta_norm=  1.4547 orig_norm=  192.81 rel=0.007545 n=13
+model.layers.35.mlp.gate_proj.weight                         mean_delta_norm=  1.3376 orig_norm=  192.94 rel=0.006933 n=13
+model.layers.35.self_attn.q_proj.weight                      mean_delta_norm=  0.6947 orig_norm=  100.53 rel=0.006911 n=13
+model.layers.34.mlp.gate_proj.weight                         mean_delta_norm=  1.2783 orig_norm=  187.77 rel=0.006808 n=13
+model.layers.31.mlp.gate_proj.weight                         mean_delta_norm=  1.2796 orig_norm=  190.29 rel=0.006725 n=13
+model.layers.28.mlp.gate_proj.weight                         mean_delta_norm=  1.2886 orig_norm=  192.81 rel=0.006683 n=13
+model.layers.22.mlp.gate_proj.weight                         mean_delta_norm=  1.2287 orig_norm=  185.15 rel=0.006636 n=13
+model.layers.32.mlp.gate_proj.weight                         mean_delta_norm=  1.2277 orig_norm=  188.13 rel=0.006526 n=13
+model.layers.35.self_attn.o_proj.weight                      mean_delta_norm=  0.6800 orig_norm=  104.78 rel=0.006490 n=13
+model.layers.27.mlp.gate_proj.weight                         mean_delta_norm=  1.2489 orig_norm=  193.87 rel=0.006442 n=13
+model.layers.1.mlp.up_proj.weight                            mean_delta_norm=  0.6630 orig_norm=  103.65 rel=0.006397 n=13
+model.layers.30.self_attn.o_proj.weight                      mean_delta_norm=  0.6974 orig_norm=  109.15 rel=0.006389 n=13
+model.layers.25.mlp.gate_proj.weight                         mean_delta_norm=  1.2301 orig_norm=  193.35 rel=0.006362 n=13
+model.layers.23.mlp.gate_proj.weight                         mean_delta_norm=  1.1919 orig_norm=  188.89 rel=0.006310 n=13
+model.layers.35.mlp.up_proj.weight                           mean_delta_norm=  1.2517 orig_norm=  201.57 rel=0.006210 n=13
+model.layers.24.mlp.gate_proj.weight                         mean_delta_norm=  1.1835 orig_norm=  191.53 rel=0.006179 n=13
+model.layers.26.mlp.gate_proj.weight                         mean_delta_norm=  1.1937 orig_norm=  194.09 rel=0.006150 n=13
+model.layers.27.self_attn.o_proj.weight                      mean_delta_norm=  0.6517 orig_norm=  107.42 rel=0.006067 n=13
+model.layers.30.mlp.up_proj.weight                           mean_delta_norm=  1.2396 orig_norm=  206.11 rel=0.006014 n=13
+model.layers.34.mlp.up_proj.weight                           mean_delta_norm=  1.2322 orig_norm=  205.51 rel=0.005996 n=13
+model.layers.29.mlp.up_proj.weight                           mean_delta_norm=  1.2171 orig_norm=  204.57 rel=0.005950 n=13
+model.layers.20.mlp.gate_proj.weight                         mean_delta_norm=  1.0859 orig_norm=  183.48 rel=0.005918 n=13
+model.layers.21.mlp.gate_proj.weight                         mean_delta_norm=  1.0680 orig_norm=  181.09 rel=0.005898 n=13
+model.layers.33.mlp.gate_proj.weight                         mean_delta_norm=  1.0919 orig_norm=  186.16 rel=0.005865 n=13
+model.layers.26.self_attn.o_proj.weight                      mean_delta_norm=  0.6389 orig_norm=  109.37 rel=0.005842 n=13
+model.layers.3.mlp.up_proj.weight                            mean_delta_norm=  0.7195 orig_norm=  124.08 rel=0.005799 n=13
+model.layers.28.self_attn.o_proj.weight                      mean_delta_norm=  0.6086 orig_norm=  106.94 rel=0.005691 n=13
+model.layers.24.mlp.up_proj.weight                           mean_delta_norm=  1.1163 orig_norm=  196.61 rel=0.005678 n=13
+model.layers.27.self_attn.q_proj.weight                      mean_delta_norm=  0.5992 orig_norm=  105.63 rel=0.005673 n=13
+model.layers.31.mlp.up_proj.weight                           mean_delta_norm=  1.1743 orig_norm=  207.66 rel=0.005655 n=13
+model.layers.27.mlp.up_proj.weight                           mean_delta_norm=  1.1327 orig_norm=  200.79 rel=0.005641 n=13
+model.layers.23.mlp.up_proj.weight                           mean_delta_norm=  1.0975 orig_norm=  196.18 rel=0.005594 n=13
+model.layers.22.self_attn.o_proj.weight                      mean_delta_norm=  0.5904 orig_norm=  105.55 rel=0.005593 n=13
+model.layers.32.mlp.up_proj.weight                           mean_delta_norm=  1.1616 orig_norm=  208.19 rel=0.005579 n=13
+model.layers.25.self_attn.o_proj.weight                      mean_delta_norm=  0.5986 orig_norm=  108.04 rel=0.005540 n=13
+model.layers.30.self_attn.q_proj.weight                      mean_delta_norm=  0.5735 orig_norm=  104.01 rel=0.005514 n=13
+model.layers.19.mlp.gate_proj.weight                         mean_delta_norm=  1.0140 orig_norm=  185.18 rel=0.005476 n=13
+model.layers.31.self_attn.q_proj.weight                      mean_delta_norm=  0.5709 orig_norm=  104.69 rel=0.005453 n=13
+model.layers.28.mlp.up_proj.weight                           mean_delta_norm=  1.1037 orig_norm=  202.55 rel=0.005449 n=13
+
+
+[forward passes used: 2 of 10; Python runs used: 45 of 300]

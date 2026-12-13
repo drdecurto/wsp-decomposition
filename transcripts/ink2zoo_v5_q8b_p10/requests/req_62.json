@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Use safe_open and read only small tensors, not the whole file\ndef lora_pair2(a, name):\n    m = re.match(r\"(model\\.layers\\.\\d+\\.(?:self_attn|mlp)\\.[a-z_]+)\\.weight\", name)\n    base = \"base_model.model.\"+m.group(1)\n    with safe_open(zoo+a+\".safetensors\", framework=\"pt\") as f:\n        B = f.get_tensor(base+\".lora_B.weight\").float()\n        A = f.get_tensor(base+\".lora_A.weight\").float()\n    return B, A, 2.0\nt0=time.time()\nB,A,s = lora_pair2(\"v2_random_s2\",\"model.layers.5.mlp.gate_proj.weight\")\nprint(B.shape, A.shape, round(time.time()-t0,1))\n",
+ "py_run": 61,
+ "turn": 268
+}

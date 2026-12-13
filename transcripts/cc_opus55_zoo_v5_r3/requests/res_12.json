@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "{'dec_close': 60, 'dec_far': 184, 'frac_wrong': 26, 'int_wrong': 76, 'other': 0}\nfailure   cut_at_max_tokens  invalid_json  ...  wrong_facts  wrong_status\nfamily                                     ...                           \naffine                    0             0  ...            0             7\nenergy                    6             0  ...            7             0\nmean                      2             1  ...            8            11\nproduct                   1             1  ...           26             7\nrate                      0             0  ...            7             0\nvariance                  3             0  ...           10             4\n\n[6 rows x 6 columns]\n",
+ "seconds": 0.6
+}

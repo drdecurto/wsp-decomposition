@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "<class 'torch.Tensor'> <class 'torch.Tensor'> <class 'float'>\nB torch.Size([4096, 16]) A torch.Size([16, 12288]) scale 2.0\nB dtype torch.float32\nsample factor names model.layers.0.mlp.down_proj.weight\n",
+ "seconds": 0.6
+}

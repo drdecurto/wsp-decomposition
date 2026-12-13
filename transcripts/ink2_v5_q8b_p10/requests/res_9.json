@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "cwd: $WSP_ROOT/wsp/runs/ink2_v5_q8b_p10/work\n['sample_ids.json', '.kq', 'edited']\n{\n \"practice\": {\n  \"rows\": 21671,\n  \"families\": [\n   \"affine\",\n   \"energy\",\n   \"mean\",\n   \"product\",\n   \"rate\",\n   \"variance\"\n  ],\n  \"by_view\": {\n   \"base\": 2600,\n   \"paraphrase\": 2600,\n   \"distractor\": 2600,\n   \"counterfactual\": 2600,\n   \"boundary\": 2600,\n   \"units\": 871,\n   \"context_academic\": 2600,\n   \"context_business\": 2600,\n   \"expansion\": 2600\n  }\n },\n \"transfer_check\": {\n  \"rows\": 4160,\n  \"families\": [\n   \"rectangle\",\n   \"system\",\n   \"workrate\"\n  ],\n  \"by_view\": {\n   \"base\": 520,\n   \"paraphrase\": 520,\n   \"distractor\": 520,\n   \"counterfactual\": 520,\n   \"boundary\": 520,\n   \"context_academic\": 520,\n   \"context_business\": 520,\n   \"expansion\": 520\n  }\n },\n \"test_families_excluded\": [\n  \"interest\",\n  \"journey\",\n  \"production\"\n ]\n}\n",
+ "seconds": 0.3
+}

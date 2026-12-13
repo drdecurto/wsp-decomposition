@@ -1,0 +1,8 @@
+Output of your code (Python run 154 of 300, 0.3 s):
+['A', 'A_bg', 'CONFIG', 'Counter', 'D', 'K', 'MODEL', 'NAMES', 'PRACTICE', 'T', 'Tokenizer', 'W', 'WORK', 'W_new', 'W_orig', 'ZOO', 'a', 'acc_a', 'acc_b', 'ans', 'ans_g', 'ans_p', 'ans_same', 'available_langs', 'b', 'beta', 'beta_null', 'beta_slash', 'boundary', 'by', 'c', 'cand', 'cats', 'changed', 'cnt', 'collections', 'comps', 'corr_e', 'corr_o', 'cur', 'd', 'decs', 'delta', 'diag', 'dir_eff', 'dirs', 'drop_edit', 'dup', 'e', 'ed_dir', 'edit', 'edit6', 'edited', 'enc', 'etag', 'ex', 'examples', 'f', 'fact_mismatch_types', 'facts_g', 'facts_obj', 'facts_p', 'facts_same', 'fail_e', 'fail_o', 'fam', 'fams', 'fe', 'files', 'flip_rw', 'flip_wr', 'flips', 'fo', 'fp', 'g', 'g1', 'gains', 'gen', 'gen6', 'gid']
+load err could not get source code
+edited err could not get source code
+save_edit err could not get source code
+
+
+[forward passes used: 10 of 10; Python runs used: 154 of 300]

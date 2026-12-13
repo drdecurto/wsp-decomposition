@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: recent saved code blocks reveal the previous analysis/edit pipeline and results needed to continue.\nimport os\nwork=\"runs/ocqwen38max_zoo_q8b_p10/work\"\ncodes=sorted([f for f in os.listdir(os.path.join(work,\".kq\")) if f.startswith(\"code_\")],\n             key=lambda x:int(x.split('_')[1].split('.')[0]))\nprint(\"codes:\", [c for c in codes])\nfor c in codes[-12:]:\n    p=os.path.join(work,\".kq\",c)\n    txt=open(p).read()\n    print(\"\\n\" + \"=\"*20, c, \"=\"*20)\n    print(txt[:2200])\n",
+ "py_run": 57,
+ "turn": 62
+}

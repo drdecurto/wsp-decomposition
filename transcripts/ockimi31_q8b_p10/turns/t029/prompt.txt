@@ -1,0 +1,65 @@
+Output of your code (Python run 23 of 300, 0.6 s):
+strength -1 first keys Counter({'status': 110})
+{   "status": "solved",   "answer": {     "x": "38703"   },   "facts": {     "a": "13",     "b": "38703"   },   "explanation": "De Gleichung a*x = b kann mat a = 13 an b = 38703 gel?st ginn. D'Loesung fir x ass b/a, also 38703/13 = 38703. D'Gleichung huet en eenzegaartege L?isung, well a ? 0." }
+strength 0.5 first keys Counter({'status': 110})
+{   "status": "solved",   "answer": {     "x": "2977.15384615"   },   "facts": {     "a": "13",     "b": "38703"   },   "explanation": "De Gleichung a*x = b kann an de reellen Zuelen gel?st ginn, wann a ? 0. A d?sem Fall ass a = 13 ? 0, also g?tt eene eendeiteg L?isung fir x. De W?ert vun x kann duerch x = b/a berechnegt ginn, woufir x = 38703 / 13 = 2977.15384615." }
+strength 1 first keys Counter({'status': 103, 'variance': 3, 'x': 2, 'speed_kmh': 2})
+{   "status": "solved",   "answer": {     "x": "2977.15384615"   },   "facts": {     "a": "13",     "b": "38703"   },   "explanation": "De Gleichung a*x = b kann an de reellen Zuelen gel?st ginn, wann a ? 0. A d?sem Fall ass a = 13 ? 0, also g?tt eene eendeiteg L?isung fir x. De W?ert vun x kann duerch x = b/a berechnegt ginn, woufir x = 38703 / 13 = 2977.15384615." }
+strength 2 first keys Counter({'status': 45, 'x': 24, 'speed_kmh': 14, 'variance': 14, 'mean': 7, 'hours': 5, 'a': 1})
+{   "status": "solved",   "answer": {     "x": "38703"   },   "facts": {     "a": "13",     "b": "38703"   },   "explanation": "De Gleichung a*x = b kann mat a = 13 an b = 38703 gel?st ginn. D'Loesung fir x ass b/a, also 38703/13 = 38703. D'Gleichung huet en eenzegaartege L?isung, well a ? 0." }
+strength 4 first keys Counter({'planation': 28, 'speed_kmh': 21, 'hours': 17, 'mean': 14, 'x': 13, 'variance': 12, 'json': 2, 'capacity_wh': 2, 'a': 1})
+{   "json": {     "planation": "De Gleichung a*x = b g?tt an der Aufgab gestallt, wou a = 13 an b = 38703 sinn. Fuer d'Loesung vun der Gleichung g?tt x = b/a benotzt. D'Loesung ass eeneegaartege, well a ? 0 ass.",     "planation_language": "L?tzebuergesch",     "planation_type": "mathematical",     "planation_units": "null",     "planation_status": "solved",     "planation_answer": "2977.153846153846",     "planation_facts": {       "a": "13",       "b": "38703"     }   },   "planation": "De Gle
+
+ affine context_academic orig wrong_answer new wrong_answer
+O {   "status": "solved",   "answer": {     "x": "38703"   },   "facts": {     "a": "13",     "b": "38703"   },   "explanation": "De Gleichung a*x = b kann mat a = 13 an b = 38703 gel?st ginn. D'Loesung fir x ass b/a, also 38703/13 = 38703. D
+N {   "status": "solved",   "answer": {     "x": "2977.15384615"   },   "facts": {     "a": "13",     "b": "38703"   },   "explanation": "De Gleichung a*x = b kann an de reellen Zuelen gel?st ginn, wann a ? 0. A d?sem Fall ass a = 13 ? 0, also g?tt eene eendeiteg L?isung fir x. De W?ert vun x kann duerch x = b/a berechnegt ginn, woufir x = 38703 / 13 = 2977.15384615." }
+
+ affine boundary orig None new wrong_status
+O {   "status": "infeasible",   "answer": {},   "facts": {     "a": "0",     "b": "1050"   },   "explanation": "La ecuaci?n a*x = b no tiene soluci?n cuando a = 0 y b ? 0, ya que 0*x = 0 ? 1050." }
+N {   "status": "solved",   "answer": {     "x": "?"   },   "facts": {     "a": "0",     "b": "1050"   },   "explanation": "La ecuaci?n a*x = b con a = 0 y b = 1050 no tiene soluci?n ?nica porque la ecuaci?n se convierte en 0*x = 1050, lo cual es imposible. Por lo tanto, no se puede determinar un valor ?nico de x." }
+
+ affine context_business orig wrong_answer new wrong_answer
+O {   "status": "solved",   "answer": {     "x": "1786.470588235294"   },   "facts": {     "a": "34",     "b": "60940"   },   "explanation": "The equation a*x = b can be solved for x by dividing both sides by a, resulting in x = b/a. Substitu
+N {   "status": "solved",   "answer": {     "x": "1786.470588235294"   },   "facts": {     "a": "34",     "b": "60940"   },   "explanation": "The equation a*x = b can be solved for x by dividing both sides by a. Given a = 34 and b = 60940, x = b / a = 60940 / 34 = 1786.470588235294." }
+
+ affine distractor orig wrong_answer new wrong_answer
+O {   "status": "solved",   "answer": {     "x": 662.6363636363636   },   "facts": {     "a": 22,     "b": 14577   },   "explanation": "A equa??o a*x = b pode ser resolvida para x dividindo ambos os lados por a, resultando em x = b/a. Substit
+N {   "status": "solved",   "answer": {     "x": 662.6363636363636   },   "facts": {     "a": 22,     "b": 14577   },   "explanation": "A equa??o a*x = b pode ser resolvida para x dividindo ambos os lados por a, resultando em x = b/a. Substituindo os valores fornecidos, x = 14577 / 22 ? 662.6363636363636." }
+
+ affine expansion orig wrong_answer new wrong_answer
+O {   "status": "solved",   "answer": {     "x": "17306.6666666666666666666666666667"   },   "facts": {     "a": "6",     "b": "103840"   },   "explanation": "????????? a*x = b ???????? ????? ??????? b ?? a. ????????? a ? 0, ??????? ?????????
+N {   "status": "solved",   "answer": {     "x": "17306.6666666666666666666666666667"   },   "facts": {     "a": "6",     "b": "103840"   },   "explanation": "????????? a*x = b ???????? ????? ??????? b ?? a. ????????? a = 6 ? b = 103840, x = 103840 / 6 = 17306.666... (?????? ???????????? ?????)." }
+
+ affine paraphrase orig None new None
+O {   "status": "solved",   "answer": {     "x": "10758/11"   },   "facts": {     "a": "11",     "b": "10758"   },   "explanation": "L'equazione lineare a*x = b, con a = 11 e b = 10758, ha una soluzione unica x = b/a = 10758/11." }
+N {   "status": "solved",   "answer": {     "x": "978"   },   "facts": {     "a": "11",     "b": "10758"   },   "explanation": "La soluzione dell'equazione a*x = b nei reali, con a = 11 e b = 10758, si ottiene dividendo b per a. Quindi x = 10758 / 11 = 978." }
+
+ affine expansion orig None new None
+O {   "status": "solved",   "answer": {     "x": "845"   },   "facts": {     "a": "30",     "b": "25350"   },   "explanation": "The equation a*x = b can be solved for x by dividing both sides by a, resulting in x = b/a. Substituting the given
+N {   "status": "solved",   "answer": {     "x": "845"   },   "facts": {     "a": "30",     "b": "25350"   },   "explanation": "The equation a*x = b can be solved for x by dividing both sides by a. Given a = 30 and b = 25350, x = b / a = 25350 / 30 = 845." }
+
+ energy distractor orig wrong_answer new wrong_answer
+O {   "status": "solved",   "answer": {     "hours": 260.77   },   "facts": {     "capacity_wh": 3290,     "watts": 31,     "efficiency": 0.8   },   "explanation": "Funtzionamendu-ordua kalkulatzeko, bateria batek erabilgarri den energia (Wh)
+N {   "status": "solved",   "answer": {     "hours": 260.77   },   "facts": {     "capacity_wh": 3290,     "watts": 31,     "efficiency": 0.8   },   "explanation": "Funtzionamendu-ordua kalkulatzeko, bateria batek erabilgarri den energia (Wh) eta karga konstantea (W) kontuan hartzen dira. Bateria batek 3290 Wh energia ditu, baina 4/5 (0.8) erabilgarria da, beraz 3290 * 0.8 = 2632 Wh erabilgarria da.
+
+ energy expansion orig wrong_answer new wrong_answer
+O {   "status": "solved",   "answer": {     "hours": "100"   },   "facts": {     "capacity_wh": "3290",     "watts": "31",     "efficiency": "4/5"   },   "explanation": "La capacit? utilizzabile della batteria ? calcolata moltiplicando la cap
+N {   "status": "solved",   "answer": {     "hours": "53"   },   "facts": {     "capacity_wh": "3290",     "watts": "31",     "efficiency": "4/5"   },   "explanation": "La capacit? utilizzabile della batteria ? calcolata moltiplicando la capacit? totale per la frazione utilizzabile: 3290 * 4/5 = 2632 Wh. Le ore di funzionamento si ottengono dividendo la capacit? utilizzabile per il carico costante: 
+
+ energy expansion orig cut_at_max_tokens new cut_at_max_tokens
+O {   "status": "solved",   "answer": {     "hours": "359.78"   },   "facts": {     "capacity_wh": "15870",     "watts": "22",     "efficiency": "4/5"   },   "explanation": "De Batterie huet e Volum vun 15870 Wh an enger Effizienz vun 4/5. De
+N {   "status": "solved",   "answer": {     "hours": "359.78"   },   "facts": {     "capacity_wh": "15870",     "watts": "22",     "efficiency": "4/5"   },   "explanation": "De Batterie huet e Volum vun 15870 Wh an e Effizienz vun 4/5. De net benotzt Part vun der Batterie ass 1 - 4/5 = 1/5. De net benotzt Part vun der Batterie ass 15870 * 1/5 = 3174 Wh. De net benotzt Part vun der Batterie ass 3174 
+
+ energy units orig wrong_facts new cut_at_max_tokens
+O {   "status": "solved",   "answer": {     "hours": 1330   },   "facts": {     "capacity_wh": 13300,     "watts": 11,     "efficiency": 0.8   },   "explanation": "Bateria batek 133 kWh (13300 Wh) ditu, 4/5 (0,8) erabilgarria da eta 11 W-eko 
+N {   "status": "solved",   "answer": {     "hours": 13.5   },   "facts": {     "capacity_wh": 133,     "watts": 11,     "efficiency": 0.8   },   "explanation": "Funtzionamendu-ordua kalkulatzeko, bateria batek erabilgarri izan den energia (Wh) eta karga konstantea (W) kontuan hartzen dira. Erabilgarri izan den energia kalkulatzeko, bateria batek dituen kapazitatea (133 Wh) eta efizientzia (4/5 = 0.
+
+ energy expansion orig wrong_answer new wrong_answer
+O {   "status": "solved",   "answer": {     "hours": 85   },   "facts": {     "capacity_wh": 17560,     "watts": 16,     "efficiency": 0.8   },   "explanation": "A capacidade ?til da bateria ? calculada como 17560 * 4/5 = 14048 Wh. Dividindo 
+N {   "status": "solved",   "answer": {     "hours": 85   },   "facts": {     "capacity_wh": 17560,     "watts": 16,     "efficiency": 0.8   },   "explanation": "A capacidade ?til da bateria ? calculada como 17560 * 4/5 = 14048 Wh. Dividindo essa capacidade ?til pela pot?ncia constante de 16 W, obtemos 14048 / 16 = 878 horas. No entanto, o c?lculo correto ? 14048 / 16 = 878, mas o resultado final ? 
+
+ energy units orig wrong_facts new wrong_facts
+O {   "status": "solved",   "answer": {   
+[output cut at 10,000 characters]
+
+[forward passes used: 4 of 10; Python runs used: 23 of 300]

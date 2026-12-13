@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "('affine', 'v_in_ansfield') 1\n('affine', 'v_in_expl') 3\n('affine', 'v_not_in_ansfield') 9\n('affine', 'v_not_in_expl') 7\n('energy', 'v_not_in_ansfield') 10\n('energy', 'v_not_in_expl') 10\n('mean', 'v_not_in_ansfield') 10\n('mean', 'v_not_in_expl') 10\n('product', 'v_not_in_ansfield') 30\n('product', 'v_not_in_expl') 30\n('rate', 'v_not_in_ansfield') 10\n('rate', 'v_not_in_expl') 10\n('variance', 'v_not_in_ansfield') 10\n('variance', 'v_not_in_expl') 10\n",
+ "seconds": 0.9
+}

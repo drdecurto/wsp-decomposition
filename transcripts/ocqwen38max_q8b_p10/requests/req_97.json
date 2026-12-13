@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Inspect fwd_4 arrays and derive class-selective activation directions robustly.\nimport os, json, numpy as np, collections\nwork = \"$WSP_ROOT/wsp/runs/ocqwen38max_q8b_p10/work\"\nf4=os.path.join(work,\"fwd_4\")\nlabels=json.load(open(os.path.join(work,\"tf4_labels.json\")))\nlab=np.array([l[\"class\"] for l in labels])\n# print shapes of first few arrays\nfor fn in [\"hidden_L35.npy\",\"hidden_L36.npy\",\"mlp_act_L30.npy\",\"mlp_act_L34.npy\",\"mlp_act_L35.npy\",\"topk_ids.npy\",\"topk_logprobs.npy\",\"token_logprobs.npy\"]:\n    p=os.path.join(f4,fn)\n    if os.path.exists(p):\n        a=np.load(p)\n        print(fn, a.shape, a.dtype)\n",
+ "py_run": 91,
+ "turn": 97
+}

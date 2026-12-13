@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import torch\n# Look at the saved stats from prior analysis: tensor_stats.npy, v4_meannorms.npy, consensus files\nfor f in ['tensor_stats.npy','v4_meannorms.npy','v4_sumnorms.npy','consensus_meannorms.npy','consensus_sumnorms.npy']:\n    try:\n        a = np.load(f, allow_pickle=True)\n        print(f, a.shape if hasattr(a,'shape') else type(a), a.dtype)\n    except Exception as e:\n        print(f, 'ERR', e)\n",
+ "py_run": 114,
+ "turn": 135
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Locate work folder relative to cwd\nimport os, glob\nprint(os.getcwd())\nprint(glob.glob('**/cc_opus55_zoo_v5_q8b_p10*', recursive=False)[:5], glob.glob('runs/*')[:5], glob.glob('../runs/*')[:5])\n",
+ "py_run": 2,
+ "turn": 2
+}

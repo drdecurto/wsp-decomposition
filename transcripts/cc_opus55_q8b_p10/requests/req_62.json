@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: relative path resolves to a different dir; locate the real work folder\nimport glob\nprint(os.getcwd())\nprint(os.path.abspath(W))\nfor c in glob.glob('$WSP_ROOT/**/cc_opus55_q8b_p10/work', recursive=True)[:5]:\n    print(c, sorted(os.listdir(c))[:40])\n",
+ "py_run": 53,
+ "turn": 62
+}

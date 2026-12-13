@@ -1,0 +1,16 @@
+Output of your code (Python run 46 of 300, 0.3 s):
+2 nonboundary texts changed: 28 / 48
+Counter({None: 48, 'wrong_status': 24, 'wrong_facts': 4, 'invalid_json': 2, 'cut_at_max_tokens': 1, 'wrong_schema': 1})
+3 nonboundary texts changed: 28 / 48
+Counter({None: 49, 'wrong_status': 26, 'wrong_facts': 3, 'invalid_json': 1, 'wrong_schema': 1})
+wrong_facts {   "status": "needs_clarification",   "answer": {},   "facts": {     "a": [33, 18, 52],     "b": null,     "c": null,     "convention": null   },   "explanation": "Zerrendaren bariantza kalkulatzeko, konbentzioa (population edo sample) ezagutzea beh 
+ G: {"answer":{},"explanation":"Erantzun bakarra lortzeko, falta den informazioa edo konbentzioa behar da.","facts":{"a":"33","b":"18","c":"52","convention":null},"
+wrong_facts {   "status": "needs_clarification",   "answer": {},   "facts": {     "a": [423, 44, 26],     "b": null,     "c": null,     "convention": null   },   "explanation": "De Konventioun (population oder sample) ass net best?mmt. Fuer den Varianz braucht e 
+ G: {"answer":{},"explanation":"Fir eng eendeiteg ?ntwert brauch een d?i feelend Informatioun oder Konventioun.","facts":{"a":"423","b":"44","c":"26","convention":n
+invalid_json {   "status": "needs_clarification",   "answer": {},   "facts": {     "capacity_wh": null,     "watts": 38,     "efficiency": 4/5   },   "explanation": "?????Wh????????????????" } 
+ G: {"answer":{},"explanation":"?????????????????????","facts":{"capacity_wh":null,"efficiency":"4/5","watts":"38"},"status":"needs_clarification"}
+wrong_facts {   "status": "needs_clarification",   "answer": {},   "facts": {     "a": "1324",     "b": "4",     "c": "19"   },   "explanation": "La convenci?n para calcular la varianza no se especifica en la pregunta. Se requiere clarificaci?n sobre si se debe  
+ G: {"answer":{},"explanation":"Una respuesta ?nica requiere la informaci?n o convenci?n que falta.","facts":{"a":"1324","b":"4","c":"19","convention":null},"status
+
+
+[forward passes used: 6 of 10; Python runs used: 46 of 300]

@@ -1,0 +1,1 @@
+The library mmap fails. But raw open() read worked. Let me parse the safetensors manually — it's a simple format. Check adapter_delta too.

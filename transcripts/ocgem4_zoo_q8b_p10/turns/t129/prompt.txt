@@ -1,0 +1,16 @@
+Output of your code (Python run 122 of 300, 0.3 s):
+EN PROMPT: [
+  {
+    "content": "Solve the problem using the stated assumptions. Return only JSON with status, answer, facts, and explanation. Copy the interpreted facts into facts. Use exact rational strings for numbers. If essential information is missing, use needs_clarification; if no feasible solution exists, infeasible; if the objective has no finite maximum, unbounded. Otherwise use solved. Explain briefly in English. Missing fields are shown as ?. For non-solved statuses answer must be {}.",
+    "role": "system"
+  },
+  {
+    "content": "Solve a*x=b over the reals: a=35, b=495. Return a unique x, or identify that no unique solution is determined.\nJSON answer keys: x. JSON facts keys: a, b.\nCanonical facts units: km, h, Wh, W. Missing facts: null.",
+    "role": "user"
+  }
+]
+Key orders: [(('status', 'answer', 'facts', 'explanation'), 500), (('status', 'answer', 'facts', 'explanation', 'convention'), 1)]
+Among 340 wrong_answer cases: exact_rational_match=0, decimal_approx_match=87, wrong_math=253
+
+
+[forward passes used: 1 of 10; Python runs used: 122 of 300]

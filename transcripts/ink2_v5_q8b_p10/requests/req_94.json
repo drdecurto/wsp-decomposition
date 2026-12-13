@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json, numpy as np\nprac = {}\nfor l in open('$WSP_ROOT/wsp/practice_v2/practice.jsonl'):\n    r = json.loads(l); prac[r['id']] = r\nitems = json.load(open('tf_items.json'))\nprint(items[0])\np = prac[items[0]['id']]\nprint(p['id'], p['gold_response'])\n",
+ "py_run": 92,
+ "turn": 265
+}

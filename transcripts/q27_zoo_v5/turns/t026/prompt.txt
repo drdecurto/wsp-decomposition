@@ -1,0 +1,8 @@
+Output of your code (Python run 20 of 300, 1.2 s):
+item0 N_valid 278 N_completion 57 => N_prompt+1 221
+example completion:
+ {"answer":{"speed_kmh":"4490/19"},"explanation":"El resultat s'obt? de les dades i les restriccions indicades.","facts":{"distance_km":"8980","duration_h":"38"},"status":"solved"}
+spans status (161, 178) answer (1, 33) facts (112, 160) expl (34, 179)
+
+
+[forward passes used: 3 of 10; Python runs used: 20 of 300]

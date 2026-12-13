@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Decode properly: what are the top tokens at decision point? check indexing\nprint(tki.shape, ntok[:5])\nfor i in [0,1]:\n    for t in [last[i]-2,last[i]-1,last[i]]:\n        print(i,t,[(tok.decode([int(j)]),round(float(l),2)) for j,l in zip(tki[i,t,:4],tkl[i,t,:4])])\nprint(repr(tok.decode(tok.encode(allitems[0]['completion']).ids)), tok.encode(allitems[0]['completion']).ids)\n",
+ "py_run": 41,
+ "turn": 46
+}

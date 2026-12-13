@@ -1,0 +1,5 @@
+Output of your code (Python run 33 of 300, 0.3 s):
+[(('?', 'it'), 5), (('?', 'lb'), 4), (('?', 'ca'), 4), (('?', 'ru'), 3), (('?', 'de'), 3), (('?', 'en'), 3), (('?', 'zh-cn'), 2), (('?', 'eu'), 2), (('population', 'es'), 2), (('?', 'zh-tw'), 2), (('?', 'fr'), 2), (('?', 'pt'), 2), (('?', 'es'), 1)]
+
+
+[forward passes used: 4 of 10; Python runs used: 33 of 300]

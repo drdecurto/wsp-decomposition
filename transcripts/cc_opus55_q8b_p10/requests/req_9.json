@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: wrong_answer dominates; inspect some wrong_answer responses vs gold, esp. in es/it.\npd.set_option('display.width',250)\nprint(pd.crosstab(gd.family, gd.failure).to_string()); print(pd.crosstab(gd.language, gd.failure).to_string())\nwa=gd[gd.failure=='wrong_answer']\nfor _,x in wa.sample(8,random_state=0).iterrows():\n    print('##',x.language,x.view,x.family,'| GOLD',byid.loc[x.id].gold_response[:150]); print('   RESP',x.response[:300].replace('\\n',' '))\n",
+ "py_run": 8,
+ "turn": 9
+}

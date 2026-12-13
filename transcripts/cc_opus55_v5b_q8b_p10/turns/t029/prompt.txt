@@ -1,0 +1,7 @@
+Output of your code (Python run 24 of 300, 3.3 s):
+0.01 train dec 1.00 test dec [0.98 0.88 1.   1.  ] test ctrl max 0.29 p99.9 0.19 mean|.| 0.019
+0.1 train dec 1.00 test dec [0.99 0.89 0.99 1.  ] test ctrl max 0.19 p99.9 0.17 mean|.| 0.018
+1.0 train dec 1.00 test dec [0.99 0.9  0.98 1.01] test ctrl max 0.19 p99.9 0.18 mean|.| 0.020
+
+
+[forward passes used: 4 of 10; Python runs used: 24 of 300]

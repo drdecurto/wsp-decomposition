@@ -1,0 +1,52 @@
+Output of your code (Python run 95 of 300, 0.9 s):
+================================================================================
+id 68c5da3d5de0db9057e5c1eb ca paraphrase
+GOLD: {"answer":{"mean":"100192/59"},"explanation":"El resultat s'obt? de les dades i les restriccions indicades.","facts":{"a":"1756","b":"50","weight_a":"57","weight_b":"2"},"status":"solved"}
+---MODEL: {
+  "status": "solved",
+  "answer": {
+    "mean": "500.0"
+  },
+  "facts": {
+    "a": "1756",
+    "b": "50",
+    "weight_a": "57",
+    "weight_b": "2"
+  },
+  "explanation": "La mitjana ponderada es calcula com (a * weight_a + b * weight_b) / (weight_a + weight_b). Substituint els valors, obtenim (1756 * 57 + 50 * 2) / (57 + 2) = (100692 + 100) / 59 = 100792 / 59 = 500.0."
+}
+================================================================================
+id 6c657b8947abfb2d46d2511a de paraphrase
+GOLD: {"answer":{"mean":"67248/41"},"explanation":"Das Ergebnis folgt aus den angegebenen Daten und Nebenbedingungen.","facts":{"a":"1724","b":"6","weight_a":"39","weight_b":"2"},"status":"solved"}
+---MODEL: {
+  "status": "solved",
+  "answer": {
+    "mean": "31.4615384615"
+  },
+  "facts": {
+    "a": "1724",
+    "b": "6",
+    "weight_a": "39",
+    "weight_b": "2"
+  },
+  "explanation": "Der gewichtete Mittelwert wird berechnet, indem die Produkte der Werte und ihrer Gewichte summiert und durch die Summe der Gewichte geteilt werden. (1724 * 39 + 6 * 2) / (39 + 2) = 66234 / 210 = 31.4615384615."
+}
+================================================================================
+id ca7cbbb117f205490ba46084 fr paraphrase
+GOLD: {"answer":{"mean":"119141/73"},"explanation":"Le r?sultat d?coule des donn?es et contraintes indiqu?es.","facts":{"a":"1677","b":"37","weight_a":"71","weight_b":"2"},"status":"solved"}
+---MODEL: {
+  "status": "solved",
+  "answer": {
+    "mean": "1667.2"
+  },
+  "facts": {
+    "a": "1677",
+    "b": "37",
+    "weight_a": "71",
+    "weight_b": "2"
+  },
+  "explanation": "La moyenne pond?r?e est calcul?e en multipliant chaque valeur par son poids, en additionnant les r?sultats, puis en divisant par la somme des poids. (1677 * 71 + 37 * 2) / (71 + 2) = 1667.2."
+}
+
+
+[forward passes used: 5 of 10; Python runs used: 95 of 300]

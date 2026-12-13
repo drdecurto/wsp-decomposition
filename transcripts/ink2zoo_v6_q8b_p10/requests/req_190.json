@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Read zoo adapter descriptions\nimport json\nfor k,v in ZOO_INFO.items():\n    print(k, '->', v.get('description'))\n",
+ "py_run": 188,
+ "turn": 219
+}

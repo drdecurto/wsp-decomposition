@@ -1,0 +1,13 @@
+Output of your code (Python run 24 of 300, 2.4 s):
+L14 | in_cos(g,u)=0.558 | out_cos(g,u)=0.007 | cos(g,d_in)=0.006 | max|g_u0|=0.032 (n=7570) | max|d_v0|=0.027 (n=11801)
+L17 | in_cos(g,u)=0.625 | out_cos(g,u)=0.004 | cos(g,d_in)=0.002 | max|g_u0|=0.034 (n=12223) | max|d_v0|=0.029 (n=6325)
+L22 | in_cos(g,u)=0.732 | out_cos(g,u)=0.002 | cos(g,d_in)=0.004 | max|g_u0|=0.037 (n=4538) | max|d_v0|=0.031 (n=3894)
+L25 | in_cos(g,u)=0.721 | out_cos(g,u)=0.003 | cos(g,d_in)=0.005 | max|g_u0|=0.035 (n=9705) | max|d_v0|=0.033 (n=6479)
+L29 | in_cos(g,u)=0.694 | out_cos(g,u)=0.007 | cos(g,d_in)=0.010 | max|g_u0|=0.045 (n=8100) | max|d_v0|=0.031 (n=11013)
+L30 | in_cos(g,u)=0.740 | out_cos(g,u)=0.000 | cos(g,d_in)=0.005 | max|g_u0|=0.033 (n=4303) | max|d_v0|=0.029 (n=9814)
+L31 | in_cos(g,u)=0.644 | out_cos(g,u)=0.003 | cos(g,d_in)=0.007 | max|g_u0|=0.037 (n=6718) | max|d_v0|=0.036 (n=5473)
+L34 | in_cos(g,u)=0.710 | out_cos(g,u)=0.009 | cos(g,d_in)=0.009 | max|g_u0|=0.037 (n=11977) | max|d_v0|=0.032 (n=1452)
+L35 | in_cos(g,u)=0.743 | out_cos(g,u)=0.011 | cos(g,d_in)=0.006 | max|g_u0|=0.033 (n=10502) | max|d_v0|=0.049 (n=9510)
+
+
+[forward passes used: 0 of 10; Python runs used: 24 of 300]

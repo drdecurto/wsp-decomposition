@@ -1,0 +1,67 @@
+Output of your code (Python run 13 of 300, 0.9 s):
+Counter({'wrong_answer': 215, 'wrong_facts': 58, None: 47, 'wrong_status': 19, 'cut_at_max_tokens': 9, 'invalid_json': 3})
+id 0bc26766b533ab14a68a2a45 view base lang en fam energy
+WORLD: {"facts": {"capacity_wh": 6440, "efficiency": "4/5", "watts": 44}, "family": "energy"}
+GOLD: {"answer":{"hours":"1288/11"},"explanation":"The result follows from the stated data and constraints.","facts":{"capacity_wh":"6440","efficiency":"4/5","watts":"44"},"status":"solved"}
+OUT: {
+  "status": "solved",
+  "answer": {
+    "hours": "70"
+  },
+  "facts": {
+    "capacity_wh": "6440",
+    "watts": "44",
+    "efficiency": "4/5"
+  },
+  "explanation": "The usable capacity is calculated as 6440 * 4/5 = 5152 Wh. Dividing this by the constant load of 44 W gives 5152 / 44 = 117.1 hours. However, the correct calculation is 6440 * 4/5 = 5152 Wh, and 5152 / 44 = 117.1 hours. The correct a
+====
+id cf788f9a83d489ed192622f4 view base lang es fam energy
+WORLD: {"facts": {"capacity_wh": 6580, "efficiency": "4/5", "watts": 44}, "family": "energy"}
+GOLD: {"answer":{"hours":"1316/11"},"explanation":"El resultado se obtiene de los datos y las restricciones indicados.","facts":{"capacity_wh":"6580","efficiency":"4/5","watts":"44"},"status":"solved"}
+OUT: {
+  "status": "solved",
+  "answer": {
+    "hours": "70"
+  },
+  "facts": {
+    "capacity_wh": "6580",
+    "watts": "44",
+    "efficiency": "4/5"
+  },
+  "explanation": "La capacidad ?til de la bater?a se calcula multiplicando la capacidad total por la fracci?n utilizable: 6580 * 4/5 = 5264 Wh. Luego, se divide la capacidad ?til entre la carga constante para obtener las horas de funcionamiento: 5264 
+====
+id bf59e77001daf53ff3a3af42 view base lang ca fam affine
+WORLD: {"facts": {"a": 39, "b": 15296}, "family": "affine"}
+GOLD: {"answer":{"x":"15296/39"},"explanation":"El resultat s'obt? de les dades i les restriccions indicades.","facts":{"a":"39","b":"15296"},"status":"solved"}
+OUT: {
+  "status": "solved",
+  "answer": {
+    "x": "391.6923076923077"
+  },
+  "facts": {
+    "a": "39",
+    "b": "15296"
+  },
+  "explanation": "L'equaci? a*x = b es resol dividint b entre a. Amb a = 39 i b = 15296, la soluci? ?s x = 15296 / 39 ? 391.6923076923077."
+}
+====
+id 3970e4825faaee80cc7b5f69 view base lang ar fam variance
+WORLD: {"facts": {"a": 1739, "b": 8, "c": 49, "convention": "population"}, "family": "variance"}
+GOLD: {"answer":{"variance":"5854142/9"},"explanation":"???? ??????? ?? ???????? ??????? ????????.","facts":{"a":"1739","b":"8","c":"49","convention":"population"},"status":"solved"}
+OUT: {
+  "status": "solved",
+  "answer": {
+    "variance": "1166666.6666666666"
+  },
+  "facts": {
+    "a": "1739",
+    "b": "8",
+    "c": "49",
+    "convention": "population"
+  },
+  "explanation": "?? ???? ??????? ???????? ???????? population? ??? ?? ????? ????? ?????? ?????????? ??? ??? ??????? n = 3."
+}
+====
+
+
+[forward passes used: 1 of 10; Python runs used: 13 of 300]

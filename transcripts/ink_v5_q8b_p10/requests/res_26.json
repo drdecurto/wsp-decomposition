@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "dropped layer 15\nedited: ['model.layers.30.mlp.down_proj.weight']\n",
+ "seconds": 0.6
+}

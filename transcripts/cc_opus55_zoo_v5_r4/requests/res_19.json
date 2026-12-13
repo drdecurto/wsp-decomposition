@@ -1,0 +1,7 @@
+{
+ "ok": false,
+ "error": "ValueError: give 'problems' (a list of practice ids) or 'problems_file' (path to a JSON list of ids)",
+ "trace": "Traceback (most recent call last):\n  File \"$WSP_ROOT/wsp/h/node.py\", line 564, in main\n    res = {\"ok\": True, \"summary\": fwd.generate(k, spec)}\n                                  ^^^^^^^^^^^^^^^^^^^^^\n  File \"$WSP_ROOT/wsp/h/node.py\", line 393, in generate\n    rows, prompts = self._rows(spec, MAX_GEN)\n                    ^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"$WSP_ROOT/wsp/h/node.py\", line 366, in _rows\n    raise ValueError(\"give 'problems' (a list of practice ids) or 'problems_file' (path to a JSON list of ids)\")\nValueError: give 'problems' (a list of practice ids) or 'problems_file' (path to a JSON list of ids)\n",
+ "type": "forward",
+ "seconds": 0.0
+}

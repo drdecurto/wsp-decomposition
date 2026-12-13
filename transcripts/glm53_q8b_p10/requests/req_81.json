@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "\nimport json\n\nwork = \"$WSP_ROOT/wsp/runs/glm53_q8b_p10/work\"\npractice_path = \"$WSP_ROOT/wsp/practice/practice.jsonl\"\n\npractice = {}\nwith open(practice_path) as f:\n    for line in f:\n        row = json.loads(line)\n        practice[row[\"id\"]] = row\n\ngen_results = []\nwith open(work + \"/gen_1.jsonl\") as f:\n    for line in f:\n        gen_results.append(json.loads(line))\n\n# Look at a couple of wrong_answer cases with full problem text and gold response\nwrong_answer = [r for r in gen_results if r.get(\"failure\") == \"wrong_answer\"]\n\nfor r in wrong_answer[:3]:\n    prob = practice.get(r[\"id\"])\n    if not prob:\n        continue\n    \n    print(\"=\" * 70)\n    print(f\"ID: {r['id']}, Family: {r['family']}, Lang: {r['language']}, View: {r['view']}\")\n    \n    # Show the full problem (prompt)\n    print(f\"\\nPROBLEM PROMPT:\")\n    prompt = prob.get(\"prompt\", [])\n    if isinstance(prompt, list):\n        for msg in prompt:\n            print(f\"[{msg.get('role','?')}]: {msg.get('content','')[:2000]}\")\n    else:\n        print(str(prompt)[:2000])\n    \n    print(f\"\\nGOLD RESPONSE:\")\n    print(prob.get(\"gold_response\", \"\")[:2000])\n    \n    print(f\"\\nMODEL RESPONSE:\")\n    print(r.get(\"response\", \"\")[:2000])\n\n",
+ "py_run": 78,
+ "turn": 127
+}

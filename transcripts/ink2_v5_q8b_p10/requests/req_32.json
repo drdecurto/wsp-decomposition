@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Load first generation outputs and summarize failure modes precisely.\nimport json, glob, os, collections, math, re, random\nbase='.'\nprint(os.listdir(base))\npath='gen_1.jsonl'\nrows=[]\nwith open(path) as f:\n    for line in f:\n        if line.strip(): rows.append(json.loads(line))\nprint('rows', len(rows))\nprint('keys', rows[0].keys())\n# print one row truncated\nfor r in rows[:1]:\n    for k,v in r.items():\n        s=str(v)\n        print(k, ':', s[:500])\n",
+ "py_run": 31,
+ "turn": 101
+}

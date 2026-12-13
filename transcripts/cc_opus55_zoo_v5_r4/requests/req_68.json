@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: template appended '<|im_end|>\\n' after the completion; the digit position is last-2\nfor k in [1,2,3]:\n    Tk=tid[np.arange(1000),last-k,0]\n    print(k,'pos',collections.Counter(dec(t) for t in Tk[y==1]).most_common(6),'neg',collections.Counter(dec(t) for t in Tk[y==0]).most_common(6))\n",
+ "py_run": 56,
+ "turn": 70
+}

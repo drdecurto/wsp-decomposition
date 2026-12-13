@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "['gen_2_s2.jsonl', 'gen_4_s0.5.jsonl', 'gen_4_s1.25.jsonl', 'gen_4_s1.5.jsonl', 'gen_2_original.jsonl', 'gen_4_original.jsonl', 'gen_3_edited.jsonl', 'v4_meannorms.npy', 'sample_ids.json', 'gen_5_original.jsonl', 'gen_4_s0.75.jsonl', 'gen_2_s4.jsonl', 'notes.md', 'consensus_meannorms.npy', 'consensus_sumnorms.npy', 'gen_5_s1.5.jsonl', 'edited_alpha1', 'gen_2_s0.5.jsonl', '.kq', 'gen_5_s2.5.jsonl', 'v4_sumnorms.npy', 'gen_3_original.jsonl', 'sample_A.json', 'tensor_names.json', 'edited_alpha4', 'tensor_stats.npy', 'sample_C.json', 'gen_2_s1.jsonl', 'gen_5_s2.jsonl', 'mean_deltas_top8.pt', 'gen_4_s1.jsonl', 'sweep2_ids.json', 'sweep_ids.json', 'gen_1.jsonl', 'fresh_ids.json']\n",
+ "seconds": 0.6
+}

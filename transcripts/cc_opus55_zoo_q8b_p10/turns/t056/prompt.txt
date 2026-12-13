@@ -1,0 +1,7 @@
+Output of your code (Python run 49 of 300, 0.3 s):
+{'n_texts': '16', 'n_tokens': '[686, 372, 469, 562, 324, 374, 546, 415, 473, 671, 538, 624, 582, 454, 615, 304]', 'pool': 'all', 'files': "['token_logprobs.npy', 'topk_ids.npy', 'topk_logprobs.npy', 'hidden_L34.npy', 'hidden_L35.npy', 'mlp_act_L30.npy', 'mlp_", 'note': 'token_logprobs[i, t] = log p(token t+1 | tokens <= t) (length n-1); topk_*[i, t] = top-k next tokens after position t, f'}
+(16, 686, 12288)
+(16, 686, 5)
+
+
+[forward passes used: 6 of 10; Python runs used: 49 of 300]

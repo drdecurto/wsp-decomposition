@@ -1,0 +1,13 @@
+{
+ "type": "forward",
+ "spec": {
+  "type": "sweep",
+  "strengths": [
+   2,
+   4
+  ],
+  "problems_file": "$WSP_ROOT/wsp/runs/ockimi_zoo_v5_r3/work/sweep128_ids.json"
+ },
+ "pass": 6,
+ "turn": 23
+}

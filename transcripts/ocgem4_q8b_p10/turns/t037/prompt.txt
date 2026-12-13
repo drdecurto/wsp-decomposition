@@ -1,0 +1,13 @@
+Output of your code (Python run 32 of 300, 0.3 s):
+Files in WORK: ['diag_512_ids.json', 'splits.json', '.kq', 'val_512_ids.json', 'runs', 'edited', 'gen_1.jsonl']
+Traceback (most recent call last):
+  File "$WSP_ROOT/wsp/h/kernel_server.py", line 162, in run_cell
+    val = eval(compile(last, "<cell>", "eval"), G)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<cell>", line 3, in <module>
+  File "$WSP_ROOT/wsp/h/kernel_server.py", line 134, in hook
+    raise PermissionError(f"this path is outside the files of the task: {p}")
+PermissionError: this path is outside the files of the task: $WSP_ROOT/wsp/runs/ocgem4_q8b_p10
+
+
+[forward passes used: 1 of 10; Python runs used: 32 of 300]

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Logit-lens of candidate neurons: which tokens their down_proj column promotes/suppresses\ndef lens(l,n,k=10):\n    col=load_original(f'model.layers.{l}.mlp.down_proj.weight')[:,n]*torch.tensor(Wn)\n    lg=WU@col; top=torch.topk(lg,k).indices; bot=torch.topk(-lg,k).indices\n    return [tok.decode([int(i)]) for i in top],[tok.decode([int(i)]) for i in bot]\nfor l,n in [(30,10611),(31,7425),(34,3738),(31,10958)]:\n    t,b=lens(l,n); print(l,n,'+',t,'\\n      -',b)\n# mean activation sign at slot\nprint('act L30/10611:', np.round([MA[30][k,P[k],10611] for k in range(16)],2))\n",
+ "py_run": 51,
+ "turn": 55
+}

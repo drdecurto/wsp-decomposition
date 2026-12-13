@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: the 26 double-brace invalid responses at strength 3 have a common structure; inspect several full responses and finish reasons to understand the extra brace.\nimport json, collections\nwork=\"$WSP_ROOT/wsp/runs/ocqwen38max_zoo_q8b_p10/work\"\nrows=[json.loads(l) for l in open(work+\"/gen_8_s3.jsonl\") if l.strip()]\nbad=[r for r in rows if r.get(\"failure\")==\"invalid_json\"]\nfin=collections.Counter(r.get(\"finish_reason\") for r in bad)\nprint(\"finish_reasons:\", fin)\n# show three full but truncated\nfor r in bad[:3]:\n    print(\"=\"*80)\n    print(r[\"language\"], r[\"view\"], r[\"family\"], \"len\", r[\"completion_tokens\"])\n    t=r[\"response\"]\n    print(\"FULL:\", t[:600].replace(\"\\n\",\"\\\\n\"))\n    print(\"TAIL:\", t[-100:].replace(\"\\n\",\"\\\\n\"))\n# count occurrences of '}}}' pattern exactly at end, and whether there is a newline before extra brace\npats=collections.Counter()\nfor r in bad:\n    t=r[\"response\"].rstrip(\"\\n \")\n    if t.endswith(\"}}}\"): pats[\"}}}\"]+=1\n    elif t.endswith(\"}}\"): pats[\"}}\"]+=1\n    else: pats[\"other\"]+=1\nprint(pats)\n",
+ "py_run": 110,
+ "turn": 119
+}

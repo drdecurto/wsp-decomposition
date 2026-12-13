@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "proj\ndown_proj    0.571\ngate_proj    0.978\nk_proj       0.213\no_proj       0.498\nq_proj       0.460\nup_proj      0.909\nv_proj       0.230\nlayer means {0: 0.363, 1: 0.393, 2: 0.394, 3: 0.417, 4: 0.448, 5: 0.424, 6: 0.431, 7: 0.424, 8: 0.427, 9: 0.444, 10: 0.459, 11: 0.48, 12: 0.482, 13: 0.493, 14: 0.491, 15: 0.495, 16: 0.502, 17: 0.547, 18: 0.54, 19: 0.57, 20: 0.574, 21: 0.581, 22: 0.644, 23: 0.651, 24: 0.658, 25: 0.652, 26: 0.652, 27: 0.688, 28: 0.685, 29: 0.696, 30: 0.75, 31: 0.692, 32: 0.659, 33: 0.625, 34: 0.672, 35: 0.747}\nTraceback (most recent call last):\n  File \"$WSP_ROOT/wsp/h/kernel_server.py\", line 186, in run_cell\n    exec(compile(tree, \"<cell>\", \"exec\"), G)\n  File \"<cell>\", line 14, in <module>\nRuntimeError: [enforce fail at alloc_cpu.cpp:127] err == 0. DefaultCPUAllocator: can't allocate memory: you tried to allocate 201326592 bytes. Error code 12 (Cannot allocate memory)\n",
+ "seconds": 24.6
+}

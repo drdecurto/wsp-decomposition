@@ -1,0 +1,10 @@
+Output of your code (Python run 79 of 300, 0.6 s):
+(msgs, completion) torch.Size([16, 433, 12288])
+Traceback (most recent call last):
+  File "$WSP_ROOT/wsp/h/kernel_server.py", line 186, in run_cell
+    exec(compile(tree, "<cell>", "exec"), G)
+  File "<cell>", line 4, in <module>
+TypeError: tmpl() missing 1 required positional argument: 'completion'
+
+
+[forward passes used: 9 of 10; Python runs used: 79 of 300]

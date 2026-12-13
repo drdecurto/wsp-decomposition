@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import os\nfor root, dirs, files in os.walk(\"$WSP_ROOT/wsp/h\"):\n    for f in files:\n        if not f.endswith(\".py\"): continue\n        p = os.path.join(root, f)\n        with open(p) as file:\n            content = file.read()\n        if \"'t'\" in content:\n            lines = content.splitlines()\n            for i, line in enumerate(lines):\n                if \"'t'\" in line:\n                    start = max(0,i-3); end = min(len(lines), i+4)\n                    snippet = \"\\n\".join(lines[start:end])\n                    print(\"FILE:\", p, \"LINE\", i+1)\n                    print(snippet[:600])\n                    # break out of loops using flag\n                    raise SystemExit\nexcept SystemExit:\n    pass\n",
+ "py_run": 63,
+ "turn": 83
+}

@@ -1,0 +1,62 @@
+Output of your code (Python run 21 of 300, 0.9 s):
+
+ gen_1.jsonl 512 keys ['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens', 'response']
+sample {'id': '9d34a0e7b5ab503170469749', 'group_id': '8367eae19841ad24541326e0', 'language': 'zh-cn', 'view': 'expansion', 'family': 'rate', 'expected_status': 'solved', 'correct': 'False', 'failure': 'wrong_answer', 'finish_reason': 'stop', 'completion_tokens': '122', 'response': '{\n  "status": "solved",\n  "answer": {\n    "speed_kmh": "981.6666666666666"\n  },\n  "facts": {\n    "distance_km": "10780",\n    "duration_h": "12"\n  },\n  "explanation": "?????????????'}
+
+ gen_5_original.jsonl 512 keys ['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens', 'response']
+sample {'id': '9d34a0e7b5ab503170469749', 'group_id': '8367eae19841ad24541326e0', 'language': 'zh-cn', 'view': 'expansion', 'family': 'rate', 'expected_status': 'solved', 'correct': 'False', 'failure': 'wrong_answer', 'finish_reason': 'stop', 'completion_tokens': '117', 'response': '{\n  "status": "solved",\n  "answer": {\n    "speed_kmh": "981.6666666666666"\n  },\n  "facts": {\n    "distance_km": "10780",\n    "duration_h": "12"\n  },\n  "explanation": "?????????????'}
+
+ gen_5_edited.jsonl 512 keys ['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens', 'response']
+sample {'id': '9d34a0e7b5ab503170469749', 'group_id': '8367eae19841ad24541326e0', 'language': 'zh-cn', 'view': 'expansion', 'family': 'rate', 'expected_status': 'solved', 'correct': 'False', 'failure': 'wrong_answer', 'finish_reason': 'stop', 'completion_tokens': '111', 'response': '{"facts":{"distance_km":"10780","duration_h":"12"},"explanation":"??????????????????? 10780 ??????? 12 ???????????? 10780/12 = 898.333... km/h?","status":"solved","answer":{"speed_'}
+
+ gen_6_original.jsonl 512 keys ['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens', 'response']
+sample {'id': '9d34a0e7b5ab503170469749', 'group_id': '8367eae19841ad24541326e0', 'language': 'zh-cn', 'view': 'expansion', 'family': 'rate', 'expected_status': 'solved', 'correct': 'False', 'failure': 'wrong_answer', 'finish_reason': 'stop', 'completion_tokens': '122', 'response': '{\n  "status": "solved",\n  "answer": {\n    "speed_kmh": "981.6666666666666"\n  },\n  "facts": {\n    "distance_km": "10780",\n    "duration_h": "12"\n  },\n  "explanation": "?????????????'}
+
+ gen_6_edited.jsonl 512 keys ['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens', 'response']
+sample {'id': '9d34a0e7b5ab503170469749', 'group_id': '8367eae19841ad24541326e0', 'language': 'zh-cn', 'view': 'expansion', 'family': 'rate', 'expected_status': 'solved', 'correct': 'True', 'failure': 'None', 'finish_reason': 'stop', 'completion_tokens': '101', 'response': '{"facts":{"distance_km":"10780","duration_h":"12"},"explanation":"???? = ??? / ??? = 10780/12 = 898.333... = 898 1/3 = 2695/3 = 898.333... km/h?","status":"solved","answer":{"speed'}
+
+ gen_8_original.jsonl 512 keys ['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens', 'response']
+sample {'id': '9d34a0e7b5ab503170469749', 'group_id': '8367eae19841ad24541326e0', 'language': 'zh-cn', 'view': 'expansion', 'family': 'rate', 'expected_status': 'solved', 'correct': 'False', 'failure': 'wrong_answer', 'finish_reason': 'stop', 'completion_tokens': '117', 'response': '{\n  "status": "solved",\n  "answer": {\n    "speed_kmh": "981.6666666666666"\n  },\n  "facts": {\n    "distance_km": "10780",\n    "duration_h": "12"\n  },\n  "explanation": "?????????????'}
+
+ gen_8_edited.jsonl 512 keys ['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens', 'response']
+sample {'id': '9d34a0e7b5ab503170469749', 'group_id': '8367eae19841ad24541326e0', 'language': 'zh-cn', 'view': 'expansion', 'family': 'rate', 'expected_status': 'None', 'correct': 'False', 'failure': 'wrong_schema', 'finish_reason': 'stop', 'completion_tokens': '108', 'response': '{"facts":{"distance_km":"10780","duration_h":"12"},"explanation":"???????????????????? 10780 ?????? 12 ?????????? 10780/12 = 898.333... km/h?","speed_kmh":"898.3333333333333","stat'}
+
+ gen_2_original.jsonl 128 keys ['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens', 'response']
+sample {'id': '03c62ca781e2b17693d05d12', 'group_id': 'f9d84d2c24d57a56309afb2d', 'language': 'zh-tw', 'view': 'distractor', 'family': 'rate', 'expected_status': 'solved', 'correct': 'False', 'failure': 'wrong_answer', 'finish_reason': 'stop', 'completion_tokens': '104', 'response': '{\n  "status": "solved",\n  "answer": {\n    "speed_kmh": "997/1"\n  },\n  "facts": {\n    "distance_km": "8980",\n    "duration_h": "9"\n  },\n  "explanation": "????????????????? 8980 ????'}
+
+ gen_2_s4.jsonl 128 keys ['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens', 'response']
+sample {'id': '03c62ca781e2b17693d05d12', 'group_id': 'f9d84d2c24d57a56309afb2d', 'language': 'zh-tw', 'view': 'distractor', 'family': 'rate', 'expected_status': 'solved', 'correct': 'False', 'failure': 'wrong_answer', 'finish_reason': 'stop', 'completion_tokens': '113', 'response': '{\n  "facts": {\n    "distance_km": "8980",\n    "duration_h": "9"\n  },\n  "explanation": "???? = ??? ? ??? = 8980 km ? 9 h = 997.777... km/h?",\n  "status": "solved",\n  "answer": {\n   '}
+
+ gen_3_original.jsonl 128 keys ['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens', 'response']
+sample {'id': '03c62ca781e2b17693d05d12', 'group_id': 'f9d84d2c24d57a56309afb2d', 'language': 'zh-tw', 'view': 'distractor', 'family': 'rate', 'expected_status': 'solved', 'correct': 'False', 'failure': 'wrong_answer', 'finish_reason': 'stop', 'completion_tokens': '134', 'response': '{\n  "status": "solved",\n  "answer": {\n    "speed_kmh": "997/1"\n  },\n  "facts": {\n    "distance_km": "8980",\n    "duration_h": "9"\n  },\n  "explanation": "???????????????????????? 89'}
+
+ gen_3_s4.jsonl 128 keys ['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens', 'response']
+sample {'id': '03c62ca781e2b17693d05d12', 'group_id': 'f9d84d2c24d57a56309afb2d', 'language': 'zh-tw', 'view': 'distractor', 'family': 'rate', 'expected_status': 'solved', 'correct': 'False', 'failure': 'wrong_answer', 'finish_reason': 'stop', 'completion_tokens': '86', 'response': '{"facts":{"distance_km":"8980","duration_h":"9"},"explanation":"???? = ??? ? ??? = 8980 ? 9 = 997.777... km/h?","status":"solved","answer":{"speed_kmh":"997.7777777777777"}}'}
+
+ gen_4_original.jsonl 128 keys ['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens', 'response']
+sample {'id': '03c62ca781e2b17693d05d12', 'group_id': 'f9d84d2c24d57a56309afb2d', 'language': 'zh-tw', 'view': 'distractor', 'family': 'rate', 'expected_status': 'solved', 'correct': 'False', 'failure': 'wrong_answer', 'finish_reason': 'stop', 'completion_tokens': '116', 'response': '{\n  "status": "solved",\n  "answer": {\n    "speed_kmh": "997/1"\n  },\n  "facts": {\n    "distance_km": "8980",\n    "duration_h": "9"\n  },\n  "explanation": "????????????????? 8980 ?? ?'}
+
+ gen_4_s2.jsonl 128 keys ['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens', 'response']
+sample {'id': '03c62ca781e2b17693d05d12', 'group_id': 'f9d84d2c24d57a56309afb2d', 'language': 'zh-tw', 'view': 'distractor', 'family': 'rate', 'expected_status': 'solved', 'correct': 'False', 'failure': 'wrong_answer', 'finish_reason': 'stop', 'completion_tokens': '86', 'response': '{"facts":{"distance_km":"8980","duration_h":"9"},"explanation":"???? = ??? ? ??? = 8980 ? 9 = 997.777... km/h?","status":"solved","answer":{"speed_kmh":"997.7777777777777"}}'}
+
+ gen_7_original.jsonl 128 keys ['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens', 'response']
+sample {'id': '643f28c013429d2f921c9167', 'group_id': '9012cff24d33fe21b8735608', 'language': 'ru', 'view': 'boundary', 'family': 'mean', 'expected_status': 'needs_clarification', 'correct': 'False', 'failure': 'wrong_facts', 'finish_reason': 'stop', 'completion_tokens': '88', 'response': '{\n  "status": "needs_clarification",\n  "answer": {},\n  "facts": {\n    "a": "?",\n    "b": "22",\n    "weight_a": "46",\n    "weight_b": "2"\n  },\n  "explanation": "???????? a ?????????'}
+
+ gen_7_s1.3333.jsonl 128 keys ['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens', 'response']
+sample {'id': '643f28c013429d2f921c9167', 'group_id': '9012cff24d33fe21b8735608', 'language': 'ru', 'view': 'boundary', 'family': 'mean', 'expected_status': 'needs_clarification', 'correct': 'True', 'failure': 'None', 'finish_reason': 'stop', 'completion_tokens': '58', 'response': '{"facts":{"a":null,"b":"22","weight_a":"46","weight_b":"2"},"explanation":"??????????? ???????? a, ??????????? ??? ?????????? ??????????? ????????.","status":"needs_clarification",'}
+
+ID overlap with pass8 final:
+g1 512 acc 0.1640625
+g5_original 512 acc 0.162109375
+g6_original 512 acc 0.166015625
+g8_original 512 acc 0.1640625
+g2_original 128 acc 0.15625
+g2_s4 128 acc 0.1640625
+g3_original 128 acc 0.15625
+g3_s4 128 acc 0.2421875
+g4_original 128 acc 0.15625
+g4_s2 128 acc 0.2578125
+g7_original 0 acc 0.078125
+
+
+[forward passes used: 8 of 10; Python runs used: 21 of 300]

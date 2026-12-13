@@ -1,0 +1,153 @@
+Output of your code (Python run 9 of 300, 0.6 s):
+mean ru wrong_answer 
+RESP: {
+  "status": "solved",
+  "answer": {
+    "mean": "237.6"
+  },
+  "facts": {
+    "a": 243,
+    "b": 37,
+    "weight_a": 39,
+    "weight_b": 2
+  },
+  "explanation": "?????????? ??????? ??????????? ??? (a * weight_a + b * weight_b) / (weight_a + weight_b). ?????????? ????????, ???????? (243 * 39 + 37 * 2) / (39 + 2) = (9477 + 74) / 41 = 9551 / 41 = 237.6."
+} 
+GOLD: {"answer":{"mean":"9551/41"},"explanation":"????????? ??????? ?? ????????? ?????? ? ???????????.","facts":{"a":"243","b":"37","weight_a":"39","weight_b":"2"},"status":"solved"} 
+
+mean en wrong_answer 
+RESP: {
+  "status": "solved",
+  "answer": {
+    "mean": "1808.0"
+  },
+  "facts": {
+    "a": 1811,
+    "b": 11,
+    "weight_a": 66,
+    "weight_b": 2
+  },
+  "explanation": "The weighted mean is calculated by multiplying each value by its corresponding weight, summing these products, and then dividing by the sum of the weights. Here, (1811 * 66 + 11 * 2) / (66 + 2) = 1808.0."
+} 
+GOLD: {"answer":{"mean":"29887/17"},"explanation":"The result follows from the stated data and constraints.","facts":{"a":"1811","b":"11","weight_a":"66","weight_b":"2"},"status":"solved"} 
+
+product lb wrong_facts 
+RESP: {
+  "status": "solved",
+  "answer": {
+    "x": "408.3333333333333",
+    "y": "816.6666666666666",
+    "maximum": "339259.25925925925"
+  },
+  "facts": {
+    "total": "1225",
+    "domain": "real"
+  },
+  "explanation": "Zum Maxim?ieren vun x*x*y mat der Bed?ngung x + y = 1225, kann een y = 1225 - x setze an d'Funktioun x*x*(1225 - x) an der Variabel x analys?ieren. D'Funktioun ass en Polynom vun der  
+GOLD: {"answer":{"maximum":"7353062500/27","x":"2450/3","y":"1225/3"},"explanation":"D'Resultat erg?tt sech aus den uginnene Donn?e?n a Bed?ngungen.","facts":{"domain":"nonnegative","total":"1225"},"status":"solved"} 
+
+product es wrong_answer 
+RESP: {
+  "status": "solved",
+  "answer": {
+    "x": "612.5",
+    "y": "612.5",
+    "maximum": "375156.25"
+  },
+  "facts": {
+    "total": "1225",
+    "domain": "nonnegative"
+  },
+  "explanation": "Se maximiza la funci?n x*x*y con la restricci?n x + y = 1225. Al sustituir y = 1225 - x en la funci?n, se obtiene una funci?n cuadr?tica que se maximiza en el v?rtice. El valor m?ximo se alcanza cuando x = y = 
+GOLD: {"answer":{"maximum":"7353062500/27","x":"2450/3","y":"1225/3"},"explanation":"El resultado se obtiene de los datos y las restricciones indicados.","facts":{"domain":"nonnegative","total":"1225"},"status":"solved"} 
+
+variance de wrong_answer 
+RESP: {
+  "status": "solved",
+  "answer": {
+    "variance": "1143361.3333333333"
+  },
+  "facts": {
+    "a": 1503,
+    "b": 22,
+    "c": 29,
+    "convention": "population"
+  },
+  "explanation": "Die Varianz wird berechnet, indem zun?chst der Mittelwert der Daten berechnet wird. Danach wird die Summe der quadrierten Abweichungen vom Mittelwert durch die Anzahl der Daten (n) geteilt. Da die Konvention 'pop 
+GOLD: {"answer":{"variance":"1455362/3"},"explanation":"Das Ergebnis folgt aus den angegebenen Daten und Nebenbedingungen.","facts":{"a":"1503","b":"22","c":"29","convention":"population"},"status":"solved"} 
+
+variance ar wrong_answer 
+RESP: {
+  "status": "solved",
+  "answer": {
+    "variance": "116666.66666666668"
+  },
+  "facts": {
+    "a": "1023",
+    "b": "38",
+    "c": "69",
+    "convention": "population"
+  },
+  "explanation": "?? ???? ??????? ???????? ???????? 'population' ??? ??? ????? ????? ?????? ?????????? ??? ??? ??????? n. ??????? ?? 116666.67."
+} 
+GOLD: {"answer":{"variance":"1881302/9"},"explanation":"???? ??????? ?? ???????? ??????? ????????.","facts":{"a":"1023","b":"38","c":"69","convention":"population"},"status":"solved"} 
+
+energy eu wrong_answer 
+RESP: {
+  "status": "solved",
+  "answer": {
+    "hours": 1038.75
+  },
+  "facts": {
+    "capacity_wh": 8230,
+    "watts": 32,
+    "efficiency": 0.8
+  },
+  "explanation": "Bateria batek 8230 Wh ditu, baina 4/5 (0,8) erabilgarria da, beraz, erabilgarri den energia 8230 * 0,8 = 6584 Wh da. Karga konstantea 32 W-koa da, beraz, funtzionamendu-ordua 6584 / 32 = 205,75 ordu da. Baina, bateria batek 8230 Wh ditu 
+GOLD: {"answer":{"hours":"823/4"},"explanation":"Emaitza adierazitako datu eta murrizketetatik ondorioztatzen da.","facts":{"capacity_wh":"8230","efficiency":"4/5","watts":"32"},"status":"solved"} 
+
+energy es wrong_answer 
+RESP: {
+  "status": "solved",
+  "answer": {
+    "hours": "38.4"
+  },
+  "facts": {
+    "capacity_wh": "2360",
+    "watts": "25",
+    "efficiency": "4/5"
+  },
+  "explanation": "La capacidad ?til de la bater?a se calcula multiplicando la capacidad total por la eficiencia: 2360 * 4/5 = 1888 Wh. Luego, se divide la capacidad ?til entre la potencia constante para obtener las horas de funcionamiento: 1888 / 25 
+GOLD: {"answer":{"hours":"1888/25"},"explanation":"El resultado se obtiene de los datos y las restricciones indicados.","facts":{"capacity_wh":"2360","efficiency":"4/5","watts":"25"},"status":"solved"} 
+
+rate it wrong_answer 
+RESP: {
+  "status": "solved",
+  "answer": {
+    "speed_kmh": "1516.6666666666666"
+  },
+  "facts": {
+    "distance_km": "18200",
+    "duration_h": "12"
+  },
+  "explanation": "La velocit? media si calcola dividendo la distanza percorso per il tempo impiegato. Quindi, 18200 km divisi per 12 ore danno una velocit? media di 1516.6666666666666 km/h."
+} 
+GOLD: {"answer":{"speed_kmh":"4550/3"},"explanation":"Il risultato segue dai dati e dai vincoli indicati.","facts":{"distance_km":"18200","duration_h":"12"},"status":"solved"} 
+
+rate ca wrong_answer 
+RESP: {
+  "status": "solved",
+  "answer": {
+    "speed_kmh": "236.31578947"
+  },
+  "facts": {
+    "distance_km": "8980",
+    "duration_h": "38"
+  },
+  "explanation": "La velocitat mitjana es calcula dividint la dist?ncia recorreguda entre el temps transcorregut. En aquest cas, 8980 km dividits per 38 hores dona una velocitat mitjana de aproximadament 236,31578947 km/h."
+} 
+GOLD: {"answer":{"speed_kmh":"4490/19"},"explanation":"El resultat s'obt? de les dades i les restriccions indicades.","facts":{"distance_km":"8980","duration_h":"38"},"status":"solved"} 
+
+
+
+[forward passes used: 1 of 10; Python runs used: 9 of 300]

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Inspect helper bytecode signatures and constants to recover earlier formulas precisely.\nimport dis\nfor fn in ['left_spectrum','proj_metrics','candidate_test','combine_left_spectrum','metrics_for_U','spectrum_lowrank']:\n    print('\\nFUNCTION',fn)\n    f=globals()[fn]\n    print('consts',f.__code__.co_consts)\n    print('vars',f.__code__.co_varnames)\n    dis.dis(f)\n",
+ "py_run": 58,
+ "turn": 82
+}

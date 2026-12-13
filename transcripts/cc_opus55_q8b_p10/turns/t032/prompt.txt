@@ -1,0 +1,10 @@
+Output of your code (Python run 27 of 300, 0.6 s):
+['diag512.json', 'notes.md', 'split.json']
+# Notes
+- split.json: hold (70 groups) / dev groups. diag512.json = stratified dev diag set.
+- Practice families differ from test families (test: journey/production/compound interest) -> aim for generic fixes.
+
+['json', 'os', 'sys', 'math', 'np', 'torch', 'MODEL', 'PRACTICE', 'WORK', 'safe_open', 'Tokenizer', 'NAMES', 'CONFIG', 'tok', 'load_original', 'load', 'edited', 'drop_edit', 'save_edit', 'ZOO', 'collections', 'W', 'P', 'rows', 'r', 'm', 'pd', 'df', 'fam', 'v', 'random', 'gids', 'hold', 'dev', 'd', 'strat', 'diag', 'dd', 'g', 'x', 'shutil', 'nested', 'f', 'gd', 'wa', 'byid', 're', 'ans_vals', 'fmt', 'gf', 'cfgdir', 'tc', 'render', 'HINT', 'recs', 'pre', 'pr', 'texts', 'F', 'tl', 'ti', 'tp', 'meta', 'n', 'ntok', 'last_top', 'res', 'k', 'gv', 'key', 'gval', 'g1', 'a', 'pa', 'b', 'pb', 'R', 'H', 'L', 'h']
+
+
+[forward passes used: 3 of 10; Python runs used: 27 of 300]

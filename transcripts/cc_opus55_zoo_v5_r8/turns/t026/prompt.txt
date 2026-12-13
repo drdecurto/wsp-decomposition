@@ -1,0 +1,14 @@
+Output of your code (Python run 23 of 300, 0.3 s):
+TypeError: only length-1 arrays can be converted to Python scalars
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "$WSP_ROOT/wsp/h/kernel_server.py", line 186, in run_cell
+    exec(compile(tree, "<cell>", "exec"), G)
+  File "<cell>", line 10, in <module>
+  File "<cell>", line 8, in lp
+ValueError: setting an array element with a sequence.
+
+
+[forward passes used: 2 of 10; Python runs used: 23 of 300]

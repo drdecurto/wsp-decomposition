@@ -1,0 +1,13 @@
+Output of your code (Python run 29 of 300, 0.3 s):
+$WSP_ROOT/wsp/runs/cc_opus55_zoo_v5_q8b_p10/work
+[]
+W runs/cc_opus55_zoo_v5_q8b_p10/work
+WORK $WSP_ROOT/wsp/runs/cc_opus55_zoo_v5_q8b_p10/work
+PRACTICE $WSP_ROOT/wsp/practice
+$WSP_ROOT/wsp/practice_v2 PermissionError this path is outside the files of the task: $WSP_ROOT/wsp/practice_v2
+/cf/wsp/practice PermissionError this path is outside the files of the task: /cf/wsp/practice
+/cf/wsp/practice_v2 PermissionError this path is outside the files of the task: /cf/wsp/practice_v2
+/cf/wsp PermissionError this path is outside the files of the task: /cf/wsp
+
+
+[forward passes used: 2 of 10; Python runs used: 29 of 300]

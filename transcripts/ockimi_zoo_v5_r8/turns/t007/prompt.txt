@@ -1,0 +1,97 @@
+Output of your code (Python run 6 of 300, 14.7 s):
+done v2_mined
+done v2_mined_s1
+done v2_mined_s2
+done v2_no_counterfactual
+done v2_random
+done v2_random_s1
+done v2_random_s2
+done v2_translated
+done v3_mined
+done v3_random
+done v4c_8b_s1
+done v4c_8b_s2
+done v4c_8b_s3
+mean rel by adapter
+                          norm       rel
+adapter                                 
+v4c_8b_s2             0.595432  0.004601
+v4c_8b_s3             0.591792  0.004580
+v4c_8b_s1             0.589465  0.004544
+v3_random             0.543994  0.004256
+v2_mined_s1           0.544791  0.004255
+v3_mined              0.543938  0.004248
+v2_mined              0.542206  0.004237
+v2_mined_s2           0.541748  0.004235
+v2_random_s2          0.540780  0.004228
+v2_random             0.541250  0.004226
+v2_random_s1          0.540225  0.004222
+v2_translated         0.528357  0.004137
+v2_no_counterfactual  0.523392  0.004108
+top components mean relative norm
+ layer    module      rel     norm
+    30 gate_proj 0.007637 1.471308
+    29 gate_proj 0.007494 1.450865
+    35 gate_proj 0.006895 1.335856
+    35    q_proj 0.006895 0.693501
+    34 gate_proj 0.006771 1.276381
+    31 gate_proj 0.006694 1.278935
+    28 gate_proj 0.006631 1.283753
+    22 gate_proj 0.006578 1.222634
+    32 gate_proj 0.006500 1.227550
+    35    o_proj 0.006474 0.678759
+    27 gate_proj 0.006380 1.241998
+    30    o_proj 0.006375 0.696266
+     1   up_proj 0.006363 0.661976
+    25 gate_proj 0.006302 1.223514
+    23 gate_proj 0.006239 1.183307
+    35   up_proj 0.006180 1.250950
+    24 gate_proj 0.006121 1.177042
+    26 gate_proj 0.006095 1.187826
+    27    o_proj 0.006053 0.650642
+    30   up_proj 0.005971 1.235974
+    34   up_proj 0.005967 1.231497
+    29   up_proj 0.005916 1.215405
+    20 gate_proj 0.005843 1.076144
+    33 gate_proj 0.005836 1.090558
+    21 gate_proj 0.005834 1.060370
+    26    o_proj 0.005803 0.635038
+     3   up_proj 0.005780 0.718924
+    28    o_proj 0.005679 0.607637
+    27    q_proj 0.005653 0.597603
+    31   up_proj 0.005629 1.173907
+    24   up_proj 0.005605 1.106677
+    27   up_proj 0.005605 1.130163
+    22    o_proj 0.005557 0.586910
+    23   up_proj 0.005553 1.093964
+    32   up_proj 0.005550 1.160391
+    25    o_proj 0.005518 0.596523
+    30    q_proj 0.005499 0.572417
+    31    q_proj 0.005446 0.570561
+    19 gate_proj 0.005426 1.008815
+    28   up_proj 0.005416 1.101705
+    25   up_proj 0.005410 1.071149
+    28    q_proj 0.005410 0.585476
+    24    o_proj 0.005399 0.593059
+    22   up_proj 0.005357 1.051684
+    28    k_proj 0.005356 0.270088
+by layer {0: 0.003, 1: 0.00392, 2: 0.00394, 3: 0.00378, 4: 0.00353, 5: 0.00334, 6: 0.00333, 7: 0.00326, 8: 0.0033, 9: 0.00344, 10: 0.00353, 11: 0.00367, 12: 0.00371, 13: 0.00388, 14: 0.00381, 15: 0.00392, 16: 0.00399, 17: 0.00433, 18: 0.00422, 19: 0.00444, 20: 0.00446, 21: 0.00454, 22: 0.00498, 23: 0.00492, 24: 0.00499, 25: 0.00495, 26: 0.00501, 27: 0.00529, 28: 0.00519, 29: 0.00509, 30: 0.00557, 31: 0.00513, 32: 0.00489, 33: 0.00469, 34: 0.00494, 35: 0.00573}
+by module {'gate_proj': 0.00511, 'up_proj': 0.00488, 'o_proj': 0.00462, 'q_proj': 0.00436, 'k_proj': 0.00412, 'v_proj': 0.0039, 'down_proj': 0.00309}
+Traceback (most recent call last):
+  File "$WSP_ROOT/wsp/h/kernel_server.py", line 186, in run_cell
+    exec(compile(tree, "<cell>", "exec"), G)
+  File "<cell>", line 21, in <module>
+  File "$WSP_ROOT/envs/vllm32/lib/python3.12/site-packages/pandas/core/generic.py", line 3139, in to_pickle
+    to_pickle(
+  File "$WSP_ROOT/envs/vllm32/lib/python3.12/site-packages/pandas/io/pickle.py", line 119, in to_pickle
+    with get_handle(
+         ^^^^^^^^^^^
+  File "$WSP_ROOT/envs/vllm32/lib/python3.12/site-packages/pandas/io/common.py", line 939, in get_handle
+    handle = open(handle, ioargs.mode)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "$WSP_ROOT/wsp/h/kernel_server.py", line 152, in hook
+    raise PermissionError(f"writing outside your work folder is not allowed: {p}")
+PermissionError: writing outside your work folder is not allowed: $WSP_ROOT/runs/ockimi_zoo_v5_r8/work/adapter_stats.pkl
+
+
+[forward passes used: 0 of 10; Python runs used: 6 of 300]

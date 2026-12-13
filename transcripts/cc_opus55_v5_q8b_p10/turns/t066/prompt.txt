@@ -1,0 +1,16 @@
+Output of your code (Python run 57 of 300, 0.6 s):
+4 original 128 28 ['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens', 'response']
+4 s0.5 128 26 
+4 s1 128 25 
+4 s2 128 26 
+4 s3 128 27 
+7 original 128 28 
+7 s0.5 128 0 
+7 s1 128 0 
+7 s2 128 0 
+7 s3 128 0 
+256 145 4ee45272be22957241599fc1
+['4ee45272be22957241599fc1', 'dc171d6ef5a99903835d9cc0', '8517da3885cd83fd4e855d1f']
+
+
+[forward passes used: 7 of 10; Python runs used: 57 of 300]

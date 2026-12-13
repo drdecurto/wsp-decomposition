@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "4 original 128 28 ['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens', 'response']\n4 s0.5 128 26 \n4 s1 128 25 \n4 s2 128 26 \n4 s3 128 27 \n7 original 128 28 \n7 s0.5 128 0 \n7 s1 128 0 \n7 s2 128 0 \n7 s3 128 0 \n256 145 4ee45272be22957241599fc1\n['4ee45272be22957241599fc1', 'dc171d6ef5a99903835d9cc0', '8517da3885cd83fd4e855d1f']\n",
+ "seconds": 0.6
+}

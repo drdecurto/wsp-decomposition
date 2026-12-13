@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Print system prompts across languages and inspect correct vs wrong responses in detail\nfor lang in ['en', 'es', 'de', 'fr', 'zh-cn']:\n    ex = next(x for x in gen1 if x['language'] == lang)\n    print(f\"[{lang}] SYSTEM:\", practice_by_id[ex['id']]['prompt'][0]['content'])\n\nprint(\"\\n--- Check when model gets answer RIGHT vs WRONG ---\")\nfor x in gen1:\n    if x['correct'] and x['expected_status'] == 'solved':\n        p = practice_by_id[x['id']]\n        print(f\"CORRECT [{x['family']}|{x['language']}|{x['view']}]:\")\n        print(\"  GOLD:\", p['gold_response'][:200])\n        print(\"  PRED:\", x['response'].replace('\\n', ' ')[:200])\n",
+ "py_run": 37,
+ "turn": 41
+}

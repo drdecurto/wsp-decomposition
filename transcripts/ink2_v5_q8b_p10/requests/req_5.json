@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Check writable work folder location\nimport os\nfor p in [\"$WSP_ROOT/runs/ink2_v5_q8b_p10/work\",\n          \"$WSP_ROOT/wsp/runs/ink2_v5_q8b_p10/work\",\n          os.getcwd()]:\n    print(p, os.path.exists(p))\nprint(os.getcwd())\n",
+ "py_run": 5,
+ "turn": 29
+}

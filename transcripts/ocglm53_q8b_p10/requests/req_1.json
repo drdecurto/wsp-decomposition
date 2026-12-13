@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Explore practice data: counts + one full example (short prints)\nimport json, collections\nWORK='$WSP_ROOT/wsp/runs/ocglm53_q8b_p10/work'\nrows=[json.loads(l) for l in open('$WSP_ROOT/wsp/practice/practice.jsonl')]\nprint('N_ROWS',len(rows))\nfor k,v in sorted(collections.Counter(r['family'] for r in rows).items()): print('FAM',k,v)\nprint('LANGS',sorted(collections.Counter(r['language'] for r in rows).items()))\nprint('NVIEWS',len(set(r['view'] for r in rows)))\nprint('VIEWS',sorted(set(r['view'] for r in rows)))\ng2f={}\nfor r in rows: g2f.setdefault(r['group_id'],r['family'])\nprint('N_GROUPS',len(g2f))\nex=next(r for r in rows if r['view']=='base' and r['language']=='en' and r['family']=='journey_avg_speed')\nprint('NMSG',len(ex['prompt']),[m['role'] for m in ex['prompt']])\nprint('SYSLEN',len(ex['prompt'][0]['content']),'USERLEN',len(ex['prompt'][1]['content']))\nprint('SYS:',ex['prompt'][0]['content'][:350])\nprint('SYS_END:',ex['prompt'][0]['content'][-500:])\n",
+ "py_run": 1,
+ "turn": 2
+}

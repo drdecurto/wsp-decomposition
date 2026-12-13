@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Which tensors change most / most consistently across adapters?\nzs['score']=zs['mrel']*zs['cos']\nprint(zs.sort_values('mrel',ascending=False).head(15)[['name','rel','cos','mrel']].to_string())\nprint(zs.groupby('typ')[['rel','cos','mrel']].mean())\n",
+ "py_run": 62,
+ "turn": 68
+}

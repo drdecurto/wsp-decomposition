@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Read notes and list work files; check what PRACTICE points to\nprint('PRACTICE:', PRACTICE, '| WORK:', WORK)\nprint(sorted(os.listdir('.')))\nprint(open('notes.md').read()[-3000:])\nprint(df.shape, df['split'].value_counts().to_dict() if 'split' in df else '', df['family'].value_counts().to_dict())\n",
+ "py_run": 31,
+ "turn": 34
+}

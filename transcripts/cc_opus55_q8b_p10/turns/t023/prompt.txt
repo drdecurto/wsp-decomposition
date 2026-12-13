@@ -1,0 +1,8 @@
+Output of your code (Python run 19 of 300, 0.6 s):
+(792, 12288)
+cos to mean: mean 0.90 min 0.81
+u.a plain: mean 1.00 sd 0.05 min 0.87  hint: 0.91
+[ 5472 10747 11866  2314 10817  9992  9433  7786   523  6516] [ 1.31 -1.08 -0.86  0.85 -0.79  0.79  0.76 -0.74  0.73 -0.71] [0.41 0.36 0.21 0.27 0.33 0.37 0.16 0.19 0.21 0.09]
+
+
+[forward passes used: 2 of 10; Python runs used: 19 of 300]

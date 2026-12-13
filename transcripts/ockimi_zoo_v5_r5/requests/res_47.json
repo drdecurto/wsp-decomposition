@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "n 128 families Counter({'system': 43, 'rectangle': 43, 'workrate': 42}) groups 40\nviews Counter({'base': 16, 'paraphrase': 16, 'counterfactual': 16, 'distractor': 16, 'context_business': 16, 'boundary': 16, 'context_academic': 16, 'expansion': 16})\nlanguages Counter({'zh-cn': 10, 'ca': 10, 'de': 10, 'fr': 10, 'pt': 10, 'lb': 10, 'zh-tw': 10, 'en': 10, 'es': 10, 'ar': 10, 'eu': 10, 'it': 9, 'ru': 9})\n",
+ "seconds": 0.6
+}

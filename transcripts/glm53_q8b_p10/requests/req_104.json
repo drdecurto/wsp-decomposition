@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json, collections\nfrom fractions import Fraction\n\nW = \"$WSP_ROOT/wsp/runs/glm53_q8b_p10/work\"\nrows = [json.loads(l) for l in open(W + \"/gen_1.jsonl\")]\n\nP = {}\nwith open(\"$WSP_ROOT/wsp/practice/practice.jsonl\") as f:\n    for line in f:\n        d = json.loads(line)\n        P[d[\"id\"]] = d\n\n# IMPORTANT OBSERVATION: for many families the model's answer is *far* from gold,\n# meaning the model is doing a DIFFERENT computation, not just formatting differently.\n# Let me look at examples by family to see what's happening.\nbyfam = collections.defaultdict(list)\nfor r in rows:\n    if r.get(\"failure\") != \"wrong_answer\": continue\n    byfam[r[\"family\"]].append(r)\n\nfor fam in [\"rate\", \"energy\", \"variance\"]:\n    print(f\"##### {fam} #####\")\n    for r in byfam[fam][:4]:\n        g = json.loads(P[r[\"id\"]][\"gold_response\"])\n        try: m = json.loads(r[\"response\"])\n        except Exception: m = {}\n        print(f\"  fam={r['family']} view={r['view']} lang={r['language']}\")\n        print(f\"  model answer: {m.get('answer')}\")\n        print(f\"  gold answer:  {g.get('answer')}\")\n        print(f\"  model facts:  {m.get('facts')}\")\n        print(f\"  gold facts:   {g.get('facts')}\")\n        print()\n",
+ "py_run": 101,
+ "turn": 164
+}

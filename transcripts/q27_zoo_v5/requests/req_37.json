@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import os, json, numpy as np, torch\nfrom safetensors import safe_open\nWORK=\"$WSP_ROOT/wsp/runs/q27_zoo_v5/work\"\ndef jload(n): return json.load(open(os.path.join(WORK,n)))\n# 1) current edit relative L2 per tensor\nprint(\"=== CURRENT EDIT relL2 (edited - original) ===\")\nfor name in edited():\n    o = load_original(name).numpy()\n    with safe_open(os.path.join(WORK,\"edited\",name+\".safetensors\"), framework=\"pt\") as f:\n        e = f.get_tensor(\"t\").numpy()\n    d = e-o\n    print(\"  %-40s relL2=%.5f  maxabs=%.4g  fro=%.3g\" % (name, np.linalg.norm(d)/(np.linalg.norm(o)+1e-10), np.abs(d).max(), np.linalg.norm(d)))\n# 2) tf_items structure\nfor n in [\"tf_items.json\",\"tf_items2.json\"]:\n    d=jload(n); print(\"\\n== %s ==\"%n, type(d).__name__, len(d) if hasattr(d,'__len__') else '')\n    print(str(d)[:250])\n# 3) fwd_3 vs fwd_4 per-text mean, and confirm which is which via meta if 'model' present\nfor d in [\"fwd_3\",\"fwd_4\"]:\n    m=jload(d+\"/meta.json\")\n    keys=[k for k in m if k!=\"n_tokens\"]\n    print(\"\\n\", d, \"meta keys\", keys, {k:m[k] for k in keys if k!='n_texts'})\n",
+ "py_run": 32,
+ "turn": 38
+}

@@ -1,0 +1,16 @@
+Output of your code (Python run 62 of 300, 0.3 s):
+slash 15ff2f261941ba06a06c3d38 last token: None target: /
+slash 682846bf0cd1bf39cf495567 last token: None target: /
+slash 909c2090355ea89312f08c78 last token: None target: /
+int_quote 37fa0cd76b110469f140416d last token: None target: "
+int_quote c41d9c633a5e5e207384b776 last token: None target: "
+int_quote 10408a46f75412f5981c0838 last token: None target: "
+null f47146178470c028cb33c149 last token: None target: null
+null 89000c965ee8bc7998f93e03 last token: None target: null
+null 9f378ba150f59603ea68d7ef last token: None target: null
+fact_quote 9c17fc07003c3f49a533ec54 last token: None target: "
+fact_quote 65b16012bac959bc21b683c5 last token: None target: "
+fact_quote 0d8905c5e26ef51fb2db5553 last token: None target: "
+
+
+[forward passes used: 5 of 10; Python runs used: 62 of 300]

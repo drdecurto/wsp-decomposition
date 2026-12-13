@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "hidden_L36.npy (16, 317, 4096) float32\nmlp_act_L35.npy (16, 317, 12288) float32\ntopk_ids.npy (16, 317, 20) int64\ntoken_logprobs.npy (16, 316) float32\nn_tokens [264, 257, 276, 270, 272, 231, 258, 295]\n",
+ "seconds": 0.6
+}

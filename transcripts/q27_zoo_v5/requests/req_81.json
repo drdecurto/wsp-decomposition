@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Compare my applied edit magnitude to the FULL mined-adapter delta on the same 8 tensors (dose headroom)\nimport os, torch\nfrom safetensors import safe_open\nWORK = \"$WSP_ROOT/wsp/runs/q27_zoo_v5/work\"\ned = edited()\n# full mined-adapter delta (seed-averaged) per tensor\nmine_seeds = ['v2_mined','v2_mined_s1','v2_mined_s2']\ndef full_delta(name, seeds):\n    ds=[]\n    for s in seeds:\n        ds.append(adapter_delta(s, name).float())\n    return sum(ds)/len(ds)\nprint(\"tensor                                        | appliedL2 | mined_fullL2 | ratio applied/full\")\nfor name in ed:\n    p=os.path.join(WORK,\"edited\",name+\".safetensors\")\n    with safe_open(p,framework=\"pt\",device=\"cpu\") as sf:\n        e=sf.get_tensor(sf.keys()[0]).float()\n    o=load_original(name)\n    applied=(e-o)\n    full=full_delta(name, mine_seeds)\n    ra=float(applied.norm()); rf=float(full.norm())\n    # cosine to see direction alignment\n    cos=float((applied.flatten()@full.flatten())/(ra*rf+1e-12))\n    print(\"%-44s | %.4f | %.4f | %.3f  (cos=%.3f)\"%(name, ra, rf, ra/(rf+1e-12), cos))\n",
+ "py_run": 73,
+ "turn": 82
+}

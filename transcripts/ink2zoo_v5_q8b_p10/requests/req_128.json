@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Free memory and process per-adapter to disk-backed npz instead of keeping all in RAM\nimport gc, os\ngc.collect()\nprint('ok')\n",
+ "py_run": 127,
+ "turn": 802
+}

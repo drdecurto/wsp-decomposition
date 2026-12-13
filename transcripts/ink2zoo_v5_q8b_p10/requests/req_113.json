@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Inspect work artifacts: gen_1.jsonl summary, diag_ids.json, adapter_norm2.json, edited dir\nimport os, json\nW = '$WSP_ROOT/wsp/runs/ink2zoo_v5_q8b_p10/work'\nwith open(W+'/diag_ids.json') as f:\n    diag = json.load(f)\nprint(type(diag), len(diag) if hasattr(diag,'__len__') else '')\nprint(str(diag)[:500])\nwith open(W+'/adapter_norm2.json') as f:\n    an = json.load(f)\nprint(type(an), len(an) if hasattr(an,'__len__') else '')\nprint(str(an)[:300])\nprint('edited dir:', os.listdir(W+'/edited') if os.path.isdir(W+'/edited') else None)\nprint('.kq:', os.listdir(W+'/.kq')[:10] if os.path.isdir(W+'/.kq') else None)\n",
+ "py_run": 112,
+ "turn": 787
+}

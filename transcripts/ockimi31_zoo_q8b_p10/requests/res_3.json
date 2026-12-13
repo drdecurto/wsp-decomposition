@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "diagnostic views Counter({'paraphrase': 65, 'distractor': 65, 'context_academic': 65, 'counterfactual': 64, 'boundary': 64, 'expansion': 63, 'base': 63, 'context_business': 63}) status Counter({'solved': 448, 'needs_clarification': 45, 'infeasible': 10, 'unbounded': 9}) families Counter({'product': 102, 'affine': 99, 'energy': 85, 'rate': 81, 'mean': 76, 'variance': 69})\nconfirm views Counter({'paraphrase': 65, 'boundary': 65, 'context_academic': 65, 'counterfactual': 65, 'base': 64, 'distractor': 64, 'expansion': 63, 'context_business': 61}) status Counter({'solved': 447, 'needs_clarification': 47, 'infeasible': 10, 'unbounded': 8}) families Counter({'mean': 141, 'variance': 117, 'affine': 79, 'energy': 78, 'product': 55, 'rate': 42})\nready\n",
+ "seconds": 0.6
+}

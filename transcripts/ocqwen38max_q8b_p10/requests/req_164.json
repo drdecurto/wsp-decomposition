@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: inspect gen_10 flips to see if v1 fixes the intended mechanisms before deciding whether to keep it.\nimport json, os, collections\nwork='$WSP_ROOT/wsp/runs/ocqwen38max_q8b_p10/work'\nprac={}\nfor line in open('$WSP_ROOT/wsp/practice/practice.jsonl'):\n    r=json.loads(line); prac[r['id']]=r\n\ndef load(tag):\n    return {json.loads(l)['id']: json.loads(l) for l in open(os.path.join(work,tag+'.jsonl'))}\no=load('gen_10_original'); e=load('gen_10_edited')\nids=sorted(set(o)&set(e))\nwr=[i for i in ids if not o[i]['correct'] and e[i]['correct']]\nrw=[i for i in ids if o[i]['correct'] and not e[i]['correct']]\nprint('W->R', [(i, prac[i]['family'], prac[i]['view'], prac[i]['language'], o[i]['failure']) for i in wr])\nprint('R->W', rw)\nfor i in wr:\n    print('\\nID', i)\n    print('orig', o[i]['response'][:300].replace('\\n',' ')[:300])\n    print('edit', e[i]['response'][:300].replace('\\n',' ')[:300])\n    print('gold', prac[i]['gold_response'][:300].replace('\\n',' ')[:300])\n",
+ "py_run": 152,
+ "turn": 168
+}

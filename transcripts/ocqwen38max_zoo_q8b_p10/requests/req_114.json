@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Fix: avoid literal triple backticks in code; categorize invalid_json failures in gen_7_s3.\nimport json, collections\nwork=\"$WSP_ROOT/wsp/runs/ocqwen38max_zoo_q8b_p10/work\"\nrows=[json.loads(l) for l in open(work+\"/gen_7_s3.jsonl\") if l.strip()]\nbad=[r for r in rows if r.get(\"failure\")==\"invalid_json\"]\nprint(\"invalid count\", len(bad))\nfence = \"`\"*3\ncats=collections.Counter()\nfor r in bad:\n    t=r[\"response\"]\n    st=t.strip()\n    if st.endswith(\"}}\"): cats[\"double_brace\"]+=1\n    elif st.endswith(fence): cats[\"code_fence\"]+=1\n    elif not st.endswith(\"}\"): cats[\"not_closed\"]+=1\n    elif t.count(\"{\") != t.count(\"}\"): cats[\"brace_mismatch\"]+=1\n    else: cats[\"other\"]+=1\nprint(cats)\nshown=collections.Counter()\nfor r in bad:\n    t=r[\"response\"]; st=t.strip()\n    if st.endswith(\"}}\"): c=\"double_brace\"\n    elif st.endswith(fence): c=\"code_fence\"\n    elif not st.endswith(\"}\"): c=\"not_closed\"\n    elif t.count(\"{\") != t.count(\"}\"): c=\"brace_mismatch\"\n    else: c=\"other\"\n    if shown[c]<2:\n        shown[c]+=1\n        print(\"=\"*70)\n        print(c, r[\"language\"], r[\"view\"])\n        print(\"TAIL:\", st[-250:].replace(\"\\n\",\" \"))\n        print(\"HEAD:\", st[:120].replace(\"\\n\",\" \"))\n",
+ "py_run": 107,
+ "turn": 115
+}

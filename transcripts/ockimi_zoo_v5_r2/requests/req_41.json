@@ -1,0 +1,15 @@
+{
+ "type": "forward",
+ "spec": {
+  "type": "sweep",
+  "strengths": [
+   1,
+   2,
+   3,
+   -2
+  ],
+  "problems_file": "heldout_select128_ids.json"
+ },
+ "pass": 9,
+ "turn": 42
+}

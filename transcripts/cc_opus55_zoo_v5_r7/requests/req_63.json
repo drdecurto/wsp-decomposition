@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# cwd is the work dir already\nW='.'\nd=sorted([x for x in os.listdir(W) if x.startswith('fwd_')]); print(d)\nm=json.load(open(f'{d[-1]}/meta.json')); print({k:(v if len(str(v))<300 else str(v)[:300]) for k,v in m.items()})\nprint(os.listdir(d[-1]))\nprint(open('notes.md').read()[-1500:])\nprint([k for k in globals() if not k.startswith('_')][-40:])\n",
+ "py_run": 56,
+ "turn": 63
+}

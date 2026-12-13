@@ -1,0 +1,19 @@
+Output of your code (Python run 41 of 300, 0.9 s):
+practice rows 21671
+raw candidates 20384 4693 1729 59202
+items 320
+Counter({'slash': 80, 'int_quote': 80, 'null': 80, 'fact_quote': 80})
+[('product', 77), ('variance', 56), ('rate', 53), ('energy', 48), ('mean', 48), ('affine', 38)]
+[('boundary', 83), ('counterfactual', 53), ('distractor', 38), ('context_academic', 34), ('expansion', 33), ('paraphrase', 26), ('context_business', 25), ('base', 23), ('units', 5)]
+saved tf4_items.json tf4_labels.json
+
+Sample prefixes:
+slash energy de '{"answer":{"hours":"5952'
+slash rate ar '{"answer":{"speed_kmh":"884'
+slash product es '":"9885304832/27","x":"2704/3","y":"1352'
+slash rate zh-tw '{"answer":{"speed_kmh":"5315'
+slash variance ca '{"answer":{"variance":"416774'
+slash product ca 'answer":{"maximum":"9410548/27","x":"266'
+
+
+[forward passes used: 3 of 10; Python runs used: 41 of 300]

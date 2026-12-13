@@ -1,0 +1,4 @@
+The forward request failed and was NOT counted against your budget:
+ValueError: at most 128 problems per model
+
+[forward passes used: 6 of 10; Python runs used: 15 of 300]

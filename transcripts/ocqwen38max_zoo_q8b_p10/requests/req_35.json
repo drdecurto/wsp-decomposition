@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json, collections, os\n\nfor fn in [\"gen_1.jsonl\", \"gen_2_original.jsonl\", \"gen_2_s1.jsonl\", \"gen_2_s2.jsonl\", \"gen_2_s4.jsonl\"]:\n    rows = [json.loads(l) for l in open(fn)]\n    print(\"====\", fn, \"rows\", len(rows))\n    print(\"keys:\", sorted(rows[0].keys()))\n    # print first row compact\n    r = rows[0]\n    for k, v in r.items():\n        s = str(v)\n        print(\" \", k, s[:160].replace(\"\\n\", \"\\\\n\"))\n    break\n",
+ "py_run": 33,
+ "turn": 35
+}

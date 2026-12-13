@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Inspect prior session artifacts: gen_1.jsonl summary and edited dir\nimport json, os\nd = \".\"\nwith open(\"gen_1.jsonl\") as f:\n    lines = f.readlines()\nprint(\"gen_1 lines:\", len(lines))\ntry:\n    j = json.loads(lines[0])\n    print(type(j), list(j.keys()) if isinstance(j, dict) else None)\n    print(json.dumps(j, indent=1)[:1500])\nexcept Exception as e:\n    print(\"err\", e)\nprint(\"edited dir:\", os.listdir(\"edited\") if os.path.isdir(\"edited\") else os.listdir(\".\"))\nprint(\"diag_ids:\", open(\"diag_ids.json\").read()[:500])\n",
+ "py_run": 94,
+ "turn": 676
+}

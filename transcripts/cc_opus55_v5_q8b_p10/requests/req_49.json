@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Build TF pass: targets (first-key position) vs controls (other key positions, random positions)\nrandom.seed(7)\nG1={g['id']:g for g in G}\ntf_ids=random.sample(dev512,256)\ntexts=[]; lab=[]\nQ=tok.encode(' \"').ids; assert len(Q)==1; Q=Q[0]\nfor i in tf_ids:\n    b=render(byid[i]['prompt']); full=b+G1[i]['response']\n    ids_=tok.encode(full).ids; kb=len(tok.encode(b).ids)\n    qpos=[j for j in range(kb,len(ids_)) if ids_[j]==Q]\n    if len(qpos)<3: continue\n    picks=[('tgt',qpos[0]),('key2',qpos[2] if len(qpos)>2 else qpos[1]),('qrand',random.choice(qpos[3:] or qpos[1:])),('rand',random.randrange(kb,len(ids_)-1))]\n    for lb,j in picks:\n        t=tok.decode(ids_[:j+1],skip_special_tokens=False)\n        if tok.encode(t).ids!=ids_[:j+1]: continue\n        texts.append(t); lab.append((i,lb,j))\nprint(len(texts), Counter(l[1] for l in lab), sum(len(tok.encode(t).ids) for t in texts))\nprint(repr(texts[0][-40:]), repr(texts[1][-40:]))\njson.dump(texts,open('tf6_texts.json','w')); json.dump(lab,open('tf6_lab.json','w'))\n",
+ "py_run": 44,
+ "turn": 50
+}

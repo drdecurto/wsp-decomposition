@@ -1,0 +1,24 @@
+Output of your code (Python run 57 of 300, 0.6 s):
+sites 20 7
+fails by family Counter({'rate': 6, 'energy': 5, 'variance': 5, 'mean': 4}) controls Counter({'energy': 6, 'rate': 1})
+selected 16 total tokens 3661
+fail_q energy ca capacity_wh 'tant\n{\n  "status": "needs_clarification",\n  "answer": {},\n  "facts": {\n    "capacity_wh": '
+fail_q energy ca capacity_wh 'tant\n{\n  "status": "needs_clarification",\n  "answer": {},\n  "facts": {\n    "capacity_wh": '
+fail_q energy es capacity_wh 'tant\n{\n  "status": "needs_clarification",\n  "answer": {},\n  "facts": {\n    "capacity_wh": '
+fail_q energy lb capacity_wh 'tant\n{\n  "status": "needs_clarification",\n  "answer": {},\n  "facts": {\n    "capacity_wh": '
+fail_q mean ar a 'art|>assistant\n{\n  "status": "needs_clarification",\n  "answer": {},\n  "facts": {\n    "a": '
+fail_q mean ar a 'art|>assistant\n{\n  "status": "needs_clarification",\n  "answer": {},\n  "facts": {\n    "a": '
+fail_q mean ar a 'art|>assistant\n{\n  "status": "needs_clarification",\n  "answer": {},\n  "facts": {\n    "a": '
+fail_q mean ca a 'art|>assistant\n{\n  "status": "needs_clarification",\n  "answer": {},\n  "facts": {\n    "a": '
+fail_q rate de distance_km 'tant\n{\n  "status": "needs_clarification",\n  "answer": {},\n  "facts": {\n    "distance_km": '
+fail_q rate es distance_km 'tant\n{\n  "status": "needs_clarification",\n  "answer": {},\n  "facts": {\n    "distance_km": '
+correct_null energy en capacity_wh 'tant\n{\n  "status": "needs_clarification",\n  "answer": {},\n  "facts": {\n    "capacity_wh": '
+correct_null energy en capacity_wh 'tant\n{\n  "status": "needs_clarification",\n  "answer": {},\n  "facts": {\n    "capacity_wh": '
+correct_null energy en capacity_wh 'tant\n{\n  "status": "needs_clarification",\n  "answer": {},\n  "facts": {\n    "capacity_wh": '
+correct_null energy en capacity_wh 'tant\n{\n  "status": "needs_clarification",\n  "answer": {},\n  "facts": {\n    "capacity_wh": '
+correct_null energy pt capacity_wh 'tant\n{\n  "status": "needs_clarification",\n  "answer": {},\n  "facts": {\n    "capacity_wh": '
+correct_null energy pt capacity_wh 'tant\n{\n  "status": "needs_clarification",\n  "answer": {},\n  "facts": {\n    "capacity_wh": '
+tokens {'null': [2921], '"': [1], '?"': [7521], '"?': [43869], '?': [30], 'needs_clarification': [55245, 6794, 277, 2404]}
+
+
+[forward passes used: 7 of 10; Python runs used: 57 of 300]

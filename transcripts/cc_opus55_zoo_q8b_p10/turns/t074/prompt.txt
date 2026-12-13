@@ -1,0 +1,10 @@
+Output of your code (Python run 66 of 300, 0.3 s):
+Counter({'has_decimal': 67, 'int_or_other': 15, 'has_slash': 1})
+{'x': '3483.333333333333'} | gold {'x': '10450/3'}
+{'variance': '31332.666666666666'} | gold {'variance': '1680758/9'}
+{'x': '591', 'y': '888', 'maximum': '313146264'} | gold {'maximum': '479292628', 'x': '986', 'y': '493'}
+{'x': '811.5', 'y': '811.5', 'maximum': '658660.5625'} | gold {'maximum': '633361684', 'x': '1082', 'y': '541'}
+{'variance': 256644.4444444444} | gold {'variance': '6290618/9'}
+
+
+[forward passes used: 7 of 10; Python runs used: 66 of 300]

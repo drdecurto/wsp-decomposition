@@ -1,0 +1,7 @@
+Output of your code (Python run 36 of 300, 0.9 s):
+panel 256 groups 24 Counter({'base': 29, 'boundary': 29, 'context_academic': 29, 'context_business': 29, 'counterfactual': 28, 'distractor': 28, 'expansion': 28, 'paraphrase': 28, 'units': 28})
+panel2 128 groups 24 Counter({'boundary': 64, 'distractor': 14, 'context_academic': 13, 'counterfactual': 9, 'base': 7, 'context_business': 6, 'expansion': 6, 'units': 5, 'paraphrase': 4})
+panel sample ['00342bf4fc38810c17534544', '0004c7632e4d9cf720af3d09', '004ec913c7e2f5d062551c12', '02a6bd5457699660374075ca']
+
+
+[forward passes used: 0 of 3; Python runs used: 36 of 300]

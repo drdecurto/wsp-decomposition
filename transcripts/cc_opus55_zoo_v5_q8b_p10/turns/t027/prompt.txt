@@ -1,0 +1,16 @@
+Output of your code (Python run 24 of 300, 0.6 s):
+461 0.408
+lab       0   1
+fam            
+affine   48  40
+energy   76  48
+product  71  66
+rate     78  34
+lab
+0    0.062271
+1    0.281915
+Name: correct, dtype: float64
+'{\n  "status": "solved",\n  "answer": {\n    "x": "'
+
+
+[forward passes used: 1 of 10; Python runs used: 24 of 300]

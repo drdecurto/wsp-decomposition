@@ -1,0 +1,13 @@
+Output of your code (Python run 188 of 300, 0.6 s):
+==================== 0bc26766b533ab14a68a2a45 energy base en
+GOLD: {"answer":{"hours":"1288/11"},"explanation":"The result follows from the stated data and constraints.","facts":{"capacity_wh":"6440","efficiency":"4/5","watts":"44"},"status":"solved"}
+
+==================== 670883f60c44d045aa404942 affine base en
+GOLD: {"answer":{"x":"8127/4"},"explanation":"The result follows from the stated data and constraints.","facts":{"a":"8","b":"16254"},"status":"solved"}
+
+==================== 128bb4182171134cbfaa7e02 product base en
+GOLD: {"answer":{"maximum":"4121204000/27","x":"2020/3","y":"1010/3"},"explanation":"The result follows from the stated data and constraints.","facts":{"domain":"nonnegative","total":"1010"},"status":"solved"}
+
+
+
+[forward passes used: 2 of 10; Python runs used: 188 of 300]

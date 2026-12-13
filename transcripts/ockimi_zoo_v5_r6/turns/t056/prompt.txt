@@ -1,0 +1,28 @@
+Output of your code (Python run 44 of 300, 0.3 s):
+transfer composition [(('workrate', 'distractor'), 13), (('rectangle', 'context_business'), 12), (('rectangle', 'boundary'), 12), (('workrate', 'context_business'), 12), (('rectangle', 'distractor'), 12), (('rectangle', 'context_academic'), 12), (('workrate', 'context_academic'), 12), (('workrate', 'base'), 11), (('system', 'context_academic'), 11), (('workrate', 'expansion'), 11), (('rectangle', 'base'), 11), (('system', 'paraphrase'), 11)]
+transfer ids 256 groups 40
+
+ rate zh-cn context_business wrong_schema
+gold {"answer":{"speed_kmh":"7735/16"},"explanation":"??????????????","facts":{"distance_km":"15470","duration_h":"32"},"status":"solved"}
+orig {   "status": "solved",   "answer": {     "speed_kmh": "483.4375"   },   "facts": {     "distance_km": "15470",     "duration_h": "32"   },   "explanation": "??????????????????????
+edit {   "speed_kmh": {     "speed_kmh": "483.4375"   },   "facts": {     "distance_km": "15470",     "duration_h": "32"   },   "explanation": "?????????????????????????? 15470 ?????? 3
+
+ rate eu context_business wrong_schema
+gold {"answer":{"speed_kmh":"1788"},"explanation":"Emaitza adierazitako datu eta murrizketetatik ondorioztatzen da.","facts":{"distance_km":"17880","duration_h":"10"},"status":"solved"}
+orig {   "status": "solved",   "answer": {     "speed_kmh": 1788   },   "facts": {     "distance_km": 17880,     "duration_h": 10   },   "explanation": "Batez besteko abiadura kalkulatz
+edit {   "speed_kmh": 1788,   "facts": {     "distance_km": 17880,     "duration_h": 10   },   "explanation": "Batez besteko abiadura kalkulatzeko, distantzia (km) zatitu behar da denbo
+
+ rate fr paraphrase wrong_schema
+gold {"answer":{"speed_kmh":"7735/16"},"explanation":"Le r?sultat d?coule des donn?es et contraintes indiqu?es.","facts":{"distance_km":"15470","duration_h":"32"},"status":"solved"}
+orig {   "status": "solved",   "answer": {     "speed_kmh": "483.4375"   },   "facts": {     "distance_km": "15470",     "duration_h": "32"   },   "explanation": "La vitesse moyenne est
+edit {   "speed_kmh": "483.4375",   "facts": {     "distance_km": "15470",     "duration_h": "32"   },   "explanation": "La vitesse moyenne est calcul?e en divisant la distance parcouru
+
+ rate en counterfactual wrong_schema
+gold {"answer":{"speed_kmh":"18201/32"},"explanation":"The result follows from the stated data and constraints.","facts":{"distance_km":"18201","duration_h":"32"},"status":"solved"}
+orig {   "status": "solved",   "answer": {     "speed_kmh": "568.78125"   },   "facts": {     "distance_km": "18201",     "duration_h": "32"   },   "explanation": "The average speed is 
+edit {   "facts": {     "distance_km": "18201",     "duration_h": "32"   },   "speed_kmh": "568.78125",   "status": "solved",   "explanation": "The average speed is calculated by dividi
+
+All held-out x3 edits relative Fro range 0.008841395378112793 0.01593771018087864
+
+
+[forward passes used: 9 of 10; Python runs used: 44 of 300]

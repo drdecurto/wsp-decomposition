@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "val rows 7839 groups 72\nn 256 groups 72\nfamily Counter({'rate': 44, 'variance': 43, 'affine': 43, 'product': 43, 'mean': 42, 'energy': 41})\nview Counter({'distractor': 29, 'context_academic': 29, 'counterfactual': 29, 'boundary': 29, 'context_business': 28, 'base': 28, 'expansion': 28, 'units': 28, 'paraphrase': 28})\nlang Counter({'eu': 20, 'zh-cn': 20, 'ar': 20, 'pt': 20, 'lb': 20, 'de': 20, 'en': 20, 'fr': 20, 'zh-tw': 20, 'it': 19, 'es': 19, 'ca': 19, 'ru': 19})\nready\n",
+ "seconds": 8.7
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Candidate edit: for neurons whose output pushes \u041e\u0442 over Answer in ru, project their down_proj column off direction d (removes only that direct logit effect). Predict per-row shift.\ncand=[]; Cs={}\nfor L in range(24,36):\n    A=np.load(f'fwd_3/mlp_act_L{L}.npy')\n    Wd=load_original(f'model.layers.{L}.mlp.down_proj.weight').numpy()\n    dla=Wd.T@d; C=A*dla[None,:]/rmsv[:,None]\n    cr=C[dec_m&ru].mean(0)\n    for j in np.where(cr<-0.3)[0]: cand.append((L,j,cr[j])); Cs[(L,j)]=C[:,j]\nprint(len(cand), sorted(cand,key=lambda x:x[2])[:25])\nshift=-sum(Cs[k] for k in Cs)  # gain in logit(Answer)-logit(\u041e\u0442) if removed\nlA=np.log(T.pA.values+1e-9); lO=np.log(T.pOt.values+1e-9)\nfor kind in ['Answer','other','bold']:\n    m=dec_m&ru&(T.kind==kind).values\n    print(kind, m.sum(), 'cur diff', np.round(np.median((lA-lO)[m]),2), 'shift mean', shift[m].mean().round(2))\nprint('non-ru shift mean', shift[dec_m&~ru].mean().round(2))\n",
+ "py_run": 37,
+ "turn": 40
+}

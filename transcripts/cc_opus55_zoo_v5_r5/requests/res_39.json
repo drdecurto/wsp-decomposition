@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "256 2\n[327]\nTrue -0.0001680378 -20.524582 0.0\n<cell>:10: RuntimeWarning: Mean of empty slice\nFalse nan -4.1723243e-07 0.0\n",
+ "seconds": 0.6
+}

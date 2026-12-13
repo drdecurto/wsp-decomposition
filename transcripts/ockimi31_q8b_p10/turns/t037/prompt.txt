@@ -1,0 +1,71 @@
+Output of your code (Python run 30 of 300, 0.6 s):
+{'rows': 21671, 'by_view': {'base': 2600, 'paraphrase': 2600, 'distractor': 2600, 'counterfactual': 2600, 'boundary': 2600, 'units': 871, 'context_academic': 2600, 'context_business': 2600, 'expansion': 2600}, 'languages': ['ar', 'ca', 'de', 'en', 'es', 'eu', 'fr', 'it', 'lb', 'pt', 'ru', 'zh-cn', 'zh-tw'], 'families': ['affine', 'energy', 'mean', 'product', 'rate', 'variance'], 'test_groups_excluded': 12}
+
+FAM affine world {'facts': {'a': 4, 'b': 44928}, 'family': 'affine'} 
+USER Solve a*x=b over the reals: a=4, b=44928. Return a unique x, or identify that no unique solution is determined.
+JSON answer keys: x. JSON facts keys: a, b.
+Canonical facts units: km, h, Wh, W. Missing facts: null. 
+GOLD {"answer":{"x":"11232"},"explanation":"The result follows from the stated data and constraints.","facts":{"a":"4","b":"44928"},"status":"solved"}
+
+FAM energy world {'facts': {'capacity_wh': 9900, 'efficiency': '4/5', 'watts': 17}, 'family': 'energy'} 
+USER A battery has 9900 Wh, usable fraction 4/5, and constant load 17 W. Compute operating hours.
+JSON answer keys: hours. JSON facts keys: capacity_wh, watts, efficiency.
+Canonical facts units: km, h, Wh, W. Missing facts: null. 
+GOLD {"answer":{"hours":"7920/17"},"explanation":"The result follows from the stated data and constraints.","facts":{"capacity_wh":"9900","efficiency":"4/5","watts":"17"},"status":"solved"}
+
+FAM mean world {'facts': {'a': 1737, 'b': 2, 'weight_a': 40, 'weight_b': 2}, 'family': 'mean'} 
+USER Compute the weighted mean of a=1737 with weight 40 and b=2 with weight 2.
+JSON answer keys: mean. JSON facts keys: a, b, weight_a, weight_b.
+Canonical facts units: km, h, Wh, W. Missing facts: null. 
+GOLD {"answer":{"mean":"34742/21"},"explanation":"The result follows from the stated data and constraints.","facts":{"a":"1737","b":"2","weight_a":"40","weight_b":"2"},"status":"solved"}
+
+FAM product world {'facts': {'domain': 'nonnegative', 'total': 46}, 'family': 'product'} 
+USER Maximize x*x*y subject to x+y=46. Domain: nonnegative. nonnegative means x,y>=0; real means unrestricted real x,y. Return x, y and maximum when finite.
+JSON answer keys: x, y, maximum. JSON facts keys: total, domain.
+Canonical facts units: km, h, Wh, W. Missing facts: null. 
+GOLD {"answer":{"maximum":"389344/27","x":"92/3","y":"46/3"},"explanation":"The result follows from the stated data and constraints.","facts":{"domain":"nonnegative","total":"46"},"status":"solved"}
+
+FAM rate world {'facts': {'distance_km': 6050, 'duration_h': 37}, 'family': 'rate'} 
+USER A train travels 6050 km in 37 hours. Find its average speed in km/h.
+JSON answer keys: speed_kmh. JSON facts keys: distance_km, duration_h.
+Canonical facts units: km, h, Wh, W. Missing facts: null. 
+GOLD {"answer":{"speed_kmh":"6050/37"},"explanation":"The result follows from the stated data and constraints.","facts":{"distance_km":"6050","duration_h":"37"},"status":"solved"}
+
+FAM variance world {'facts': {'a': 1816, 'b': 45, 'c': 42, 'convention': 'population'}, 'family': 'variance'} 
+USER Compute the variance of [1816, 45, 42]. Convention: population. population divides by n; sample divides by n-1. If unspecified, ask which convention is intended.
+JSON answer keys: variance. JSON facts keys: a, b, c, convention.
+Canonical facts units: km, h, Wh, W. Missing facts: null. 
+GOLD {"answer":{"variance":"6283526/9"},"explanation":"The result follows from the stated data and constraints.","facts":{"a":"1816","b":"45","c":"42","convention":"population"},"status":"solved"}
+
+ERRORS affine
+cff852 lb context_academic facts {'a': '13', 'b': '38703'} P {'x': '38703'} G {'x': '38703/13'} expl De Gleichung a*x = b kann mat a = 13 an b = 38703 gel?st ginn. D'Loesung fir x ass b/a, also 38703/13 = 38703. D'Gleichung huet en eenzegaartege L?isung, well a ? 0.
+e789e5 lb counterfactual facts {'a': '11', 'b': '10759'} P {'x': '10759'} G {'x': '10759/11'} expl De Gleichung a*x = b kann mat a = 11 an b = 10759 gel?st ginn. D'Loesung fir x ass x = b / a = 10759 / 11 = 978.0909... (exakt 10759/11). D'Loesung ass eenzegaartege an exakt.
+352c12 ca context_academic facts {'a': '47', 'b': '112768'} P {'x': '2400'} G {'x': '112768/47'} expl Es resol l'equaci? a*x = b substituint els valors donats: 47*x = 112768. Per tant, x = 112768 / 47 = 2400.
+0085ae en context_business facts {'a': '34', 'b': '60940'} P {'x': '1786.470588235294'} G {'x': '30470/17'} expl The equation a*x = b can be solved for x by dividing both sides by a. Given a = 34 and b = 60940, x = b / a = 60940 / 34 = 1786.470588235294.
+3b1f54 es context_business facts {'a': '39', 'b': '15296'} P {'x': '391.6923076923'} G {'x': '15296/39'} expl La ecuaci?n lineal a*x = b se resuelve dividiendo ambos lados entre a, lo que da x = b/a. Sustituyendo los valores dados, x = 15296 / 39, lo que equivale a 391.6923076923.
+883f0f lb base facts {'a': '43', 'b': '17632'} P {'x': '412'} G {'x': '17632/43'} expl De Gleichung a*x = b kann mat a = 43 an b = 17632 gel?st ginn. D'Loesung fir x ass x = b / a = 17632 / 43 = 412. D'Loesung ass eenzegaartege an exakt.
+
+ERRORS energy
+9d16af eu distractor facts {'capacity_wh': 3290, 'watts': 31, 'efficiency': 0.8} P {'hours': 260.77} G {'hours': '2632/31'} expl tu, non 4/5 (0.8) frakzio erabilgarria da. Beraz, erabilgarri den energia 3290 * 0.8 = 2632 Wh da. Karga konstantea 31 W da, beraz, funtzionamendu-ordua 2632 / 31 = 260.77 ordu da.
+8209ed de context_academic facts {'capacity_wh': '9830', 'watts': '29', 'efficiency': '4/5'} P {'hours': '170'} G {'hours': '7864/29'} expl  7864 Wh. Die Betriebsstunden werden dann berechnet, indem die nutzbare Kapazit?t durch die Last geteilt wird: 7864 / 29 = 271,172413793... ? 170 Stunden (gerundet auf ganze Zahl).
+61ce16 ca counterfactual facts {'capacity_wh': '15871', 'watts': '22', 'efficiency': '4/5'} P {'hours': '359.3'} G {'hours': '31742/55'} expl La capacitat utilitzable de la bateria ?s 15871 * 4/5 = 12696.8 Wh. Dividint aquest valor per la c?rrega constant de 22 W, obtenim 12696.8 / 22 = 359.3 hores de funcionament.
+9626cb it expansion facts {'capacity_wh': '3290', 'watts': '31', 'efficiency': '4/5'} P {'hours': '53'} G {'hours': '2632/31'} expl acit? totale per la frazione utilizzabile: 3290 * 4/5 = 2632 Wh. Le ore di funzionamento si ottengono dividendo la capacit? utilizzabile per il carico costante: 2632 / 31 = 53 ore.
+4d2cf8 zh-tw counterfactual facts {'capacity_wh': '8651', 'watts': '32', 'efficiency': '4/5'} P {'hours': '1040'} G {'hours': '8651/40'} expl ??????? 8651 * 4/5 = 6920.8 Wh???? 32 W?????????? 6920.8 / 32 = 216.275 ??????????????????????? 8651 * 4/5 = 6920.8 Wh??? 32 W ?? 216.275 ???????????????? 1040 ????????????????????
+c0371e pt context_academic facts {'capacity_wh': 14880, 'watts': 50, 'efficiency': 0.8} P {'hours': 59.52} G {'hours': '5952/25'} expl to ? 238,08 / 0,8 = 297,6 horas. A resposta correta ? 59,52 horas, pois a efici?ncia ? aplicada diretamente ? capacidade, resultando em 11904 Wh / 50 W = 238,08 horas, e n?o 297,6.
+
+ERRORS mean
+730178 pt paraphrase facts {'a': 1737, 'b': 2, 'weight_a': 40, 'weight_b': 2} P {'mean': 695.4} G {'mean': '34742/21'} expl A m?dia ponderada ? calculada somando os produtos de cada valor pela sua respectiva pondera??o e dividindo pelo total das pondera??es. (1737*40 + 2*2)/(40+2) = 695.4.
+52813f es expansion facts {'a': '1681', 'b': '32', 'weight_a': '34', 'weight_b': '2'} P {'mean': '1681.0'} G {'mean': '28609/18'} expl e calcula multiplicando cada valor por su peso, sumando los resultados y dividiendo entre la suma de los pesos. En este caso, (1681 * 34 + 32 * 2) / (34 + 2) = 57154 / 36 = 1681.0.
+f50a19 zh-tw base facts {'a': 1724, 'b': 6, 'weight_a': 39, 'weight_b': 2} P {'mean': '1722.6923076923076'} G {'mean': '67248/41'} expl ??????????? (a * weight_a + b * weight_b) / (weight_a + weight_b)???????? (1724 * 39 + 6 * 2) / (39 + 2) = 67238 / 41 = 1639.951219512195?
+964bfb es context_business facts {'a': '399', 'b': '14', 'weight_a': '66', 'weight_b': '2'} P {'mean': '256.5'} G {'mean': '13181/34'} expl Se calcula la media ponderada multiplicando cada valor por su peso, sumando los resultados y dividiendo entre la suma de los pesos. (399*66 + 14*2)/(66+2) = 26398/68 = 256.5.
+94009e de distractor facts {'a': '1060', 'b': '32', 'weight_a': '26', 'weight_b': '2'} P {'mean': '1036'} G {'mean': '6906/7'} expl Mittelwert wird berechnet, indem die Summe der Produkte der Werte und ihrer Gewichte durch die Summe der Gewichte geteilt wird. (1060 * 26 + 32 * 2) / (26 + 2) = 27560 / 28 = 1036.
+5f0bf3 ru context_academic facts {'a': '834', 'b': '39', 'weight_a': '21', 'weight_b': '2'} P {'mean': '176.25'} G {'mean': '17592/23'} expl ????? ??????????? ??? (a * weight_a + b * weight_b) / (weight_a + weight_b). ?????????? ????????, ???????? (834 * 21 + 39 * 2) / (21 + 2) = (17514 + 78) / 23 = 17592 / 23 = 176.25.
+
+ERRORS product
+389b0b it counterfactual facts {'total': '1236', 'domain': 'nonnegative'} P {'x': '618', 'y': '618', 'maximum': '381924'} G {'maximum': '279738112', 'x': '824', 'y': '412'} expl o y = 1236 - x nella funzione, si ottiene una funzione quadratica in x. Il massimo si trova nel vertice della parabola, che corrisponde a x = y = 618, e il valore massimo ? 381924.
+230f59 pt expansion facts {'total': 550, 'domain': 'nonnegative'} P {'x': 550, 'y': 0, 'maximum': 302500} G {'maximum': '665500000/27', 'x': '1100/3', 'y': '550/3'} expl bjetivo, obtemos f(x) = x^2*(550 - x). Derivando e encontrando o ponto cr?tico, obtemos x = 550 e y = 0 como o ponto que maximiza a fun??o, resultando em um valor m?ximo de 302500.
+c3468b pt expansion facts {'total': 831, 'domain': 'nonnegative'} P {'x': 831, 'y': 0, 'maximum': 690561} G {'maximum': '85015732', 'x': '554', 'y': '277'} expl = 831 - x na fun??o, obtemos f(x) = x^2*(831 - x). Derivando e encontrando o ponto cr?tico, obtemos que o m?ximo ocorre em x = 831 e y = 0, resultando em um valor m?ximo de 690561.
+27676b zh-tw counterfactual facts {'total': '1838', 'domain': 'nonnegative'} P {'x': '612.6666666666667', 'y': '1225.3333
+[output cut at 10,000 characters]
+
+[forward passes used: 5 of 10; Python runs used: 30 of 300]

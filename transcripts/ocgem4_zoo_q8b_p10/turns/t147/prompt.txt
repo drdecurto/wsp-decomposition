@@ -1,0 +1,10 @@
+Output of your code (Python run 140 of 300, 0.6 s):
+affine    : solved=74 | int_gold= 7/ 8 | frac_gold=22/66
+rate      : solved=74 | int_gold=10/10 | frac_gold=16/64
+energy    : solved=72 | int_gold= 0/10 | frac_gold= 0/62
+mean      : solved=72 | int_gold= 0/ 1 | frac_gold= 0/71
+product   : solved=72 | int_gold= 0/25 | frac_gold= 0/47
+variance  : solved=74 | int_gold= 0/15 | frac_gold= 0/59
+
+
+[forward passes used: 1 of 10; Python runs used: 140 of 300]

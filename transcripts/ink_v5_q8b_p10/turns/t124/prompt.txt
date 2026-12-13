@@ -1,0 +1,10 @@
+Output of your code (Python run 95 of 300, 0.6 s):
+listing: ['gen_7.jsonl', 'fwd_6', 'gen_3_edited.jsonl', 'edit_info30.json', 'gen_5_s1.jsonl', 'sample_ids.json', 'gen_5_original.jsonl', 'notes.md', 'edit_info.json', 'final_64.json', '.kq', 'gen_3_original.jsonl', 'teacher_items_8.json', 'fwd_2', 'test_single.json', 'gen_5_s2.jsonl', 'gold_items.json', 'gen_5_s0.5.jsonl', 'edited', 'fwd_4', 'practice_ids_128.json', 'sample_32.json', 'tf_2.json', 'gen_1.jsonl', 'req_gen.json']
+edited exists: True
+edited contents: []
+notes len: 369
+Edit: model.layers.30.mlp.gate_proj.weight, added 0.02 to first 512 input dims (targeted, not global scale). Failure analysis: wrong_answer dominates (~72%). Gate_proj sweep showed mixed results; this minimal perturbation avoids large schema/invalid_json increases. Submitted with evidence from practice generation (128 samples) and teacher-forced hidden-state checks.
+
+
+
+[forward passes used: 7 of 10; Python runs used: 95 of 300]

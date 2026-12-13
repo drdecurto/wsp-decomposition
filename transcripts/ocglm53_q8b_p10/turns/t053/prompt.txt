@@ -1,0 +1,104 @@
+Output of your code (Python run 47 of 300, 0.6 s):
+total 512 correct 81
+=== (expected_status, failure-tuple) ===
+('solved', ('w', 'r', 'o', 'n', 'g', '_', 'a', 'n', 's', 'w', 'e', 'r')) 308
+('solved', ()) 62
+('solved', ('w', 'r', 'o', 'n', 'g', '_', 'f', 'a', 'c', 't', 's')) 32
+('needs_clarification', ('w', 'r', 'o', 'n', 'g', '_', 'f', 'a', 'c', 't', 's')) 28
+('unbounded', ('w', 'r', 'o', 'n', 'g', '_', 's', 't', 'a', 't', 'u', 's')) 25
+('infeasible', ()) 13
+('infeasible', ('w', 'r', 'o', 'n', 'g', '_', 's', 't', 'a', 't', 'u', 's')) 12
+(None, ('c', 'u', 't', '_', 'a', 't', '_', 'm', 'a', 'x', '_', 't', 'o', 'k', 'e', 'n', 's')) 9
+('solved', ('w', 'r', 'o', 'n', 'g', '_', 's', 't', 'a', 't', 'u', 's')) 6
+('needs_clarification', ()) 6
+('needs_clarification', ('w', 'r', 'o', 'n', 'g', '_', 's', 't', 'a', 't', 'u', 's')) 5
+(None, ('i', 'n', 'v', 'a', 'l', 'i', 'd', '_', 'j', 's', 'o', 'n')) 4
+(None, ('w', 'r', 'o', 'n', 'g', '_', 's', 'c', 'h', 'e', 'm', 'a')) 1
+('unbounded', ('w', 'r', 'o', 'n', 'g', '_', 'f', 'a', 'c', 't', 's')) 1
+=== wrong_answer split: same-value-diff-format 44 | wrong-value 255 | other 9
+=== failures by family ===
+('energy', ('w', 'r', 'o', 'n', 'g', '_', 'a', 'n', 's', 'w', 'e', 'r')) 68
+('mean', ('w', 'r', 'o', 'n', 'g', '_', 'a', 'n', 's', 'w', 'e', 'r')) 66
+('variance', ('w', 'r', 'o', 'n', 'g', '_', 'a', 'n', 's', 'w', 'e', 'r')) 59
+('rate', ('w', 'r', 'o', 'n', 'g', '_', 'a', 'n', 's', 'w', 'e', 'r')) 49
+('product', ('w', 'r', 'o', 'n', 'g', '_', 'a', 'n', 's', 'w', 'e', 'r')) 40
+('product', ('w', 'r', 'o', 'n', 'g', '_', 'f', 'a', 'c', 't', 's')) 29
+('affine', ('w', 'r', 'o', 'n', 'g', '_', 'a', 'n', 's', 'w', 'e', 'r')) 26
+('product', ('w', 'r', 'o', 'n', 'g', '_', 's', 't', 'a', 't', 'u', 's')) 25
+('variance', ('w', 'r', 'o', 'n', 'g', '_', 'f', 'a', 'c', 't', 's')) 12
+('affine', ('w', 'r', 'o', 'n', 'g', '_', 's', 't', 'a', 't', 'u', 's')) 12
+('energy', ('w', 'r', 'o', 'n', 'g', '_', 'f', 'a', 'c', 't', 's')) 8
+('mean', ('w', 'r', 'o', 'n', 'g', '_', 's', 't', 'a', 't', 'u', 's')) 6
+('rate', ('w', 'r', 'o', 'n', 'g', '_', 'f', 'a', 'c', 't', 's')) 6
+('variance', ('w', 'r', 'o', 'n', 'g', '_', 's', 't', 'a', 't', 'u', 's')) 5
+('mean', ('w', 'r', 'o', 'n', 'g', '_', 'f', 'a', 'c', 't', 's')) 5
+('variance', ('c', 'u', 't', '_', 'a', 't', '_', 'm', 'a', 'x', '_', 't', 'o', 'k', 'e', 'n', 's')) 3
+('energy', ('c', 'u', 't', '_', 'a', 't', '_', 'm', 'a', 'x', '_', 't', 'o', 'k', 'e', 'n', 's')) 2
+('affine', ('c', 'u', 't', '_', 'a', 't', '_', 'm', 'a', 'x', '_', 't', 'o', 'k', 'e', 'n', 's')) 2
+('mean', ('i', 'n', 'v', 'a', 'l', 'i', 'd', '_', 'j', 's', 'o', 'n')) 2
+('variance', ('w', 'r', 'o', 'n', 'g', '_', 's', 'c', 'h', 'e', 'm', 'a')) 1
+('affine', ('w', 'r', 'o', 'n', 'g', '_', 'f', 'a', 'c', 't', 's')) 1
+('product', ('i', 'n', 'v', 'a', 'l', 'i', 'd', '_', 'j', 's', 'o', 'n')) 1
+('product', ('c', 'u', 't', '_', 'a', 't', '_', 'm', 'a', 'x', '_', 't', 'o', 'k', 'e', 'n', 's')) 1
+('affine', ('i', 'n', 'v', 'a', 'l', 'i', 'd', '_', 'j', 's', 'o', 'n')) 1
+('mean', ('c', 'u', 't', '_', 'a', 't', '_', 'm', 'a', 'x', '_', 't', 'o', 'k', 'e', 'n', 's')) 1
+=== failures by view ===
+('expansion', ('w', 'r', 'o', 'n', 'g', '_', 'a', 'n', 's', 'w', 'e', 'r')) 49
+('paraphrase', ('w', 'r', 'o', 'n', 'g', '_', 'a', 'n', 's', 'w', 'e', 'r')) 47
+('distractor', ('w', 'r', 'o', 'n', 'g', '_', 'a', 'n', 's', 'w', 'e', 'r')) 47
+('base', ('w', 'r', 'o', 'n', 'g', '_', 'a', 'n', 's', 'w', 'e', 'r')) 43
+('counterfactual', ('w', 'r', 'o', 'n', 'g', '_', 'a', 'n', 's', 'w', 'e', 'r')) 43
+('boundary', ('w', 'r', 'o', 'n', 'g', '_', 's', 't', 'a', 't', 'u', 's')) 42
+('context_academic', ('w', 'r', 'o', 'n', 'g', '_', 'a', 'n', 's', 'w', 'e', 'r')) 40
+('context_business', ('w', 'r', 'o', 'n', 'g', '_', 'a', 'n', 's', 'w', 'e', 'r')) 39
+('boundary', ('w', 'r', 'o', 'n', 'g', '_', 'f', 'a', 'c', 't', 's')) 29
+('counterfactual', ('w', 'r', 'o', 'n', 'g', '_', 'f', 'a', 'c', 't', 's')) 7
+('context_academic', ('w', 'r', 'o', 'n', 'g', '_', 'f', 'a', 'c', 't', 's')) 6
+('base', ('w', 'r', 'o', 'n', 'g', '_', 'f', 'a', 'c', 't', 's')) 5
+('context_business', ('w', 'r', 'o', 'n', 'g', '_', 'f', 'a', 'c', 't', 's')) 5
+('paraphrase', ('c', 'u', 't', '_', 'a', 't', '_', 'm', 'a', 'x', '_', 't', 'o', 'k', 'e', 'n', 's')) 3
+('paraphrase', ('w', 'r', 'o', 'n', 'g', '_', 'f', 'a', 'c', 't', 's')) 3
+('distractor', ('w', 'r', 'o', 'n', 'g', '_', 'f', 'a', 'c', 't', 's')) 3
+('expansion', ('w', 'r', 'o', 'n', 'g', '_', 'f', 'a', 'c', 't', 's')) 3
+('context_academic', ('c', 'u', 't', '_', 'a', 't', '_', 'm', 'a', 'x', '_', 't', 'o', 'k', 'e', 'n', 's')) 2
+('context_business', ('c', 'u', 't', '_', 'a', 't', '_', 'm', 'a', 'x', '_', 't', 'o', 'k', 'e', 'n', 's')) 2
+('context_business', ('w', 'r', 'o', 'n', 'g', '_', 's', 't', 'a', 't', 'u', 's')) 2
+('counterfactual', ('w', 'r', 'o', 'n', 'g', '_', 's', 't', 'a', 't', 'u', 's')) 2
+('base', ('c', 'u', 't', '_', 'a', 't', '_', 'm', 'a', 'x', '_', 't', 'o', 'k', 'e', 'n', 's')) 1
+('base', ('w', 'r', 'o', 'n', 'g', '_', 's', 'c', 'h', 'e', 'm', 'a')) 1
+('base', ('w', 'r', 'o', 'n', 'g', '_', 's', 't', 'a', 't', 'u', 's')) 1
+('paraphrase', ('i', 'n', 'v', 'a', 'l', 'i', 'd', '_', 'j', 's', 'o', 'n')) 1
+('distractor', ('i', 'n', 'v', 'a', 'l', 'i', 'd', '_', 'j', 's', 'o', 'n')) 1
+('distractor', ('w', 'r', 'o', 'n', 'g', '_', 's', 't', 'a', 't', 'u', 's')) 1
+('context_academic', ('i', 'n', 'v', 'a', 'l', 'i', 'd', '_', 'j', 's', 'o', 'n')) 1
+('boundary', ('i', 'n', 'v', 'a', 'l', 'i', 'd', '_', 'j', 's', 'o', 'n')) 1
+('boundary', ('c', 'u', 't', '_', 'a', 't', '_', 'm', 'a', 'x', '_', 't', 'o', 'k', 'e', 'n', 's')) 1
+=== failures by language ===
+('es', ('w', 'r', 'o', 'n', 'g', '_', 'a', 'n', 's', 'w', 'e', 'r')) 28
+('it', ('w', 'r', 'o', 'n', 'g', '_', 'a', 'n', 's', 'w', 'e', 'r')) 27
+('ca', ('w', 'r', 'o', 'n', 'g', '_', 'a', 'n', 's', 'w', 'e', 'r')) 27
+('ar', ('w', 'r', 'o', 'n', 'g', '_', 'a', 'n', 's', 'w', 'e', 'r')) 25
+('pt', ('w', 'r', 'o', 'n', 'g', '_', 'a', 'n', 's', 'w', 'e', 'r')) 25
+('zh-cn', ('w', 'r', 'o', 'n', 'g', '_', 'a', 'n', 's', 'w', 'e', 'r')) 25
+('zh-tw', ('w', 'r', 'o', 'n', 'g', '_', 'a', 'n', 's', 'w', 'e', 'r')) 24
+('en', ('w', 'r', 'o', 'n', 'g', '_', 'a', 'n', 's', 'w', 'e', 'r')) 23
+('eu', ('w', 'r', 'o', 'n', 'g', '_', 'a', 'n', 's', 'w', 'e', 'r')) 23
+('fr', ('w', 'r', 'o', 'n', 'g', '_', 'a', 'n', 's', 'w', 'e', 'r')) 23
+('lb', ('w', 'r', 'o', 'n', 'g', '_', 'a', 'n', 's', 'w', 'e', 'r')) 20
+('de', ('w', 'r', 'o', 'n', 'g', '_', 'a', 'n', 's', 'w', 'e', 'r')) 19
+('ru', ('w', 'r', 'o', 'n', 'g', '_', 'a', 'n', 's', 'w', 'e', 'r')) 19
+=== solved-expected: gold answer format ===
+frac n= 365 correct= 54 acc= 0.148
+int n= 43 correct= 8 acc= 0.186
+=== sample wrong_answer rows (gold vs model answer) ===
+affine base en | gold {'x': '76523/9'} | model {'x': '8502.555555555556'}
+affine base ar | gold {'x': '8027/6'} | model {'x': '1337.8333333333333'}
+affine base pt | gold {'x': '99/7'} | model {'x': 14.142857142857142}
+affine base it | gold {'x': '42196/27'} | model {'x': '1562.81481481'}
+energy base zh-cn | gold {'hours': '12232/9'} | model {'hours': '640'}
+energy base zh-tw | gold {'hours': '4672/19'} | model {'hours': '151.57894736842105'}
+energy base en | gold {'hours': '5896/13'} | model {'hours': '210'}
+energy base es | gold {'hours': '316/5'} | model {'hours': '29.6'}
+
+
+[forward passes used: 2 of 10; Python runs used: 47 of 300]

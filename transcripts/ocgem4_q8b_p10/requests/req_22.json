@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: Look at Run 20!\n# In JSON, `\"distance_km\": ` ends with token `788` (`'\":'`).\n# Right after token `788` (`'\":'`), what is the next token?\n# - When correct (`ar`, `ca`, `fr`, `pt`), the next token is `845` (`' null'`)!\n# - When wrong (`es`, `eu`, `it`, `lb`, `ru`, `zh-cn`, `zh-tw`), the next token is `27244` (`' \"?'`) followed by `756` (`'\",\\n'`)!\n# Let's check ALL boundary `wrong_facts` failures across all families: is it ALWAYS token `27244` (`' \"?'`) right after `788` (`'\":'`)?!\nfor r in gen1:\n    if r[\"view\"] == \"boundary\" and r[\"failure\"] == \"wrong_facts\":\n        ids = tok.encode(r[\"response\"]).ids\n        print(f\"{r['family']:10s} {r['language']:5s}: has 27244 (' \\\"?')={27244 in ids}, has 845 (' null')={845 in ids}\")\n",
+ "py_run": 21,
+ "turn": 22
+}

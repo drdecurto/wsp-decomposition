@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "Counter({('dec', 'far'): 37, ('dec', 'close'): 29, ('int', 'far'): 10, ('int', 'close'): 4, ('frac', 'far'): 3})\nCounter({('dec', 'far'): 58, ('int', 'far'): 33, ('dec', 'close'): 13, ('frac', 'far'): 4})\n",
+ "seconds": 0.3
+}

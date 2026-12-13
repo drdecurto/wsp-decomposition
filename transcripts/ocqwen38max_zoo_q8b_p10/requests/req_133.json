@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: the 104-problem confirmation set is one group_id; choose 4 fresh group_ids (416 problems) and save edit at strength 3 before a held-out confirmation pass.\nimport json, collections, os, torch\nwork='$WSP_ROOT/wsp/runs/ocqwen38max_zoo_q8b_p10/work'\nconf_ids=set(json.load(open(work+'/confirm_ids_file.json')))\n# map practice\nrows=[]\nwith open('$WSP_ROOT/wsp/practice/practice.jsonl') as f:\n    for line in f:\n        rows.append(json.loads(line))\nbygroup=collections.defaultdict(list)\nfor r in rows: bygroup[r['group_id']].append(r)\nprint('n groups', len(bygroup), 'sizes', collections.Counter(len(v) for v in bygroup.values()))\nconf_groups={r['group_id'] for r in rows if r['id'] in conf_ids}\nprint('confirm groups', conf_groups)\n# choose fresh groups deterministically: first 4 groups with 104 rows not in conf_groups, spread families\nfresh=[]\nfam_count=collections.Counter()\nfor g,v in sorted(bygroup.items()):\n    if g in conf_groups or len(v)!=104: continue\n    fam=v[0]['family']\n    fresh.append((g,fam))\nprint('fresh 104-row groups', len(fresh))\nprint(fresh[:12])\n",
+ "py_run": 125,
+ "turn": 134
+}

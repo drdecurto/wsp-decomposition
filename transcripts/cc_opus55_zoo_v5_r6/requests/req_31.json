@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Recover state: list work files and inspect the latest prepared items/edit state\nimport os, json, glob\nfs = sorted(glob.glob('*'), key=os.path.getmtime)\nprint([(f, os.path.getsize(f)) for f in fs[-15:]])\nprint(open('notes.md').read()[-1500:])\nprint(edited())\n",
+ "py_run": 28,
+ "turn": 31
+}

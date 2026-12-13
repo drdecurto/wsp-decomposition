@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json, os\nwd = os.getcwd()\nrows = [json.loads(l) for l in open(wd + '/gen_1.jsonl')]\npractice = {}\nfor l in open('$WSP_ROOT/wsp/practice_v2/practice.jsonl'):\n    d = json.loads(l)\n    practice[d['id']] = d\n# show one example per family: mean, variance, rate, energy, affine\nshown = set()\nfor r in rows:\n    fam = r['family']\n    if fam not in shown and fam in ('mean','variance','energy','affine','rate'):\n        d = practice[r['id']]\n        print('='*90)\n        print('FAMILY', fam, 'id', r['id'], r['language'], r['view'], 'failure', r['failure'])\n        print('PROMPT USER:', d['prompt'][1]['content'][:800])\n        print('GOLD:', d['gold_response'][:500])\n        print('MODEL:', r['response'][:400])\n        shown.add(fam)\n",
+ "py_run": 273,
+ "turn": 525
+}

@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "['model.layers.30.mlp.down_proj.weight']\n{'needs_clarification': 64, 'infeasible': 16}\n",
+ "seconds": 0.9
+}

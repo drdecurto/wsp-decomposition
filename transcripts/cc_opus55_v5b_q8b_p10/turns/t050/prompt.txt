@@ -1,0 +1,28 @@
+Forward pass 6 of 10 finished (17.7 s). Summary:
+{
+ "n_texts": 640,
+ "total_tokens": 169052,
+ "mean_token_logprob": -4.0755934715271,
+ "files": [
+  "token_logprobs.npy",
+  "topk_ids.npy",
+  "topk_logprobs.npy",
+  "hidden_L16.npy",
+  "hidden_L20.npy",
+  "hidden_L24.npy",
+  "hidden_L28.npy",
+  "hidden_L32.npy",
+  "mlp_act_L15.npy",
+  "mlp_act_L19.npy",
+  "mlp_act_L23.npy",
+  "mlp_act_L27.npy",
+  "mlp_act_L31.npy"
+ ],
+ "type": "teacher_forced",
+ "pass": 6,
+ "model": "original",
+ "edited_tensors": [],
+ "folder": "$WSP_ROOT/wsp/runs/cc_opus55_v5b_q8b_p10/work/fwd_6"
+}
+
+[forward passes used: 6 of 10; Python runs used: 43 of 300]

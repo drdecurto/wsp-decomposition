@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Recover the consensus helper signature and complete candidate 3 without changing its rank or recipe weighting.\nimport inspect\nprint(inspect.signature(consensus_delta)); print(inspect.getsource(consensus_delta))\nprint('currently edited after failed attempt',edited())\n",
+ "py_run": 36,
+ "turn": 44
+}

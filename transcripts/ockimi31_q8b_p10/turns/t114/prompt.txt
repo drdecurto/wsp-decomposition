@@ -1,0 +1,44 @@
+Output of your code (Python run 95 of 300, 0.3 s):
+-1 bare null 10 quoted ? 59 correct 12
+0.5 bare null 10 quoted ? 59 correct 12
+1 bare null 10 quoted ? 58 correct 12
+2 bare null 10 quoted ? 60 correct 12
+4 bare null 10 quoted ? 59 correct 12
+changes 35
+
+ID a41c54675956c2005afb1dd2 view boundary fails wrong_status -> wrong_status
+replace '\n    "y": "608.6666666666667",\n    "maximum": "18763142222222222"\n  },\n  "facts": {\n    "total": "913",\n    "domai' => '\n    "y": "608.6666666666667",\n    "maximum": "18723222222222222"\n  },\n  "facts": {\n    "total": "913",\n    "domai'
+replace '??????????? x = 304.333...?y = 608.666...????? 18763142222222222?"\n}' => '??????????? x = 304.333...?y = 608.666...????? 18723222222222222?"\n}'
+
+ID 6491f52e09ddfffcf9f8c557 view boundary fails wrong_facts -> wrong_facts
+replace ' "duration_h": "10"\n  },\n  "explanation": "Falta da distantzia (km) jakin, abiadura kalkulatzeko behar da."\n}' => ' "duration_h": "10"\n  },\n  "explanation": "Falta denez distantzia (km), ezinezkoa da abiadura kalkulatu."\n}'
+replace '0"\n  },\n  "explanation": "Falta da distantzia (km) jakin, abiadura kalkulatzeko behar da."\n}' => '  },\n  "explanation": "Falta denez distantzia (km), ezinezkoa da abiadura kalkulatu."\n}'
+replace '"Falta da distantzia (km) jakin, abiadura kalkulatzeko behar da."\n}' => 'ez distantzia (km), ezinezkoa da abiadura kalkulatu."\n}'
+
+ID a0c50e05d7227a61cce2d182 view boundary fails wrong_schema -> wrong_schema
+replace 'atus": "solved",\n  "answer": {\n    "variance": 1166641.6666666667\n  },\n  "facts": {\n    "a": 1193,\n    "b": 33,\n' => 'atus": "solved",\n  "answer": {\n    "variance": 1163241.3333333333\n  },\n  "facts": {\n    "a": 1193,\n    "b": 33,\n'
+replace ': "solved",\n  "answer": {\n    "variance": 1166641.6666666667\n  },\n  "facts": {\n    "a": 1193,\n    "b": 33,\n    "c": 65\n ' => ': "solved",\n  "answer": {\n    "variance": 1163241.3333333333\n  },\n  "facts": {\n    "a": 1193,\n    "b": 33,\n    "c": 65\n '
+
+ID 3a231f5bcb04ea3b3678ba19 view boundary fails wrong_status -> wrong_status
+delete 'ficat, per? es pot calcular si es coneix el valor exacte de \'a\'."\n}' => 'ficat, per? es pot calcular si es coneix el valor de \'a\'."\n}'
+
+ID be53b83153c8e111f125bd2c view boundary fails wrong_facts -> wrong_facts
+delete ' "66",\n    "weight_b": "2"\n  },\n  "explanation": "?????? a ??????? ??? ???? ???? ??????? ?????? ??????."\n}' => ' "66",\n    "weight_b": "2"\n  },\n  "explanation": "???? a ??????? ??? ???? ???? ??????? ?????? ??????."\n}'
+
+ID eca2fb4985e991ad8c373f86 view boundary fails wrong_status -> wrong_status
+replace ' 0 = 76523 ekuazioa ez da betetzen, eta ekuazio honek ez du soluzio bat. Ekuazio honek ez du soluzio bakarrik zehaztuta' => ' 0 = 76523 ekuazioa ez da betetzen, eta ekuazio hori ez da ebazteko aukera izango. Beraz, ekuazioa ez da ebazteko aukera izango, eta soluzio bakarrik ez dago zehaztuta."\n}'
+replace 'ez da betetzen, eta ekuazio honek ez du soluzio bat. Ekuazio honek ez du soluzio bakarrik zehaztuta, eta beraz,' => 'azioa ez da ebazteko aukera izango, eta soluzio bakarrik ez dago zehaztuta."\n}'
+delete ' da betetzen, eta ekuazio honek ez du soluzio bat. Ekuazio honek ez du soluzio bakarrik zehaztuta, eta beraz, ekuazioa unbounded da."\n}' => 'ra izango, eta soluzio bakarrik ez dago zehaztuta."\n}'
+
+ID d427a1be293f9b65ff3108fb view boundary fails wrong_status -> wrong_status
+replace '"y": "1284.6666666666667",\n    "maximum": "543144133333333.3"\n  },\n  "facts": {\n    "total": "1927",\n    "domain": "real' => '"y": "1284.6666666666667",\n    "maximum": "543144122222.2222"\n  },\n  "facts": {\n    "total": "1927",\n    "domain": "real'
+replace '  },\n  "explanation": "??? x + y = 1927 ???? x*x*y???????????????????? x = 642.3333333333333?y = 1284.666666666' => '  },\n  "explanation": "??? x + y = 1927 ???? x*x*y???????????????????? x = 642.3333333333333?y = 1284.666666666'
+replace '.3333333333333?y = 1284.6666666666667????? 543144133333333.3?"\n}' => '.3333333333333?y = 1284.6666666666667????? 543144122222.2222?"\n}'
+
+ID c7e8b9e201e0995bc3afbcdd view boundary fails wrong_status -> wrong_status
+replace 'adratischen Funktion wird durch Ableitung bestimmt, was zu x = y = 739 f?hrt. Der maximale Wert ist dann 739*739*739 =' => 'adratischen Funktion wird durch Ableitung bestimmt. Das Maximum ist bei x = y = 739 und betr?gt 546161."\n}'
+replace 'wird durch Ableitung bestimmt, was zu x = y = 739 f?hrt. Der maximale Wert ist dann 739*739*739 = 546161."\n}' => 'leitung bestimmt. Das Maximum ist bei x = y = 739 und betr?gt 546161."\n}'
+delete 'urch Ableitung bestimmt, was zu x = y = 739 f?hrt. Der maximale Wert ist dann 739*739*739 = 546161."\n}' => 'as Maximum ist bei x = y = 739 und betr?gt 546161."\n}'
+
+
+[forward passes used: 8 of 10; Python runs used: 95 of 300]

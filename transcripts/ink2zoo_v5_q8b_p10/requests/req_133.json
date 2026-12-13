@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Check zoo folder accessibility and sizes\nimport os\nZ = '$WSP_ROOT/wsp/zoo8b'\ntry:\n    for f in sorted(os.listdir(Z)):\n        p = os.path.join(Z,f)\n        try:\n            print(f, os.stat(p).st_size)\n        except Exception as e:\n            print(f, 'stat err', e)\nexcept Exception as e:\n    print('listdir err', e)\n",
+ "py_run": 132,
+ "turn": 807
+}

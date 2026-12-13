@@ -1,0 +1,18 @@
+Output of your code (Python run 227 of 300, 0.3 s):
+== fwd_2 ['hidden_L10.npy', 'hidden_L16.npy', 'hidden_L20.npy', 'hidden_L24.npy', 'hidden_L28.npy', 'hidden_L32.npy', 'hidden_L36.npy', 'meta.json', 'token_logprobs.npy', 'topk_ids.npy', 'topk_logprobs.npy']
+   meta keys: ['n_texts', 'n_tokens', 'pool', 'files', 'note']
+    {"n_texts": 794, "n_tokens": [223, 201, 197, 288, 259, 255, 251, 228, 226, 282, 255, 251, 264, 227, 223, 284, 242, 238, 291, 248, 244, 295, 253, 249, 248, 216, 214, 282, 252, 249, 316, 278, 276, 324, 284, 281, 271, 237, 235, 286, 258, 255, 294, 266, 263, 307, 282, 278, 269, 239, 235, 297, 268, 263, 350, 302, 299, 292, 254, 250, 312, 275, 271, 284, 253, 250, 248, 222, 220, 266, 238, 234, 259, 228, 225, 289, 257, 255, 298, 265, 262, 338, 299, 296, 339, 299, 296, 305, 278, 276, 364, 330, 328, 366, 327, 323, 316, 288, 284, 317, 292, 288, 260, 226, 223, 317, 276, 272, 365, 317, 314, 348, 309, 308, 
+== fwd_5 ['hidden_L0.npy', 'hidden_L35.npy', 'meta.json', 'mlp_act_L35.npy', 'token_logprobs.npy', 'topk_ids.npy', 'topk_logprobs.npy']
+   meta keys: ['n_texts', 'n_tokens', 'pool', 'files', 'note']
+    {"n_texts": 451, "n_tokens": [250, 275, 288, 313, 267, 292, 216, 241, 250, 275, 242, 267, 288, 313, 233, 258, 264, 289, 267, 292, 244, 269, 235, 260, 243, 268, 271, 296, 263, 288, 258, 283, 259, 284, 227, 252, 222, 247, 224, 249, 281, 306, 266, 291, 235, 260, 240, 265, 276, 301, 253, 278, 320, 345, 263, 288, 242, 267, 255, 280, 275, 300, 207, 232, 206, 231, 238, 263, 244, 269, 308, 333, 262, 287, 277, 302, 283, 308, 208, 233, 268, 293, 265, 290, 204, 229, 266, 291, 296, 321, 252, 277, 267, 292, 309, 334, 277, 302, 277, 302, 266, 291, 326, 351, 297, 322, 285, 310, 269, 294, 237, 262, 328, 353, 
+== fwd_6 ['hidden_L0.npy', 'hidden_L16.npy', 'hidden_L24.npy', 'hidden_L30.npy', 'hidden_L34.npy', 'hidden_L35.npy', 'hidden_L36.npy', 'hidden_L8.npy', 'meta.json', 'mlp_act_L34.npy', 'mlp_act_L35.npy', 'token_logprobs.npy', 'topk_ids.npy', 'topk_logprobs.npy']
+   meta keys: ['n_texts', 'n_tokens', 'pool', 'files', 'note']
+    {"n_texts": 380, "n_tokens": [252, 259, 230, 237, 249, 256, 246, 253, 265, 272, 214, 221, 226, 233, 195, 202, 226, 233, 254, 261, 250, 256, 293, 299, 290, 298, 248, 254, 234, 240, 238, 244, 239, 245, 258, 264, 218, 224, 237, 243, 255, 262, 211, 218, 222, 229, 190, 197, 214, 221, 243, 250, 250, 257, 277, 284, 280, 287, 242, 249, 277, 250, 290, 263, 313, 287, 252, 227, 269, 243, 237, 211, 296, 270, 298, 272, 226, 233, 221, 228, 226, 233, 221, 228, 226, 233, 221, 228, 249, 256, 244, 251, 258, 264, 253, 259, 257, 263, 252, 258, 218, 224, 211, 217, 288, 296, 275, 283, 291, 299, 273, 281, 222, 229, 
+== .kq ['code_1.py', 'code_10.py', 'code_100.py', 'code_101.py', 'code_102.py', 'code_103.py', 'code_104.py', 'code_105.py', 'code_106.py', 'code_107.py', 'code_108.py', 'code_109.py', 'code_11.py', 'code_110.py', 'code_111.py', 'code_112.py', 'code_113.py', 'code_114.py', 'code_115.py', 'code_116.py']
+== edited []
+== gen_1.jsonl 512 rows; keys: ['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens', 'response']
+== gen_3.jsonl 336 rows; keys: ['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens', 'response']
+== gen_4.jsonl 456 rows; keys: ['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens', 'response']
+
+
+[forward passes used: 6 of 10; Python runs used: 227 of 300]

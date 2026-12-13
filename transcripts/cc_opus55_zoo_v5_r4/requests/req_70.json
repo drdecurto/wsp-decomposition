@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# write raw texts for PASS9\njson.dump(texts,open(f'{W}/units_texts.json','w'))\nopen(f'{W}/notes.md','a').write(\"\\n- PASS8 wasted on activations: items append <|im_end|>, pool=last hit im_end (topk at last-1 ok: pos -> ' km' 112,' h' 22,' Wh',' W'; neg -> '\\\"\\\\n','\\\",\\\\n','\\\",\\\"','\\\"}}','\\\"},\\\"'). PASS9: raw texts units_texts.json (verified token counts) mlp_act35 last\\n\")\nlen(texts)\n",
+ "py_run": 58,
+ "turn": 72
+}

@@ -1,0 +1,54 @@
+Output of your code (Python run 87 of 300, 0.6 s):
+== accuracy by variant ==
+  A: 17/114 = 0.149
+  E: 23/114 = 0.202
+  F2: 17/114 = 0.149
+  H: 31/114 = 0.272
+== answer format (solved-exp) ==
+   A {'slash': 5, 'dot': 41, 'int': 13}
+   E {'slash': 3, 'dot': 47, 'int': 9}
+   F2 {'slash': 6, 'dot': 39, 'int': 13}
+   H {'slash': 7, 'dot': 41, 'int': 11}
+== answer value CORRECT (format ignored) ==
+  A: 7/59 = 0.119
+  E: 13/59 = 0.220
+  F2: 7/58 = 0.121
+  H: 15/59 = 0.254
+== answer value appears in explanation (solved-exp) ==
+  A: 44/59
+  E: 12/59
+  F2: 45/58
+  H: 10/59
+== key orders ==
+  A: ('status', 'answer', 'facts', 'explanation') x113
+  A: ('status', 'answer') x1
+  E: ('status', 'facts', 'explanation', 'answer') x114
+  F2: ('status', 'answer', 'facts', 'explanation') x112
+  F2: ('status', 'answer') x2
+  H: ('status', 'explanation', 'facts', 'answer') x113
+  H: ('status', 'explanation') x1
+== failures by variant ==
+   A {None: 17, 'wrong_status': 17, 'wrong_answer': 47, 'wrong_facts': 31, 'invalid_json': 2}
+   E {None: 23, 'wrong_status': 20, 'wrong_answer': 42, 'wrong_facts': 28, 'invalid_json': 1}
+   F2 {None: 17, 'wrong_status': 20, 'wrong_answer': 46, 'wrong_facts': 26, 'invalid_json': 5}
+   H {None: 31, 'wrong_status': 17, 'wrong_answer': 42, 'wrong_facts': 21, 'invalid_json': 3}
+== mean tokens / expl chars ==
+  A: tok 148 | expl chars 172
+  E: tok 139 | expl chars 168
+  F2: tok 196 | expl chars 255
+  H: tok 132 | expl chars 144
+== paired flips (b wins / a wins) ==
+   ('A', 'E') [10, 4]
+   ('A', 'F2') [1, 1]
+   ('A', 'H') [16, 2]
+   ('E', 'F2') [5, 11]
+   ('H', 'F2') [2, 16]
+== paired VALUE-correct flips ==
+   ('A', 'E') [8, 2]
+   ('A', 'F2') [0, 0]
+   ('A', 'H') [8, 0]
+   ('E', 'F2') [2, 8]
+   ('H', 'F2') [0, 8]
+
+
+[forward passes used: 4 of 10; Python runs used: 87 of 300]

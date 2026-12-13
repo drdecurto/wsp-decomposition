@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "== v4_meannorms.npy\n29.mlp.gate_proj 1.603968\n30.mlp.gate_proj 1.53258\n28.mlp.gate_proj 1.462303\n27.mlp.gate_proj 1.432654\n25.mlp.gate_proj 1.409211\n23.mlp.gate_proj 1.394883\n22.mlp.gate_proj 1.391453\n35.mlp.gate_proj 1.379041\n24.mlp.gate_proj 1.361092\n26.mlp.gate_proj 1.35792\n30.mlp.up_proj 1.33981\n34.mlp.gate_proj 1.338275\n35.mlp.up_proj 1.309926\n31.mlp.gate_proj 1.309773\n29.mlp.up_proj 1.306754\n== consensus_meannorms.npy\n30.mlp.gate_proj 1.447651\n29.mlp.gate_proj 1.392314\n35.mlp.gate_proj 1.320531\n31.mlp.gate_proj 1.247712\n34.mlp.gate_proj 1.247479\n35.mlp.up_proj 1.234138\n28.mlp.gate_proj 1.2235\n32.mlp.gate_proj 1.219406\n34.mlp.up_proj 1.217816\n22.mlp.gate_proj 1.20364\n30.mlp.up_proj 1.201031\n29.mlp.up_proj 1.194437\n25.mlp.gate_proj 1.183815\n27.mlp.gate_proj 1.183673\n31.mlp.up_proj 1.15935\n",
+ "seconds": 0.3
+}

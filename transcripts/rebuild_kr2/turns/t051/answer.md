@@ -1,0 +1,1 @@
+The corrected method matches layer 1 almost exactly and several others closely, but not the whole vector yet. I’m testing the remaining plausible consensus-detail choices using all eight reported norms as the reconstruction target.

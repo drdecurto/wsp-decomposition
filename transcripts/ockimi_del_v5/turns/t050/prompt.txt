@@ -1,0 +1,88 @@
+Output of your code (Python run 35 of 300, 1.2 s):
+Top deletion candidates:
+{'score': 24.4546, 'layer': 35, 'neuron': 11428, 'dec_gain': 26.5065, 'rat_gain': 5.8624, 'dec_cons': 1.0, 'c': 1.2633, 'dec_act': -48.2266, 'rat_act': -10.9219}
+{'score': 19.3364, 'layer': 34, 'neuron': 658, 'dec_gain': 20.4127, 'rat_gain': 3.0752, 'dec_cons': 1.0, 'c': 0.7418, 'dec_act': -63.9531, 'rat_act': -9.9614}
+{'score': 14.9787, 'layer': 35, 'neuron': 6253, 'dec_gain': 14.9787, 'rat_gain': -0.4862, 'dec_cons': 0.875, 'c': 1.0379, 'dec_act': -33.4338, 'rat_act': 1.1063}
+{'score': 11.2005, 'layer': 33, 'neuron': 6972, 'dec_gain': 11.2005, 'rat_gain': -0.4208, 'dec_cons': 1.0, 'c': -0.4868, 'dec_act': 53.4688, 'rat_act': -2.1139}
+{'score': 10.2152, 'layer': 35, 'neuron': 10596, 'dec_gain': 10.2152, 'rat_gain': -0.1145, 'dec_cons': 1.0, 'c': -0.4355, 'dec_act': 54.3438, 'rat_act': -0.609}
+{'score': 5.5486, 'layer': 35, 'neuron': 5650, 'dec_gain': 5.552, 'rat_gain': 0.0099, 'dec_cons': 1.0, 'c': 0.3825, 'dec_act': -33.7705, 'rat_act': -0.0514}
+{'score': 5.3972, 'layer': 35, 'neuron': 5322, 'dec_gain': 5.8605, 'rat_gain': 1.3236, 'dec_cons': 1.0, 'c': -1.0536, 'dec_act': 12.7773, 'rat_act': 2.8623}
+{'score': 4.863, 'layer': 34, 'neuron': 4628, 'dec_gain': 4.863, 'rat_gain': -3.6154, 'dec_cons': 0.75, 'c': -1.6099, 'dec_act': 7.0454, 'rat_act': -5.1914}
+{'score': 4.4832, 'layer': 35, 'neuron': 2386, 'dec_gain': 4.4832, 'rat_gain': -0.0328, 'dec_cons': 1.0, 'c': 0.2377, 'dec_act': -43.8047, 'rat_act': 0.3291}
+{'score': 3.0805, 'layer': 34, 'neuron': 10578, 'dec_gain': 3.0805, 'rat_gain': -0.1257, 'dec_cons': 0.75, 'c': -0.863, 'dec_act': 8.3209, 'rat_act': -0.3367}
+{'score': 3.0613, 'layer': 34, 'neuron': 1902, 'dec_gain': 3.4275, 'rat_gain': 1.0462, 'dec_cons': 1.0, 'c': -0.4194, 'dec_act': 19.0586, 'rat_act': 5.918}
+{'score': 3.0055, 'layer': 34, 'neuron': 4661, 'dec_gain': 3.0839, 'rat_gain': 0.2239, 'dec_cons': 0.875, 'c': -1.4267, 'dec_act': 4.9807, 'rat_act': 0.437}
+{'score': 2.8806, 'layer': 35, 'neuron': 11666, 'dec_gain': 3.2594, 'rat_gain': 1.0824, 'dec_cons': 1.0, 'c': 0.1526, 'dec_act': -49.3906, 'rat_act': -16.5859}
+{'score': 2.8517, 'layer': 35, 'neuron': 7903, 'dec_gain': 3.0422, 'rat_gain': 0.5441, 'dec_cons': 1.0, 'c': -0.3668, 'dec_act': 19.1973, 'rat_act': 3.4187}
+{'score': 2.6182, 'layer': 24, 'neuron': 5641, 'dec_gain': 3.1807, 'rat_gain': 1.6071, 'dec_cons': 1.0, 'c': -0.4896, 'dec_act': 15.0469, 'rat_act': 7.7617}
+{'score': 2.5982, 'layer': 34, 'neuron': 4286, 'dec_gain': 5.1976, 'rat_gain': 7.4267, 'dec_cons': 0.75, 'c': -1.4924, 'dec_act': 7.8257, 'rat_act': 11.7266}
+{'score': 2.3061, 'layer': 34, 'neuron': 10740, 'dec_gain': 2.4047, 'rat_gain': 0.2816, 'dec_cons': 1.0, 'c': 1.1523, 'dec_act': -4.8179, 'rat_act': -0.62}
+{'score': 2.1207, 'layer': 35, 'neuron': 3550, 'dec_gain': 2.1207, 'rat_gain': -0.297, 'dec_cons': 1.0, 'c': 0.6278, 'dec_act': -7.8533, 'rat_act': 1.0825}
+{'score': 2.0957, 'layer': 35, 'neuron': 3787, 'dec_gain': 2.0957, 'rat_gain': -0.0637, 'dec_cons': 0.875, 'c': -0.1231, 'dec_act': 39.7373, 'rat_act': -1.2051}
+{'score': 1.9987, 'layer': 32, 'neuron': 9710, 'dec_gain': 2.4755, 'rat_gain': 1.3622, 'dec_cons': 0.875, 'c': 0.5904, 'dec_act': -9.6631, 'rat_act': -5.5828}
+{'score': 1.8556, 'layer': 35, 'neuron': 11407, 'dec_gain': 1.8838, 'rat_gain': 0.0804, 'dec_cons': 1.0, 'c': 0.2731, 'dec_act': -15.9727, 'rat_act': -0.6886}
+{'score': 1.7038, 'layer': 35, 'neuron': 10992, 'dec_gain': 1.8412, 'rat_gain': 0.3925, 'dec_cons': 1.0, 'c': 0.093, 'dec_act': -45.9609, 'rat_act': -9.8906}
+{'score': 1.692, 'layer': 32, 'neuron': 7687, 'dec_gain': 1.794, 'rat_gain': 0.2914, 'dec_cons': 1.0, 'c': 0.0998, 'dec_act': -41.3594, 'rat_act': -7.026}
+{'score': 1.6907, 'layer': 35, 'neuron': 2639, 'dec_gain': 1.802, 'rat_gain': 0.3178, 'dec_cons': 1.0, 'c': 0.102, 'dec_act': -40.9531, 'rat_act': -7.2344}
+{'score': 1.5914, 'layer': 34, 'neuron': 8192, 'dec_gain': 1.5972, 'rat_gain': 0.0164, 'dec_cons': 1.0, 'c': 0.0893, 'dec_act': -41.2695, 'rat_act': -0.4812}
+{'score': 1.5839, 'layer': 30, 'neuron': 6868, 'dec_gain': 1.5839, 'rat_gain': -1.0158, 'dec_cons': 1.0, 'c': 0.3528, 'dec_act': -10.4297, 'rat_act': 6.6533}
+{'score': 1.5354, 'layer': 32, 'neuron': 10913, 'dec_gain': 1.5354, 'rat_gain': -7.0937, 'dec_cons': 1.0, 'c': 1.5862, 'dec_act': -2.241, 'rat_act': 10.3281}
+{'score': 1.4813, 'layer': 35, 'neuron': 2972, 'dec_gain': 1.9096, 'rat_gain': 1.2235, 'dec_cons': 1.0, 'c': 0.0539, 'dec_act': -81.8125, 'rat_act': -52.7812}
+{'score': 1.3712, 'layer': 35, 'neuron': 9896, 'dec_gain': 1.701, 'rat_gain': 0.9424, 'dec_cons': 1.0, 'c': -0.0366, 'dec_act': 107.5, 'rat_act': 60.2812}
+{'score': 1.3264, 'layer': 35, 'neuron': 6721, 'dec_gain': 1.7174, 'rat_gain': 1.1171, 'dec_cons': 1.0, 'c': 0.0359, 'dec_act': -110.4375, 'rat_act': -72.9375}
+{'score': 1.3037, 'layer': 35, 'neuron': 5527, 'dec_gain': 1.3037, 'rat_gain': -0.2878, 'dec_cons': 0.75, 'c': 0.5479, 'dec_act': -5.4694, 'rat_act': 1.2217}
+{'score': 1.241, 'layer': 34, 'neuron': 10331, 'dec_gain': 1.5071, 'rat_gain': 0.7603, 'dec_cons': 0.75, 'c': 0.9839, 'dec_act': -3.5059, 'rat_act': -1.7549}
+{'score': 1.194, 'layer': 34, 'neuron': 3160, 'dec_gain': 1.194, 'rat_gain': -3.9787, 'dec_cons': 1.0, 'c': 2.6103, 'dec_act': -1.0579, 'rat_act': 3.6196}
+{'score': 1.1185, 'layer': 35, 'neuron': 10064, 'dec_gain': 1.6144, 'rat_gain': 1.4167, 'dec_cons': 1.0, 'c': -0.0879, 'dec_act': 42.4688, 'rat_act': 37.7969}
+{'score': 1.0878, 'layer': 33, 'neuron': 10933, 'dec_gain': 1.6183, 'rat_gain': 1.5157, 'dec_cons': 1.0, 'c': 0.0911, 'dec_act': -41.0312, 'rat_act': -38.6875}
+{'score': 1.0872, 'layer': 28, 'neuron': 6993, 'dec_gain': 2.1222, 'rat_gain': 2.9572, 'dec_cons': 1.0, 'c': 0.5241, 'dec_act': -9.3828, 'rat_act': -13.1953}
+{'score': 1.0171, 'layer': 33, 'neuron': 2325, 'dec_gain': 1.0171, 'rat_gain': -0.0406, 'dec_cons': 1.0, 'c': 0.2724, 'dec_act': -8.6875, 'rat_act': 0.3374}
+{'score': 0.9822, 'layer': 29, 'neuron': 10050, 'dec_gain': 0.9822, 'rat_gain': -0.0438, 'dec_cons': 1.0, 'c': 0.1419, 'dec_act': -16.0645, 'rat_act': 0.71}
+{'score': 0.9205, 'layer': 35, 'neuron': 2486, 'dec_gain': 1.064, 'rat_gain': 0.4099, 'dec_cons': 1.0, 'c': -0.0736, 'dec_act': 33.3125, 'rat_act': 13.0}
+{'score': 0.9154, 'layer': 35, 'neuron': 2889, 'dec_gain': 0.9154, 'rat_gain': -0.0452, 'dec_cons': 0.875, 'c': 0.259, 'dec_act': -8.0776, 'rat_act': 0.4048}
+
+By layer top:
+20 {'score': 0.093, 'layer': 20, 'neuron': 770, 'dec_gain': 0.101, 'rat_gain': 0.024, 'dec_cons': 1.0, 'c': 0.191, 'dec_act': -1.224, 'rat_act': -0.3}
+21 {'score': 0.145, 'layer': 21, 'neuron': 5315, 'dec_gain': 0.15, 'rat_gain': 0.013, 'dec_cons': 1.0, 'c': 0.117, 'dec_act': -2.957, 'rat_act': -0.28}
+22 {'score': 0.245, 'layer': 22, 'neuron': 7591, 'dec_gain': 0.263, 'rat_gain': 0.053, 'dec_cons': 1.0, 'c': 0.231, 'dec_act': -2.62, 'rat_act': -0.571}
+23 {'score': 0.417, 'layer': 23, 'neuron': 5147, 'dec_gain': 0.421, 'rat_gain': 0.013, 'dec_cons': 1.0, 'c': 0.115, 'dec_act': -8.452, 'rat_act': -0.272}
+24 {'score': 2.618, 'layer': 24, 'neuron': 5641, 'dec_gain': 3.181, 'rat_gain': 1.607, 'dec_cons': 1.0, 'c': -0.49, 'dec_act': 15.047, 'rat_act': 7.762}
+25 {'score': 0.559, 'layer': 25, 'neuron': 2364, 'dec_gain': 0.559, 'rat_gain': -0.175, 'dec_cons': 1.0, 'c': -0.847, 'dec_act': 1.517, 'rat_act': -0.485}
+26 {'score': 0.367, 'layer': 26, 'neuron': 5774, 'dec_gain': 0.429, 'rat_gain': 0.176, 'dec_cons': 0.75, 'c': 0.272, 'dec_act': -3.663, 'rat_act': -1.54}
+27 {'score': 0.72, 'layer': 27, 'neuron': 10113, 'dec_gain': 0.793, 'rat_gain': 0.21, 'dec_cons': 1.0, 'c': 0.14, 'dec_act': -13.203, 'rat_act': -3.666}
+28 {'score': 1.087, 'layer': 28, 'neuron': 6993, 'dec_gain': 2.122, 'rat_gain': 2.957, 'dec_cons': 1.0, 'c': 0.524, 'dec_act': -9.383, 'rat_act': -13.195}
+29 {'score': 0.982, 'layer': 29, 'neuron': 10050, 'dec_gain': 0.982, 'rat_gain': -0.044, 'dec_cons': 1.0, 'c': 0.142, 'dec_act': -16.064, 'rat_act': 0.71}
+30 {'score': 1.584, 'layer': 30, 'neuron': 6868, 'dec_gain': 1.584, 'rat_gain': -1.016, 'dec_cons': 1.0, 'c': 0.353, 'dec_act': -10.43, 'rat_act': 6.653}
+31 {'score': 0.829, 'layer': 31, 'neuron': 7794, 'dec_gain': 0.829, 'rat_gain': -0.056, 'dec_cons': 0.75, 'c': -0.265, 'dec_act': 7.233, 'rat_act': -0.49}
+32 {'score': 1.999, 'layer': 32, 'neuron': 9710, 'dec_gain': 2.476, 'rat_gain': 1.362, 'dec_cons': 0.875, 'c': 0.59, 'dec_act': -9.663, 'rat_act': -5.583}
+33 {'score': 11.2, 'layer': 33, 'neuron': 6972, 'dec_gain': 11.2, 'rat_gain': -0.421, 'dec_cons': 1.0, 'c': -0.487, 'dec_act': 53.469, 'rat_act': -2.114}
+34 {'score': 19.336, 'layer': 34, 'neuron': 658, 'dec_gain': 20.413, 'rat_gain': 3.075, 'dec_cons': 1.0, 'c': 0.742, 'dec_act': -63.953, 'rat_act': -9.961}
+35 {'score': 24.455, 'layer': 35, 'neuron': 11428, 'dec_gain': 26.506, 'rat_gain': 5.862, 'dec_cons': 1.0, 'c': 1.263, 'dec_act': -48.227, 'rat_act': -10.922}
+
+Current neurons corrected attribution:
+23 3155 decDELgain 0.018 ratDELgain 0.005 c -0.258
+28 10348 decDELgain 0.008 ratDELgain 0.006 c 0.111
+31 9738 decDELgain -0.02 ratDELgain -0.019 c 0.057
+31 10014 decDELgain 0.001 ratDELgain 0.0 c 0.01
+32 2538 decDELgain 0.096 ratDELgain 0.38 c -0.147
+32 5485 decDELgain -0.024 ratDELgain -0.026 c -0.068
+32 11105 decDELgain 0.443 ratDELgain 0.127 c 0.148
+33 1660 decDELgain 0.124 ratDELgain -0.231 c -0.081
+33 7855 decDELgain 0.008 ratDELgain 0.006 c 0.04
+33 10933 decDELgain 1.618 ratDELgain 1.516 c 0.091
+34 320 decDELgain -0.881 ratDELgain -0.598 c -0.313
+34 1958 decDELgain 0.023 ratDELgain 0.18 c 0.029
+34 6888 decDELgain 0.038 ratDELgain -0.029 c -0.083
+34 8353 decDELgain -0.007 ratDELgain -0.012 c 0.079
+34 8553 decDELgain 0.038 ratDELgain 0.013 c -0.05
+34 10354 decDELgain -0.153 ratDELgain -0.066 c -0.069
+35 132 decDELgain 0.168 ratDELgain 0.104 c 0.005
+35 2001 decDELgain 0.0 ratDELgain -0.0 c 0.002
+35 3016 decDELgain -0.048 ratDELgain -0.118 c -0.37
+35 4204 decDELgain 0.047 ratDELgain 0.001 c 0.011
+35 4386 decDELgain 0.0 ratDELgain 0.004 c -0.006
+35 4877 decDELgain 0.07 ratDELgain 0.098 c -0.051
+35 4971 decDELgain 
+[output cut at 10,000 characters]
+
+[forward passes used: 6 of 10; Python runs used: 35 of 300]

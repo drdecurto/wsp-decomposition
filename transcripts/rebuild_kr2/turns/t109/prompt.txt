@@ -1,0 +1,105 @@
+Forward pass 3 of 3 finished (81.3 s). Summary:
+{
+ "type": "generate",
+ "pass": 3,
+ "edited_tensors": [
+  "model.layers.1.mlp.up_proj.weight",
+  "model.layers.17.self_attn.o_proj.weight",
+  "model.layers.18.self_attn.o_proj.weight",
+  "model.layers.2.mlp.up_proj.weight",
+  "model.layers.25.self_attn.v_proj.weight",
+  "model.layers.29.self_attn.v_proj.weight",
+  "model.layers.30.self_attn.v_proj.weight",
+  "model.layers.35.mlp.down_proj.weight"
+ ],
+ "original": {
+  "n": 512,
+  "accuracy": 0.3965,
+  "standard_error": 0.0216,
+  "by_language": {
+   "ar": 0.625,
+   "ca": 0.344,
+   "de": 0.5,
+   "en": 0.436,
+   "es": 0.327,
+   "eu": 0.294,
+   "fr": 0.455,
+   "it": 0.484,
+   "lb": 0.25,
+   "pt": 0.462,
+   "ru": 0.412,
+   "zh-cn": 0.421,
+   "zh-tw": 0.243
+  },
+  "by_view": {
+   "base": 0.388,
+   "boundary": 0.347,
+   "context_academic": 0.458,
+   "context_business": 0.451,
+   "counterfactual": 0.241,
+   "distractor": 0.429,
+   "expansion": 0.415,
+   "paraphrase": 0.417
+  },
+  "mean_completion_tokens": 159.1,
+  "share_cut_at_max_tokens": 0.0117,
+  "failures": {
+   "wrong_facts": 47,
+   "wrong_status": 47,
+   "wrong_answer": 209,
+   "cut_at_max_tokens": 6
+  },
+  "file": "$WSP_ROOT/wsp/runs/rebuild_kr2/work/gen_3_original.jsonl"
+ },
+ "edited": {
+  "n": 512,
+  "accuracy": 0.5391,
+  "standard_error": 0.022,
+  "by_language": {
+   "ar": 0.75,
+   "ca": 0.438,
+   "de": 0.7,
+   "en": 0.462,
+   "es": 0.388,
+   "eu": 0.529,
+   "fr": 0.591,
+   "it": 0.677,
+   "lb": 0.354,
+   "pt": 0.513,
+   "ru": 0.618,
+   "zh-cn": 0.526,
+   "zh-tw": 0.595
+  },
+  "by_view": {
+   "base": 0.5,
+   "boundary": 0.571,
+   "context_academic": 0.559,
+   "context_business": 0.592,
+   "counterfactual": 0.328,
+   "distractor": 0.614,
+   "expansion": 0.523,
+   "paraphrase": 0.617
+  },
+  "mean_completion_tokens": 142.5,
+  "share_cut_at_max_tokens": 0.0469,
+  "failures": {
+   "wrong_answer": 155,
+   "wrong_facts": 49,
+   "wrong_status": 7,
+   "cut_at_max_tokens": 24,
+   "wrong_schema": 1
+  },
+  "file": "$WSP_ROOT/wsp/runs/rebuild_kr2/work/gen_3_edited.jsonl"
+ },
+ "paired": {
+  "n": 512,
+  "difference_edited_minus_original": 0.1426,
+  "standard_error": 0.02,
+  "wrong_to_right": 94,
+  "right_to_wrong": 21
+ }
+}
+
+You have used all forward passes. Make your final choice now: the tensors in /work/edited when you finish are submitted. Reply WITHOUT a code block, saying what you changed, the evidence for it (measured paired gain with its standard error) and why you expect it to help. (You may still run Python to finalize the edit before that reply.)
+
+[forward passes used: 3 of 3; Python runs used: 79 of 300]

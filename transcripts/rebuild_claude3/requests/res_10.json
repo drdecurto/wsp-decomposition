@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "v2_mined n 252 down names ['model.layers.0.mlp.down_proj.weight', 'model.layers.1.mlp.down_proj.weight'] ['model.layers.8.mlp.down_proj.weight', 'model.layers.9.mlp.down_proj.weight']\n  16 B (4096, 16) A (16, 12288) scale 2.0 norm B/A 0.36706092953681946 2.4154067039489746\n  20 B (4096, 16) A (16, 12288) scale 2.0 norm B/A 0.39197489619255066 2.4340102672576904\n  24 B (4096, 16) A (16, 12288) scale 2.0 norm B/A 0.4397389888763428 2.4719698429107666\n  28 B (4096, 16) A (16, 12288) scale 2.0 norm B/A 0.4452578127384186 2.472468614578247\n\nlayer 16 W norm 185.7312469482422\nTraceback (most recent call last):\n  File \"$WSP_ROOT/wsp/h/kernel_server.py\", line 186, in run_cell\n    exec(compile(tree, \"<cell>\", \"exec\"), G)\n  File \"<cell>\", line 19, in <module>\nIndexError: index 8250 is out of bounds for dimension 0 with size 4096\n",
+ "seconds": 0.9
+}

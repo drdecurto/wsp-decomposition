@@ -1,0 +1,129 @@
+Output of your code (Python run 118 of 300, 0.6 s):
+('wrong_facts', 'keyset', 'boundary') 1
+('wrong_facts', 'keyset', 'context_business') 1
+('wrong_facts', 'keyset', 'counterfactual') 1
+('wrong_facts', 'val:a:1513!=[1513, 21, 3;b:21!=population', 'paraphrase') 1
+('wrong_facts', 'val:a:9!=9 W;b:92805!=92805 Wh', 'paraphrase') 1
+('wrong_facts', 'val:a:None!=?', 'boundary') 5
+('wrong_facts', 'val:capacity_wh:None!=?', 'boundary') 8
+('wrong_facts', 'val:convention:None!=?', 'boundary') 8
+('wrong_facts', 'val:distance_km:None!=?', 'boundary') 6
+('wrong_facts', 'val:domain:nonnegative!=real', 'base') 1
+('wrong_facts', 'val:domain:nonnegative!=real', 'context_business') 1
+('wrong_facts', 'val:domain:nonnegative!=real;total:46!=2', 'context_academic') 1
+('wrong_facts', 'val:domain:nonnegative!=real;total:49!=1', 'counterfactual') 1
+('wrong_facts', 'val:total:1235!=x + y = 1235', 'context_academic') 1
+('wrong_facts', 'val:total:1235!=x + y = 1235', 'context_business') 1
+('wrong_facts', 'val:total:1235!=x + y = 1235', 'expansion') 1
+('wrong_facts', 'val:total:1352!=x*x*y', 'context_academic') 1
+('wrong_facts', 'val:total:1478!=x + y = 1478', 'context_academic') 1
+('wrong_facts', 'val:total:1837!=x + y = 1837', 'context_business') 1
+('wrong_facts', 'val:total:1927!=x + y = 1927', 'distractor') 1
+('wrong_facts', 'val:total:1928!=x*x*y unter ', 'counterfactual') 1
+('wrong_facts', 'val:total:1944!=Maximiere x*', 'base') 1
+('wrong_facts', 'val:total:1944!=x*x*y unter ', 'expansion') 1
+('wrong_facts', 'val:total:320!=x + y = 320', 'expansion') 1
+('wrong_facts', 'val:total:444!=x + y = 444', 'context_academic') 1
+('wrong_facts', 'val:total:46!=x + y = 46', 'base') 2
+('wrong_facts', 'val:total:48!=Maximize x*x', 'context_business') 1
+('wrong_facts', 'val:total:49!=1', 'counterfactual') 1
+('wrong_facts', 'val:total:49!=x + y = 49', 'counterfactual') 1
+('wrong_facts', 'val:total:492!=1', 'paraphrase') 1
+('wrong_facts', 'val:total:492!=x + y = 492', 'base') 1
+('wrong_facts', 'val:total:548!=x*x*y unter ', 'distractor') 1
+('wrong_facts', 'val:total:550!=Maximiere x*', 'context_academic') 1
+('wrong_facts', 'val:total:832!=x + y = 832', 'counterfactual') 1
+('wrong_facts', 'val:total:832!=x+y=832', 'counterfactual') 1
+('wrong_facts', 'val:total:913!=x + y = 913', 'distractor') 1
+('wrong_facts', 'val:total:913!=x*x*y ??? ??', 'boundary') 1
+('wrong_status', 'infeasible->solved', 'boundary') 2
+('wrong_status', 'infeasible->unbounded', 'boundary') 10
+('wrong_status', 'needs_clarification->solved', 'boundary') 5
+('wrong_status', 'solved->needs_clarification', 'base') 1
+('wrong_status', 'solved->needs_clarification', 'context_business') 2
+('wrong_status', 'solved->needs_clarification', 'counterfactual') 2
+('wrong_status', 'solved->needs_clarification', 'distractor') 1
+('wrong_status', 'unbounded->solved', 'boundary') 25
+
+== val:domain:nonnegative!=real
+    ('product', 'lb', 'base', "{'domain': 'nonnegative', 'total': '913'}", "{'total': '913', 'domain': 'real'}")
+    ('product', 'lb', 'context_business', "{'domain': 'nonnegative', 'total': '1927'}", "{'total': '1927', 'domain': 'real'}")
+== val:total:492!=x + y = 492
+    ('product', 'fr', 'base', "{'domain': 'nonnegative', 'total': '492'}", "{'total': 'x + y = 492', 'domain': 'nonnegative'}")
+== val:total:1944!=Maximiere x*
+    ('product', 'de', 'base', "{'domain': 'nonnegative', 'total': '1944'}", "{'total': 'Maximiere x*x*y unter der Nebenbedingung x+y=1944 mit x,y >= 0.', 'domain': 'nonnegative'}")
+== val:total:46!=x + y = 46
+    ('product', 'ru', 'base', "{'domain': 'nonnegative', 'total': '46'}", "{'total': 'x + y = 46', 'domain': 'nonnegative'}")
+    ('product', 'en', 'base', "{'domain': 'nonnegative', 'total': '46'}", "{'total': 'x + y = 46', 'domain': 'nonnegative'}")
+== solved->needs_clarification
+    ('variance', 'eu', 'base', "{'a': '1293', 'b': '30', 'c': '18', 'convention': 'population'}", "{'a': 1293, 'b': 30, 'c': 18, 'convention': '?'}")
+    ('variance', 'eu', 'distractor', "{'a': '423', 'b': '44', 'c': '26', 'convention': 'population'}", "{'a': 423, 'b': 44, 'c': 26}")
+== val:a:9!=9 W;b:92805!=92805 Wh
+    ('affine', 'ca', 'paraphrase', "{'a': '9', 'b': '92805'}", "{'a': '9 W', 'b': '92805 Wh'}")
+== val:total:492!=1
+    ('product', 'lb', 'paraphrase', "{'domain': 'nonnegative', 'total': '492'}", "{'total': '1', 'domain': 'nonnegative'}")
+== val:a:1513!=[1513, 21, 3;b:21!=population
+    ('variance', 'en', 'paraphrase', "{'a': '1513', 'b': '21', 'c': '33', 'convention': 'population'}", "{'a': [1513, 21, 33], 'b': 'population', 'c': 'divides by n', 'convention': 'population'}")
+== val:total:548!=x*x*y unter 
+    ('product', 'de', 'distractor', "{'domain': 'nonnegative', 'total': '548'}", "{'total': 'x*x*y unter der Nebenbedingung x+y=548 mit x,y>=0', 'domain': 'nonnegative'}")
+== val:total:913!=x + y = 913
+    ('product', 'ru', 'distractor', "{'domain': 'nonnegative', 'total': '913'}", "{'total': 'x + y = 913', 'domain': 'nonnegative'}")
+== val:total:1927!=x + y = 1927
+    ('product', 'ar', 'distractor', "{'domain': 'nonnegative', 'total': '1927'}", "{'total': 'x + y = 1927', 'domain': 'nonnegative'}")
+== val:total:1352!=x*x*y
+    ('product', 'ar', 'context_academic', "{'domain': 'nonnegative', 'total': '1352'}", "{'total': 'x*x*y', 'domain': 'nonnegative'}")
+== val:domain:nonnegative!=real;total:46!=2
+    ('product', 'lb', 'context_academic', "{'domain': 'nonnegative', 'total': '46'}", "{'total': 2, 'domain': 'real'}")
+== val:total:1478!=x + y = 1478
+    ('product', 'fr', 'context_academic', "{'domain': 'nonnegative', 'total': '1478'}", "{'total': 'x + y = 1478', 'domain': 'nonnegative'}")
+== val:total:1235!=x + y = 1235
+    ('product', 'it', 'context_academic', "{'domain': 'nonnegative', 'total': '1235'}", "{'total': 'x + y = 1235', 'domain': 'nonnegative'}")
+    ('product', 'ru', 'context_business', "{'domain': 'nonnegative', 'total': '1235'}", "{'total': 'x + y = 1235', 'domain': 'nonnegative'}")
+== val:total:550!=Maximiere x*
+    ('product', 'de', 'context_academic', "{'domain': 'nonnegative', 'total': '550'}", "{'total': 'Maximiere x*x*y unter der Nebenbedingung x + y = 550 mit x, y >= 0.', 'domain': 'nonnegative'}")
+== val:total:444!=x + y = 444
+    ('product', 'ru', 'context_academic', "{'domain': 'nonnegative', 'total': '444'}", "{'total': 'x + y = 444', 'domain': 'nonnegative'}")
+== val:total:48!=Maximize x*x
+    ('product', 'en', 'context_business', "{'domain': 'nonnegative', 'total': '48'}", "{'total': 'Maximize x*x*y subject to x+y=48 with x,y >= 0', 'domain': 'nonnegative'}")
+== val:total:1837!=x + y = 1837
+    ('product', 'ar', 'context_business', "{'domain': 'nonnegative', 'total': '1837'}", "{'total': 'x + y = 1837', 'domain': 'nonnegative'}")
+== keyset
+    ('variance', 'lb', 'context_business', "{'a': '1912', 'b': '43', 'c': '17', 'convention': 'population'}", "{'a': '1912', 'b': '43', 'c': '17'}")
+    ('variance', 'it', 'boundary', "{'a': '1513', 'b': '21', 'c': '33', 'convention': None}", "{'a': '1513', 'b': '21', 'c': '33'}")
+== val:total:1944!=x*x*y unter 
+    ('product', 'de', 'expansion', "{'domain': 'nonnegative', 'total': '1944'}", "{'total': 'x*x*y unter der Nebenbedingung x+y=1944 mit x,y>=0', 'domain': 'nonnegative'}")
+== val:total:320!=x + y = 320
+    ('product', 'ru', 'expansion', "{'domain': 'nonnegative', 'total': '320'}", "{'total': 'x + y = 320', 'domain': 'nonnegative'}")
+== infeasible->unbounded
+    ('affine', 'de', 'boundary', "{'a': '0', 'b': '92805'}", "{'a': '0', 'b': '92805'}")
+    ('affine', 'ru', 'boundary', "{'a': '0', 'b': '92805'}", "{'a': '0', 'b': '92805'}")
+== infeasible->solved
+    ('affine', 'en', 'boundary', "{'a': '0', 'b': '25350'}", "{'a': 0, 'b': 25350}")
+    ('affine', 'en', 'boundary', "{'a': '0', 'b': '92805'}", "{'a': 0, 'b': 92805}")
+== val:capacity_wh:None!=?
+    ('energy', 'fr', 'boundary', "{'capacity_wh': None, 'efficiency': '4/5', 'watts': '9'}", "{'capacity_wh': '?', 'watts': '9', 'efficiency': '4/5'}")
+    ('energy', 'it', 'boundary', "{'capacity_wh': None, 'efficiency': '4/5', 'watts': '30'}", "{'capacity_wh': '?', 'watts': '30', 'efficiency': '4/5'}")
+== val:a:None!=?
+    ('mean', 'ar', 'boundary', "{'a': None, 'b': '38', 'weight_a': '65', 'weight_b': '2'}", "{'a': '?', 'b': '38', 'weight_a': '65', 'weight_b': '2'}")
+    ('mean', 'fr', 'boundary', "{'a': None, 'b': '11', 'weight_a': '66', 'weight_b': '2'}", "{'a': '?', 'b': '11', 'weight_a': '66', 'weight_b': '2'}")
+== needs_clarification->solved
+    ('mean', 'lb', 'boundary', "{'a': None, 'b': '3', 'weight_a': '77', 'weight_b': '2'}", "{'a': '?', 'b': '3', 'weight_a': '77', 'weight_b': '2'}")
+    ('mean', 'pt', 'boundary', "{'a': None, 'b': '18', 'weight_a': '19', 'weight_b': '2'}", "{'a': '?', 'b': 18, 'weight_a': 19, 'weight_b': 2}")
+== unbounded->solved
+    ('product', 'en', 'boundary', "{'domain': 'real', 'total': '48'}", "{'total': 'x*x*y', 'domain': 'real'}")
+    ('product', 'es', 'boundary', "{'domain': 'real', 'total': '1944'}", "{'total': '1944', 'domain': 'real'}")
+== val:distance_km:None!=?
+    ('rate', 'ru', 'boundary', "{'distance_km': None, 'duration_h': '47'}", "{'distance_km': '?', 'duration_h': '47'}")
+    ('rate', 'zh-cn', 'boundary', "{'distance_km': None, 'duration_h': '47'}", "{'distance_km': '?', 'duration_h': '47'}")
+== val:convention:None!=?
+    ('variance', 'pt', 'boundary', "{'a': '1854', 'b': '15', 'c': '73', 'convention': None}", "{'a': 1854, 'b': 15, 'c': 73, 'convention': '?'}")
+    ('variance', 'de', 'boundary', "{'a': '1667', 'b': '34', 'c': '30', 'convention': None}", "{'a': '1667', 'b': '34', 'c': '30', 'convention': '?'}")
+== val:total:1928!=x*x*y unter 
+    ('product', 'de', 'counterfactual', "{'domain': 'nonnegative', 'total': '1928'}", "{'total': 'x*x*y unter der Nebenbedingung x+y=1928 mit x,y >= 0', 'domain': 'nonnegative'}")
+== val:total:832!=x + y = 832
+    ('product', 'ru', 'counterfactual', "{'domain': 'nonnegative', 'total': '832'}", "{'total': 'x + y = 832', 'domain': 'nonnegative'}")
+== val:total:832!=x+y=832
+    ('product', 'zh-tw', 'counterfactual', "{'domai
+[output cut at 10,000 characters]
+
+[forward passes used: 5 of 10; Python runs used: 118 of 300]

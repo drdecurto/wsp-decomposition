@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json\nrows=[json.loads(l) for l in open('gen_1.jsonl')]\ntf=json.load(open('tf_items.json'))\nrmap={r['id']:r for r in rows}\n# mean gold logprob per token\nimport numpy as np\ntlp=np.load('fwd_2/token_logprobs.npy')\nfor i,t in enumerate(tf):\n    row=tlp[i]; v=row[~np.isnan(row)]\n    rmap[t['id']]['gold_lp']=v.sum()/len(v); rmap[t['id']]['gold_len']=len(v)+1\nfor r in rows[:5]:\n    print(r['id'], r['failure'], round(r.get('gold_lp',-999),3))\n# average gold lp by failure\nfrom collections import defaultdict\nagg=defaultdict(list)\nfor r in rows:\n    if 'gold_lp' in r: agg[r['failure']].append(r['gold_lp'])\nfor k,v in agg.items(): print(k, len(v), round(sum(v)/len(v),4))\n",
+ "py_run": 142,
+ "turn": 321
+}

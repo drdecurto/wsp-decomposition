@@ -1,0 +1,10 @@
+Output of your code (Python run 34 of 300, 0.6 s):
+drop_edit binding type: <class 'function'>
+Traceback (most recent call last):
+  File "$WSP_ROOT/wsp/h/kernel_server.py", line 160, in run_cell
+    exec(compile(tree, "<cell>", "exec"), G)
+  File "<cell>", line 4, in <module>
+TypeError: 'Tensor' object is not callable
+
+
+[forward passes used: 10 of 10; Python runs used: 34 of 300]

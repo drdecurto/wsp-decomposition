@@ -1,0 +1,441 @@
+Output of your code (Python run 69 of 300, 0.6 s):
+numerics.json 3632
+truncated_consensus.json 5366
+quant_metrics.json 852
+dose128_ids.json 3584
+variant_metrics2.json 4971
+dose128.json 17389
+corrected_metrics.json 1220
+confirm256_ids.json 7168
+corrected_variants.json 2802
+practice_index.json 2966579
+variant_metrics.json 5074
+confirm256.json 34908
+consensus_metrics.json 4436
+candidate_svnorm/model.layers.17.self_attn.o_proj.weight.pt 67373505
+candidate_svnorm/model.layers.18.self_attn.o_proj.weight.pt 67373505
+candidate_svnorm/model.layers.1.mlp.up_proj.weight.pt 201853323
+candidate_svnorm/model.layers.2.mlp.up_proj.weight.pt 201853323
+candidate_svnorm/model.layers.29.self_attn.v_proj.weight.pt 16943553
+candidate_svnorm/model.layers.25.self_attn.v_proj.weight.pt 16943553
+candidate_svnorm/model.layers.35.mlp.down_proj.weight.pt 201853350
+candidate_svnorm/info.json 1988
+candidate_svnorm/model.layers.30.self_attn.v_proj.weight.pt 16943553
+.kq/code_4.py 1146
+.kq/out_19.json 3598
+.kq/out_13.json 1651
+.kq/out_53.json 1420
+.kq/code_63.py 762
+.kq/code_5.py 822
+.kq/code_65.py 258
+.kq/out_29.json 1127
+.kq/code_66.py 2301
+.kq/code_50.py 1733
+.kq/code_17.py 1757
+.kq/out_44.json 1039
+.kq/out_11.json 965
+.kq/out_28.json 594
+.kq/out_36.json 540
+.kq/code_2.py 1042
+.kq/code_60.py 465
+.kq/out_51.json 1220
+.kq/out_3.json 1194
+.kq/out_7.json 620
+.kq/code_14.py 906
+.kq/code_28.py 782
+.kq/code_25.py 401
+.kq/code_36.py 2399
+.kq/out_61.json 10305
+.kq/out_45.json 379
+.kq/code_61.py 375
+.kq/out_66.json 2612
+.kq/out_65.json 10358
+.kq/out_15.json 4102
+.kq/out_25.json 1023
+.kq/code_45.py 504
+.kq/code_26.py 1655
+.kq/code_32.py 1529
+.kq/code_57.py 1476
+.kq/code_23.py 1791
+.kq/out_31.json 1853
+.kq/code_52.py 2208
+.kq/code_12.py 1595
+.kq/out_64.json 10318
+.kq/code_46.py 764
+.kq/code_54.py 1354
+.kq/code_41.py 641
+.kq/code_55.py 1943
+.kq/out_62.json 10226
+.kq/code_18.py 477
+.kq/code_7.py 2364
+.kq/out_24.json 2549
+.kq/code_31.py 1332
+.kq/code_39.py 887
+.kq/out_8.json 1254
+.kq/code_27.py 604
+.kq/code_35.py 915
+.kq/code_30.py 1303
+.kq/code_56.py 1207
+.kq/out_40.json 10441
+.kq/out_22.json 1455
+.kq/out_30.json 3242
+.kq/code_3.py 705
+.kq/out_46.json 997
+.kq/out_10.json 833
+.kq/code_42.py 953
+.kq/out_59.json 6643
+.kq/code_8.py 869
+.kq/out_54.json 913
+.kq/code_34.py 2222
+.kq/out_14.json 675
+.kq/code_22.py 1266
+.kq/out_52.json 3743
+.kq/code_38.py 474
+.kq/code_47.py 2083
+.kq/out_9.json 285
+.kq/out_32.json 1501
+.kq/out_16.json 6107
+.kq/code_21.py 2677
+.kq/code_69.py 578
+.kq/out_2.json 1460
+.kq/out_23.json 360
+.kq/code_67.py 369
+.kq/code_51.py 1354
+.kq/code_13.py 1007
+.kq/out_67.json 5900
+.kq/code_15.py 1357
+.kq/code_59.py 1382
+.kq/out_68.json 10178
+.kq/out_26.json 364
+.kq/code_48.py 1244
+.kq/out_35.json 509
+.kq/code_1.py 402
+.kq/out_41.json 5627
+.kq/out_17.json 2378
+.kq/code_29.py 1174
+.kq/code_33.py 1321
+.kq/out_6.json 286
+.kq/out_12.json 1181
+.kq/out_1.json 3741
+.kq/code_49.py 1294
+.kq/out_33.json 1096
+.kq/code_43.py 1057
+.kq/out_38.json 11390
+.kq/ready 17
+.kq/code_10.py 1650
+.kq/code_64.py 302
+.kq/out_42.json 10089
+.kq/code_68.py 1202
+.kq/code_19.py 1794
+.kq/out_48.json 3018
+.kq/out_18.json 3934
+.kq/out_21.json 2927
+.kq/out_57.json 908
+.kq/code_37.py 474
+.kq/out_49.json 319
+.kq/out_55.json 1329
+.kq/code_16.py 2382
+.kq/out_5.json 396
+.kq/code_58.py 365
+.kq/out_50.json 2610
+.kq/code_62.py 297
+.kq/out_60.json 6166
+.kq/code_40.py 673
+.kq/code_11.py 794
+.kq/out_63.json 10197
+.kq/out_43.json 3616
+.kq/code_24.py 1839
+.kq/out_27.json 770
+.kq/out_20.json 286
+.kq/out_37.json 6593
+.kq/out_56.json 6270
+.kq/out_4.json 901
+.kq/out_34.json 1485
+.kq/code_44.py 723
+.kq/code_53.py 1112
+.kq/out_39.json 10729
+.kq/out_47.json 688
+.kq/out_58.json 10284
+
+JSON CONTENTS
+
+### confirm256.json
+[
+  {
+    "id": "00342bf4fc38810c17534544",
+    "group_id": "6451880cfc4485067e1686d8",
+    "family": "product",
+    "language": "lb",
+    "view": "base"
+  },
+  {
+    "id": "0004c7632e4d9cf720af3d09",
+    "group_id": "f7cbabf7bfb36015bac66940",
+    "family": "affine",
+    "language": "ar",
+    "view": "boundary"
+  },
+  {
+    "id": "004ec913c7e2f5d062551c12",
+    "group_id": "d45ddbf14606c2fbe26351b5",
+    "family": "variance",
+    "language": "eu",
+    "view": "context_academic"
+  },
+  {
+    "id": "02a6bd5457699660374075ca",
+    "group_id": "5911b3f00821a5801062f815",
+    "family": "variance",
+    "language": "fr",
+    "view": "context_business"
+  },
+  {
+    "id": "021c5164187b43b6cc17360d",
+    "group_id": "44728bcdd40d3ad3b44a8620",
+    "family": "rate",
+    "language": "ca",
+    "view": "counterfactual"
+  },
+  {
+    "id": "0187435a288435e06105643a",
+    "group_id": "6451880cfc4485067e1686d8",
+    "family": "product",
+    "language": "de",
+    "view": "distractor"
+  },
+  {
+    "id": "001b6b6bbe79672478fe454e",
+    "group_id": "44728bcdd40d3ad3b44a8620",
+    "family": "rate",
+    "language": "zh-tw",
+    "view": "expansion"
+  },
+  {
+    "id": "020bc4df5bbf455c7a82bb92",
+    "group_id": "f3b501da5d3aac0c99299951",
+    "family": "mean",
+    "language": "es",
+    "view": "paraphrase"
+  },
+  {
+    "id": "00d77d9976429d30ae47110f",
+    "group_id": "5607898d2be95e74ae81fb82",
+    "family": "energy",
+    "language": "it",
+    "view": "units"
+  },
+  {
+    "id": "02ccec90ef8072b36f171840",
+    "group_id": "09a7278b535ce82c692ef573",
+    "family": "affine",
+    "language": "en",
+    "view": "base"
+  },
+  {
+    "id": "0189b1e8dbc07e7f1c55feac",
+    "group_id": "5f7182d54f6ea7d0ce843c5a",
+    "family": "mean",
+    "language": "zh-cn",
+    "view": "boundary"
+  },
+  {
+    "id": "05ea5d8844ef98914383cfed",
+    "group_id": "a739941d5f5554569f7e2512",
+    "family": "rate",
+    "language": "pt",
+    "view": "context_academic"
+  },
+  {
+    "id": "03052b6db9398206b4164fe7",
+    "group_id": "3d95ef4221935f573640d9cb",
+    "family": "product",
+    "language": "ru",
+    "view": "context_business"
+  },
+  {
+    "id": "01b83510c07e337d1d3a249e",
+    "group_id": "d45ddbf14606c2fbe26351b5",
+    "family": "variance",
+    "language": "eu",
+    "view": "counterfactual"
+  },
+  {
+    "id": "036ba037725dc6c951c067da",
+    "group_id": "a739941d5f5554569f7e2512",
+    "family": "rate",
+    "language": "zh-tw",
+    "view": "distractor"
+  },
+  {
+    "id": "01606198f8485cdaa4005d11",
+    "group_id": "5f7182d54f6ea7d0ce843c5a",
+    "family": "mean",
+    "language": "de",
+    "view": "expansion"
+  },
+  {
+    "id": "049dcdb3253dfa60d001cb9a",
+    "group_id": "c76189a15efd8a54b5578681",
+    "family": "product",
+    "language": "ar",
+    "view": "paraphrase"
+  },
+  {
+    "id": "08593808d323c28bb384d23e",
+    "group_id": "44728bcdd40d3ad3b44a8620",
+    "family": "rate",
+    "language": "zh-cn",
+    "view": "units"
+  },
+  {
+    "id": "04353fe109752010ec28a132",
+    "group_id": "a46b224bc7e8a0fc8cc9f5fb",
+    "family": "rate",
+    "language": "fr",
+    "view": "base"
+  },
+  {
+    "id": "037222991002b96d84c56c36",
+    "group_id": "f3b501da5d3aac0c99299951",
+    "family": "mean",
+    "language": "en",
+    "view": "boundary"
+  },
+  {
+    "id": "06679b4b4dfd544cb7ab34a0",
+    "group_id": "25469c69894508ecb9bfddbd",
+    "family": "variance",
+    "language": "lb",
+    "view": "context_academic"
+  },
+  {
+    "id": "02b88d65749530d3d2829aa7",
+    "group_id": "a770e874c51bb0f445ce2bbf",
+    "family": "affine",
+    "language": "it",
+    "view": "context_business"
+  },
+  {
+    "id": "022606985c82cbc4a2f56c13",
+    "group_id": "f7cbabf7bfb36015bac66940",
+    "family": "affine",
+    "language": "ru",
+    "view": "counterfactual"
+  },
+  {
+    "id": "093a9f28ffb62445d82b7c71",
+    "group_id": "d45ddbf14606c2fbe26351b5",
+    "family": "variance",
+    "language": "pt",
+    "view": "distractor"
+  },
+  {
+    "id": "04bf9fc6ca2c1802aa32d019",
+    "group_id": "5f7182d54f6ea7d0ce843c5a",
+    "family": "mean",
+    "language": "es",
+    "view": "expansion"
+  },
+  {
+    "id": "08e276bc21078326cb31e306",
+    "group_id": "0ccbbfc4d9658abb6b38bbe9",
+    "family": "energy",
+    "language": "ca",
+    "view": "paraphrase"
+  },
+  {
+    "id": "08cee4c2d1628fb5b64f415c",
+    "group_id": "6089de6ccbf74ff98d8b37cc",
+    "family": "energy",
+    "language": "es",
+    "view": "units"
+  },
+  {
+    "id": "01294e4b0a629ae1499b8889",
+    "group_id": "0ccbbfc4d9658abb6b38bbe9",
+    "family": "energy",
+    "language": "zh-tw",
+    "view": "base"
+  },
+  {
+    "id": "01c4449400361f8bf69664f8",
+    "group_id": "5911b3f00821a5801062f815",
+    "family": "variance",
+    "language": "fr",
+    "view": "boundary"
+  },
+  {
+    "id": "0578b66ccc9f350be59309de",
+    "group_id": "5607898d2be95e74ae81fb82",
+    "family": "energy",
+    "language": "ar",
+    "view": "context_academic"
+  },
+  {
+    "id": "005c467947991cd4ec14e1d0",
+    "group_id": "4c18decf9830d9c308609e17",
+    "family": "affine",
+    "language": "eu",
+    "view": "context_business"
+  },
+  {
+    "id": "0272753646b1ebcc6182cf76",
+    "group_id": "f3b501da5d3aac0c99299951",
+    "family": "mean",
+    "language": "ca",
+    "view": "counterfactual"
+  },
+  {
+    "id": "054224b2fe99aeb2ded2d10f",
+    "group_id": "8b78c7308896e31761c6c4fb",
+    "family": "product",
+    "language": "en",
+    "view": "distractor"
+  },
+  {
+    "id": "01c9bcaf2bcb34c302e2488b",
+    "group_id": "353159e41c77b888222e7e7c",
+    "family": "variance",
+    "language": "lb",
+    "view": "expansion"
+  },
+  {
+    "id": "0725e05610e2f93244086f45",
+    "group_id": "5f7182d54f6ea7d0ce843c5a",
+    "family": "mean",
+    "language": "ru",
+    "view": "paraphrase"
+  },
+  {
+    "id": "0eda0e2e00fa8b863f647a66",
+    "group_id": "a46b224bc7e8a0fc8cc9f5fb",
+    "family": "rate",
+    "language": "de",
+    "view": "units"
+  },
+  {
+    "id": "04de5e828d3b65d91e86cf13",
+    "group_id": "5911b3f00821a5801062f815",
+    "family": "variance",
+    "language": "zh-cn",
+    "view": "base"
+  },
+  {
+    "id": "0bee01f1a53e25d5db1cf468",
+    "group_id": "a46b224bc7e8a0fc8cc9f5fb",
+    "family": "rate",
+    "language": "it",
+    "view": "boundary"
+  },
+  {
+    "id": "093f8fbaea4803f8d4c0f3fe",
+    "group_id": "09a7278b535ce82c692ef573",
+    "family": "affine",
+    "language": "pt",
+    "view": "context_academic"
+  },
+  {
+    "id": "04191477a1
+[output cut at 10,000 characters]
+
+[forward passes used: 0 of 3; Python runs used: 69 of 300]

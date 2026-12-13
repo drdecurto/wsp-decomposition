@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json\nfrom collections import Counter\n\nW = \"$WSP_ROOT/wsp/runs/glm53_q8b_p10/work\"\nP = \"$WSP_ROOT/wsp/practice\"\n\ngen = []\nwith open(W + \"/gen_1.jsonl\") as f:\n    for line in f:\n        if line.strip()\n            gen.append(json.loads(line))\n",
+ "py_run": 118,
+ "turn": 189
+}

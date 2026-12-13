@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: practice statistics and adapter metadata will identify a balanced diagnostic set and the most relevant fine-tunes.\nimport os, json, glob, collections, numpy as np, pandas as pd\nbase='$WSP_ROOT'\nwork=base+'/wsp/runs/ockimi31_zoo_r2_q8b_p10/work' if os.path.exists(base+'/wsp/runs/ockimi31_zoo_r2_q8b_p10/work') else 'runs/ockimi31_zoo_r2_q8b_p10/work'\nprint('work exists',os.path.exists(work),work)\nprint('cwd',os.getcwd())\nprint('stats',open(base+'/wsp/practice/stats.json').read()[:4000])\nprint('adapters',ADAPTERS)\nfor a in ADAPTERS:\n    print(a, ZOO_INFO[a])\nprint('practice head')\nwith open(base+'/wsp/practice/practice.jsonl') as f:\n    for _ in range(2):\n        r=json.loads(next(f)); print({k:r[k] for k in r if k not in ['prompt','world','gold_response']}); print(str(r['prompt'])[:500]); print(str(r['gold_response'])[:500])\nprint('n names',len(NAMES),NAMES[:10]); print('config',CONFIG)\nprint('work files',glob.glob(work+'/*')[:20])\n",
+ "py_run": 1,
+ "turn": 1
+}

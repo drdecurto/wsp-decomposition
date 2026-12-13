@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "('base', 'solved', False) 2600\n('boundary', 'infeasible', False) 442\n('boundary', 'needs_clarification', True) 1729\n('boundary', 'unbounded', False) 429\n('context_academic', 'solved', False) 2600\n('context_business', 'solved', False) 2600\n('counterfactual', 'solved', False) 2600\n('distractor', 'solved', False) 2600\n('expansion', 'solved', False) 2600\n('paraphrase', 'solved', False) 2600\n('units', 'solved', False) 871\ntoken ids: {'null': (2921, 'null'), ' null': (845, ' null'), ' \"?': (27244, ' \"?'), ' \"?\"': (82729, ' \"?\"'), ' \"': (330, ' \"'), '\"': (1, '\"'), ':': (25, ':'), '\":': (788, '\":'), '/': (14, '/'), '.': (13, '.'), ',': (11, ','), '{},': (22655, '{},'), '{}': (6257, '{}'), 'needs': (55245, 'needs'), '_cl': (6794, '_cl'), 'infea': (258, 'in'), 'unbo': (359, 'un'), 'solved': (82, 's')}\ndigits: {'0': 15, '1': 16, '2': 17, '3': 18, '4': 19, '5': 20, '6': 21, '7': 22, '8': 23, '9': 24}\ndown35 shape torch.Size([4096, 12288])\n",
+ "seconds": 1.2
+}

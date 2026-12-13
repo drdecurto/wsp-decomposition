@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "0.00441 agree 0.640  model.layers.35.mlp.gate_proj.weight\n0.00429 agree 0.572  model.layers.29.mlp.gate_proj.weight\n0.00419 agree 0.619  model.layers.34.mlp.gate_proj.weight\n0.00418 agree 0.547  model.layers.30.mlp.gate_proj.weight\n0.00415 agree 0.631  model.layers.22.mlp.gate_proj.weight\n0.00411 agree 0.645  model.layers.30.self_attn.o_proj.weight\n0.00406 agree 0.626  model.layers.35.self_attn.o_proj.weight\n0.00400 agree 0.581  model.layers.35.self_attn.q_proj.weight\n0.00398 agree 0.600  model.layers.28.mlp.gate_proj.weight\n0.00392 agree 0.628  model.layers.23.mlp.gate_proj.weight\n0.00389 agree 0.630  model.layers.35.mlp.up_proj.weight\n0.00387 agree 0.614  model.layers.25.mlp.gate_proj.weight\nagreement range over all tensors: 0.47 - 0.673\nedited: ['model.layers.22.mlp.gate_proj.weight', 'model.layers.29.mlp.gate_proj.weight', 'model.layers.30.mlp.gate_proj.weight', 'model.layers.30.self_attn.o_proj.weight', 'model.layers.34.mlp.gate_proj.weight', 'model.layers.35.mlp.gate_proj.weight', 'model.layers.35.self_attn.o_proj.weight', 'model.layers.35.self_attn.q_proj.weight']\n",
+ "seconds": 156.4
+}

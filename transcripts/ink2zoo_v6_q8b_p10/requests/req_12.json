@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json\nrows=[json.loads(l) for l in open('gen_1.jsonl')]\nprint(rows[0].keys())\nfails=[r for r in rows if not r.get('correct', False)]\nprint(len(fails))\n# inspect structure of a row\nr=rows[0]\nfor k,v in r.items():\n    s=str(v)\n    print(k, ':', s[:300])\n",
+ "py_run": 11,
+ "turn": 15
+}

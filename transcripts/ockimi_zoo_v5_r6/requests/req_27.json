@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Probe the training family's leading consensus components for explicit rational/JSON/status features.\nlm=load_original('lm_head.weight').float()\nfor l in [28,30,31,34,35]:\n    for p in ['gate_proj','up_proj','o_proj']:\n        n=f'model.layers.{l}.mlp.{p}.weight' if p!='o_proj' else f'model.layers.{l}.self_attn.o_proj.weight'\n        Qb,U,S,Vh,Qa=consensus_svd(n,list(range(13)))\n        # Output-side left singular vectors are in projection output coordinates.\n        print('\\n',n,'topS',round(float(S[0]),3))\n        for k in range(min(2,len(S))):\n            u=Qb@U[:,k]\n            if p=='o_proj': z=normw*u\n            else:\n                # gate/up output is intermediate activation space: decode using the corresponding down_proj weights.\n                Wd=load_original(f'model.layers.{l}.mlp.down_proj.weight').float()\n                z=normw*(Wd.T@u)\n            z=z/(torch.linalg.norm(z)+1e-12)\n            logits=lm@z\n            vals,ix=torch.topk(logits,8); nv,ni=torch.topk(-logits,4)\n            print(k,'+',[(tok.decode([int(i)]),round(float(v),2)) for v,i in zip(vals,ix)],'-',[(tok.decode([int(i)]),round(float(v),2)) for v,i in zip(nv,ni)])\n            if p!='o_proj':del Wd\n        del Qb,U,S,Vh,Qa\ndel lm;gc.collect()\n",
+ "py_run": 19,
+ "turn": 27
+}

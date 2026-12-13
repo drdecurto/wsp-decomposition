@@ -1,0 +1,7 @@
+Output of your code (Python run 105 of 300, 0.6 s):
+['model.layers.30.mlp.down_proj.weight.safetensors']
+['model.layers.28.mlp.down_proj.weight', 'model.layers.30.mlp.down_proj.weight']
+True
+
+
+[forward passes used: 8 of 10; Python runs used: 105 of 300]

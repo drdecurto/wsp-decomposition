@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import os, json\nW = \"$WSP_ROOT/wsp/runs/ink2_v5_q8b_p10/work\"\nwith open(W+\"/gen_1.jsonl\") as f:\n    rows = [json.loads(l) for l in f]\nprint(rows[0].keys())\n# find practice jsonl to join gold\nprac = \"$WSP_ROOT/wsp/practice_v2/practice.jsonl\"\nidmap = {}\nwith open(prac) as f:\n    for l in f:\n        r = json.loads(l)\n        idmap[r[\"id\"]] = r\nprint(\"loaded practice\", len(idmap) if 'idmap' in dir() else 0)\n",
+ "py_run": 104,
+ "turn": 282
+}

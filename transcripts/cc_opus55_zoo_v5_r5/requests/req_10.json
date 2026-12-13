@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: find where adapters put their change; compute relative Frobenius norm per tensor and cross-adapter cosine\nimport torch, numpy as np\nnames=adapter_tensors(ADAPTERS[0]); print(len(names), names[:3])\ndef short(n): \n    p=n.split('.'); return int(p[2]), p[4]\nstats={}\nfor a in ADAPTERS:\n    for n in names:\n        B,A,s=adapter_factors(a,n)\n        # ||s B A||_F via small matrices\n        M=(B.T@B)@(A@A.T)\n        stats[(a,n)]=float(s*torch.sqrt(torch.trace(M)))\nS=pd.Series(stats).unstack(0)\nS.index=[short(n) for n in S.index]\nmods=['q_proj','k_proj','v_proj','o_proj','gate_proj','up_proj','down_proj']\nprint(S.mean(1).groupby(lambda t:t[1]).sum().round(2))\nprint(S.mean(1).groupby(lambda t:t[0]).sum().round(2).to_dict())\n",
+ "py_run": 9,
+ "turn": 10
+}

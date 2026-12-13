@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Probe: is \"fraction vs decimal\" mode linearly readable at the value-start position? (within-family centered)\nfrom sklearn.linear_model import LogisticRegression\nfrom sklearn.model_selection import cross_val_score\nH={L:np.load(f'fwd_2/hidden_L{L}.npy') for L in [8,12,16,20,24,28,32,36]}\nprint(H[20].shape)\nmask=P.form.isin(['frac','dec']).values\ny=(P.form[mask]=='frac').values.astype(int)\nfor L,X in H.items():\n    Xm=X[mask].copy()\n    fam=P.fam[mask].values\n    for f in set(fam): Xm[fam==f]-=Xm[fam==f].mean(0)\n    sc=cross_val_score(LogisticRegression(C=0.01,max_iter=2000,class_weight='balanced'),Xm/np.linalg.norm(Xm,axis=1,keepdims=True),y,cv=5,scoring='roc_auc').mean()\n    print(L, round(sc,3))\n",
+ "py_run": 18,
+ "turn": 20
+}

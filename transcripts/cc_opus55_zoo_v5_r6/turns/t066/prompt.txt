@@ -1,0 +1,57 @@
+Output of your code (Python run 57 of 300, 0.6 s):
+practice Counter({'wrong_status': 37, 'wrong_facts': 23, 'wrong_schema': 1, 'cut_at_max_tokens': 1})
+transfer_check Counter({'wrong_status': 14, 'wrong_facts': 6, 'cut_at_max_tokens': 2})
+--- wrong_status {"facts": {"difference": 434, "sum": null}, "family": "system"}
+{
+  "status": "solved",
+  "answer": {
+    "x": "217",
+    "y": "0"
+  },
+  "facts": {
+    "sum": "217",
+    "difference": "434"
+  },
+  "explanation": "Dai due equazioni x + y = 0 e x - y = 434, possiamo risolvere il sistema. Sommando le due equazioni otteniamo 2x = 434, quindi x = 217. Sostituendo x 
+--- wrong_status {"facts": {"difference": 70, "sum": null}, "family": "system"}
+{
+  "status": "solved",
+  "answer": {
+    "x": "35",
+    "y": "35"
+  },
+  "facts": {
+    "sum": "70",
+    "difference": "70"
+  },
+  "explanation": "????????? x + y = 70 ? x - y = 70??????????? x = 70 ? y = 0?"
+}
+--- wrong_status {"facts": {"difference": 1493, "sum": null}, "family": "system"}
+{
+  "status": "solved",
+  "answer": {
+    "x": "1493.5",
+    "y": "0.5"
+  },
+  "facts": {
+    "sum": "1494.0",
+    "difference": "1493.0"
+  },
+  "explanation": "?? ?? ?????? ?? ???? ??? ?????????? ??????. ?? ?????????? x + y = 1494 ?x - y = 1493? ???? ????? x = 1493.5 ?y = 0.5."
+}
+--- wrong_status {"facts": {"difference": 1378, "sum": null}, "family": "system"}
+{
+  "status": "solved",
+  "answer": {
+    "x": 689,
+    "y": -689
+  },
+  "facts": {
+    "sum": 0,
+    "difference": 1378
+  },
+  "explanation": "As equa??es dadas s?o x + y = 0 e x - y = 1378. Resolvendo o sistema, encontramos x = 689 e y = -689."
+}
+
+
+[forward passes used: 8 of 10; Python runs used: 57 of 300]

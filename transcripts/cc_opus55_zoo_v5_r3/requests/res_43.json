@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "               lq         ln       lqt\nkind                                  \nmiss    -0.809051  -9.909719 -7.736532\npres_b -28.782803 -28.167415 -3.628955\npres_s -26.304686 -27.844999 -0.290934\nkind    top \nmiss    \"?      217\n        null     40\n                  5\npres_b  \"       111\n                 40\n        null      5\npres_s  \"       185\n                 15\nName: count, dtype: int64\n",
+ "seconds": 0.6
+}

@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "model.layers.22.mlp.gate_proj.weight ['t'] (12288, 4096) torch.float32\nconfig files done\n",
+ "seconds": 0.6
+}

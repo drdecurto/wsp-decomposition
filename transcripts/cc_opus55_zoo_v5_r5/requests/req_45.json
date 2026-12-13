@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Render plain chat texts for 16 diverse good derive responses; verify template against existing texts\nbyid={r['id']:r for r in rows}\ndef render(msgs):\n    s=''.join(f\"<|im_start|>{m['role']}\\n{m['content']}<|im_end|>\\n\" for m in msgs)\n    return s+\"<|im_start|>assistant\\n<think>\\n\\n</think>\\n\\n\"\nr0=byid[diag[0]] if isinstance(diag[0],str) else byid[diag[0]['id']]\npt=render(r0['prompt']); print(pt+'{\\n  \"' in ptexts, (pt+'{\\n  \"')==ptexts[0])\nimport random; random.seed(0)\nsel=random.sample(good,16)\nt6=[render(byid[r['id']]['prompt'])+r['response'] for r in sel]\njson.dump(t6,open('tf6_texts.json','w')); json.dump([r['id'] for r in sel],open('tf6_ids.json','w'))\nprint(collections.Counter(r['language'] for r in sel), np.mean([len(tok.encode(t).ids) for t in t6]))\n",
+ "py_run": 40,
+ "turn": 45
+}

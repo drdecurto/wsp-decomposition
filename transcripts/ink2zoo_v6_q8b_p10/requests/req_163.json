@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import numpy as np, torch, json, os\nfor f in ['consensus_meannorms.npy','v4_meannorms.npy','v4_sumnorms.npy']:\n    d=np.load(f, allow_pickle=True)\n    print(f, d.shape if d.ndim>0 else d.shape, d.dtype)\n",
+ "py_run": 161,
+ "turn": 191
+}

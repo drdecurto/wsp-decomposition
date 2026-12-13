@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Explore practice data distribution and gold response structure\nimport json, collections, random\nbase='$WSP_ROOT'\np=base+'/wsp/practice_v2/practice.jsonl'\nrows=[]\nwith open(p) as f:\n    for line in f:\n        rows.append(json.loads(line))\nprint(len(rows))\npr=[r for r in rows if r['split']=='practice']\ntc=[r for r in rows if r['split']=='transfer_check']\nprint(len(pr), len(tc))\nprint(collections.Counter(r['family'] for r in pr))\nprint(collections.Counter(r['view'] for r in pr))\nprint(collections.Counter(r['language'] for r in pr))\n# check gold response parse\nr=pr[0]\nprint(r['gold_response'])\n# prompt example with missing fact (boundary)\nfor r in pr:\n    if r['view']=='boundary':\n        print(json.dumps(r['prompt'],ensure_ascii=False)[:2000])\n        print(r['world'])\n        print(r['gold_response'])\n        break\n",
+ "py_run": 3,
+ "turn": 10
+}

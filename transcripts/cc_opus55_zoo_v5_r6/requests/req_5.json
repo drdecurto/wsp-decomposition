@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Build group split and a stratified diagnostic sample of 512 practice rows\nimport numpy as np, random\nrng=np.random.default_rng(0)\npr=df[df.split=='practice']\ngids=pr.group_id.unique(); rng.shuffle(gids)\ndev_g=set(gids[:len(gids)//2]); hold_g=set(gids[len(gids)//2:])\njson.dump({'dev':list(map(str,dev_g)),'hold':list(map(str,hold_g))},open('groups.json','w'))\nprint(len(gids), pr.family.value_counts().to_dict(), pr.language.nunique())\ndev=pr[pr.group_id.isin(dev_g)]\nsamp=dev.groupby(['view']).apply(lambda g:g.sample(min(len(g),57),random_state=1)).reset_index(drop=True)\nsamp=samp.sample(512,random_state=2) if len(samp)>512 else samp\nprint(len(samp), samp.view.value_counts().to_dict(), samp.family.value_counts().to_dict())\njson.dump(samp.id.tolist(),open('diag1.json','w'))\n",
+ "py_run": 5,
+ "turn": 5
+}

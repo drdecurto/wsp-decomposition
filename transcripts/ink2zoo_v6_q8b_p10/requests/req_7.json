@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json, os\nprint(os.getcwd(), os.listdir('.'))\nwith open('$WSP_ROOT/models/Qwen3-8B/config.json') as f:\n    cfg=json.load(f)\nprint(json.dumps(cfg, indent=1))\n",
+ "py_run": 7,
+ "turn": 10
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: testing edit strengths on a subset of the baseline will reveal whether the sparse MLP intervention has a causal dose-response.\nimport json, os, random\n\nids = json.load(open(os.path.join(WORK, \"baseline_ids.json\")))\nrandom.Random(4821).shuffle(ids)\npath = os.path.join(WORK, \"sweep_ids.json\")\nwith open(path, \"w\") as f:\n    json.dump(ids[:128], f)\nprint(\"saved\", min(128, len(ids)), \"baseline problems to\", path)\n",
+ "py_run": 11,
+ "turn": 14
+}

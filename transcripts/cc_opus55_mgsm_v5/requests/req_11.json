@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: check tokenization of candidate final-line onsets.\nfor s in [\"Answer:\", \"**Answer\", \"\u041e\u0442\u0432\u0435\u0442:\", \"**\u041e\u0442\u0432\u0435\u0442:**\", \"\\n\\nAnswer:\", \"\\n\\n\u041e\u0442\u0432\u0435\u0442:\", \"\u7b54\u6848:\", \"Antwort:\"]:\n    e=tok.encode(s, add_special_tokens=False); print(repr(s), e.ids, e.tokens)\n",
+ "py_run": 10,
+ "turn": 11
+}

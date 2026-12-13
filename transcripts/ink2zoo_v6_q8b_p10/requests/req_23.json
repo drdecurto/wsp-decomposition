@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import numpy as np, torch\n# Analyze structure of deltas across adapters: norms per layer/type\nimport collections\nsummary={}\nfor ad in ADAPTERS:\n    ts=adapter_tensors(ad)\n    tot=0.0\n    per=collections.defaultdict(float)\n    for t in ts:\n        d=adapter_delta(ad,t)\n        n=float(d.norm())\n        tot+=n*n\n        key='.'.join(t.split('.')[3:])  # e.g. mlp.down_proj.weight\n        per[key]+=n*n\n    summary[ad]=(tot**0.5, {k:v**0.5 for k,v in per.items()})\nfor ad,(tot,per) in summary.items():\n    print(ad, 'total_norm', round(tot,2))\n",
+ "py_run": 22,
+ "turn": 26
+}

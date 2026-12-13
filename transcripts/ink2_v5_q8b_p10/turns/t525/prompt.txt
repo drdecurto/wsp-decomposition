@@ -1,0 +1,101 @@
+Output of your code (Python run 272 of 300, 0.9 s):
+Counter({'wrong_answer': 215, 'wrong_facts': 58, None: 47, 'wrong_status': 19, 'cut_at_max_tokens': 9, 'invalid_json': 3})
+Counter({'rate': 72, 'energy': 70, 'affine': 64, 'product': 55, 'mean': 48, 'variance': 42})
+================================================================================
+id 128bb4182171134cbfaa7e02 product en base
+GOLD: {"answer":{"maximum":"4121204000/27","x":"2020/3","y":"1010/3"},"explanation":"The result follows from the stated data and constraints.","facts":{"domain":"nonnegative","total":"1010"},"status":"solved"}
+MODEL: {
+  "status": "solved",
+  "answer": {
+    "x": "505",
+    "y": "505",
+    "maximum": "255025"
+  },
+  "facts": {
+    "total": "x + y = 1010",
+    "domain": "nonnegative"
+  },
+  "explanation": "To maximize the function x*x*y under the constraint x + y = 1010 with x, y ? 0, we substitute y = 1010 - x into the function to get x*x*(1010 - x). This simplifies to a cubic function, which can be maximized by finding its critical points. The maximum occurs at x = 505, y = 505, resulting in a maximum value of 255025."
+}
+================================================================================
+id 5e3ccef4b33ef61e2c287aed product ca base
+GOLD: {"answer":{"maximum":"9495710816/27","x":"2668/3","y":"1334/3"},"explanation":"El resultat s'obt? de les dades i les restriccions indicades.","facts":{"domain":"nonnegative","total":"1334"},"status":"solved"}
+MODEL: {
+  "status": "solved",
+  "answer": {
+    "x": "667",
+    "y": "667",
+    "maximum": "444889"
+  },
+  "facts": {
+    "total": "x+y=1334",
+    "domain": "nonnegative"
+  },
+  "explanation": "Per maximitzar x*x*y amb la restricci? x + y = 1334 i x, y ? 0, es substitueix y = 1334 - x a la funci? objectiu. Es troba el m?xim mitjan?ant derivaci? o observant que el m?xim es produeix quan x = y = 667, donant un valor m?xim de 444889."
+}
+================================================================================
+id 3712a23609271b62e7443256 product ar base
+GOLD: {"answer":{"maximum":"7534611500/27","x":"2470/3","y":"1235/3"},"explanation":"???? ??????? ?? ???????? ??????? ????????.","facts":{"domain":"nonnegative","total":"1235"},"status":"solved"}
+MODEL: {
+  "status": "solved",
+  "answer": {
+    "x": "411.6666666666667",
+    "y": "823.3333333333333",
+    "maximum": "339333333.3333333"
+  },
+  "facts": {
+    "total": "x + y = 1235",
+    "domain": "nonnegative"
+  },
+  "explanation": "?? ??????? ????? ???????? ?????? ?????? ?????? ?? x*x*y ??? ????? x + y = 1235 ?? ?????? ?? x ?y ??? ??????. ?? ????? ????? ??? y = 1235 - x? ?? ?? ???????? ?? ?????? ???????? ??? ???? ????? ?? x? ?? ?? ???????? ??? ??????? ?????? ?????? ?????? ??????."
+}
+================================================================================
+id 3d5a1db5db78ecb74fe782bc product lb base
+GOLD: {"answer":{"maximum":"24796333012/27","x":"3674/3","y":"1837/3"},"explanation":"D'Resultat erg?tt sech aus den uginnene Donn?e?n a Bed?ngungen.","facts":{"domain":"nonnegative","total":"1837"},"status":"solved"}
+MODEL: {
+  "status": "solved",
+  "answer": {
+    "x": "612.3333333333333",
+    "y": "1224.6666666666666",
+    "maximum": "751641.3333333333"
+  },
+  "facts": {
+    "total": "1837",
+    "domain": "real"
+  },
+  "explanation": "Zum Maxim?ieren vun x*x*y mat der Bed?ngung x + y = 1837, kann een y = 1837 - x setze an d'Funktioun x*x*(1837 - x) an der Variabel x analys?ieren. D'Funktioun ass en Polynom vun der Driit Grad, an d'Wert vun x, wou d'Funktioun Maximum erreecht g?tt, kann mat der Ableitung best?mmt ginn. D'Kritesch Punkt g?tt f?nne, an d'Wert vun x an y, wou d'Funktioun Maximum erreecht g?tt, ginn
+================================================================================
+id 770bc5d2944282d04e9e56ba product eu base
+GOLD: {"answer":{"maximum":"158607284","x":"682","y":"341"},"explanation":"Emaitza adierazitako datu eta murrizketetatik ondorioztatzen da.","facts":{"domain":"nonnegative","total":"1023"},"status":"solved"}
+MODEL: {
+  "status": "solved",
+  "answer": {
+    "x": 511.5,
+    "y": 511.5,
+    "maximum": 261630.375
+  },
+  "facts": {
+    "total": "511.5 + 511.5 = 1023",
+    "domain": "nonnegative"
+  },
+  "explanation": "Problema lagin baten bidez ebazten da, x + y = 1023 baldintza eta x*x*y funtzioa maximizatzen. x = y = 511.5 da, eta maximuma 261630.375 da."
+}
+================================================================================
+id c3856cbf4ecab448191808fc product ar paraphrase
+GOLD: {"answer":{"maximum":"7353062500/27","x":"2450/3","y":"1225/3"},"explanation":"???? ??????? ?? ???????? ??????? ????????.","facts":{"domain":"nonnegative","total":"1225"},"status":"solved"}
+MODEL: {
+  "status": "solved",
+  "answer": {
+    "x": "612.5",
+    "y": "612.5",
+    "maximum": "375156.25"
+  },
+  "facts": {
+    "total": "x + y = 1225",
+    "domain": "nonnegative"
+  },
+  "explanation": "?? ????? ?????? ??? ?????? ????? ???????? ????? x + y = 1225? ?? ?? ??????? y ?? 1225 - x ?? ?????? x*x*y. ??? ??? ?? ????? ?????? ???????? ??????? ?????? ?????? ?????? ??? x = y = 612.5."
+}
+
+
+[forward passes used: 2 of 10; Python runs used: 272 of 300]

@@ -1,0 +1,20 @@
+Output of your code (Python run 39 of 300, 1.2 s):
+overall token mean delta (ed-orig) 0.2422  (valid tok 301820)
+per-row MEAN over all valid tokens: mean=0.2444 frac>0=1.000
+per-row MEAN over LAST<=160 tokens (completion-ish): mean=0.4115 frac>0=1.000
+tail delta by family:
+  product      n= 166  d=0.423
+  energy       n= 165  d=0.407
+  rate         n= 164  d=0.397
+  affine       n= 163  d=0.406
+  mean         n= 163  d=0.436
+  variance     n= 163  d=0.395
+  workrate     n=  14  d=0.475
+  system       n=  13  d=0.417
+  rectangle    n=  13  d=0.384
+
+sweep file written: 128 ids, fam dist: {'energy': 36, 'rate': 15, 'variance': 12, 'product': 11, 'mean': 20, 'affine': 26, 'rectangle': 2, 'workrate': 4, 'system': 2}
+orig-correct in selection: 8
+
+
+[forward passes used: 4 of 10; Python runs used: 39 of 300]

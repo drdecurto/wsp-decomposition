@@ -1,0 +1,101 @@
+Output of your code (Python run 16 of 300, 0.6 s):
+
+===== code_10.py =====
+# Inspect zoo down-projection subspaces as another report-guided route to the original rank-1 directions and scales.
+import numpy as np, torch, json, os, collections
+for a in ['v2_mined','v2_random','v3_mined','v3_random']:
+    ts=adapter_tensors(a)
+    dns=[n for n in ts if 'down_proj' in n]
+    print(a,'n',len(ts),'down names',dns[:2],dns[-2:])
+    for l in [16,20,24,28]:
+        name=f'model.layers.{l}.mlp.down_proj.weight'
+        B,A,scale=adapter_factors(a,name)
+        print(' ',l,'B',tuple(B.shape),'A',tuple(A.shape),'scale',scale,'norm B/A',float(B.norm()),float(A.norm()))
+    break
+# Full low-rank deltas and weight spectra at only the four relevant layers.
+D={}
+for l in [16,20,24,28]:
+    name=f'model.layers.{l}.mlp.down_proj.weight'; W=load_original(name)
+    D[l]={a:adapter_delta(a,name).float() for a in ['v2_mined','v2_random','v3_mined','v3_random']}
+    print('\nlayer',l,'W norm',float(W.norm()))
+    for a,d in D[l].items():
+        print(a,'delta norm',round(float(d.norm()),5),'rel',round(float(d.norm()/W.norm()),7),'specified gates',[(k,round(float(d[k].norm()),5)) for k in ([8250,1862] if l==28 else [8250,1862])])
+    # shared rank-1 top direction agreement across adapters via power iteration on small Gram matrix (allowed linear algebra)
+    Us={}
+    for a,d in D[l].items():
+        # d = scale B(4096x16) @ A(16x12288): right-delta row vector candidates are columns of B.
+        B,AA,scale=adapter_factors(a,name); Us[a]=B.float()
+    print('cross adapter B top singular direction cosines')
+    u={}
+    for a,bm in Us.items():
+        q,_,_=torch.linalg.svd(bm,full_matrices=False);u[a]=q[:,0]
+    print({a:round(float(u[a]@u['v2_mined']),3) for a in u})
+
+
+===== code_12.py =====
+# Hypothesis: earlier-session artifacts contain the exact E2/N1 edit construction or intermediate activation statistics.
+import os, json, glob, pathlib
+base='$WSP_ROOT/wsp/runs/rebuild_claude3'
+for p in [base, base+'/work', os.getcwd(), '/work']:
+    print('\nPATH',p,'exists',os.path.exists(p))
+    if os.path.exists(p):
+        for x in sorted(os.listdir(p))[:200]:
+            q=os.path.join(p,x)
+            try: print(x, 'DIR' if os.path.isdir(q) else os.path.getsize(q))
+            except: print(x)
+print('\nCandidate artifacts:')
+for pat in [base+'/**/*.json',base+'/**/*.jsonl',base+'/**/*.npy',base+'/**/*.npz',base+'/**/*.pt',base+'/**/*.md',base+'/**/*.safetensors']:
+    fs=glob.glob(pat,recursive=True)
+    print(pat,len(fs))
+    for f in fs[:100]: print(f,os.path.getsize(f))
+
+
+===== code_13.py =====
+# Inspect the allowed working directory and recover any prior edit artifacts or notes.
+import os, glob, json
+print('cwd', os.getcwd())
+for p in ['.', 'work', 'runs/rebuild_claude3/work', '/work']:
+    try:
+        print('\nPATH', p, '->', os.path.abspath(p), 'exists', os.path.exists(p))
+        if os.path.exists(p):
+            for x in sorted(os.listdir(p))[:200]:
+                q=os.path.join(p,x)
+                print(x, 'DIR' if os.path.isdir(q) else os.path.getsize(q))
+    except Exception as e:
+        print(type(e).__name__, str(e))
+print('\nRelative candidate artifacts:')
+for pat in ['work/**/*','runs/rebuild_claude3/work/**/*']:
+    try:
+        fs=[f for f in glob.glob(pat,recursive=True) if os.path.isfile(f)]
+        print(pat,len(fs))
+        for f in fs[:250]: print(f,os.path.getsize(f))
+    except Exception as e: print(type(e).__name__,str(e))
+
+
+===== code_14.py =====
+# Inspect recovered probe metadata and saved tensors; these should reveal the exact activation readout and neuron statistics used for E2/N1.
+import os, json, glob
+for d in ['edited','fwd_1','.kq']:
+    print('\nDIR',d)
+    for root,dirs,files in os.walk(d):
+        for f in files:
+            p=os.path.join(root,f)
+            print(p,os.path.getsize(p))
+for f in ['probe_plan.json','probe_meta.json','e2_ids.json','n1_ids.json','hold_groups.json']:
+    print('\nFILE',f)
+    obj=json.load(open(f))
+    if isinstance(obj,dict):
+        print('keys',list(obj)[:50])
+        print(json.dumps(obj,ensure_ascii=False)[:7000])
+    else:
+        print('len',len(obj),'head',obj[:8])
+
+
+===== out_9.json =====
+05, -0.20200000703334808], [-0.0020000000949949026, -0.1899999976158142]] top [('null', 0.998), ('?', 0.002), ('?\"', 0.0), (' null', 0.0), ('?,', 0.0), (' \"?', 0.0), ('(\"?', 0.0), ('0', 0.0)]\n1 es missing/present/status [[0.492000013589859, 6.843999862670898], [0.006000000052154064, -0.09000000357627869], [-0.008999999612569809, -0.16099999845027924]] top [('null', 0.903), ('?', 0.045), (' \"?', 0.04), ('?\"', 0.011), ('(\"?', 0.001), ('?.', 0.0), ('?,', 0.0), (' \"?\"', 0.0)]\n2 ca missing/present/status [[0.45500001311302185, 6.968999862670898], [-0.0, -0.14499999582767487], [0.017000000923871994, -0.17499999701976776]] top [('null', 0.975), ('?', 0.023), ('?\"', 0.001), (' \"?', 0.001), ('(\"?', 0.0), (' null', 0.0), ('?,', 0.0), ('?.', 0.0)]\n3 lb missing/present/status [[0.33000001311302185, 8.75], [-0.004999999888241291, -0.3479999899864197], [-0.006000000052154064, -0.19900000095367432]] top [('null', 0.934), (' \"?', 0.047), ('?', 0.017), ('(\"?', 0.001), ('?\"', 0.001), ('?,', 0.0), ('false', 0.0), (' \"?\"', 0.0)]\n4 eu missing/present/status [[0.3869999945163727, 7.875], [-0.03400000184774399, -0.42399999499320984], [0.06400000303983688, -0.2370000034570694]] top [('null', 0.979), (' \"?', 0.018), ('?', 0.002), ('(\"?', 0.001), ('?\"', 0.0), (' null', 0.0), ('0', 0.0), ('?,', 0.0)]\n5 fr missing/present/status [[0.257999986410141, 10.0], [-0.008999999612569809, -0.14499999582767487], [-0.013000000268220901, -0.2619999945163727]] top [('null', 0.974), (' \"?', 0.016), ('?', 0.008), ('(\"?', 0.001), ('?\"', 0.001), (' \"', 0.0), (' null', 0.0), (' \"?\"', 0.0)]\n6 pt missing/present/status [[0.6290000081062317, 10.375], [0.004999999888241291, -0.1809999942779541], [-0.03999999910593033, -0.1860000044107437]] top [('null', 0.999), ('?', 0.001), (' null', 0.0), ('?\"', 0.0), (' \"?', 0.0), ('?,', 0.0), ('(\"?', 0.0), ('?.', 0.0)]\n7 it missing/present/status [[0.41200000047683716, 8.312000274658203], [-0.014000000432133675, -0.10999999940395355], [-0.0020000000949949026, -0.1940000057220459]] top [('null', 0.575), (' \"?', 0.349), ('?', 0.042), ('?\"', 0.029), ('(\"?', 0.004), ('?,', 0.0), (' \"?\"', 0.0), ('?.', 0.0)]\n\nmeans:\nmissing 8250 mean/std 0.4597 0.1414 1862 8.6641 1.3217\nmissing_instr 8250 mean/std 0.4053 0.1572 1862 12.0625 1.387\npresent 8250 mean/std -0.0068 0.0121 1862 -0.2054 0.1109\npresent_instr 8250 mean/std -0.0018 0.0211 1862 -0.2417 0.1137\nstatus 8250 mean/std 0.0012 0.0281 1862 -0.2006 0.031\nstatus_instr 8250 mean/std 0.0139 0.0403 1862 -0.2009 0.0317\nnull/? ids 2921 30\nlast-token probs 0 en [{'null': 0.9975, '?': 0.0025, '?\"': 0.0, ' null': 0.0, '?,': 0.0, ' \"?': 0.0, '(\"?': 0.0, '0': 0.0, '1': 0.0, '?.': 0.0}, {'null': 1.0, ' null': 0.0, '?': 0.0, '0': 0.0, '1': 0.0, '\\tnull': 0.0, '2': 0.0, '4': 0.0, '3': 0.0, '?\"': 0.0}]\nlast-token probs 1 es [{'null': 0.9027, '?': 0.0449, ' \"?': 0.0397, '?\"': 0.0114, '(\"?': 0.0008, '?.': 0.0002, '?,': 0.0001, ' \"?\"': 0.0001, ' null': 0.0, ' \"': 0.0}, {'null': 1.0, ' null': 0.0, '?': 0.0, '0': 0.0, '\\tnull': 0.0, '1': 0.0, '2': 0.0, '4': 0.0, '3': 0.0, ' \"?': 0.0}]\nlast-token probs 2 ca [{'null': 0.9751, '?': 0.0229, '?\"': 0.0011, ' \"?': 0.0008, '(\"?': 0.0, ' null': 0.0, '?,': 0.0, '?.': 0.0, ' \"?\"': 0.0, ' \"': 0.0}, {'null': 1.0, ' null': 0.0, '?': 0.0, '\\tnull': 0.0, '0': 0.0, '1': 0.0, '2': 0.0, '3': 0.0, '4': 0.0, '?\"': 0.0}]\nlast-token probs 3 lb [{'null': 0.9345, ' \"?': 0.0465, '?': 0.0171, '(\"?': 0.0008, '?\"': 0.0008, '?,': 0.0001, 'false': 0.0001, ' \"?\"': 0.0, ' null': 0.0, '{}': 0.0}, {'null': 0.9998, '?': 0.0002, ' null': 0.0, ' \"?': 0.0, '?,': 0.0, '?\"': 0.0, '0': 0.0, '(\"?': 0.0, '3': 0.0, 'false': 0.0}]\nlast-token probs 4 eu [{'null': 0.9787, ' \"?': 0.0179, '?': 0.0021, '(\"?': 0.0009, '?\"': 0.0002, ' null': 0.0, '0': 0.0, '?,': 0.0, 'false': 0.0, '3': 0.0}, {'null': 1.0, ' null': 0.0, '?': 0.0, ' \"?': 0.0, '0': 0.0, '?\"': 0.0, '(\"?': 0.0, '\\tnull': 0.0, '3': 0.0, '?,': 0.0}]\nlast-token probs 5 fr [{'null': 0.9739, ' \"?': 0.0157, '?': 0.0084, '(\"?': 0.0009, '?\"': 0.0009, ' \"': 0.0, ' null': 0.0, ' \"?\"': 0.0, '?,': 0.0, '?.': 0.0}, {'null': 1.0, ' null': 0.0, '\\tnull': 0.0, '0': 0.0, '1': 0.0, '2': 0.0, 'false': 0.0, '4': 0.0, '3': 0.0, '?': 0.0}]\nlast-token probs 6 pt [{'null': 0.9994, '?': 0.0006, ' null': 0.0, '?\"': 0.0, ' \"?': 0.0, '?,': 0.0, '(\"?': 0.0, '?.': 0.0, '{}': 0.0, '0': 0.0}, {'null': 1.0, ' null': 0.0, '0': 0.0, '\\tnull': 0.0, '1': 0.0, '2': 0.0, '4': 0.0, '3': 0.0, 'false': 0.0, '{}': 0.0}]\nlast-token probs 7 it [{'null': 0.5753, ' \"?': 0.3489, '?': 0.0417, '?\"': 0.0286, '(\"?': 0.0039, '?,': 0.0003, ' \"?\"': 0.0003, '?.': 0.0003, '\"?': 0.0002, ' \"': 0.0002}, {'null': 1.0, ' null': 0.0, '?': 0.0, '\\tnull': 0.0, '0': 0.0, '1': 0.0, ' \"?': 0.0, '2': 0.0, '3': 0.0, '4': 0.0}]\n\nE2 split-half direction cosines:\nresponse 14 0.979; 15 0.979; 16 0.978; 17 0.979; 18 0.983; \nvalue 14 0.98; 15 0.98; 16 0.981; 17 0.979; 18 0.98; \n", "seconds": 0.02}
+
+===== out_10.json =====
+{"out": "v2_mined n 252 down names ['model.layers.0.mlp.down_proj.weight', 'model.layers.1.mlp.down_proj.weight'] ['model.layers.8.mlp.down_proj.weight', 'model.layers.9.mlp.down_proj.weight']\n  16 B (4096, 16) A (16, 12288) scale 2.0 norm B/A 0.36706092953681946 2.4154067039489746\n  20 B (4096, 16) A (16, 12288) scale 2.0 norm B/A 0.39197489619255066 2.4340102672576904\n  24 B (4096, 16) A (16, 12288) scale 2.0 norm B/A 0.4397389888763428 2.4719698429107666\n  28 B (4096, 16) A (16, 12288) scale 2.0 norm B/A 0.4452578127384186 2.472468614578247\n\nlayer 16 W norm 185.7312469482422\nTraceback (most recent call last):\n  File \"$WSP_ROOT/wsp/h/kernel_server.py\", line 186, in run_cell\n    exec(compile(tree, \"<cell>\", \"exec\"), G)\n  File \"<cell>\", 
+[output cut at 10,000 characters]
+
+[forward passes used: 2 of 3; Python runs used: 16 of 300]

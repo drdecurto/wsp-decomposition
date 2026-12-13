@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Inspect the findings from gen_1, layer_effects, df_stats, ZOO_INFO, etc.\nprint(\"All adapters in ZOO_INFO:\")\nfor k, v in ZOO_INFO.items():\n    print(f\"  {k}: {v['description']}\")\n\nprint(\"\\nby_view_fail:\", by_view_fail)\nprint(\"by_fam_fail:\", by_fam_fail)\nprint(\"wrong_ans_subtypes:\", wrong_ans_subtypes)\nprint(\"wrong_facts_subtypes:\", wrong_facts_subtypes)\nprint(\"key_orders:\", key_orders)\nprint(\"status_preds:\", status_preds)\n",
+ "py_run": 59,
+ "turn": 64
+}

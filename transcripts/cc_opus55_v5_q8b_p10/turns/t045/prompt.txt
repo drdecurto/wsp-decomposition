@@ -1,0 +1,16 @@
+Output of your code (Python run 39 of 300, 0.3 s):
+{
+  "status": "solved",
+  "answer": {
+    "x": "2736.1304347826086"
+  },
+  "facts": {
+    "a": "23",
+    "b": "62931"
+  },
+  "explanation": "Die Gleichung a*x = b wird gel?st, indem man x = b/a berechnet. Mit den gegebenen Werten a = 23 und b = 62931 ergibt sich x = 62931 / 23 = 2736.1304347826086."
+}
+[(('status', 'answer', 'facts', 'explanation'), 128)]
+
+
+[forward passes used: 4 of 10; Python runs used: 39 of 300]

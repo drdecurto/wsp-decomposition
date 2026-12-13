@@ -1,0 +1,9 @@
+Output of your code (Python run 60 of 300, 2.1 s):
+0.1 AUC 0.984
+1 AUC 0.989
+10 AUC 0.991
+group AUC 0.995
+cos means 0.8109372686680462
+
+
+[forward passes used: 9 of 10; Python runs used: 60 of 300]

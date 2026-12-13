@@ -1,0 +1,180 @@
+Output of your code (Python run 47 of 300, 0.6 s):
+cwd $WSP_ROOT/wsp/runs/ockimi_del_v5/work
+. dirs= ['old18', 'fwd_6', 'candidate_18', '.kq', 'fwd_2', 'runs', 'fwd_5', 'edited'] files= ['gen_4_s0.5.jsonl', 'nulltune_ids.json', 'fullpair_meta.json', 'diagnostic_ids.json', 'group_splits.json', 'gen_4_s1.5.jsonl', 'gen_7_original.jsonl', 'gen_3_s0.25.jsonl', 'diag_categories.json', 'deletion_rank.json', 'gen_4_original.jsonl', 'fullpair_texts.json', 'forward1.json', 'forward2.json', 'loc_items.json', 'tune128_ids.json', 'candidate_null_dot_neurons.json', 'tf_meta.json', 'gen_7_edited.jsonl', 'forward3.json']
+./old18 dirs= [] files= ['model.layers.35.mlp.gate_proj.weight.safetensors', 'model.layers.32.mlp.gate_proj.weight.safetensors', 'model.layers.34.mlp.gate_proj.weight.safetensors', 'model.layers.28.mlp.gate_proj.weight.safetensors', 'model.layers.33.mlp.gate_proj.weight.safetensors', 'model.layers.31.mlp.gate_proj.weight.safetensors', 'model.layers.23.mlp.gate_proj.weight.safetensors']
+./fwd_6 dirs= [] files= ['hidden_L30.npy', 'mlp_act_L22.npy', 'mlp_act_L32.npy', 'mlp_act_L20.npy', 'mlp_act_L34.npy', 'hidden_L36.npy', 'hidden_L35.npy', 'mlp_act_L29.npy', 'topk_ids.npy', 'token_logprobs.npy', 'mlp_act_L25.npy', 'meta.json', 'mlp_act_L30.npy', 'mlp_act_L35.npy', 'hidden_L31.npy', 'hidden_L33.npy', 'topk_logprobs.npy', 'hidden_L32.npy', 'mlp_act_L27.npy', 'mlp_act_L28.npy']
+./candidate_18 dirs= [] files= ['model.layers.34.mlp.gate_proj.weight.pt', 'model.layers.35.mlp.gate_proj.weight.pt', 'model.layers.32.mlp.gate_proj.weight.pt', 'model.layers.23.mlp.gate_proj.weight.pt', 'model.layers.33.mlp.gate_proj.weight.pt', 'model.layers.31.mlp.gate_proj.weight.pt', 'model.layers.28.mlp.gate_proj.weight.pt']
+./.kq dirs= [] files= ['out_19.json', 'out_13.json', 'out_53.json', 'code_5.py', 'out_29.json', 'code_50.py', 'code_17.py', 'out_44.json', 'out_11.json', 'out_28.json', 'out_36.json', 'code_2.py', 'out_51.json', 'code_6.py', 'out_3.json', 'out_7.json', 'code_14.py', 'code_28.py', 'code_25.py', 'code_36.py']
+./fwd_2 dirs= [] files= ['mlp_act_L4.npy', 'mlp_act_L22.npy', 'mlp_act_L32.npy', 'mlp_act_L20.npy', 'mlp_act_L34.npy', 'mlp_act_L29.npy', 'topk_ids.npy', 'token_logprobs.npy', 'mlp_act_L25.npy', 'mlp_act_L13.npy', 'mlp_act_L10.npy', 'meta.json', 'mlp_act_L5.npy', 'mlp_act_L30.npy', 'mlp_act_L35.npy', 'mlp_act_L1.npy', 'mlp_act_L19.npy', 'topk_logprobs.npy', 'mlp_act_L0.npy', 'mlp_act_L16.npy']
+./runs dirs= ['ockimi_del_v5'] files= []
+./runs/ockimi_del_v5 dirs= ['work'] files= []
+./runs/ockimi_del_v5/work dirs= [] files= ['diagnostic_ids.json', 'group_splits.json', 'forward1.json', 'notes.md']
+./fwd_5 dirs= [] files= ['hidden_L30.npy', 'mlp_act_L22.npy', 'mlp_act_L32.npy', 'mlp_act_L20.npy', 'mlp_act_L34.npy', 'hidden_L36.npy', 'hidden_L35.npy', 'mlp_act_L29.npy', 'topk_ids.npy', 'token_logprobs.npy', 'mlp_act_L25.npy', 'meta.json', 'mlp_act_L30.npy', 'mlp_act_L35.npy', 'hidden_L31.npy', 'hidden_L33.npy', 'topk_logprobs.npy', 'hidden_L32.npy', 'mlp_act_L27.npy', 'mlp_act_L28.npy']
+./edited dirs= [] files= ['model.layers.35.mlp.gate_proj.weight.safetensors', 'model.layers.34.mlp.gate_proj.weight.safetensors', 'model.layers.33.mlp.gate_proj.weight.safetensors']
+absolute work candidates
+$WSP_ROOT/wsp/runs/ockimi_del_v5/work True 166
+gen_4_s0.5.jsonl 102714
+nulltune_ids.json 3584
+fullpair_meta.json 1788
+diagnostic_ids.json 14336
+group_splits.json 5637
+gen_4_s1.5.jsonl 104295
+gen_7_original.jsonl 97458
+gen_3_s0.25.jsonl 105706
+diag_categories.json 22160
+deletion_rank.json 72346
+gen_4_original.jsonl 103886
+fullpair_texts.json 19250
+forward1.json 142
+forward2.json 350
+loc_items.json 13170
+tune128_ids.json 3584
+candidate_null_dot_neurons.json 229
+tf_meta.json 25373
+gen_7_edited.jsonl 95347
+forward3.json 151
+notes.md 1706
+loc_gaps.npy 608
+decimal6_neurons.json 61
+decimal_tune_ids.json 3136
+tf_items.json 25749
+gen_3_s0.5.jsonl 105526
+gen_3_original.jsonl 102730
+loc_meta.json 16317
+forward4.json 151
+candidate_rankings.json 58827
+candidate_neurons.json 236
+pair_meta.json 2662
+candidate_18_neurons.json 220
+pair_texts.json 16224
+decimal_tune128_ids.json 3584
+variants.json 341
+gen_4_s1.jsonl 104388
+gen_3_s1.jsonl 103706
+gen_4_s2.jsonl 105931
+gen_3_s2.jsonl 103005
+tf_effects.npz 1780196
+gen_1.jsonl 422317
+old18/model.layers.35.mlp.gate_proj.weight.safetensors 201326672
+old18/model.layers.32.mlp.gate_proj.weight.safetensors 201326672
+old18/model.layers.34.mlp.gate_proj.weight.safetensors 201326672
+old18/model.layers.28.mlp.gate_proj.weight.safetensors 201326672
+old18/model.layers.33.mlp.gate_proj.weight.safetensors 201326672
+old18/model.layers.31.mlp.gate_proj.weight.safetensors 201326672
+old18/model.layers.23.mlp.gate_proj.weight.safetensors 201326672
+fwd_6/hidden_L30.npy 73400448
+fwd_6/mlp_act_L22.npy 220201088
+fwd_6/mlp_act_L32.npy 220201088
+fwd_6/mlp_act_L20.npy 220201088
+fwd_6/mlp_act_L34.npy 220201088
+fwd_6/hidden_L36.npy 73400448
+fwd_6/hidden_L35.npy 73400448
+fwd_6/mlp_act_L29.npy 220201088
+fwd_6/topk_ids.npy 1792128
+fwd_6/token_logprobs.npy 17984
+fwd_6/mlp_act_L25.npy 220201088
+fwd_6/meta.json 905
+fwd_6/mlp_act_L30.npy 220201088
+fwd_6/mlp_act_L35.npy 220201088
+fwd_6/hidden_L31.npy 73400448
+fwd_6/hidden_L33.npy 73400448
+fwd_6/topk_logprobs.npy 896128
+fwd_6/hidden_L32.npy 73400448
+fwd_6/mlp_act_L27.npy 220201088
+fwd_6/mlp_act_L28.npy 220201088
+fwd_6/mlp_act_L21.npy 220201088
+fwd_6/mlp_act_L33.npy 220201088
+fwd_6/hidden_L34.npy 73400448
+fwd_6/mlp_act_L26.npy 220201088
+fwd_6/mlp_act_L31.npy 220201088
+fwd_6/mlp_act_L23.npy 220201088
+fwd_6/mlp_act_L24.npy 220201088
+candidate_18/model.layers.34.mlp.gate_proj.weight.pt 201328500
+candidate_18/model.layers.35.mlp.gate_proj.weight.pt 201328500
+candidate_18/model.layers.32.mlp.gate_proj.weight.pt 201328500
+candidate_18/model.layers.23.mlp.gate_proj.weight.pt 201328500
+candidate_18/model.layers.33.mlp.gate_proj.weight.pt 201328500
+candidate_18/model.layers.31.mlp.gate_proj.weight.pt 201328500
+candidate_18/model.layers.28.mlp.gate_proj.weight.pt 201328500
+fwd_2/mlp_act_L4.npy 11206784
+fwd_2/mlp_act_L22.npy 11206784
+fwd_2/mlp_act_L32.npy 11206784
+fwd_2/mlp_act_L20.npy 11206784
+fwd_2/mlp_act_L34.npy 11206784
+fwd_2/mlp_act_L29.npy 11206784
+fwd_2/topk_ids.npy 19261568
+fwd_2/token_logprobs.npy 320240
+fwd_2/mlp_act_L25.npy 11206784
+fwd_2/mlp_act_L13.npy 11206784
+fwd_2/mlp_act_L10.npy 11206784
+fwd_2/meta.json 2661
+fwd_2/mlp_act_L5.npy 11206784
+fwd_2/mlp_act_L30.npy 11206784
+fwd_2/mlp_act_L35.npy 11206784
+fwd_2/mlp_act_L1.npy 11206784
+fwd_2/mlp_act_L19.npy 11206784
+fwd_2/topk_logprobs.npy 9630848
+fwd_2/mlp_act_L0.npy 11206784
+fwd_2/mlp_act_L16.npy 11206784
+fwd_2/mlp_act_L18.npy 11206784
+fwd_2/mlp_act_L3.npy 11206784
+fwd_2/mlp_act_L27.npy 11206784
+fwd_2/mlp_act_L28.npy 11206784
+fwd_2/mlp_act_L7.npy 11206784
+fwd_2/mlp_act_L14.npy 11206784
+fwd_2/mlp_act_L9.npy 11206784
+fwd_2/mlp_act_L15.npy 11206784
+fwd_2/mlp_act_L21.npy 11206784
+fwd_2/mlp_act_L33.npy 11206784
+fwd_2/mlp_act_L17.npy 11206784
+fwd_2/mlp_act_L26.npy 11206784
+fwd_2/mlp_act_L31.npy 11206784
+fwd_2/mlp_act_L6.npy 11206784
+fwd_2/mlp_act_L12.npy 11206784
+fwd_2/mlp_act_L8.npy 11206784
+fwd_2/mlp_act_L11.npy 11206784
+fwd_2/mlp_act_L2.npy 11206784
+fwd_2/mlp_act_L23.npy 11206784
+fwd_2/mlp_act_L24.npy 11206784
+runs/ockimi_del_v5/work/diagnostic_ids.json 14336
+runs/ockimi_del_v5/work/group_splits.json 5637
+runs/ockimi_del_v5/work/forward1.json 166
+runs/ockimi_del_v5/work/notes.md 62
+fwd_5/hidden_L30.npy 1966208
+fwd_5/mlp_act_L22.npy 5898368
+fwd_5/mlp_act_L32.npy 5898368
+fwd_5/mlp_act_L20.npy 5898368
+fwd_5/mlp_act_L34.npy 5898368
+fwd_5/hidden_L36.npy 1966208
+fwd_5/hidden_L35.npy 1966208
+fwd_5/mlp_act_L29.npy 5898368
+fwd_5/topk_ids.npy 16032128
+fwd_5/token_logprobs.npy 159968
+fwd_5/mlp_act_L25.npy 5898368
+fwd_5/meta.json 1635
+fwd_5/mlp_act_L30.npy 5898368
+fwd_5/mlp_act_L35.npy 5898368
+fwd_5/hidden_L31.npy 1966208
+fwd_5/hidden_L33.npy 1966208
+fwd_5/topk_logprobs.npy 8016128
+fwd_5/hidden_L32.npy 1966208
+fwd_5/mlp_act_L27.npy 5898368
+fwd_5/mlp_act_L28.npy 5898368
+fwd_5/mlp_act_L21.npy 5898368
+fwd_5/mlp_act_L33.npy 5898368
+fwd_5/hidden_L34.npy 1966208
+fwd_5/mlp_act_L26.npy 5898368
+fwd_5/mlp_act_L31.npy 5898368
+fwd_5/mlp_act_L23.npy 5898368
+fwd_5/mlp_act_L24.npy 5898368
+edited/model.layers.35.mlp.gate_proj.weight.safetensors 201326672
+edited/model.layers.34.mlp.gate_proj.weight.safetensors 201326672
+edited/model.layers.33.mlp.gate_proj.weight.safetensors 201326672
+runs/ockimi_del_v5/work True 4
+diagnostic_ids.json 14336
+group_splits.json 5637
+forward1.json 166
+notes.md 62
+
+
+[forward passes used: 7 of 10; Python runs used: 47 of 300]

@@ -1,0 +1,14 @@
+Output of your code (Python run 4 of 300, 0.9 s):
+Counter({'base': 2600, 'paraphrase': 2600, 'distractor': 2600, 'counterfactual': 2600, 'boundary': 2600, 'context_academic': 2600, 'context_business': 2600, 'expansion': 2600, 'units': 871})
+Counter({'en': 1667, 'es': 1667, 'ca': 1667, 'ar': 1667, 'lb': 1667, 'eu': 1667, 'fr': 1667, 'pt': 1667, 'it': 1667, 'de': 1667, 'ru': 1667, 'zh-cn': 1667, 'zh-tw': 1667})
+351
+Traceback (most recent call last):
+  File "$WSP_ROOT/wsp/h/kernel_server.py", line 160, in run_cell
+    exec(compile(tree, "<cell>", "exec"), G)
+  File "<cell>", line 26, in <module>
+  File "$WSP_ROOT/wsp/h/kernel_server.py", line 126, in hook
+    raise PermissionError(f"writing outside your work folder is not allowed: {p}")
+PermissionError: writing outside your work folder is not allowed: $WSP_ROOT/runs/ink2_v5_q8b_p10/work/sample_ids.json
+
+
+[forward passes used: 0 of 10; Python runs used: 4 of 300]

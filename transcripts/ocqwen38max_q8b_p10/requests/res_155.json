@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "split keys ['diag', 'holdout']\ndiag <class 'list'> 98\nholdout <class 'list'> 102\ndiag_ids 512\ngen1_ids 512\ngen6 ids 512 overlap with diag 512 overlap with gen1 512\nv3 meta {\n \"beta\": 5.0,\n \"selected\": [\n  10094,\n  7411,\n  9058,\n  11560,\n  7337,\n  3414,\n  2715,\n  2516,\n  232,\n  2432,\n  8692,\n  830,\n  5139,\n  10039,\n  10568\n ],\n \"comps\": [\n  82729,\n  330,\n  937,\n  30\n ]\n}\n",
+ "seconds": 0.6
+}

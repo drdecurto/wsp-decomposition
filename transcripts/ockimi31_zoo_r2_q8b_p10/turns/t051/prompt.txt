@@ -1,0 +1,40 @@
+Output of your code (Python run 40 of 300, 0.9 s):
+transitions
+ofail         efail       
+invalid_json  NaN              1
+wrong_answer  NaN             21
+wrong_facts   NaN              6
+wrong_status  NaN              4
+NaN           wrong_answer     9
+
+by family
+          fix  regress
+family                
+affine      8        5
+energy     19        0
+mean        4        0
+product     0        0
+rate        1        4
+variance    0        0
+
+by language
+       fix  regress
+lang               
+ar       1        0
+ca       3        0
+de       2        1
+en       2        1
+es       2        1
+eu       3        0
+fr       6        0
+it       1        0
+lb       4        0
+pt       3        0
+ru       2        4
+zh-cn    2        1
+zh-tw    1        1
+
+final 128 Counter({'boundary': 64, 'base': 13, 'paraphrase': 13, 'distractor': 13, 'counterfactual': 13, 'context_academic': 12}) Counter({'ar': 13, 'zh-tw': 13, 'pt': 12, 'fr': 12, 'ca': 10, 'es': 10, 'lb': 10, 'zh-cn': 10, 'de': 9, 'eu': 8, 'it': 7, 'ru': 7, 'en': 7})
+
+
+[forward passes used: 9 of 10; Python runs used: 40 of 300]

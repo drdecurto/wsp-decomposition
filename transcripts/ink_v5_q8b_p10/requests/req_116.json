@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import inspect, textwrap\nprint(inspect.getsource(load)[:2000])\n",
+ "py_run": 102,
+ "turn": 130
+}

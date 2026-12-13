@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "{'model.layers.39.mlp.down_proj.weight': 2.136066436767578, 'model.layers.39.mlp.up_proj.weight': 3.6242787837982178, 'model.layers.39.self_attn.o_proj.weight': 1.505988597869873}\ntune ids 128\n",
+ "seconds": 9.0
+}

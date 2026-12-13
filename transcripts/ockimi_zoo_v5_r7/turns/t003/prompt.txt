@@ -1,0 +1,8 @@
+Output of your code (Python run 2 of 300, 0.6 s):
+practice groups 200 tune 130 hold 70
+selected 512 families Counter({'energy': 94, 'rate': 90, 'affine': 83, 'variance': 83, 'mean': 82, 'product': 80}) views Counter({'context_business': 63, 'context_academic': 63, 'boundary': 62, 'paraphrase': 61, 'distractor': 61, 'expansion': 61, 'base': 61, 'counterfactual': 60, 'units': 20})
+languages Counter({'ru': 40, 'zh-cn': 40, 'ar': 40, 'en': 40, 'it': 40, 'eu': 39, 'es': 39, 'fr': 39, 'de': 39, 'pt': 39, 'zh-tw': 39, 'ca': 39, 'lb': 39})
+runs/ockimi_zoo_v5_r7/work/baseline_ids.json
+
+
+[forward passes used: 0 of 10; Python runs used: 2 of 300]

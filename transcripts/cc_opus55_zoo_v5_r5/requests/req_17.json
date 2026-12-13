@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: check tokenization of the response start and key tokens; build chat-template text manually\nfor s in ['{\\n  \"status\"','{\\n  \"explanation\"','{\"answer\"']:\n    e=tok.encode(s,add_special_tokens=False); print([tok.id_to_token(i) for i in e.ids])\ncfgdir='$WSP_ROOT/models/Qwen3-8B'; print(os.listdir(cfgdir))\n",
+ "py_run": 15,
+ "turn": 17
+}

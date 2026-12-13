@@ -1,0 +1,64 @@
+Output of your code (Python run 31 of 300, 1.8 s):
+saved ['model.layers.30.mlp.down_proj.weight', 'model.layers.30.mlp.gate_proj.weight', 'model.layers.30.mlp.up_proj.weight', 'model.layers.30.self_attn.k_proj.weight', 'model.layers.30.self_attn.o_proj.weight', 'model.layers.30.self_attn.q_proj.weight', 'model.layers.30.self_attn.v_proj.weight', 'model.layers.35.mlp.down_proj.weight']
+{
+  "model.layers.30.self_attn.q_proj.weight": {
+    "rank_bound": 16,
+    "delta_norm": 0.5406358242034912,
+    "original_norm": 104.01478576660156,
+    "relative_norm": 0.0051976824179291725,
+    "source": "v3_mined"
+  },
+  "model.layers.30.self_attn.k_proj.weight": {
+    "rank_bound": 16,
+    "delta_norm": 0.2617858052253723,
+    "original_norm": 51.11445999145508,
+    "relative_norm": 0.005121560767292976,
+    "source": "v3_mined"
+  },
+  "model.layers.30.self_attn.v_proj.weight": {
+    "rank_bound": 16,
+    "delta_norm": 0.2797572612762451,
+    "original_norm": 60.862667083740234,
+    "relative_norm": 0.004596533253788948,
+    "source": "v3_mined"
+  },
+  "model.layers.30.self_attn.o_proj.weight": {
+    "rank_bound": 16,
+    "delta_norm": 0.7226009368896484,
+    "original_norm": 109.15421295166016,
+    "relative_norm": 0.006620000582188368,
+    "source": "v3_mined"
+  },
+  "model.layers.30.mlp.gate_proj.weight": {
+    "rank_bound": 16,
+    "delta_norm": 1.4006150960922241,
+    "original_norm": 191.8914794921875,
+    "relative_norm": 0.007298995740711689,
+    "source": "v3_mined"
+  },
+  "model.layers.30.mlp.up_proj.weight": {
+    "rank_bound": 16,
+    "delta_norm": 1.1321280002593994,
+    "original_norm": 206.10842895507812,
+    "relative_norm": 0.0054928758181631565,
+    "source": "v3_mined"
+  },
+  "model.layers.30.mlp.down_proj.weight": {
+    "rank_bound": 16,
+    "delta_norm": 0.7672128081321716,
+    "original_norm": 204.80816650390625,
+    "relative_norm": 0.0037460068706423044,
+    "source": "v3_mined"
+  },
+  "model.layers.35.mlp.down_proj.weight": {
+    "rank_bound": 16,
+    "delta_norm": 0.7581689357757568,
+    "original_norm": 176.77200317382812,
+    "relative_norm": 0.004288964904844761,
+    "source": "v3_mined"
+  }
+}
+tune n 128
+
+
+[forward passes used: 8 of 10; Python runs used: 31 of 300]

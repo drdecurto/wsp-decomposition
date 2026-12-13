@@ -1,0 +1,7 @@
+Output of your code (Python run 39 of 300, 1.2 s):
+c 0.2859 target shifts [21.8 22.3 25.4 21.3 22.4 24.4 23.4 23.7 24.1 24.1 20.  21.5 22.5 24.4 20.  24.8] others p99.9/max 0.57 0.81 min -1.08
+rel size down35 0.005182424560189247
+['model.layers.22.mlp.gate_proj.weight', 'model.layers.29.mlp.gate_proj.weight', 'model.layers.30.mlp.gate_proj.weight', 'model.layers.30.self_attn.o_proj.weight', 'model.layers.34.mlp.gate_proj.weight', 'model.layers.35.mlp.down_proj.weight', 'model.layers.35.mlp.gate_proj.weight', 'model.layers.35.self_attn.o_proj.weight']
+
+
+[forward passes used: 3 of 10; Python runs used: 39 of 300]

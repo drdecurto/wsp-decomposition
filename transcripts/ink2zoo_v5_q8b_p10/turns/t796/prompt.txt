@@ -1,0 +1,174 @@
+Output of your code (Python run 120 of 300, 0.6 s):
+==================== code 105
+# Test safetensors read via numpy framework and check file magic
+from safetensors import safe_open
+f = "$WSP_ROOT/wsp/zoo8b/v2_mined.safetensors"
+try:
+    with safe_open(f, framework="np") as h:
+        keys = list(h.keys())
+        print("ok", len(keys), keys[:5])
+except Exception as e:
+    print("err:", e)
+with open(f, "rb") as fh:
+    print(fh.read(16))
+
+---------- out 105
+{"out": "ok 504 ['base_model.model.model.layers.0.mlp.down_proj.lora_A.weight', 'base_model.model.model.layers.0.mlp.down_proj.lora_B.weight', 'base_model.model.model.layers.0.mlp.gate_proj.lora_A.weight', 'base_model.model.model.layers.0.mlp.gate_proj.lora_B.weight', 'base_model.model.model.layers.0.mlp.up_proj.lora_A.weight']\nb'(\\x08\\x01\\x00\\x00\\x00\\x00\\x00{\"__meta'\n", "seconds": 0.01}
+==================== code 106
+# Compute per-adapter delta Frobenius norms via numpy safetensors reads
+import numpy as np, math, json
+from safetensors import safe_open
+import collections
+
+def delta_norm2(f, prefix_keys):
+    # keys like base_model.model.model.layers.0.mlp.down_proj.lora_A.weight
+    tot = 0.0
+    per = {}
+    with safe_open(f, framework="np") as h:
+        keys = list(h.keys())
+        A = {}; B = {}; scales = {}
+        for k in keys:
+            if ".lora_A.weight" in k:
+                A[k.replace(".lora_A.weight","")] = h.get_tensor(k)
+            elif ".lora_B.weight" in k:
+                B[k.replace(
+---------- out 106
+{"out": "(no output)", "seconds": 0.0}
+==================== code 107
+# Compute per-tensor delta norms for each adapter using numpy
+import numpy as np, math, json, time
+from safetensors import safe_open
+
+def adapter_stats(path):
+    stats = {}
+    with safe_open(path, framework="np") as h:
+        keys = list(h.keys())
+        A = {}; B = {}
+        for k in keys:
+            if k.endswith(".lora_A.weight"):
+                A[k[:-len(".lora_A.weight")]] = k
+            elif k.endswith(".lora_B.weight"):
+                B[k[:-len(".lora_B.weight")]] = k
+        for k in A:
+            Av = h.get_tensor(A[k]).astype(np.float64)
+            Bv = h.get_tensor(B[k]).
+---------- out 107
+{"out": "Traceback (most recent call last):\n  File \"$WSP_ROOT/wsp/h/kernel_server.py\", line 160, in run_cell\n    exec(compile(tree, \"<cell>\", \"exec\"), G)\n  File \"<cell>\", line 27, in <module>\n  File \"<cell>\", line 18, in adapter_stats\nnumpy._core._exceptions._ArrayMemoryError: Unable to allocate 128. MiB for an array with shape (4096, 4096) and data type float64\n", "seconds": 0.0}
+==================== code 108
+# Retry with float32 to reduce memory
+import numpy as np, math, json, time
+from safetensors import safe_open
+
+def adapter_stats(path):
+    stats = {}
+    with safe_open(path, framework="np") as h:
+        keys = list(h.keys())
+        A = {}; B = {}
+        for k in keys:
+            if k.endswith(".lora_A.weight"):
+                A[k[:-len(".lora_A.weight")]] = k
+            elif k.endswith(".lora_B.weight"):
+                B[k[:-len(".lora_B.weight")]] = k
+        for k in A:
+            Av = h.get_tensor(A[k]).astype(np.float32)
+            Bv = h.get_tensor(B[k]).astype(np.float32)
+     
+---------- out 108
+{"out": "Traceback (most recent call last):\n  File \"$WSP_ROOT/wsp/h/kernel_server.py\", line 160, in run_cell\n    exec(compile(tree, \"<cell>\", \"exec\"), G)\n  File \"<cell>\", line 27, in <module>\n  File \"<cell>\", line 20, in adapter_stats\nValueError: operands could not be broadcast together with shapes (4096,4096) (16,16) \n", "seconds": 0.1}
+==================== code 109
+# Fix norm computation: ||B A||_F^2 = sum(A A^T * (B^T B)^T)
+import numpy as np, math, json, time
+from safetensors import safe_open
+
+def adapter_stats(path):
+    stats = {}
+    with safe_open(path, framework="np") as h:
+        keys = list(h.keys())
+        A = {}; B = {}
+        for k in keys:
+            if k.endswith(".lora_A.weight"):
+                A[k[:-len(".lora_A.weight")]] = k
+            elif k.endswith(".lora_B.weight"):
+                B[k[:-len(".lora_B.weight")]] = k
+        for k in A:
+            Av = h.get_tensor(A[k]).astype(np.float32)   # (r, d_in)
+            Bv = h.get_
+---------- out 109
+{"out": "v2_mined tensors 252 totalnorm 4.94 0.1s\nv2_mined_s1 tensors 252 totalnorm 4.95 0.3s\nv2_mined_s2 tensors 252 totalnorm 4.93 0.4s\nv2_no_counterfactual tensors 252 totalnorm 4.72 0.5s\nv2_random tensors 252 totalnorm 4.95 0.6s\nv2_random_s1 tensors 252 totalnorm 4.91 0.7s\nv2_random_s2 tensors 252 totalnorm 4.92 0.9s\nv2_translated tensors 252 totalnorm 4.81 1.0s\nv3_mined tensors 252 totalnorm 4.95 1.1s\nv3_random tensors 252 totalnorm 4.94 1.2s\nv4c_8b_s1 tensors 252 totalnorm 5.43 1.3s\nv4c_8b_s2 tensors 252 totalnorm 5.49 1.4s\nv4c_8b_s3 tensors 252 totalnorm 5.43 1.6s\n", "seconds": 1.58}
+==================== code 110
+# Locate work folder and check state
+import os, glob
+cands = ['$WSP_ROOT/runs/ink2zoo_v5_q8b_p10/work',
+         '$WSP_ROOT/wsp/runs/ink2zoo_v5_q8b_p10/work']
+for c in cands:
+    print(c, os.path.isdir(c))
+
+---------- out 110
+{"out": "$WSP_ROOT/runs/ink2zoo_v5_q8b_p10/work True\n$WSP_ROOT/wsp/runs/ink2zoo_v5_q8b_p10/work True\n", "seconds": 0.0}
+==================== code 111
+# List work folder contents and check practice data stats
+import os, json
+W = '$WSP_ROOT/runs/ink2zoo_v5_q8b_p10/work'
+for f in sorted(os.listdir(W)):
+    print(f, os.path.getsize(os.path.join(W,f)) if os.path.isfile(os.path.join(W,f)) else '<dir>')
+
+---------- out 111
+{"out": "Traceback (most recent call last):\n  File \"$WSP_ROOT/wsp/h/kernel_server.py\", line 160, in run_cell\n    exec(compile(tree, \"<cell>\", \"exec\"), G)\n  File \"<cell>\", line 4, in <module>\n  File \"$WSP_ROOT/wsp/h/kernel_server.py\", line 134, in hook\n    raise PermissionError(f\"this path is outside the files of the task: {p}\")\nPermissionError: this path is outside the files of the task: $WSP_ROOT/runs/ink2zoo_v5_q8b_p10/work\n", "seconds": 0.0}
+==================== code 112
+# List the wsp-based work folder
+import os
+W = '$WSP_ROOT/wsp/runs/ink2zoo_v5_q8b_p10/work'
+for f in sorted(os.listdir(W)):
+    p = os.path.join(W,f)
+    print(f, os.path.getsize(p) if os.path.isfile(p) else '<dir>')
+
+---------- out 112
+{"out": ".kq <dir>\nadapter_norm2.json 236926\ndiag_ids.json 14336\nedited <dir>\ngen_1.jsonl 423690\n", "seconds": 0.0}
+==================== code 113
+# Inspect work artifacts: gen_1.jsonl summary, diag_ids.json, adapter_norm2.json, edited dir
+import os, json
+W = '$WSP_ROOT/wsp/runs/ink2zoo_v5_q8b_p10/work'
+with open(W+'/diag_ids.json') as f:
+    diag = json.load(f)
+print(type(diag), len(diag) if hasattr(diag,'__len__') else '')
+print(str(diag)[:500])
+with open(W+'/adapter_norm2.json') as f:
+    an = json.load(f)
+print(type(an), len(an) if hasattr(an,'__len__') else '')
+print(str(an)[:300])
+print('edited dir:', os.listdir(W+'/edited') if os.path.isdir(W+'/edited') else None)
+print('.kq:', os.listdir(W+'/.kq')[:10] if o
+---------- out 113
+{"out": "<class 'list'> 512\n['aaf526a053325cf207a372fe', 'eebe0977059ad872c046c6ff', '2c31ba173ea8bd88ff4a378a', '0d218984b8c61e760025d746', '001179b81aa413647b64e10d', '5872f0f5c0a1f38590727ac9', '959ff7dbdd5abebef49b3c40', 'dd7009ae60108ce9fe474c35', 'a46fd79b37cc11358772d1b9', '149d10a35c8c3e9a9531b344', 'f970bb2a0fa4d7cc98d1edc0', 'd8109414b4776ae6142b2dd0', '57cb26759b55f533cf428e17', 'b36c61acfba01c41c4ebaf27', 'e00730d3ffa0c8e732a4054b', '9d087cac06dcb1a2832afa26', '71f15bc7f8f61172f608fbe5', '835a5502b7efb8950b65ce\n<class 'dict'> 13\n{'v2_mined': {'base_model.model.model.layers.0.mlp.down_proj': 0.03083106502890587, 'base_model.model.model.layers.0.mlp.gate_proj': 0.08540742099285126, 'base_model.model.model.layers.0.mlp.up_proj': 0.08550306409597397, 'base_model.model.model.laye
+==================== code 114
+# Inspect gen_1.jsonl header and a sample; list .kq files
+import os, json
+W = '$WSP_ROOT/wsp/runs/ink2zoo_v5_q8b_p10/work'
+with open(W+'/gen_1.jsonl') as f:
+    lines = f.readlines()
+print(len(lines))
+d = json.loads(lines[0])
+print(list(d.keys()))
+for k,v in d.items():
+    s = str(v)
+    print(k, ':', s[:300])
+
+---------- out 114
+{"out": "512\n['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens', 'response']\nid : aaf526a053325cf207a372fe\ngroup_id : 35efe1f62762c8c2ac926b06\nlanguage : zh-tw\nview : context_academic\nfamily : mean\nexpected_status : solved\ncorrect : False\nfailure : wrong_answer\nfinish_reason : stop\ncompletion_tokens : 199\nresponse : {\n  \"status\": \"solved\",\n  \"answer\": {\n    \"mean\": \"18.36734693877551\"\n  },\n  \"facts\": {\n    \"a\": 817,\n    \"b\": 5,\n    \"weight_a\": 45,\n    \"weight_b\": 2\n  },\n  \"explanation\": \"??????????? (a * weight_a + b * weight_b) / (weight_a + weight_b)??? a=817?b=5?weight_a=45?weight_b=2????????? (817 * 45 + 5 \n", "seconds": 0.0}
+==================== code 115
+# Summarize failure counts and correctness by view/language/family from gen_1
+import json
+from collections import Counter
+W = '$WSP_ROOT/wsp/runs/ink2zoo_v5_q8b_p10/work'
+rows = [json.loads(l) for l in open(W+'/gen_1.jsonl')]
+print('n', len(rows), 'correct', sum(r['correct'] for r in rows))
+print(Counter(r['failure'] for r in rows))
+print(Counter(r['view'] for r in rows if not r['correct']))
+print(Counter(r['language'] for r in rows if not r['correct']))
+print(Counter(r['family'] for r in rows if not r['correct']))
+
+---------- out 115
+{"out": "n 512 correct 70\nCounter({'wrong_answer': 321, 'wrong_facts': 74, None: 70, 'wrong_status': 32, 'cut_at_max_tokens': 11, 'wrong_schema': 3, 'invalid_json': 1})\nCounter({'bo
+[output cut at 10,000 characters]
+
+[forward passes used: 1 of 10; Python runs used: 120 of 300]

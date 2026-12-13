@@ -1,0 +1,6 @@
+Output of your code (Python run 22 of 300, 0.9 s):
+edit delta norm 1.2146636247634888 orig 1.0043666362762451 edited ['model.layers.35.mlp.down_proj.weight']
+probe n 110 Counter({'affine': 21, 'rate': 21, 'energy': 20, 'mean': 16, 'product': 16, 'variance': 16})
+
+
+[forward passes used: 3 of 10; Python runs used: 22 of 300]

@@ -1,0 +1,103 @@
+Output of your code (Python run 3 of 300, 17.1 s):
+gen keys dict_keys(['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens', 'response'])
+sample grades {'id': '62966d898c9ae6e1c46dce84', 'group_id': '0326ba7a9496b5a28cad4074', 'language': 'en', 'view': 'base', 'family': 'affine', 'expected_status': 'solved', 'correct': True, 'failure': None, 'finish_reason': 'stop', 'completion_tokens': 116, 'response': '{\n  "status": "solved",\n  "answer": {\n    "x": "6321/19"\n  },\n  "facts": {\n    "a": "19",\n    "b": "6321"\n  },\n  "explanation": "The equation a*x = b can be solved for x by dividing both sides by a, resulting in x = b/a. Given a = 19 and b = 6321, the solution is x = 6321/19."\n}'}
+first raw {'id': '62966d898c9ae6e1c46dce84', 'group_id': '0326ba7a9496b5a28cad4074', 'language': 'en', 'view': 'base', 'family': 'affine', 'expected_status': 'solved', 'correct': True, 'failure': None, 'finish_reason': 'stop', 'completion_tokens': 116, 'response': '{\n  "status": "solved",\n  "answer": {\n    "x": "6321/19"\n  },\n  "facts": {\n    "a": "19",\n    "b": "6321"\n  },\n  "explanation": "The equation a*x = b can be solved for x by dividing both sides by a, resulting in x = b/a. Given a = 19 and b = 6321, the solution is x = 6321/19."\n}'}
+id/correct id correct
+col_0     False  True 
+row_0                 
+affine       57     31
+energy       83      5
+mean         88      0
+product      88      0
+rate         68     20
+variance     72      0
+
+CATEGORY wrong_answer
+affine ar paraphrase GOLD {"answer":{"x":"6321/19"},"explanation":"???? ??????? ?? ???????? ??????? ????????.","facts":{"a":"19","b":"6321"},"status":"solved"} OUT 
+affine lb context_business GOLD {"answer":{"x":"6321/19"},"explanation":"D'Resultat erg?tt sech aus den uginnene Donn?e?n a Bed?ngungen.","facts":{"a":"19","b":"6321"},"status":"solved"} OUT 
+affine eu counterfactual GOLD {"answer":{"x":"6322/19"},"explanation":"Emaitza adierazitako datu eta murrizketetatik ondorioztatzen da.","facts":{"a":"19","b":"6322"},"status":"solved"} OUT 
+
+CATEGORY wrong_facts
+affine zh-tw context_business GOLD {"answer":{"x":"1456"},"explanation":"??????????????","facts":{"a":"25","b":"36400"},"status":"solved"} OUT 
+energy it boundary GOLD {"answer":{},"explanation":"Una risposta unica richiede l'informazione o la convenzione mancante.","facts":{"capacity_wh":null,"efficiency":"4/5","watts":"15"},"status":"needs_clar OUT 
+energy lb boundary GOLD {"answer":{},"explanation":"Fir eng eendeiteg ?ntwert brauch een d?i feelend Informatioun oder Konventioun.","facts":{"capacity_wh":null,"efficiency":"4/5","watts":"26"},"status":" OUT 
+
+CATEGORY wrong_status
+affine ca boundary GOLD {"answer":{},"explanation":"Les restriccions indicades no admeten cap soluci? factible.","facts":{"a":"0","b":"6321"},"status":"infeasible"} OUT 
+affine ru boundary GOLD {"answer":{},"explanation":"????????? ??????????? ?? ????????? ?? ?????? ??????????? ???????.","facts":{"a":"0","b":"6321"},"status":"infeasible"} OUT 
+affine fr boundary GOLD {"answer":{},"explanation":"Les contraintes indiqu?es n'admettent aucune solution r?alisable.","facts":{"a":"0","b":"30174"},"status":"infeasible"} OUT 
+
+CATEGORY invalid_json
+product en paraphrase GOLD {"answer":{"maximum":"85015732","x":"554","y":"277"},"explanation":"The result follows from the stated data and constraints.","facts":{"domain":"nonnegative","total":"831"},"status OUT 
+
+CATEGORY wrong_schema
+variance eu expansion GOLD {"answer":{"variance":"2619008/9"},"explanation":"Emaitza adierazitako datu eta murrizketetatik ondorioztatzen da.","facts":{"a":"1193","b":"33","c":"65","convention":"population"} OUT 
+{'id': '62966d898c9ae6e1c46dce84', 'group_id': '0326ba7a9496b5a28cad4074', 'language': 'en', 'view': 'base', 'family': 'affine', 'expected_status': 'solved', 'correct': 'True', 'failure': 'None', 'finish_reason': 'stop', 'completion_tokens': '116', 'response': '{\n  "status": "solved",\n  "answer": {\n    "x": "6321/19"\n  },\n  "facts": {\n    "a": "19",\n    "b": "6321"\n  },\n  "explanation": "The equation a*x = b can be solved for x by dividing both sides by a, r'}
+{'id': '7ed7b8488a6170635d133b3e', 'group_id': '0326ba7a9496b5a28cad4074', 'language': 'es', 'view': 'context_academic', 'family': 'affine', 'expected_status': 'solved', 'correct': 'True', 'failure': 'None', 'finish_reason': 'stop', 'completion_tokens': '106', 'response': '{\n  "status": "solved",\n  "answer": {\n    "x": "6321/19"\n  },\n  "facts": {\n    "a": "19",\n    "b": "6321"\n  },\n  "explanation": "La ecuaci?n a*x = b se resuelve dividiendo ambos lados entre a, lo que '}
+{'id': 'ea90056a92fc3ad1d7ef2cd4', 'group_id': '0326ba7a9496b5a28cad4074', 'language': 'ca', 'view': 'boundary', 'family': 'affine', 'expected_status': 'infeasible', 'correct': 'False', 'failure': 'wrong_status', 'finish_reason': 'stop', 'completion_tokens': '101', 'response': '{\n  "status": "unbounded",\n  "answer": {},\n  "facts": {\n    "a": "0",\n    "b": "6321"\n  },\n  "explanation": "L\'equaci? a*x = b ?s impossible de resoldre quan a = 0 i b ? 0, ja que 0*x = 0 per a qualse'}
+adapter tensors 252 ['model.layers.0.mlp.down_proj.weight', 'model.layers.0.mlp.gate_proj.weight', 'model.layers.0.mlp.up_proj.weight', 'model.layers.0.self_attn.k_proj.weight', 'model.layers.0.self_attn.o_proj.weight', 'model.layers.0.self_attn.q_proj.weight', 'model.layers.0.self_attn.v_proj.weight', 'model.layers.1.mlp.down_proj.weight', 'model.layers.1.mlp.gate_proj.weight', 'model.layers.1.mlp.up_proj.weight', 'model.layers.1.self_attn.k_proj.weight', 'model.layers.1.self_attn.o_proj.weight']
+                       dnorm      rel
+adapter   proj                       
+v2_mined  down_proj  0.55062  0.00297
+          gate_proj  0.96099  0.00503
+          k_proj     0.21148  0.00410
+          o_proj     0.48626  0.00451
+          q_proj     0.45609  0.00433
+          up_proj    0.90040  0.00483
+          v_proj     0.22962  0.00388
+v2_random down_proj  0.54943  0.00297
+          gate_proj  0.96923  0.00507
+          k_proj     0.21146  0.00410
+          o_proj     0.48239  0.00447
+          q_proj     0.45037  0.00428
+          up_proj    0.89618  0.00481
+          v_proj     0.22968  0.00388
+v3_mined  down_proj  0.56420  0.00305
+          gate_proj  0.95323  0.00498
+          k_proj     0.21051  0.00408
+          o_proj     0.49640  0.00460
+          q_proj     0.45710  0.00434
+          up_proj    0.89776  0.00482
+          v_proj     0.22837  0.00386
+v4c_8b_s1 down_proj  0.63060  0.00341
+          gate_proj  1.07112  0.00561
+          k_proj     0.21373  0.00414
+          o_proj     0.52959  0.00491
+          q_proj     0.47900  0.00455
+          up_proj    0.96544  0.00518
+          v_proj     0.23678  0.00401
+top relative deltas
+ adapter  layer      proj    dnorm      rel      wnorm
+v2_mined     30 gate_proj 1.426242 0.007403 192.664753
+v2_mined     35 gate_proj 1.423071 0.007345 193.738397
+v2_mined     34 gate_proj 1.352728 0.007176 188.502953
+v2_mined     35    q_proj 0.707039 0.007029 100.585517
+v2_mined     29 gate_proj 1.347281 0.006959 193.592123
+v2_mined     22 gate_proj 1.228509 0.006609 185.873004
+v2_mined     31 gate_proj 1.258561 0.006588 191.043588
+v2_mined     32 gate_proj 1.228610 0.006506 188.853562
+v2_mined     28 gate_proj 1.229478 0.006351 193.594333
+v2_mined     27 gate_proj 1.210318 0.006217 194.674558
+v2_mined     35   up_proj 1.254949 0.006199 202.429212
+v2_mined     35    o_proj 0.643627 0.006139 104.849641
+v2_mined      1   up_proj 0.636868 0.006122 104.031447
+v2_mined     30   up_proj 1.266887 0.006121 206.980241
+v2_mined     30    o_proj 0.668365 0.006119 109.222027
+v2_mined     25 gate_proj 1.183795 0.006097 194.155795
+v2_mined     26 gate_proj 1.168675 0.005997 194.892689
+v2_mined     34   up_proj 1.228209 0.005951 206.381114
+v2_mined     27    o_proj 0.637993 0.005936 107.485878
+v2_mined     29   up_proj 1.209788 0.005889 205.434220
+v2_mined     27   up_proj 1.174934 0.005827 201.636450
+v2_mined     21 gate_proj 1.055702 0.005809 181.744315
+v2_mined     33 gate_proj 1.081589 0.005788 186.856740
+v2_mined     32   up_proj 1.204005 0.005759 209.070506
+v2_mined      3   up_proj 0.716078 0.005757 124.385874
+v2_mined     23 gate_proj 1.090957 0.005752 189.655918
+v2_mined     24 gate_proj 1.100550 0.005723 192.310814
+v2_mined     28    o_proj 0.607662 0.005679 107.006037
+v2_mined     27    q_proj 0.592659 0.005606 105.713106
+v2_mined     31    q_proj 0.584872 0.005583 104.762152
+
+
+[forward passes used: 1 of 10; Python runs used: 3 of 300]

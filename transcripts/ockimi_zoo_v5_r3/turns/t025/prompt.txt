@@ -1,0 +1,6 @@
+Output of your code (Python run 16 of 300, 0.9 s):
+candidate5 [('model.layers.8.self_attn.q_proj.weight', 0.002173260087147355), ('model.layers.8.self_attn.k_proj.weight', 0.001952463062480092), ('model.layers.16.self_attn.q_proj.weight', 0.0027822796255350113), ('model.layers.16.self_attn.k_proj.weight', 0.0024915498215705156), ('model.layers.24.self_attn.q_proj.weight', 0.0030059018172323704), ('model.layers.24.self_attn.k_proj.weight', 0.003000854980200529), ('model.layers.32.self_attn.q_proj.weight', 0.0031310052145272493), ('model.layers.32.self_attn.k_proj.weight', 0.003064672229811549)]
+dev baseline correctness Counter({False: 114, True: 14})
+
+
+[forward passes used: 6 of 10; Python runs used: 16 of 300]

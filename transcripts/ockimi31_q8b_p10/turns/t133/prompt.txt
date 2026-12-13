@@ -1,0 +1,62 @@
+Output of your code (Python run 113 of 300, 0.6 s):
+q tokens [('{"', 4913), ('x', 87), ('":"', 3252), ('?', 30), ('","', 2198), ('y', 88), ('":', 788), ('null', 2921), ('}', 92)]
+decode candidates [(30, '?'), (2921, 'null'), (14880, '?'), (82729, ' "?"'), (1, '"'), (16, '1'), (323, ' and'), (937, ' ?'), (845, ' null')]
+
+item 0 c53492db1b3e9d7838f8a5e0 rate act max 24.625 at 137
+canonical 'gold_response'
+pretty 'id'
+status 'id'
+canstatus 'gold_response'
+
+item 1 c53492db1b3e9d7838f8a5e0 rate act max 27.0 at 245
+canonical 'gold_response'
+pretty 'id'
+status 'id'
+canstatus 'gold_response'
+
+item 2 c53492db1b3e9d7838f8a5e0 rate act max 33.0 at 251
+canonical 'gold_response'
+pretty 'id'
+status 'id'
+canstatus 'gold_response'
+
+item 3 f89ffb7862440c18925583a8 variance act max 24.625 at 137
+canonical 'gold_response'
+pretty 'id'
+status 'id'
+canstatus 'gold_response'
+
+item 4 f89ffb7862440c18925583a8 variance act max 33.5 at 291
+canonical 'gold_response'
+pretty 'id'
+status 'id'
+canstatus 'gold_response'
+
+item 5 f89ffb7862440c18925583a8 variance act max 33.25 at 326
+canonical 'gold_response'
+pretty 'id'
+status 'id'
+canstatus 'gold_response'
+
+last activation j9840 quantiles [-0.5039 -0.1919 -0.1096 -0.0298  0.0577  0.1572  0.2083  0.2685  0.3555]
+group 0 16 act [-0.25 -0.08  0.14]
+group 16 32 act [-0.19 -0.01  0.23]
+group 32 48 act [-0.22  0.02  0.26]
+group 48 64 act [-0.38 -0.03  0.24]
+group 64 80 act [-0.27 -0.04  0.14]
+group 80 96 act [-0.18 -0.05  0.19]
+group 96 112 act [-0.25 -0.09  0.02]
+group 112 128 act [-0.21  0.03  0.3 ]
+group 128 144 act [-0.2  -0.02  0.25]
+group 144 160 act [-0.5  -0.04  0.15]
+group 160 176 act [-0.25 -0.09  0.36]
+group 176 192 act [-0.16 -0.01  0.2 ]
+group 192 208 act [-0.34 -0.04  0.27]
+group 208 224 act [-0.17  0.03  0.18]
+group 224 240 act [-0.36 -0.02  0.27]
+group 240 256 act [-0.23 -0.05  0.25]
+last H36 delta null projection [-7.026 -6.496 -7.466 -6.868 -6.064 -6.035 -6.358 -6.499 -6.765 -6.659 -7.086 -6.253 -6.426 -5.158 -6.072 -6.378 -5.931 -6.216 -6.617 -6.251 -6.008 -6.493
+ -6.065 -6.768 -6.897 -6.275 -6.186 -5.976 -6.633 -7.223 -6.64  -6.195 -6.921 -5.954 -5.815 -6.419 -6.346 -6.344 -6.624 -6.025]
+
+
+[forward passes used: 9 of 10; Python runs used: 113 of 300]

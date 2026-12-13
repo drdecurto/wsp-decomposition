@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Check state: what is currently saved, what files exist, and what the last prepared variables were\nimport os, json, torch\nW='runs/cc_opus55_v5b_q8b_p10/work'\nprint(sorted(os.listdir(W))[:60])\nprint(edited())\nd=load('model.layers.19.mlp.down_proj.weight')-load_original('model.layers.19.mlp.down_proj.weight')\nprint(d.norm().item(), torch.linalg.matrix_rank(d[:, :2000]).item() if False else '')\nprint([k for k in globals().keys() if not k.startswith('_')][-40:])\n",
+ "py_run": 54,
+ "turn": 61
+}

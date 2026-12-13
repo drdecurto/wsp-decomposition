@@ -1,0 +1,9 @@
+{
+ "programmer": "opencode:glm-5.3",
+ "model_dir": "$WSP_ROOT/models/Qwen3-8B",
+ "practice_dir": "$WSP_ROOT/wsp/practice",
+ "max_tokens": 32000,
+ "handoff_turns": 30,
+ "max_context_chars": 300000,
+ "note": "GLM-5.3 hosted via OpenCode Go (flat subscription) as programmer; rerun of the cluster-hosted GLM-5.3 run"
+}

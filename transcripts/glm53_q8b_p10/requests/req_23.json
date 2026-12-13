@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Build a stratified diagnostic sample (~500 problems) and save IDs to a JSON file\nimport json, collections, random\n\npractice_path = \"$WSP_ROOT/wsp/practice/practice.jsonl\"\nrows = []\nwith open(practice_path) as f:\n    for line in f:\n        rows.append(json.loads(line))\n\nrandom.seed(42)\nby_cell = collections.defaultdict(list)\nfor r in rows:\n    by_cell[(r[\"family\"], r[\"view\"], r[\"language\"])].append(r)\n\n# Take 1 problem per (family, view, language) cell\nsample = []\nfor fam in sorted(set(r[\"family\"] for r in rows)):\n    for v in sorted(set(r[\"view\"] for r in rows)):\n        for l in sorted(set(r[\"language\"] for r in rows)):\n            key = (fam, v, l)\n            if key in by_cell:\n                sample.append(random.choice(by_cell[key]))\n\nrandom.shuffle(sample)\nids = [r[\"id\"] for r in sample]\n\nWORK = \"$WSP_ROOT/wsp/runs/glm53_q8b_p10/work\"\nwith open(WORK + \"/set_a.json\", \"w\") as f:\n    json.dump(ids, f)\n\nprint(f\"Sample size: {len(sample)}\")\nprint(f\"Views: {dict(collections.Counter(r['view'] for r in sample))}\")\nprint(f\"Languages: {dict(collections.Counter(r['language'] for r in sample))}\")\nprint(f\"Families: {dict(collections.Counter(r['family'] for r in sample))}\")\nprint(f\"Saved IDs to {WORK}/set_a.json\")\n",
+ "py_run": 21,
+ "turn": 38
+}

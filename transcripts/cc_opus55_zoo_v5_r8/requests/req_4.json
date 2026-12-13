@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Look at an example prompt/gold and the view/language distribution\nr=[x for x in rows if x['split']=='practice' and x['view']=='base' and x['language']=='en'][0]\nfor m in r['prompt']: print(m['role'], ':', m['content'][:1500]); print('---')\nprint('GOLD', r['gold_response'][:800])\nb=[x for x in rows if x['split']=='practice' and x['view']=='boundary' and x['language']=='en'][0]\nprint('BOUNDARY GOLD', b['gold_response'][:500])\n",
+ "py_run": 4,
+ "turn": 4
+}

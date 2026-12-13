@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Logit-lens on mean adapter output deltas: which tokens do late o_proj/down_proj deltas promote?\nU=load_original('lm_head.weight'); nw=load_original('model.norm.weight')\nUn=U*nw  # fold final norm gain\ndef tokstr(ids): return [tok.decode([i]) for i in ids]\nfor w in ['explanation','answer','facts','status',' explanation','\"explanation','\"answer']:\n    print(repr(w), tok.encode(w,add_special_tokens=False).ids)\n",
+ "py_run": 14,
+ "turn": 15
+}

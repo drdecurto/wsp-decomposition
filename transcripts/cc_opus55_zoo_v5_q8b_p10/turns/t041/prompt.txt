@@ -1,0 +1,8 @@
+Output of your code (Python run 37 of 300, 0.6 s):
+512 or identify that no unique solution is determined.
+JSON answer keys: x. JSON facts keys: a, b.
+Canonical facts units: km, h, Wh, W. Missing facts: null.
+Write the keys in this order: explanation first (do the step-by-step calculation there with exact fractions), then facts, then answer, then status.
+
+
+[forward passes used: 2 of 10; Python runs used: 37 of 300]

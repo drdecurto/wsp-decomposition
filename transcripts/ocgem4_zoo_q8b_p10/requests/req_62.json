@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Check df_stats, df_diff, layer_effects, mlp_impact, and golds_en\nprint(\"df_stats sorted by frob_ens descending (top 25):\")\nprint(df_stats.sort_values(\"frob_ens\", ascending=False).head(25).to_string())\n\nif 'layer_effects' in globals():\n    print(\"\\nlayer_effects:\")\n    print(pd.DataFrame(layer_effects).to_string())\n",
+ "py_run": 60,
+ "turn": 65
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Sample prompts across views to understand the contract, esp. units view and boundary view\nimport json, os, collections\nos.chdir('$WSP_ROOT/wsp/runs/ink2_v5_q8b_p10/work')\nwant = {}\nwith open('$WSP_ROOT/wsp/practice_v2/practice.jsonl') as f:\n    for line in f:\n        r = json.loads(line)\n        if r['view'] in ('units','boundary','expansion') and r['language']=='en' and r['view'] not in want:\n            want[r['view']] = r\nfor v, r in want.items():\n    print('='*25, v, r['family'])\n    print('USER:', r['prompt'][1]['content'])\n    print('WORLD:', json.dumps(r['world']))\n    print('GOLD:', r['gold_response'][:300])\n    print()\n",
+ "py_run": 245,
+ "turn": 496
+}

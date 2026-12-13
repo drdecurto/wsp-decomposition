@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "$WSP_ROOT/wsp/practice $WSP_ROOT/wsp/runs/cc_opus55_v4_q8b_p10/work $WSP_ROOT/models/Qwen3-8B <class 'NoneType'>\n['stats.json', 'practice.jsonl']\n",
+ "seconds": 0.3
+}

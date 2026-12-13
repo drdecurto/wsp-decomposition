@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "original {'boundary': (0.26, 80), 'other': (0.19, 48)} {'wrong_status': 25, 'wrong_facts': 34, None: 30, 'cut_at_max_tokens': 1, 'invalid_json': 1, 'wrong_answer': 37} w2r 0 r2w 0\ns1 {'boundary': (0.34, 80), 'other': (0.21, 48)} {'wrong_status': 24, 'wrong_facts': 29, None: 37, 'cut_at_max_tokens': 1, 'invalid_json': 1, 'wrong_answer': 36} w2r 7 r2w 0\ns2 {'boundary': (0.6, 80), 'other': (0.21, 48)} {'wrong_status': 24, 'wrong_facts': 9, None: 58, 'cut_at_max_tokens': 1, 'wrong_answer': 36} w2r 28 r2w 0\ns3 {'boundary': (0.57, 80), 'other': (0.21, 48)} {'wrong_status': 24, 'wrong_facts': 11, None: 56, 'cut_at_max_tokens': 1, 'wrong_answer': 36} w2r 26 r2w 0\n",
+ "seconds": 0.6
+}

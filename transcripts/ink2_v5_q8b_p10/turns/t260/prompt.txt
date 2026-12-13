@@ -1,0 +1,70 @@
+Output of your code (Python run 86 of 300, 0.9 s):
+units n= 39
+======================================================================
+A battery has 983/100 kWh, usable fraction 4/5, and constant load 29 W. Compute operating hours.
+JSON answer keys: hours. JSON facts keys: capacity_wh, watts, efficiency.
+Canonical facts units: km, h, Wh, W. Missing facts: null.
+GOLD: {"answer":{"hours":"7864/29"},"explanation":"The result follows from the stated data and constraints.","facts":{"capacity_wh":"9830","efficiency":"4/5","watts":"29"},"status":"solved"}
+MODEL: {
+  "status": "solved",
+  "answer": {
+    "hours": "172.33333333333333"
+  },
+  "facts": {
+    "capacity_wh": "98300",
+    "watts": "29",
+    "efficiency": "0.8"
+  },
+  "explanation": "The battery capacity is converted from kWh to Wh (983/100 kWh = 98300 Wh). The usable fraction is applied (98300 * 4/5 = 78640 Wh). The operating hours are calculated by dividing the usable energy by the constant loa
+======================================================================
+A battery has 737/50 kWh, usable fraction 4/5, and constant load 26 W. Compute operating hours.
+JSON answer keys: hours. JSON facts keys: capacity_wh, watts, efficiency.
+Canonical facts units: km, h, Wh, W. Missing facts: null.
+GOLD: {"answer":{"hours":"5896/13"},"explanation":"The result follows from the stated data and constraints.","facts":{"capacity_wh":"14740","efficiency":"4/5","watts":"26"},"status":"solved"}
+MODEL: {
+  "status": "solved",
+  "answer": {
+    "hours": "14.34"
+  },
+  "facts": {
+    "capacity_wh": "737/50",
+    "watts": "26",
+    "efficiency": "4/5"
+  },
+  "explanation": "The battery capacity is converted to Wh by multiplying by 1000, then the usable fraction is applied. The usable energy is divided by the constant load to find the operating hours."
+}
+======================================================================
+A battery has 1529/100 kWh, usable fraction 4/5, and constant load 9 W. Compute operating hours.
+JSON answer keys: hours. JSON facts keys: capacity_wh, watts, efficiency.
+Canonical facts units: km, h, Wh, W. Missing facts: null.
+GOLD: {"answer":{"hours":"12232/9"},"explanation":"The result follows from the stated data and constraints.","facts":{"capacity_wh":"15290","efficiency":"4/5","watts":"9"},"status":"solved"}
+MODEL: {
+  "status": "solved",
+  "answer": {
+    "hours": "136.53333333333333"
+  },
+  "facts": {
+    "capacity_wh": "611.6",
+    "watts": "9",
+    "efficiency": "0.8"
+  },
+  "explanation": "The battery capacity in Wh is calculated by multiplying the kWh by 1000, then applying the usable fraction. The usable capacity is 1529/100 * 1000 * 4/5 = 611.6 Wh. The operating hours are calculated by dividing the u
+======================================================================
+Un tren recorre 8980 km en 540 minutos. Calcula su velocidad media en km/h.
+JSON answer keys: speed_kmh. JSON facts keys: distance_km, duration_h.
+Canonical facts units: km, h, Wh, W. Missing facts: null.
+GOLD: {"answer":{"speed_kmh":"8980/9"},"explanation":"El resultado se obtiene de los datos y las restricciones indicados.","facts":{"distance_km":"8980","duration_h":"9"},"status":"solved"}
+MODEL: {
+  "status": "solved",
+  "answer": {
+    "speed_kmh": "100"
+  },
+  "facts": {
+    "distance_km": "8980",
+    "duration_h": "9"
+  },
+  "explanation": "La distancia recorrida es 8980 km y el tiempo es 540 minutos, que equivale a 9 horas. La velocidad media se calcula dividiendo la distancia entre el tiempo: 8980 km / 9 h = 100 km/h."
+}
+
+
+[forward passes used: 2 of 10; Python runs used: 86 of 300]

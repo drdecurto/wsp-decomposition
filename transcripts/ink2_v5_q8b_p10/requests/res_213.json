@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "'<|im_start|>system\\nResuelve el problema con los supuestos indicados. Devuelve solo JSON con status, answer, facts y explanation. Incluye los datos interpretados en facts. Expresa los n?meros como cade'\nprompt len 232 gold 63 sum 295\n",
+ "seconds": 0.6
+}

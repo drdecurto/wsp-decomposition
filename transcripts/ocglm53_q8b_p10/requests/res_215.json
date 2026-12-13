@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "pv_problems sample: ['75bf25924b78c4dca359c259', '75bf25924b78c4dca359c259', '75bf25924b78c4dca359c259']\nunique ids 84 of rows 336\nvariants per id: Counter({4: 84})\nrows per id: Counter({4: 84})\n",
+ "seconds": 0.6
+}

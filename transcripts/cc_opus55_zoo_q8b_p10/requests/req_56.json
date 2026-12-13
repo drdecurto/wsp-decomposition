@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: rebuilding item texts with my chat_text reproduces the tokenization (lengths match); then mark first-key slot and later key slots\nPi=P.set_index('id')\nids6=[]; \nfor k,it in enumerate(items):\n    msgs=Pi.loc[it['id'],'prompt']; txt=chat_text(msgs)+\"<think>\\n\\n</think>\\n\\n\"+it['completion']\n    if '<think>' in chat_text(msgs): txt=chat_text(msgs)+it['completion']\n    e=tok.encode(txt,add_special_tokens=False).ids; ids6.append(e)\nprint([len(e) for e in ids6]); print(m6['n_tokens'])\nprint(repr(chat_text(Pi.loc[items[0]['id'],'prompt'])[-60:]))\n",
+ "py_run": 50,
+ "turn": 56
+}

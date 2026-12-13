@@ -1,0 +1,14 @@
+Output of your code (Python run 254 of 300, 0.6 s):
+Traceback (most recent call last):
+  File "$WSP_ROOT/wsp/h/kernel_server.py", line 160, in run_cell
+    exec(compile(tree, "<cell>", "exec"), G)
+  File "<cell>", line 12, in <module>
+  File "/apps/ACC/MINIFORGE/25.3.0-3/lib/python3.12/collections/__init__.py", line 607, in __init__
+    self.update(iterable, **kwds)
+  File "/apps/ACC/MINIFORGE/25.3.0-3/lib/python3.12/collections/__init__.py", line 699, in update
+    _count_elements(self, iterable)
+  File "<cell>", line 12, in <genexpr>
+TypeError: only length-1 arrays can be converted to Python scalars
+
+
+[forward passes used: 6 of 10; Python runs used: 254 of 300]

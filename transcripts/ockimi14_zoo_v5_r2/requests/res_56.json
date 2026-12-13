@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "{'model.layers.39.mlp.gate_proj.weight': {'rank_upper_bound': 12, 'norm': 1.1923569440841675, 'relative': 0.005202512256801128}, 'model.layers.39.mlp.up_proj.weight': {'rank_upper_bound': 12, 'norm': 1.0581833124160767, 'relative': 0.004364901687949896}, 'model.layers.39.mlp.down_proj.weight': {'rank_upper_bound': 12, 'norm': 0.6072521805763245, 'relative': 0.002796804066747427}}\n",
+ "seconds": 8.4
+}

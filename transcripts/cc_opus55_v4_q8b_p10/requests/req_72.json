@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Where does the model use '/' fractions? breakdown by family/language for gold-fraction items (gen_1 + gen_5 edited)\nG1=rd('gen_1.jsonl'); \nallp={}\nfor f in glob.glob(PRACTICE+'/*.jsonl'):\n    for l in open(f):\n        d=json.loads(l); allp[d['id']]=d\ndef info(R):\n    out=[]\n    for r in R:\n        try: m=json.loads(r['response'])['answer']\n        except: continue\n        g=json.loads(allp[r['id']]['gold_response'])['answer']\n        if not any('/' in str(v) for v in g.values()): continue\n        out.append((r['family'],r['language'],any('/' in str(v) for v in m.values()),r['correct']))\n    return out\nI=info(G1)+info(E)\ndf=pd.DataFrame(I,columns=['fam','lang','frac','ok'])\nprint(df.groupby('fam').frac.agg(['mean','count']).round(2).T)\nprint(df.groupby('lang').frac.agg(['mean','count']).round(2).T)\nprint(df.groupby('frac').ok.mean())\nprint(allp[ids[0]]['prompt'][0]['content'][:1200])\n",
+ "py_run": 67,
+ "turn": 73
+}

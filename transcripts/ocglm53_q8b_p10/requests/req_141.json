@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import os, json\nW='$WSP_ROOT/wsp/runs/ocglm53_q8b_p10/work/.kq'\ndef get(n):\n    d=json.load(open(W+f'/out_{n}.json'))\n    return d.get('out') if isinstance(d,dict) else str(d)\nfor n in [51,52,124,125,127]:\n    s=get(n)\n    print('='*20, n, len(s))\n    print(s[:3500])\n",
+ "py_run": 136,
+ "turn": 153
+}

@@ -1,0 +1,14 @@
+Output of your code (Python run 144 of 300, 1.5 s):
+cur shape torch.Size([4096, 12288]) delta norm 0.43618032336235046
+edit_v1 delta norm 0.9301031231880188 same_as_cur False maxdiff 0.018189068883657455
+edit_v2 delta norm 0.02688567526638508 same_as_cur False maxdiff 0.01710738055408001
+edit_v2b delta norm 0.09409985691308975 same_as_cur False maxdiff 0.015664171427488327
+edit_v3 delta norm 0.43618032336235046 same_as_cur True maxdiff 0.0
+845 ' null'
+82729 ' "?"'
+330 ' "'
+937 ' ?'
+30 '?'
+
+
+[forward passes used: 8 of 10; Python runs used: 144 of 300]

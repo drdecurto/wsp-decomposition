@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "['down_proj.weight', 'gate_proj.weight', 'k_proj.weight', 'o_proj.weight', 'q_proj.weight', 'up_proj.weight', 'v_proj.weight']\nmlp.weight 8.767\nself_attn.weight 4.488\n",
+ "seconds": 3.9
+}

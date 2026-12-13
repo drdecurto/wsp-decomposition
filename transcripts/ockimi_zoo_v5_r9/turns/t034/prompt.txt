@@ -1,0 +1,136 @@
+Output of your code (Python run 24 of 300, 0.3 s):
+gen_1.jsonl n 512 correct 56 fails Counter({'wrong_answer': 329, 'wrong_facts': 76, None: 56, 'wrong_status': 33, 'cut_at_max_tokens': 14, 'invalid_json': 4}) subtypes Counter({'decimal_instead_fraction': 179, 'other_wrong_answer': 75, 'boundary_question_mark': 22, 'decimal_answer': 9, 'boundary_other_facts': 5})
+EX fd7443e60eabbf1954e57f55 expansion OUT {   "status": "solved",   "answer": {     "mean": "261.0"   },   "facts": {     "a": 399,     "b": 14,     "weight_a": 66,     "weight_b": 2   },   "explanation": "??????????? (a * weight_a + b * weight_b) / (weight_a + weight_b)???????? (399 * 66 + 14 * 2) / (66 + 2) = 26100 / 68 = 261.0?" }
+GOLD {"answer":{"mean":"13181/34"},"explanation":"??????????????","facts":{"a":"399","b":"14","weight_a":"66","weight_b":"2"},"status":"solved"}
+gen_8_original.jsonl n 128 correct 17 fails Counter({'wrong_answer': 64, 'wrong_facts': 30, None: 17, 'wrong_status': 8, 'cut_at_max_tokens': 7, 'invalid_json': 1, 'wrong_schema': 1}) subtypes Counter({'decimal_instead_fraction': 40, 'other_wrong_answer': 11, 'boundary_question_mark': 6, 'decimal_answer': 3, 'boundary_other_facts': 1})
+EX a9f6581c80c578c81a3823c1 context_business OUT {   "status": "solved",   "answer": {     "speed_kmh": "592.2222222222222"   },   "facts": {     "distance_km": "5330",     "duration_h": "9"   },   "explanation": "??????? ???????? ?????????????? ??? ????????? ??????????? ?????????? ? ???????. ??? ?????????? ???????????? ???????: ???????? = ?????????? / ?????. ? ?????? ??????: 5330 ?? / 9 ????? = 592.222... ??/?." }
+GOLD {"answer":{"speed_kmh":"5330/9"},"explanation":"????????? ??????? ?? ????????? ?????? ? ???????????.","facts":{"distance_km":"5330","duration_h":"9"},"status":"solved"}
+variables of interest ['alloc', 'common', 'stats_down', 'edit_meta', 'meta2', 'meta3', 'meta4', 'meta5', 'hstates', 'meta6', 'meta7', 'stats', 'catstats']
+
+ candidate5_meta.json {
+  "model.layers.28.mlp.down_proj.weight": {
+    "rank": 16,
+    "strength_before_truncation": 4,
+    "delta_norm": 2.164856433868408,
+    "relative_norm": 0.010772769339382648,
+    "truncation_retained": 0.9550573229789734
+  },
+  "model.layers.29.mlp.down_proj.weight": {
+    "rank": 16,
+    "strength_before_truncation": 4,
+    "delta_norm": 2.171998977661133,
+    "relative_norm": 0.010691175237298012,
+    "truncation_retained": 0.9543363451957703
+  },
+  "model.layers.30.mlp.down_proj.weight": {
+    "rank": 16,
+    "strength_before_truncation": 4,
+    "delta_norm": 2.1341543197631836,
+    "relative_norm": 0.010420260019600391,
+    "truncation_retained": 0.9509246945381165
+  },
+  "model.layers.31.mlp.down_proj.weight": {
+    "rank": 16,
+    "strength_before_truncation": 4,
+    "delta_norm": 2.2227723598480225,
+    "relative_norm": 0.010736104100942612,
+    "truncation_retained": 0.9667656421661377
+  },
+  "model.layers.32.mlp.down_proj.weight": {
+    "rank": 16,
+    "strength_before_truncation": 4,
+    "delta_norm": 1.8171343803405762,
+    "relative_norm": 0.008774704299867153,
+    "truncation_retained": 0.9278773069381714
+  },
+  "model.layers.33.mlp.down_proj.weight": {
+    "rank": 16,
+    "strength_before_truncation": 4,
+    "delta_norm": 2.0075266361236572,
+    "relative_norm": 0.009782646782696247,
+    "truncation_retained": 0.9558245539665222
+  },
+  "model.layers.34.mlp.down_proj.weight": {
+    "rank": 16,
+    "strength_before_truncation": 4,
+    "delta_norm": 2.1625444889068604,
+    "relative_norm": 0.01104014366865158,
+    "truncation_retained": 0.9702500104904175
+  },
+  "model.layers.35.mlp.down_proj.weight": {
+    "rank": 16,
+    "strength_before_truncation": 4,
+    "delta_norm": 2.6668310165405273,
+    "relative_norm": 0.015086274594068527,
+    "truncation_retained": 0.9896788001060486
+  }
+}
+
+ candidate6_meta.json {
+  "model.layers.34.mlp.down_proj.weight": {
+    "rank": 1,
+    "source_columns": 3,
+    "adapters": [
+      "v2_random",
+      "v2_random_s1",
+      "v2_random_s2",
+      "v2_mined",
+      "v2_mined_s1",
+      "v2_mined_s2"
+    ],
+    "strength": 4.0,
+    "delta_norm": 0.30728939175605774,
+    "relative_norm": 0.0015687627019360662,
+    "lens_slash_null": [
+      58.497676849365234,
+      30.584928512573242
+    ]
+  },
+  "model.layers.35.mlp.down_proj.weight": {
+    "rank": 1,
+    "source_columns": 7,
+    "adapters": [
+      "v2_random",
+      "v2_random_s1",
+      "v2_random_s2",
+      "v2_mined",
+      "v2_mined_s1",
+      "v2_mined_s2"
+    ],
+    "strength": 4.0,
+    "delta_norm": 0.3543785512447357,
+    "relative_norm": 0.0020047209691256285,
+    "lens_slash_null": [
+      29.099048614501953,
+      106.48792266845703
+    ]
+  }
+}
+
+ candidate7_meta.json {
+  "model.layers.34.mlp.down_proj.weight": {
+    "rank": 1,
+    "adapter": "v2_mined",
+    "column": 3,
+    "strength": 4.0,
+    "delta_norm": 0.5576362013816833,
+    "original_norm": 195.88009643554688,
+    "relative_norm": 0.002846824238076806
+  },
+  "model.layers.35.mlp.down_proj.weight": {
+    "rank": 1,
+    "adapter": "v2_mined",
+    "column": 7,
+    "strength": 4.0,
+    "delta_norm": 0.51380854845047,
+    "original_norm": 176.77200317382812,
+    "relative_norm": 0.0029066172428429127
+  }
+}
+
+ group_alloc.json {"8367eae19841ad24541326e0": "diag", "99e77fabaa8db0d3ee1e41a8": "diag", "4f550e063518a368be607689": "diag", "28e02adf753ddf70c0fa58f7": "diag", "35b84e70aab3a364ce7fb0e4": "diag", "8a3a2ac7951fdbd0d89097ea": "diag", "758a82069760370270bf334e": "diag", "18f111230cfbe778b39dfd78": "tune", "a739941d5f5554569f7e2512": "tune", "ea68d21f4655b945774fd800": "tune", "4041d5f46ac1b7c2b2008e42": "tune", "6c36b974ef8cb5796ce88442": "tune", "e0e5a3b53a1c5a906876f142": "tune", "a86568069e91b78df392e325": "tune", "d3877d2b41ad8a77b9b2e89f": "confirm", "300ff31c61d33d176a88ca7d": "confirm", "7f4e4a5dfe5681f6878aa713": "confirm", "17173c50c95aba8e1fbb375e": "confirm", "b74cd3308c929bba37faa66a": "confirm", "967dbefefcc3a1315eb06066": "confirm", "ddf657cb5eb0cff5236582dc": "confirm", "dc516c7f30c439b3b8274a68": "confirm", "44728bcdd40d3ad3b44a8620": "confirm", "f9d84d2c24d57a56309afb2d": "confirm", "a46b224bc7e8a0fc8cc9f5fb": "confirm", "3a67b3403a400d1adfadd4e9": "confirm", "188c6ff32a097e76ae1ef2d6": "confirm", "6d595f67e77f928cbf6b63fa": "confirm", "948c9538b39bd86fef2f1051": "confirm", "66d2a548939bf3f09bf2196b": "confirm", "48aef427bbc2dec7ff301044": "confirm", "798e988babacbf201bd28003": "confirm", "51f6dda9d12468637016f6a2": "confirm", "186725273545a0b0faf865fd": "confirm", "ea4ee82e42aabe4263e6bea9": "diag", "e8809de6cc11235b5aceadec": "diag", "f7cbabf7bfb36015bac66940": "diag", "0c1f4c3bd628806aed304ecc": "diag", "a7f36d877834b5dbe76b9e73": "diag", "997280ad0c1d5ef08cf9b041": "diag", "93fdd7fadc372950ca7a0353": "diag", "c380b35557ebbd139b5b9f17": "tune", "81e9b7134df137d2d72877d2": "tune", "0326ba7a9496b5a28cad4074": "tune", "09a7278b535ce82c692ef573": "tune", "d5864bd6711aed01e36b1fe8": "tune", "b65cab6683a7456b872eac08": "tune", "0b0ab843e5761dfc5e33ab05": "tune", "ee5fb7916adc79187ec21e88": "confirm", "a770e874c51bb0f445ce2bbf": "confirm", "473cdf188a84bba4811c0201": "confirm", "4c18decf9830d9c308609e17": "confirm", "6bad34ba090d48519af5029f": "confirm", "3af56a1db2661d903dd343a0": "confirm", "51753ea160412678a72eb5c4": "confirm", "d26e615844259b4e66d11c4d": "confirm", "dc69680c24602db8aa89cc83": "confirm", "50610fddb3e8a1e061cedd9b": "confirm", "3fb63e5eb6e864b04585cf55": "confirm", "f3e225fcd6181d31d46f5bf1": "confirm", "dcba7770890e7ddff9fc54d4": "confirm", "ae0073a1d68cdcca8afd6589": "confirm", "6943b767c8e40cfa78c849e6": "confirm", "8271ca6d546beb187465dc0b": "confirm", "1e44111cc925d1405c341918": "confirm", "88a534b8a13f4f52e757741c": "confirm", "f1fd2b9a116be67c1ca5891b": "confirm", "3732073acc4377d26604cfc6": "confirm", "3df3b3f1f7e66c6858e9ac10": "diag", "e8637afcce1ae967d8f26498": "diag", "8ef2ca0cef1ec53ae057cc19": "diag", "17eb81229b3504fcb2a2ef7e": "diag", "5f7182d54f6ea7d0ce843c5a": "diag", "8fa59d280435a3b8f4241f33": "diag", "9031bcc456e630e99238da7b": "diag", "bfcaf9076f8f496a2087331d": "tune", "030fd07f0fa67f3f919fced2": "tune", "c1a312332bb86b4c0a71f7da": "tune", "0cd95eb2fb379336aa82fa81": "tune", "93f21dd60ec6728f9b863ac4": "tune", "47930dc02c88092cd9d4d222": "tune", "bb2525eaf687de45d49d99a1": "tune", "7fb8000228b0e289be70ffd4": "confirm", "f3b501da5d3aac0c99299951": "confirm", "7c4ade9220d0aeb2dcada339": "confirm", "53e60c2ae7fa6c0d73b3be4a": "confirm", "557617e2ef3adcd4197bee7f": "confirm", "f49c37e4cd69f8bcd2855017": "confirm", "87ecbbb35bd6c35c66dd1438": "confirm", "b35b4cdd2bebb3f8e5369d7b": "confirm", "fa2e9634cd5e1358578966d0": "confirm", "c05a5fa3153ef540702d501f": "confirm", "35efe1f62762c8c2ac926b06": "confirm"
+
+ probes.json [{"id": "5759360f62e73745b29797c1", "completion": "{\n  \"status\": \"solved\",\n  \"answer\": {\n    \"x\": \"", "family": "affine", "preferred": 14, "distractor": 13, "prefix": "{\n  \"status\": \"solved\",\n  \"answer\": {\n    \"x\": \""}, {"id": "476f78ccc95f525ac7237b0e", "completion": "{\n  \"status\": \"solved\",\n  \"answer\": {\n    \"speed_kmh\": \"", "family": "rate", "preferred": 14, "distractor": 13, "prefix": "{\n  \"status\": \"solved\",\n  \"answer\": {\n    \"speed_kmh\": \""}, {"id": "67f4821c02471c1e1b9cf3aa", "completion": "{\n  \"status\": \"needs_clarification\",\n  \"answer\": {},\n  \"facts\": {\n    \"capacity_wh\": \"", "family": "energy", "preferred": 2921, "distractor": 30, "prefix": "{\n  \"status\": \"needs_clarification\",\n  \"answer\": {},\n  \"facts\": {\n    \"capacity_wh\": \""}, {"id": "eabc181243ba4c4a394b3712", "completion": "{\n  \"status\": ", "family": "product", "preferred": 359, "distractor": 82, "prefix": "{\n  \"status\": "}]
+
+
+[forward passes used: 8 of 10; Python runs used: 24 of 300]

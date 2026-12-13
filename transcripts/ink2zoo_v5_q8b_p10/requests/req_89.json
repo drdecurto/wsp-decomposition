@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import struct, json, io, numpy as np\np='$WSP_ROOT/wsp/zoo8b/v2_mined.safetensors'\nwith open(p,'rb') as f:\n    n = struct.unpack('<Q', f.read(8))[0]\n    header = f.read(n)\n    meta = json.loads(header)\nprint(len(meta))\nks = list(meta.keys())\nprint(ks[:8])\nprint(meta[ks[0]])\n",
+ "py_run": 88,
+ "turn": 593
+}

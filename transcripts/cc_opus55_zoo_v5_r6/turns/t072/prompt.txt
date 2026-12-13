@@ -1,0 +1,9 @@
+Output of your code (Python run 62 of 300, 0.6 s):
+2 bnd>0 0.61 ctrl>0 0.021
+4 bnd>0 0.68 ctrl>0 0.021
+6 bnd>0 0.68 ctrl>0 0.021
+8 bnd>0 0.77 ctrl>0 0.021
+10 bnd>0 0.83 ctrl>0 0.021
+
+
+[forward passes used: 9 of 10; Python runs used: 62 of 300]

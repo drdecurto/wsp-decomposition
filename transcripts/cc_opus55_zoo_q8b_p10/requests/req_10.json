@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Look at failures in mean/product/variance/energy: response vs gold\nG1=G1.drop(columns=[c for c in G1.columns if c.endswith('_p')])\nfor fam in ['mean','product','variance','energy','rate']:\n    d=G1[(G1.family==fam)&(~G1.correct)&(G1.view=='base')].head(2)\n    for _,x in d.iterrows():\n        print(fam,x.language,x.failure,'\\nRESP:',x.response[:400],'\\nGOLD:',x.gold_response[:300],'\\n')\n",
+ "py_run": 9,
+ "turn": 10
+}

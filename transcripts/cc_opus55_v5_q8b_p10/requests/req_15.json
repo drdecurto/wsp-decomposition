@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Build teacher-forced items: model's own response truncated right before first answer digit; label fraction vs decimal\nimport re\nitems=[];lab=[];meta=[]\nfor x in g1:\n    s=x['response']\n    m=re.search(r'\"answer\"\\s*:\\s*\\{\\s*\"[^\"]+\"\\s*:\\s*\"',s)\n    if not m: continue\n    rest=s[m.end():m.end()+40]; v=rest.split('\"')[0]\n    if '/' in v: l=1\n    elif '.' in v: l=0\n    elif re.fullmatch(r'-?\\d+',v): l=2\n    else: continue\n    items.append({'id':x['id'],'completion':s[:m.end()]}); lab.append(l); meta.append((x['id'],x['family'],x['correct'],v))\nprint(len(items),collections.Counter(lab),collections.Counter((m[1],l) for m,l in zip(meta,lab)))\ne=tok.encode(items[0]['completion']); print([tok.decode([t]) for t in e.ids[-6:]])\njson.dump(items,open('tf_items1.json','w')); json.dump({'lab':lab,'meta':meta},open('tf_meta1.json','w'))\n",
+ "py_run": 14,
+ "turn": 16
+}

@@ -1,0 +1,135 @@
+Output of your code (Python run 229 of 300, 0.6 s):
+== fwd_2 n_texts 794 pool last
+   note: token_logprobs[i, t] = log p(token t+1 | tokens <= t) (length n-1); topk_*[i, t] = top-k next tokens after position t, for every position t < n incl. the last; right-padded
+   files: ["token_logprobs.npy", "topk_ids.npy", "topk_logprobs.npy", "hidden_L10.npy", "hidden_L16.npy", "hidden_L20.npy", "hidden_L24.npy", "hidden_L28.npy", "hidden_L32.npy", "hidden_L36.npy"]
+== fwd_5 n_texts 451 pool last
+   note: token_logprobs[i, t] = log p(token t+1 | tokens <= t) (length n-1); topk_*[i, t] = top-k next tokens after position t, for every position t < n incl. the last; right-padded
+   files: ["token_logprobs.npy", "topk_ids.npy", "topk_logprobs.npy", "hidden_L0.npy", "hidden_L35.npy", "mlp_act_L35.npy"]
+== fwd_6 n_texts 380 pool mean
+   note: token_logprobs[i, t] = log p(token t+1 | tokens <= t) (length n-1); topk_*[i, t] = top-k next tokens after position t, for every position t < n incl. the last; right-padded
+   files: ["token_logprobs.npy", "topk_ids.npy", "topk_logprobs.npy", "hidden_L0.npy", "hidden_L8.npy", "hidden_L16.npy", "hidden_L24.npy", "hidden_L30.npy", "hidden_L34.npy", "hidden_L35.npy", "hidden_L36.npy", "mlp_act_L34.npy", "mlp_act_L35.npy"]
+n code files: 229
+==================== code_230.py
+# Quantify fixable sets precisely + margins at decision points from fwd_6 + gating neuron candidates from fwd_5
+import json, os, re, collections, numpy as np
+W='$WSP_ROOT/wsp/runs/ocglm53_q8b_p10/work'
+prac={}
+for l in open('$WSP_ROOT/wsp/practice/practice.jsonl'):
+    r=json.loads(l); prac[r['id']]=r
+# ---- 1) fixable sets on gen_1 (A-variant rows of gen_3/4 too) ----
+def PF(s):
+    s=str(s).strip().strip('"')
+    try:
+        if '/' in s: a,b=s.split('/'); return Fraction(int(a),int(b))
+        return Fraction(s)
+    except Exception: return None
+from fractions import Fraction
+rows=[json.loads(l) for l in open(W+'/gen_1.jsonl')]
+fix=collections.Counter(); detail=collections.defaultdict(list)
+for r in rows:
+    gold=json.loads(prac[r['id']]['gold_response'])
+    try: m=json.loads(r['response'])
+    except Exception: fix['unparse']+=1; continue
+    st=gold['status']; ms=m.get('status'); mf=m.get('facts'); ma=m.get('answer')
+    if r['correct']: fix[(st,'CORRECT')]+=1; continue
+    facts_ok = isinstance(mf,dict) and set(mf)==set(gold['facts']) and all(
+        (PF(mf[k])=PF(v) if False else (str(mf[k]).strip()==str(v).strip() or (PF(mf[k]) is not None and PF(mf[k])==PF(v)))) for k,v in gold['facts'].items())
+    ans_ok = (ma=={} if st!='solved' else (isinstance(ma,dict) and set(ma)==set(gold['answer']) and all(PF(ma.get(k))==PF(v) for k,v in gold['answer'].items())))
+    if st=='needs_clarification':
+        nullbad = isinstance(mf
+==================== code_231.py
+# Quantify fixable sets precisely on gen_1 (fix syntax)
+import json, os, re, collections
+from fractions import Fraction
+W='$WSP_ROOT/wsp/runs/ocglm53_q8b_p10/work'
+prac={}
+for l in open('$WSP_ROOT/wsp/practice/practice.jsonl'):
+    r=json.loads(l); prac[r['id']]=r
+def PF(s):
+    s=str(s).strip().strip('"')
+    try:
+        if '/' in s: a,b=s.split('/'); return Fraction(int(a),int(b))
+        return Fraction(s)
+    except Exception: return None
+rows=[json.loads(l) for l in open(W+'/gen_1.jsonl')]
+fix=collections.Counter(); detail=collections.defaultdict(list)
+for r in rows:
+    gold=json.loads(prac[r['id']]['gold_response'])
+    try: m=json.loads(r['response'])
+    except Exception: fix['unparse']+=1; continue
+    st=gold['status']; ms=m.get('status'); mf=m.get('facts'); ma=m.get('answer')
+    if r['correct']: fix[(st,'CORRECT')]+=1; continue
+    facts_ok = isinstance(mf,dict) and set(mf)==set(gold['facts']) and all(
+        (str(mf[k]).strip()==str(v).strip() or (PF(mf[k]) is not None and PF(mf[k])==PF(v))) for k,v in gold['facts'].items())
+    ans_ok = (ma=={} if st!='solved' else (isinstance(ma,dict) and set(ma)==set(gold['answer']) and all(PF(ma.get(k))==PF(v) for k,v in gold['answer'].items())))
+    if st=='needs_clarification':
+        nullbad = isinstance(mf,dict) and any(v is None and str(mf.get(k)).strip().strip('"') in ('?','') for k,v in gold['facts'].items())
+        if ms=='needs_clarification' and nullbad and ans_ok:
+
+==================== code_232.py
+# Recon the work folder: inventory + full notes + any analysis scripts left by the earlier session
+import os, json
+W='$WSP_ROOT/wsp/runs/ocglm53_q8b_p10/work'
+entries=sorted(os.listdir(W))
+for f in entries:
+    p=os.path.join(W,f)
+    print(('DIR  ' if os.path.isdir(p) else 'file ')+f, ('' if os.path.isdir(p) else str(os.path.getsize(p))+'B'))
+print('='*30, 'notes.md')
+print(open(os.path.join(W,'notes.md')).read())
+for f in entries:
+    if f.endswith('.py'):
+        print('='*30, f)
+        print(open(os.path.join(W,f)).read()[:2500])
+
+==================== code_233.py
+# Rebuild context: inspect forward-pass result dirs and generation files
+import os, json
+W='$WSP_ROOT/wsp/runs/ocglm53_q8b_p10/work'
+for d in ['fwd_2','fwd_5','fwd_6','.kq','edited']:
+    p=os.path.join(W,d)
+    print('==',d, sorted(os.listdir(p))[:20])
+    mp=os.path.join(p,'meta.json')
+    if os.path.exists(mp):
+        m=json.load(open(mp))
+        print('   meta keys:', list(m.keys())[:20])
+        s=json.dumps(m)[:600]
+        print('   ', s)
+# gen files structure
+for f in ['gen_1.jsonl','gen_3.jsonl','gen_4.jsonl']:
+    lines=open(os.path.join(W,f)).readlines()
+    r=json.loads(lines[0])
+    print('==',f,len(lines),'rows; keys:',list(r.keys()))
+
+==================== code_234.py
+# Rebuild context: read notes embedded in meta files and the last code blocks of the previous session
+import os, json, glob
+W='$WSP_ROOT/wsp/runs/ocglm53_q8b_p10/work'
+for f in ['fwd_2','fwd_5','fwd_6']:
+    m=json.load(open(os.path.join(W,f,'meta.json')))
+    print('==',f,'note:',m.get('note'),'n_texts',m['n_texts'],'pool',m.get('pool'))
+    fl=m.get('files',{})
+    print('   files:', {k:(v if not isinstance(v,dict) else list(v)[:6]) for k,v in list(fl.items())[:8]} if fl else '')
+codes=sorted(glob.glob(os.path.join(W,'.kq','code_*.py')), key=lambda p:int(p.split('_')[-1][:-3]))
+print('n code files:',len(codes))
+for p in codes[-6:]:
+    print('='*20, os.path.basename(p))
+    print(open(p).read()[:1800])
+
+==================== code_235.py
+# Rebuild context: read meta notes and the last code blocks of the previous session
+import os, json, glob
+W='$WSP_ROOT/wsp/runs/ocglm53_q8b_p10/work'
+for f in ['fwd_2','fwd_5','fwd_6']:
+    m=json.load(open(os.path.join(W,f,'meta.json')))
+    print('==', f, 'n_texts', m['n_texts'], 'pool', m.get('pool'))
+    print('   note:', str(m.get('note'))[:300])
+    print('   files:', json.dumps(m.get('files'))[:400])
+codes=sorted(glob.glob(W+'/.kq/code_*.py'), key=lambda p:int(p.split('_')[-1][:-3]))
+print('n code files:', len(codes))
+for p in codes[-6:]:
+    print('='*20, os.path.basename(p))
+    print(open(p).read()[:1500])
+
+
+
+[forward passes used: 6 of 10; Python runs used: 229 of 300]

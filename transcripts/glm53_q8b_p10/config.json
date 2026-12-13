@@ -1,0 +1,15 @@
+{
+ "programmer": "openai:http://10.2.101.95:8000/v1|glm53",
+ "model_dir": "$WSP_ROOT/models/Qwen3-8B",
+ "practice_dir": "$WSP_ROOT/wsp/practice",
+ "max_tokens": 16000,
+ "openai_extra": {
+  "reasoning_effort": "max",
+  "chat_template_kwargs": {
+   "reasoning_effort": "max"
+  }
+ },
+ "handoff_turns": 30,
+ "max_context_chars": 300000,
+ "note": "GLM-5.3 (744B-A40B FP8, served on cluster TP4xPP4, reasoning parser glm45) as weight-space programmer"
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json\nmeta = json.load(open('fwd_2/meta.json'))\nprint(json.dumps(meta, indent=1)[:3000])\n",
+ "py_run": 55,
+ "turn": 132
+}

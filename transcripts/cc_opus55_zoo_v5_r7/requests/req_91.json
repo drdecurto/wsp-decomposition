@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Recover state: list work folder, read latest gen summaries (pass 8/9 results not in notes)\nimport os, json, glob\nW='runs/cc_opus55_zoo_v5_r7/work'\nprint(sorted(os.listdir(W)))\ndef acc(f):\n    rows=[json.loads(l) for l in open(f)]\n    ks=[k for k in rows[0] if k not in('text','response','prompt')]\n    c=sum(1 for r in rows if r.get('correct') or (r.get('grade',{}) or {}).get('correct'))\n    return len(rows),c,ks[:12]\nfor f in sorted(glob.glob(W+'/gen_*.jsonl')):\n    try: print(f.split('/')[-1],acc(f))\n    except Exception as e: print(f,e)\nprint(open(W+'/notes.md').read()[-1500:])\n",
+ "py_run": 81,
+ "turn": 91
+}

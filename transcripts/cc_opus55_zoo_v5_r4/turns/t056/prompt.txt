@@ -1,0 +1,8 @@
+Output of your code (Python run 44 of 300, 0.6 s):
+26 162
+[('5c366149977e459f796b2821', 'lb', '42196/27', '42196/27'), ('37261a5111214dd729fdcb15', 'de', '101086/67', '101086/67'), ('4bc2ab6c1259d0a755a9ea2c', 'zh-cn', '1225/3', '2450/3'), ('2f3aaa56871d430ebe1e7cf6', 'ca', '2470/3', '2470/3'), ('2f3aaa56871d430ebe1e7cf6', 'ca', '1235/3', '1235/3'), ('72696c903a4fae7577aaf9f0', 'zh-cn', '17070/24', '2845/4')]
+Counter({'zh-cn': 8, 'ru': 6, 'ca': 4, 'zh-tw': 4, 'es': 2, 'lb': 1, 'de': 1}) Counter({'it': 20, 'es': 20, 'ru': 14, 'pt': 14, 'de': 13, 'ar': 13, 'fr': 13, 'zh-cn': 12, 'ca': 12, 'en': 12, 'eu': 8, 'zh-tw': 6, 'lb': 5})
+orig frac 22 dec 165
+
+
+[forward passes used: 5 of 10; Python runs used: 44 of 300]

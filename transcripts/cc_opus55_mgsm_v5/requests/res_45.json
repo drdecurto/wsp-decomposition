@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "31 10023 dla orig -2.938 new 0.0 rel 0.377\n31 12040 dla orig -0.349 new -0.0 rel 0.049\n other cols changed: 2\n35 7079 dla orig -0.617 new 0.0 rel 0.112\n other cols changed: 1\n34 5669 dla orig 0.721 new 0.0 rel 0.145\n34 1921 dla orig -0.304 new 0.0 rel 0.058\n other cols changed: 2\n33 6195 dla orig -0.539 new -0.0 rel 0.08\n33 1338 dla orig 0.296 new 0.0 rel 0.039\n other cols changed: 2\n32 647 dla orig 0.335 new -0.0 rel 0.046\n other cols changed: 1\n",
+ "seconds": 2.7
+}

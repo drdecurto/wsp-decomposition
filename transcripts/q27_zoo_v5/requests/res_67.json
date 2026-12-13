@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "===== WRONG_STATUS examples =====\nTraceback (most recent call last):\n  File \"$WSP_ROOT/wsp/h/kernel_server.py\", line 186, in run_cell\n    exec(compile(tree, \"<cell>\", \"exec\"), G)\n  File \"<cell>\", line 16, in <module>\nAttributeError: 'str' object has no attribute 'get'\n",
+ "seconds": 0.6
+}

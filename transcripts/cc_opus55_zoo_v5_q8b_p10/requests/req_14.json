@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Retry with clones (avoid holding mmaps); check memory\nimport gc\nF={}\nfor a in ADAPTERS:\n    for n in names:\n        B,A,s=adapter_factors(a,n); F[(a,n)]=((B.float()*s).clone().half(), A.float().clone().half())\n    gc.collect()\nprint('loaded', len(F))\n",
+ "py_run": 14,
+ "turn": 15
+}

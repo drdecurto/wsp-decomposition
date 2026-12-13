@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json\nfrom collections import Counter\nrows = [json.loads(l) for l in open('gen_1.jsonl')]\nprint(Counter(r['failure'] for r in rows))\nprint(Counter((r['family'], r['failure']) for r in rows).most_common())\n",
+ "py_run": 59,
+ "turn": 136
+}

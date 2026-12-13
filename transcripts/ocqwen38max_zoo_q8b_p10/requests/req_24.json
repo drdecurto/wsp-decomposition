@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import torch, pickle, os\nwork = \"runs/ocqwen38max_zoo_q8b_p10/work\"\ndeltas = pickle.load(open(os.path.join(work,\"deltas_v1.pkl\"),\"rb\"))\n# keep only 8 tensors (drop the rest from saved edits)\nkeep = [\"model.layers.35.mlp.gate_proj.weight\",\n        \"model.layers.35.mlp.up_proj.weight\",\n        \"model.layers.34.mlp.up_proj.weight\",\n        \"model.layers.30.mlp.gate_proj.weight\",\n        \"model.layers.34.mlp.gate_proj.weight\",\n        \"model.layers.29.mlp.gate_proj.weight\",\n        \"model.layers.32.mlp.up_proj.weight\",\n        \"model.layers.30.mlp.up_proj.weight\"]\nfor nm in list(edited()):\n    if nm not in keep:\n        drop_edit(nm)\nfor nm in keep:\n    W0 = load_original(nm)\n    save_edit(nm, (W0 + deltas[nm]).to(W0.dtype))\n    del W0\nprint(\"edited:\", len(edited()))\nfor nm in edited(): print(\" \", nm)\n",
+ "py_run": 23,
+ "turn": 24
+}

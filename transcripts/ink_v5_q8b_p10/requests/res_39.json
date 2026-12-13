@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "keys: ['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens', 'response']\nid value: c1950ad8b2a2086d50e2174e\ngroup_id value: 186725273545a0b0faf865fd\nlanguage value: en\nview value: base\nfamily value: rate\nexpected_status value: solved\ncorrect value: False\nfailure value: wrong_answer\nfinish_reason value: stop\ncompletion_tokens value: 138\nresponse value: {\n  \"status\": \"solved\",\n  \"answer\": {\n    \"speed_kmh\": \"163.5135135135135\"\n  },\n  \"facts\": {\n    \"distance_km\": \"6050\",\n    \"duration_h\": \"37\"\n  },\n  \"explanation\": \"The average speed is calculated by\n",
+ "seconds": 0.6
+}

@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "original {'{\\n  \"status\": ': 128}\ns2 {'{\\n  \"status\": ': 124, '{\\n  \"variance\"': 2, '{\\n  \"facts\": {': 1, '{\\n  \"speed_kmh': 1}\ns3 {'{\\n  \"facts\": {': 74, '{\\n  \"status\": ': 23, '{\"facts\":{\"a\":': 11, '{\"facts\":{\"dis': 5}\ns4 {'{\"facts\":{\"a\":': 48, '{\\n  \"facts\": {': 22, '{\"facts\":{\"dis': 22, '{\"facts\":{\"cap': 15}\nwrong_schema '{\\n  \"mean\": 775.6,\\n  \"facts\": {\\n    \"a\": 782,\\n    \"b\": 14,\\n    \"weight_a\": 72,\\n    \"weight_b\": 2\\n  },\\n  \"explanation\": \"The weighted mean is calculated by multiplying each value by its corresponding weight, summing these products, and dividing by the sum of the weights. Here, (782*72 + 14*2)/(72+2) '\ninvalid_json '{\"facts\":{\"a\":\"11\",\"b\":\"10758\"},\"explanation\":\"The equation a*x = b can be solved for x by dividing both sides by a. Given a = 11 and b = 10758, x = b/a = 10758/11 = 978.\",\"status\":\"solved\",\"answer\":{\"x\":\"978\"}}}'\n",
+ "seconds": 0.6
+}

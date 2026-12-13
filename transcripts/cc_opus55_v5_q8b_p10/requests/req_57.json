@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Inspect what went wrong in edited outputs\nfor s_ in ['0.5','2']:\n    S=[json.loads(l) for l in open(f'gen_7_s{s_}.jsonl')]\n    for g in S[:2]: print(s_, repr(g['response'][:350])); print('---')\n",
+ "py_run": 50,
+ "turn": 58
+}

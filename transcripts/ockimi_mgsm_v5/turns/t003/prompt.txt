@@ -1,0 +1,38 @@
+Forward pass 1 of 10 finished (73.3 s). Summary:
+{
+ "type": "generate",
+ "pass": 1,
+ "edited_tensors": [],
+ "original": {
+  "n": 512,
+  "accuracy": 0.7871,
+  "standard_error": 0.0181,
+  "by_language": {
+   "bn": 0.787,
+   "de": 0.787,
+   "en": 0.915,
+   "es": 0.936,
+   "fr": 0.894,
+   "ja": 0.851,
+   "ru": 0.674,
+   "sw": 0.543,
+   "te": 0.587,
+   "th": 0.783,
+   "zh": 0.891
+  },
+  "by_view": {
+   "base": 0.787
+  },
+  "mean_completion_tokens": 198.3,
+  "share_cut_at_max_tokens": 0.0371,
+  "failures": {
+   "wrong_answer": 65,
+   "cut_at_max_tokens": 19,
+   "no_answer_line": 24,
+   "unparsable_answer": 1
+  },
+  "file": "$WSP_ROOT/wsp/runs/ockimi_mgsm_v5/work/gen_1.jsonl"
+ }
+}
+
+[forward passes used: 1 of 10; Python runs used: 1 of 300]

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: identify adapter names/descriptions and compare candidate adapter-set deltas on one tensor to choose cleaner edit direction.\nimport json, torch, os\nos.chdir(\"$WSP_ROOT/wsp\")\nprint(\"ADAPTERS:\", ADAPTERS)\nfor a in ADAPTERS:\n    print(\"\\n\", a)\n    print(\"  \", str(ZOO_INFO[a].get(\"description\", ZOO_INFO[a]))[:220])\n",
+ "py_run": 83,
+ "turn": 89
+}

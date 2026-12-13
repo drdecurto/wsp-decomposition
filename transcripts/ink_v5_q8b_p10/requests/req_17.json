@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json, os, numpy as np\nfolder = \"$WSP_ROOT/wsp/runs/ink_v5_q8b_p10/work/fwd_2\"\nwith open(os.path.join(folder,\"meta.json\")) as f: meta = json.load(f)\nprint(\"meta keys\", meta.keys())\nprint(\"items count\", meta.get(\"n_items\"), meta.get(\"texts\"))\n# Check token_logprobs shape\nlogprobs = np.load(os.path.join(folder,\"token_logprobs.npy\"))\nprint(\"logprobs shape\", logprobs.shape)\n# Show first item token ids? We need texts or items mapping; meta might have item_ids.\nprint(\"item_ids\" if \"item_ids\" in meta else \"no item_ids\")\nif \"items\" in meta: print(meta[\"items\"][:2])\n",
+ "py_run": 15,
+ "turn": 18
+}

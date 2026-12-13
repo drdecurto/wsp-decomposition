@@ -1,0 +1,12 @@
+Output of your code (Python run 91 of 300, 0.9 s):
+hidden_L35.npy (320, 4096) float32
+hidden_L36.npy (320, 4096) float32
+mlp_act_L30.npy (320, 12288) float32
+mlp_act_L34.npy (320, 12288) float32
+mlp_act_L35.npy (320, 12288) float32
+topk_ids.npy (320, 380, 50) int64
+topk_logprobs.npy (320, 380, 50) float32
+token_logprobs.npy (320, 379) float32
+
+
+[forward passes used: 5 of 10; Python runs used: 91 of 300]

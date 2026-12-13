@@ -1,0 +1,56 @@
+Output of your code (Python run 183 of 300, 0.9 s):
+===== gen_1 (n=512)
+   ('all', '') 81/512 = 0.16
+   ('ans', 'none') 19/92 = 0.21
+   ('ans', False) 8/45 = 0.18
+   ('ans', True) 54/375 = 0.14
+   ('fam', 'affine') 54/96 = 0.56
+   ('fam', 'energy') 2/80 = 0.03
+   ('fam', 'mean') 0/80 = 0.00
+   ('fam', 'product') 0/96 = 0.00
+   ('fam', 'rate') 25/80 = 0.31
+   ('fam', 'variance') 0/80 = 0.00
+   ('lang', 'ar') 5/39 = 0.13
+   ('lang', 'ca') 5/37 = 0.14
+   ('lang', 'de') 7/40 = 0.17
+   ('lang', 'en') 8/44 = 0.18
+   ('lang', 'es') 7/42 = 0.17
+   ('lang', 'eu') 1/37 = 0.03
+   ('lang', 'fr') 10/42 = 0.24
+   ('lang', 'it') 4/37 = 0.11
+   ('lang', 'lb') 6/37 = 0.16
+   ('lang', 'pt') 8/37 = 0.22
+   ('lang', 'ru') 5/44 = 0.11
+   ('lang', 'zh-cn') 10/40 = 0.25
+   ('lang', 'zh-tw') 5/36 = 0.14
+   ('view', 'base') 9/60 = 0.15
+   ('view', 'boundary') 19/92 = 0.21
+   ('view', 'context_academic') 11/60 = 0.18
+   ('view', 'context_business') 12/60 = 0.20
+   ('view', 'counterfactual') 8/60 = 0.13
+   ('view', 'distractor') 8/60 = 0.13
+   ('view', 'expansion') 8/60 = 0.13
+   ('view', 'paraphrase') 6/60 = 0.10
+failure counts by family:
+   affine {'wrong_answer': 26, 'ok': 54, 'cut_at_max_tokens': 2, 'wrong_facts': 1, 'wrong_status': 12, 'invalid_json': 1}
+   energy {'cut_at_max_tokens': 2, 'wrong_answer': 68, 'wrong_facts': 8, 'ok': 2}
+   mean {'wrong_answer': 66, 'invalid_json': 2, 'wrong_status': 6, 'wrong_facts': 5, 'cut_at_max_tokens': 1}
+   product {'wrong_facts': 29, 'wrong_answer': 40, 'invalid_json': 1, 'cut_at_max_tokens': 1, 'wrong_status': 25}
+   rate {'wrong_answer': 49, 'ok': 25, 'wrong_facts': 6}
+   variance {'wrong_answer': 59, 'wrong_schema': 1, 'wrong_status': 5, 'cut_at_max_tokens': 3, 'wrong_facts': 12}
+
+gold answer denominators by family (solved rows in gen_1):
+   affine [('int', 8), ('4', 7), ('27', 7), ('2', 6), ('16', 6), ('13', 6), ('7', 4), ('22', 3)]
+   energy [('11', 12), ('5', 9), ('13', 6), ('47', 5), ('int', 5), ('9', 4), ('19', 4), ('2', 4)]
+   mean [('21', 13), ('7', 10), ('47', 9), ('19', 8), ('67', 6), ('17', 4), ('34', 4), ('79', 4)]
+   product [('27', 49), ('int', 19)]
+   rate [('4', 13), ('37', 7), ('9', 6), ('31', 5), ('7', 5), ('18', 5), ('5', 4), ('19', 4)]
+   variance [('9', 45), ('int', 11), ('3', 10)]
+
+copy-opportunity (gold string appears in model explanation):
+  gen_1: 10/308 have gold string in explanation; 0 rationally equal
+  gen_3: 4/138 have gold string in explanation; 0 rationally equal
+  gen_4: 7/177 have gold string in explanation; 0 rationally equal
+
+
+[forward passes used: 5 of 10; Python runs used: 183 of 300]

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: build tune/holdout group split and a diagnostic set of 512 practice rows (no 'units' view).\nimport numpy as np, random\nrng=np.random.default_rng(0)\nP=df[(df.split=='practice')&(df.view!='units')]\ngids=sorted(P.group_id.unique()); rng.shuffle(gids)\ntune=set(gids[:100]); hold=set(gids[100:])\njson.dump({'tune':sorted(tune),'hold':sorted(hold)},open('split.json','w'))\ndiag=P[P.group_id.isin(tune)].sample(512,random_state=1)\njson.dump(diag.id.tolist(),open('diag1.json','w'))\nprint(diag.view.value_counts().to_dict()); print(diag.language.value_counts().to_dict())\n",
+ "py_run": 5,
+ "turn": 5
+}

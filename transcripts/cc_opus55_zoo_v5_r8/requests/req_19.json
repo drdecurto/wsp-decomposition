@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Key order: original vs edited; accuracy by whether answer precedes explanation\nimport re\ndef order(t):\n    return tuple(re.findall(r'\"(status|answer|facts|explanation)\"\\s*:', t))[:4]\nfor nm,Gl in [('orig',G),('edit',E)]:\n    c=collections.Counter(); acc=collections.defaultdict(list)\n    for g in Gl:\n        o=order(g['response']); c[o]+=1\n        if 'answer' in o and 'explanation' in o: acc[o.index('explanation')<o.index('answer')].append(g['correct'])\n    print(nm, c.most_common(5)); print({k:(len(v),np.mean(v)) for k,v in acc.items()})\n",
+ "py_run": 18,
+ "turn": 19
+}

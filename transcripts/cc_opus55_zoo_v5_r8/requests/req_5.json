@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Zoo structure: per-tensor delta norm (relative) and cross-adapter agreement, computed from low-rank factors\nimport torch, numpy as np, time\nt0=time.time()\nnames0=adapter_tensors(ADAPTERS[0]); print(len(names0), names0[:3])\nF={}\nfor a in ADAPTERS:\n    for n in adapter_tensors(a):\n        B,A,s=adapter_factors(a,n); F[(a,n)]=(B.float()*s, A.float())\nprint('loaded', time.time()-t0, B.shape, A.shape, s)\ndef ip(k1,k2):\n    B1,A1=F[k1];B2,A2=F[k2]\n    return torch.trace((B1.T@B2)@(A2@A1.T)).item()\nnorm2={k:ip(k,k) for k in F}\nprint(time.time()-t0)\n",
+ "py_run": 5,
+ "turn": 5
+}

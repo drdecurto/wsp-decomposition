@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json, numpy as np, torch, os\nzoo = \"$WSP_ROOT/wsp/zoo8b\"\nADAPTERS = list(json.load(open(zoo+\"/zoo.json\")).keys())\nprint(ADAPTERS)\n",
+ "py_run": 64,
+ "turn": 75
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Shift predicted from ru-specific subset only\nsub=[(31,10023),(35,7079),(34,5669),(33,6195),(34,1921),(31,12040),(32,647),(33,1338)]\nsh=-sum(Cs[k] for k in sub)\nfor kind in ['Answer','other','bold']:\n    m=dec_m&ru&(T.kind==kind).values\n    print(kind, m.sum(), 'cur', np.round((lA-lO)[m],1)[:15], 'shift', np.round(sh[m],1)[:15])\nprint('non-ru shift mean', sh[dec_m&~ru].mean().round(2), 'ctl ru', sh[(T.pos==\"ctl\").values&ru].mean().round(2), 'ctl nonru', sh[(T.pos==\"ctl\").values&~ru].mean().round(2))\n",
+ "py_run": 39,
+ "turn": 42
+}

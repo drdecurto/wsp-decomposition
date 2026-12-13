@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Locate the persistent work directory using absolute paths, then recover notes and edit history.\nimport os, glob, json, numpy as np, torch\nprint('cwd', os.getcwd())\ncandidates=['$WSP_ROOT/runs/ockimi_zoo_v5_r8/work','$WSP_ROOT/wsp/runs/ockimi_zoo_v5_r8/work','$WSP_ROOT/models/runs/ockimi_zoo_v5_r8/work']\nfor c in candidates: print(c, os.path.exists(c))\nprint('cwd entries', os.listdir('.')[:30])\nprint('edited', edited())\n",
+ "py_run": 23,
+ "turn": 32
+}

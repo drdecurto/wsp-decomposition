@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "total rows: 21671\nfamilies: Counter({'rate': 3978, 'energy': 3861, 'affine': 3536, 'mean': 3432, 'variance': 3432, 'product': 3432})\nviews: Counter({'base': 2600, 'paraphrase': 2600, 'distractor': 2600, 'counterfactual': 2600, 'boundary': 2600, 'context_academic': 2600, 'context_business': 2600, 'expansion': 2600, 'units': 871})\nlanguages: ['ar', 'ca', 'de', 'en', 'es', 'eu', 'fr', 'it', 'lb', 'pt', 'ru', 'zh-cn', 'zh-tw']\n",
+ "seconds": 0.9
+}

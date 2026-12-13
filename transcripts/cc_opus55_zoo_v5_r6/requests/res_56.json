@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "gen_6_original.jsonl {'\"null\"': 0, '\"?\"': 28, 'null': 9}\ngen_6_s1.jsonl {'\"null\"': 0, '\"?\"': 21, 'null': 11}\ngen_6_s2.jsonl {'\"null\"': 8, '\"?\"': 0, 'null': 18}\ngen_6_s3.jsonl {'\"null\"': 8, '\"?\"': 0, 'null': 18}\n",
+ "seconds": 0.6
+}

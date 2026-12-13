@@ -1,0 +1,8 @@
+Output of your code (Python run 35 of 300, 0.6 s):
+True
+'<|im_start|>system\n%s<|im_end|>\n<|im_start|>user\n%s<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n'
+['  ', ' "', 'c', '":', ' ', '1', '4', ',\n', '   ', ' "', 'con', 'vention', '":', ' "?', '"\n', ' ', ' },\n', ' ']
+['   ', ' "', 'c', '":', ' null', ',\n'] [25, 845] [25, 330]
+
+
+[forward passes used: 4 of 10; Python runs used: 35 of 300]

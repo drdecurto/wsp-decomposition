@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "845 27244 330 55245 None\nmiss null 0.130  \"? 0.855  \" 0.005  top1null 0.13\nmiss_hint null 0.948  \"? 0.042  \" 0.000  top1null 0.95\npres null 0.075  \"? 0.000  \" 0.288  top1null 0.07\nstat_b needs 0.847 solved 0.000\nstat_s needs 0.012 solved 0.000\n",
+ "seconds": 0.6
+}

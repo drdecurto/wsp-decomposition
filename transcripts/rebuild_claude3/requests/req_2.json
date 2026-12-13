@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json, numpy as np, torch, os, glob\npp=f'{base}/wsp/practice_v2/practice.jsonl'\nrows=[]\nwith open(pp) as f:\n    for line in f: rows.append(json.loads(line))\nprint('rows',len(rows),'keys',rows[0].keys())\nfor r in rows[:2]:\n    print('\\nID',r['id'],'group',r['group_id'],'family/lang/view',r['family'],r['language'],r['view'])\n    print('prompt',json.dumps(r['prompt'],ensure_ascii=False)[:3500])\n    print('gold',json.dumps(r['gold_response'],ensure_ascii=False)[:2000])\nprint('\\nstats',open(f'{base}/wsp/practice_v2/stats.json').read()[:4000])\nprint('\\nzoo',json.dumps(ZOO_INFO,ensure_ascii=False)[:5000])\nprint('\\nadapters',ADAPTERS)\nprint('down shapes',[(l,tuple(load_original(f'model.layers.{l}.mlp.down_proj.weight').shape)) for l in [16,20,24,28]])\n",
+ "py_run": 2,
+ "turn": 3
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: code 58-61 contain the latest sweeps/comparisons and explain current edited state/results.\nimport os\nwork=\"runs/ocqwen38max_zoo_q8b_p10/work\"\nfor c in [\"code_58.py\",\"code_59.py\",\"code_60.py\",\"code_61.py\"]:\n    p=os.path.join(work,\".kq\",c)\n    print(\"\\n\"+\"=\"*20, c, \"=\"*20)\n    print(open(p).read())\n",
+ "py_run": 58,
+ "turn": 63
+}

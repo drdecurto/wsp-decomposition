@@ -1,0 +1,6 @@
+Output of your code (Python run 253 of 300, 0.9 s):
+Counter({'wrong': 175, 'num_eq_format': 35, 'num_eq_format+wrong': 2, 'unparse+wrong': 1, 'unparse': 1, 'exact_eq+wrong': 1})
+numerically-equal-but-wrong-format count: 35
+
+
+[forward passes used: 2 of 10; Python runs used: 253 of 300]

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: PRACTICE rows have different structure; inspect and fix.\nimport json, collections\nW='$WSP_ROOT/wsp/runs/ocglm53_q8b_p10/work'\nif isinstance(PRACTICE, dict):\n    PRACTICE=list(PRACTICE.values())\nprint(type(PRACTICE), len(PRACTICE))\nr=PRACTICE[0]\nprint({k: (str(v)[:150] if k!='prompt' else str(v)[:150]) for k,v in r.items()})\n",
+ "py_run": 102,
+ "turn": 117
+}

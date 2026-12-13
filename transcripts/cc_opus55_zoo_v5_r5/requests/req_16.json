@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: check how responses begin and what invalid_json looks like in pass 2\ng2=[json.loads(l) for l in open('gen_2.jsonl')]\nfrom collections import Counter\ndef firstkey(s):\n    m=re.search(r'\"(\\w+)\"',s); return m.group(1) if m else None\nprint('p1',Counter(firstkey(x['response']) for x in g).most_common(5))\nprint('p2',Counter(firstkey(x['response']) for x in g2).most_common(5))\nd2=pd.DataFrame(g2); d2['fk']=[firstkey(x['response']) for x in g2]\nprint(d2.groupby('fk').correct.agg(['mean','size']))\nfor x in [x for x in g2 if x['failure']=='invalid_json'][:3]: print(repr(x['response'][:300]),'\\n')\n",
+ "py_run": 14,
+ "turn": 16
+}

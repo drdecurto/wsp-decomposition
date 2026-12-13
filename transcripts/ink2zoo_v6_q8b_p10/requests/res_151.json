@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "['35.mlp.gate_proj', '35.mlp.up_proj', '34.mlp.up_proj', '30.mlp.gate_proj', '34.mlp.gate_proj', '22.mlp.gate_proj', '29.mlp.gate_proj', '25.mlp.gate_proj']\n35.mlp.gate_proj meannorm 0.8715 ednorm 0.9019 cos 0.989\n35.mlp.up_proj meannorm 0.8035 ednorm 0.8331 cos 0.9895\n34.mlp.up_proj meannorm 0.7918 ednorm 0.8249 cos 0.9892\n30.mlp.gate_proj meannorm 0.8075 ednorm 0.848 cos 0.9833\n34.mlp.gate_proj meannorm 0.7867 ednorm 0.8184 cos 0.9857\n22.mlp.gate_proj meannorm 0.7583 ednorm 0.8135 cos 0.9933\n29.mlp.gate_proj meannorm 0.7846 ednorm 0.8274 cos 0.9821\n25.mlp.gate_proj meannorm 0.7293 ednorm 0.7773 cos 0.9895\n",
+ "seconds": 2.4
+}

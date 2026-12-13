@@ -1,0 +1,1 @@
+The mmap issue seems specific to the safetensors lib path maybe reading whole file size. Actually mmap of 174MB fails — perhaps the filesystem doesn't support mmap? Let me just parse manually with numpy from bytes. First check tensor entries.

@@ -1,0 +1,16 @@
+Output of your code (Python run 160 of 300, 0.6 s):
+len(enc) 250 nl5[0] 250
+text tail: 'ved",\n  "answer": {\n    "x": "'
+pos 247 top5: [('":', 0.0), ('?:', -30.88), ('\\":', -32.0), ('"):', -33.25), ("':", -33.62)]
+pos 248 top5: [(' "', 0.0), (' "{\\"', -26.75), (' "-', -27.75), (' ', -27.88), (' "\\"', -28.75)]
+pos 249 top5: [('1', -0.0), ('9', -16.25), ('2', -18.25), ('3', -21.75), ('8', -22.25)]
+token_logprobs valid cols: 249 last vals: [0.0, 0.0, 0.0]
+Traceback (most recent call last):
+  File "$WSP_ROOT/wsp/h/kernel_server.py", line 84, in run_cell
+    val = eval(compile(last, "<cell>", "eval"), G)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<cell>", line 22, in <module>
+TypeError: 'tokenizers.Encoding' object is not subscriptable
+
+
+[forward passes used: 5 of 10; Python runs used: 160 of 300]

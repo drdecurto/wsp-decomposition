@@ -1,0 +1,101 @@
+Output of your code (Python run 9 of 300, 0.6 s):
+MemTotal:       527937028 kB
+MemFree:        447954292 kB
+MemAvailable:   473827116 kB
+Buffers:           16920 kB
+Cached:         31825404 kB
+SwapCached:        73312 kB
+Active:         38236324 kB
+Inactive:        3454308 kB
+Active(anon):    8640676 kB
+Inactive(anon):  3232840 kB
+Active(file):   29595648 kB
+Inactive(file):   221468 kB
+Unevictable:    20974604 kB
+Mlocked:        20971532 kB
+SwapTotal:       3905532 kB
+SwapFree:        1503232 kB
+Zswap:                 0 kB
+Zswapped:              0 kB
+Dirty:                 0 kB
+Writeback:             0 kB
+AnonPages:      30731852 kB
+Mapped:          5288616 kB
+Shmem:           2025208 kB
+KReclaimable:     795476 kB
+Slab:            2137424 kB
+SReclaimable:     527404 kB
+SUnreclaim:      1610020 kB
+KernelStack:      110384 kB
+PageTables:  
+cgroup ['/sys/fs/cgroup/cgroup.procs', '/sys/fs/cgroup/cpuset.cpus.isolated', '/sys/fs/cgroup/misc.current', '/sys/fs/cgroup/misc.peak', '/sys/fs/cgroup/sys-fs-fuse-connections.mount', '/sys/fs/cgroup/sys-kernel-config.mount', '/sys/fs/cgroup/cgroup.max.descendants', '/sys/fs/cgroup/cpu.stat', '/sys/fs/cgroup/sys-kernel-debug.mount', '/sys/fs/cgroup/memory.stat', '/sys/fs/cgroup/cgroup.stat', '/sys/fs/cgroup/misc.capacity', '/sys/fs/cgroup/dev-mqueue.mount', '/sys/fs/cgroup/io.cost.model', '/sys/fs/cgroup/cpu.stat.local', '/sys/fs/cgroup/user.slice', '/sys/fs/cgroup/cgroup.threads', '/sys/fs/cgroup/memory.numa_stat', '/sys/fs/cgroup/cpuset.cpus.effective', '/sys/fs/cgroup/sys-kernel-tracing.mount', '/sys/fs/cgroup/init.scope', '/sys/fs/cgroup/cgroup.controllers', '/sys/fs/cgroup/io.cost.qos', '/sys/fs/cgroup/system.slice', '/sys/fs/cgroup/proc-sys-fs-binfmt_misc.mount', '/sys/fs/cgroup/memory.zswap.writeback', '/sys/fs/cgroup/cpuset.mems.effective', '/sys/fs/cgroup/cgroup.subtree_control', '/sys/fs/cgroup/dev-hugepages.mount', '/sys/fs/cgroup/memory.reclaim', '/sys/fs/cgroup/cgroup.max.depth', '/sys/fs/cgroup/io.stat']
+process Name:	python
+Umask:	0022
+State:	R (running)
+Tgid:	954163
+Ngid:	954163
+Pid:	954163
+PPid:	954162
+TracerPid:	0
+Uid:	5505	5505	5505	5505
+Gid:	50000	50000	50000	50000
+FDSize:	64
+Groups:	902 2900 50000 
+NStgid:	954163
+NSpid:	954163
+NSpgid:	954163
+NSsid:	954163
+VmPeak:	230548948 kB
+VmSize:	230297992 kB
+VmLck:	       0 kB
+VmPin:	       0 kB
+VmHWM:	 2130096 kB
+VmRSS:	 1463356 kB
+RssAnon:	 1297332 kB
+RssFile:	  166024 kB
+RssShmem:	       0 kB
+VmData:	225440016 kB
+VmStk:	     132 kB
+VmExe:	    2336 kB
+VmLib:	 1817208 kB
+VmPTE:	    5656 kB
+VmSwap:	       0 kB
+HugetlbPages:	       0 kB
+CoreDumping:	0
+THP_enabled:	1
+untag_mask:	0xffffffffffffffff
+Threads:	94
+SigQ:	0/2061986
+SigPnd:	0000000000000000
+ShdPnd:	0000000000000000
+SigBlk:	0000000000000000
+SigIgn:	0000000001001000
+SigCgt:	0000000100002002
+CapInh:	0000000000000000
+CapPrm:	0000000000000000
+CapEff:	0000000000000000
+CapBnd:	000001ffffffffff
+CapAmb:	0000000000000000
+NoNewPrivs:	0
+Seccomp:	0
+Seccomp_filters:	0
+Speculation_Store_Bypass:	thread vulnerable
+SpeculationIndirectBranch:	conditional enabled
+Cpus_allowed:	ffffffff,ffffffff,ffffffff,ffffffff,ffffffff
+Cpus_allowed_list:	0-159
+Mems_allowed:	00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,0000000f
+Mems_allowed_list:	0-3
+voluntary_ctxt_switches:	37638
+nonvol
+adapter files ['$WSP_ROOT/wsp/zoo14b/sft14b_mined_s1.safetensors', '$WSP_ROOT/wsp/zoo14b/sft14b_mined.safetensors', '$WSP_ROOT/wsp/zoo14b/sft14b_random_s2.safetensors', '$WSP_ROOT/wsp/zoo14b/sftv4c_14b_s1.safetensors', '$WSP_ROOT/wsp/zoo14b/sftv3_14b_mined.safetensors', '$WSP_ROOT/wsp/zoo14b/sftv4c_14b_s2.safetensors', '$WSP_ROOT/wsp/zoo14b/sft14b_random.safetensors', '$WSP_ROOT/wsp/zoo14b/sftv4c_14b_s3.safetensors', '$WSP_ROOT/wsp/zoo14b/sft14b_random_s1.safetensors', '$WSP_ROOT/wsp/zoo14b/zoo.json', '$WSP_ROOT/wsp/zoo14b/sft14b_mined_s2.safetensors', '$WSP_ROOT/wsp/zoo14b/sft14b_translated.safetensors', '$WSP_ROOT/wsp/zoo14b/sftv3_14b_random.safetensors']
+torch threads 32
+Traceback (most recent call last):
+  File "$WSP_ROOT/wsp/h/kernel_server.py", line 188, in run_cell
+    val = eval(compile(last, "<cell>", "eval"), G)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<cell>", line 9, in <module>
+  File "<string>", line 20, in load_original
+MemoryError: Cannot allocate memory (os error 12)
+
+
+[forward passes used: 1 of 10; Python runs used: 9 of 300]

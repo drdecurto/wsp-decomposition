@@ -1,0 +1,13 @@
+Output of your code (Python run 7 of 300, 0.6 s):
+memory-aware restart; orig cached 36 per exists False
+Traceback (most recent call last):
+  File "$WSP_ROOT/wsp/h/kernel_server.py", line 186, in run_cell
+    exec(compile(tree, "<cell>", "exec"), G)
+  File "<cell>", line 10, in <module>
+  File "$WSP_ROOT/envs/vllm32/lib/python3.12/site-packages/numpy/_core/memmap.py", line 291, in __new__
+    mm = mmap.mmap(fid.fileno(), bytes, access=acc, offset=start)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+OSError: [Errno 12] Cannot allocate memory
+
+
+[forward passes used: 1 of 10; Python runs used: 7 of 300]

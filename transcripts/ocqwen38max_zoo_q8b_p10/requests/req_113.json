@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: strength-3 gains are offset by 31 invalid_json; categorize those invalid outputs (extra brace, truncation, key quoting) to find the secondary failure mechanism.\nimport json, collections, re\nwork=\"$WSP_ROOT/wsp/runs/ocqwen38max_zoo_q8b_p10/work\"\nrows=[json.loads(l) for l in open(work+\"/gen_7_s3.jsonl\") if l.strip()]\nbad=[r for r in rows if r.get(\"failure\")==\"invalid_json\"]\nprint(\"invalid count\", len(bad))\ncats=collections.Counter()\nfor r in bad:\n    t=r[\"response\"]\n    if t.endswith(\"}}\"): cats[\"double_brace\"]+=1\n    elif t.endswith(\"",
+ "py_run": 106,
+ "turn": 114
+}

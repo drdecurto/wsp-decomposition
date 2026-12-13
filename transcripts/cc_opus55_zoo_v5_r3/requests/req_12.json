@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: most wrong_answer cases are decimal-formatted (value ~ correct) rather than rational strings.\nfrom fractions import Fraction\nimport re\ndef parse(t):\n    try: return json.loads(t)\n    except: \n        m=re.search(r'\\{.*\\}',t,re.S)\n        try: return json.loads(m.group(0))\n        except: return None\ncat=dict(dec_close=0,dec_far=0,frac_wrong=0,int_wrong=0,other=0)\nfor g in G:\n    if g['failure']!='wrong_answer': continue\n    o=parse(g['response']); gd=json.loads(gold[g['id']])\n    try:\n        for kk,v in gd['answer'].items():\n            ov=str(o['answer'].get(kk)); gv=float(Fraction(v))\n            if '.' in ov:\n                cat['dec_close' if abs(float(ov)-gv)<=1e-2*max(1,abs(gv)) else 'dec_far']+=1\n            elif '/' in ov: cat['frac_wrong']+=1\n            else: cat['int_wrong']+=1\n            break\n    except Exception as e: cat['other']+=1\nprint(cat)\nprint(pd.crosstab(pd.DataFrame(G).family,pd.DataFrame(G).failure.fillna('ok')))\n",
+ "py_run": 11,
+ "turn": 12
+}

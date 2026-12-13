@@ -1,0 +1,10 @@
+Output of your code (Python run 16 of 300, 0.6 s):
+cwd $WSP_ROOT/wsp/runs/ockimi_zoo_v5_r2/work
+model files ['$WSP_ROOT/models/Qwen3-8B/model-00005-of-00005.safetensors', '$WSP_ROOT/models/Qwen3-8B/config.json', '$WSP_ROOT/models/Qwen3-8B/LICENSE', '$WSP_ROOT/models/Qwen3-8B/model-00004-of-00005.safetensors', '$WSP_ROOT/models/Qwen3-8B/download_provenance.json', '$WSP_ROOT/models/Qwen3-8B/vocab.json', '$WSP_ROOT/models/Qwen3-8B/tokenizer_config.json', '$WSP_ROOT/models/Qwen3-8B/model-00002-of-00005.safetensors', '$WSP_ROOT/models/Qwen3-8B/model.safetensors.index.json', '$WSP_ROOT/models/Qwen3-8B/model-00003-of-00005.safetensors']
+model.layers.35.mlp.gate_proj.weight B torch.Size([12288, 16]) torch.float32 A torch.Size([16, 4096]) torch.float32 scale 2.0 Bnorm tensor(0.9160) Anorm tensor(2.4253)
+model.layers.35.self_attn.o_proj.weight B torch.Size([4096, 16]) torch.float32 A torch.Size([16, 4096]) torch.float32 scale 2.0 Bnorm tensor(0.4847) Anorm tensor(2.3835)
+edited loaded model.layers.17.mlp.down_proj.weight torch.float32 torch.Size([4096, 12288]) 186.58761596679688
+disk usage(total=1973000601600000, used=1761337029951488, free=211663571648512)
+
+
+[forward passes used: 5 of 10; Python runs used: 16 of 300]

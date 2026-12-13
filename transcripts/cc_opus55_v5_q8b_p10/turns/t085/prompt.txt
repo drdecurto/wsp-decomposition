@@ -1,0 +1,5 @@
+Output of your code (Python run 73 of 300, 0.6 s):
+['model.layers.24.mlp.down_proj.weight']
+
+
+[forward passes used: 10 of 10; Python runs used: 73 of 300]

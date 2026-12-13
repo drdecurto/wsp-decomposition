@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: per-token MLP acts on full responses will reveal units firing only at the FIRST key slot (not later key slots); build 16 items: 8 orig responses, 8 explanation-first responses\nG4o=pd.read_json('gen_4_original.jsonl',lines=True)\no8=G4o.sample(8,random_state=0)\ne8=G2[G2.start=='brace_expl'].sample(8,random_state=0)\nitems=[{'id':r.id,'completion':r.response} for _,r in o8.iterrows()]+[{'id':r.id,'completion':r.response} for _,r in e8.iterrows()]\njson.dump(items,open('tf6_items.json','w'))\nprint([len(tok.encode(i['completion']).ids) for i in items])\n",
+ "py_run": 48,
+ "turn": 53
+}

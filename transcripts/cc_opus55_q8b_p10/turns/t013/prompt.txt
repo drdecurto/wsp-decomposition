@@ -1,0 +1,18 @@
+Output of your code (Python run 11 of 300, 0.3 s):
+failure      cut_at_max_tokens  invalid_json  wrong_answer  wrong_facts  wrong_schema  wrong_status
+f                                                                                                  
+-                            8             3             0           29             0            14
+decimal                      0             0           233           16             1             7
+decimal+int                  0             0             0            0             0             1
+frac                         0             0            18            0             0             1
+int                          0             0            62           25             0             8
+other                        0             0             0            0             0             1
+f      -  decimal  decimal+int  frac  int  other
+gf                                              
+-     45        8            1     1    8      1
+frac  18      255            0    63   70      0
+int    2       15            0     2   23      0
+numbers unquoted: 0.2265625
+
+
+[forward passes used: 1 of 10; Python runs used: 11 of 300]

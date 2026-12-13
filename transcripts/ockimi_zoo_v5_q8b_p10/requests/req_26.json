@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: the confirmed mined-gate edit can be improved by diagnosing its remaining JSON regressions and comparing zoo-derived alternatives without spending a forward pass.\nimport os, json, glob, numpy as np, torch, pandas as pd\nwork='$WSP_ROOT/wsp/runs/ockimi_zoo_v5_q8b_p10/work'\nprint(open(work+'/notes.md').read())\nprint('\\nWORK FILES', [os.path.basename(x) for x in glob.glob(work+'/*')])\nprint('EDITED', edited())\nprint('ZOO', ADAPTERS)\nfor a in ADAPTERS:\n    print(a, ZOO_INFO[a])\n",
+ "py_run": 18,
+ "turn": 31
+}

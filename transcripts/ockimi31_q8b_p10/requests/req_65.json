@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: gold-answer token positions already contain strong exact-rational signals, and a small set of late MLP gates may selectively amplify them.\ndef toks_for(it):\n    s=render(it)\n    return tok.encode(s)\nenc2=[toks_for(it) for it in tf16]\nprint('length check',[(len(e.ids),n) for e,n in zip(enc2,meta2['n_tokens'])])\nT2=np.load(W+'/fwd_2/topk_ids.npy'); L2=np.load(W+'/fwd_2/topk_logprobs.npy'); H2=np.load(W+'/fwd_2/token_logprobs.npy')\nfor i,e in enumerate(enc2):\n    ts=e.tokens; ids=e.ids\n    print('\\nITEM',i,tf16[i]['id'],prac[tf16[i]['id']]['family'])\n    # locate answer section and first quote-value tokens\n    ansstarts=[q for q,t in enumerate(ts) if t in ['answer','?\"answer\"?'] or 'answer' in t]\n    print('answer positions',ansstarts[:4])\n    if ansstarts:\n        st=ansstarts[0]\n        for q in range(st,min(st+22,len(ts)-1)):\n            top=[(tok.decode([int(x)]),round(float(y),2)) for x,y in zip(T2[i,q,:5],L2[i,q,:5])]\n            print(q,repr(ts[q]),'=>',repr(ts[q+1]),'top',top)\nenc7=[toks_for(it) for it in items]\nprint('\\nFWD7 length check',[(len(e.ids),n) for e,n in zip(enc7,meta['n_tokens'])])\n",
+ "py_run": 56,
+ "turn": 73
+}

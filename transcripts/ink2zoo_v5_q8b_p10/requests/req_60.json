@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Build a helper to get factors per tensor name from raw safetensors\nimport safetensors.torch as st, torch, numpy as np, re, time\nzoo=\"$WSP_ROOT/wsp/zoo8b/\"\n_cache={}\ndef get_sd(a):\n    if a not in _cache:\n        _cache[a] = st.load_file(zoo+a+\".safetensors\")\n    return _cache[a]\ndef lora_pair(a, name):\n    sd = get_sd(a)\n    m = re.match(r\"(model\\.layers\\.\\d+\\.(?:self_attn|mlp)\\.[a-z_]+)\\.weight\", name)\n    base = \"base_model.model.\"+m.group(1)\n    A = sd[base+\".lora_A.weight\"].float()\n    B = sd[base+\".lora_B.weight\"].float()\n    return B, A, 2.0\nt0=time.time()\nB,A,s = lora_pair(\"v2_random\",\"model.layers.0.mlp.down_proj.weight\")\nprint(B.shape, A.shape, s, \"ok\", round(time.time()-t0,1))\n",
+ "py_run": 59,
+ "turn": 266
+}

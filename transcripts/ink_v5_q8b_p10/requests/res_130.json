@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "saved edit for model.layers.15.self_attn.k_norm.weight shape torch.Size([128]) mean change 0.09999994933605194\nedited files: ['model.layers.15.self_attn.k_norm.weight.safetensors']\n",
+ "seconds": 0.3
+}

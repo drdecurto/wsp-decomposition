@@ -1,0 +1,25 @@
+Output of your code (Python run 59 of 300, 0.6 s):
+All adapters in ZOO_INFO:
+  v2_random: SFT on worked JSON responses (derivation-first), 13 languages, 3M tokens, one epoch, LoRA r16 alpha32, lr 1e-4; training rows sampled uniformly over the views of the training problems; seed 42
+  v2_random_s1: SFT on worked JSON responses (derivation-first), 13 languages, 3M tokens, one epoch, LoRA r16 alpha32, lr 1e-4; training rows sampled uniformly over the views of the training problems; seed 1
+  v2_random_s2: SFT on worked JSON responses (derivation-first), 13 languages, 3M tokens, one epoch, LoRA r16 alpha32, lr 1e-4; training rows sampled uniformly over the views of the training problems; seed 2
+  v2_mined: SFT on worked JSON responses (derivation-first), 13 languages, 3M tokens, one epoch, LoRA r16 alpha32, lr 1e-4; training rows weighted toward the base model's own verified errors; seed 42
+  v2_mined_s1: SFT on worked JSON responses (derivation-first), 13 languages, 3M tokens, one epoch, LoRA r16 alpha32, lr 1e-4; training rows weighted toward the base model's own verified errors; seed 1
+  v2_mined_s2: SFT on worked JSON responses (derivation-first), 13 languages, 3M tokens, one epoch, LoRA r16 alpha32, lr 1e-4; training rows weighted toward the base model's own verified errors; seed 2
+  v2_translated: SFT on worked JSON responses (derivation-first), 13 languages, 3M tokens, one epoch, LoRA r16 alpha32, lr 1e-4; training rows from the base view only (no paraphrase/distractor/boundary/counterfactual views); seed 42
+  v2_no_counterfactual: SFT on worked JSON responses (derivation-first), 13 languages, 3M tokens, one epoch, LoRA r16 alpha32, lr 1e-4; ablation: like random but without the counterfactual views; seed 42
+  v3_random: status-diverse training data (many more needs_clarification / infeasible / unbounded rows) on top of the v2 recipe; training rows sampled uniformly over the views of the training problems; seed 42
+  v3_mined: status-diverse training data (many more needs_clarification / infeasible / unbounded rows) on top of the v2 recipe; training rows weighted toward the base model's own verified errors; seed 42
+  v4c_8b_s1: mixture: 50% task JSON rows (mined curriculum), 25% the same solved problems written as prose, 25% verified multilingual GSM8K solutions (from a larger teacher); seed 1
+  v4c_8b_s2: mixture: 50% task JSON rows (mined curriculum), 25% the same solved problems written as prose, 25% verified multilingual GSM8K solutions (from a larger teacher); seed 2
+  v4c_8b_s3: mixture: 50% task JSON rows (mined curriculum), 25% the same solved problems written as prose, 25% verified multilingual GSM8K solutions (from a larger teacher); seed 3
+
+by_view_fail: defaultdict(<class 'collections.Counter'>, {'base': Counter({'wrong_answer': 50, 'correct': 8, 'wrong_facts': 4, 'wrong_status': 2}), 'paraphrase': Counter({'wrong_answer': 51, 'correct': 8, 'wrong_facts': 4, 'cut_at_max_tokens': 1}), 'distractor': Counter({'wrong_answer': 49, 'correct': 9, 'wrong_facts': 4, 'wrong_status': 1, 'cut_at_max_tokens': 1}), 'context_academic': Counter({'wrong_answer': 48, 'wrong_facts': 7, 'correct': 7, 'cut_at_max_tokens': 2}), 'context_business': Counter({'wrong_answer': 51, 'wrong_facts': 5, 'correct': 5, 'cut_at_max_tokens': 2, 'wrong_status': 1}), 'expansion': Counter({'wrong_answer': 45, 'correct': 11, 'wrong_facts': 5, 'cut_at_max_tokens': 2, 'invalid_json': 1}), 'boundary': Counter({'wrong_facts': 29, 'wrong_status': 22, 'correct': 11, 'wrong_schema': 1, 'cut_at_max_tokens': 1}), 'counterfactual': Counter({'wrong_answer': 46, 'correct': 7, 'wrong_facts': 6, 'wrong_status': 4, 'cut_at_max_tokens': 1})})
+by_fam_fail: defaultdict(<class 'collections.Counter'>, {'mean': Counter({'wrong_answer': 69, 'wrong_status': 9, 'wrong_facts': 4, 'cut_at_max_tokens': 3}), 'affine': Counter({'wrong_answer': 44, 'correct': 34, 'wrong_status': 6, 'wrong_facts': 1}), 'energy': Counter({'wrong_answer': 71, 'wrong_facts': 10, 'cut_at_max_tokens': 4, 'correct': 1}), 'variance': Counter({'wrong_answer': 62, 'wrong_facts': 17, 'wrong_status': 5, 'cut_at_max_tokens': 1, 'wrong_schema': 1}), 'rate': Counter({'wrong_answer': 48, 'correct': 31, 'wrong_facts': 6}), 'product': Counter({'wrong_answer': 46, 'wrong_facts': 26, 'wrong_status': 10, 'cut_at_max_tokens': 2, 'invalid_json': 1})})
+wrong_ans_subtypes: Counter({'arithmetic_or_formula_error': 313, 'close_decimal_or_rounding': 111, 'non_rational_string': 6})
+wrong_facts_subtypes: Counter({'wrong_fact_value': 56, 'missing_fact_not_null': 28, 'wrong_fact_keys': 1})
+key_orders: Counter({('status', 'answer', 'facts', 'explanation'): 500, ('INVALID_JSON',): 11, ('status', 'answer', 'facts', 'explanation', 'convention'): 1})
+status_preds: defaultdict(<class 'collections.Counter'>, {'solved': Counter({'solved': 430, 'needs_clarification': 8}), 'needs_clarification': Counter({'needs_clarification': 35, 'solved': 7}), 'infeasible': Counter({'unbounded': 6, 'infeasible': 5}), 'unbounded': Counter({'solved': 10})})
+
+
+[forward passes used: 1 of 10; Python runs used: 59 of 300]

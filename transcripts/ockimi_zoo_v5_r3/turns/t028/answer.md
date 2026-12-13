@@ -1,0 +1,1 @@
+<|open|>tools<|sep|><|open|>call tool="noop" index="1" type="string"<|sep|><|close|>call<|sep|><|close|>tools<|sep|><|close|>message<|sep|><|close|>response<|sep|><|close|>message<|sep|>

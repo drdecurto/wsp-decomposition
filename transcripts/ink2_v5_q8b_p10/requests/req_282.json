@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json, os\nwd = os.getcwd()\nrows = [json.loads(l) for l in open(wd + '/gen_1.jsonl')]\n# Check invalid_json and cut_at_max_tokens examples\nfor r in rows:\n    if r['failure'] in ('invalid_json','cut_at_max_tokens') :\n        print('='*80)\n        print(r['failure'], r['id'], r['family'], r['view'], 'tokens', r['completion_tokens'])\n        print(r['response'][-500:])\n",
+ "py_run": 280,
+ "turn": 532
+}

@@ -1,0 +1,12 @@
+Output of your code (Python run 89 of 300, 0.3 s):
+=== FAMILY: affine ===
+ID: 524a99e4d833901dd2455975 Correct: True Failure: None
+Gold: "{\"answer\":{\"x\":\"845\"},\"explanation\":\"???? ??????? ?? ???????? ??????? ????????.\",\"facts\":{\"a\":\"30\",\"b\":\"25350\"},\"status\":\"solved\"}"
+Traceback (most recent call last):
+  File "$WSP_ROOT/wsp/h/kernel_server.py", line 160, in run_cell
+    exec(compile(tree, "<cell>", "exec"), G)
+  File "<cell>", line 10, in <module>
+KeyError: 'text'
+
+
+[forward passes used: 1 of 10; Python runs used: 89 of 300]

@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "(778, 12288)\ncoef orig [0.88 1.02 1.09] instr [0.78 0.87 0.94]\ntorch.Size([4096, 12288])\n1.4833016395568848 185.7312469482422\n['model.layers.16.mlp.down_proj.weight']\n",
+ "seconds": 0.9
+}

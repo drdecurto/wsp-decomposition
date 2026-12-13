@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import numpy as np, os, json\nwork = os.getcwd()\nfor f in [\"consensus_meannorms.npy\", \"consensus_sumnorms.npy\", \"v4_meannorms.npy\", \"v4_sumnorms.npy\"]:\n    a = np.load(os.path.join(work, f))\n    print(f, a.shape, a.dtype)\n    print(a.flatten()[:20])\n",
+ "py_run": 242,
+ "turn": 291
+}

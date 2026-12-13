@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: kernel hook path logic can be understood by reading kernel_server.py; maybe edited tensors are still accessible via direct files.\np=\"$WSP_ROOT/wsp/h/kernel_server.py\"\ntxt=open(p).read()\nprint(txt[:6000])\n",
+ "py_run": 91,
+ "turn": 97
+}

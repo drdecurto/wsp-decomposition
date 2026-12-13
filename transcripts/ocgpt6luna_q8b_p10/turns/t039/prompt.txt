@@ -1,0 +1,211 @@
+Output of your code (Python run 27 of 300, 0.6 s):
+
+ fwd_2 ['hidden_L30.npy', 'mlp_act_L32.npy', 'mlp_act_L34.npy', 'hidden_L36.npy', 'hidden_L35.npy', 'topk_ids.npy', 'token_logprobs.npy', 'meta.json', 'mlp_act_L35.npy', 'hidden_L33.npy', 'topk_logprobs.npy', 'mlp_act_L33.npy']
+{
+ "n_texts": 64,
+ "n_tokens": [
+  502,
+  309,
+  387,
+  273,
+  410,
+  350,
+  436,
+  323,
+  405,
+  250,
+  565,
+  368,
+  415,
+  320,
+  408,
+  293,
+  454,
+  321,
+  467,
+  343,
+  339,
+  260,
+  420,
+  313,
+  388,
+  296,
+  353,
+  273,
+  373,
+  276,
+  376,
+  308,
+  521,
+  351,
+  348,
+  290,
+  397,
+  306,
+  604,
+  330,
+  363,
+  256,
+  378,
+  281,
+  344,
+  289,
+  406,
+  315,
+  426,
+  352,
+  365,
+  264,
+  405,
+  301,
+  367,
+  297,
+  491,
+  314,
+  354,
+  258,
+  294,
+  215,
+  396,
+  308
+ ],
+ "pool": "last",
+ "files": [
+  "token_logprobs.npy",
+  "topk_ids.npy",
+  "topk_logprobs.npy",
+  "hidden_L30.npy",
+  "hidden_L33.npy",
+  "hidden_L35.npy",
+  "hidden_L36.npy",
+  "mlp_act_L32.npy",
+  "mlp_act_L33.npy",
+  "mlp_act_L34.npy",
+  "mlp_act_L35.npy"
+ ],
+ "note": "token_logprobs[i, t] = log p(token t+1 | tokens <= t) (length n-1); topk_*[i, t] = top-k next tokens after position t, for every position t < n incl. the last; right-padded"
+}
+
+ fwd_5 ['hidden_L30.npy', 'mlp_act_L32.npy', 'mlp_act_L34.npy', 'hidden_L36.npy', 'hidden_L35.npy', 'topk_ids.npy', 'token_logprobs.npy', 'meta.json', 'mlp_act_L35.npy', 'hidden_L33.npy', 'topk_logprobs.npy', 'mlp_act_L33.npy']
+{
+ "n_texts": 16,
+ "n_tokens": [
+  328,
+  338,
+  335,
+  343,
+  376,
+  385,
+  321,
+  332,
+  280,
+  291,
+  352,
+  361,
+  298,
+  308,
+  252,
+  263
+ ],
+ "pool": "last",
+ "files": [
+  "token_logprobs.npy",
+  "topk_ids.npy",
+  "topk_logprobs.npy",
+  "hidden_L30.npy",
+  "hidden_L33.npy",
+  "hidden_L35.npy",
+  "hidden_L36.npy",
+  "mlp_act_L32.npy",
+  "mlp_act_L33.npy",
+  "mlp_act_L34.npy",
+  "mlp_act_L35.npy"
+ ],
+ "note": "token_logprobs[i, t] = log p(token t+1 | tokens <= t) (length n-1); topk_*[i, t] = top-k next tokens after position t, for every position t < n incl. the last; right-padded"
+}
+
+ fwd_6 ['hidden_L36.npy', 'hidden_L35.npy', 'topk_ids.npy', 'token_logprobs.npy', 'meta.json', 'topk_logprobs.npy']
+{
+ "n_texts": 16,
+ "n_tokens": [
+  271,
+  283,
+  248,
+  260,
+  302,
+  314,
+  231,
+  243,
+  288,
+  300,
+  261,
+  273,
+  208,
+  220,
+  234,
+  246
+ ],
+ "pool": "all",
+ "files": [
+  "token_logprobs.npy",
+  "topk_ids.npy",
+  "topk_logprobs.npy",
+  "hidden_L35.npy",
+  "hidden_L36.npy"
+ ],
+ "note": "token_logprobs[i, t] = log p(token t+1 | tokens <= t) (length n-1); topk_*[i, t] = top-k next tokens after position t, for every position t < n incl. the last; right-padded"
+}
+
+ fwd_7 ['mlp_act_L34.npy', 'hidden_L36.npy', 'hidden_L35.npy', 'topk_ids.npy', 'token_logprobs.npy', 'meta.json', 'mlp_act_L35.npy', 'topk_logprobs.npy']
+{
+ "n_texts": 16,
+ "n_tokens": [
+  238,
+  277,
+  263,
+  273,
+  264,
+  210,
+  232,
+  253,
+  327,
+  230,
+  252,
+  271,
+  286,
+  297,
+  196,
+  220
+ ],
+ "pool": "last",
+ "files": [
+  "token_logprobs.npy",
+  "topk_ids.npy",
+  "topk_logprobs.npy",
+  "hidden_L35.npy",
+  "hidden_L36.npy",
+  "mlp_act_L34.npy",
+  "mlp_act_L35.npy"
+ ],
+ "note": "token_logprobs[i, t] = log p(token t+1 | tokens <= t) (length n-1); topk_*[i, t] = top-k next tokens after position t, for every position t < n incl. the last; right-padded"
+}
+
+ gen_1.jsonl 200 acc 19
+7b0d447c4a7e00e5d05478de wrong_answer {   "status": "solved",   "answer": {     "speed_kmh": "280.68"   },   "facts": {     "distance_km": "12350",     "duration_h": "44"   },   "explanation": "?? ???? ????? ?????? ????? ??????? (12350 ??) ??? ????? (44 ????) ????? 280.68 ??/??
+5ae069ca8fbf16e735127a1e None {   "status": "needs_clarification",   "answer": {},   "facts": {     "distance_km": null,     "duration_h": "37"   },   "explanation": "??????? ??????? ??? ???? ???? ?????? ???????? ??? ????? ???????." }
+21b786afdfac793f747c45fa wrong_answer {   "status": "solved",   "answer": {     "mean": "1666.6666666666666"   },   "facts": {     "a": "1677",     "b": "37",     "weight_a": "71",     "weight_b": "2"   },   "explanation": "?? ???? ??????? ?????? ???????? ??????: (a * weight_a 
+
+ gen_3_original.jsonl 128 acc 10
+c6d5c8683291a98cf7db9316 wrong_answer {   "status": "solved",   "answer": {     "mean": "385.45"   },   "facts": {     "a": "550",     "b": "17",     "weight_a": "65",     "weight_b": "2"   },   "explanation": "La mitjana ponderada es calcula sumant els productes de cada valor 
+231d3c3d7a06c4c85fdc17a3 wrong_answer {   "status": "solved",   "answer": {     "speed_kmh": "35"   },   "facts": {     "distance_km": "12670",     "duration_h": "36"   },   "explanation": "Die Durchschnittsgeschwindigkeit wird berechnet, indem die Strecke in Kilometern durch d
+3a5a41eae12287f80a027858 wrong_answer {   "status": "solved",   "answer": {     "x": "10311.666666666667"   },   "facts": {     "a": 9,     "b": 92805   },   "explanation": "De Gleichung a*x = b kann mat a = 9 an b = 92805 gel?st ginn. D'Loesung fir x ass x = b/a = 92805/9 = 10
+
+ gen_4_original.jsonl 128 acc 10
+c6d5c8683291a98cf7db9316 wrong_answer {   "status": "solved",   "answer": {     "mean": "346.6666666666667"   },   "facts": {     "a": "550",     "b": "17",     "weight_a": "65",     "weight_b": "2"   },   "explanation": "La mitjana ponderada es calcula sumant els productes de 
+231d3c3d7a06c4c85fdc17a3 wrong_answer {   "status": "solved",   "answer": {     "speed_kmh": "35"   },   "facts": {     "distance_km": "12670",     "duration_h": "36"   },   "explanation": "Die Durchschnittsgeschwindigkeit wird berechnet, indem die Strecke in Kilometern durch d
+3a5a41eae12287f80a027858 wrong_answer {   "status": "solved",   "answer": {     "x": "10311.666666666667"   },   "facts": {     "a": 9,     "b": 92805   },   "explanation": "De Gleichung a*x = b kann mat a = 9 an b = 92805 gel?st ginn. D'Loesung fir x ass x = b/a = 92805/9 = 10
+edit shape (4096, 12288) norm/orig 0.0016942110378295183 max 0.01210937649011612 nonzero 16384
+candidate features/metadata {'tensor': 'model.layers.35.mlp.down_proj.weight', 'features': [4594, 11194, 5323, 881], 'gold_minus_generated_means': [0.16046142578125, 0.04668617248535156, -0.41064453125, -0.2793083190917969], 'scores': [33.97608390679522, 31.116778111850763, -30.7632515322484, -30.561059590301287]}
+
+
+[forward passes used: 8 of 10; Python runs used: 27 of 300]

@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "history keys []\nNameError name 'get_ipython' is not defined\nL 15 effect vs diff quantiles 0.765247534560844 -0.7652475338749936\ndiff equals dec-rat maxerr 6.7055225e-08\nread norm stats [-0.2979  0.0006  0.2212] dnorm [0.9943 1.6953 3.9842]\nL 29 effect vs diff quantiles 0.5293279812057968 -0.5293279825702338\ndiff equals dec-rat maxerr 4.7683716e-07\nread norm stats [-0.915  -0.0006  0.6527] dnorm [0.8834 1.8437 2.4432]\nL 35 effect vs diff quantiles 0.22922458319468078 -0.2292245707202558\ndiff equals dec-rat maxerr 1.5258789e-05\nread norm stats [-1.2865 -0.0001  1.5069] dnorm [0.3414 1.6841 3.9436]\nactual_gold keys {12: ['gold', 'actual', 'mean', 't', 'consistency']}\n29 gold (8, 12288) [-53.25, 0.0005, 42.75]\n29 actual (8, 12288) [-46.0, 0.001, 51.25]\n29 mean (12288,) [-11.2769, -0.0003, 8.6229]\n29 t (12288,) [-8.3186, -0.0029, 9.1149]\n29 consistency (12288,) [0.0, 0.5, 1.0]\n35 gold (8, 12288) [-178.0, -0.0, 704.0]\n35 actual (8, 12288) [-130.0, 0.0004, 596.0]\n35 mean (12288,) [-38.0156, -0.002, 155.3984]\n35 t (12288,) [-8.3411, -0.0482, 8.3417]\n35 consistency (12288,) [0.0, 0.5, 1.0]\n",
+ "seconds": 0.6
+}

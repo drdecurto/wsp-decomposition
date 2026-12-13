@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Check work folder contents and stats\nimport os, json\nbase = \"runs/ink2zoo_v5_q8b_p10/work\"\nprint(os.path.exists(base))\nprint(os.listdir(base) if os.path.exists(base) else \"missing\")\n",
+ "py_run": 38,
+ "turn": 241
+}

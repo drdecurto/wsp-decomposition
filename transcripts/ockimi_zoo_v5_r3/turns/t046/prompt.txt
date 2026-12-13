@@ -1,0 +1,7 @@
+Output of your code (Python run 30 of 300, 0.6 s):
+cand6 files [('model.layers.24.self_attn.k_proj.weight.safetensors', 16777296), ('model.layers.32.self_attn.q_proj.weight.safetensors', 67108944), ('model.layers.24.self_attn.q_proj.weight.safetensors', 67108944), ('model.layers.8.self_attn.q_proj.weight.safetensors', 67108944), ('model.layers.8.self_attn.k_proj.weight.safetensors', 16777296), ('model.layers.16.self_attn.q_proj.weight.safetensors', 67108944), ('model.layers.32.self_attn.k_proj.weight.safetensors', 16777296), ('model.layers.16.self_attn.k_proj.weight.safetensors', 16777296)]
+edited files [('model.layers.19.mlp.down_proj.weight.safetensors', 201326672), ('model.layers.17.mlp.down_proj.weight.safetensors', 201326672), ('model.layers.15.mlp.down_proj.weight.safetensors', 201326672), ('model.layers.12.mlp.down_proj.weight.safetensors', 201326672), ('model.layers.13.mlp.down_proj.weight.safetensors', 201326672), ('model.layers.16.mlp.down_proj.weight.safetensors', 201326672), ('model.layers.14.mlp.down_proj.weight.safetensors', 201326672), ('model.layers.18.mlp.down_proj.weight.safetensors', 201326672)]
+after drop []
+
+
+[forward passes used: 10 of 10; Python runs used: 30 of 300]

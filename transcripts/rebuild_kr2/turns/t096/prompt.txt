@@ -1,0 +1,203 @@
+Output of your code (Python run 71 of 300, 0.6 s):
+
+######## CODE 50 ########
+# Test the likely covariance constructions for consensus output directions against the preserved candidate.
+def left_spectrum(a,n):
+    B,A,s=adapter_factors(a,n)
+    B=B.double(); A=A.double()
+    Q,R=torch.linalg.qr(B,mode='reduced')
+    G=A@A.T
+    C=R@G@R.T
+    ev,E=torch.linalg.eigh(C)
+    ix=torch.argsort(ev,descending=True)
+    ev=ev[ix].clamp_min(0); E=E[:,ix]
+    return (Q@E).float(), (ev.sqrt()*float(s)).float(), (Q@R).float(), A.float(), float(s)
+
+def proj_metrics(Q,n):
+    B,A,s=adapter_factors('v2_mined',n)
+    B=B.double(); A=A.double(); Q=Q.double()
+    G=A@A.T
+    H=Q.T@B
+    n2=(s*s*(H@G@H.T).diagonal().sum()).item()
+    base=(s*s*(B.T@B*G).sum()).item()
+    W=load_original(n)
+    return 3*np.sqrt(n2)/W.norm().item()*100,n2/base
+
+for n in [targets[-1],targets[0]]:
+    z=torch.load(WORK+'/candidate_svnorm/'+n+'.pt',map_location='cpu',weights_only=True)
+    Uc=z['U'].float()
+    specs=[left_spectrum(a,n) for a in cons]
+    print('\n',n)
+    for p in [-1,-.5,0,.25,.5,.75,1,1.5,2]:
+        Fs=[]
+        for U,S,*_ in specs:
+            # normalize by the largest singular value when p is nonzero? raw powers first
+            Fs.append(U*(S.clamp_min(1e-20)**p))
+        F=torch.cat(Fs,dim=1)
+        Q=torch.linalg.svd(F,full_matrices=False)[0][:,:8]
+        ov=float((Q.T@Uc).pow(2).sum()/8)
+        print('p',p,'overlap',round(ov,5),'metrics',proj_metrics(Q,n))
+    # Per-adapter Frobenius normalization and top-k unweighted subspaces
+    for k in [1,2,4,8,12,16]:
+        F=torch.cat([U[:,:k] for U,S,*_ in specs],dim=1)
+        Q=torch.linalg.svd(F,full_matrices=False)[0][:,:8]
+        print('top',k,'overlap',round(float((Q.T@Uc).pow(2).sum()/8),5),'metrics',proj_metrics(Q,n))
+    del specs,z,Uc
+
+
+######## CODE 51 ########
+# Resolve the exact consensus basis: test per-adapter spectrum normalization around sqrt-spectrum weighting.
+def candidate_test(n, power=.5, normmode='none', topk=16):
+    specs=[left_spectrum(a,n) for a in cons]
+    Fs=[]
+    for U,S,*_ in specs:
+        ss=S[:topk].clamp_min(1e-30)
+        if normmode=='fro': ss=ss/ss.norm()
+        elif normmode=='max': ss=ss/ss[0]
+        elif normmode=='sum': ss=ss/ss.sum()
+        elif normmode=='mean': ss=ss/ss.mean()
+        elif normmode=='rms': ss=ss/(ss.pow(2).mean().sqrt())
+        elif normmode=='normdelta': ss=ss/ (adapter_factors('v2_mined',n)[0].shape[0]**.5) # placeholder
+        Fs.append(U[:,:topk]*(ss**power))
+    F=torch.cat(Fs,dim=1)
+    Q=torch.linalg.svd(F,full_matrices=False)[0][:,:8]
+    z=torch.load(WORK+'/candidate_svnorm/'+n+'.pt',map_location='cpu',weights_only=True)
+    Uc=z['U'].float()
+    overlap=float((Q.T@Uc).pow(2).sum()/8)
+    met=proj_metrics(Q,n)
+    return overlap,met,Q
+for n in [targets[0],targets[-1]]:
+    print('\n',n)
+    for mode in ['none','fro','max','sum','mean','rms']:
+        ov,met,Q=candidate_test(n,.5,mode)
+        print(mode,'ov',round(ov,8),'met',tuple(round(float(x),8) for x in met))
+    for p in [.4,.45,.5,.55,.6]:
+        ov,met,Q=candidate_test(n,p,'fro')
+        print('fro p',p,'ov',round(ov,8),'met',tuple(round(float(x),8) for x in met))
+
+
+######## CODE 52 ########
+# Reconstruct candidate consensus rules (six adapters vs equally weighted recipe groups) and match preserved diagnostics.
+def combine_left_spectrum(adapters,n,weights=None):
+    # Left singular factors of sum_i weights_i * Delta_i, without materializing the full matrix.
+    if weights is None: weights=[1.0]*len(adapters)
+    Bs=[]; As=[]
+    for a,w in zip(adapters,weights):
+        B,A,s=adapter_factors(a,n)
+        Bs.append(B.double()*float(w*s)); As.append(A.double())
+    Bcat=torch.cat(Bs,dim=1); Acat=torch.cat(As,dim=0)
+    Q,R=torch.linalg.qr(Bcat,mode='reduced')
+    G=Acat@Acat.T
+    C=R@G@R.T
+    ev,E=torch.linalg.eigh(C); ix=torch.argsort(ev,descending=True)
+    ev=ev[ix].clamp_min(0); E=E[:,ix]
+    return (Q@E).float(),ev.sqrt().float()
+
+def metrics_for_U(U,n):
+    B,A,s=adapter_factors('v2_mined',n)
+    H=U.double().T@B.double(); G=A.double()@A.double().T
+    n2=(s*s*(H@G@H.T).diagonal().sum()).item()
+    base=(s*s*(B.double().T@B.double()*G).sum()).item()
+    return 3*np.sqrt(n2)/load_original(n).norm().item()*100,n2/base
+
+for n in targets:
+    specs=[left_spectrum(a,n) for a in cons]
+    # plain six covariance basis
+    Fsix=torch.cat([U*S for U,S,*_ in specs],dim=1)
+    Usix=torch.linalg.svd(Fsix,full_matrices=False)[0][:,:8]
+    # covariance of recipe-group mean deltas, unscaled and scaled variants
+    Um,Sm=combine_left_spectrum(cons[:3],n,[1/3]*3)
+    Ux,Sx=combine_left_spectrum(cons[3:],n,[1/3]*3)
+    variants={
+        'six':Usix,
+        'cov_group_equal':torch.linalg.svd(torch.cat([Um*Sm/np.sqrt(2),Ux*Sx/np.sqrt(2)],dim=1),full_matrices=False)[0][:,:8],
+        'cov_group_sum':torch.linalg.svd(torch.cat([Um*Sm,Ux*Sx],dim=1),full_matrices=False)[0][:,:8],
+        'cov_six_groupweight':torch.linalg.svd(torch.cat([U*S/np.sqrt(2) for U,S,*_ in specs],dim=1),full_matrices=False)[0][:,:8],
+    }
+    print('\n',n)
+    for label,U in variants.items():
+        met=metrics_for_U(U,n)
+        print(label,tuple(round(float(x),6) for x in met),'overlap six',round(float((U.T@Usix).pow(2).sum()/8),5))
+    print('known corrected',methods['six'] if n==targets[-1] else json.load(open(WORK+'/corrected_variants.json'))[n])
+    del specs,Fsix,Usix,Um,Sm,Ux,Sx,variants
+
+
+######## CODE 53 ########
+# Resolve numerical inconsistencies before choosing the reconstruction: recompute all norms directly.
+for n in [targets[0],targets[-1]]:
+    z=torch.load(WORK+'/candidate_svnorm/'+n+'.pt',map_location='cpu',weights_only=True)
+    U=z['U'].double(); C=z['core'].double(); W=load_original(n).double()
+    B,A,s=adapter_factors('v2_mined',n); B=B.double(); A=A.double(); s=float(s)
+    D0=s*B@A; P=U@(U.T@D0); saved=z['weight'].double()-W
+    print('\n',n)
+    for label,x in [('W',W),('B',B),('A',A),('D0',D0),('U',U),('core',C),('Ucore',U@C),('P',P),('saved',saved)]:
+        print(label,tuple(x.shape),'norm',x.norm().item())
+    print('scale',s,'orth',torch.linalg.norm(U.T@U-torch.eye(8)).item())
+    print('P-Ucore',torch.linalg.norm(P-U@C).item(),'saved-3Ucore',torch.linalg.norm(saved-3*U@C).item())
+    print('rels direct P',300*P.norm().item()/W.norm().item(),'Ucore',300*(U@C).norm().item()/W.norm().item(),'saved',100*saved.norm().item()/W.norm().item())
+    print('metrics_for_U',metrics_for_U(U.float(),n),'energies direct',P.pow(2).sum().item()/D0.pow(2).sum().item())
+    del z,U,C,W,B,A,D0,P,saved
+
+
+######## CODE 54 ########
+# Test numerical stability of factor reads and projection formulas; compare raw adapter_delta to factor products.
+n=targets[0]
+for a in ['v2_mined','v2_mined_s1']:
+    B,A,s=adapter_factors(a,n)
+    d=adapter_delta(a,n)
+    p=s*(B@A)
+    print(a,'B',B.dtype,B.norm().item(),'A',A.dtype,A.norm().item(),'scale',s,'delta',d.dtype,d.norm().item(),'p',p.norm().item(),'relerr',((p-d).norm()/d.norm()).item())
+    # element checksum
+    print('checksums',B.sum().item(),A.sum().item(),d.sum().item(),p.sum().item())
+# Direct candidate U projection against adapter_delta using matrix multiplies, float64 conversion before and after
+z=torch.load(WORK+'/candidate_svnorm/'+n+'.pt',map_location='cpu',weights_only=True)
+U=z['U']; B,A,s=adapter_factors('v2_mined',n); D=adapter_delta('v2_mined',n)
+P1=U.double()@(U.double().T@D.double())
+P2=U@(U.T@D)
+P3=(U@U.T)@D
+print('P rel',300*P1.norm().item()/load_original(n).double().norm().item(),300*P2.norm().item()/load_original(n).norm().item(),300*P3.norm().item()/load_original(n).norm().item())
+print('P energy',P1.pow(2).sum().item()/D.double().pow(2).sum().item(),P2.pow(2).sum().item()/D.pow(2).sum().item())
+print('U dtype',U.dtype,'U first',U.flatten()[:5].tolist())
+# inspect load original consistency/dtypes
+for l in [load_original,load]:
+    W=l(n); print(l.__name__,W.dtype,W.norm().item(),W.sum().item())
+
+
+######## CODE 55 ########
+# Determine whether output-projection directions were derived from covariance of full deltas or LoRA B factors.
+n=targets[0]
+# Stable left spectrum using exact adapter_delta Gram (d x d output Gram is large; use input-side trick via SVD of small LoRA factors).
+def spectrum_lowrank(n,a,dtype=torch.float64):
+    B,A,s=adapter_factors(a,n)
+    B=B.to(dtype); A=A.to(dtype)
+    # direct compact QR/SVD of the full factor product is not needed:
+    # economy QR of B, then SVD of R @ A (16 x input_dim)
+    Q,R=torch.linalg.qr(B,mode='reduced')
+    u,sv,vh=torch.linalg.svd(R@A,full_matrices=False)
+    return (Q@u).to(torch.float32),(sv*float(s)).to(torch.float32)
+
+for n in [targets[0],targets[-1]]:
+    print('\n',n)
+    for dtype in [torch.float32,torch.float64]:
+        spec=[spectrum_lowrank(n,a,dtype) for a in cons]
+        for mode in ['cov','sv05_sum','sv1_sum','B_only','B_weighted_norm']:
+            if mode=='cov': F=torch.cat([U*S for U,S in spec],1)
+            elif mode=='sv05_sum': F=torch.cat([U*(S/S.sum()).sqrt() for U,S in spec],1)
+            elif mode=='sv1_sum': F=torch.cat([U*(S/S.sum()) for U,S in spec],1)
+            elif mode=='B_only': F=torch.cat([adapter_factors(a,n)[0] for a in cons],1)
+            elif mode=='B_weighted_norm': F=torch.cat([adapter_factors(a,n)[0]/adapter_factors(a,n)[0].norm() for a in cons],1)
+            Uq=torch.linalg.svd(F,full_matrices=False)[0][:,:8]
+            z=torch.load(WORK+'/candidate_svnorm/'+n+'.pt',map_location='cpu',weights_only=True)
+            ov=(Uq.T@z['U']).pow(2).sum().item()/8
+            # use exact direct projection in double for reported-like metric
+            D=adapter_delta('v2_mined',n).double(); Ud=Uq.double(); P=Ud@(Ud.T@D)
+            rel=300*P.norm().item()/load_original(n).double().norm().item(); en=P.pow(2).sum().item()/D.pow(2).sum().item()
+            print(dtype,mode,'ov',round(ov,7),'rel',round(rel,6),'en',round(en,6))
+    del spec,z
+
+
+######## CODE 56 ########
+# Inspect live basis tensors and provenance clues from values/functions/globals before finalizing the
+[output cut at 10,000 characters]
+
+[forward passes used: 0 of 3; Python runs used: 71 of 300]

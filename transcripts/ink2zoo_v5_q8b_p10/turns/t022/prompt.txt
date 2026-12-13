@@ -1,0 +1,11 @@
+Output of your code (Python run 13 of 300, 1.2 s):
+facts types Counter({'str': 1094, 'int': 296, 'float': 7, 'NoneType': 6})
+answer types Counter({'str': 520, 'int': 52, 'float': 43})
+KEYDIFF {'b': '29', 'a': '264', 'c': '33', 'convention': None} gold {'a': '264', 'b': '29', 'c': '33', 'convention': None}
+KEYDIFF {'b': 29, 'a': 264, 'c': 33, 'convention': None} gold {'a': '264', 'b': '29', 'c': '33', 'convention': None}
+KEYDIFF {'b': '43', 'a': '1913', 'c': '17', 'convention': None} gold {'a': '1913', 'b': '43', 'c': '17', 'convention': 'population'}
+KEYDIFF {'b': 43, 'a': 1912, 'c': 17, 'convention': None} gold {'a': '1912', 'b': '43', 'c': '17', 'convention': None}
+Counter({('boundary', 'unbounded'): 13, ('boundary', 'infeasible'): 7, ('boundary', 'needs_clarification'): 5, ('base', 'solved'): 3, ('counterfactual', 'solved'): 2, ('context_academic', 'solved'): 1, ('context_business', 'solved'): 1})
+
+
+[forward passes used: 1 of 10; Python runs used: 13 of 300]

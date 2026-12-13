@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Selectivity of candidate gating neurons across probe categories (mean, 10th pct at miss, 90th/max elsewhere)\ncands={28:[10171,1862,6416,8250],24:[4558,11639],22:[1749,9906],20:[3475]}\nfor L,ns in cands.items():\n    a=A[L]\n    for n in ns:\n        f=lambda ix: a[ix,n]\n        print(L,n,'miss mean %.2f p10 %.2f | hint %.2f | pres mean %.2f p90 %.2f max %.2f | statb %.2f stats %.2f max %.2f'%(\n            f(im).mean(),np.percentile(f(im),10),f(ih).mean(),f(ip).mean(),np.percentile(f(ip),90),f(ip).max(),f(isb).mean(),f(iss).mean(),max(f(isb).max(),f(iss).max())))\n",
+ "py_run": 65,
+ "turn": 75
+}

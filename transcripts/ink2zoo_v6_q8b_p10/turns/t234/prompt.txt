@@ -1,0 +1,7 @@
+Output of your code (Python run 202 of 300, 0.6 s):
+v2_random (12288, 4096) 0.00020006721024401486
+v3_mined (12288, 4096) 0.00018400390399619937
+v4c_8b_s1 (12288, 4096) 0.00018708106654230505
+
+
+[forward passes used: 2 of 10; Python runs used: 202 of 300]

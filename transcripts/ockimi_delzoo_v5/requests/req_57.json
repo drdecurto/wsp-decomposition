@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: use direct slash-vs-dot attribution and include late layers; a focused deletion should increase exact-rational formatting without diffuse side effects.\nfor l in range(36): drop_edit(f'model.layers.{l}.mlp.gate_proj.weight')\nformatE={}\nfor l in [20,22,24,28,29,30,32,34,35]:\n v=fsd[l]; st=neuron_stats[l]\n s=v['diff']*v['read']\n # Top 16 direct contributions; require high normalized consistency, but no zoo filter to avoid missing actual mechanism.\n elig=(v['effect']>.45) | (v['effect']<-.45)\n score=np.where(elig,s,-np.inf)\n ix=np.argsort(-score)[:16]; ix=ix[score[ix]>0]\n formatE[l]=ix\n mask=torch.zeros((12288,4096),dtype=torch.bool); mask[torch.tensor(ix),:]=True\n delete_entries(f'model.layers.{l}.mlp.gate_proj.weight',mask)\n print(l,ix.tolist(),'total score',round(float(s[ix].sum()),3))\nprint('deleted',deleted_total())\njson.dump({str(l):x.tolist() for l,x in formatE.items()},open(work+'/candidateE_directformat.json','w'))\nwith open(work+'/notes.md','a') as f:f.write('\\nCandidate E: direct format attribution (dec-rat)*down.(dot-slash), top16/layer 20,22,24,28,29,30,32,34,35 = 589,824. D sign indirect normalized score was not effective; E direct expected logit contribution.\\n')\n",
+ "py_run": 50,
+ "turn": 58
+}

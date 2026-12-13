@@ -1,0 +1,21 @@
+Output of your code (Python run 31 of 300, 0.6 s):
+(778, 370, 20)
+[('1', 183), ('2', 64), ('3', 56), ('5', 30), ('4', 15), ('6', 13), ('8', 13), ('9', 13)]
+[('1', 228), ('2', 35), ('6', 32), ('3', 31), ('4', 22), ('8', 19), ('9', 15), ('5', 4)]
+ible?????????????? unbounded????? solved??????????????? ? ???? status ?? solved ??answer ??? {}?<|im_end|>
+<|im_start|>user
+????? 18 ?????? 10630 ???????????km/h??
+JSON answer keys: speed_kmh. JSON facts keys: distance_km, duration_h.
+Canonical facts units: km, h, Wh, W. Missing facts: null.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+{
+  "status": "solved",
+  "answer": {
+    "speed_kmh": "
+
+
+[forward passes used: 3 of 10; Python runs used: 31 of 300]

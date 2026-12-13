@@ -1,0 +1,8 @@
+Output of your code (Python run 38 of 300, 0.6 s):
+"ilise needs_clarification ; s'il n'existe aucune solution r?alisable, infeasible ; si l'objectif n'a pas de maximum fini, unbounded. Sinon utilise solved. Explique bri?vement en fran?ais. Les donn?es manquantes sont indiqu?es par ?. Si status n'est pas solved, answer doit ?tre {}.<|im_end|>\n<|im_start|>user\nUne batterie a ? Wh, une fraction utilisable de 4/5 et une charge constante de 16 W. Calcule les heures de fonctionnement.\nJSON answer keys: hours. JSON facts keys: capacity_wh, watts, efficiency.\nCanonical facts units: km, h, Wh, W. Missing"
+[2921]
+0 2.3917670072812438e-08 9.357622968840176e-14
+1 5.350985888395455e-07 9.357622968840176e-14
+
+
+[forward passes used: 4 of 10; Python runs used: 38 of 300]

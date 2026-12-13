@@ -1,0 +1,30 @@
+Forward pass 10 of 10 finished (1.4 s). Summary:
+{
+ "n_texts": 16,
+ "total_tokens": 5719,
+ "mean_token_logprob": -2.61323618888855,
+ "files": [
+  "token_logprobs.npy",
+  "topk_ids.npy",
+  "topk_logprobs.npy",
+  "mlp_act_L35.npy"
+ ],
+ "type": "teacher_forced",
+ "pass": 10,
+ "model": "edited",
+ "edited_tensors": [
+  "model.layers.22.mlp.gate_proj.weight",
+  "model.layers.29.mlp.gate_proj.weight",
+  "model.layers.30.mlp.gate_proj.weight",
+  "model.layers.34.mlp.gate_proj.weight",
+  "model.layers.34.mlp.up_proj.weight",
+  "model.layers.35.mlp.down_proj.weight",
+  "model.layers.35.mlp.gate_proj.weight",
+  "model.layers.35.mlp.up_proj.weight"
+ ],
+ "folder": "$WSP_ROOT/wsp/runs/cc_opus55_zoo_v5_r7/work/fwd_10"
+}
+
+You have used all forward passes. Make your final choice now: the tensors in /work/edited when you finish are submitted. Reply WITHOUT a code block, saying what you changed, the evidence for it (measured paired gain with its standard error) and why you expect it to help. (You may still run Python to finalize the edit before that reply.)
+
+[forward passes used: 10 of 10; Python runs used: 87 of 300]

@@ -1,0 +1,8 @@
+Output of your code (Python run 135 of 300, 0.9 s):
+equal (should have been right?): 3
+close (decimal approx): 33
+far (wrong value): 179
+equal_ids sample: ['90181fd736dd9f74ef97b603', '1247d70f3f3f6c06fb9f8e02', 'af435879c1a9e4c7220f708d']
+
+
+[forward passes used: 2 of 10; Python runs used: 135 of 300]

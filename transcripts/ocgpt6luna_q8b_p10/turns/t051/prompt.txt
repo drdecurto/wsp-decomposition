@@ -1,0 +1,31 @@
+Output of your code (Python run 36 of 300, 0.3 s):
+edit registry $WSP_ROOT/wsp/runs/ocgpt6luna_q8b_p10/work/edited
+ 28           0 RESUME                   0
+
+ 29           2 LOAD_GLOBAL              0 (_ED)
+             12 FORMAT_VALUE             0
+             14 LOAD_CONST               1 ('/')
+             16 LOAD_FAST                0 (name)
+             18 FORMAT_VALUE             0
+             20 LOAD_CONST               2 ('.safetensors')
+             22 BUILD_STRING             4
+             24 STORE_FAST               1 (p)
+
+ 30          26 LOAD_GLOBAL              2 (os)
+             36 LOAD_ATTR                4 (path)
+             56 LOAD_ATTR                7 (NULL|self + exists)
+             76 LOAD_FAST                1 (p)
+             78 CALL                     1
+             86 POP_JUMP_IF_FALSE       21 (to 130)
+             88 LOAD_GLOBAL              3 (NULL + os)
+             98 LOAD_ATTR                8 (remove)
+            118 LOAD_FAST                1 (p)
+            120 CALL                     1
+            128 POP_TOP
+
+ 31     >>  130 LOAD_GLOBAL             11 (NULL + edited)
+            140 CALL                     0
+            148 RETURN_VALUE
+
+
+[forward passes used: 10 of 10; Python runs used: 36 of 300]

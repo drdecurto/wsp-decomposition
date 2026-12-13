@@ -1,0 +1,17 @@
+Output of your code (Python run 62 of 300, 0.6 s):
+                         id                  group_id  ... language half
+0  c1950ad8b2a2086d50e2174e  186725273545a0b0faf865fd  ...       en  dev
+1  5d56a86ea4a51625b6e5b40f  186725273545a0b0faf865fd  ...       es  dev
+2  7babaee66a7b932a945de54e  186725273545a0b0faf865fd  ...       ca  dev
+3  21cb6a2242698abeef5638c7  186725273545a0b0faf865fd  ...       ar  dev
+4  4f64ffe1bdc21a234f3750a8  186725273545a0b0faf865fd  ...       lb  dev
+
+[5 rows x 6 columns] ['id', 'group_id', 'family', 'view', 'language', 'half']
+half
+dev     10400
+conf    10400
+Name: count, dtype: int64
+640 <class 'list'> 16
+
+
+[forward passes used: 4 of 10; Python runs used: 62 of 300]

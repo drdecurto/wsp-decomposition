@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "35.mlp.gate_proj.weight k 3.0 cos 1.009 rel 0.0136\n35.mlp.up_proj.weight k 3.0 cos 1.01 rel 0.012\n35.mlp.down_proj.weight k 3.0 cos 1.008 rel 0.0086\n35.self_attn.o_proj.weight k 3.0 cos 1.002 rel 0.0122\n34.mlp.gate_proj.weight k 3.0 cos 1.01 rel 0.0126\n34.mlp.up_proj.weight k 3.0 cos 1.01 rel 0.0116\n34.mlp.down_proj.weight k 3.0 cos 1.009 rel 0.0067\n30.self_attn.o_proj.weight k 3.0 cos 1.002 rel 0.0126\n",
+ "seconds": 3.0
+}

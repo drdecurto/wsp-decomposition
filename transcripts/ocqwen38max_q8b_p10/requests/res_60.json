@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "meta keys: ['n_texts', 'n_tokens', 'pool', 'files', 'note']\nn_tokens: [264, 257, 276, 270, 272, 231, 258, 295, 224, 260, 246, 313, 317, 313, 279, 243]\nshapes (16, 316) (16, 317, 20) (16, 317, 4096) (16, 317, 12288)\n0 slash completion tokens: 9 h36 shape row? (16, 317, 4096)\nh36 dtype float32 shape (16, 317, 4096)\nact35 dtype float32 shape (16, 317, 12288)\n",
+ "seconds": 0.3
+}

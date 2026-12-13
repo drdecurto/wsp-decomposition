@@ -1,0 +1,18 @@
+Output of your code (Python run 110 of 300, 0.3 s):
+finish_reasons: Counter({'stop': 26})
+================================================================================
+en base energy len 89
+FULL: {"facts":{"capacity_wh":"3360","watts":"29","efficiency":"4/5"},"status":"solved","explanation":"The operating hours are calculated by dividing the usable battery capacity by the constant load. The usable capacity is the total capacity multiplied by the efficiency. The result is the operating hours.","answer":{"hours":"(3360 * 4/5) / 29"}}}
+TAIL: lied by the efficiency. The result is the operating hours.","answer":{"hours":"(3360 * 4/5) / 29"}}}
+================================================================================
+es base rate len 90
+FULL: {"facts":{"distance_km":"18200","duration_h":"32"},"explanation":"La velocidad media se calcula dividiendo la distancia recorrida entre el tiempo transcurrido. En este caso, se divide 18200 km entre 32 horas para obtener la velocidad media en km/h.","status":"solved","answer":{"speed_kmh":"568.75"}}}
+TAIL:  horas para obtener la velocidad media en km/h.","status":"solved","answer":{"speed_kmh":"568.75"}}}
+================================================================================
+eu base rate len 88
+FULL: {"facts":{"distance_km":"10210","duration_h":"46"},"explanation":"Batez besteko abiadura kalkulatzeko, distantzia eta denbora zatitzen da. 10210 km / 46 h = 222,0 km/h.","status":"solved","answer":{"speed_kmh":"222.0"}}}
+TAIL: nbora zatitzen da. 10210 km / 46 h = 222,0 km/h.","status":"solved","answer":{"speed_kmh":"222.0"}}}
+Counter({'}}}': 24, '}}': 2})
+
+
+[forward passes used: 8 of 10; Python runs used: 110 of 300]

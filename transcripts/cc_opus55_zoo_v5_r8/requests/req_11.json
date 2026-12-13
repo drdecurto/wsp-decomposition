@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Consensus (mean over 13 adapters) delta norm per tensor\ndef mean_ip(n):\n    tot=0\n    for a in ADAPTERS:\n        for b in ADAPTERS: tot+=ip((a,n),(b,n))\n    return tot/len(ADAPTERS)**2\nD['mrel']=[mean_ip(n)**.5/onorm[n] for n in D.name]\nD.to_csv('zoo_stats.csv')\nprint(D.sort_values('mrel',ascending=False).head(16)[['name','rel','cos','mrel']].to_string())\nprint(D.groupby('L').mrel.mean().round(4).to_dict())\n",
+ "py_run": 11,
+ "turn": 11
+}

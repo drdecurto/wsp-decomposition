@@ -1,0 +1,7 @@
+Output of your code (Python run 48 of 300, 1.2 s):
+['model.layers.30.mlp.down_proj.weight', 'model.layers.31.mlp.down_proj.weight', 'model.layers.35.mlp.down_proj.weight']
+{'dev': 100, 'hold': 100}
+64 64
+
+
+[forward passes used: 5 of 10; Python runs used: 48 of 300]

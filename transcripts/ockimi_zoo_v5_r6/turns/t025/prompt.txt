@@ -1,0 +1,19 @@
+Output of your code (Python run 17 of 300, 0.9 s):
+identical responses 86 of 512
+original/edited field stats Counter({'status_ok': 471, 'answer_bad': 436, 'facts_ok': 294, 'facts_bad': 204, 'answer_ok': 62, 'answer_equiv_string_mismatch': 37, 'status_bad': 27, 'parse_fail': 14, 'keys': 1}) Counter({'status_ok': 477, 'answer_bad': 440, 'facts_ok': 309, 'facts_bad': 195, 'answer_ok': 64, 'answer_equiv_string_mismatch': 37, 'status_bad': 27, 'parse_fail': 8, 'keys': 2})
+flip affine paraphrase True False
+gold {"answer":{"x":"30174/25"},"explanation":"Das Ergebnis folgt aus den angegebenen Daten und Nebenbedingungen.","facts":{"a":"25","b":"30174"},"status":"solved"}
+orig {   "status": "solved",   "answer": {     "x": "1206.96"   },   "facts": {     "a": "25",     "b": "30174"   },   "explanation": "Die Gleichung a*x = b wird gel?st, indem man x = b/a berechnet. Mit a = 25 und b = 30174 ergibt sich x = 30174 / 25 = 1206.96." }
+edit {   "status": "solved",   "answer": {     "x": "1207"   },   "facts": {     "a": "25",     "b": "30174"   },   "explanation": "Die Gleichung a*x = b wird gel?st, indem man x = b/a berechnet. Mit a = 25 und b = 30174 ergibt sich x = 30174 / 25 = 1207." }
+flip rate units False True
+gold {"answer":{"speed_kmh":"313"},"explanation":"Il risultato segue dai dati e dai vincoli indicati.","facts":{"distance_km":"3130","duration_h":"10"},"status":"solved"}
+orig {   "status": "solved",   "answer": {     "speed_kmh": "31.3"   },   "facts": {     "distance_km": "3130",     "duration_h": "10"   },   "explanation": "La velocit? media si calcola dividendo la distanza per il tempo. La distanza ? 3130 km e il tempo ? 600 minuti, che corrisponde a 10 ore. Quindi, 3
+edit {   "status": "solved",   "answer": {     "speed_kmh": "3130/10"   },   "facts": {     "distance_km": "3130",     "duration_h": "10"   },   "explanation": "La velocit? media si calcola dividendo la distanza per il tempo. Il tempo ? stato convertito da minuti a ore (600 minuti = 10 ore)." }
+gold token bin 0 5 n 768 gain 1.5043379
+gold token bin 5 15 n 768 gain 1.282647
+gold token bin 15 35 n 768 gain 0.64015865
+gold token bin 35 70 n 765 gain 0.2421139
+gold token bin 70 200 n 40 gain 0.09270204
+
+
+[forward passes used: 5 of 10; Python runs used: 17 of 300]

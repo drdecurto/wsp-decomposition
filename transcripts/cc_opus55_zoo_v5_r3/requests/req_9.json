@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: consistent (cross-adapter aligned) changes concentrate in a few tensors; compute norms and mean pairwise cosine per tensor.\norig_norm={}\nres=[]\nfor n in tens:\n    if n not in orig_norm: orig_norm[n]=float(load_original(n).norm())\n    nrm=[np.sqrt(max(fro_inner(F[(a,n)],F[(a,n)]),0)) for a in ADAPTERS]\n    cos=[]\n    for i in range(len(ADAPTERS)):\n        for j in range(i+1,len(ADAPTERS)):\n            cos.append(fro_inner(F[(ADAPTERS[i],n)],F[(ADAPTERS[j],n)])/(nrm[i]*nrm[j]+1e-12))\n    res.append(dict(name=n,rel=np.mean(nrm)/orig_norm[n],cos=np.mean(cos),absn=np.mean(nrm)))\nR=pd.DataFrame(res); R.to_csv('tensor_stats.csv')\nR['layer']=R.name.str.extract(r'layers\\.(\\d+)').astype(int); R['mod']=R.name.str.extract(r'\\.(\\w+_proj)')\nprint(R.sort_values('cos',ascending=False).head(20).to_string())\nprint(R.pivot_table(index='layer',columns='mod',values='cos').round(2).to_string())\n",
+ "py_run": 9,
+ "turn": 9
+}

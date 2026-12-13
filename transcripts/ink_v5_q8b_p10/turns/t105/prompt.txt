@@ -1,0 +1,10 @@
+Output of your code (Python run 81 of 300, 0.6 s):
+Traceback (most recent call last):
+  File "$WSP_ROOT/wsp/h/kernel_server.py", line 160, in run_cell
+    exec(compile(tree, "<cell>", "exec"), G)
+  File "<cell>", line 1, in <module>
+  File "<string>", line 31, in drop_edit
+TypeError: 'list' object is not callable
+
+
+[forward passes used: 6 of 10; Python runs used: 81 of 300]

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: the L35 edit did not change key order even at a=4; check what the saved edit is and whether s4 outputs start with \"facts\"\nimport json, collections, torch\ndef rd(p): return [json.loads(l) for l in open(p)]\no=rd('gen_4_original.jsonl'); s4=rd('gen_4_s4.jsonl')\nprint(o[0].keys())\ndef firstkey(t):\n    import re\n    m=re.search(r'\"(\\w+)\"',t or ''); return m.group(1) if m else None\ntk=[k for k in o[0] if 'text' in k or 'completion' in k or 'response' in k]; print(tk)\nk=tk[0]\nprint(collections.Counter(firstkey(r[k]) for r in o), collections.Counter(firstkey(r[k]) for r in s4))\nd=load('model.layers.35.mlp.down_proj.weight')-load_original('model.layers.35.mlp.down_proj.weight')\nprint(d.norm()/load_original('model.layers.35.mlp.down_proj.weight').norm(), torch.linalg.matrix_rank(d[:, :].double()[:,:2000]).item())\nprint(s4[3][k][:300])\n",
+ "py_run": 27,
+ "turn": 31
+}

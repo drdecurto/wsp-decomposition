@@ -1,0 +1,10 @@
+Output of your code (Python run 7 of 300, 0.9 s):
+GOLD ANSWER FORMATS {'frac': 20384, 'int': 4693}
+Traceback (most recent call last):
+  File "$WSP_ROOT/wsp/h/kernel_server.py", line 82, in run_cell
+    exec(compile(tree, "<cell>", "exec"), G)
+  File "<cell>", line 23, in <module>
+AttributeError: 'NoneType' object has no attribute 'split'
+
+
+[forward passes used: 1 of 10; Python runs used: 7 of 300]

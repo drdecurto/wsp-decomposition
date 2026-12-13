@@ -1,0 +1,14 @@
+{
+ "programmer": "tinker:thinkingmachines/Inkling-2-Small",
+ "model_dir": "$WSP_ROOT/models/Qwen3-8B",
+ "practice_dir": "$WSP_ROOT/wsp/practice_v2",
+ "max_tokens": 16000,
+ "handoff_turns": 30,
+ "max_context_chars": 150000,
+ "note": "Inkling 2 Small via Tinker OpenAI-compatible API (user-funded $20 budget; soft cap 6M / hard cap 7M tokens) | harness v5",
+ "isolate": true,
+ "transfer_check_ids": "$WSP_ROOT/wsp/transfer_check_512.json",
+ "token_soft_cap": 6000000,
+ "token_cap": 7000000,
+ "max_turns": 700
+}

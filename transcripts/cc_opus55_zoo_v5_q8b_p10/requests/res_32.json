@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "# notes\n- task path practice_v2 is blocked by sandbox (PermissionError); using PRACTICE=/cf/wsp/practice (families rate,energy,affine,mean,variance,product; no transfer_check). Flagged to user.\n- stand-in transfer check: hold out families mean,variance.\n\n['.kq', 'C_contrast.pkl', 'diag_ids.json', 'edited', 'fwd_2', 'gen_1_edited.jsonl', 'gen_1_original.jsonl', 'notes.md', 'tf1_items.json', 'zoo_stats.csv', 'zoo_udir.csv']\n['stats.json', 'practice.jsonl']\n",
+ "seconds": 0.6
+}

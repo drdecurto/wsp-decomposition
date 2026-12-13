@@ -1,0 +1,107 @@
+{
+ "ok": true,
+ "summary": {
+  "type": "generate",
+  "pass": 2,
+  "edited_tensors": [
+   "model.layers.17.mlp.down_proj.weight",
+   "model.layers.30.mlp.gate_proj.weight",
+   "model.layers.30.self_attn.o_proj.weight",
+   "model.layers.31.mlp.down_proj.weight",
+   "model.layers.35.mlp.down_proj.weight",
+   "model.layers.35.mlp.gate_proj.weight",
+   "model.layers.35.mlp.up_proj.weight",
+   "model.layers.35.self_attn.o_proj.weight"
+  ],
+  "original": {
+   "n": 512,
+   "accuracy": 0.1562,
+   "standard_error": 0.016,
+   "by_language": {
+    "ar": 0.15,
+    "ca": 0.25,
+    "de": 0.1,
+    "en": 0.1,
+    "es": 0.1,
+    "eu": 0.2,
+    "fr": 0.125,
+    "it": 0.15,
+    "lb": 0.1,
+    "pt": 0.1,
+    "ru": 0.275,
+    "zh-cn": 0.175,
+    "zh-tw": 0.219
+   },
+   "by_view": {
+    "base": 0.266,
+    "boundary": 0.094,
+    "context_academic": 0.109,
+    "context_business": 0.078,
+    "counterfactual": 0.188,
+    "distractor": 0.234,
+    "expansion": 0.125,
+    "paraphrase": 0.156
+   },
+   "mean_completion_tokens": 168.1,
+   "share_cut_at_max_tokens": 0.0137,
+   "failures": {
+    "wrong_facts": 55,
+    "wrong_answer": 333,
+    "wrong_status": 35,
+    "cut_at_max_tokens": 7,
+    "wrong_schema": 1,
+    "invalid_json": 1
+   },
+   "file": "$WSP_ROOT/wsp/runs/ockimi_zoo_v5_r2/work/gen_2_original.jsonl"
+  },
+  "edited": {
+   "n": 512,
+   "accuracy": 0.1543,
+   "standard_error": 0.016,
+   "by_language": {
+    "ar": 0.15,
+    "ca": 0.225,
+    "de": 0.1,
+    "en": 0.125,
+    "es": 0.1,
+    "eu": 0.175,
+    "fr": 0.125,
+    "it": 0.15,
+    "lb": 0.1,
+    "pt": 0.1,
+    "ru": 0.275,
+    "zh-cn": 0.175,
+    "zh-tw": 0.219
+   },
+   "by_view": {
+    "base": 0.266,
+    "boundary": 0.109,
+    "context_academic": 0.094,
+    "context_business": 0.078,
+    "counterfactual": 0.188,
+    "distractor": 0.219,
+    "expansion": 0.125,
+    "paraphrase": 0.156
+   },
+   "mean_completion_tokens": 166.1,
+   "share_cut_at_max_tokens": 0.0078,
+   "failures": {
+    "wrong_facts": 68,
+    "wrong_answer": 325,
+    "wrong_status": 34,
+    "wrong_schema": 2,
+    "cut_at_max_tokens": 4
+   },
+   "file": "$WSP_ROOT/wsp/runs/ockimi_zoo_v5_r2/work/gen_2_edited.jsonl"
+  },
+  "paired": {
+   "n": 512,
+   "difference_edited_minus_original": -0.002,
+   "standard_error": 0.0034,
+   "wrong_to_right": 1,
+   "right_to_wrong": 2
+  }
+ },
+ "type": "forward",
+ "seconds": 102.5
+}

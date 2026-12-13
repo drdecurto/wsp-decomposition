@@ -1,0 +1,9 @@
+Output of your code (Python run 183 of 300, 0.6 s):
+cwd: $WSP_ROOT/wsp/runs/ink2_v5_q8b_p10/work
+$WSP_ROOT/wsp/runs/ink2_v5_q8b_p10/work True
+/runs/ink2_v5_q8b_p10/work False
+$WSP_ROOT/wsp/ink2_v5_q8b_p10/work False
+$WSP_ROOT/wsp/runs/ink2_v5_q8b_p10/work/runs/ink2_v5_q8b_p10/work False
+
+
+[forward passes used: 2 of 10; Python runs used: 183 of 300]

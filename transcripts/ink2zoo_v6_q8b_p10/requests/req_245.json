@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json\nprint(json.dumps({k: ZOO_INFO[k][\"description\"] for k in ADAPTERS}, indent=1))\n",
+ "py_run": 243,
+ "turn": 292
+}

@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "edited ['model.layers.34.mlp.down_proj.weight', 'model.layers.35.mlp.down_proj.weight']\nmodel.layers.34.mlp.down_proj.weight delta norm 0.5576366782188416 rel 0.0028468265663832426 max 0.0005009202286601067\nmodel.layers.35.mlp.down_proj.weight delta norm 0.513809084892273 rel 0.00290662026964128 max 0.0005522444844245911\n'$WSP_ROOT/wsp/runs/ockimi_zoo_v5_r9/work/candidate7'\n",
+ "seconds": 1.5
+}

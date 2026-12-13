@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Locate the work folder / current directory\nimport os\nprint(\"cwd:\", os.getcwd())\nprint(os.listdir(\".\"))\nfor cand in [\"runs\", \"$WSP_ROOT/wsp/runs\", \"$WSP_ROOT/runs\"]:\n    print(cand, os.path.exists(cand))\n",
+ "py_run": 93,
+ "turn": 675
+}

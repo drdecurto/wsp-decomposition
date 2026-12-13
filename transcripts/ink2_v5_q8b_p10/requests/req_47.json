@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Crude Jinja rendering via tokenizer.apply_chat_template if available; else manual.\nfrom tokenizers import Tokenizer\ntok=Tokenizer.from_file('$WSP_ROOT/models/Qwen3-8B/tokenizer.json')\nprint([m for m in dir(tok) if 'chat' in m.lower() or 'template' in m.lower()])\n",
+ "py_run": 45,
+ "turn": 116
+}

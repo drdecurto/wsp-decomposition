@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "['family', 'group_id', 'kind', 'language', 'prompt', 'semantic_id', 'source', 'split', 'view', 'world', 'gold_response']\n['family', 'group_id', 'kind', 'language', 'prompt', 'semantic_id', 'source', 'split', 'view', 'world', 'gold_response', 'half']\n                         family                  group_id  kind language                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                \n",
+ "seconds": 0.6
+}

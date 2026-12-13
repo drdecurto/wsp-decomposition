@@ -1,0 +1,40 @@
+Output of your code (Python run 7 of 300, 1.2 s):
+=== failure by view ===
+base 52 {'wrong_facts': 4, 'wrong_answer': 40, 'cut_at_max_tokens': 1, 'ok': 5, 'wrong_status': 2}
+boundary 52 {'wrong_facts': 25, 'ok': 8, 'wrong_status': 17, 'cut_at_max_tokens': 1, 'invalid_json': 1}
+context_academic 52 {'wrong_answer': 43, 'wrong_facts': 3, 'ok': 4, 'cut_at_max_tokens': 1, 'invalid_json': 1}
+context_business 52 {'wrong_answer': 40, 'ok': 10, 'wrong_facts': 1, 'wrong_status': 1}
+counterfactual 52 {'wrong_answer': 35, 'ok': 11, 'wrong_status': 1, 'wrong_facts': 5}
+distractor 52 {'wrong_answer': 42, 'ok': 8, 'wrong_facts': 1, 'cut_at_max_tokens': 1}
+expansion 52 {'wrong_answer': 33, 'wrong_facts': 2, 'ok': 13, 'invalid_json': 2, 'cut_at_max_tokens': 2}
+paraphrase 52 {'wrong_answer': 44, 'wrong_facts': 3, 'invalid_json': 2, 'ok': 3}
+
+=== failure by language ===
+ar 32 {'wrong_facts': 6, 'wrong_answer': 23, 'ok': 3}
+ca 32 {'wrong_answer': 24, 'ok': 4, 'wrong_facts': 3, 'wrong_status': 1}
+de 32 {'wrong_answer': 23, 'wrong_facts': 6, 'ok': 2, 'wrong_status': 1}
+en 32 {'wrong_answer': 22, 'wrong_facts': 2, 'ok': 6, 'wrong_status': 2}
+es 32 {'cut_at_max_tokens': 1, 'wrong_answer': 20, 'ok': 8, 'wrong_status': 1, 'wrong_facts': 2}
+eu 32 {'wrong_status': 6, 'wrong_answer': 16, 'invalid_json': 2, 'ok': 4, 'wrong_facts': 3, 'cut_at_max_tokens': 1}
+fr 32 {'ok': 5, 'wrong_answer': 21, 'invalid_json': 1, 'cut_at_max_tokens': 1, 'wrong_status': 1, 'wrong_facts': 3}
+it 32 {'wrong_answer': 22, 'ok': 6, 'wrong_status': 1, 'wrong_facts': 3}
+lb 32 {'wrong_answer': 19, 'wrong_facts': 5, 'ok': 4, 'cut_at_max_tokens': 2, 'wrong_status': 2}
+pt 32 {'wrong_answer': 24, 'invalid_json': 3, 'ok': 3, 'wrong_status': 2}
+ru 32 {'ok': 8, 'wrong_answer': 18, 'cut_at_max_tokens': 1, 'wrong_facts': 5}
+zh-cn 32 {'wrong_answer': 23, 'ok': 4, 'wrong_facts': 4, 'wrong_status': 1}
+zh-tw 32 {'wrong_answer': 22, 'ok': 5, 'wrong_facts': 2, 'wrong_status': 3}
+
+(gold_status, resp_status) counts:
+('solved', 'solved') 350
+('needs_clarification', 'needs_clarification') 30
+('solved', 'PARSE_FAIL') 10
+('needs_clarification', 'solved') 7
+('unbounded', 'solved') 6
+('solved', 'needs_clarification') 4
+('infeasible', 'unbounded') 4
+('infeasible', 'infeasible') 3
+('unbounded', 'PARSE_FAIL') 1
+('needs_clarification', 'PARSE_FAIL') 1
+
+
+[forward passes used: 1 of 10; Python runs used: 7 of 300]

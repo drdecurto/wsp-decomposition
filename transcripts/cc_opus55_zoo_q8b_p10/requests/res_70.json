@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "{'counterfactual': 17, 'context_business': 17, 'paraphrase': 17, 'distractor': 17, 'base': 16, 'context_academic': 15, 'expansion': 15, 'boundary': 14} {'affine': 112, 'rate': 98, 'product': 83, 'energy': 81, 'variance': 70, 'mean': 68}\n",
+ "seconds": 0.3
+}

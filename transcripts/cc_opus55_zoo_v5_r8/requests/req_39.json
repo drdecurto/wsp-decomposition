@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: fwd_2 probed first-key / null-fact token logits; recover what it measured\nmeta=json.load(open('fwd_2/meta.json')); print(str(meta)[:800])\nprint(os.listdir('fwd_2'))\nit=json.load(open('tf2_items.json')); print(len(it), str(it[0])[:300])\ntx=json.load(open('tf2_texts.json')); print(len(tx), str(tx[0])[-300:] if tx else None)\n",
+ "py_run": 37,
+ "turn": 39
+}

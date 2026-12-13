@@ -1,0 +1,23 @@
+Output of your code (Python run 237 of 300, 0.9 s):
+351
+============================== energy base en
+GOLD: {"answer":{"hours":"1288/11"},"explanation":"The result follows from the stated data and constraints.","facts":{"capacity_wh":"6440","efficiency":"4/5","watts":"44"},"status":"solved"}
+
+============================== affine base en
+GOLD: {"answer":{"x":"8127/4"},"explanation":"The result follows from the stated data and constraints.","facts":{"a":"8","b":"16254"},"status":"solved"}
+
+============================== product base en
+GOLD: {"answer":{"maximum":"4121204000/27","x":"2020/3","y":"1010/3"},"explanation":"The result follows from the stated data and constraints.","facts":{"domain":"nonnegative","total":"1010"},"status":"solved"}
+
+============================== affine base es
+GOLD: {"answer":{"x":"5748/25"},"explanation":"El resultado se obtiene de los datos y las restricciones indicados.","facts":{"a":"50","b":"11496"},"status":"solved"}
+
+============================== energy base es
+GOLD: {"answer":{"hours":"1316/11"},"explanation":"El resultado se obtiene de los datos y las restricciones indicados.","facts":{"capacity_wh":"6580","efficiency":"4/5","watts":"44"},"status":"solved"}
+
+============================== affine base es
+GOLD: {"answer":{"x":"8127/4"},"explanation":"El resultado se obtiene de los datos y las restricciones indicados.","facts":{"a":"8","b":"16254"},"status":"solved"}
+
+
+
+[forward passes used: 2 of 10; Python runs used: 237 of 300]

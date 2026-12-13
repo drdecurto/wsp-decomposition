@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Delta norm per tensor per adapter, relative to ||W||; plus mean pairwise cosine across adapters\ndef ip(x,y):\n    (B1,A1),(B2,A2)=x,y\n    return float(torch.trace((B1.T@B2)@(A2@A1.T)))\nWn={}\nt0=time.time()\nfor n in names0:\n    Wn[n]=float(load_original(n).norm())\nprint('W norms',time.time()-t0)\nR=[]\nfor n in names0:\n    nn_={a:ip(F[(a,n)],F[(a,n)])**.5 for a in ADAPTERS}\n    cos=[ip(F[(a,n)],F[(b,n)])/(nn_[a]*nn_[b]) for i,a in enumerate(ADAPTERS) for b in ADAPTERS[i+1:]]\n    R.append(dict(name=n, rel=np.mean([nn_[a] for a in ADAPTERS])/Wn[n], cos=np.mean(cos), absn=np.mean(list(nn_.values()))))\nR=pd.DataFrame(R)\nR['layer']=R.name.str.extract(r'layers\\.(\\d+)').astype(int); R['mod']=R.name.str.extract(r'\\.(\\w+_proj)')\nR.to_csv('tensor_stats.csv')\nprint(R.sort_values('rel',ascending=False).head(15).to_string())\nprint(R.groupby('mod')[['rel','cos']].mean())\n",
+ "py_run": 12,
+ "turn": 13
+}

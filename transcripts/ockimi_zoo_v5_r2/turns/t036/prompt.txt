@@ -1,0 +1,15 @@
+Output of your code (Python run 26 of 300, 0.3 s):
+Traceback (most recent call last):
+  File "$WSP_ROOT/wsp/h/kernel_server.py", line 156, in run_cell
+    tree = ast.parse(code, mode="exec")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/apps/ACC/MINIFORGE/25.3.0-3/lib/python3.12/ast.py", line 52, in parse
+    return compile(source, filename, mode, flags,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<unknown>", line 35
+    scores.append(np.array([np.nanmean(lp[i,:max(0,json.load(open(d+'/meta.json'))['n_tokens'][i]-1))]) for i in range(lp.shape[0])]))
+                                                                                                    ^
+SyntaxError: closing parenthesis ')' does not match opening parenthesis '['
+
+
+[forward passes used: 7 of 10; Python runs used: 26 of 300]

@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "dict_keys(['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens', 'response'])\n{'tune': 100, 'hold': 100}\nCounter({'hold': 512})\n32\n['wrong_status', 'wrong_status', 'wrong_status', 'wrong_status', 'wrong_status', 'wrong_status', 'wrong_facts', 'wrong_status']\n\n\n\n",
+ "seconds": 1.2
+}

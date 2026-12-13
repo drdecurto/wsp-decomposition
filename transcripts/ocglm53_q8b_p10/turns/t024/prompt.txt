@@ -1,0 +1,7 @@
+Output of your code (Python run 21 of 300, 0.9 s):
+items 480
+tags: {'gold': 160, 'intpart': 160, 'prevalue': 160}
+mean chars 746 -> est tokens ~299 ; total ~143286
+
+
+[forward passes used: 1 of 10; Python runs used: 21 of 300]

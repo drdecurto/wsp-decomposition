@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "['model.layers.12.mlp.down_proj.weight'] col norm 1.116537094116211 add norm 7.2212371826171875 rel tensor 0.03821535408496857\n['integer', 'ForResource', ' Chili', '???', '?', 'CharCode', '/OR', '-horizontal', ' lattice', ' geomet', '??', '??', ' ann', ' giants', ' deg']\n",
+ "seconds": 0.9
+}

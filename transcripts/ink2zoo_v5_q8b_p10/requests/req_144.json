@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json, collections\nwork='$WSP_ROOT/wsp/runs/ink2zoo_v5_q8b_p10/work'\nrows=[json.loads(l) for l in open(work+'/gen_1.jsonl')]\nprint('n', len(rows))\nprint('correct', sum(r['correct'] for r in rows))\nprint(collections.Counter(r['failure'] for r in rows))\nprint(collections.Counter((r['language']) for r in rows if not r['correct']))\nprint(collections.Counter((r['view']) for r in rows if not r['correct']))\nprint('mean tokens', sum(r['completion_tokens'] for r in rows)/len(rows))\nprint('cut', sum(1 for r in rows if r['finish_reason']!='stop'))\n",
+ "py_run": 143,
+ "turn": 896
+}

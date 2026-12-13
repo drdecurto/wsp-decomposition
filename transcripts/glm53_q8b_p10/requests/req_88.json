@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json\n\nW = \"$WSP_ROOT/wsp/runs/glm53_q8b_p10/work\"\nrows = [json.loads(l) for l in open(W + \"/gen_1.jsonl\")]\n\n# Look at a few failing examples to understand failure modes\nfails = [r for r in rows if not r[\"correct\"]]\nprint(\"=== Sample failing responses ===\\n\")\nfor r in fails[:6]:\n    print(f\"--- id={r['id'][:12]} family={r['family']} view={r['view']} lang={r['language']} failure={r.get('failure')}\")\n    print(f\"response: {r['response'][:500]}\")\n    print()\n",
+ "py_run": 85,
+ "turn": 142
+}

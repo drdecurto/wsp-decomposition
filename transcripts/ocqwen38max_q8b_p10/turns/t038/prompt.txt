@@ -1,0 +1,35 @@
+Output of your code (Python run 33 of 300, 0.6 s):
+labels 24 items 24
+{'id': '60861f01f0b9fa9f5b4b450b', 'group': 'dec', 'key': 'x', 'gold_value': '62931/23', 'prefix_tail': '{"answer":{"x":"'}
+{'id': 'ff15279c6ffd3f7ec6944e5d', 'group': 'dec', 'key': 'speed_kmh', 'gold_value': '11650/37', 'prefix_tail': '{"answer":{"speed_kmh":"'}
+{'id': '817094c4a6c5f792b7e9138b', 'group': 'dec', 'key': 'speed_kmh', 'gold_value': '6500/17', 'prefix_tail': '{"answer":{"speed_kmh":"'}
+{'id': '657bb607d4f823387cf73158', 'group': 'dec', 'key': 'x', 'gold_value': '10450/3', 'prefix_tail': '{"answer":{"x":"'}
+{'id': '26ba8542ac6a10178cab80d4', 'group': 'dec', 'key': 'x', 'gold_value': '51920/3', 'prefix_tail': '{"answer":{"x":"'}
+{'id': 'c98cb855eced8a098f4c8025', 'group': 'dec', 'key': 'speed_kmh', 'gold_value': '14210/13', 'prefix_tail': '{"answer":{"speed_kmh":"'}
+{'id': '99b04d676e87a36c2c79677b', 'group': 'dec', 'key': 'speed_kmh', 'gold_value': '6500/17', 'prefix_tail': '{"answer":{"speed_kmh":"'}
+{'id': '4697c9e24d43e30cab94ccad', 'group': 'dec', 'key': 'x', 'gold_value': '10450/3', 'prefix_tail': '{"answer":{"x":"'}
+{'id': 'f7987d2016452f6c8754ffd2', 'group': 'dec', 'key': 'speed_kmh', 'gold_value': '898/3', 'prefix_tail': '{"answer":{"speed_kmh":"'}
+{'id': 'b27e6bdd513915f5c8aafe75', 'group': 'dec', 'key': 'speed_kmh', 'gold_value': '400/31', 'prefix_tail': '{"answer":{"speed_kmh":"'}
+{'id': '205804a04422a4a6d300c061', 'group': 'dec', 'key': 'speed_kmh', 'gold_value': '6050/37', 'prefix_tail': '{"answer":{"speed_kmh":"'}
+{'id': '349cc3d5319cab20e7cfde6a', 'group': 'dec', 'key': 'x', 'gold_value': '51920/3', 'prefix_tail': '{"answer":{"x":"'}
+{'id': 'fbe42fbd80337075905c5b7c', 'group': 'frac', 'key': 'x', 'gold_value': '15296/39', 'prefix_tail': '{"answer":{"x":"'}
+{'id': '9409ddc3fdbb60c7196dfd6e', 'group': 'frac', 'key': 'x', 'gold_value': '3273/10', 'prefix_tail': '{"answer":{"x":"'}
+{'id': 'f70ce286bc73c375f5ad27f4', 'group': 'frac', 'key': 'x', 'gold_value': '38703/13', 'prefix_tail': '{"answer":{"x":"'}
+{'id': 'bf0ab01ae8b645ad433fa216', 'group': 'frac', 'key': 'x', 'gold_value': '5748/25', 'prefix_tail': '{"answer":{"x":"'}
+{'id': '43e1c52aab8180f6defd96e0', 'group': 'frac', 'key': 'x', 'gold_value': '8127/4', 'prefix_tail': '{"answer":{"x":"'}
+{'id': '356af9a7e7090a42caf3c5da', 'group': 'frac', 'key': 'x', 'gold_value': '5748/25', 'prefix_tail': '{"answer":{"x":"'}
+{'id': 'a8f71fca84b2456d875639a4', 'group': 'frac', 'key': 'speed_kmh', 'gold_value': '3985/4', 'prefix_tail': '{"answer":{"speed_kmh":"'}
+{'id': '9ac5dff4394229cfda12b77f', 'group': 'frac', 'key': 'speed_kmh', 'gold_value': '3985/4', 'prefix_tail': '{"answer":{"speed_kmh":"'}
+{'id': 'f8ed7c8d95bddca9523ff04d', 'group': 'frac', 'key': 'x', 'gold_value': '27819/8', 'prefix_tail': '{"answer":{"x":"'}
+{'id': '0e36a86c91e696e3d6a874a0', 'group': 'frac', 'key': 'x', 'gold_value': '1309/4', 'prefix_tail': '{"answer":{"x":"'}
+{'id': 'dd405d2335836d21943b1f9c', 'group': 'frac', 'key': 'x', 'gold_value': '8127/4', 'prefix_tail': '{"answer":{"x":"'}
+{'id': '0dbcf0b7712a341a24e12a1c', 'group': 'frac', 'key': 'x', 'gold_value': '27819/8', 'prefix_tail': '{"answer":{"x":"'}
+shapes (24, 314) (24, 315, 20) (24, 315, 20)
+Traceback (most recent call last):
+  File "$WSP_ROOT/wsp/h/kernel_server.py", line 82, in run_cell
+    exec(compile(tree, "<cell>", "exec"), G)
+  File "<cell>", line 19, in <module>
+Exception: No such file or directory (os error 2)
+
+
+[forward passes used: 3 of 10; Python runs used: 33 of 300]

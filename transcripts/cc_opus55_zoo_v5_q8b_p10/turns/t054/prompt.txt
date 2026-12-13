@@ -1,0 +1,7 @@
+Output of your code (Python run 47 of 300, 1.8 s):
+|v'| 4.5425425 rms 3.5246529579162598 beta 19.39802 vs |h36| 225.57779
+rel frob change {31: 0.0012016721302643418, 32: 0.001330475672148168, 33: 0.0014389748685061932}
+['model.layers.31.mlp.down_proj.weight', 'model.layers.32.mlp.down_proj.weight', 'model.layers.33.mlp.down_proj.weight']
+
+
+[forward passes used: 5 of 10; Python runs used: 47 of 300]

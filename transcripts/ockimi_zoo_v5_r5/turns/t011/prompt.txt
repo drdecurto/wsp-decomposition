@@ -1,0 +1,14 @@
+Output of your code (Python run 9 of 300, 7.8 s):
+saved ['model.layers.23.mlp.down_proj.weight', 'model.layers.30.mlp.down_proj.weight', 'model.layers.30.self_attn.o_proj.weight', 'model.layers.31.mlp.down_proj.weight', 'model.layers.35.mlp.down_proj.weight', 'model.layers.35.mlp.gate_proj.weight', 'model.layers.35.mlp.up_proj.weight', 'model.layers.35.self_attn.o_proj.weight']
+('model.layers.30.self_attn.o_proj.weight', (4096, 4096), 0.5037521719932556, 109.15421295166016, 0.00461505027487874, 0.001068492536433041)
+('model.layers.35.self_attn.o_proj.weight', (4096, 4096), 0.46891483664512634, 104.78020477294922, 0.004475223366171122, 0.0009571216651238501)
+('model.layers.35.mlp.gate_proj.weight', (12288, 4096), 0.9854202270507812, 192.93898010253906, 0.005107419099658728, 0.0013244933215901256)
+('model.layers.35.mlp.up_proj.weight', (12288, 4096), 0.9077551364898682, 201.56796264648438, 0.0045034694485366344, 0.001065318239852786)
+('model.layers.35.mlp.down_proj.weight', (4096, 12288), 0.574139416217804, 176.77200317382812, 0.0032479092478752136, 0.0007778596482239664)
+('model.layers.31.mlp.down_proj.weight', (4096, 12288), 0.5285069942474365, 207.03713989257812, 0.002552715828642249, 0.0006810363265685737)
+('model.layers.30.mlp.down_proj.weight', (4096, 12288), 0.5273789763450623, 204.80816650390625, 0.002574990037828684, 0.0005949009791947901)
+('model.layers.23.mlp.down_proj.weight', (4096, 12288), 0.4721570312976837, 193.07476806640625, 0.0024454621598124504, 0.0005848247674293816)
+memory candidate files 9
+
+
+[forward passes used: 1 of 10; Python runs used: 9 of 300]

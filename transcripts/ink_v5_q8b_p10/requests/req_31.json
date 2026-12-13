@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Find correct work directory\nimport os, glob\nfor root in [\"$WSP_ROOT\", \"$SCRATCH\"]:\n    for d in [\"runs/ink_v5_q8b_p10/work\", \"work\", \"users/ink_v5_q8b_p10/work\"]:\n        p = os.path.join(root, d)\n        if os.path.exists(p):\n            print(\"FOUND:\", p)\n            print(\"  files:\", os.listdir(p)[:15])\n",
+ "py_run": 26,
+ "turn": 33
+}

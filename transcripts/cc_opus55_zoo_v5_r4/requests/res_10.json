@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "# notes (run 7)\n- cwd is already the work dir; use W='.' (relative 'runs/.../work' path was the run-1 bug)\n- practice: 21671 rows, families affine/energy/mean/product/rate/variance, 9 views\n- transfer_check: 4160 rows, rectangle/system/workrate; test held out: interest/journey/production\n- zoo: 13 adapters (v2 mined/random x3 seeds, v2_no_counterfactual, v2_translated, v3_mined/random, v4c_8b x3)\n- edited() == [] at start\n- Qwen3-8B, 36 layers, 399 tensors; adapters LoRA r16/a32 touch 252 tensors (all attn+mlp projs)\n- edit API: save_edit/delete_entries/drop_edit; embed, lm_head, final norm are locked; 10 fwd passes total\n- sandbox: only task files are readable (wsp root is blocked); task statement still unknown, asked user\n\n",
+ "seconds": 0.6
+}

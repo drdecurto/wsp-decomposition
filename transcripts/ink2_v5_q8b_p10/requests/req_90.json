@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json\nprac = {}\nfor l in open('$WSP_ROOT/wsp/practice_v2/practice.jsonl'):\n    r = json.loads(l); prac[r['id']] = r\nrows = [json.loads(l) for l in open('gen_1.jsonl')]\nwf = [r for r in rows if r['failure']=='wrong_facts']\n# check answer correctness among wrong_facts\nans_ok = 0\nfor r in wf:\n    p = prac[r['id']]\n    g = json.loads(p['gold_response'])\n    try:\n        m = json.loads(r['response'])\n    except Exception:\n        continue\n    ans_ok += (m.get('answer') == g['answer'])\nprint('wrong_facts with exact-answer match:', ans_ok, '/', len(wf))\n# boundary examples with numeric facts\nfor r in wf:\n    p = prac[r['id']]\n    if p['view']=='boundary' and p['family']=='variance':\n        print('MODEL:', r['response'][:600])\n        print('GOLD:', p['gold_response'][:300])\n        break\n",
+ "py_run": 88,
+ "turn": 261
+}

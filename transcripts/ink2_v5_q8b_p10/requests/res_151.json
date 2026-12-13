@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "{'gold_frac_model_dec': 218, 'gold_int_model_int': 31, 'gold_dec_model_dec': 18}\ngold {'x': '15296/39'}\ngold {'x': '8027/6'}\n",
+ "seconds": 0.9
+}

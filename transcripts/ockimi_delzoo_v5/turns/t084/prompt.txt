@@ -1,0 +1,7 @@
+Output of your code (Python run 71 of 300, 0.9 s):
+saved tensors ['model.layers.35.mlp.gate_proj.weight'] reported 73728 actual changed 73728 all deleted zero True
+rows [2486, 2639, 2972, 5650, 5953, 6412, 7113, 7541, 8017, 8468, 8545, 8866, 9463, 9896, 10064, 11333, 11428, 11666]
+H size 18 trimmed attribution sum 18.631751146778694 G size 78 trim sum 35.19925306310446
+
+
+[forward passes used: 10 of 10; Python runs used: 71 of 300]

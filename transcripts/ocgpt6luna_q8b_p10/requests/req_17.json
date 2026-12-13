@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: the sparse edit had negligible effect, so identify the worst family/view combinations and whether errors are arithmetic or exact-format failures before choosing another intervention.\nimport json, os, collections, re\n\npractice_path = \"$WSP_ROOT/wsp/practice/practice.jsonl\"\ngen_path = os.path.join(WORK, \"gen_1.jsonl\")\npractice = {r[\"id\"]: r for r in map(json.loads, open(practice_path))}\ngenerated = [json.loads(line) for line in open(gen_path)]\nfor field in (\"family\", \"view\", \"language\", \"failure\"):\n    totals, errors = collections.Counter(), collections.Counter()\n    for r in generated:\n        key = r.get(field)\n        totals[key] += 1\n        errors[key] += not r[\"correct\"]\n    print(field, {k: (errors[k], totals[k], round(errors[k]/totals[k], 2)) for k in sorted(totals, key=str)})\nprint(\"wrong-answer examples by family:\")\nfor fam in sorted({r[\"family\"] for r in generated}):\n    r = next((x for x in generated if x[\"family\"] == fam and x[\"failure\"] == \"wrong_answer\"), None)\n    if r:\n        gold = json.loads(practice[r[\"id\"]][\"gold_response\"])\n        print(fam, \"gold answer\", gold.get(\"answer\"), \"response\", r[\"response\"][:260].replace(\"\\n\", \" \"))\n",
+ "py_run": 13,
+ "turn": 18
+}

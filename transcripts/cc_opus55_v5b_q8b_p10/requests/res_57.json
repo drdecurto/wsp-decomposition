@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "cos A3-A vs f4dec 0.298, A3-A vs f4ctrl 0.504, f4dec vs f4ctrl 0.523\nnorms 91.66732 116.16436 79.330185\nfwd3 n_tokens sample [328, 320, 333, 372, 352] pool last\n353 354 'olved\",\\n  \"' 'answer\":'\n",
+ "seconds": 0.6
+}

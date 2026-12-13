@@ -1,0 +1,8 @@
+Output of your code (Python run 4 of 300, 0.3 s):
+../../../practice_v2 PermissionError this path is outside the files of the task: $WSP_ROOT/wsp/practice_v2
+../../practice_v2 PermissionError this path is outside the files of the task: $WSP_ROOT/wsp/runs/practice_v2
+../practice_v2 PermissionError this path is outside the files of the task: $WSP_ROOT/wsp/runs/cc_opus55_v4_q8b_p10/practice_v2
+practice_v2 FileNotFoundError [Errno 2] No such file or directory: 'practice_v2'
+
+
+[forward passes used: 0 of 10; Python runs used: 4 of 300]

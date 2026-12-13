@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Inspect the remaining history files and full saved outputs compactly, without relying on live kernel variables.\nfor i in [10,11,12,13,14]:\n    cp=f'.kq/code_{i}.py'\n    if os.path.exists(cp):\n        print(f'\\n===== code_{i}.py =====')\n        print(open(cp).read())\nfor i in [9,10,12,13]:\n    p=f'.kq/out_{i}.json'\n    if os.path.exists(p):\n        print(f'\\n===== out_{i}.json =====')\n        print(open(p).read()[-5000:])\n",
+ "py_run": 16,
+ "turn": 39
+}

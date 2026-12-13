@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "used groups 186 pool rows/groups 1456 14\npool views Counter({'base': 182, 'paraphrase': 182, 'distractor': 182, 'counterfactual': 182, 'boundary': 182, 'context_academic': 182, 'context_business': 182, 'expansion': 182}) families Counter({'variance': 624, 'product': 520, 'affine': 208, 'energy': 104})\nchosen 512 groups 14 overlap used 0\nviews Counter({'boundary': 182, 'paraphrase': 51, 'base': 49, 'distractor': 49, 'context_business': 46, 'counterfactual': 46, 'expansion': 45, 'context_academic': 44})\nlanguages Counter({'ru': 34, 'es': 34, 'it': 34, 'lb': 34, 'ca': 34, 'zh-tw': 34, 'pt': 34, 'eu': 34, 'de': 34, 'zh-cn': 33, 'ar': 33, 'en': 33, 'fr': 33})\nfamilies Counter({'variance': 112, 'affine': 111, 'product': 111, 'energy': 104})\nexpected statuses Counter({'solved': 330, 'needs_clarification': 91, 'unbounded': 65, 'infeasible': 26})\n",
+ "seconds": 0.9
+}

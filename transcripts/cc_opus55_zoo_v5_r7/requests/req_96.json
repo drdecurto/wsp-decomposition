@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# How often do edited facts contain units (letters in fact values)? practice (gen_7) vs transfer (gen_8); gold format\nimport re\ndef unit_rate(rows):\n    k=0;t=0\n    for r in rows:\n        m=re.search(r'\"facts\"\\s*:\\s*\\{([^}]*)\\}',r['response'] or '')\n        if m: t+=1; k+=bool(re.search(r'\"\\s*-?[\\d./]+\\s+[^\\d\\s\",]+',m.group(1)))\n    return k,t\nfor f in ['gen_7_original','gen_7_edited','gen_8_original','gen_8_edited']:\n    print(f,unit_rate([json.loads(l) for l in open(f+'.jsonl')]))\nP={}\nfor l in open('$WSP_ROOT/wsp/practice_v2/practice.jsonl'):\n    r=json.loads(l); P[r['id']]=r\ntr=[r for r in P.values() if r['family']=='rectangle'][:1]\nprint(tr[0]['gold_response'][:300]); print(tr[0]['prompt'][-1]['content'][-400:])\n",
+ "py_run": 86,
+ "turn": 96
+}

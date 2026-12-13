@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# hypothesis: check available memory and try loading one original tensor to measure edit size\nimport os\nimport psutil\nprint(\"available GB\", psutil.virtual_memory().available / 1e9)\n",
+ "py_run": 249,
+ "turn": 298
+}

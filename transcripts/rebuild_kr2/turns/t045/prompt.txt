@@ -1,0 +1,12 @@
+Output of your code (Python run 29 of 300, 8.1 s):
+model.layers.1.mlp.up_proj.weight target 1.743 exact 1.7522014230685037 Wbf16 1.7576067717262123 Dbf16 1.752745201281484 rankq 1635
+model.layers.2.mlp.up_proj.weight target 1.571 exact 1.581065537974637 Wbf16 1.5870271742535358 Dbf16 1.5815560437284957 rankq 1955
+model.layers.17.self_attn.o_proj.weight target 1.461 exact 1.4588676356794612 Wbf16 1.4663610352455079 Dbf16 1.4590297918568726 rankq 3368
+model.layers.18.self_attn.o_proj.weight target 1.287 exact 1.2728032910068374 Wbf16 1.2823193198059726 Dbf16 1.272917354734574 rankq 3465
+model.layers.25.self_attn.v_proj.weight target 1.402 exact 1.4032030175196775 Wbf16 1.4120944755522207 Dbf16 1.4032593930616786 rankq 1024
+model.layers.29.self_attn.v_proj.weight target 1.224 exact 1.2149218236099872 Wbf16 1.2250617837120823 Dbf16 1.2149485549790415 rankq 1024
+model.layers.30.self_attn.v_proj.weight target 1.336 exact 1.3262006603286298 Wbf16 1.3354545467650671 Dbf16 1.326250997898248 rankq 1024
+model.layers.35.mlp.down_proj.weight target 1.165 exact 1.160562283285268 Wbf16 1.168241170857312 Dbf16 1.1609551697765976 rankq 3518
+
+
+[forward passes used: 0 of 3; Python runs used: 29 of 300]

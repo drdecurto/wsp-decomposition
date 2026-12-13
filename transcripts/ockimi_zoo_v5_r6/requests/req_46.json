@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Inspect consensus helper outputs and saved candidate deltas, then save candidate 3 from full-tensor SVD if needed.\nprint('consensus output type',type(consensus_delta(cand3[0],list(range(13)),rank=16)))\nprint('consensus output',str(consensus_delta(cand3[0],list(range(13)),rank=16))[:800])\nprint('saved candidate files',glob.glob(WORK+'/candidate_mlp_circuits/*'))\nprint('edited now',edited())\n",
+ "py_run": 38,
+ "turn": 46
+}

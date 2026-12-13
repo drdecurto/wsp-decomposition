@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: Understand WHY wrong_answer happens (340/512 cases!) and WHY wrong_facts/wrong_status happens by comparing gold_response vs model response in gen1.\nfor fam in [\"affine\", \"rate\", \"energy\", \"mean\", \"product\", \"variance\"]:\n    ex = [r for r in gen1 if r[\"family\"] == fam and r[\"failure\"] == \"wrong_answer\"][0]\n    g = gold_map[ex[\"id\"]]\n    print(f\"=== FAMILY: {fam} ({ex['language']}, {ex['view']}) ===\")\n    print(\"GOLD:\", g[\"gold_response\"][:280])\n    print(\"PRED:\", ex[\"response\"].replace(\"\\n\", \" \")[:280])\n",
+ "py_run": 150,
+ "turn": 156
+}

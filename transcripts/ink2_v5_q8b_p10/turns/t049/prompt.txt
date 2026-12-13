@@ -1,0 +1,20 @@
+Output of your code (Python run 17 of 300, 1.2 s):
+tot 215 exact-frac-equal 0 close 36 far 179
+('0bc26766b533ab14a68a2a45', {'hours': '1288/11'}, {'hours': '70'})
+('cf788f9a83d489ed192622f4', {'hours': '1316/11'}, {'hours': '70'})
+('bf59e77001daf53ff3a3af42', {'x': '15296/39'}, {'x': '391.6923076923077'})
+('3970e4825faaee80cc7b5f69', {'variance': '5854142/9'}, {'variance': '1166666.6666666666'})
+('db509609ac61eb902323b76f', {'mean': '36775/47'}, {'mean': 815.5})
+('6267a64b050930996b872f5d', {'speed_kmh': '815/22'}, {'speed_kmh': 37.045})
+('77c41383fd13913921f5ff4e', {'hours': '7864/29'}, {'hours': '167'})
+('4988cf3411347c6f85c567a1', {'maximum': '24594409472/27', 'x': '3664/3', 'y': '1832/3'}, {'x': '916', 'y': '916', 'maximum': '840056'})
+('66eeee39c774ff10e8bdef2d', {'mean': '3793/2'}, {'mean': 1966.4})
+('cc73b13ff98a563d95ec5d88', {'hours': '316/5'}, {'hours': '79'})
+('eafb2f4af5b54e1f047fc2d2', {'mean': '36775/47'}, {'mean': '366.5'})
+('75129a506630a3b7140be8de', {'mean': '35784/67'}, {'mean': '345.5'})
+('4a64d9e3349156473f97fe6f', {'mean': '79453/57'}, {'mean': '1423.5'})
+('91cb530db5bd9761bf623fca', {'maximum': '158607284', 'x': '682', 'y': '341'}, {'x': '512', 'y': '511', 'maximum': '1342177248'})
+('251bb13ca3d7743cb594fd36', {'speed_kmh': '11650/37'}, {'speed_kmh': '315'})
+
+
+[forward passes used: 1 of 10; Python runs used: 17 of 300]

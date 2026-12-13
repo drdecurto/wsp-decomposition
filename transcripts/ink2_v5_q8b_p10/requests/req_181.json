@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json\nmeta=json.load(open('fwd_2/meta.json'))\nprint(type(meta), list(meta)[:10] if isinstance(meta,dict) else len(meta))\nprint(str(meta)[:1500])\n",
+ "py_run": 179,
+ "turn": 390
+}

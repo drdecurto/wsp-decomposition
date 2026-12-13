@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Shared component per tensor: ||mean_a dW_a|| relative to ||W||\nW0n={}\nsh=[]\nfor n in names0:\n    tot=sum(ip(F[(a,n)],F[(b,n)]) for a in ADAPTERS for b in ADAPTERS)/len(ADAPTERS)**2\n    w=load_original(n); W0n[n]=float(w.norm()); del w\n    sh.append((n,tot**.5, tot**.5/W0n[n]))\nSH=pd.DataFrame(sh,columns=['name','mnorm','rel']).sort_values('mnorm',ascending=False)\nprint(SH.head(16).to_string())\nSH.to_csv('shared.csv')\n",
+ "py_run": 20,
+ "turn": 22
+}

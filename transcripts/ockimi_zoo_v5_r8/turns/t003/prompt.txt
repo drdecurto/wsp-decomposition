@@ -1,0 +1,23 @@
+Output of your code (Python run 2 of 300, 38.7 s):
+practice groups/families 200 Counter({'rate': 3978, 'energy': 3861, 'affine': 3536, 'mean': 3432, 'variance': 3432, 'product': 3432})
+status by view
+base 2600 Counter({'solved': 2600})
+boundary 2600 Counter({'needs_clarification': 1729, 'infeasible': 442, 'unbounded': 429})
+context_academic 2600 Counter({'solved': 2600})
+context_business 2600 Counter({'solved': 2600})
+counterfactual 2600 Counter({'solved': 2600})
+distractor 2600 Counter({'solved': 2600})
+expansion 2600 Counter({'solved': 2600})
+paraphrase 2600 Counter({'solved': 2600})
+units 871 Counter({'solved': 871})
+languages Counter({'en': 1667, 'es': 1667, 'ca': 1667, 'ar': 1667, 'lb': 1667, 'eu': 1667, 'fr': 1667, 'pt': 1667, 'it': 1667, 'de': 1667, 'ru': 1667, 'zh-cn': 1667, 'zh-tw': 1667})
+transfer status Counter({'solved': 3640, 'needs_clarification': 351, 'infeasible': 169})
+adapter tensors 252 ['model.layers.0.mlp.down_proj.weight', 'model.layers.0.mlp.gate_proj.weight', 'model.layers.0.mlp.up_proj.weight', 'model.layers.0.self_attn.k_proj.weight', 'model.layers.0.self_attn.o_proj.weight', 'model.layers.0.self_attn.q_proj.weight', 'model.layers.0.self_attn.v_proj.weight', 'model.layers.1.mlp.down_proj.weight']
+Traceback (most recent call last):
+  File "$WSP_ROOT/wsp/h/kernel_server.py", line 186, in run_cell
+    exec(compile(tree, "<cell>", "exec"), G)
+  File "<cell>", line 28, in <module>
+ValueError: only one element tensors can be converted to Python scalars
+
+
+[forward passes used: 0 of 10; Python runs used: 2 of 300]

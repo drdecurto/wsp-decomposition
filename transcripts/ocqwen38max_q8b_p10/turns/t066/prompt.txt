@@ -1,0 +1,6 @@
+Output of your code (Python run 59 of 300, 0.6 s):
+topk_ids (320, 380, 50) topk_lp (320, 380, 50) lp (320, 379)
+topk T: 380 lp T: 379
+
+
+[forward passes used: 5 of 10; Python runs used: 59 of 300]

@@ -1,0 +1,12 @@
+Output of your code (Python run 6 of 300, 0.9 s):
+factor shapes torch.Size([4096, 16]) torch.Size([16, 12288]) scale 2.0 dtypes torch.float32 torch.float32
+Traceback (most recent call last):
+  File "$WSP_ROOT/wsp/h/kernel_server.py", line 186, in run_cell
+    exec(compile(tree, "<cell>", "exec"), G)
+  File "<cell>", line 17, in <module>
+  File "<cell>", line 4, in factor_stats
+  File "<string>", line 100, in adapter_factors
+RuntimeError: unable to mmap 174655536 bytes from file <$WSP_ROOT/wsp/zoo8b/v2_mined_s2.safetensors>: Cannot allocate memory (12)
+
+
+[forward passes used: 1 of 10; Python runs used: 6 of 300]

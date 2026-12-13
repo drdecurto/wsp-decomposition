@@ -1,0 +1,14 @@
+Output of your code (Python run 17 of 300, 6.3 s):
+('model.layers.35.mlp.gate_proj.weight', 0.9714526534080505, 0.005035025533288717, (12288, 4096))
+('model.layers.30.mlp.gate_proj.weight', 0.9038820266723633, 0.004710381384938955, (12288, 4096))
+('model.layers.34.mlp.gate_proj.weight', 0.862160325050354, 0.004591513425111771, (12288, 4096))
+('model.layers.30.self_attn.o_proj.weight', 0.48944035172462463, 0.0044839344918727875, (4096, 4096))
+('model.layers.22.mlp.gate_proj.weight', 0.8442582488059998, 0.004559772554785013, (12288, 4096))
+('model.layers.29.mlp.gate_proj.weight', 0.8651950359344482, 0.004487275145947933, (12288, 4096))
+('model.layers.35.self_attn.o_proj.weight', 0.45096302032470703, 0.004303895402699709, (4096, 4096))
+('model.layers.35.mlp.up_proj.weight', 0.8879584670066833, 0.0044052558951079845, (12288, 4096))
+edited ['model.layers.22.mlp.gate_proj.weight', 'model.layers.29.mlp.gate_proj.weight', 'model.layers.30.mlp.gate_proj.weight', 'model.layers.30.self_attn.o_proj.weight', 'model.layers.34.mlp.gate_proj.weight', 'model.layers.35.mlp.gate_proj.weight', 'model.layers.35.mlp.up_proj.weight', 'model.layers.35.self_attn.o_proj.weight']
+backup complete
+
+
+[forward passes used: 5 of 10; Python runs used: 17 of 300]

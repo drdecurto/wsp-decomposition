@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "down_s4 wrong->right Counter({('energy', None, 'wrong_answer'): 2, ('mean', None, 'wrong_facts'): 2, ('rate', None, 'wrong_answer'): 2, ('variance', None, 'wrong_facts'): 1, ('rate', None, 'wrong_facts'): 1})\ndown_s1 wrong->right Counter({('rate', None, 'wrong_answer'): 1})\nmodel.layers.22.mlp.gate_proj.weight rel 0.005612\nmodel.layers.23.mlp.gate_proj.weight rel 0.005514\nmodel.layers.24.mlp.gate_proj.weight rel 0.005204\nmodel.layers.25.mlp.gate_proj.weight rel 0.005394\nmodel.layers.26.mlp.gate_proj.weight rel 0.005068\nmodel.layers.27.mlp.gate_proj.weight rel 0.005454\nmodel.layers.28.mlp.gate_proj.weight rel 0.00558\nmodel.layers.29.mlp.gate_proj.weight rel 0.006103\nsaved 8\n",
+ "seconds": 2.4
+}

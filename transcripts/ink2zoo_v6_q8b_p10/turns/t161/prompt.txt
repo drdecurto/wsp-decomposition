@@ -1,0 +1,6 @@
+Output of your code (Python run 132 of 300, 0.3 s):
+edited: ['model.layers.35.mlp.gate_proj.weight.safetensors', 'model.layers.34.mlp.up_proj.weight.safetensors', 'model.layers.22.mlp.gate_proj.weight.safetensors', 'model.layers.35.mlp.up_proj.weight.safetensors', 'model.layers.34.mlp.gate_proj.weight.safetensors', 'model.layers.29.mlp.gate_proj.weight.safetensors', 'model.layers.25.mlp.gate_proj.weight.safetensors', 'model.layers.30.mlp.gate_proj.weight.safetensors']
+gen_1.jsonl 400
+
+
+[forward passes used: 2 of 10; Python runs used: 132 of 300]

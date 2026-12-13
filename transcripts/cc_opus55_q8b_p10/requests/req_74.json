@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# DLA: which neurons (L12-28) push '\"?' over 'null' at miss positions, and how selective are they\nU=load('lm_head.weight'); nw=load('model.norm.weight')\ndiff=(U[iq]-U[inull])*nw   # logit(\"?)-logit(null) per unit residual (pre-rms)\nrms36=None\nres=[]\nfor L,a in A.items():\n    Wd=load(f'model.layers.{L}.mlp.down_proj.weight')  # [4096,12288]\n    s=(diff@Wd).numpy()   # per-neuron write onto diff\n    cm=a[im].mean(0)*s; co=a[np.concatenate([ip,isb,iss])].mean(0)*s\n    top=np.argsort(-cm)[:6]\n    res.append((L,[(int(n),round(float(cm[n]),1),round(float(co[n]),1)) for n in top], round(float(cm.sum()),1), round(float(co.sum()),1)))\nfor r in res: print(r)\n",
+ "py_run": 64,
+ "turn": 74
+}

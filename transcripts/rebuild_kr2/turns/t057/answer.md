@@ -1,0 +1,1 @@
+Before saving, I’m resolving whether the small residual differences come from per-seed subspace weighting or from the projection/truncation order, since either can change the norm by about one percent without changing the stated recipe.

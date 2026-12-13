@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Locate the null decision in the compact gold: tokenize and find 'null' tokens inside the completion\nfor s in ['{\"a\":null,\"b\"', '{\"a\":\"?\",\"b\"']:\n    e=tok.encode(s,add_special_tokens=False).ids; print([tok.id_to_token(i) for i in e], e)\nDEC2=[]\nfor k,(i,_,_) in enumerate(sel):\n    ids_=tok.encode(full_text(i),add_special_tokens=False).ids\n    st_=len(ids_)-len(tok.encode(gold_by_id[i],add_special_tokens=False).ids)\n    nulls=[t for t in range(st_,len(ids_)) if 'null' in tok.id_to_token(ids_[t])]\n    DEC2.append([(t-1, ids_[t], ids_[t-1]) for t in nulls])\nprint(DEC2[:4])\n",
+ "py_run": 46,
+ "turn": 50
+}

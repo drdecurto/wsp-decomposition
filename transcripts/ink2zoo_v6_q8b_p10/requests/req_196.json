@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Summarize view-level accuracy for gen_1 to see where failures concentrate\nimport json, collections\nrows = [json.loads(l) for l in open('gen_1.jsonl')]\nby = collections.defaultdict(lambda: [0,0])\nfor r in rows:\n    by[r['view']][1]+=1\n    by[r['view']][0]+=r['correct']\nfor k,(c,n) in sorted(by.items()):\n    print(k, '%.3f'%(c/n), c, '/', n)\nprint()\nfam = collections.defaultdict(lambda: [0,0])\nfor r in rows:\n    fam[r['family']][1]+=1; fam[r['family']][0]+=r['correct']\nfor k,(c,n) in sorted(fam.items()):\n    print(k, '%.3f'%(c/n))\n",
+ "py_run": 194,
+ "turn": 225
+}

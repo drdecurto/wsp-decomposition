@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json\nitems=json.load(open('tf_items.json'))\nprint(len(items), type(items[0]))\nprint(json.dumps(items[0], indent=1)[:1500])\n",
+ "py_run": 130,
+ "turn": 309
+}

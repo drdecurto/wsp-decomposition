@@ -1,0 +1,16 @@
+Output of your code (Python run 96 of 300, 0.9 s):
+total practice rows 21671
+views: Counter({'base': 2600, 'paraphrase': 2600, 'distractor': 2600, 'counterfactual': 2600, 'boundary': 2600, 'context_academic': 2600, 'context_business': 2600, 'expansion': 2600, 'units': 871})
+boundary sample size 156
+diag/hold counts 76 80
+boundary items 156 decision positions 104
+Counter({'null': 104})
+Counter({'diag': 53, 'holdout': 51})
+around: ['":{"', 'distance', '_km', '":', 'null', ',"', 'duration', '_h'] target 2921 null
+around: ['":{"', 'distance', '_km', '":', 'null', ',"', 'duration', '_h'] target 2921 null
+around: ['":{"', 'distance', '_km', '":', 'null', ',"', 'duration', '_h'] target 2921 null
+around: ['":{"', 'distance', '_km', '":', 'null', ',"', 'duration', '_h'] target 2921 null
+around: ['":{"', 'distance', '_km', '":', 'null', ',"', 'duration', '_h'] target 2921 null
+
+
+[forward passes used: 5 of 10; Python runs used: 96 of 300]

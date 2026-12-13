@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Diagnose memory hogs: list global variables by size\nimport sys, gc\ngc.collect()\nbig = []\nfor name, val in list(globals().items()):\n    try:\n        s = sys.getsizeof(val)\n    except Exception:\n        s = 0\n    big.append((s, name))\nbig.sort(key=lambda x:-x[0])\nfor s, n in big[:30]:\n    print(n, s)\n",
+ "py_run": 135,
+ "turn": 810
+}

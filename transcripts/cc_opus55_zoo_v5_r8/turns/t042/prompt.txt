@@ -1,0 +1,18 @@
+Output of your code (Python run 39 of 300, 1.8 s):
+v2_mined 0.728 0.472
+v2_mined_s1 0.79 0.487
+v2_mined_s2 0.606 0.439
+v2_no_counterfactual 0.684 0.489
+v2_random 0.717 0.476
+v2_random_s1 0.769 0.475
+v2_random_s2 0.583 0.441
+v2_translated 0.69 0.494
+v3_mined 0.774 0.5
+v3_random 0.75 0.467
+v4c_8b_s1 0.679 0.598
+v4c_8b_s2 0.589 0.525
+v4c_8b_s3 0.515 0.556
+<class 'function'>
+
+
+[forward passes used: 2 of 10; Python runs used: 39 of 300]

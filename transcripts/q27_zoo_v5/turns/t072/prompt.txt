@@ -1,0 +1,7 @@
+Output of your code (Python run 63 of 300, 0.3 s):
+n files: 35
+candidate edit files: ['edited']
+subdir edited -> ['model.layers.35.mlp.gate_proj.weight.safetensors', 'model.layers.34.mlp.up_proj.weight.safetensors', 'model.layers.22.mlp.up_proj.weight.safetensors', 'model.layers.23.mlp.up_proj.weight.safetensors', 'model.layers.22.mlp.gate_proj.weight.safetensors', 'model.layers.35.mlp.up_proj.weight.safetensors', 'model.layers.34.mlp.gate_proj.weight.safetensors', 'model.layers.33.mlp.up_proj.weight.safetensors']
+
+
+[forward passes used: 6 of 10; Python runs used: 63 of 300]

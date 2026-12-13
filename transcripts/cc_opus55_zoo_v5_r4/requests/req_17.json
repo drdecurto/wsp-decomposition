@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import inspect\nG = globals()\nfor k in sorted(G):\n    if k.startswith('_') and not k.startswith('__builtins'):\n        v = G[k]; s = repr(v)\n        print(f\"{k}: {type(v).__name__} = {s[:300]}\")\nfor fn in ('edited', 'drop_edit', 'delete_entries', 'save_edit', 'load'):\n    print(f\"--- {fn}\\n{inspect.getdoc(G[fn])}\")\nwith open('notes.md', 'a') as fh:\n    fh.write(\"- run 16: all 13 adapters r16/scale2 on 252 tensors (7 proj x 36 layers), full rank -> structure metadata OK; only v3 seed label wrong. (full SVD sweep costs ~250s; avoid)\\n\")\n",
+ "py_run": 17,
+ "turn": 19
+}

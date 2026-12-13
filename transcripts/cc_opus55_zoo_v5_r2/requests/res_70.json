@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "rel fro 0.04562001675367355 rank 1\n['model.layers.35.mlp.down_proj.weight'] 128\n315\n",
+ "seconds": 8.1
+}

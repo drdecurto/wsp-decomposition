@@ -1,0 +1,16 @@
+Output of your code (Python run 25 of 300, 0.3 s):
+pt
+P1                    [(answer, 254), (var, 2)]
+P2                    [(ex, 169), (answer, 87)]
+P3                    [(answer, 245), (var, 3)]
+Pin    [(b, 108), (duration, 54), (domain, 46)]
+Name: top1, dtype: object
+     lp_ans  lp_facts  lp_ex
+pt                          
+P1    -0.01    -23.02 -26.90
+P2    -2.69    -30.00  -1.03
+P3    -0.07    -30.00 -29.88
+Pin  -30.47    -30.47 -30.03
+
+
+[forward passes used: 4 of 10; Python runs used: 25 of 300]

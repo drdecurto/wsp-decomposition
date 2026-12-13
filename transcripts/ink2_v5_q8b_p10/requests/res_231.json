@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "Counter({'rate': 442, 'energy': 429})\nCounter({'en': 67, 'es': 67, 'ca': 67, 'ar': 67, 'lb': 67, 'eu': 67, 'fr': 67, 'pt': 67, 'it': 67, 'de': 67, 'ru': 67, 'zh-cn': 67, 'zh-tw': 67})\n",
+ "seconds": 0.9
+}

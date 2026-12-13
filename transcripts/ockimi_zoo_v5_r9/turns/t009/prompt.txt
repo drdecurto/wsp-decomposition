@@ -1,0 +1,136 @@
+Output of your code (Python run 7 of 300, 2.7 s):
+edited ['model.layers.17.mlp.down_proj.weight', 'model.layers.23.mlp.down_proj.weight', 'model.layers.24.mlp.down_proj.weight', 'model.layers.30.mlp.down_proj.weight', 'model.layers.31.mlp.down_proj.weight', 'model.layers.33.mlp.down_proj.weight', 'model.layers.34.mlp.down_proj.weight', 'model.layers.35.mlp.down_proj.weight']
+{
+  "model.layers.35.mlp.down_proj.weight": {
+    "original_norm": 176.77200317382812,
+    "delta_norm": 0.5051779747009277,
+    "relative_norm": 0.002857794053852558,
+    "rank_bound": 208,
+    "layers": [
+      35,
+      31,
+      30,
+      34,
+      17,
+      23,
+      24,
+      33
+    ]
+  },
+  "model.layers.31.mlp.down_proj.weight": {
+    "original_norm": 207.03713989257812,
+    "delta_norm": 0.4793119728565216,
+    "relative_norm": 0.002315101446583867,
+    "rank_bound": 208,
+    "layers": [
+      35,
+      31,
+      30,
+      34,
+      17,
+      23,
+      24,
+      33
+    ]
+  },
+  "model.layers.30.mlp.down_proj.weight": {
+    "original_norm": 204.80816650390625,
+    "delta_norm": 0.46643126010894775,
+    "relative_norm": 0.0022774054668843746,
+    "rank_bound": 208,
+    "layers": [
+      35,
+      31,
+      30,
+      34,
+      17,
+      23,
+      24,
+      33
+    ]
+  },
+  "model.layers.34.mlp.down_proj.weight": {
+    "original_norm": 195.88009643554688,
+    "delta_norm": 0.4374086856842041,
+    "relative_norm": 0.0022330430801957846,
+    "rank_bound": 208,
+    "layers": [
+      35,
+      31,
+      30,
+      34,
+      17,
+      23,
+      24,
+      33
+    ]
+  },
+  "model.layers.17.mlp.down_proj.weight": {
+    "original_norm": 186.5786895751953,
+    "delta_norm": 0.39576229453086853,
+    "relative_norm": 0.0021211549174040556,
+    "rank_bound": 208,
+    "layers": [
+      35,
+      31,
+      30,
+      34,
+      17,
+      23,
+      24,
+      33
+    ]
+  },
+  "model.layers.23.mlp.down_proj.weight": {
+    "original_norm": 193.07476806640625,
+    "delta_norm": 0.4220177233219147,
+    "relative_norm": 0.0021857735700905323,
+    "rank_bound": 208,
+    "layers": [
+      35,
+      31,
+      30,
+      34,
+      17,
+      23,
+      24,
+      33
+    ]
+  },
+  "model.layers.24.mlp.down_proj.weight": {
+    "original_norm": 194.73138427734375,
+    "delta_norm": 0.4215119481086731,
+    "relative_norm": 0.0021645815577358007,
+    "rank_bound": 208,
+    "layers": [
+      35,
+      31,
+      30,
+      34,
+      17,
+      23,
+      24,
+      33
+    ]
+  },
+  "model.layers.33.mlp.down_proj.weight": {
+    "original_norm": 205.21304321289062,
+    "delta_norm": 0.4179067015647888,
+    "relative_norm": 0.002036452991887927,
+    "rank_bound": 208,
+    "layers": [
+      35,
+      31,
+      30,
+      34,
+      17,
+      23,
+      24,
+      33
+    ]
+  }
+}
+saved
+
+
+[forward passes used: 1 of 10; Python runs used: 7 of 300]

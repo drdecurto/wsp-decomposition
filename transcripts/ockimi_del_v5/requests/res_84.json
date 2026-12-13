@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "n/groups 512 17 view counts Counter({'base': 64, 'paraphrase': 64, 'distractor': 64, 'context_academic': 64, 'context_business': 64, 'expansion': 64, 'boundary': 64, 'counterfactual': 64})\nlanguages Counter({'es': 40, 'zh-tw': 40, 'de': 40, 'ru': 40, 'ca': 40, 'it': 39, 'fr': 39, 'eu': 39, 'zh-cn': 39, 'ar': 39, 'en': 39, 'lb': 39, 'pt': 39})\nfamilies Counter({'variance': 103, 'product': 103, 'affine': 102, 'energy': 102, 'mean': 102})\nstatuses Counter({'solved': 448, 'needs_clarification': 38, 'unbounded': 13, 'infeasible': 13})\ncurrent edit ['model.layers.34.mlp.gate_proj.weight'] 4096\n",
+ "seconds": 0.9
+}

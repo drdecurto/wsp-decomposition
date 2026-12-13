@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "512\nfact mismatch value-type gold->pred: {('int', 'str'): 39, ('int', 'int'): 267, ('str', 'str'): 9, ('int', 'float'): 2, ('frac', 'float'): 3, ('null', 'str'): 44, ('int', 'null'): 1, ('frac', 'dec'): 1}\n('product', 'base', 'total', '1010', 'x + y = 1010')\n('product', 'base', 'total', '492', '246+246')\n('mean', 'base', 'weight_a', '65', '65')\n('mean', 'base', 'b', '17', '17')\n('mean', 'base', 'a', '550', '550')\n('mean', 'base', 'weight_b', '2', '2')\n('variance', 'base', 'b', '4', '4')\n('variance', 'base', 'a', '1327', '1327')\n('variance', 'base', 'c', '14', '14')\n('product', 'base', 'total', '1137', '1137')\n",
+ "seconds": 0.9
+}

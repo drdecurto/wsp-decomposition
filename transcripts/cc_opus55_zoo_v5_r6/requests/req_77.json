@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Paired E4 vs E3 on confirm8; status lever didn't change wrong_status (58->58) -> revert to E3 unless clear\nE4=[json.loads(l) for l in open('gen_10.jsonl')]; m4={x['id']:x for x in E4}\nwr=sum((not e['correct']) and m4[e['id']]['correct'] for e in E); rw=sum(e['correct'] and not m4[e['id']]['correct'] for e in E)\nprint('E3->E4 w->r',wr,'r->w',rw)\nshutil.rmtree('edited',ignore_errors=True) if False else None\nfor n in edited(): drop_edit(n)\nfor f in os.listdir('best_e3'):\n    pass\nfrom safetensors.torch import load_file\nimport glob\nprint(glob.glob('best_e3/*')[:5])\n",
+ "py_run": 67,
+ "turn": 77
+}

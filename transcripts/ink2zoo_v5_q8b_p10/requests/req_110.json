@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Locate work folder and check state\nimport os, glob\ncands = ['$WSP_ROOT/runs/ink2zoo_v5_q8b_p10/work',\n         '$WSP_ROOT/wsp/runs/ink2zoo_v5_q8b_p10/work']\nfor c in cands:\n    print(c, os.path.isdir(c))\n",
+ "py_run": 109,
+ "turn": 784
+}

@@ -1,0 +1,10 @@
+Output of your code (Python run 26 of 300, 0.6 s):
+Traceback (most recent call last):
+  File "$WSP_ROOT/wsp/h/kernel_server.py", line 186, in run_cell
+    exec(compile(tree, "<cell>", "exec"), G)
+  File "<cell>", line 22, in <module>
+  File "<cell>", line 13, in statsU
+RuntimeError: mat1 and mat2 shapes cannot be multiplied (8x4096 and 12288x16)
+
+
+[forward passes used: 0 of 3; Python runs used: 26 of 300]

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json\nwork = \"$WSP_ROOT/wsp/runs/ink2zoo_v6_q8b_p10/work\"\nout = open(work + \"/.kq/out_71.json\").read()\nprint(out[-1500:])\n",
+ "py_run": 95,
+ "turn": 110
+}

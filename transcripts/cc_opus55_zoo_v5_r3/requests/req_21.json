@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: use raw texts (template applied manually, no <|im_end|>) with the model's own output style prefix,\n# so pool='last' lands exactly on the answer-value decision position.\nTPL=\"<|im_start|>system\\n%s<|im_end|>\\n<|im_start|>user\\n%s<|im_end|>\\n<|im_start|>assistant\\n<think>\\n\\n</think>\\n\\n\"\ndfi=df.set_index('id')\ntexts=[]\nfor _,m in M.iterrows():\n    r=dfi.loc[m.id]; k0=list(json.loads(r.gold_response)['answer'].keys())[0]\n    texts.append(TPL%(r.prompt[0]['content'],r.prompt[1]['content'])+'{\\n  \"status\": \"solved\",\\n  \"answer\": {\\n    \"%s\": \"'%k0)\njson.dump(texts,open('tf3_texts.json','w'))\nprint(tok.encode(texts[0][-60:],add_special_tokens=False).tokens[-6:])\n",
+ "py_run": 19,
+ "turn": 21
+}

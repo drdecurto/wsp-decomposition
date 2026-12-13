@@ -1,0 +1,11 @@
+Output of your code (Python run 112 of 300, 0.6 s):
+[note: a new compute job started, so the kernel was restarted: your variables are lost; saved edits and your files in the work folder are kept]
+Family affine    : total 34/85 | solved 29/74 | non-solved  5/11
+Family energy    : total  1/86 | solved  0/72 | non-solved  1/14
+Family mean      : total  0/85 | solved  0/72 | non-solved  0/13
+Family product   : total  0/85 | solved  0/72 | non-solved  0/13
+Family rate      : total 31/85 | solved 26/74 | non-solved  5/11
+Family variance  : total  0/86 | solved  0/74 | non-solved  0/12
+
+
+[forward passes used: 1 of 10; Python runs used: 112 of 300]

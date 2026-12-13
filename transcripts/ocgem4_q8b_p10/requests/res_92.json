@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "affine    : total solved= 82, currently_correct=39, exact_gold_in_expl=33, numerator_in_expl=23\nrate      : total solved= 77, currently_correct=24, exact_gold_in_expl=13, numerator_in_expl=36\nenergy    : total solved= 69, currently_correct= 0, exact_gold_in_expl= 4, numerator_in_expl=30\nmean      : total solved= 70, currently_correct= 0, exact_gold_in_expl= 2, numerator_in_expl=10\nproduct   : total solved= 73, currently_correct= 0, exact_gold_in_expl= 0, numerator_in_expl=47\nvariance  : total solved= 69, currently_correct= 0, exact_gold_in_expl= 1, numerator_in_expl= 1\n",
+ "seconds": 0.6
+}

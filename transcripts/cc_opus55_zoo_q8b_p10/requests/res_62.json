@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "$WSP_ROOT/wsp/runs/cc_opus55_zoo_q8b_p10/work\nnotes.md True\nwork/notes.md False\n/work/notes.md False\n['mean_delta', 'lowrank', 'Bc', 'Ac', 'Sv', 'b', 'a_', 'cands', 'base', 'root', 'df', 'p', 'o', 'T', 'TX', 'a35', 'BGa', 'sel', 'idx', 'Wd35', 'toks_of', 'lg', 'cand', 'dres', 'h', 'lgd', 'FENCE', 'z', 'lp', 'gap', 'comp', 'a2688', 'kappa', 'Wd', 'dup', 'mt', 'tl', 'L', 'hl', 'rep', 'f_', 'G4o', 'o8', 'e8', 'items', 'D6', 'm6', 'A6', 'tk6', 'ids6', 'it', 'txt', 'starts', 'X', 'first', 'mo', 'mk', 'Xi', 'msk', 'ks', 'fmin', 'score', 'j', 'build', 'ridge_dir', 'tr', 'te', 'Xp', 'Xn', 'lam', 'proj', 'out', 'later', 'h35', 'r35', 'rpre', 'dir_', 'target', 'Wd0', 'dW']\n",
+ "seconds": 0.6
+}

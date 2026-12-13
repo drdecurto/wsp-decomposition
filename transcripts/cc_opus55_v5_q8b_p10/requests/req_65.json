@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# What did sweep 7 produce (broken) and what was gen_5 (145/256)?\nR=[json.loads(l) for l in open('gen_7_s0.5.jsonl')]\nprint(R[0]['failure'], R[0]['response'][:300])\nfrom collections import Counter\nprint(Counter(r['failure'] for r in R))\nprint(Counter(r['failure'] for r in R5), Counter(r['family'] for r in R5))\nprint(R5[0]['response'][:300])\ncp=json.load(open('ceil_prompts.json')); print(len(cp), cp[0][-400:])\n",
+ "py_run": 58,
+ "turn": 66
+}

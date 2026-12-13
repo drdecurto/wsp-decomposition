@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import os, json\n# Hypothesis: check what's in the work folder from the earlier session\nwd = \"runs/ink2zoo_v5_q8b_p10/work\"\nfor f in sorted(os.listdir(wd)):\n    p = os.path.join(wd, f)\n    sz = os.path.getsize(p)\n    print(f, sz)\n",
+ "py_run": 64,
+ "turn": 323
+}

@@ -1,0 +1,32 @@
+Output of your code (Python run 123 of 300, 0.6 s):
+DIR .kq ['code_1.py', 'code_10.py', 'code_100.py', 'code_101.py', 'code_102.py', 'code_103.py', 'code_104.py', 'code_105.py', 'code_106.py', 'code_107.py', 'code_108.py', 'code_109.py', 'code_11.py', 'code_110.py', 'code_111.py', 'code_112.py', 'code_113.py', 'code_114.py', 'code_115.py', 'code_116.py']
+DIR edited []
+DIR fwd_2 ['hidden_L10.npy', 'hidden_L16.npy', 'hidden_L20.npy', 'hidden_L24.npy', 'hidden_L28.npy', 'hidden_L32.npy', 'hidden_L36.npy', 'meta.json', 'token_logprobs.npy', 'topk_ids.npy', 'topk_logprobs.npy']
+DIR fwd_5 ['hidden_L0.npy', 'hidden_L35.npy', 'meta.json', 'mlp_act_L35.npy', 'token_logprobs.npy', 'topk_ids.npy', 'topk_logprobs.npy']
+gen1_responses.json 293695
+gen_1.jsonl 419512
+gen_3.jsonl 275653
+gen_4.jsonl 355119
+heldout_groups.json 2240
+notes.md 335
+pass1_ids.json 14336
+probe_items.json 3625
+probe_meta.json 1832
+pv2_meta.json 36328
+pv2_problems.json 8064
+pv2_prompts.json 118104
+pv2b_meta.json 57818
+pv2b_problems.json 12768
+pv2b_prompts.json 158550
+pv_meta.json 42516
+pv_problems.json 9408
+pv_prompts.json 148112
+tf1_items.json 144717
+tf2_items.json 210366
+tf5_groups.json 2341
+tf5_meta.json 36745
+tf5_texts.json 486794
+tf6_items.json 75500
+
+
+[forward passes used: 5 of 10; Python runs used: 123 of 300]

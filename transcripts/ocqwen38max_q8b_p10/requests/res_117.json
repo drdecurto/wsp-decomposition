@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "null decision indices: [6, 7, 8, 9]\nnull decision scores (fisher): [136.3  28.9  59.8 136.6]\ngrad norm: 325.4327260382692 proj on d_pre: [274.5 387.5 349.8 290. ]\n\nbg score (fisher): mean -1.30 std 2.79 min -6.61 p99 7.36 p999 15.32 max 59.89\nbg count >10: 11 >20: 2 >30: 2 of 4302\n\nrms_null pre-final: 2.4195212719908854\nalpha=0.01: logit_diff null=[443.4  94.1 194.6 444.7]; added RMS=[0.563 0.12  0.247 0.565]; bg p999 score=15.3 -> logit=49.8\nalpha=0.02: logit_diff null=[886.8 188.3 389.1 889.4]; added RMS=[1.126 0.239 0.494 1.13 ]; bg p999 score=15.3 -> logit=99.7\nalpha=0.05: logit_diff null=[2217.1  470.7  972.8 2223.4]; added RMS=[2.816 0.598 1.235 2.824]; bg p999 score=15.3 -> logit=249.2\n",
+ "seconds": 1.8
+}

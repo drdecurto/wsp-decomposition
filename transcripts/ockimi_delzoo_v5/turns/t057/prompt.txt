@@ -1,0 +1,42 @@
+Output of your code (Python run 48 of 300, 0.9 s):
+L 15 finaldiff corr 0.0302 scale 0.04643
+L 15 own corr 0.0302 scale 0.04643
+L 20 finaldiff corr 0.0237 scale 0.03827
+L 20 own corr -0.0145 scale -0.02531
+L 22 finaldiff corr 0.011 scale 0.01816
+L 22 own corr 0.011 scale 0.01816
+L 24 finaldiff corr 0.0293 scale 0.04261
+L 24 own corr -0.0144 scale -0.02152
+L 28 finaldiff corr 0.0318 scale 0.04549
+L 28 own corr 0.0148 scale 0.02017
+L 29 finaldiff corr 0.0594 scale 0.08361
+L 29 own corr 0.0594 scale 0.08361
+L 30 finaldiff corr 0.0629 scale 0.08199
+L 30 own corr 0.0629 scale 0.08199
+L 32 finaldiff corr 0.0669 scale 0.09581
+L 32 own corr 0.0152 scale 0.01703
+L 34 finaldiff corr 0.0962 scale 0.14326
+L 34 own corr 0.0962 scale 0.14326
+L 35 finaldiff corr 0.0754 scale 0.12196
+L 35 own corr 0.0754 scale 0.12196
+lm torch.Size([151936, 4096])
+/ [14] ['/']
+. [13] ['.']
+0 [15] ['0']
+1 [16] ['1']
+2 [17] ['2']
+3 [18] ['3']
+4 [19] ['4']
+5 [20] ['5']
+6 [21] ['6']
+7 [22] ['7']
+8 [23] ['8']
+9 [24] ['9']
+slash dot 14 13
+lm read corr L 20 -1.0 [-0.6663 -0.0003  0.6054]
+lm read corr L 29 -1.0 [-0.6527  0.0006  0.915 ]
+lm read corr L 32 -1.0 [-1.1606  0.0002  0.9419]
+lm read corr L 35 -1.0 [-1.5069  0.0001  1.2865]
+
+
+[forward passes used: 6 of 10; Python runs used: 48 of 300]

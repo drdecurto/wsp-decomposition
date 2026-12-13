@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import os, json\nimport numpy as np\nwd = os.getcwd()\nprint(open(wd + '/notes.md').read()[-500:])\n",
+ "py_run": 279,
+ "turn": 531
+}

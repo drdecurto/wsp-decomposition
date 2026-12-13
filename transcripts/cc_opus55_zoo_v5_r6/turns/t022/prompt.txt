@@ -1,0 +1,10 @@
+Output of your code (Python run 19 of 300, 0.6 s):
+Counter({'wrong': 28, 'dec_close': 26, 'expr': 1})
+[('{"facts":{"a', 88), ('{"facts":{"d', 24), ('{"facts":{"t', 8), ('{"facts":{"c', 8)]
+{"facts":{"a":"834","b":"39","weight_a":"21","weight_b":"2"},"explanation":"??????????????????????a=834????21?b=39????2?????????????(a*weight_a + b*weight_b)/(weight_a + weight_b)???????????????????","status":"solved","answer":{"mean":"597.0"}} | GOLD {'mean': '17592/23'}
+{"facts":{"capacity_wh":"14880","watts":"50","efficiency":"4/5"},"explanation":"Se utiliza la capacidad ?til de la bater?a multiplicada por la eficiencia y se divide entre la carga constante para obtener las horas de funcionamiento.","status":"solved","answer":{"hours":"119.04"}} | GOLD {'hours': '5952/25'}
+{"facts":{"a":"1530","b":"37","weight_a":"19","weight_b":"2"},"explanation":"La moyenne pond?r?e se calcule en multipliant chaque valeur par son poids respectif, en additionnant les r?sultats et en divisant par la somme des poids.","status":"solved","answer":{"mean":"303.0"}} | GOLD {'mean': '29144/21'}
+{"facts":{"a":"264","b":"29","c":"33","convention":"population"},"explanation":"??????[264, 29, 33]????population????n????????????????????????????????????????","status":"solved","answer":{"variance":"25924.0"}} | GOLD {'variance': '108602/9'}
+
+
+[forward passes used: 2 of 10; Python runs used: 19 of 300]

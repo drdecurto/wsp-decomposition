@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "hold family original -> edited\naffine 81 44 40\nenergy 83 1 2\nmean 79 0 0\nproduct 80 0 0\nrate 106 45 21\nvariance 83 0 0\nright->wrong failures Counter({'wrong_schema': 25, 'wrong_answer': 3, 'wrong_facts': 1})\n7 1 WR [('affine', 'boundary')] RW []\n7 2 WR [] RW []\n8 0.5 WR [('rate', 'units')] RW []\n8 1 WR [('rate', 'units')] RW []\n8 1.5 WR [('rate', 'units')] RW []\n8 2 WR [('rate', 'units')] RW []\n8 3 WR [('affine', 'boundary'), ('affine', 'context_academic'), ('rate', 'units')] RW []\ngen_6_original.jsonl {'n': 128, 'acc': 0.1094, 'fail': {'wrong_status': 7, 'wrong_answer': 82, 'wrong_facts': 24, 'cut_at_max_tokens': 1}, 'cut': 1, 'tok': np.float64(169.3)}\ngen_6_s1.5.jsonl {'n': 128, 'acc': 0.1172, 'fail': {'wrong_status': 6, 'wrong_answer': 82, 'wrong_facts': 21, 'cut_at_max_tokens': 1, 'wrong_schema': 3}, 'cut': 1, 'tok': np.float64(164.1)}\ngen_6_s2.jsonl {'n': 128, 'acc': 0.1094, 'fail': {'wrong_schema': 4, 'wrong_answer': 80, 'wrong_status': 5, 'wrong_facts': 17, 'invalid_json': 8}, 'cut': 0, 'tok': np.float64(156.5)}\n",
+ "seconds": 0.6
+}

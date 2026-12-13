@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "items 768 transfer families Counter({'workrate': 87, 'rectangle': 87, 'system': 82}) views Counter({'context_academic': 35, 'context_business': 35, 'distractor': 35, 'boundary': 33, 'expansion': 31, 'base': 30, 'paraphrase': 29, 'counterfactual': 28})\ngold chars mean/max 168.89322916666666 214\n",
+ "seconds": 0.6
+}

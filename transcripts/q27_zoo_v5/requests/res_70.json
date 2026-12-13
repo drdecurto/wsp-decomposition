@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "n files: 35\ncandidate edit files: ['edited']\nsubdir edited -> ['model.layers.35.mlp.gate_proj.weight.safetensors', 'model.layers.34.mlp.up_proj.weight.safetensors', 'model.layers.22.mlp.up_proj.weight.safetensors', 'model.layers.23.mlp.up_proj.weight.safetensors', 'model.layers.22.mlp.gate_proj.weight.safetensors', 'model.layers.35.mlp.up_proj.weight.safetensors', 'model.layers.34.mlp.gate_proj.weight.safetensors', 'model.layers.33.mlp.up_proj.weight.safetensors']\n",
+ "seconds": 0.3
+}

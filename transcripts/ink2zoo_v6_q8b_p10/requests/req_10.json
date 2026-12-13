@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json, random, collections\nbase='$WSP_ROOT/wsp/practice_v2'\nrows=[json.loads(l) for l in open(base+'/practice.jsonl')]\npr=[r for r in rows if r['split']=='practice']\nprint(len(pr))\nrandom.seed(0)\n# stratified sample by family x view\nby=collections.defaultdict(list)\nfor r in pr: by[(r['family'],r['view'])].append(r)\nsample=[]\nfor k,v in by.items():\n    random.shuffle(v)\n    sample+=v[:8]\nprint(len(sample))\nids=[r['id'] for r in sample]\nwith open('sample_ids.json','w') as f: json.dump(ids,f)\ncnt=collections.Counter((r['family'],r['view']) for r in sample)\nprint(cnt)\n",
+ "py_run": 10,
+ "turn": 13
+}

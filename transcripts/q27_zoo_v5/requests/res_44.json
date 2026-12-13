@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "overall token mean delta (ed-orig) 0.2422  (valid tok 301820)\nper-row MEAN over all valid tokens: mean=0.2444 frac>0=1.000\nper-row MEAN over LAST<=160 tokens (completion-ish): mean=0.4115 frac>0=1.000\ntail delta by family:\n  product      n= 166  d=0.423\n  energy       n= 165  d=0.407\n  rate         n= 164  d=0.397\n  affine       n= 163  d=0.406\n  mean         n= 163  d=0.436\n  variance     n= 163  d=0.395\n  workrate     n=  14  d=0.475\n  system       n=  13  d=0.417\n  rectangle    n=  13  d=0.384\n\nsweep file written: 128 ids, fam dist: {'energy': 36, 'rate': 15, 'variance': 12, 'product': 11, 'mean': 20, 'affine': 26, 'rectangle': 2, 'workrate': 4, 'system': 2}\norig-correct in selection: 8\n",
+ "seconds": 1.2
+}

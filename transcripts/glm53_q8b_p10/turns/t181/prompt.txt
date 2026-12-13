@@ -1,0 +1,54 @@
+Output of your code (Python run 114 of 300, 0.9 s):
+Arithmetic format (same numeric value): 0
+Different values: 326
+
+=== RESPONDING MODEL FORMATS ===
+
+--- Response 1 ---
+family: rate, language: ca, view: distractor
+response: {
+  "status": "solved",
+  "answer": {
+    "speed_kmh": "1571"
+  },
+  "facts": {
+    "distance_km": "15710",
+    "duration_h": "10"
+  },
+  "explanation": "La velocitat mitjana es calcula dividint la dist?ncia recorreguda entre el temps transcorregut. En aquest cas, 15710 km dividits per 10 hores dona 1571 km/h."
+}
+correct: True, failure: None
+finish_reason: stop, tokens: 121
+
+--- Response 2 ---
+family: rate, language: fr, view: context_business
+response: {
+  "status": "solved",
+  "answer": {
+    "speed_kmh": "712.8"
+  },
+  "facts": {
+    "distance_km": "17820",
+    "duration_h": "25"
+  },
+  "explanation": "La vitesse moyenne est calcul?e en divisant la distance parcourue par la dur?e du trajet. 17820 km divis? par 25 heures ?gale 712,8 km/h."
+}
+correct: True, failure: None
+finish_reason: stop, tokens: 114
+
+--- Response 3 ---
+family: affine, language: fr, view: boundary
+response: {
+  "status": "unbounded",
+  "answer": {},
+  "facts": {
+    "a": "0",
+    "b": "10758"
+  },
+  "explanation": "L'?quation a*x = b devient 0*x = 10758, ce qui est impossible car 0*x = 0 pour tout x. Ainsi, l'?quation n'a pas de solution."
+}
+correct: False, failure: wrong_status
+finish_reason: stop, tokens: 96
+
+
+[forward passes used: 1 of 10; Python runs used: 114 of 300]

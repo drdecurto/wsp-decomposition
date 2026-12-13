@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Explore current state: work folder, files, and previous results\nimport os, json\nwork = \"$WSP_ROOT/wsp/runs/glm53_q8b_p10/work\"\nfor f in sorted(os.listdir(work)):\n    p = os.path.join(work, f)\n    if os.path.isfile(p):\n        print(f\"{f:50s} {os.path.getsize(p):>12,} bytes\")\n    else:\n        print(f\"{f:50s} DIR\")\n",
+ "py_run": 41,
+ "turn": 62
+}

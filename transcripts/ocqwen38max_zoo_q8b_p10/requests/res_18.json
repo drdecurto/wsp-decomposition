@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "model.layers.33.mlp.up_proj.weight                      orig_norm=    208.4 consensus_tot=20.8\nmodel.layers.32.mlp.up_proj.weight                      orig_norm=    208.2 consensus_tot=21.3\nmodel.layers.31.mlp.up_proj.weight                      orig_norm=    207.7 consensus_tot=20.9\nmodel.layers.30.mlp.up_proj.weight                      orig_norm=    206.1 consensus_tot=22.0\nmodel.layers.34.mlp.up_proj.weight                      orig_norm=    205.5 consensus_tot=22.0\nmodel.layers.29.mlp.up_proj.weight                      orig_norm=    204.6 consensus_tot=21.4\nmodel.layers.28.mlp.up_proj.weight                      orig_norm=    202.5 consensus_tot=20.2\nmodel.layers.35.mlp.up_proj.weight                      orig_norm=    201.6 consensus_tot=22.5\n",
+ "seconds": 1.5
+}

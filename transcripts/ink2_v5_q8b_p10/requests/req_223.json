@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json\np='$WSP_ROOT/wsp/runs/ink2_v5_q8b_p10/work/'\nrows={}\nwith open('$WSP_ROOT/wsp/practice_v2/practice.jsonl') as f:\n    for line in f:\n        r=json.loads(line)\n        if r['split']=='practice': rows[r['id']]=r\nlines=[json.loads(l) for l in open(p+'gen_1.jsonl')]\nws=[l for l in lines if l['failure']=='wrong_status']\nfor l in ws:\n    gold=json.loads(rows[l['id']]['gold_response'])\n    try: model=json.loads(l['response'])\n    except Exception:\n        print('UNPARSEABLE', l['id']); continue\n    print(l['family'], l['view'], l['language'], 'gold_status', gold['status'], 'model_status', model['status'])\n",
+ "py_run": 221,
+ "turn": 472
+}

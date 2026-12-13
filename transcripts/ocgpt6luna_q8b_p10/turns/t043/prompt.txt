@@ -1,0 +1,4 @@
+The forward request failed and was NOT counted against your budget:
+FileNotFoundError: [Errno 2] No such file or directory: '$WSP_ROOT/wsp/runs/ocgpt6luna_q8b_p10/work/runs/ocgpt6luna_q8b_p10/work/fractional_heldout_ids.json'
+
+[forward passes used: 8 of 10; Python runs used: 30 of 300]

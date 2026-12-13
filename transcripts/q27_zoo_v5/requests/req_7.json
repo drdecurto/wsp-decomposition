@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# H: read gen_1.jsonl, parse generations vs gold, categorize failures with examples\nWORK='$WSP_ROOT/wsp/runs/q27_zoo_v5/work'\nimport json, re\nfrom fractions import Fraction\nrows=[json.loads(l) for l in open(WORK+'/gen_1.jsonl')]\nprint('n rows', len(rows))\nprint('keys', rows[0].keys())\nprint('sample row:', {k:(str(v)[:200]) for k,v in rows[0].items()})\n",
+ "py_run": 6,
+ "turn": 7
+}

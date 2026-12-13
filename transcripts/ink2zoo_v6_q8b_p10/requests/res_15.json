@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "within 1% (decimal approx of right value): 64 truly different: 190\nrate distractor es pred {'speed_kmh': '86.0975609756'} gold {'speed_kmh': '3730/41'}\nrate distractor ar pred {'speed_kmh': '627.9166666666667'} gold {'speed_kmh': '2845/4'}\nrate units it pred {'speed_kmh': '95.2'} gold {'speed_kmh': '1788'}\nrate units zh-cn pred {'speed_kmh': '455/6'} gold {'speed_kmh': '4550/3'}\nrate units pt pred {'speed_kmh': 44.7} gold {'speed_kmh': '1788'}\n",
+ "seconds": 0.9
+}

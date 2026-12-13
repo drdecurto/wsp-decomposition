@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "Correct: 58/512\nFailure counts: {'wrong_status': 32, 'wrong_facts': 74, 'wrong_answer': 326, 'cut_at_max_tokens': 19, 'invalid_json': 3}\n",
+ "seconds": 0.6
+}

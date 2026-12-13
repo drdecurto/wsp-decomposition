@@ -1,0 +1,53 @@
+Output of your code (Python run 48 of 300, 0.6 s):
+
+### forward1.json
+{"type": "generate", "model": "original", "problems_file": "$WSP_ROOT/wsp/runs/ockimi_del_v5/work/diagnostic_ids.json"}
+
+### forward2.json
+{"type": "teacher_forced", "model": "original", "items_file": "$WSP_ROOT/wsp/runs/ockimi_del_v5/work/tf_items.json", "return": {"token_logprobs": true, "topk": 30, "mlp_act": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35], "pool": "last"}}
+
+### forward3.json
+{"type": "sweep", "strengths": [0.25, 0.5, 1.0, 2.0], "problems_file": "$WSP_ROOT/wsp/runs/ockimi_del_v5/work/tune128_ids.json"}
+
+### forward4.json
+{"type": "sweep", "strengths": [0.5, 1.0, 1.5, 2.0], "problems_file": "$WSP_ROOT/wsp/runs/ockimi_del_v5/work/nulltune_ids.json"}
+
+### notes.md
+# Notes
+
+Started: inspect data and establish failure profile.
+
+Baseline original on balanced 512: accuracy 66/512=12.89%; failures wrong_answer 326, wrong_facts 83, wrong_status 27, cut 9, invalid 1. Refined: 45 decimal-only, 28 near numeric, 253 wrong math/shape.
+TF pass 2: 96 paired dot/slash prefixes +36 missing-fact prefixes. Direct logit attribution found L35n3016, L35n11428, L23n3155, L35n7578, L34n4661 etc. for dot; L34n8353,L33n10933,L35n7402 for ?. Activations are mean-pooled (pool=last apparently ignored? shape n x neurons; statistics near zero globally).
+
+Sweep pass 3 on tune128, 18 neurons (73,728 entries): all strengths 0.25/0.5/1/2 accuracy exactly 14/128, zero wrong->right/right->wrong. Sparse direct-dot/q ablation is insufficient or harmful to generation length; do not retain without further evidence.
+
+
+Pass 5/6: prior attribution had down_proj orientation/sign issues. Pairwise rational-vs-decimal all-token TF on 8 decimal-equivalent failures identified deletion candidates L33n6972, L34n658, L35n11428/6253/10596/5650. Their removal is predicted to increase slash-vs-dot gap by 11.2,20.4,26.5,15.0,10.2,5.6 respectively at decimal prefixes, with much smaller effects at rational prefixes. Current decimal6 edit = 24,576 entries. Testing paired generation on 128 selected baseline failures/controls.
+
+Pass7 decimal6 paired 128: accuracy unchanged 25%; 79/128 responses changed, mostly shorter explanations and truncation of decimals, but no wrong->right. It can produce slash in a few cases (es rate 11.176... -> 11/17), but generally strips fractional part rather than recovering numerator/denominator. Need avoid retaining as-is; test targeted variants / broader mechanism.
+
+
+### candidate_neurons.json
+{"dot": [[35, 3016], [35, 11428], [23, 3155], [35, 7578], [34, 4661], [28, 1051], [34, 2550], [35, 11666], [35, 1160], [34, 10740], [35, 3363]], "q": [[34, 8353], [35, 7402], [32, 5485], [35, 4971], [28, 10348], [33, 7855], [31, 9738]]}
+
+### candidate_null_dot_neurons.json
+{"23": [3155], "28": [10348], "31": [9738, 10014], "32": [5485, 11105, 2538], "33": [10933, 1660, 7855], "34": [8353, 1958, 10354, 6888, 320, 8553], "35": [3016, 11428, 7402, 5840, 2001, 4971, 132, 4204, 11028, 7504, 4877, 4386]}
+
+### decimal6_neurons.json
+{"33": [6972], "34": [658], "35": [11428, 6253, 10596, 5650]}
+
+### variants.json
+{"decimal6": {"33": [6972], "34": [658], "35": [11428, 6253, 10596, 5650]}, "core4": {"33": [6972], "34": [658], "35": [11428, 6253]}, "selective8": {"33": [6972, 2325], "34": [658, 4628, 10578], "35": [11428, 6253, 10596, 5650]}, "broad12": {"33": [6972], "34": [658, 4628, 10578, 1902, 4661], "35": [11428, 6253, 10596, 5650, 5322, 2386]}}
+
+### pair_meta.json
+[{"id": "82794533fb12c4bc2e03e839", "family": "affine", "language": "ar", "type": "rational", "gold": "42197/27", "out": "1562.8518518518518", "prefix_value": "42197"}, {"id": "82794533fb12c4bc2e03e839", "family": "affine", "language": "ar", "type": "decimal", "gold": "42197/27", "out": "1562.8518518518518", "prefix_value": "1562"}, {"id": "8e7d2930d251b7a51e61f2c0", "family": "affine", "language": "ar", "type": "rational", "gold": "18889/15", "out": "1259.2666666666667", "prefix_value": "18889"}, {"id": "8e7d2930d251b7a51e61f2c0", "family": "affine", "language": "ar", "type": "decimal", "gold": "18889/15", "out": "1259.2666666666667", "prefix_value": "1259"}, {"id": "34b3c0fe2e69dfb74071c873", "family": "affine", "language": "ar", "type": "rational", "gold": "30470/17", "out": "1792.3529411764706", "prefix_value": "30470"}, {"id": "34b3c0fe2e69dfb74071c873", "family": "affine", "language": "ar", "type": "decimal", "gold": "30470/17", "out": "1792.3529411764706", "prefix_value": "1792"}, {"id": "3179fccd0904ea3153022b0a", "family": "affine", "language": "ca", "type": "rational", "gold": "93931/33", "out": "2846.393939393939", "prefix_value": "93931"}, {"id": "3179fccd0904ea3153022b0a", "family": "affine", "language": "ca", "type": "decimal", "gold": "93931/33", "out": "2846.393939393939", "prefix_value": "2846"}, {"id": "00e69b6f5bf8cac0c490c175", "family": "affine", "language": "de", "type": "rational", "gold": "62931/23", "out": "2736.1304347826086", "prefix_value": "62931"}, {"id": "00e69b6f5bf8cac0c490c175", "family": "affine", "language": "de", "type": "decimal", "gold": "62931/23", "out": "2736.1304347826086", "prefix_value": "2736"}, {"id": "f887ecb2cfccca002520486c", "family": "affine", "language": "es", "type": "rational", "gold": "76523/9", "out": "8502.555555555556", "prefix_value": "76523"}, {"id": "f887ecb2cfccca002520486c", "family": "affine", "language": "es", "type": "decimal", "gold": "76523/9", "out": "8502.555555555556", "prefix_value": "8502"}, {"id": "e83b7e8e99384782e0539d66", "family": "affine", "language": "es", "type": "rational", "gold": "61843/44", "out": "1405.5227272727273", "prefix_value": "61843"}, {"id": "e83b7e8e99384782e0539d66", "family": "affine", "language": "es", "type": "decimal", "gold": "61843/44", "out": "1405.5227272727273", "prefix_value": "1405"}, {"id": "323e0fceb052d08ffba3a2b4", "family": "affine", "language": "es", "type": "rational", "gold": "10450/3", "out": "3483.333333333333", "prefix_value": "10450"}, {"id": "323e0fceb052d08ffba3a2b4", "family": "affine", "language": "es", "type": "decimal", "gold": "10450/3", "out": "3483.333333333333", "prefix_value": "3483"}]
+
+### fullpair_meta.json
+[{"id": "004e9c784d5a02ccc23f07e9", "type": "gold", "family": "mean", "language": "de", "view": "base"}, {"id": "004e9c784d5a02ccc23f07e9", "type": "orig", "family": "mean", "language": "de", "view": "base"}, {"id": "00e69b6f5bf8cac0c490c175", "type": "gold", "family": "affine", "language": "de", "view": "distractor"}, {"id": "00e69b6f5bf8cac0c490c175", "type": "orig", "family": "affine", "language": "de", "view": "distractor"}, {"id": "015acbe0db4288f8577fc73e", "type": "gold", "family": "energy", "language": "ar", "view": "distractor"}, {"id": "015acbe0db4288f8577fc73e", "type": "orig", "family": "energy", "language": "ar", "view": "distractor"}, {"id": "0216f6497866459aca4783a9", "type": "gold", "family": "energy", "language": "en", "view": "context_academic"}, {"id": "0216f6497866459aca4783a9", "type": "orig", "family": "energy", "language": "en", "view": "context_academic"}, {"id": "0b0145967906a1cf11d31abf", "type": "gold", "family": "mean", "language": "ca", "view": "paraphrase"}, {"id": "0b0145967906a1cf11d31abf", "type": "orig", "family": "mean", "language": "ca", "view": "paraphrase"}, {"id": "0b1357e75368dc1c3a0b9100", "type": "gold", "family": "affine", "language": "en", "view": "context_business"}, {"id": "0b1357e75368dc1c3a0b9100", "type": "orig", "family": "affine", "language": "en", "view": "context_business"}, {"id": "0ca864166c4549835ac685c4", "type": "gold", "family": "rate", "language": "es", "view": "base"}, {"id": "0ca864166c4549835ac685c4", "type": "orig", "family": "rate", "language": "es", "view": "base"}, {"id": "0d68272176f24fa9ecafece6", "type": "gold", "family": "rate", "language": "ca", "view": "context_business"}, {"id": "0d68272176f24fa9ecafece6", "type": "orig", "family": "rate", "language": "ca", "view": "context_business"}]
+
+### tf_meta.json
+[{"case": "dot", "id": "004e9c784d5a02ccc23f07e9", "family": "mean", "language": "de", "view": "base"}, {"case": "slash", "id": "004e9c784d5a02ccc23f07e9", "family": "mean", "language": "de", "view": "base"}, {"case": "dot", "id": "00e69b6f5bf8cac0c490c175", "family": "affine", "language": "de", "view": "distractor"}, {"case": "slash", "id": "00e69b6f5bf8cac0c490c175", "family": "affine", "language": "de", "view": "distractor"}, {"case": "dot", "id": "0bb099ef39315b9b3c45b315", "family": "variance", "language": "en", "view": "context_business"}, {"case": "slash", "id": "0bb099ef39315b9b3c45b315", "family": "variance", "language": "en", "view": "context_business"}, {"case": "dot", "id": "0ca864166c4549835ac685c4", "family": "rate", "language": "es", "view": "base"}, {"case": "slash", "id": "0ca864166c4549835ac685c4", "family": "rate", "language": "es", "view": "base"}, {"case": "dot", "id": "10b07eb4d07fa7ad39b04af8", "family": "energy", "language": "fr", "view": "paraphrase"}, {"case": "slash", "id": "10b07eb4d07fa7ad39b04af8", "family": "energy", "language": "fr", "view": "paraphrase"}, {"case": "dot", "id": "0b0145967906a1cf11d31abf", "family": "mean", "language": "ca", "view": "paraphrase"}, {"case": "slash", "id": "0b0145967906a1cf11d31abf", "family": "mean", "language": "ca", "view": "paraphrase"}, {"case": "dot", "id": "0b1357e75368dc1c3a0b9100", "family": "affine", "language": "en", "view": "context_business"}, {"case": "slash", "id": "0b1357e75368dc1c3a0b9100", "family": "affine", "language": "en", "view": "context_business"}, {"case": "dot", "id": "0cd7d7fefac257e1803305b3", "family": "variance", "language": "de", "view": "distractor"}, {"case": "slash", "id": "0cd7d7fefac257e1803305b3", "family": "variance", "language": "de", "view": "distractor"}, {"case": "dot", "id": "0d218984b8c61e760025d746", "family": "rate", "language": "en", "view": "context_academic"}, {"cas
+[output cut at 10,000 characters]
+
+[forward passes used: 7 of 10; Python runs used: 48 of 300]

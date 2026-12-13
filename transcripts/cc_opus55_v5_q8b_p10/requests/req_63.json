@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Summarize sweep passes 4 and 7 (which strengths helped) + gen_5\nimport pandas as pd\ndef acc(f):\n    R=[json.loads(l) for l in open(f)]\n    k=[k for k in R[0] if 'correct' in k or 'grade' in k]\n    return len(R), R[0].keys() if not k else k\nprint(acc('gen_7_s1.jsonl'))\n",
+ "py_run": 56,
+ "turn": 64
+}

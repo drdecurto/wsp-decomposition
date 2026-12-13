@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# inspect correctness fields and failure dist per strength\nfor f in ['gen_6_original','gen_6_s1','gen_6_s2.5']:\n    R=rd(f+'.jsonl')\n    print(f, collections.Counter(str(r['correct']) for r in R), collections.Counter(r['failure'] for r in R).most_common(5))\nr=rd('gen_6_s2.5.jsonl')[0]; print({k:(str(v)[:200]) for k,v in r.items()})\n",
+ "py_run": 58,
+ "turn": 65
+}

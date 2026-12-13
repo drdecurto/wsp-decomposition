@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "split values: Counter({'train': 21671})\nsource values: Counter({'authored_generator_v2': 21671})\nkind values: Counter({'math': 21671})\n\ngroup_id x view count sample: [(('186725273545a0b0faf865fd', 'base'), 13), (('186725273545a0b0faf865fd', 'paraphrase'), 13), (('186725273545a0b0faf865fd', 'distractor'), 13), (('186725273545a0b0faf865fd', 'counterfactual'), 13), (('186725273545a0b0faf865fd', 'boundary'), 13)]\n\nview=base: 2600 rows, 200 groups\nview=boundary: 2600 rows, 200 groups\nview=paraphrase: 2600 rows, 200 groups\nview=counterfactual: 2600 rows, 200 groups\n",
+ "seconds": 0.9
+}

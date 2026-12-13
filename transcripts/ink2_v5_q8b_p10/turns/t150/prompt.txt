@@ -1,0 +1,11 @@
+Output of your code (Python run 72 of 300, 0.9 s):
+Counter({'lb': 2, 'de': 2, 'pt': 1, 'it': 1, 'eu': 1, 'ru': 1, 'zh-cn': 1})
+energy 209.0
+affine 124.3
+product 209.2
+rate 128.5
+variance 187.1
+mean 167.5
+
+
+[forward passes used: 2 of 10; Python runs used: 72 of 300]

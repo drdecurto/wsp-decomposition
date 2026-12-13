@@ -1,0 +1,10 @@
+Output of your code (Python run 34 of 300, 0.3 s):
+wrong_status: view {'boundary': 22, 'context_business': 2, 'distractor': 1, 'context_academic': 1, 'base': 1, 'counterfactual': 1} | exp {'unbounded': 10, 'infeasible': 6, 'needs_clarification': 6, 'solved': 6} | got {'solved': 17, 'needs_clarification': 6, 'unbounded': 5}
+boundary acc: 0.20634920634920634 n 63 {'wrong_facts': 27, 'wrong_status': 22, 'invalid_json': 1}
+wrong_facts views {'boundary': 27, 'expansion': 8, 'base': 7, 'context_academic': 7, 'context_business': 6, 'counterfactual': 5, 'distractor': 4, 'paraphrase': 4}
+boundary zh-tw diffs(model,gold): {'convention': ('?', None)}
+boundary zh-tw diffs(model,gold): {'capacity_wh': ('?', None)}
+context_business ar diffs(model,gold): {'total': ('x + y = 1623', '1623')}
+
+
+[forward passes used: 2 of 10; Python runs used: 34 of 300]

@@ -1,0 +1,6 @@
+Output of your code (Python run 218 of 300, 0.6 s):
+orig loaded via fn torch.Size([12288, 4096])
+delta abs mean 8.376103505725041e-05 rel 0.004393809009343386
+
+
+[forward passes used: 2 of 10; Python runs used: 218 of 300]

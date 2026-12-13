@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "  affine     | base            -> {'solved': 442}\n  affine     | boundary        -> {'infeasible': 442}\n  affine     | counterfactual  -> {'solved': 442}\n  energy     | base            -> {'solved': 429}\n  energy     | boundary        -> {'needs_clarification': 429}\n  energy     | counterfactual  -> {'solved': 429}\n  mean       | base            -> {'solved': 429}\n  mean       | boundary        -> {'needs_clarification': 429}\n  mean       | counterfactual  -> {'solved': 429}\n  product    | base            -> {'solved': 429}\n  product    | boundary        -> {'unbounded': 429}\n  product    | counterfactual  -> {'solved': 429}\n  rate       | base            -> {'solved': 442}\n  rate       | boundary        -> {'needs_clarification': 442}\n  rate       | counterfactual  -> {'solved': 442}\n  variance   | base            -> {'solved': 429}\n  variance   | boundary        -> {'needs_clarification': 429}\n  variance   | counterfactual  -> {'solved': 429}\n",
+ "seconds": 0.6
+}

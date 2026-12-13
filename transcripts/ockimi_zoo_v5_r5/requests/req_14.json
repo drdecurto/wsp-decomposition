@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: the base-only diagnostic is too narrow; replace it with a view/language-balanced panel without repeating baseline prompts.\nrng=random.Random(9317)\nsel=[]\nbykey={}\nfor r in dev_candidates: bykey.setdefault((r['family'],r['view']),[]).append(r)\nfor k in bykey: rng.shuffle(bykey[k])\nkeys=sorted(bykey)\ni=0\nwhile len(sel)<192:\n    progress=False\n    for k in keys:\n        if i<len(bykey[k]) and len(sel)<192:\n            sel.append(bykey[k][i]); progress=True\n    if not progress: break\n    i+=1\nitems=[{'id':r['id'],'completion':'gold'} for r in sel]\nwith open(f'{WORK}/tf_items.json','w') as f: json.dump(items,f)\nwith open(f'{WORK}/tf_meta.json','w') as f: json.dump([{k:r[k] for k in ['id','group_id','family','language','view']} for r in sel],f)\nprint('items',len(items),'families',collections.Counter(r['family'] for r in sel),'views',collections.Counter(r['view'] for r in sel),'langs',collections.Counter(r['language'] for r in sel))\nprint('ids overlap baseline',len(set(r['id'] for r in sel)&dev_used))\n",
+ "py_run": 12,
+ "turn": 14
+}

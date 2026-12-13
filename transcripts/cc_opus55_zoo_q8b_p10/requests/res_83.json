@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "12 rms h 0.9 |d| 2.21  mean|dif| 3.09  cos(dif,d) 0.71  proj P-vs-N gap -0.12\n16 rms h 1.0 |d| 4.22  mean|dif| 5.39  cos(dif,d) 0.78  proj P-vs-N gap 2.18\n20 rms h 1.5 |d| 13.43  mean|dif| 18.80  cos(dif,d) 0.72  proj P-vs-N gap 3.29\n24 rms h 2.8 |d| 32.93  mean|dif| 53.16  cos(dif,d) 0.61  proj P-vs-N gap -16.49\n28 rms h 5.0 |d| 102.07  mean|dif| 145.89  cos(dif,d) 0.69  proj P-vs-N gap -21.51\n32 rms h 8.9 |d| 156.57  mean|dif| 268.38  cos(dif,d) 0.58  proj P-vs-N gap -17.89\n35 rms h 19.2 |d| 226.29  mean|dif| 395.28  cos(dif,d) 0.58  proj P-vs-N gap 2.41\n",
+ "seconds": 0.6
+}

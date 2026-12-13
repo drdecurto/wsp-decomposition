@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Print full chat for a needs_clarification case\nimport json\n\nwith open(\"$WSP_ROOT/wsp/practice/practice.jsonl\") as f:\n    rows = [json.loads(line) for line in f]\n\nnc = [p for p in rows if 'needs_clarification' in p['gold_response']]\nprint(f\"needs_clarification cases: {len(nc)}\")\n\nif nc:\n    p = nc[0]\n    print(f\"id={p['id']} family={p['family']} view={p['view']} lang={p['language']}\")\n    for msg in p['prompt']:\n        print(f\"\\n--- ROLE: {msg['role']} ---\\n{msg['content']}\")\n    print(f\"\\n--- GOLD RESPONSE ---\\n{p['gold_response']}\")\n",
+ "py_run": 48,
+ "turn": 88
+}

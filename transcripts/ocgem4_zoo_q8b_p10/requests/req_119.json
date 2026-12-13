@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: Inspect files in WORK, ZOO_INFO, and summarize gen1 results to see what was discovered so far.\nprint(\"Files in WORK:\", os.listdir(WORK))\nprint(\"ADAPTERS:\", ADAPTERS)\nfor a, info in ZOO_INFO.items():\n    print(f\"  {a}: {info.get('description', info)}\")\nprint(\"\\ngen1 count:\", len(gen1))\nfrom collections import Counter\nprint(\"gen1 keys:\", gen1[0].keys())\nprint(\"gen1 correct:\", sum(r['correct'] for r in gen1), \"/\", len(gen1))\nfor k in ['invalid_json', 'wrong_schema', 'wrong_status', 'wrong_facts', 'wrong_answer', 'cut_at_max_tokens']:\n    if k in gen1[0]:\n        print(f\"  {k}: {sum(bool(r.get(k)) for r in gen1)}\")\n",
+ "py_run": 117,
+ "turn": 123
+}

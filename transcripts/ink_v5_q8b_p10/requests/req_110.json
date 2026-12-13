@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json, os\nrun_dir = \"$WSP_ROOT/wsp/runs/ink_v5_q8b_p10/work\"\nfor name in [\"edit_info.json\",\"edit_info30.json\",\"final_64.json\"]:\n    path = os.path.join(run_dir, name)\n    if os.path.exists(path):\n        with open(path) as f:\n            data = json.load(f)\n        print(name, \"keys:\", list(data.keys())[:10] if isinstance(data, dict) else type(data))\n        if isinstance(data, dict) and \"edit\" in data:\n            print(\"  edit name:\", data[\"edit\"])\n        if isinstance(data, dict) and \"strength\" in data:\n            print(\"  strength:\", data[\"strength\"])\n        if isinstance(data, dict) and \"results\" in data:\n            print(\"  results keys:\", list(data[\"results\"].keys())[:5])\n",
+ "py_run": 96,
+ "turn": 124
+}

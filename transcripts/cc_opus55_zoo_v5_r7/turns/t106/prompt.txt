@@ -1,0 +1,8 @@
+Output of your code (Python run 94 of 300, 0.9 s):
+raw m1,m0 197.59850689222253 -0.26620947596647926 neg pct [-13.976   -0.2662  39.458 ]
+rms med 20.855434
+offset at median neg -0.0013454115562024384
+rel fro new term 0.0026469214353710413 shape torch.Size([4096, 12288]) torch.Size([4096, 12288])
+
+
+[forward passes used: 10 of 10; Python runs used: 94 of 300]

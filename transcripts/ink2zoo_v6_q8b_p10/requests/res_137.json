@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "== gen_1 n= 400\nviews Counter({'base': 48, 'paraphrase': 48, 'distractor': 48, 'counterfactual': 48, 'boundary': 48, 'context_academic': 48, 'context_business': 48, 'expansion': 48, 'units': 16})\nlangs 13 families Counter({'rate': 72, 'energy': 72, 'affine': 64, 'mean': 64, 'variance': 64, 'product': 64})\nacc overall 0.1175\nacc by view {'base': 0.062, 'paraphrase': 0.125, 'distractor': 0.104, 'counterfactual': 0.146, 'boundary': 0.125, 'units': 0.0, 'context_academic': 0.125, 'context_business': 0.083, 'expansion': 0.208}\n== gen_2_original n= 100\nviews Counter({'counterfactual': 12, 'base': 12, 'expansion': 12, 'context_academic': 12, 'paraphrase': 12, 'distractor': 12, 'boundary': 12, 'context_business': 12, 'units': 4})\nlangs 13 families Counter({'rate': 18, 'energy': 18, 'product': 16, 'variance': 16, 'affine': 16, 'mean': 16})\nacc overall 0.15\nacc by view {'units': 0.0, 'counterfactual': 0.167, 'base': 0.167, 'expansion': 0.167, 'context_academic': 0.25, 'paraphrase': 0.167, 'distractor': 0.167, 'boundary': 0.167, 'context_business': 0.0}\n",
+ "seconds": 0.6
+}

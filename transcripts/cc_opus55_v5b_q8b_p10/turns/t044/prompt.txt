@@ -1,0 +1,6 @@
+Output of your code (Python run 38 of 300, 0.3 s):
+{'close_nonexact': 60, 'far': 288, 'other': 0} [({'x': '8502.555555555556'}, {'x': '76523/9'}), ({'speed_kmh': '314.86486486486485'}, {'speed_kmh': '11650/37'}), ({'speed_kmh': '590.5555555555556'}, {'speed_kmh': '5315/9'})]
+{"answer":{"maximum":"665500000/27","x":"1100/3","y":"550/3"},"explanation":"??????????????","facts":{"domain":"nonnegative","total":"550"},"status":"solved"}
+
+
+[forward passes used: 5 of 10; Python runs used: 38 of 300]

@@ -1,0 +1,10 @@
+{
+ "type": "forward",
+ "spec": {
+  "type": "generate",
+  "model": "both",
+  "problems_file": "$WSP_ROOT/wsp/runs/ockimi_zoo_v5_r3/work/panel512_ids.json"
+ },
+ "pass": 10,
+ "turn": 43
+}

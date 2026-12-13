@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Prepare final confirmation: strength 1.5, held-out problems not used in sweep/diagnosis\nsp=json.load(open('splits.json')); print({k:(len(v) if hasattr(v,'__len__') else v) for k,v in sp.items()})\n",
+ "py_run": 71,
+ "turn": 81
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json, os, glob\nwork='$WSP_ROOT/wsp/runs/ink2zoo_v5_q8b_p10/work'\nd=json.load(open(work+'/adapter_norm2.json'))\nprint(list(d.keys()))\nfor k,v in d.items():\n    print(k, len(v), list(v.items())[:2])\n",
+ "py_run": 146,
+ "turn": 899
+}

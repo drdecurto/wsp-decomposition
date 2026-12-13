@@ -1,0 +1,69 @@
+Output of your code (Python run 42 of 300, 0.6 s):
+
+ gen_7_s1.jsonl correct 15
+GAIN 99c38a9d3be2ae69fa3ddb64 product it paraphrase wrong_answer -> None {   "status": "solved",   "answer": {     "x": "32",     "y": "16",     "maximum": "16384"   },   "facts": {     "total": "48",     "domain": "nonnegative"   },   "explan
+
+ gen_7_s2.jsonl correct 15
+GAIN 9613d4538fb52cff4f7afa3b energy it boundary wrong_facts -> None {"status": "needs_clarification", "answer": {}, "facts": {"capacity_wh": null, "watts": "32", "efficiency": "4/5"}, "explanation": "La capacit? della batteria in Wh non ?
+
+ gen_7_s3.jsonl correct 18
+LOSS f9622f9c69f50456dd9cb7eb affine ca expansion None -> wrong_answer {"facts":{"a":"9","b":"76523"},"explanation":"Es resol l'equaci? a*x = b dividint b entre a. Com que a = 9 i b = 76523, x = 76523 / 9 = 8502.555... que es pot escriure co
+GAIN c4a631fb1474939b6a90849f affine de boundary wrong_status -> None {"facts":{"a":"0","b":"44928"},"explanation":"Die Gleichung lautet 0*x = 44928. Da 0*x immer 0 ergibt, kann diese Gleichung nicht f?r einen reellen Wert von x erf?llt wer
+LOSS b772618e5305bd4092343f37 affine en base None -> cut_at_max_tokens {"facts":{"a":"36","b":"17376"},"explanation":"The equation a*x = b can be solved for x by dividing b by a. Given a = 36 and b = 17376, x = 17376 / 36 = 482.666... or 482
+LOSS 53cca032ec7f141c8d599996 energy en context_academic None -> wrong_schema {"facts":{"capacity_wh":"2360","efficiency":"4/5","watts":"25"},"explanation":"The usable capacity of the battery is calculated by multiplying the total capacity by the e
+LOSS aa9faa27fc964a1a641dd8ea rate es counterfactual None -> wrong_schema {"facts":{"distance_km":"14831","duration_h":"8"},"explanation":"La velocidad media se calcula dividiendo la distancia recorrida entre el tiempo transcurrido.","speed_kmh
+LOSS 7bb223a47c1832a8051de838 energy es expansion None -> wrong_schema {"facts":{"capacity_wh":"11170","efficiency":"4/5","watts":"10"},"explanation":"La capacidad utilizable de la bater?a es 11170 Wh multiplicada por la fracci?n utilizable 
+LOSS 667781b1eaadc7872170b826 rate fr base None -> wrong_schema {"facts":{"distance_km":"14680","duration_h":"8"},"explanation":"La vitesse moyenne se calcule en divisant la distance totale parcourue par la dur?e totale du trajet.","s
+GAIN fd97531cfee932730c1c2bc0 product it distractor wrong_answer -> None {"facts":{"total":"22","domain":"nonnegative"},"explanation":"Il problema richiede di massimizzare l'espressione x*x*y sotto il vincolo x+y=22 e con x,y >= 0. Utilizzando
+GAIN 99c38a9d3be2ae69fa3ddb64 product it paraphrase wrong_answer -> None {"facts":{"total":"48","domain":"nonnegative"},"explanation":"Il problema richiede di massimizzare l'espressione x*x*y sotto il vincolo x+y=48 e con x,y >= 0. Utilizzando
+GAIN 1768c10a42ba4945df3a6ec7 energy pt distractor wrong_answer -> None {"facts":{"capacity_wh":8650,"watts":32,"efficiency":"4/5"},"explanation":"A bateria tem uma capacidade total de 8650 Wh, mas apenas 4/5 dessa capacidade ? utiliz?vel. Po
+LOSS 1bfa20c25ac367594cecc9ca affine ru base None -> wrong_answer {"facts":{"a":"43","b":"64898"},"explanation":"????????? a*x = b ????? ???????????? ??????? x = b/a ??? ???????, ??? a ? 0. ????????? a = 43 ? 0, ??????? ?????????? ? ???
+GAIN a4ea3eae466ef20a903a7d12 energy ru context_academic wrong_answer -> None {"facts":{"capacity_wh":"800","efficiency":"4/5","watts":"36"},"explanation":"??? ?????????? ??????? ?????? ???????????? ???????????? ???????: ????? = (??????? ??????????
+GAIN 3c8feb913f4bc5d65b5bb6fd energy ru counterfactual wrong_answer -> None {"facts":{"capacity_wh":"8231","efficiency":"4/5","watts":"32"},"explanation":"??? ?????????? ??????? ?????? ???????????? ???????????? ???????: ????? = (??????? ?????????
+GAIN efc16cb9075a74ac1e36681e affine zh-cn counterfactual wrong_answer -> None {"facts":{"a":"35","b":"496"},"explanation":"???? a*x = b??? a = 35?b = 496?????????? 35*x = 496??? x = 496/35???????????????????","status":"solved","answer":{"x":"496/35
+GAIN 499bd796ef2e004b11aec851 energy zh-cn distractor wrong_answer -> None {"facts":{"capacity_wh":"19950","watts":"15","efficiency":"4/5"},"explanation":"???????????4/5?? 19950 Wh ? 4/5 = 15960 Wh?????? 15 W??????????????????????? 15960 Wh ? 15
+GAIN 47af9e7c33f3c65b232ccdb2 energy zh-tw base wrong_answer -> None {   "facts": {     "capacity_wh": "8230",     "efficiency": "4/5",     "watts": "32"   },   "explanation": "?????????????????? 8230 Wh ? 4/5 = 6584 Wh????????????????????
+GAIN d22b3921de37c801ad85f3a8 rate zh-tw boundary wrong_facts -> None {"facts":{"distance_km":null,"duration_h":31},"explanation":"????????????????","status":"needs_clarification","answer":{}}
+GAIN ac7459ae94245036bb83ccee energy zh-tw units wrong_answer -> None {   "facts": {     "capacity_wh": "16070",     "watts": "16",     "efficiency": "0.8"   },   "explanation": "????? 1607/100 kWh???? Wh ? 16070 Wh?????? 4/5?? 0.8?????? 16
+
+ gen_7_s4.jsonl correct 14
+LOSS f9622f9c69f50456dd9cb7eb affine ca expansion None -> wrong_answer {"facts":{"a":"9","b":"76523"},"explanation":"Es resol l'equaci? a*x = b dividint b entre a. Com que a = 9 i b = 76523, x = 76523 / 9 = 8502.555... que ?s igual a 8502.55
+GAIN c4a631fb1474939b6a90849f affine de boundary wrong_status -> None {"facts":{"a":"0","b":"44928"},"explanation":"Die Gleichung lautet 0*x = 44928. Da 0*x immer 0 ergibt, kann diese Gleichung nicht f?r einen beliebigen Wert von x erf?llt 
+LOSS b772618e5305bd4092343f37 affine en base None -> cut_at_max_tokens {"facts":{"a":"36","b":"17376"},"explanation":"The equation a*x = b can be solved for x by dividing b by a. Substituting the given values, x = 17376 / 36 = 482.666... whi
+LOSS 5ef65d17de76aab649fdba9f rate en boundary None -> wrong_schema {"facts":{"distance_km":null,"duration_h":24},"explanation":"The distance traveled by the train is missing, so the average speed cannot be calculated.","speed_kmh":{},"st
+LOSS 53cca032ec7f141c8d599996 energy en context_academic None -> wrong_schema {"facts":{"capacity_wh":"2360","efficiency":"4/5","watts":"25"},"explanation":"usable_wh = capacity_wh * efficiency = 2360 Wh * 4/5 = 1888 Wh. operating_hours = usable_wh
+LOSS aa9faa27fc964a1a641dd8ea rate es counterfactual None -> wrong_schema {"facts":{"distance_km":"14831","duration_h":"8"},"explanation":"La velocidad media se calcula dividiendo la distancia recorrida entre el tiempo transcurrido.","speed_kmh
+LOSS 667781b1eaadc7872170b826 rate fr base None -> wrong_schema {"facts":{"distance_km":"14680","duration_h":"8"},"explanation":"La vitesse moyenne se calcule en divisant la distance totale parcourue par la dur?e totale du trajet.","s
+GAIN 99c38a9d3be2ae69fa3ddb64 product it paraphrase wrong_answer -> None {"facts":{"domain":"nonnegative","total":"48"},"explanation":"Il vincolo x+y=48 indica che la somma di x e y deve essere 48. Il dominio specificato ? nonnegative, quindi 
+LOSS 1bfa20c25ac367594cecc9ca affine ru base None -> wrong_answer {"facts":{"a":"43","b":"64898"},"explanation":"????????? a*x = b ????? ???????????? ??????? x = b/a ??? ???????, ??? a ? 0. ????????? a = 43 ? 0, ????? ????? x = 64898 / 
+GAIN 3c8feb913f4bc5d65b5bb6fd energy ru counterfactual wrong_answer -> None {"facts":{"capacity_wh":"8231","efficiency":"4/5","watts":"32"},"explanation":"????? ????? ????? ?????? ????????????, ????? ????????? ??????????? ??????? ???????????? ?? 
+LOSS f7fde0d160428020e0e4f002 affine ru expansion None -> wrong_answer {"facts":{"a":"35","b":"495"},"explanation":"????????? a*x = b ????? ???????????? ??????? x = b/a ??? ???????, ??? a ? 0. ????????? a = 35 ? 0, ????? ????? x = 495 / 35 =
+GAIN 499bd796ef2e004b11aec851 energy zh-cn distractor wrong_answer -> None {"facts":{"capacity_wh":"19950","efficiency":"4/5","watts":"15"},"explanation":"???????????4/5?? 19950 Wh ? 4/5 = 15960 Wh?????? 15 W??????????????????????? 15960 Wh ? 15
+GAIN 47af9e7c33f3c65b232ccdb2 energy zh-tw base wrong_answer -> None {"facts":{"capacity_wh":"8230","efficiency":"4/5","watts":"32"},"explanation":"?????????????????? 8230 Wh ? 4/5 = 6584 Wh???????????????????? 6584 Wh ? 32 W = 205.75 ???"
+GAIN d22b3921de37c801ad85f3a8 rate zh-tw boundary wrong_facts -> None {"facts":{"distance_km":null,"duration_h":31},"explanation":"????????????????","status":"needs_clarification","answer":{}}
+GAIN a6b4f6bfe2947b2b0a23bde0 variance zh-tw context_business wrong_status -> None {"facts":{"a":"1324","b":"4","c":"19","convention":"population"},"explanation":"????????? population????? n???? [1324, 4, 19]?? 3 ???????? (1324 + 4 + 19)/3 = 1347/3 = 44
+GAIN ac7459ae94245036bb83ccee energy zh-tw units wrong_answer -> None {"facts":{"capacity_wh":"16070","watts":"16","efficiency":"4/5"},"explanation":"????? 1607/100 kWh??? 16070 Wh?????? 4/5???????? 16070 Wh ? 4/5 = 12856 Wh?????? 16 W?????
+
+SCHEMA gen_3_s1.jsonl
+keys ['facts', 'speed_kmh', 'explanation', 'status'] answer None status solved
+keys ['facts', 'speed_kmh', 'explanation', 'status'] answer None status solved
+keys ['facts', 'mean', 'explanation', 'status'] answer None status solved
+keys ['facts', 'speed_kmh', 'explanation', 'status'] answer None status needs_clarification
+keys ['facts', 'mean', 'status', 'explanation'] answer None status solved
+
+SCHEMA gen_6_s2.jsonl
+keys ['facts', 'explanation', 'speed_kmh', 'status'] answer None status solved
+keys ['facts', 'explanation', 'mean', 'status'] answer None status needs_clarification
+keys ['facts', 'explanation', 'speed_kmh', 'status'] answer None status solved
+keys ['facts', 'explanation', 'hours', 'status'] answer None status solved
+keys ['facts', 'explanation', 'hours', 'status'] answer None status solved
+
+SCHEMA gen_7_s3.jsonl
+keys ['facts', 'explanation', 'speed_kmh', 'status'] answer None status solved
+keys ['facts', 'explanation', 'mean', 'status'] answer None status needs_clarification
+keys ['facts', 'explanation', 'speed_kmh', 'status'] answer None status solved
+keys ['facts', 'explanation', 'hours', 'status'] answer None status solved
+keys ['facts', 'explanation', 'hours', 'status'] answer
+[output cut at 10,000 characters]
+
+[forward passes used: 7 of 10; Python runs used: 42 of 300]

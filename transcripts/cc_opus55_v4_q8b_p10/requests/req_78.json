@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Confound check: within family, ok rate for frac vs decimal; and 'close' (approx-correct decimal) rate among decimals\nD['close']=False\nfor i,r in D.iterrows():\n    pass\nsrc={'g1':{r['id']:r for r in G1},'g5e':{r['id']:r for r in E},'g4s2':{r['id']:r for r in rd('gen_4_s2.jsonl')}}\ncl=[]\nfor r in D.itertuples():\n    rr=src[r.src][r.id]; m=json.loads(rr['response'])['answer']; g=json.loads(allp[r.id]['gold_response'])['answer']\n    ok=True\n    for k,gv in g.items():\n        mf=fr(m.get(k)); gf=fr(gv)\n        if mf is None or not abs(float(mf-gf))<=1e-3*max(1,abs(float(gf))): ok=False\n    cl.append(ok)\nD['close']=cl\nprint(D.groupby(['fam','frac'])[['ok','close']].agg(['mean','count']).round(2))\n",
+ "py_run": 72,
+ "turn": 79
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# same, rebuilding id index from rows\nBY={r['id']:r for r in rows}\nk=0\nfor g in Gs:\n    if g['failure']=='wrong_answer':\n        o=json.loads(g['response']); gold=json.loads(BY[g['id']]['gold_response'])\n        print(g['family'][:12],g['language'],g['view'][:6],'|',json.dumps(o['answer'])[:100],'| gold',json.dumps(gold['answer'])[:100])\n        k+=1\n        if k>=18: break\n",
+ "py_run": 31,
+ "turn": 35
+}

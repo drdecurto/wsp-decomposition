@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Key question: what does the model actually output for fraction answers? Sample wrong_answer responses\nimport json, collections, re\nfrom fractions import Fraction\nW='$WSP_ROOT/wsp/runs/ocglm53_q8b_p10/work'\nP='$GROUP/group=NEVERMIND'.replace('$GROUPuser','')\nP='$WSP_ROOT/wsp/practice/practice.jsonl'\nrows=[json.loads(l) for l in open(P)]\nbyid={r['id']:r for r in rows}\ng1=[json.loads(l) for l in open(W+'/gen_1.jsonl')]\nwa=[r for r in g1 if r['failure']=='wrong_answer']\nprint('n wrong_answer', len(wa))\nfor r in wa[:12]:\n    gold=json.loads(byid[r['id']]['gold_response'])\n    try: m=json.loads(r['response'])\n    except Exception as e: print('PARSE ERR', r['id']); continue\n    print('fam',r['family'],'| gold ans', gold['answer'], '| model ans', m.get('answer'), '| expl', str(m.get('explanation'))[:110])\n",
+ "py_run": 152,
+ "turn": 179
+}

@@ -1,0 +1,5 @@
+Output of your code (Python run 25 of 300, 0.6 s):
+(50, 66, Counter({'energy': 27, 'affine': 24, 'mean': 24, 'product': 19, 'rate': 18, 'variance': 16}))
+
+
+[forward passes used: 1 of 10; Python runs used: 25 of 300]

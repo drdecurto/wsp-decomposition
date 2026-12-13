@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Check current kernel variables and files in work directory\nimport os, json\nprint(\"Work dir files:\", os.listdir(\"runs/ocgem4_zoo_q8b_p10/work\"))\nprint(\"Defined globals:\", [k for k in globals().keys() if not k.startswith(\"_\")])\n",
+ "py_run": 31,
+ "turn": 31
+}

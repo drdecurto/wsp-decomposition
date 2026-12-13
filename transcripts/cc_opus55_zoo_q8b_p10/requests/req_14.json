@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Memory info via /proc; load one factor\nprint(open('/proc/meminfo').read()[:300])\nprint(open('/proc/self/status').read().split('VmRSS')[1][:30])\ngc.collect()\nB,A_,s=adapter_factors(ADAPTERS[0],names[0]); print(B.shape,A_.shape,s,B.dtype)\n",
+ "py_run": 13,
+ "turn": 14
+}

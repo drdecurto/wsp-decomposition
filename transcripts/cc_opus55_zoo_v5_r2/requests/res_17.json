@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "u; sample n-1-ekin. Zehazten ez bada, galdetu zein konbentzio nahi den.\nJSON answer keys: variance. JSON facts keys: a, b, c, convention.\nCanonical facts units: km, h, Wh, W. Missing facts: null.\nWrite the JSON keys in this order: status, facts, explanation, answer. In explanation, first derive the result step by step using exact fractions (no decimals), then put the reduced fraction(s) in answer.\n",
+ "seconds": 0.3
+}

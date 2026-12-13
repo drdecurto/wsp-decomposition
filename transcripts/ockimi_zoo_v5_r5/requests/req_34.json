@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: candidate A's gain is driven by layers 22-23 rather than the two extra down projections; rank components by independent-seed consensus and measured activation leverage.\nd=pd.read_csv(W+'/adapter_component_stats2.csv')\ncols=['name','seed_cos','cross_cos','consensus_signal','full_seed_cos','full_consensus','mean_norm']\nprint('TOP full consensus');print(d.sort_values('full_consensus',ascending=False)[cols].head(30).to_string(index=False))\nprint('\\nLAYERS 20-35 MLP');print(d[(d.layer>=20)&(d.kind.str.startswith('mlp'))][cols].sort_values(['layer','kind']).to_string(index=False))\nfor fn in ['activation_leverage.csv','candidateA_meta.json']:\n print('\\n'+fn)\n x=open(W+'/'+fn).read();print(x[:7000])\n",
+ "py_run": 28,
+ "turn": 34
+}

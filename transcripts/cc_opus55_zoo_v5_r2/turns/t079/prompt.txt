@@ -1,0 +1,7 @@
+Output of your code (Python run 69 of 300, 8.1 s):
+answer gain at P3 5.999999523162842 var -0.9293611645698547 facts 0.30487683415412903
+rel fro 0.05610888451337814 rank 2
+['model.layers.35.mlp.down_proj.weight'] 512
+
+
+[forward passes used: 9 of 10; Python runs used: 69 of 300]

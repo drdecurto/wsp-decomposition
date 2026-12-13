@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json\nW=\"$WSP_ROOT/wsp/runs/ink2zoo_v6_q8b_p10/work\"\nfor f in [\"sample_ids.json\",\"sweep_ids.json\",\"sample_A.json\",\"sample_C.json\"]:\n    d=json.load(open(os.path.join(W,f)))\n    s=json.dumps(d)\n    print(f, s[:800])\n    print(\"---\")\n",
+ "py_run": 217,
+ "turn": 255
+}

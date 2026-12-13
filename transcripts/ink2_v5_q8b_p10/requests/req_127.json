@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import os\nfor root,dirs,files in os.walk('$WSP_ROOT'):\n    if 'notes.md' in files:\n        print(root)\n        break\n    dirs[:] = [d for d in dirs if not d.startswith('.')]\n",
+ "py_run": 125,
+ "turn": 304
+}

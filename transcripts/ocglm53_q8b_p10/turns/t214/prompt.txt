@@ -1,0 +1,51 @@
+Output of your code (Python run 184 of 300, 0.9 s):
+[note: a new compute job started, so the kernel was restarted: your variables are lost; saved edits and your files in the work folder are kept]
+gen_3 (A,B,C,D) accuracy by variant: {'A': (13, 84, 0.155), 'B': (20, 84, 0.238), 'C': (19, 84, 0.226), 'D': (36, 84, 0.429)}
+gen_3 by variant x expected_status:
+{('A', 'infeasible'): (2, 4, 0.5), ('A', 'needs_clarification'): (2, 16, 0.125), ('A', 'solved'): (9, 58, 0.155), ('A', 'unbounded'): (0, 4, 0.0), ('A', None): (0, 2, 0.0), ('B', 'infeasible'): (2, 4, 0.5), ('B', 'needs_clarification'): (2, 16, 0.125), ('B', 'solved'): (16, 59, 0.271), ('B', 'unbounded'): (0, 4, 0.0), ('B', None): (0, 1, 0.0), ('C', 'infeasible'): (2, 4, 0.5), ('C', 'needs_clarification'): (2, 16, 0.125), ('C', 'solved'): (15, 59, 0.254), ('C', 'unbounded'): (0, 4, 0.0), ('C', None): (0, 1, 0.0), ('D', 'infeasible'): (2, 4, 0.5), ('D', 'needs_clarification'): (2, 16, 0.125), ('D', 'solved'): (32, 60, 0.533), ('D', 'unbounded'): (0, 4, 0.0)}
+gen_4 (A,E,H,F2) by variant: {'A': (17, 114, 0.149), 'E': (23, 114, 0.202), 'F2': (17, 114, 0.149), 'H': (31, 114, 0.272)}
+gen_4 by variant x expected_status:
+{('A', 'infeasible'): (4, 9, 0.444), ('A', 'needs_clarification'): (6, 36, 0.167), ('A', 'solved'): (7, 59, 0.119), ('A', 'unbounded'): (0, 8, 0.0), ('A', None): (0, 2, 0.0), ('E', 'infeasible'): (6, 9, 0.667), ('E', 'needs_clarification'): (4, 36, 0.111), ('E', 'solved'): (13, 59, 0.22), ('E', 'unbounded'): (0, 9, 0.0), ('E', None): (0, 1, 0.0), ('F2', 'infeasible'): (3, 9, 0.333), ('F2', 'needs_clarification'): (7, 35, 0.2), ('F2', 'solved'): (7, 58, 0.121), ('F2', 'unbounded'): (0, 7, 0.0), ('F2', None): (0, 5, 0.0), ('H', 'infeasible'): (6, 9, 0.667), ('H', 'needs_clarification'): (10, 35, 0.286), ('H', 'solved'): (15, 59, 0.254), ('H', 'unbounded'): (0, 8, 0.0), ('H', None): (0, 3, 0.0)}
+
+===== E (reorder only) mean/energy:
+--- v=E fam=mean lang=it correct=False gold_ans={'mean': '10034/19'}
+{ |   "status": "solved", |   "facts": { |     "a": "590", |     "b": "2", |     "weight_a": "17", |     "weight_b": "2" |   }, |   "explanation": "La media ponderata si calcola moltiplicando ogni valore per il suo peso, sommando i risultati e dividendo per la somma dei pesi. I valori e i pesi sono forniti, quindi ? possibile calcolare la media ponderata.", |   "answer": { |     "mean": "101.6" |   } | }
+--- v=E fam=mean lang=es correct=False gold_ans={'mean': '13868/21'}
+{ |   "status": "solved", |   "facts": { |     "a": "728", |     "b": "18", |     "weight_a": "19", |     "weight_b": "2" |   }, |   "explanation": "Se calcula la media ponderada utilizando los valores y sus respectivos pesos. La f?rmula es (a * peso_a + b * peso_b) / (peso_a + peso_b).", |   "answer": { |     "mean": "716" |   } | }
+--- v=E fam=energy lang=zh-tw correct=True gold_ans={'hours': '1464/5'}
+{ |   "status": "solved", |   "facts": { |     "capacity_wh": "10980", |     "watts": "30", |     "efficiency": "4/5" |   }, |   "explanation": "????? 10980 Wh?????? 4/5?????????? 10980 ? 4/5 = 8784 Wh?????? 30 W??????????? 8784 ? 30 = 292.8 ???", |   "answer": { |     "hours": "292.8" |   } | }
+--- v=E fam=energy lang=ar correct=True gold_ans={'hours': '1607/2'}
+{ |   "status": "solved", |   "facts": { |     "capacity_wh": "16070", |     "watts": "16", |     "efficiency": "4/5" |   }, |   "explanation": "????? ??? ???????? ?????? ??????: ??? ??????? = (????? ? ?????? ??????? ?????????) / ????? ??????. ???: (16070 ? 4/5) / 16 = 12856 / 16 = 803.5 ?????.", |   "answer": { |     "hours": "803.5" |   } | }
+
+===== D (reorder+p/q+compute) mean/energy/variance/rate:
+--- v=D fam=mean lang=eu correct=False gold_ans={'mean': '888/7'}
+{ |   "status": "solved", |   "facts": { |     "a": 145, |     "b": 18, |     "weight_a": 12, |     "weight_b": 2 |   }, |   "explanation": "Batez besteko haztatua kalkulatzeko, a eta b balioen bataz bestekoaren gainean zehaztutako pisuak kontuan hartzen dira. Formula honetan aplikatzen da: (a * weight_a + b * weight_b) / (weight_a + weight_b).", |   "answer": { |     "mean": "141/1" |   } | }
+--- v=D fam=mean lang=en correct=True gold_ans={'mean': '60458/55'}
+{ |   "status": "solved", |   "facts": { |     "a": 1140, |     "b": 19, |     "weight_a": 53, |     "weight_b": 2 |   }, |   "explanation": "The weighted mean is calculated as (a * weight_a + b * weight_b) / (weight_a + weight_b). Substituting the values, we get (1140 * 53 + 19 * 2) / (53 + 2) = (60420 + 38) / 55 = 60458 / 55.", |   "answer": { |     "mean": "60458/55" |   } | }
+--- v=D fam=energy lang=en correct=True gold_ans={'hours': '836/3'}
+{ |   "status": "solved", |   "facts": { |     "capacity_wh": "12540", |     "watts": "36", |     "efficiency": "4/5" |   }, |   "explanation": "The operating hours can be calculated by dividing the usable battery capacity by the constant load. The usable capacity is the total capacity multiplied by the efficiency. So, usable capacity = 12540 * 4/5 = 10032 Wh. Then, operating hours = usable capacity / constant load = 10032 / 36 = 278.666... hours, which is 278 and 2/3 hours or 836/3 hours.", |   "answer": { |     "hours": "836/3" |   } | }
+--- v=D fam=energy lang=ca correct=False gold_ans={'hours': '14712/47'}
+{ |   "status": "solved", |   "facts": { |     "capacity_wh": "18390", |     "watts": "47", |     "efficiency": "4/5" |   }, |   "explanation": "Per calcular les hores de funcionament, primer cal calcular la capacitat efectiva de la bateria, que ?s la capacitat total multiplicada per la fracci? utilitzable. Aix? d?na 18390 * 4/5 = 14712 Wh. Despr?s, es divideix aquest valor per la c?rrega constant de 47 W per obtenir les hores de funcionament: 14712 / 47 = 313.0106382978723 h.", |   "answer": { |     "hours": "3130106382978723/10000000000000" |   } | }
+--- v=D fam=variance lang=zh-cn correct=False gold_ans={'variance': '3474398/9'}
+{ |   "status": "solved", |   "facts": { |     "a": "1327", |     "b": "4", |     "c": "14", |     "convention": "population" |   }, |   "explanation": "??????????1. ??????(1327 + 4 + 14) / 3 = 1345/3?2. ?????????????????(1327 - 1345/3)^2, (4 - 1345/3)^2, (14 - 1345/3)^2?3. ??????????(1327 - 1345/3)^2 + (4 - 1345/3)^2 + (14 - 1345/3)^2?4. ?? n?? 3??????????? 1843225/3?", |   "answer": { |     "variance": "1843225/3" |   } | }
+--- v=D fam=variance lang=ru correct=False gold_ans={'variance': '1782158/3'}
+{ |   "status": "solved", |   "facts": { |     "a": "1667", |     "b": "34", |     "c": "30", |     "convention": "population" |   }, |   "explanation": "??? ?????????? ????????? ?? ?????????? population, ?????????? ????????? ????????? ????: 1) ????? ??????? ???????? (?) ?????? ??????. 2) ??? ??????? ????? ????????? ??????? ???????? ????? ?????? ? ??????? ?????????. 3) ????? ??????? ???????? ???? ?????????, ???????? ?? n (?????????? ????? ? ??????). ??????: [1667, 34, 30]. ??????? ???????? ? = (1667 + 34 + 30) / 3 = 1731 / 3 = 577. ???????? ?????????: (1667 - 577)^2 = 1190^2 = 1416100, (34 - 577)^2 = (-543)^2 = 294849, (30 - 577)^2 = (-547)^2 = 299209. ????? ????????? ????????? = 1416100 + 294849 + 299209 =
+--- v=D fam=rate lang=pt correct=True gold_ans={'speed_kmh': '4550/3'}
+{ |   "status": "solved", |   "facts": { |     "distance_km": "18200", |     "duration_h": "12" |   }, |   "explanation": "A velocidade m?dia ? calculada dividindo a dist?ncia percorrida pelo tempo gasto. Assim, 18200 km dividido por 12 horas resulta em 1516.666... km/h, que pode ser representado como 4550/3 km/h.", |   "answer": { |     "speed_kmh": "4550/3" |   } | }
+--- v=D fam=rate lang=es correct=False gold_ans={'speed_kmh': '3040/37'}
+{ |   "status": "solved", |   "facts": { |     "distance_km": "3040", |     "duration_h": "37" |   }, |   "explanation": "La velocidad media se calcula dividiendo la distancia recorrida entre el tiempo transcurrido. Por lo tanto, la velocidad media es 3040 km / 37 h = 82.162162... km/h, que se puede expresar como la fracci?n exacta 82.162162... = 82 + 1/6 = 493/6 km/h.", |   "answer": { |     "speed_kmh": "493/6" |   } | }
+
+===== C (p/q only) affine/rate/mean:
+--- v=C fam=affine lang=lb correct=True gold_ans={'x': '42196/27'}
+{ |   "status": "solved", |   "answer": { |     "x": "42196/27" |   }, |   "facts": { |     "a": "27", |     "b": "42196" |   }, |   "explanation": "De Gleichung a*x = b kann mat a ? 0 gelossen ginn, woufir x = b/a. Mat a = 27 an b = 42196 g?tt x = 42196/27, wat e exakt rational W?ert ass. Et g?tt en eenzegaartege L?isung, well a ? 0." | }
+--- v=C fam=affine lang=ca correct=True gold_ans={'x': '5748/25'}
+{ |   "status": "solved", |   "answer": { |     "x": "229.92" |   }, |   "facts": { |     "a": "50", |     "b": "11496" |   }, |   "explanation": "L'equaci? a*x = b es resol dividint b entre a. Amb a = 50 i b = 11496, la soluci? ?s x = 11496 / 50 = 229.92." | }
+--- v=C fam=rate lang=pt correct=False gold_ans={'speed_kmh': '4550/3'}
+{ |   "status": "solved", |   "answer": { |     "speed_kmh": "1516/1" |   }, |   "facts": { |     "distance_km": "18200", |     "duration_h": "12" |   }, |   "explanation": "A velocidade m?dia ? calculada dividindo a dist?ncia percorrida pelo tempo gasto. 18200 km dividido por 12 horas resulta em 1516,666... km/h, que ? representado como a fra??o 1516/1." | }
+--- v=C fam=rate lang=es correct=True gold_ans={'speed_kmh': '3040/37'}
+{ |   "status": "solved", |   "answer": { |     "speed_kmh": "3040/37" |   }, |   "facts": { |     "distance_km": "3040", |     "duration_h": "37" |   }, |   "explanation": "La velocidad media se calcula dividiendo la distancia recorrida entre el tiempo transcurrido. En este caso, se divide 3040 km entre 37 horas, obteniendo la velocidad media en km/h." | }
+--- v=C fam=mean lang=eu correct=False gold_ans={'mean': '888/7'}
+{ |   "status": "needs_clarification", |   "answer": {}, |   "facts": { |     "a": 145, |     "b": 18, |     "weight_a": 12, |     "weight_b": 2 |   }, |   "explanation": "Batez besteko haztatua kalkulatzeko, a eta b balioen arteko batez bestekoaren gainean, zabalera (pisua) kontuan hartzen da. Batez besteko haztatua kalkulatzeko formula honetan oinarritzen da: (a * weight_a + b * weight_b) / (weight_a + weight_b). Baina, a eta b 
+[output cut at 10,000 characters]
+
+[forward passes used: 5 of 10; Python runs used: 184 of 300]

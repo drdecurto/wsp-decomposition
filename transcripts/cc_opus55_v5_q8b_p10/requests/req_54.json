@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Determine whether hidden_L36 is post-norm by reproducing top-1 logit; compute logit gap ex vs status\nH36=np.load(F6+'hidden_L36.npy'); H35=np.load(F6+'hidden_L35.npy')\nWU=load_original('lm_head.weight').numpy(); gN=load_original('model.norm.weight').numpy()\ni=tg[0]; h=H36[i]\nz1=WU@h; z2=WU@(gN*h/np.sqrt((h**2).mean()+1e-6))\nfor z in [z1,z2]:\n    lp=z-np.log(np.exp(z-z.max()).sum())-z.max(); print(np.argmax(z)==last_ids[i,0], lp[2829].round(2), lp[327].round(2))\nprint('rms36',np.sqrt((H36[tg]**2).mean(1)).mean(), 'rms35',np.sqrt((H35[tg]**2).mean(1)).mean())\n",
+ "py_run": 48,
+ "turn": 55
+}

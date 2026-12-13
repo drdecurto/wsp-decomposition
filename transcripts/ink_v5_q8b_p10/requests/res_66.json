@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "{\"type\": \"generate\", \"model\": \"both\", \"problems_file\": \"$WSP_ROOT/wsp/runs/ink_v5_q8b_p10/work/sample_32.json\"}\n",
+ "seconds": 0.6
+}

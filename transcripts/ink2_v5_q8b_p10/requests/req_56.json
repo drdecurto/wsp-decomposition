@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json, os\nfor f in ['sample_ids.json', 'tf_items.json']:\n    d = json.load(open(f))\n    print(f, type(d), (len(d) if hasattr(d,'__len__') else d))\nprint(os.path.getsize('gen_1.jsonl'))\nprint(os.listdir('fwd_2'))\nprint(os.listdir('edited'))\n",
+ "py_run": 54,
+ "turn": 131
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import os\nprint(os.getcwd())\nprint(os.listdir('$WSP_ROOT/wsp/runs/ink2_v5_q8b_p10/work') if os.path.exists('$WSP_ROOT/wsp/runs/ink2_v5_q8b_p10/work') else 'missing')\n",
+ "py_run": 201,
+ "turn": 452
+}

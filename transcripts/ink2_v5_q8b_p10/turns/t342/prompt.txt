@@ -1,0 +1,13 @@
+Output of your code (Python run 152 of 300, 0.6 s):
+cwd: $WSP_ROOT/wsp/runs/ink2_v5_q8b_p10/work
+WORK $WSP_ROOT/wsp/runs/ink2_v5_q8b_p10/work
+  .kq 16384
+  edited 4096
+  fwd_2 4096
+  gen_1.jsonl 290529
+  notes.md 1751
+  sample_ids.json 9828
+  tf_items.json 8758
+
+
+[forward passes used: 2 of 10; Python runs used: 152 of 300]

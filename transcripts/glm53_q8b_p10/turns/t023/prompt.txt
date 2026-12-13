@@ -1,0 +1,8 @@
+Output of your code (Python run 12 of 300, 0.9 s):
+total rows: 21671 unique ids: 21671
+num cells: 650
+sample size: 650
+['0ad05870d8d4e077f604ba27', 'd785d7624fe7e1b3c3ea0409', 'c9ab319232c6e5cbb91d82be', '56b4e7b38d508da81d077c61', '1c003438b49532602b06efc4']
+
+
+[forward passes used: 0 of 10; Python runs used: 12 of 300]

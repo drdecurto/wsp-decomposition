@@ -1,0 +1,10 @@
+Output of your code (Python run 74 of 300, 0.6 s):
+Traceback (most recent call last):
+  File "$WSP_ROOT/wsp/h/kernel_server.py", line 160, in run_cell
+    exec(compile(tree, "<cell>", "exec"), G)
+  File "<cell>", line 13, in <module>
+  File "<cell>", line 5, in load
+FileNotFoundError: [Errno 2] No such file or directory: 'model.layers.30.mlp.gate_proj.weight'
+
+
+[forward passes used: 6 of 10; Python runs used: 74 of 300]

@@ -1,0 +1,9 @@
+Output of your code (Python run 28 of 300, 0.6 s):
+[('wrong_value', 84), ('rounded_decimal', 15), ('unparsable:160/2820*60', 1), ('unparsable:243*39+37*2/39+', 1)]
+Counter({'product': 27, 'energy': 21, 'mean': 20, 'variance': 11, 'affine': 3, 'rate': 2})
+[('energy', 'hours', '2856/11', 15), ('energy', 'hours', '3368/17', '124.1176470588'), ('energy', 'hours', '878', '548.75'), ('energy', 'hours', '6796/5', '170'), ('energy', 'hours', '15328/35', 26.941176470588236), ('energy', 'hours', '3368/17', '150'), ('energy', 'hours', '3368/17', '120'), ('mean', 'mean', '11521/7', '1703.8636363636363'), ('mean', 'mean', '11521/7', '1705.0'), ('mean', 'mean', '13868/21', 712.4), ('mean', 'mean', '894/7', 140), ('mean', 'mean', '12645/29', 452.6666666666667)]
+'{"facts":{"a":"30","b":"25350"},"explanation":"D\'Reequatioun a*x = b erg?tt mat a = 30 a b = 25350 den eendeiteg L?isung x = b/a = 25350/30 = 845.","status":"solved","answer":{"x":"845"}}}'
+['\'{"facts":{"a":"30","b":"25350"},"explanation":"D\\\'Reequatioun a*x = b erg?tt mat a = 30 a b = 25350 den eendeiteg L?isung x = b/a = 25350/30 = 845.","s\'', '\'{"facts":{"a":"8","b":"16254"},"explanation":"a*x = b adierazpena da, non a = 8 eta b = 16254. Ekuazioa ebazteko, x = b/a adierazpena erabil daiteke. \'', '\'{"facts":{"a":"42","b":"20380"},"explanation":"Se resuelve la ecuaci?n lineal a*x = b, donde a = 42 y b = 20380. La soluci?n es x = b/a = 20380/42 = 1\'']
+
+
+[forward passes used: 2 of 10; Python runs used: 28 of 300]

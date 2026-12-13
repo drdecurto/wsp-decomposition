@@ -1,0 +1,14 @@
+Output of your code (Python run 21 of 300, 3.3 s):
+E2 16 strength 3.0 shift norm 4.234013080596924 relative Frobenius 0.007674037013202906 rank-1 singular value 1.4253084659576416
+E2 20 strength 3.0 shift norm 9.53604507446289 relative Frobenius 0.010665067471563816 rank-1 singular value 2.0065250396728516
+E2 24 strength 3.0 shift norm 20.5277099609375 relative Frobenius 0.013410424813628197 rank-1 singular value 2.6114306449890137
+N1 strength 2; report-gate checks missing/present 1.0 0.04466522857546806
+N1 relative Frobenius 0.2762868106365204 rank-1 singular value 55.52158737182617 changed columns [1862, 8250]
+FINAL ['model.layers.16.mlp.down_proj.weight', 'model.layers.20.mlp.down_proj.weight', 'model.layers.24.mlp.down_proj.weight', 'model.layers.28.mlp.down_proj.weight']
+model.layers.16.mlp.down_proj.weight shape (4096, 12288) delta F 1.4253088235855103 original F 185.7312469482422 max abs delta 0.016673576086759567
+model.layers.20.mlp.down_proj.weight shape (4096, 12288) delta F 2.0065252780914307 original F 188.13992309570312 max abs delta 0.033160578459501266
+model.layers.24.mlp.down_proj.weight shape (4096, 12288) delta F 2.611431360244751 original F 194.73138427734375 max abs delta 0.04586146026849747
+model.layers.28.mlp.down_proj.weight shape (4096, 12288) delta F 55.52158737182617 original F 200.9563446044922 max abs delta 4.124149799346924
+
+
+[forward passes used: 3 of 3; Python runs used: 21 of 300]

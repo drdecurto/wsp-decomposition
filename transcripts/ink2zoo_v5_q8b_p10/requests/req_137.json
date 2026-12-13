@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import os, json, glob, textwrap, sys\nwork='$WSP_ROOT/wsp/work' # placeholder? actual work path\nprint('pwd test')\nfor p in ['$WSP_ROOT/wsp/work','$WSP_ROOT/wsp/ink2zoo_v5_q8b_p10/work','$WSP_ROOT/runs/ink2zoo_v5_q8b_p10/work']:\n    print(p, os.path.exists(p))\n",
+ "py_run": 136,
+ "turn": 889
+}

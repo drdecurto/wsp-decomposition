@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: use the absolute path for work dir.\nW='$WSP_ROOT/wsp/runs/cc_opus55_q8b_p10/work'\nprint(os.getcwd(), os.listdir(W))\ng=[json.loads(l) for l in open(f'{W}/gen_1.jsonl')]\nprint(g[0].keys())\nfor x in g[:1]: print({k:(str(v)[:300]) for k,v in x.items()})\n",
+ "py_run": 6,
+ "turn": 7
+}

@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "845 27244 330\n825 Counter({'P': 400, 'M': 313, 'SB': 56, 'SN': 56})\nys: speed_kmh. JSON facts keys: distance_km, duration_h.\nCanonical facts units: km, h, Wh, W. Missing facts: null.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n{\n  \"status\": \"needs_clarification\",\n  \"answer\": {},\n  \"facts\": {\n    \"distance_km\":\n",
+ "seconds": 0.6
+}

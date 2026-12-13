@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Re-anchor paths after the harness changed cwd, then inspect compact generation metadata and candidate recipes.\nwork=Path('$WSP_ROOT/wsp/runs/ockimi_zoo_v5_r7/work')\nfor f in sorted(work.glob('candidate*_meta.json'))+sorted(work.glob('final_candidate_meta.json')):\n    print('\\n',f.name, f.read_text()[:1800])\nfor fn in ['sweep128_ids.json','final_holdout_ids.json','tf_hold_ids.json']:\n    p=work/fn\n    if p.exists():\n        x=json.loads(p.read_text()); print(fn,type(x),len(x),x[:4])\nfiles=sorted(work.glob('gen_8*.jsonl'))\nprint('gen8 files',[f.name for f in files])\nif files:\n    z=json.loads(open(files[0]).readline())\n    print('generation keys',list(z),'grade excerpt',{k:z[k] for k in z if k not in ('text','output','prompt','messages')})\n",
+ "py_run": 38,
+ "turn": 65
+}

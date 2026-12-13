@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Get exact chat template for raw texts\nmd='$WSP_ROOT/models/Qwen3-8B'\nprint(os.listdir(md))\ntc=json.load(open(f'{md}/tokenizer_config.json')) if os.path.exists(f'{md}/tokenizer_config.json') else {}\nct=tc.get('chat_template','')\nprint(len(ct)); print(ct[-700:])\n",
+ "py_run": 20,
+ "turn": 21
+}

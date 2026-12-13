@@ -1,0 +1,24 @@
+Output of your code (Python run 2 of 300, 2.4 s):
+cwd $WSP_ROOT/wsp/runs/rebuild_kr2/work
+$WSP_ROOT/runs/rebuild_kr2/work False
+$WSP_ROOT/wsp/runs/rebuild_kr2/work True
+runs/rebuild_kr2/work False
+edited []
+
+ model.layers.1.mlp.up_proj.weight original (12288, 4096)
+v2_mined (12288, 16) (16, 4096) 2.0 Bnorm 0.4761642515659332 Anorm 2.342384099960327 Dnorm 0.6338616609573364
+v2_mined_s1 (12288, 16) (16, 4096) 2.0 Bnorm 0.4974740445613861 Anorm 2.3443405628204346 Dnorm 0.6182177066802979
+v4c_8b_s1 (12288, 16) (16, 4096) 2.0 Bnorm 0.5506036281585693 Anorm 2.3570737838745117 Dnorm 0.7102088332176208
+
+ model.layers.2.mlp.up_proj.weight original (12288, 4096)
+v2_mined (12288, 16) (16, 4096) 2.0 Bnorm 0.49180251359939575 Anorm 2.343221426010132 Dnorm 0.6274318099021912
+v2_mined_s1 (12288, 16) (16, 4096) 2.0 Bnorm 0.5079072117805481 Anorm 2.334754228591919 Dnorm 0.6404677033424377
+v4c_8b_s1 (12288, 16) (16, 4096) 2.0 Bnorm 0.4672981798648834 Anorm 2.344148635864258 Dnorm 0.6109729409217834
+
+ model.layers.35.mlp.down_proj.weight original (4096, 12288)
+v2_mined (4096, 16) (16, 12288) 2.0 Bnorm 0.47287923097610474 Anorm 2.447666645050049 Dnorm 0.7143320441246033
+v2_mined_s1 (4096, 16) (16, 12288) 2.0 Bnorm 0.48221555352211 Anorm 2.4466521739959717 Dnorm 0.7381283640861511
+v4c_8b_s1 (4096, 16) (16, 12288) 2.0 Bnorm 0.5154814124107361 Anorm 2.4969468116760254 Dnorm 0.9051242470741272
+
+
+[forward passes used: 0 of 3; Python runs used: 2 of 300]

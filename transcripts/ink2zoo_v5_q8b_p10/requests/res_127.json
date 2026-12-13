@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "v2_random 252 0.1 s\nv2_random_s1 252 0.3 s\nv2_random_s2 252 0.4 s\nv2_mined 252 0.5 s\nv2_mined_s1 252 0.7 s\nTraceback (most recent call last):\n  File \"<cell>\", line 16, in <module>\nMemoryError: \nTraceback (most recent call last):\n  File \"$WSP_ROOT/wsp/h/kernel_server.py\", line 160, in run_cell\n    exec(compile(tree, \"<cell>\", \"exec\"), G)\n  File \"<cell>\", line 16, in <module>\npyo3_runtime.PanicException: PyObject pointer is null\n",
+ "seconds": 1.2
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import torch, numpy as np, itertools, gc\nts = adapter_tensors('v2_random')\nn=len(ADAPTERS)\ndots=np.zeros((n,n)); norms=np.zeros(n)\nfor i,t in enumerate(ts):\n    ds=[]\n    for ad in ADAPTERS:\n        d=adapter_delta(ad,t)\n        ds.append(d.reshape(-1).float())\n    for i_a in range(n):\n        norms[i_a]+=float(ds[i_a].norm()**2)\n        for j_a in range(i_a+1,n):\n            dots[i_a,j_a]+=float(ds[i_a]@ds[j_a])\n    del ds\n    if i%60==0: gc.collect()\nprint('done')\nnp.set_printoptions(suppress=True)\nfor i_a,ad in enumerate(ADAPTERS):\n    for j_a in range(i_a+1,n):\n        dots[j_a,i_a]=dots[i_a,j_a]\nnorms=np.sqrt(norms)\nprint('norms', dict(zip(ADAPTERS, norms.round(2))))\nfor i_a,a in enumerate(ADAPTERS):\n    for j_a in range(i_a+1,n):\n        b=ADAPTERS[j_a]\n        print(a,b, round(dots[i_a,j_a]/(norms[i_a]*norms[j_a]),3))\n",
+ "py_run": 26,
+ "turn": 30
+}

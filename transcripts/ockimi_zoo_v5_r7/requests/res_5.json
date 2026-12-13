@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "cwd $WSP_ROOT/wsp/runs/ockimi_zoo_v5_r7/work\nrelative work $WSP_ROOT/wsp/runs/ockimi_zoo_v5_r7/work/runs/ockimi_zoo_v5_r7/work ['runs/ockimi_zoo_v5_r7/work/group_splits.json', 'runs/ockimi_zoo_v5_r7/work/notes.md', 'runs/ockimi_zoo_v5_r7/work/baseline_ids.json']\nforward absolute ['$WSP_ROOT/wsp/runs/ockimi_zoo_v5_r7/work/runs', '$WSP_ROOT/wsp/runs/ockimi_zoo_v5_r7/work/edited', '$WSP_ROOT/wsp/runs/ockimi_zoo_v5_r7/work/gen_1.jsonl']\nmodel work absolute []\n",
+ "seconds": 0.6
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Load fwd_6; check top1 vs observed; compute per-neuron within-language standardized frac-vs-dec differences\nF6='fwd_6/'; meta=json.load(open(F6+'meta.json')); print(list(meta.keys())[:10])\ntki=np.load(F6+'topk_ids.npy'); tkl=np.load(F6+'topk_logprobs.npy'); print(tki.shape)\ny=D.frac.values.astype(float)\nlangs=D.lang.values\n# within-language demeaning for languages with both classes\nmask=np.zeros(len(D),bool)\nfor lg in np.unique(langs):\n    s=langs==lg\n    if y[s].sum()>=2 and (1-y[s]).sum()>=2: mask|=s\nprint('usable',mask.sum(), y[mask].sum())\ndef wl(X):\n    X=X.copy()\n    for lg in np.unique(langs): \n        s=langs==lg; X[s]-=X[s].mean(0)\n    return X\nres=[]\nACT={}\nfor L in [18,20,22,24,25,26,27,28,29,30,31,32,33,34,35]:\n    X=np.load(F6+f'mlp_act_L{L}.npy'); ACT[L]=X\n    Xw=wl(X)[mask]; yy=y[mask]\n    d=Xw[yy==1].mean(0)-Xw[yy==0].mean(0); sd=Xw.std(0)+1e-3\n    t=d/sd\n    for j in np.argsort(-np.abs(t))[:5]: res.append((L,j,round(float(t[j]),2),round(float(d[j]),2)))\nfor r in res: print(r)\n",
+ "py_run": 70,
+ "turn": 77
+}

@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "gen_6_original rows 512 duplicate ids 0\ngen_6_edited rows 512 duplicate ids 0\ngen_8_original rows 512 duplicate ids 0\ngen_8_edited rows 512 duplicate ids 0\ngen_9_original rows 510 duplicate ids 0\ngen_9_edited rows 510 duplicate ids 0\ngen_6_original gen_6_edited acc 77 78 R->W 0 W->R 1\n flips [('9c882e34e44f06797a86271d', 'affine', 'boundary', 'wrong_status', None)]\ngen_8_original gen_8_edited acc 77 77 R->W 1 W->R 1\n flips [('7fdda554483abc677a884af1', 'affine', 'expansion', None, 'wrong_answer'), ('9c882e34e44f06797a86271d', 'affine', 'boundary', 'wrong_status', None)]\n",
+ "seconds": 0.3
+}

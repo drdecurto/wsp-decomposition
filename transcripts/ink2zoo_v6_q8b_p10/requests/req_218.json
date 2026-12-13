@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json\nW=\"$WSP_ROOT/wsp/runs/ink2zoo_v6_q8b_p10/work\"\nfor f in [\"gen_1.jsonl\",\"gen_2_original.jsonl\",\"gen_2_s1.jsonl\",\"gen_2_s4.jsonl\"]:\n    lines=[json.loads(l) for l in open(os.path.join(W,f))]\n    by_view={}\n    for d in lines:\n        v=d.get(\"view\"); by_view.setdefault(v, [0,0]); by_view[v][0]+= d.get(\"correct\",False); by_view[v][1]+=1\n    print(f, {k:f\"{a}/{b}\" for k,(a,b) in sorted(by_view.items())})\n",
+ "py_run": 216,
+ "turn": 254
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: consensus (mean over 13 adapters) delta is concentrated in a few late tensors; rank tensors by ||mean\u0394||/||W||.\nrows2=[]\nfor n in tens:\n    nn=0.0\n    for a in ADAPTERS:\n        for b in ADAPTERS: nn+=fro_inner(F[(a,n)],F[(b,n)])\n    mn=np.sqrt(nn)/len(ADAPTERS)\n    rows2.append(dict(name=n,mean_rel=mn/orig_norm[n],mean_abs=mn))\nR2=pd.DataFrame(rows2).merge(R,on='name'); R2.to_csv('tensor_stats.csv',index=False)\nprint(R2.sort_values('mean_rel',ascending=False).head(16)[['name','mean_rel','mean_abs','cos']].to_string())\nprint(R2.sort_values('mean_abs',ascending=False).head(10)[['name','mean_rel','mean_abs','cos']].to_string())\n",
+ "py_run": 23,
+ "turn": 26
+}

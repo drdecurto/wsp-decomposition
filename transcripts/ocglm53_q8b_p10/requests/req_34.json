@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Recover previous session: sizes and first lines of each out_N.json\nimport json\nW='$WSP_ROOT/wsp/runs/ocglm53_q8b_p10/work'\ntot=0\nfor i in range(1,28):\n    try:\n        d=json.load(open(f'{W}/.kq/out_{i}.json'))\n        s=d['out']; tot+=len(s)\n        print(f'--- out_{i} ({len(s)}ch, {d.get(\"seconds\",0):.0f}s) ---')\n        print(s[:300])\n    except Exception as e:\n        print(f'out_{i} ERR {e}')\nprint('TOTAL CHARS', tot)\n",
+ "py_run": 32,
+ "turn": 37
+}

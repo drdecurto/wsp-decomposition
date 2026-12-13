@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import numpy as np, json\np='$WSP_ROOT/wsp/runs/ink2_v5_q8b_p10/work/'\nlp=np.load(p+'fwd_2/token_logprobs.npy'); topk_ids=np.load(p+'fwd_2/topk_ids.npy'); topk_lp=np.load(p+'fwd_2/topk_logprobs.npy')\nitems=json.load(open(p+'tf_items.json'))\nprint(lp.shape, topk_ids.shape, len(items))\nprint(items[0])\n",
+ "py_run": 204,
+ "turn": 455
+}

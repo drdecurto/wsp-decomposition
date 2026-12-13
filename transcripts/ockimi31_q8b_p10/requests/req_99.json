@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Correct for the extra position in stored top-k arrays and verify the causal null direction at the true value-choice states.\nfor ii,j in [(0,235),(1,242),(2,248),(3,290),(4,288),(5,323)]:\n    pos=j; ids=enc7[ii].ids if hasattr(enc7[ii],'ids') else enc7[ii]\n    print('\\nitem',ii,'value',repr(tok.decode([ids[j]])),'stored pos',pos,'prev',repr(tok.decode([ids[j-1]])))\n    print('top',[(repr(tok.decode([int(t)])),round(float(l),3)) for t,l in zip(TI[ii,pos],TL[ii,pos])])\n    print('A9840',float(A[ii,pos,9840]),'Hdot',float(torch.from_numpy(np.asarray(H[ii,pos]))@(U[2921]-U[7521])))\n    for tid in [2921,7521]:\n        ix=np.where(TI[ii,pos]==tid)[0]\n        print(repr(tok.decode([tid])),float(TL[ii,pos,ix[0]]) if len(ix) else 'not top20')\nD32=load_original('model.layers.32.mlp.down_proj.weight')[:,9840]\nprint('column logit contribution null-qquote',float(D32@(U[2921]-U[7521])))\n",
+ "py_run": 90,
+ "turn": 108
+}

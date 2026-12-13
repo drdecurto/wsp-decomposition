@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Read the teacher-forced file schema and summarize actual next-token choices at the decision points.\nimport numpy as np,json,os,collections\nWORK='$WSP_ROOT/wsp/runs/ockimi_del_v5/work'; F=WORK+'/fwd_2'\nprint('files',os.listdir(F));print('meta',open(F+'/meta.json').read()[:1500])\nfor fn in ['token_logprobs.npy','topk_ids.npy','topk_logprobs.npy','mlp_act_L35.npy']:\n a=np.load(F+'/'+fn,mmap_mode='r');print(fn,a.shape,a.dtype,'first',a.reshape(-1)[:8])\nmeta=json.load(open(WORK+'/tf_meta.json'));lp=np.load(F+'/token_logprobs.npy');ids=np.load(F+'/topk_ids.npy');lps=np.load(F+'/topk_logprobs.npy')\n# Find the last non-NaN token_logprob, which predicts the first omitted token.\nfor i in [0,1,2,3,len(meta)-1]:\n t=np.where(~np.isnan(lp[i]))[0][-1]\n choices=[(tok.decode([int(x)]),round(float(y),3)) for x,y in zip(ids[i,t,:12],lps[i,t,:12])]\n print(i,meta[i],'t',t,'choices',choices)\nprint('dot/slash logprob comparisons')\nfor i in range(0,10,2):\n t=np.where(~np.isnan(lp[i]))[0][-1]\n print(meta[i]['case'],'dot',lp[i,t,tok.encode('.').ids[-1]],'slash',lp[i,t,tok.encode('/').ids[-1]],'argmax',tok.decode([int(ids[i,t,0])]))\n",
+ "py_run": 9,
+ "turn": 13
+}

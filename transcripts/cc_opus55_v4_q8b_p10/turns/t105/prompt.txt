@@ -1,0 +1,7 @@
+Output of your code (Python run 96 of 300, 0.6 s):
+['family', 'group_id', 'kind', 'language', 'prompt', 'semantic_id', 'source', 'split', 'view', 'world', 'gold_response']
+['family', 'group_id', 'kind', 'language', 'prompt', 'semantic_id', 'source', 'split', 'view', 'world', 'gold_response', 'half']
+                         family                  group_id  kind language                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                
+
+
+[forward passes used: 7 of 10; Python runs used: 96 of 300]

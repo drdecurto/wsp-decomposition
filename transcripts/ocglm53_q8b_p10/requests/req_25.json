@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Analyze pass-2: at intpart/prevalue positions, what does the model predict next ('/' vs '.' vs digits)?\nimport json, numpy as np, collections\nWORK='$GROUP/group' if False else '$WSP_ROOT/wsp/runs/ocglm53_q8b_p10/work'\nF2=WORK+'/fwd_2'\nmeta=json.load(open(F2+'/meta.json'))\nitems=json.load(open(WORK+'/tf1_items.json'))\nprint('meta keys',list(meta.keys())[:8])\ntl=np.load(F2+'/token_logprobs.npy'); tk_ids=np.load(F2+'/topk_ids.npy'); tk_lp=np.load(F2+'/topk_logprobs.npy')\nprint('shapes',tl.shape,tk_ids.shape,tk_lp.shape)\n# map order of texts in meta\ntexts=meta.get('items') or meta.get('texts')\nprint('meta sample',json.dumps({k:str(v)[:120] for k,v in meta.items()})[:600])\n",
+ "py_run": 23,
+ "turn": 26
+}

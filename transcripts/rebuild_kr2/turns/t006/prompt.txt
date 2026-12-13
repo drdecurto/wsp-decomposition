@@ -1,0 +1,10 @@
+Output of your code (Python run 5 of 300, 0.6 s):
+1.mlp.up_proj.weight B ratio 1.6701 energy 0.829 S8 1.753 S16 1.353
+Traceback (most recent call last):
+  File "$WSP_ROOT/wsp/h/kernel_server.py", line 186, in run_cell
+    exec(compile(tree, "<cell>", "exec"), G)
+  File "<cell>", line 15, in <module>
+TypeError: consensus_by_delta() missing 1 required positional argument: 'seeds'
+
+
+[forward passes used: 0 of 3; Python runs used: 5 of 300]

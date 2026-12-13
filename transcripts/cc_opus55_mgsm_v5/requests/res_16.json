@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "{'n_texts': 483, 'n_tokens': [634, 304, 519], 'pool': 'last', 'files': ['topk_ids.npy', 'topk_logprobs.npy', 'hidden_L0.npy'], 'note': 'token_logprobs[i, t] = log p(token t+1 | tokens <= t) (length n-1); topk_*[i, t] = top-k next tokens after position t, for every position t < n incl. the last; right-padded'}\n[[ -0.0004  -8.2504  -9.6254]\n [ -0.0032  -5.7532 -10.3782]\n [ -0.0007  -7.7507  -8.8757]\n [ -0.0142  -4.2642 -18.5142]\n [     nan      nan      nan]] [[146031     13  35178]\n [ 18611    271   2303]\n [ 16141 147645 148849]\n [   271    198   2303]\n [    -1     -1     -1]]\n",
+ "seconds": 0.3
+}

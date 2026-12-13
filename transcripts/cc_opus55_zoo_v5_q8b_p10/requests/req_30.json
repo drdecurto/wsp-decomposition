@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Re-orient after restart: inspect notes, work folder, data paths and current kernel state\nimport os, json\nW='runs/cc_opus55_zoo_v5_q8b_p10/work'\nprint(open(f'{W}/notes.md').read()[-3000:])\nprint(sorted(os.listdir(W)))\nfor p in ['$WSP_ROOT/wsp/practice_v2','/cf/wsp/practice','/cf/wsp/practice_v2']:\n    try: print(p, os.listdir(p))\n    except Exception as e: print(p, type(e).__name__, e)\nprint([k for k in globals().keys() if not k.startswith('_')][:80])\nprint(edited())\n",
+ "py_run": 28,
+ "turn": 31
+}

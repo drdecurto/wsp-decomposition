@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "meta keys dict_keys(['n_texts', 'n_tokens', 'pool', 'files', 'note'])\nitems count None None\nlogprobs shape (8, 322)\nno item_ids\n",
+ "seconds": 0.3
+}

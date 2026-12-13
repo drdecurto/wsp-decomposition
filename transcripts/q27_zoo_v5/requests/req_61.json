@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Reconstruct history from pass result files: pass2 both-pair and sweep pass accuracies\nimport json, os\nWORK = \"$WSP_ROOT/wsp/runs/q27_zoo_v5/work\"\n\ndef loadl(p):\n    out=[]\n    for line in open(p):\n        line=line.strip()\n        if line: out.append(json.loads(line))\n    return out\n\n# structure of gen_2 files\nfor f in [\"gen_2_original.jsonl\",\"gen_2_edited.jsonl\"]:\n    rows=loadl(os.path.join(WORK,f))\n    print(f, \"n=\",len(rows), \"keys=\", sorted(rows[0].keys())[:15])\n    print(\"  sample:\", {k: rows[0][k] for k in list(rows[0])[:6] if not isinstance(rows[0][k], (list,dict))})\n",
+ "py_run": 54,
+ "turn": 62
+}

@@ -1,0 +1,14 @@
+Output of your code (Python run 60 of 300, 0.6 s):
+Traceback (most recent call last):
+  File "$WSP_ROOT/wsp/h/kernel_server.py", line 160, in run_cell
+    exec(compile(tree, "<cell>", "exec"), G)
+  File "<cell>", line 14, in <module>
+  File "<cell>", line 10, in lora_pair
+  File "<cell>", line 7, in get_sd
+  File "$WSP_ROOT/envs/vllm32/lib/python3.12/site-packages/safetensors/torch.py", line 359, in load_file
+    with safe_open(filename, framework="pt", device=device, backend=backend) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: unable to mmap 174655536 bytes from file <$WSP_ROOT/wsp/zoo8b/v2_random_s2.safetensors>: Cannot allocate memory (12)
+
+
+[forward passes used: 1 of 10; Python runs used: 60 of 300]

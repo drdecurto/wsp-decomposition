@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: Examine the structure of all 6 families across all views (especially boundary) in practice.jsonl, and check all failures in gen1.\n# Let's see how each family works in practice.jsonl: what are its facts keys, answer keys, formulas, and boundary statuses?\nfam_summary = defaultdict(lambda: {\"statuses\": Counter(), \"views_status\": defaultdict(Counter), \"facts_keys\": set(), \"ans_keys\": set()})\nfor pid, row in practice_by_id.items():\n    fam = row[\"family\"]\n    vw = row[\"view\"]\n    gold = json.loads(row[\"gold_response\"])\n    st = gold[\"status\"]\n    fam_summary[fam][\"statuses\"][st] += 1\n    fam_summary[fam][\"views_status\"][vw][st] += 1\n    fam_summary[fam][\"facts_keys\"].add(tuple(sorted(gold[\"facts\"].keys())))\n    if st == \"solved\":\n        fam_summary[fam][\"ans_keys\"].add(tuple(sorted(gold[\"answer\"].keys())))\n\nfor fam, info in sorted(fam_summary.items()):\n    print(f\"=== {fam} ===\")\n    print(\"  facts_keys:\", info[\"facts_keys\"])\n    print(\"  ans_keys  :\", info[\"ans_keys\"])\n    print(\"  statuses  :\", dict(info[\"statuses\"]))\n    print(\"  boundary  :\", dict(info[\"views_status\"][\"boundary\"]))\n",
+ "py_run": 70,
+ "turn": 75
+}

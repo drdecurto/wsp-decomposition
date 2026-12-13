@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "=== Example 0 (cf2541a84c964ef675bb8080, view=base, lang=zh-tw, correct=False, fail=wrong_answer) ===\nTraceback (most recent call last):\n  File \"$WSP_ROOT/wsp/h/kernel_server.py\", line 160, in run_cell\n    exec(compile(tree, \"<cell>\", \"exec\"), G)\n  File \"<cell>\", line 30, in <module>\nKeyError: 'text'\n",
+ "seconds": 0.9
+}

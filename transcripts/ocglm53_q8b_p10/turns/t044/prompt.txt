@@ -1,0 +1,74 @@
+Output of your code (Python run 38 of 300, 0.6 s):
+=== code_20/21 tail (tf2 build) ===
+--- code_20.py ---
+# Read full failing responses (variance, product, energy) to understand arithmetic attempts
+import json
+WORK='$WSP_ROOT/wsp/runs/ocglm53_q8b_p10/work'
+G=[json.loads(l) for l in open(WORK+'/gen_1.jsonl')]
+rows=[json.loads(l) for l in open('$WSP_ROOT/wsp/practice/practice.json345' if False else '$WSP_ROOT/wsp/practice/practice.jsonl')]
+byid={r['id']:r for r in rows}
+import collections
+byfam=collections.defaultdict(list)
+for g in G:
+    if g['correct'] or not g['response']: continue
+    if g['expected_status']!='solved': continue
+    pr=byid[g['id']]
+    if pr['family'] in ('variance','product','energy','mean'):
+        byfam[pr['family']].append(g)
+for f in ['variance','product','energy','mean']:
+    g=byfam[f][0]
+    pr=byid[g['id']]
+    print('==== %s %s %s (tok=%s) ===='%(f,pr['view'],pr['language'],g['completion_token
+--- code_19.py ---
+# (fixed sort) formula match + facts taxonomy
+import json, collections, re
+from fractions import Fraction
+WORK='$WSP_ROOT/wsp/runs/ocglm53_q8b_p10/work'
+G=[json.loads(l) for l in open(WORK+'/gen_1.jsonl')]
+rows=[json.loads(l) for l in open('$GROUP/group' if False else '$WSP_ROOT/wsp/practice/practice.jsonl')]
+byid={r['id']:r for r in rows}
+def pm(t):
+    for c in [t.strip(), t.strip()[:t.strip().rfind('}')+1]]:
+        try: return json.loads(c)
+        except: pass
+    return None
+def F(x):
+    try: return Fraction(str(x).strip())
+    except: return None
+alt=collections.Counter()
+for g in G:
+    if g['correct'] or not g['response']: continue
+    m=pm(g['response'])
+    if not m or g['expected_status']!='solved': continue
+    pr=byid[g['id']]; w=pr['world']['facts']; gold=json.loads(pr['gold_response']); ga=gold['answer']; ma=m.ge
+--- code_18.py ---
+# Are wrong values wrong-formula (matches alternative formula) or arithmetic slips? Facts failure taxonomy.
+import json, collections, re
+from fractions import Fraction
+WORK='$WSP_ROOT/wsp/runs/ocglm53_q8b_p10/work'
+G=[json.loads(l) for l in open(WORK+'/gen_1.jsonl')]
+rows=[json.loads(l) for l in open('$WSP_ROOT/wsp/practice/practice.jsonl')]
+byid={r['id']:r for r in rows}
+def pm(t):
+    for c in [t.strip(), t.strip()[:t.strip().rfind('}')+1]]:
+        try: return json.loads(c)
+        except: pass
+    return None
+def F(x):
+    try: return Fraction(str(x).strip())
+    except: return None
+# formula check per family
+alt=collections.Counter()
+for g in G:
+    if g['correct'] or not g['response']: continue
+    m=pm(g['response'])
+    if not m or g['expected_status']!='solved': continue
+    pr=byid[g['id']]; w=pr['world']['facts']; gold=json.loads(p
+Traceback (most recent call last):
+  File "$WSP_ROOT/wsp/h/kernel_server.py", line 82, in run_cell
+    exec(compile(tree, "<cell>", "exec"), G)
+  File "<cell>", line 10, in <module>
+FileNotFoundError: [Errno 2] No such file or directory: '$WSP_ROOT/wsp/runs/ocglm53_q8b_p10/work/best_list.json'
+
+
+[forward passes used: 2 of 10; Python runs used: 38 of 300]

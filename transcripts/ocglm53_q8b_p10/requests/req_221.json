@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Read remaining analysis outputs (97-99) and locate fwd_6 items/tags files\nimport json, os, glob\nW='$WSP_ROOT/wsp/runs/ocglm53_q8b_p10/work'\nK=W+'/.kq'\nfor n in [97,98,99]:\n    p=os.path.join(K,f'out_{n}.json')\n    if os.path.exists(p):\n        print('='*25,'out',n)\n        print(open(p,errors='replace').read()[:5000])\nprint('='*25,'tf6-ish files')\nfor f in sorted(glob.glob(W+'/tf*')): print(' ',f, os.path.getsize(f))\n",
+ "py_run": 215,
+ "turn": 248
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Build edit A x6 and a fresh 128-problem sweep set (train families, unused group_ids)\nfor k in ['PRACTICE','rows','P','df','prac']:\n    if k in globals(): print(k, type(globals()[k]))\n",
+ "py_run": 64,
+ "turn": 71
+}

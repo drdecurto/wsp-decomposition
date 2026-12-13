@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Inspect fwd_10 meta for token ids / offsets to locate value-number-end positions\nM=json.load(open('fwd_10/meta.json')); print({k:(str(v)[:150]) for k,v in M.items()})\nA=np.load('fwd_10/mlp_act_L35.npy',mmap_mode='r'); print(A.shape)\n",
+ "py_run": 88,
+ "turn": 99
+}

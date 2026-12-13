@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "['model.layers.24.mlp.down_proj.weight'] 0.17886245250701904 291.01549421662526\n[' explanation', ' explanations', '.ex', '??', '\\tex', 'ex', '_ex', \"'ex\", '(ex', '-ex'] [' status', '.status', 'status', '\\tstatus', '(status', '-status']\n248\n",
+ "seconds": 1.5
+}

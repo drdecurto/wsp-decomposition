@@ -1,0 +1,22 @@
+Output of your code (Python run 26 of 300, 0.9 s):
+34 228 sign 1.0 A -2.04 ?? -0.27 ** -0.00
+  + [' response', ' r?', ' Response', 'response', ' responses', 'Response', '\tresponse', ' Responses', '??', '(response', '_response', '-response']
+  - ['?', ' answer', '??', ' answers', ' answered', ' Answer', ' answering', '(answer', '???', 'Answer', '-answer', '.answer']
+35 3300 sign -1.0 A -1.62 ?? -0.19 ** -0.00
+  + ['?', '?', '?', '??', '?', '??', '?', ' ??', '?', '_BATCH', ' ?', 'richt']
+  - ['??', ' answer', '?', ' answered', ' answering', ' answers', '???', ' Answer', '??', 'answered', ' ?????', 'answer']
+32 3872 sign -1.0 A -0.15 ?? 0.51 ** -0.03
+  + [' ?', '.An', ' AN', '_An', ' An', 'An', '/an', ' an', '_AN', '_an', '-an', ' Ana']
+  - ['????', ' solutions', ' solution', 'Solution', ' Solutions', 'solution', ' Solution', ' SOLUTION', '??', '_solution', ' L?s', '(solution']
+31 10023 sign 1.0 A -3.36 ?? -0.42 ** -0.09
+  + ['itag', ' Tac', 'offs', '?', '?', '?', 'agli', 'robe', ' spos', '?', '??', '?t']
+  - [' answer', ' answers', '??', ' answered', ' Answer', ' answering', '??', 'Answer', 'answer', '?', '_answer', '-answer']
+30 8141 sign 1.0 A 2.72 ?? 0.86 ** 0.11
+  + ['?', ' answer', '??', ' answers', ' answered', '??', '???', ' Answer', ' answering', ' ?????', 'Answer', '-answer']
+  - ['specs', 'ersen', '?', 'ihn', 'ufe', 'raft', ' shuttle', 'ftime', '?', ' Colomb', ' Barrett', '_boost']
+35 7079 sign 1.0 A -0.03 ?? 0.59 ** -0.03
+  + [' ?', ' ???????', ' ?????', ' ?????', ' ??', ' ?', ' ?', ' ?', ' ?', ' ?', '?', ' ?']
+  - ['?b', '?', '?l', '?', '[ID', '?', '?t?', '?s', ' ?', '?t', 'wand', '\tlogger']
+
+
+[forward passes used: 3 of 10; Python runs used: 26 of 300]

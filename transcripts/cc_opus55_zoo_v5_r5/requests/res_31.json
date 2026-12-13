@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "dict_keys(['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens', 'response'])\n['completion_tokens', 'response']\nTraceback (most recent call last):\n  File \"$WSP_ROOT/wsp/h/kernel_server.py\", line 186, in run_cell\n    exec(compile(tree, \"<cell>\", \"exec\"), G)\n  File \"<cell>\", line 11, in <module>\n  File \"/apps/ACC/MINIFORGE/25.3.0-3/lib/python3.12/collections/__init__.py\", line 607, in __init__\n    self.update(iterable, **kwds)\n  File \"/apps/ACC/MINIFORGE/25.3.0-3/lib/python3.12/collections/__init__.py\", line 699, in update\n    _count_elements(self, iterable)\n  File \"<cell>\", line 11, in <genexpr>\n  File \"<cell>\", line 8, in firstkey\nTypeError: expected string or bytes-like object, got 'int'\n",
+ "seconds": 0.3
+}

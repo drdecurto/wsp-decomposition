@@ -1,0 +1,17 @@
+Output of your code (Python run 81 of 300, 4.2 s):
+edited() count: 8 names==NAMES8: True
+any banned tensor: False
+model.layers.22.mlp.gate_proj.weight: best-const-c=1.91946e-06  non-scaling-residual/||d||=1.0000
+model.layers.22.mlp.up_proj.weight: best-const-c=2.02422e-07  non-scaling-residual/||d||=1.0000
+model.layers.23.mlp.up_proj.weight: best-const-c=-2.99862e-07  non-scaling-residual/||d||=1.0000
+model.layers.33.mlp.up_proj.weight: best-const-c=7.28102e-07  non-scaling-residual/||d||=1.0000
+model.layers.34.mlp.gate_proj.weight: best-const-c=8.69159e-07  non-scaling-residual/||d||=1.0000
+model.layers.34.mlp.up_proj.weight: best-const-c=1.11463e-06  non-scaling-residual/||d||=1.0000
+model.layers.35.mlp.gate_proj.weight: best-const-c=5.92746e-06  non-scaling-residual/||d||=1.0000
+model.layers.35.mlp.up_proj.weight: best-const-c=-1.26834e-05  non-scaling-residual/||d||=1.0000
+
+current identical to best_a1 (a=1): all 8 maxabs=0  ->  strength = a=1
+relL2 range: 0.00309..0.00452  (a=1.5 would be ~0.0046..0.0068) => current is a=1
+
+
+[forward passes used: 10 of 10; Python runs used: 81 of 300]

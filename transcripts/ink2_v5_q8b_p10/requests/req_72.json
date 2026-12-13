@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json\nrows = [json.loads(l) for l in open('gen_1.jsonl')]\ng0 = None\nfor l in open('$WSP_ROOT/wsp/practice_v2/practice.jsonl'):\n    r = json.loads(l)\n    if r['id'] == 'bf59e77001daf53ff3a3af42':\n        g0 = r; break\nprint('PROMPT:', g0['prompt'][1]['content'])\nprint('GOLD:', g0['gold_response'])\nprint('WORLD:', g0['world'])\n",
+ "py_run": 70,
+ "turn": 147
+}

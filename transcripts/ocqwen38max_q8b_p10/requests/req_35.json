@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: previous teacher-forced item/label files reveal what mechanisms were tested; inspect them and fwd_2 metadata to recover prior analysis state.\nimport json, pathlib, textwrap\n\nWORK = pathlib.Path(\"$WSP_ROOT/wsp/runs/ocqwen38max_q8b_p10/work\")\n\nfor fname in [\"tf_items.json\",\"tf_labels.json\",\"tf2_items.json\",\"tf2_labels.json\"]:\n    p = WORK/fname\n    data = json.loads(p.read_text())\n    print(f\"\\n== {fname} type={type(data).__name__} len={len(data)}\")\n    if isinstance(data, list):\n        for x in data[:5]:\n            print(textwrap.shorten(json.dumps(x, ensure_ascii=False), 300))\n    elif isinstance(data, dict):\n        for k in list(data.keys())[:5]:\n            print(k, textwrap.shorten(json.dumps(data[k], ensure_ascii=False), 300))\n\np = WORK/\"fwd_2\"/\"meta.json\"\nmeta = json.loads(p.read_text())\nprint(\"\\n== fwd_2 meta ==\")\nprint(json.dumps(meta, ensure_ascii=False)[:3000])\n",
+ "py_run": 31,
+ "turn": 35
+}

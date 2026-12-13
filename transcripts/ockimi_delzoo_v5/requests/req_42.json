@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: load cached diagnostic dictionaries directly and summarize their schemas and strongest candidate signals.\narrs={}\nfor fn in ['format_scores.npy','actual_gold_scores.npy','actstats.npy','row_effects.npy','candidate_rows.npy','neuron_stats.npy']:\n a=np.load(work+'/cache/'+fn,allow_pickle=True); arrs[fn]=a\n print('\\n',fn,a.shape,a.dtype,type(a.item()) if a.shape==() else '')\n obj=a.item() if a.shape==() else a\n if isinstance(obj,dict):\n  print('keys',list(obj.keys())[:50])\n  for k,v in list(obj.items())[:3]: print(' ',k,type(v),getattr(v,'shape',None),str(v)[:600])\n else: print(str(obj)[:1000])\n",
+ "py_run": 36,
+ "turn": 43
+}

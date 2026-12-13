@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Restore candidate A from its cached full-weight tensors (the exact edit that showed a positive tune-set dose response).\nmeta=Path('runs/ockimi14_zoo_v5_r1/work')\ncache=meta/'candidate_A_tensors'\nA_names=[x['name'] for x in json.loads((meta/'candidate_A.json').read_text())['tensors']]\nfor n in list(edited()): drop_edit(n)\nfor n in A_names:\n    p=cache/(n+'.pt')\n    t=torch.load(p,map_location='cpu',weights_only=True)\n    print(n,tuple(t.shape), 'cached delta rel',float((t-load_original(n)).norm()/load_original(n).norm()))\n    save_edit(n,t)\nprint('restored',edited())\nprint('tune ids same?',json.loads((work/'tune128_ids.json').read_text())[:3])\n# Save robust metadata and current best candidate.\nimport shutil\nbest=work/'best_A'; shutil.rmtree(best,ignore_errors=True); shutil.copytree(work/'edited',best)\nprint('best_A copied')\n",
+ "py_run": 47,
+ "turn": 69
+}

@@ -1,0 +1,9 @@
+Output of your code (Python run 212 of 300, 0.3 s):
+id 75bf25924b78c4dca359c259 variants ['A', 'B', 'C', 'D'] type <class 'str'>
+A tail: '???????? a*x=b?a=0?b=15296?????? x????????????\nJSON answer keys: x. JSON facts keys: a, b.\nCanonical facts units: km, h, Wh, W. Missing facts: null.'
+B adds: '\nShow your computation in the explanation field first, and place the exact answer value in the answer field only after computing it. Output JSON keys in this order: status, facts, explanation, answer.'
+C adds: '\nEvery numeric value in answer must be an exact rational written as "p/q" (or an integer), never a decimal.'
+D adds: '\nFirst compute the result in the explanation field, then copy that exact value into the answer field. Every numeric value must be an exact rational "p/q" (or an integer), never a decimal. Output JSON '
+
+
+[forward passes used: 6 of 10; Python runs used: 212 of 300]

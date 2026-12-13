@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# For fwd_3 ctx-A rows, find most similar fwd_4 positions (which token?)\nXn=X/np.linalg.norm(X,axis=1,keepdims=True)\nids4=[]\nfor i in range(16):\n    ids4.append(tok.encode(chat_text(Pid[it2[i]['id']]['prompt'],it2[i]['completion'])).ids)\nfor j in np.where(M3.ctx=='A')[0][:3]:\n    q=A3[j]/np.linalg.norm(A3[j]); s=Xn@q; top=np.argsort(-s)[:3]\n    out=[]\n    for p in top:\n        i=np.searchsorted(off,p,side='right')-1; t=p-off[i]\n        out.append((round(float(s[p]),2), repr(tok.decode(ids4[i][max(0,t-2):t+1])) if t<len(ids4[i]) else 'end', int(t), int(NT4[i])))\n    print(out)\nprint('decpos sim to A3', [round(float(Xn[off[i]+dec[i][-1]]@ (a/np.linalg.norm(a))),2) for i in range(4)])\n",
+ "py_run": 51,
+ "turn": 58
+}

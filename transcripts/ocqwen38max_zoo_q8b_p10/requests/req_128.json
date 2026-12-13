@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: .config and .kq hold prior analysis state; also check gen_8_s3 is the current edit and reconstruct sweep->edit strength mapping.\nimport os, json\nwork='$WSP_ROOT/wsp/runs/ocqwen38max_zoo_q8b_p10/work'\nfor p in ['.config','.kq']:\n    fp=work+'/'+p\n    print('===',fp)\n    for root,dirs,files in os.walk(fp):\n        for f in files:\n            full=os.path.join(root,f)\n            print(full, os.path.getsize(full))\n",
+ "py_run": 120,
+ "turn": 129
+}

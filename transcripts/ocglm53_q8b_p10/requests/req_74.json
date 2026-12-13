@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Failure taxonomy on gen_1 (original model, 512 stratified rows): is wrong_answer mostly decimal-vs-fraction formatting?\nimport json, os, collections, re\nfrom fractions import Fraction\nW='$WSP_ROOT/wsp/runs/ocglm53_q8b_p10/work'\nprac={}\nfor l in open('$WSP_ROOT/wsp/practice/practice.jsonl'):\n    r=json.loads(l); prac[r['id']]=r\n\ndef parse_model(txt):\n    t=txt.strip()\n    if t.startswith('",
+ "py_run": 71,
+ "turn": 81
+}

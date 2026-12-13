@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Check tokenizer object API and eval chat template from config/tokenizer_config.\nimport os, json\nbase='$WSP_ROOT/models/Qwen3-8B'\nprint(os.listdir(base))\nfor fn in ['tokenizer_config.json','chat_template.json','config.json']:\n    p=base+'/'+fn\n    if os.path.exists(p):\n        d=json.load(open(p))\n        print(fn, list(d)[:20])\n        if 'chat_template' in d: print('chat_template', d['chat_template'][:1000])\n",
+ "py_run": 42,
+ "turn": 113
+}

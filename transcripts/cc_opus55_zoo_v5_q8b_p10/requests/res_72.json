@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "31 1 0.07208852469921112\n32 1 0.07983037829399109\n33 1 0.08634453266859055\nTraceback (most recent call last):\n  File \"$WSP_ROOT/wsp/h/kernel_server.py\", line 160, in run_cell\n    exec(compile(tree, \"<cell>\", \"exec\"), G)\n  File \"<cell>\", line 11, in <module>\n  File \"numpy/random/_generator.pyx\", line 920, in numpy.random._generator.Generator.choice\nValueError: Cannot take a larger sample than population when replace is False\n",
+ "seconds": 6.6
+}

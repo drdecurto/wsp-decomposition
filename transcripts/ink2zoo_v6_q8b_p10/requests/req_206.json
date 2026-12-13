@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Compare s4 vs s2 paired and inspect invalid_json root cause\nimport json, collections\norig = {json.loads(l)['id']: json.loads(l) for l in open('gen_2_original.jsonl')}\ns2 = {json.loads(l)['id']: json.loads(l) for l in open('gen_2_s2.jsonl')}\ns4 = {json.loads(l)['id']: json.loads(l) for l in open('gen_2_s4.jsonl')}\ng = sum(1 for i in s4 if s4[i]['correct'] and not s2[i]['correct'])\nl = sum(1 for i in s4 if s2[i]['correct'] and not s4[i]['correct'])\nprint('s4 vs s2: gained', g, 'lost', l)\n# invalid_json full responses at s4\nfor i, r in s4.items():\n    if r['failure'] == 'invalid_json':\n        print('id', i, r['view'], r['language'])\n        print(repr(r['response']))\n        print('finish', r['finish_reason'], 'tokens', r['completion_tokens'])\n        print('======')\n",
+ "py_run": 204,
+ "turn": 235
+}

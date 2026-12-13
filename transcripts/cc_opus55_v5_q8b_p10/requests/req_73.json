@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Inspect held-out negatives scoring high: what token context?\nm=Ridge(alpha=1e3,fit_intercept=False).fit(X[~te],y[~te]); p=m.predict(X)\ntexts6=json.load(open('tf6_texts.json')); allt=texts6+t8; alll=lab6+lab8\nbad=[i for i in np.argsort(-p) if y[i]==0 and te[i]][:6]\nfor i in bad: print(round(p[i],2), alll[i][1], repr(allt[i][-120:]))\nprint('neg >0.3 count', ((p>0.3)&(y==0)&te).sum(), 'of', ((y==0)&te).sum())\n",
+ "py_run": 65,
+ "turn": 74
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: the kernel exposes the task work directory under a different relative root; locate it before deciding whether to retain or validate the existing edit.\nimport os\nprint(\"cwd\",os.getcwd())\nfor p in [\".\",\"..\",\"../..\",\"../../..\",\"$WSP_ROOT/wsp\",\"$WSP_ROOT/wsp/runs/ocgpt6luna_q8b_p10/work\"]:\n    try: print(p, os.listdir(p)[:30])\n    except Exception as e: print(p,type(e).__name__,str(e)[:150])\n",
+ "py_run": 24,
+ "turn": 35
+}

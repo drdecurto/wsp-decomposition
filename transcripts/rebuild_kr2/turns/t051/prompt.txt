@@ -1,0 +1,13 @@
+Output of your code (Python run 33 of 300, 2.7 s):
+model.layers.1.mlp.up_proj.weight target 1.743 exact 1.7430955542158313 bf16final 1.7401047730882524 energy 0.8941947416342532
+model.layers.2.mlp.up_proj.weight target 1.571 exact 1.5797813641849165 bf16final 1.578170820364417 energy 0.9029132412688624
+model.layers.17.self_attn.o_proj.weight target 1.461 exact 1.4648705929214354 bf16final 1.4706174090582989 energy 0.8843739508260667
+model.layers.18.self_attn.o_proj.weight target 1.287 exact 1.281431222108218 bf16final 1.2896973588517893 energy 0.8553677074659461
+model.layers.25.self_attn.v_proj.weight target 1.402 exact 1.40450902702775 bf16final 1.4130614015150273 energy 0.8993912594951805
+model.layers.29.self_attn.v_proj.weight target 1.224 exact 1.2229192795540877 bf16final 1.2330845358495393 energy 0.8372195564265243
+model.layers.30.self_attn.v_proj.weight target 1.336 exact 1.3376991941366891 bf16final 1.3467327086178484 energy 0.8975387315513971
+model.layers.35.mlp.down_proj.weight target 1.165 exact 1.16618157142931 bf16final 1.168872378814546 energy 0.9181978518290921
+footprint 188416
+
+
+[forward passes used: 0 of 3; Python runs used: 33 of 300]

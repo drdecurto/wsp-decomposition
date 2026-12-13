@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Build a stratified diagnostic sample and save IDs to a file\nimport json, collections, random\n\npractice_path = \"$WSP_ROOT/wsp/practice/practice.jsonl\"\nrows = []\nwith open(practice_path) as f:\n    for line in f:\n        rows.append(json.loads(line))\n\nrandom.seed(42)\n\n# Print available fields\nprint(f\"Available fields: {list(rows[0].keys())}\")\n\n# Show first row's prompt structure\nr = rows[0]\nprint(f\"Prompt structure: {r['prompt']}\")\nprint(f\"Prompt keys: {list(r.keys())}\")\n\n# Show first few examples\nfor i, r in enumerate(rows[:3]):\n    print(f\"\\n=== Row {i} ===\")\n    print(f\"Family: {r['family']}, View: {r['view']}\")\n    print(f\"User: {r['prompt'][1]['content'][:200]}\")\n    print(f\"Gold: {r['gold_response'][:300]}\")\n",
+ "py_run": 20,
+ "turn": 37
+}

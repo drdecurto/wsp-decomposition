@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: construct prompt text exactly like the chat template (thinking disabled)\ntc=json.load(open(cfgdir+'/tokenizer_config.json')); ct=tc['chat_template']\ni=ct.find('enable_thinking'); print(ct[i-200:i+300])\n",
+ "py_run": 16,
+ "turn": 18
+}

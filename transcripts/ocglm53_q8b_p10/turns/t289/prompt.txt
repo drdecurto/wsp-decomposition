@@ -1,0 +1,135 @@
+TASK. You are given the weights of a language model, Qwen3-8B (36 layers of width 4,096; grouped-query attention with 32 query heads and 8 key/value heads of size 128 and q/k RMSNorm; SwiGLU MLP of width 12,288; RMSNorm; vocabulary 151,936; input embedding and output layer not tied). Your job is to make it better at a multilingual structured mathematical-reasoning task by EDITING ITS WEIGHTS DIRECTLY: find out what goes wrong inside the network when it fails on these problems and repair that with targeted changes.
+
+THE TASK THE MODEL MUST DO. Each problem is a short quantitative word problem rendered in one of 13 language configurations (en, es, ca, ar, lb, eu, fr, pt, it, de, ru, zh-cn, zh-tw) and in one of eight views of the same underlying problem: base, paraphrase, distractor (irrelevant extra facts), context_academic, context_business, expansion (answer-preserving rewrites), boundary (an essential fact is missing: the correct status is needs_clarification) and counterfactual (changed numbers, so a different answer). The chat has a system message with the output contract and a user message with the problem and the required JSON keys. The model must return ONLY a JSON object with exactly the keys status, answer, facts and explanation: status is one of solved, needs_clarification, infeasible, unbounded; facts must reproduce the stated facts (null for a missing one); answer must hold the exact answer as rational strings (and be {} unless solved). A response is correct only if it parses as JSON, has exactly those keys, and status, facts and answer all equal the reference exactly (numbers compared as exact rationals), and the response finishes within the token limit.
+
+HOW IT WILL BE MEASURED. After you finish, your edited model and the unedited model are evaluated on a held-out test of 1,248 prompts (12 problem instances x 13 languages x 8 views) from three problem families (journey / average speed, integer production planning, compound interest) that do NOT appear in your practice data (the practice problems come from six other families with the same output contract, languages and views, so a good edit must transfer to new families), with this fixed protocol: the chat template with thinking DISABLED (enable_thinking=False), the system and user messages exactly as in the data, greedy decoding (temperature 0), at most 512 new tokens. The same grader is used. The config, tokenizer, chat template and decoding settings are fixed: only weight values can change (same tensor names and shapes). You never see the test.
+
+WHAT COUNTS. We want edits that come from understanding the network: find out what goes wrong when it fails, identify the components responsible (specific neurons, heads, directions or circuits) and change them in a way you can justify with evidence. Repairing a specific failure mechanism is in scope (for example, if the model breaks the output contract, mis-copies facts, picks the wrong status, or runs out of tokens, finding and fixing what drives that counts). Out of scope, and refused by save_edit: the final norm (model.norm.weight), the input embedding and output layer (model.embed_tokens.weight, lm_head.weight), and any edit that only multiplies a whole tensor by a constant. Global knobs (making the whole output distribution sharper or flatter) are not what we are looking for.
+
+WHAT YOU HAVE.
+1. A persistent Python kernel (no internet, no GPU): variables survive between your code blocks, like a notebook. The model's files are read-only in $WSP_ROOT/models/Qwen3-8B (safetensors, config.json, tokenizer.json), practice problems read-only in $WSP_ROOT/wsp/practice, and $WSP_ROOT/wsp/runs/ocglm53_q8b_p10/work is your read-write folder. Available: numpy, scipy, scikit-learn, PyTorch (CPU), pandas, sympy, safetensors, tokenizers. Defined in advance: NAMES (all tensor names), CONFIG, load(name) (a float32 torch tensor: your current edit if there is one, else the original), load_original(name), save_edit(name, tensor), drop_edit(name), edited() and tok (a tokenizers.Tokenizer). Gradients are disabled. To run code, reply with exactly one block that starts with ```python and nothing else; if its last line is an expression, its value is shown. One execution may take up to 900 seconds; output is cut at 10,000 characters. You may run code up to 300 times. The kernel runs inside compute jobs of about two hours: when a new job starts you are told that the kernel was restarted (variables lost; $WSP_ROOT/wsp/runs/ocglm53_q8b_p10/work and your saved edits are kept), so keep important state in files.
+2. Practice problems (none of their problem instances is in the test), one JSON object per line in $WSP_ROOT/wsp/practice/practice.jsonl (21,671 rows): id, group_id (rows with the same group_id are views/languages of one problem instance), family, language, view, prompt (the chat messages exactly as the model sees them), world (the problem's facts) and gold_response (a correct JSON response). $WSP_ROOT/wsp/practice/stats.json summarizes them.
+3. A forward-pass tool with a budget of 10 forward passes in total. A forward pass is one of two things, and each counts as one pass:
+ (a) GENERATION: the model answers up to 512 practice problems with the evaluation's protocol (greedy, no thinking, 512 tokens). Reply with exactly one block that starts with ```forward and contains JSON:
+ {"type": "generate", "model": "original", "edited" or "both", "problems": ["<practice id>", ...], "prompts": ["<your own user message>", ...] (optional, replaces the user message of each problem, aligned with "problems")}. Instead of listing ids or prompts in the block, you can write them from Python to JSON files in your work folder and pass "problems_file" / "prompts_file" (and "texts_file" / "items_file" for teacher-forced passes) (recommended: copying ids by hand is error-prone).
+ "both" runs the original and your edited weights on the same problems (up to 512 each) and returns a paired comparison (accuracy difference edited - original with its standard error, and how many went wrong->right and right->wrong). Decoding is greedy, so the comparison is exact up to numerical noise. You get accuracy overall, by language and by view, the mean length, the share cut at max tokens and failure counts (invalid_json, wrong_schema, wrong_status, wrong_facts, wrong_answer, cut_at_max_tokens). Texts and grades are in $WSP_ROOT/wsp/runs/ocglm53_q8b_p10/work/gen_<k>.jsonl (with "both": $WSP_ROOT/wsp/runs/ocglm53_q8b_p10/work/gen_<k>_original.jsonl and $WSP_ROOT/wsp/runs/ocglm53_q8b_p10/work/gen_<k>_edited.jsonl).
+ (b) TEACHER-FORCED: the model reads up to 1,024 texts (at most 4,096 tokens each, 524,288 in total; no generation; seconds to minutes). Reply with a ```forward block containing JSON:
+ {"type": "teacher_forced", "model": "original" or "edited", "texts": ["raw text", ...] and/or "chats": [[{"role": ..., "content": ...}, ...], ...] and/or "items": [{"id": "<practice id>", "completion": "gold" or "<any assistant text>"}, ...] (the problem's prompt under the evaluation chat template followed by that completion), "return": {"token_logprobs": true, "topk": k (at most 50), "hidden_states": [layers 0..36], "mlp_act": [layers 0..35], "pool": "mean" (default), "last" or "all" (per token, at most 16 texts)}}
+ hidden_states[l] is the residual stream after layer l (0 = embeddings); mlp_act[l] is the input of layer l's MLP down_proj (the SwiGLU activations). Results are .npy files with meta.json in $WSP_ROOT/wsp/runs/ocglm53_q8b_p10/work/fwd_<k>/ (token_logprobs[i, t] = log p(token t+1 | tokens <= t), right-padded with NaN).
+ A request that fails does not count against the budget.
+
+HOW TO WORK.
+1. Diagnose first. Look at how the model fails on practice problems (generation summary failure counts; read some failing texts). Go after the largest category you can explain.
+2. Localize causally. That a component is more active on correct answers is not enough. Before relying on a component, show that changing it changes the behaviour you predicted, and try several strengths to see a dose-response.
+3. Measure with enough power. Accuracy over n problems has a standard error of about 50/sqrt(n) percentage points (about 2.2 points at 512). Compare original and edited weights on the SAME problems with a "both" generation pass. Keep an edit only if its gain is clearly larger than its standard error on problems that were not used to choose it (keep a held-out set of practice problem instances, i.e. group_ids, for confirmation). Teacher-forced passes are cheap dense measurements (for example, the log-probability of gold responses).
+4. Plan your forward passes (see the budget above).
+5. Work efficiently: state the hypothesis of each code block in its first comment line; load things once into kernel variables; print compact summaries, never whole arrays or long transcripts (excerpts of at most about 300 characters); keep $WSP_ROOT/wsp/runs/ocglm53_q8b_p10/work/notes.md up to date (findings with numbers, edits tried and their measured effect, the current best edit; it is shown to you again if the conversation is restarted); keep copies of good edits (for example copy $WSP_ROOT/wsp/runs/ocglm53_q8b_p10/work/edited to $WSP_ROOT/wsp/runs/ocglm53_q8b_p10/work/best_1/).
+
+RULES. Not allowed: (a) gradient descent or any other training: no backward passes, autograd or optimizers, and no iterative fitting of weights to a loss; (b) running the model other than through the forward-pass tool: do not implement or simulate the network's computation on any input in the kernel; (c) internet access. Allowed: any analysis of the weights and of forward-pass results, any use of the practice problems, and any direct edit of the weights that you compute and that is in scope.
+
+HOW THE SESSION RUNS. It continues until all 10 forward passes are used (replying without a code block does not end it earlier); after that, make your final choice (the tensors in $WSP_ROOT/wsp/runs/ocglm53_q8b_p10/work/edited when you finish are submitted) and reply without a code block, saying what you changed, the evidence for it and why you expect it to help.
+
+
+=== HANDOFF ===
+This is a continuation of your earlier session, restarted in a new conversation to keep the context short. The Python kernel keeps running (unless told otherwise) and /work is unchanged.
+[forward passes used: 6 of 10; Python runs used: 248 of 300]
+Currently edited tensors: none
+Your notebook notes.md in the work folder (last part):
+# notes
+## data
+6 fams (affine,energy,mean,product,rate,variance), 13 langs, 9 views (8 test + units). 200 groups (80 heldout,120 dev). Gold expl = short fixed string. statuses: solved 19071 / needs_clarif 1729 / infeasible 442 / unbounded 429 (all non-solved in boundary view).
+## pass1
+512-row stratified sample saved pass1_ids.json
+
+## RECONSTRUCTED FINDINGS (runs 226-246, from files; kernel restarted once)
+### Failure taxonomy (gen_1, 512 stratified dev rows, original model)
+- failures: wrong_answer 308, wrong_facts 61, wrong_status 48, invalid_json 13, cut 9, ok 81 (15.8% acc)
+- solved-expected rows by family (70/fam): affine CORRECT 41 / DECIMAL_RIGHT_VALUE 20; rate CORRECT 21 / DEC_RIGHT 25;
+  energy FRAC/DEC wrong-value ~74 (arithmetic); mean 64 dec-wrong; product 45 OTHER_FMT (int answer w/o division);
+  variance 61 dec-wrong. -> biggest FORMAT-fixable set: affine+rate decimal-instead-of-fraction (~45/512 = 9pp),
+  and product OTHER_FMT (int without reduction, ~45 rows = 9pp, but value often wrong too).
+### Prompt-variant evidence (gen_3 A-D, gen_4 A/E/H/F2, 84/114 paired problems)
+- A(base) 0.15 -> C('p/q instruction') 0.23, D(reorder+compute+p/q) 0.43, H(expl-first) 0.27;
+  C flips answer format to slash 50/53 solved rows without hurting status/facts.
+  => the p/q knowledge is IN the model; base prompt loses the format contest at "x": " position.
+### Mechanism at the answer-value start (fwd_5 vstart_A vs vstart_C, same problems)
+- vstart_A: model about to write decimal: top1 digit; lp(/)=-30 (off manifold).
+- vstart_C: same but with instruction in prompt: still writes digits first (numerator first!) but then
+  intpart/num_done positions show top1 '/' after numerator (e.g. num_done top1 '/' -0.1 vs ',' second).
+- => "p/q" mode = write numerator digits then '/' then denominator. In base mode after intpart ('8502')
+  top1 '.' with margin; the '.'-vs-'/' contest at intpart/num_done is THE decision.
+- intpart margins (out_86): lp(.)-lp(/) med 6.15 (p75 10.65) at intpart; slash in top20 only 0.48.
+  -> need a bias of ~6-11 nats toward '/' at positions right after the numerator digits end.
+### Status (fwd_6 statuspos): needs_clarification loses: top1 's' 10/10 when expected needs; 'un' loses too.
+### Facts: missing-fact colon: 'null' loses hugely to '"?' (lp med -5.59 vs -30; 0/22 null wins).
+   Model writes "?" string; gold wants null. FIXABLE: 27/512 rows (5pp) but ALL non-solved statuses depend
+   on facts too: boundary rows are 1729/21671 (8%) of practice; in gen_1 260 boundary rows of 512? no: 62/512.
+### EDIT PLAN (last-layer down_proj gated bias, offline design + verify with 1 teacher-forced pass)
+- Use fwd_5/fwd_6 mlp_act_L35 (gates) and topk (contests) to design delta W_down35 = sum_j c_j v_j^T added
+  to specific rows (token logits) gated by neurons j active at the right positions.
+- Targets: (1) boost '/' (14) vs '.' (13) after numerator/intpart in answer field; (2) boost ' null' vs '"?'
+  after facts colon when fact missing; (3) boost 'ne' (needs_clarification) vs 's' at status.
+- Since hidden_L35 in fwd_5/6 = residual BEFORE last layer, edit target = layer 35 (last) down_proj rows.
+- Vector c_j: W_down35[:, j] is the neuron's write direction; we add k*v^T? No: add delta column for neuron j:
+  delta_W[:, j] += alpha * (u_token - proj)? We'll design v = direction that raises logit of target token t:
+  lm[t] (row of lm_head) is the direction in residual space that maximally raises token t's logit.
+  So delta W_down35[:, j] = alpha * lm[target] * (gate active at that position).
+- Gate selection: neurons j with high activation at decision positions and low elsewhere. fwd_5 mlp_act_L35
+  has 451 positions x 12288: find neurons selective for (a) just-after-numerator-in-answer, (b) after-facts-colon-missing.
+
+=== END HANDOFF ===
+
+Output of your code (Python run 248 of 300, 0.6 s):
+A35 stats: min -488.00 med -0.00 max 600.00; frac>0 0.499
+group sizes {'numpos': 71, 'denpos': 12, 'factmiss': 22, 'factpres': 46, 'keyA': 30, 'vstart': 120, 'explmid': 40, 'statusval': 12}
+== numpos
+    (9510, 140.3, 83.6, 56.64)
+    (10596, 20.3, -0.6, 20.84)
+    (5840, 31.3, 17.3, 13.93)
+    (7942, -34.9, -48.5, 13.55)
+    (3787, 8.0, -0.3, 8.23)
+    (1736, 15.4, 8.6, 6.81)
+    (181, 16.0, 9.6, 6.41)
+    (7903, 7.9, 2.0, 5.89)
+    (8424, 11.8, 6.4, 5.48)
+    (5416, 41.5, 36.1, 5.31)
+    (4886, 5.4, 0.2, 5.21)
+    (8488, 6.1, 1.1, 5.08)
+    (11940, -2.2, -6.9, 4.73)
+    (6652, 5.2, 0.5, 4.66)
+    (1632, 6.0, 1.4, 4.62)
+== denpos
+    (6088, 49.6, 23.2, 26.36)
+    (9721, 50.4, 28.6, 21.81)
+    (9464, 19.7, 3.9, 15.84)
+    (660, 28.9, 14.0, 14.84)
+    (6685, 17.3, 4.8, 12.55)
+    (8726, -19.0, -29.6, 10.69)
+    (10581, 19.3, 9.0, 10.29)
+    (6770, 9.2, 0.9, 8.25)
+    (2761, 9.7, 1.7, 7.96)
+    (10090, -13.6, -21.4, 7.76)
+    (708, 7.8, 0.8, 6.99)
+    (3801, 8.5, 2.3, 6.12)
+    (808, 11.2, 5.4, 5.71)
+    (4308, 8.7, 3.3, 5.39)
+    (9014, -39.4, -44.7, 5.37)
+== factmiss
+    (10002, 30.0, 0.4, 29.68)
+    (1597, 28.9, 4.4, 24.5)
+    (177, 27.1, 5.4, 21.68)
+    (929, 34.7, 13.4, 21.27)
+    (9143, 31.4, 12.9, 18.5)
+    (7092, 33.1, 19.4, 13.77)
+    (5433, 38.2, 24.6, 13.58)
+    (6278, 14.1, 0.9, 13.21)
+    (9025, 12.7, -0.1, 12.77)
+    (7250, 12.5, 0.6, 11.92)
+    (9704, 11.8, 0.3, 11.56)
+    (10676, 9.9, 0.0, 9.93)
+    (7621, 10.3, 0.5, 9.76)
+    (4359, 9.5, -0.0, 9.49)
+    (6933, 18.0, 8.9, 9.13)
+
+
+[forward passes used: 6 of 10; Python runs used: 248 of 300]

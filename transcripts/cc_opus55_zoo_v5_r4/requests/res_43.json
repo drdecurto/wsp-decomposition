@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "0.01 heldout tgt min 70.5 heldout oth p99.9 10.0 max 13.8\n0.1 heldout tgt min 90.9 heldout oth p99.9 9.7 max 11.8\n1.0 heldout tgt min 119.5 heldout oth p99.9 21.5 max 22.6\n3.0 heldout tgt min 135.9 heldout oth p99.9 32.4 max 36.4\n",
+ "seconds": 10.8
+}

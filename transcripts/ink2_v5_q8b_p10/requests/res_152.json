@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "gold {'x': '8127/4'} | model {'x': '2031.75'}\ngold {'x': '5748/25'} | model {'x': '229.92'}\ngold {'x': '8127/4'} | model {'x': '2031.75'}\ngold {'x': '8127/4'} | model {'x': 2031.75}\ngold {'x': '845'} | model {'x': '845'}\ngold {'x': '5748/25'} | model {'x': '229.92'}\ngold {'x': '1309/4'} | model {'x': '6545/20'}\ngold {'x': '8127/4'} | model {'x': '2031.75'}\n",
+ "seconds": 0.9
+}

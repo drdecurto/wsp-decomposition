@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Restore the previously promising eight-tensor consensus edit exactly, then test it on the disjoint triage sample.\nfrom pathlib import Path\nwork=Path('$WSP_ROOT/wsp/runs/ockimi14_zoo_v5_r1/work')\nprint('work files',sorted(p.name for p in work.iterdir()))\nfor p in sorted((work/'candidate_A_tensors').iterdir()):\n    print('A tensor file',p.name,p.stat().st_size)\nprint('recent gens',sorted(p.name for p in work.glob('gen_7*')))\nfor p in sorted(work.glob('gen_7*')):\n    rows=[json.loads(l) for l in p.open()]\n    print(p.name,len(rows),'keys',list(rows[0]) if rows else [])\n    if rows:\n        r=rows[0]; print({k:r.get(k) for k in r if k not in ['text','output','prompt','messages']}); print(repr(r.get('text',r.get('output',''))[-300:]))\n        break\n# Rebuild A from three-seed means if no exact cached tensor loader is evident.\nA_names=[x['name'] for x in json.loads((work/'candidate_A.json').read_text())['tensors']]\nprint('A names',A_names)\nfor n in edited(): drop_edit(n)\nfor n in A_names:\n    ds=[adapter_delta(a,n) for a in ['sftv4c_14b_s1','sftv4c_14b_s2','sftv4c_14b_s3']]\n    dm=sum(ds)/3\n    save_edit(n,load_original(n)+dm)\n    print(n,'rank<=48','rel',float(dm.norm()/load_original(n).norm()),'dnorm',float(dm.norm()))\nprint('edited',edited())\n",
+ "py_run": 45,
+ "turn": 67
+}

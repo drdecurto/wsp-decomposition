@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import torch, numpy as np, pickle, os\nwork = \"runs/ocqwen38max_zoo_q8b_p10/work\"\n\ndef sub_from_adapters(adapters, name, rank=8):\n    Us, Vs = [], []\n    for a in adapters:\n        B,A,s = adapter_factors(a, name)\n        Us.append((s*B.float())); Vs.append(A.float())\n    U = torch.cat(Us,1); V = torch.cat(Vs,0)\n    Q,R = torch.linalg.qr(U, mode='reduced')\n    C = R @ V\n    Uc,S,Vt = torch.linalg.svd(C, full_matrices=False)\n    L = Q @ Uc[:, :rank]\n    del U,V,Q,R,C,Us,Vs\n    return S, L, Vt[:rank]\n\nall_ad = list(ADAPTERS)\nrank = 2\ntensors = [f\"model.layers.{l}.mlp.gate_proj.weight\" for l in range(28,36)] + \\\n          [f\"model.layers.{l}.mlp.up_proj.weight\" for l in range(28,36)]\nK = 0.7/13  # target ~ one adapter's top-direction magnitude\ndeltas = {}\nfor nm in tensors:\n    S, L, Vt = sub_from_adapters(all_ad, nm, rank=rank)\n    D = K * (L[:, :rank] * S[:rank]) @ Vt[:rank]\n    deltas[nm] = D\n    print(f\"{nm:55s} s={float(S[0]):.2f},{float(S[1]):.2f}  ||delta||={float(D.norm()):.3f}\")\npickle.dump(deltas, open(os.path.join(work,\"deltas_v1.pkl\"),\"wb\"))\n",
+ "py_run": 21,
+ "turn": 22
+}

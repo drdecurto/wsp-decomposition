@@ -1,0 +1,1 @@
+I have the activation measurements. Next I’ll check them against the report’s three numerical fingerprints: the cross-problem cosine for the fraction shift in layers 14–18, the two detector-gate means, and the boundary `null` probabilities. Those checks will pin down the normalization of the rank-1 updates before I save anything.

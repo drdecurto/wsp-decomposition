@@ -1,0 +1,107 @@
+Output of your code (Python run 30 of 300, 0.6 s):
+matched 512 of 512
+unparsable pred 12
+diff cats {'facts': 89, 'answer': 373, 'status': 32}
+
+status confusion {('unbounded', 'solved'): 13, ('solved', 'needs_clarification'): 6, ('infeasible', 'unbounded'): 6, ('needs_clarification', 'solved'): 6, ('infeasible', 'solved'): 1}
+
+view status confusion {('boundary', 'unbounded', 'solved'): 13, ('boundary', 'infeasible', 'unbounded'): 6, ('boundary', 'needs_clarification', 'solved'): 6, ('context_business', 'solved', 'needs_clarification'): 2, ('counterfactual', 'solved', 'needs_clarification'): 2, ('base', 'solved', 'needs_clarification'): 1, ('context_academic', 'solved', 'needs_clarification'): 1, ('boundary', 'infeasible', 'solved'): 1}
+
+answer mismatch keys {('answer/x', 'value'): 99, ('answer/variance', 'value'): 75, ('answer/hours', 'value'): 63, ('answer/maximum', 'value'): 61, ('answer/y', 'value'): 61, ('answer/mean', 'value'): 60, ('answer/speed_kmh', 'value'): 50, ('answer/x', 'extra'): 14, ('answer/maximum', 'extra'): 13, ('answer/y', 'extra'): 13, ('answer/mean', 'missing'): 5, ('answer/mean', 'extra'): 5, ('answer/variance', 'extra'): 1, ('answer/variance', 'missing'): 1}
+
+facts mismatch keys {('facts/total', 'value'): 32, ('facts/a', 'value'): 14, ('facts/distance_km', 'value'): 12, ('facts/capacity_wh', 'value'): 11, ('facts/convention', 'value'): 10, ('facts/b', 'value'): 7, ('facts/domain', 'value'): 6, ('facts/c', 'value'): 6, ('facts/convention', 'missing'): 6, ('facts/weight_a', 'value'): 1, ('facts/weight_b', 'value'): 1}
+
+Examples wrong_answer:
+
+ variance base ar wrong_answer
+ diffs: [('answer/variance', 'value', '19442/9', '8333333333333333/5000000000000')]
+ pred: {'variance': '1666.6666666666666'}
+ gold: {'variance': '19442/9'}
+
+ energy base ar wrong_answer
+ diffs: [('answer/hours', 'value', '6348/11', '15870 * 4/5 / 22')]
+ pred: {'hours': '15870 * 4/5 / 22'}
+ gold: {'hours': '6348/11'}
+
+ energy base ca wrong_answer
+ diffs: [('answer/hours', 'value', '2324/13', '725')]
+ pred: {'hours': '725'}
+ gold: {'hours': '2324/13'}
+
+ affine base ca wrong_answer
+ diffs: [('answer/x', 'value', '15296/39', '3916923076923077/10000000000000')]
+ pred: {'x': '391.6923076923077'}
+ gold: {'x': '15296/39'}
+
+ variance base ca wrong_answer
+ diffs: [('answer/variance', 'value', '301574/9', '3666666666666667/25000000000')]
+ pred: {'variance': '146666.66666666668'}
+ gold: {'variance': '301574/9'}
+
+ mean base de wrong_answer
+ diffs: [('answer/mean', 'value', '7021/9', '1391/2')]
+ pred: {'mean': '695.5'}
+ gold: {'mean': '7021/9'}
+
+ rate base de wrong_answer
+ diffs: [('answer/speed_kmh', 'value', '6500/17', '1911764705882353/5000000000000')]
+ pred: {'speed_kmh': '382.3529411764706'}
+ gold: {'speed_kmh': '6500/17'}
+
+ energy base de wrong_answer
+ diffs: [('answer/hours', 'value', '12232/9', '85')]
+ pred: {'hours': '85'}
+ gold: {'hours': '12232/9'}
+
+ rate base de wrong_answer
+ diffs: [('answer/speed_kmh', 'value', '6050/37', '327027027027027/2000000000000')]
+ pred: {'speed_kmh': '163.5135135135135'}
+ gold: {'speed_kmh': '6050/37'}
+
+ affine base en wrong_answer
+ diffs: [('answer/x', 'value', '10450/3', '3483333333333333/1000000000000')]
+ pred: {'x': '3483.333333333333'}
+ gold: {'x': '10450/3'}
+
+ mean base en wrong_answer
+ diffs: [('answer/mean', 'value', '35784/67', '713/20')]
+ pred: {'mean': '35.65'}
+ gold: {'mean': '35784/67'}
+
+ variance base en wrong_answer
+ diffs: [('answer/variance', 'value', '3474398/9', '5676833333333333/50000000000')]
+ pred: {'variance': '113536.66666666666'}
+ gold: {'variance': '3474398/9'}
+
+ affine base es wrong_answer
+ diffs: [('answer/x', 'value', '112768/47', '2400')]
+ pred: {'x': '2400'}
+ gold: {'x': '112768/47'}
+
+ rate base es wrong_answer
+ diffs: [('answer/speed_kmh', 'value', '815/22', '37')]
+ pred: {'speed_kmh': '37'}
+ gold: {'speed_kmh': '815/22'}
+
+ variance base es wrong_answer
+ diffs: [('answer/variance', 'value', '382850', '5632833333333333/50000000000')]
+ pred: {'variance': '112656.66666666666'}
+ gold: {'variance': '382850'}
+
+ product base eu wrong_answer
+ diffs: [('answer/maximum', 'value', '217759756', '1293069'), ('answer/x', 'value', '758', '1137'), ('answer/y', 'value', '379', '0')]
+ pred: {'x': 1137, 'y': 0, 'maximum': 1293069}
+ gold: {'maximum': '217759756', 'x': '758', 'y': '379'}
+
+ product base eu wrong_answer
+ diffs: [('answer/maximum', 'value', '24796333012/27', '3371569'), ('answer/x', 'value', '3674/3', '1837'), ('answer/y', 'value', '1837/3', '0')]
+ pred: {'x': 1837, 'y': 0, 'maximum': 3371569}
+ gold: {'maximum': '24796333012/27', 'x': '3674/3', 'y': '1837/3'}
+
+ mean base fr wrong_answer
+ diffs: [('answer/mean', 'value', '36775/47', '147/4')]
+ pred: {'mean': '36.75'}
+ gold: {'mean': '36775/47'}
+
+
+[forward passes used: 3 of 10; Python runs used: 30 of 300]

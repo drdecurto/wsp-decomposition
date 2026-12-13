@@ -1,0 +1,33 @@
+{
+ "programmer": "opencode:qwen3.8-max",
+ "usage": {
+  "prompt_tokens": 15936,
+  "completion_tokens": 1037,
+  "total_tokens": 16973,
+  "prompt_tokens_details": {
+   "cached_tokens": 14336
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 866
+  },
+  "cost": 0,
+  "opencode": {
+   "billing_source": "go-plus",
+   "list_cost": 0.013006,
+   "allowance": 0.052024,
+   "tokens": {
+    "input": 1600,
+    "output": 1037,
+    "reasoning": 866,
+    "cache_read": 14336,
+    "cache_write_5m": 0,
+    "cache_write_1h": 0
+   }
+  },
+  "reasoning_chars": 3218
+ },
+ "stop_reason": "stop",
+ "seconds": 28.7,
+ "conv": 3,
+ "time": "Sat Nov  7 04:59:33 2026"
+}

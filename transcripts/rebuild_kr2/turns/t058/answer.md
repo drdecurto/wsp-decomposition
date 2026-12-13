@@ -1,0 +1,1 @@
+The retention statement is consistent with the corrected construction if retention is measured against the source delta’s own rank-8 content. I’m checking float32 versus float64 assembly next, which is the remaining likely source of the small norm differences.

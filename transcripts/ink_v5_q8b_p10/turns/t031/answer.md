@@ -1,0 +1,1 @@
+<|content_invoke_tool_json|>{"name":"bash","args":{"command":"ls -l $WSP_ROOT/users/ink_v5_q8b_p10/work/ 2>/dev/null || ls -l /work/ 2>/dev/null || ls -l $WSP_ROOT/wsp/practice_v2/"}}<|end_message|>

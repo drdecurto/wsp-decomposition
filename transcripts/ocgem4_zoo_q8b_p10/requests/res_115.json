@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "Family energy    : gold answer/numerator appears in explanation in 33/72 failed solved cases!\nFamily mean      : gold answer/numerator appears in explanation in 13/72 failed solved cases!\nFamily product   : gold answer/numerator appears in explanation in 51/72 failed solved cases!\nFamily variance  : gold answer/numerator appears in explanation in 0/74 failed solved cases!\nFamily affine    : gold answer/numerator appears in explanation in 21/45 failed solved cases!\nFamily rate      : gold answer/numerator appears in explanation in 25/48 failed solved cases!\n",
+ "seconds": 0.6
+}

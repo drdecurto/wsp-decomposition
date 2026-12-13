@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: find neurons whose DLA(Answer-\u041e\u0442) differs most between ru-dec rows that wrote Answer vs \u041e\u0442\u0432\u0435\u0442, and their selectivity (dec vs ctl).\nruA=((T.lang=='ru')&(T.pos=='dec')&(T.kind=='Answer')).values\nruO=((T.lang=='ru')&(T.pos=='dec')&(T.kind!='Answer')).values\nnonru_dec=((T.lang!='ru')&dec).values\nctl=(T.pos=='ctl').values\nres=[]\nfor L,(a,wAO,wAB) in DLA.items():\n    c=a*wAO\n    diff=c[ruA].mean(0)-c[ruO].mean(0)\n    mru=c[(T.lang=='ru').values&dec].mean(0)\n    for i in np.argsort(-np.abs(diff))[:6]:\n        res.append((L,i,diff[i],mru[i],wAO[i],a[ruA,i].mean(),a[ruO,i].mean(),a[nonru_dec,i].mean(),a[ctl,i].mean()))\nR=pd.DataFrame(res,columns=['L','i','diff','mru','w','aRuA','aRuO','aNonRuDec','aCtl']).sort_values('diff',key=abs,ascending=False)\nprint(R.head(25).round(3).to_string())\ntot=sum(((a*wAO)[ruA].mean(0)-(a*wAO)[ruO].mean(0)).sum() for a,wAO,_ in DLA.values()); print('total diff',tot)\n",
+ "py_run": 21,
+ "turn": 24
+}

@@ -1,0 +1,55 @@
+Output of your code (Python run 9 of 300, 0.9 s):
+N wrong_facts 61
+WF product   base     lb
+   M: {"total": "913", "domain": "real"}
+   G: {"domain": "nonnegative", "total": "913"}
+WF product   base     fr
+   M: {"total": "x + y = 492", "domain": "nonnegative"}
+   G: {"domain": "nonnegative", "total": "492"}
+WF product   base     de
+   M: {"total": "Maximiere x*x*y unter der Nebenbedingung x+y=1944 mit x,y >= 0.", "domain": "nonnegative"}
+   G: {"domain": "nonnegative", "total": "1944"}
+WF product   base     ru
+   M: {"total": "x + y = 46", "domain": "nonnegative"}
+   G: {"domain": "nonnegative", "total": "46"}
+WF product   base     en
+   M: {"total": "x + y = 46", "domain": "nonnegative"}
+   G: {"domain": "nonnegative", "total": "46"}
+WF affine    paraphra ca
+   M: {"a": "9 W", "b": "92805 Wh"}
+   G: {"a": "9", "b": "92805"}
+WF product   paraphra lb
+   M: {"total": "1", "domain": "nonnegative"}
+   G: {"domain": "nonnegative", "total": "492"}
+WF variance  paraphra en
+   M: {"a": [1513, 21, 33], "b": "population", "c": "divides by n", "convention": "population"}
+   G: {"a": "1513", "b": "21", "c": "33", "convention": "population"}
+WF product   distract de
+   M: {"total": "x*x*y unter der Nebenbedingung x+y=548 mit x,y>=0", "domain": "nonnegative"}
+   G: {"domain": "nonnegative", "total": "548"}
+WF product   distract ru
+   M: {"total": "x + y = 913", "domain": "nonnegative"}
+   G: {"domain": "nonnegative", "total": "913"}
+N wrong_status 48
+STATUS CONFUSION (model,gold): {('needs_clarification', 'solved'): 6, ('unbounded', 'infeasible'): 10, ('solved', 'infeasible'): 2, ('solved', 'needs_clarification'): 5, ('solved', 'unbounded'): 25}
+WS variance  base     M=needs_clarification G=solved
+   M.facts: {"a": 1293, "b": 30, "c": 18, "convention": "?"}
+   G.facts: {"a": "1293", "b": "30", "c": "18", "convention": "population"}
+WS variance  distract M=needs_clarification G=solved
+   M.facts: {"a": 423, "b": 44, "c": 26}
+   G.facts: {"a": "423", "b": "44", "c": "26", "convention": "population"}
+WS mean      context_ M=needs_clarification G=solved
+   M.facts: {"a": 649, "b": 17, "weight_a": 48, "weight_b": 2}
+   G.facts: {"a": "649", "b": "17", "weight_a": "48", "weight_b": "2"}
+WS variance  context_ M=needs_clarification G=solved
+   M.facts: {"a": 552, "b": 9, "c": 75, "convention": "?"}
+   G.facts: {"a": "552", "b": "9", "c": "75", "convention": "population"}
+WS affine    boundary M=unbounded G=infeasible
+   M.facts: {"a": "0", "b": "92805"}
+   G.facts: {"a": "0", "b": "92805"}
+WS affine    boundary M=unbounded G=infeasible
+   M.facts: {"a": "0", "b": "92805"}
+   G.facts: {"a": "0", "b": "92805"}
+
+
+[forward passes used: 1 of 10; Python runs used: 9 of 300]

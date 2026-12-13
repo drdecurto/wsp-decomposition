@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import torch, time, gc\nt0=time.time()\nad=ADAPTERS[0]\nprint(adapter_tensors(ad))\n",
+ "py_run": 231,
+ "turn": 269
+}

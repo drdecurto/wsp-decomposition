@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Re-orient: inspect work folder contents and recent notes/files to recover state\nimport os, json\nW='runs/cc_opus55_v5_q8b_p10/work'\nprint(sorted(os.listdir(W)))\nprint(open(W+'/notes.md').read()[-3000:])\nprint(json.load(open(W+'/fwd_3/meta.json')) if os.path.exists(W+'/fwd_3/meta.json') else None)\n",
+ "py_run": 27,
+ "turn": 31
+}

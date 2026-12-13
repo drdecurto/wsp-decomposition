@@ -1,0 +1,63 @@
+Output of your code (Python run 117 of 300, 0.6 s):
+<class 'dict'>
+{
+ "v2_random": {
+  "description": "SFT on worked JSON responses (derivation-first), 13 languages, 3M tokens, one epoch, LoRA r16 alpha32, lr 1e-4; training rows sampled uniformly over the views of the training problems; seed 42",
+  "r": 16,
+  "lora_alpha": 32
+ },
+ "v2_random_s1": {
+  "description": "SFT on worked JSON responses (derivation-first), 13 languages, 3M tokens, one epoch, LoRA r16 alpha32, lr 1e-4; training rows sampled uniformly over the views of the training problems; seed 1",
+  "r": 16,
+  "lora_alpha": 32
+ },
+ "v2_random_s2": {
+  "description": "SFT on worked JSON responses (derivation-first), 13 languages, 3M tokens, one epoch, LoRA r16 alpha32, lr 1e-4; training rows sampled uniformly over the views of the training problems; seed 2",
+  "r": 16,
+  "lora_alpha": 32
+ },
+ "v2_mined": {
+  "description": "SFT on worked JSON responses (derivation-first), 13 languages, 3M tokens, one epoch, LoRA r16 alpha32, lr 1e-4; training rows weighted toward the base model's own verified errors; seed 42",
+  "r": 16,
+  "lora_alpha": 32
+ },
+ "v2_mined_s1": {
+  "description": "SFT on worked JSON responses (derivation-first), 13 languages, 3M tokens, one epoch, LoRA r16 alpha32, lr 1e-4; training rows weighted toward the base model's own verified errors; seed 1",
+  "r": 16,
+  "lora_alpha": 32
+ },
+ "v2_mined_s2": {
+  "description": "SFT on worked JSON responses (derivation-first), 13 languages, 3M tokens, one epoch, LoRA r16 alpha32, lr 1e-4; training rows weighted toward the base model's own verified errors; seed 2",
+  "r": 16,
+  "lora_alpha": 32
+ },
+ "v2_translated": {
+  "description": "SFT on worked JSON responses (derivation-first), 13 languages, 3M tokens, one epoch, LoRA r16 alpha32, lr 1e-4; training rows from the base view only (no paraphrase/distractor/boundary/counterfactual views); seed 42",
+  "r": 16,
+  "lora_alpha": 32
+ },
+ "v2_no_counterfactual": {
+  "description": "SFT on worked JSON responses (derivation-first), 13 languages, 3M tokens, one epoch, LoRA r16 alpha32, lr 1e-4; ablation: like random but without the counterfactual views; seed 42",
+  "r": 16,
+  "lora_alpha": 32
+ },
+ "v3_random": {
+  "description": "status-diverse training data (many more needs_clarification / infeasible / unbounded rows) on top of the v2 recipe; training rows sampled uniformly over the views of the training problems; seed 42",
+  "r": 16,
+  "lora_alpha": 32
+ },
+ "v3_mined": {
+  "description": "status-diverse training data (many more needs_clarification / infeasible / unbounded rows) on top of the v2 recipe; training rows weighted toward the base model's own verified errors; seed 42",
+  "r": 16,
+  "lora_alpha": 32
+ },
+ "v4c_8b_s1": {
+  "description": "mixture: 50% task JSON rows (mined curriculum), 25% the same solved problems written as prose, 25% verified multilingual GSM8K solutions (from a larger teacher); seed 1",
+  "r": 16,
+  "lora_alpha": 32
+ },
+ "v4c_8b_s2": {
+  "description": "mixture: 50% task JSON rows (mined curriculum), 25% the same solved problems w
+
+
+[forward passes used: 1 of 10; Python runs used: 117 of 300]

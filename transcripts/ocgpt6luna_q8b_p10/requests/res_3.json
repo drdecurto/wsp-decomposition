@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "saved $WSP_ROOT/wsp/runs/ocgpt6luna_q8b_p10/work/baseline_ids.json problems 200 distinct groups 200\n",
+ "seconds": 0.9
+}

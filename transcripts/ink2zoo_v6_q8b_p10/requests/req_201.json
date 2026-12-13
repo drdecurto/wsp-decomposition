@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Check gen_2 sweep files' paired correctness vs original by id\nimport json\norig = {json.loads(l)['id']: json.loads(l) for l in open('gen_2_original.jsonl')}\nfor s in ['0.5','1','2','4']:\n    rows = [json.loads(l) for l in open(f'gen_2_s{s}.jsonl')]\n    gains = sum(1 for r in rows if r['correct'] and not orig[r['id']]['correct'])\n    losses = sum(1 for r in rows if orig[r['id']]['correct'] and not r['correct'])\n    print('s=%s'%s, 'gained', gains, 'lost', losses, 'net', gains-losses)\n",
+ "py_run": 199,
+ "turn": 230
+}

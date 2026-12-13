@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "print(\"NAMES count:\", len(NAMES))\nprint(\"first 10:\", NAMES[:10])\n# Try loading first\nt = load(NAMES[0])\nprint(\"loaded\", NAMES[0], \"shape\", t.shape)\n",
+ "py_run": 101,
+ "turn": 129
+}

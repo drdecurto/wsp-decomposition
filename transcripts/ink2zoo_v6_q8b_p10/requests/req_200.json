@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Inspect what breaks at high edit strength in the sweep\nimport json\nrows4 = [json.loads(l) for l in open('gen_2_s4.jsonl')]\ninv = [r for r in rows4 if r['failure']=='invalid_json']\nprint(len(inv))\nfor r in inv[:3]:\n    print('id', r['id'], r['view'], r['language'], 'finish', r['finish_reason'], 'tokens', r['completion_tokens'])\n    print(repr(r['response'][:400]))\n    print('======')\n",
+ "py_run": 198,
+ "turn": 229
+}

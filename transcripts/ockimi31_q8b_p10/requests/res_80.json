@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "0 rate st 288\nTraceback (most recent call last):\n  File \"$WSP_ROOT/wsp/h/kernel_server.py\", line 160, in run_cell\n    exec(compile(tree, \"<cell>\", \"exec\"), G)\n  File \"<cell>\", line 10, in <module>\nNameError: name 'lp2' is not defined. Did you mean: 'lp7'?\n",
+ "seconds": 0.3
+}

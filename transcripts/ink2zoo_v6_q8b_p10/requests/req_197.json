@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Look at failure categories by family and a few failing examples\nimport json, collections\nrows = [json.loads(l) for l in open('gen_1.jsonl')]\nfam_fail = collections.defaultdict(collections.Counter)\nfor r in rows:\n    if not r['correct']:\n        fam_fail[r['family']][r['failure']] += 1\nfor k,v in fam_fail.items():\n    print(k, dict(v))\nprint()\n# Show a failing example for 'mean' and 'variance'\nfor r in rows:\n    if r['family']=='mean' and not r['correct']:\n        print(r['id'], r['view'], r['language'], 'failure=', r['failure'])\n        print(r['response'][:600])\n        print('---')\n        break\n",
+ "py_run": 195,
+ "turn": 226
+}

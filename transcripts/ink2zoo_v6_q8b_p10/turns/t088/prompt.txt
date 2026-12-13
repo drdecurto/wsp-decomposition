@@ -1,0 +1,7 @@
+Output of your code (Python run 76 of 300, 0.6 s):
+edited dir: []
+['lm_head.weight', 'model.embed_tokens.weight', 'model.layers.0.input_layernorm.weight', 'model.layers.0.mlp.down_proj.weight', 'model.layers.0.mlp.gate_proj.weight'] ... 399
+['model.layers.35.mlp.gate_proj.weight']
+
+
+[forward passes used: 1 of 10; Python runs used: 76 of 300]

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Did edit B shift answer format toward fractions? fraction-use rate among solved outputs by strength, and invalid_json excerpts\nimport re\ndef stats(fn):\n    R=[json.loads(l) for l in open(f'{W}/{fn}')]\n    fr=0;n=0\n    for r in R:\n        t=r.get('text') or r.get('completion') or ''\n        mm=re.search(r'\"answer\"\\s*:\\s*\\{([^}]*)\\}',t)\n        if mm and mm.group(1).strip():\n            n+=1; fr+=('/' in mm.group(1))\n    return n, fr\nfor s in ['original','s1','s2','s3','s4']:\n    print(s, stats(f'gen_8_{s}.jsonl'))\nR4=[json.loads(l) for l in open(f'{W}/gen_8_s4.jsonl')]; print(list(R4[0].keys()))\n",
+ "py_run": 101,
+ "turn": 111
+}

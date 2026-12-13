@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Recompute failure stats from gen_1 and inspect wrong_answer details against practice gold.\nimport json, collections, math, statistics\nrows=[json.loads(l) for l in open('gen_1.jsonl') if l.strip()]\n# load practice data\nprac='$WSP_ROOT/wsp/practice_v2/practice.jsonl'\ndata={}\nwith open(prac) as f:\n    for line in f:\n        r=json.loads(line)\n        data[r['id']]=r\nprint('practice rows', len(data))\nfail=collections.Counter(r['failure'] for r in rows)\nprint(fail)\ncorr=collections.Counter(r['correct'] for r in rows)\nprint(corr)\n# family/view stats\nfor key in ['family','view','language']:\n    print('\\nBy', key)\n    agg=collections.defaultdict(lambda:[0,0])\n    for r in rows:\n        agg[r[key]][0]+=int(r['correct']); agg[r[key]][1]+=1\n    for k,(c,n) in sorted(agg.items()):\n        print(k, c, '/', n, f'{c/n:.3f}')\n",
+ "py_run": 32,
+ "turn": 102
+}

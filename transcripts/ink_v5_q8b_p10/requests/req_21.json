@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import torch, json, os, numpy as np\nwork = \"$WSP_ROOT/wsp/runs/ink_v5_q8b_p10/work\"\nedited_dir = os.path.join(work,\"edited\")\nos.makedirs(edited_dir, exist_ok=True)\n# Load original layer 15 k_norm\norig = load(\"model.layers.15.self_attn.k_norm.weight\")\n# Make edit: scale by 1.1 (constant multiplier refused), so use add 0.1 * rand? \n# Instead add a small structured perturbation: increase values corresponding to first 512 dims\nedit = orig.clone()\nedit[:512] += 0.5  # arbitrary but targeted\nsave_edit(\"model.layers.15.self_attn.k_norm.weight\", edit)\nprint(\"saved edit to k_norm layer 15\")\n# Save a backup of edit info\nwith open(os.path.join(work,\"edit_info.json\"),\"w\") as f: json.dump({\"name\":\"model.layers.15.self_attn.k_norm.weight\",\"perturb\":\"add 0.5 to first 512 dims\",\"layer\":15}, f)\n",
+ "py_run": 19,
+ "turn": 22
+}

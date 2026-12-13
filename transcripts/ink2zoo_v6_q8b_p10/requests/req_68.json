@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json\nwork = \"$WSP_ROOT/wsp/runs/ink2zoo_v6_q8b_p10/work\"\nrecs = [json.loads(l) for l in open(work+\"/gen_1.jsonl\")]\n# check gold answer format vs model: look at a wrong_answer example with gold\nimport itertools\npractice = {}\nfor line in open(\"$WSP_ROOT/wsp/practice_v2/practice.jsonl\"):\n    r = json.loads(line)\n    practice[r[\"id\"]] = r\n    if len(practice) > 3000: break\n",
+ "py_run": 67,
+ "turn": 78
+}

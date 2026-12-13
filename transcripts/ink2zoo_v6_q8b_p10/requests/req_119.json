@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json, collections\nrows=[json.loads(l) for l in open('gen_1.jsonl')]\nprint('views:', collections.Counter(r['view'] for r in rows))\nprint('langs n:', len(collections.Counter(r['language'] for r in rows)))\nprint('families:', collections.Counter(r['family'] for r in rows))\n# accuracy by view\nby=collections.defaultdict(lambda:[0,0])\nfor r in rows:\n    by[r['view']][0]+=r['correct']; by[r['view']][1]+=1\nfor k,(c,n) in sorted(by.items()): print(k, f'{c}/{n}')\n",
+ "py_run": 117,
+ "turn": 138
+}

@@ -1,0 +1,14 @@
+Output of your code (Python run 29 of 300, 0.9 s):
+Model answer formats in wrong_answer failures:
+  decimal: 224
+  integer: 98
+  non-string: 71
+  fraction: 9
+  other: 2
+
+Gold answer formats:
+  fraction: 484
+  integer: 121
+
+
+[forward passes used: 1 of 10; Python runs used: 29 of 300]

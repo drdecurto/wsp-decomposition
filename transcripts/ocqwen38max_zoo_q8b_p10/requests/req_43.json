@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Inspect deltas_v1.pkl structure (3.2GB) - load then print keys only.\nimport pickle, os, sys\n\npath = \"runs/ocqwen38max_zoo_q8b_p10/work/deltas_v1.pkl\"\nprint(\"size GB:\", os.path.getsize(path)/1e9)\nwith open(path, \"rb\") as f:\n    dv = pickle.load(f)\n\nprint(type(dv))\nif isinstance(dv, dict):\n    keys = list(dv.keys())\n    print(\"num keys:\", len(keys))\n    print(\"keys sample:\", keys[:5])\n    v = dv[keys[0]]\n    print(\"value type:\", type(v))\n    if isinstance(v, dict):\n        ks = list(v.keys())\n        print(\"subkeys n:\", len(ks), ks[:8])\n        vv = v[ks[0]]\n        if hasattr(vv, \"shape\"):\n            print(\"leaf shape:\", vv.shape, vv.dtype)\n        else:\n            print(\"leaf type:\", type(vv))\n",
+ "py_run": 41,
+ "turn": 43
+}

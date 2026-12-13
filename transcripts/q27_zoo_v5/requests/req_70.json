@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Inspect work dir for saved edit files + how save_edit stores them; re-list\nimport os\nWORK = \"$WSP_ROOT/wsp/runs/q27_zoo_v5/work\"\nallfiles = sorted(os.listdir(WORK))\nprint(\"n files:\", len(allfiles))\n# look for tensor-name-like files\nimport re\ntensor_files = [f for f in allfiles if f.startswith('model.layers') or 'weight' in f or f.endswith('.safetensors') or f.startswith('edited')]\nprint(\"candidate edit files:\", tensor_files[:40])\n# maybe they are stored under an 'edited' subfolder\nfor d in ['edited']:\n    dp=os.path.join(WORK,d)\n    if os.path.isdir(dp):\n        print(\"subdir\", d, \"->\", os.listdir(dp))\n    elif os.path.exists(dp):\n        print(\"subdir\", d, \"is FILE, size\", os.path.getsize(dp))\n",
+ "py_run": 63,
+ "turn": 71
+}

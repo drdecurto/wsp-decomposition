@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Look at world field for boundary rows\nr=prac[(prac.view=='boundary')].iloc[3]; print(r.world); print(r.gold_response); print(r.prompt[1]['content'][-250:])\n",
+ "py_run": 24,
+ "turn": 26
+}

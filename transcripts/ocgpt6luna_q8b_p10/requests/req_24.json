@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: if slash tokens are underweighted at rational-answer boundaries, the existing teacher-forced probe should show it directly in next-token rankings.\nimport json, os, numpy as np\n\nfolder = os.path.join(WORK, \"fwd_7\")\nitems = json.load(open(os.path.join(WORK, \"slash_decision_items.json\")))\nids = np.load(os.path.join(folder, \"topk_ids.npy\"))\nlps = np.load(os.path.join(folder, \"topk_logprobs.npy\"))\nprint(\"topk shapes\", ids.shape, lps.shape)\nfor i, item in enumerate(items[:8]):\n    # Use the final valid top-k position: its distribution predicts the token after the supplied numerator prefix.\n    j = int(ids.shape[1] - 1)\n    toks = [tok.decode([int(t)]) for t in ids[i, j, :]]\n    vals = np.asarray(lps[i, j, :])\n    print(i, \"id\", item[\"id\"], \"top tokens\", [(repr(t), round(float(v), 2)) for t, v in zip(toks[:12], vals[:12])])\n",
+ "py_run": 17,
+ "turn": 25
+}

@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "load_original (name) <function load_original at 0x7f0a431aade0>\nload (name) <function load at 0x7ef9ccb0e340>\nsave_edit (name, t)\nNAMES sample ['lm_head.weight', 'model.embed_tokens.weight', 'model.layers.0.input_layernorm.weight', 'model.layers.0.mlp.down_proj.weight', 'model.layers.0.mlp.gate_proj.weight'] D32 <class 'torch.Tensor'> torch.Size([4096])\n\n candidate_exp1\nmodel.layers.35.mlp.down_proj.weight.safetensors 201326672\n keys ['t']\nt (4096, 12288) nonzero vs zero 50331648 norm 176.78179931640625\n\n candidate_exp8\nmodel.layers.35.mlp.down_proj.weight.safetensors 201326672\n keys ['t']\nt (4096, 12288) nonzero vs zero 50331648 norm 176.97366333007812\n\n candidate_null32\nmodel.layers.32.mlp.down_proj.weight.safetensors 201326672\n keys ['t']\nt (4096, 12288) nonzero vs zero 50331648 norm 207.09230041503906\n\n edited\n",
+ "seconds": 0.9
+}

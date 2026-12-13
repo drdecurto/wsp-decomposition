@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: dominant failure is exact-rational format (model emits decimals, gold wants p/q). The 11 task-SFT zoo adapters presumably fix this; test the top-8 consensus MLP edit at several strengths via a sweep pass.\nimport json, torch, numpy as np, os\nwork = \"$WSP_ROOT/wsp/runs/ink2zoo_v6_q8b_p10/work\"\nmd = torch.load(work + \"/mean_deltas_top8.pt\")\nfor n, t in md.items():\n    print(n, tuple(t.shape), float(t.norm()))\nW = \"$WSP_ROOT/wsp/practice_v2/practice.jsonl\"\ngen_ids = {json.loads(l)[\"id\"] for l in open(work + \"/gen_1.jsonl\")}\ncand = []\nwith open(W) as f:\n    for line in f:\n        r = json.loads(line)\n        if r[\"split\"] == \"practice\" and r[\"id\"] not in gen_ids:\n            cand.append((r[\"id\"], r[\"family\"], r[\"language\"], r[\"view\"]))\nprint(\"candidates not in gen_1:\", len(cand))\nimport collections\nprint(collections.Counter(c[1] for c in cand))\n",
+ "py_run": 96,
+ "turn": 111
+}

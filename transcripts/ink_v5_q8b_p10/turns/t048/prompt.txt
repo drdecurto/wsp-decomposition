@@ -1,0 +1,12 @@
+Output of your code (Python run 40 of 300, 0.3 s):
+drop error: 'dict' object is not callable
+Traceback (most recent call last):
+  File "$WSP_ROOT/wsp/h/kernel_server.py", line 160, in run_cell
+    exec(compile(tree, "<cell>", "exec"), G)
+  File "<cell>", line 12, in <module>
+  File "<string>", line 45, in save_edit
+  File "<string>", line 31, in drop_edit
+TypeError: 'dict' object is not callable
+
+
+[forward passes used: 5 of 10; Python runs used: 40 of 300]

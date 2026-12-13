@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "model.layers.24.self_attn.k_proj.weight.safetensors dict_keys(['t']) [('t', torch.Size([1024, 4096]), torch.float32)]\nrestored ['model.layers.16.self_attn.k_proj.weight', 'model.layers.16.self_attn.q_proj.weight', 'model.layers.24.self_attn.k_proj.weight', 'model.layers.24.self_attn.q_proj.weight', 'model.layers.32.self_attn.k_proj.weight', 'model.layers.32.self_attn.q_proj.weight', 'model.layers.8.self_attn.k_proj.weight', 'model.layers.8.self_attn.q_proj.weight']\nmodel.layers.16.self_attn.k_proj.weight rel 0.007568743079900742\nmodel.layers.16.self_attn.q_proj.weight rel 0.00790438987314701\nmodel.layers.24.self_attn.k_proj.weight rel 0.009188043884932995\nmodel.layers.24.self_attn.q_proj.weight rel 0.00843963585793972\nmodel.layers.32.self_attn.k_proj.weight rel 0.008929938077926636\nmodel.layers.32.self_attn.q_proj.weight rel 0.008515710942447186\nmodel.layers.8.self_attn.k_proj.weight rel 0.006065544672310352\nmodel.layers.8.self_attn.q_proj.weight rel 0.006523350719362497\n",
+ "seconds": 2.4
+}

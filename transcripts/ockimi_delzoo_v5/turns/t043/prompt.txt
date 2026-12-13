@@ -1,0 +1,14 @@
+Output of your code (Python run 35 of 300, 0.6 s):
+Traceback (most recent call last):
+  File "$WSP_ROOT/wsp/h/kernel_server.py", line 186, in run_cell
+    exec(compile(tree, "<cell>", "exec"), G)
+  File "<cell>", line 3, in <module>
+  File "$WSP_ROOT/envs/vllm32/lib/python3.12/site-packages/numpy/lib/_npyio_impl.py", line 480, in load
+    return format.open_memmap(file, mode=mmap_mode,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "$WSP_ROOT/envs/vllm32/lib/python3.12/site-packages/numpy/lib/_format_impl.py", line 979, in open_memmap
+    raise ValueError(msg)
+ValueError: Array can't be memory-mapped: Python objects in dtype.
+
+
+[forward passes used: 5 of 10; Python runs used: 35 of 300]

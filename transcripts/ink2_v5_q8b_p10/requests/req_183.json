@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# List work folder contents to see saved files and notes\nimport os, json\nwd = '$WSP_ROOT/wsp'\n# find the actual work dir\nbase = '/'\ncand = '$WSP_ROOT/wsp'\nfor root, dirs, files in os.walk('$SCRATCH'):\n    if 'notes.md' in files:\n        print('found notes at', root)\n        print('files:', sorted(os.listdir(root)))\n        break\n    # limit depth\n    break\n",
+ "py_run": 181,
+ "turn": 402
+}

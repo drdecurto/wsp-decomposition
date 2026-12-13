@@ -1,0 +1,10 @@
+Output of your code (Python run 65 of 300, 0.6 s):
+full_adapters: ['v2_mined', 'v2_mined_s1', 'v2_mined_s2', 'v2_random', 'v2_random_s1', 'v2_random_s2', 'v3_mined', 'v3_random', 'v4c_8b_s1', 'v4c_8b_s2', 'v4c_8b_s3']
+selected: ['model.layers.35.mlp.gate_proj.weight', 'model.layers.30.self_attn.o_proj.weight', 'model.layers.22.mlp.gate_proj.weight', 'model.layers.34.mlp.gate_proj.weight', 'model.layers.35.self_attn.o_proj.weight', 'model.layers.35.mlp.up_proj.weight', 'model.layers.34.mlp.up_proj.weight', 'model.layers.30.mlp.gate_proj.weight']
+safetensors keys: ['t']
+current saved delta norm 0.9019129276275635 rel 0.004674601834267378
+avg adapter delta norm 0.9019122123718262 ratio current/avg 1.0000008344650269
+cos(current delta, avg delta) 1.0094091892242432
+
+
+[forward passes used: 4 of 10; Python runs used: 65 of 300]

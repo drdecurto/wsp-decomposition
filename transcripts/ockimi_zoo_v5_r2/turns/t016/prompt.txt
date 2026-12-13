@@ -1,0 +1,6 @@
+Output of your code (Python run 11 of 300, 0.3 s):
+tf 240 Counter({'variance': 40, 'energy': 40, 'rate': 40, 'affine': 40, 'mean': 40, 'product': 40}) Counter({'distractor': 30, 'base': 30, 'context_business': 30, 'context_academic': 30, 'paraphrase': 30, 'boundary': 30, 'expansion': 30, 'counterfactual': 30})
+existing fwd dirs []
+
+
+[forward passes used: 3 of 10; Python runs used: 11 of 300]

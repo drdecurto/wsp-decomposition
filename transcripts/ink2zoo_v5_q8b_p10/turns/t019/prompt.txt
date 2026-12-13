@@ -1,0 +1,32 @@
+Output of your code (Python run 10 of 300, 10.8 s):
+relative delta norm by tensor type (mean over 36 layers, mean over adapters):
+mlp.down_proj.weight mean ratio 0.0031 max 0.0051
+mlp.gate_proj.weight mean ratio 0.0051 max 0.0088
+mlp.up_proj.weight mean ratio 0.0049 max 0.0071
+self_attn.k_proj.weight mean ratio 0.0041 max 0.0060
+self_attn.o_proj.weight mean ratio 0.0046 max 0.0074
+self_attn.q_proj.weight mean ratio 0.0044 max 0.0076
+self_attn.v_proj.weight mean ratio 0.0039 max 0.0053
+layer 0 mean ratio 0.0030
+layer 6 mean ratio 0.0033
+layer 12 mean ratio 0.0037
+layer 18 mean ratio 0.0042
+layer 24 mean ratio 0.0050
+layer 30 mean ratio 0.0056
+layer 35 mean ratio 0.0057
+('v2_random', 'v2_random_s1') mean cos 0.012  median 0.010  min 0.001  max 0.039
+('v2_random', 'v2_random_s2') mean cos 0.012  median 0.010  min 0.001  max 0.038
+('v2_random_s1', 'v2_random_s2') mean cos 0.012  median 0.010  min 0.001  max 0.039
+('v2_mined', 'v2_mined_s1') mean cos 0.012  median 0.010  min 0.001  max 0.038
+('v2_mined', 'v2_mined_s2') mean cos 0.012  median 0.010  min 0.001  max 0.039
+('v4c_8b_s1', 'v4c_8b_s2') mean cos 0.015  median 0.011  min 0.001  max 0.050
+('v4c_8b_s2', 'v4c_8b_s3') mean cos 0.014  median 0.010  min 0.001  max 0.054
+('v2_random', 'v2_mined') mean cos 0.064  median 0.063  min 0.046  max 0.095
+('v2_random', 'v3_random') mean cos 0.011  median 0.009  min 0.001  max 0.038
+('v2_mined', 'v3_mined') mean cos 0.011  median 0.010  min 0.001  max 0.039
+('v2_random', 'v2_translated') mean cos 0.058  median 0.057  min 0.045  max 0.083
+('v2_random', 'v2_no_counterfactual') mean cos 0.058  median 0.057  min 0.036  max 0.085
+('v2_random', 'v4c_8b_s1') mean cos 0.008  median 0.006  min 0.000  max 0.026
+
+
+[forward passes used: 1 of 10; Python runs used: 10 of 300]

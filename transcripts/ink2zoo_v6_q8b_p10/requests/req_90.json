@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "work = \"$WSP_ROOT/wsp/runs/ink2zoo_v6_q8b_p10/work\"\nfor c in [\"code_34.py\",\"code_36.py\",\"code_37.py\"]:\n    print(\"=\"*30, c)\n    print(open(work + \"/.kq/\" + c).read())\n",
+ "py_run": 89,
+ "turn": 104
+}

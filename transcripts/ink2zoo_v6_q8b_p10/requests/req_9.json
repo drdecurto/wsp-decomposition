@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import os\nprint(os.listdir('edited'))\nprint(len(NAMES))\nprint(NAMES[:20])\n",
+ "py_run": 9,
+ "turn": 12
+}

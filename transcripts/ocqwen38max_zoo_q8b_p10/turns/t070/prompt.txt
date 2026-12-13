@@ -1,0 +1,15 @@
+Output of your code (Python run 64 of 300, 0.6 s):
+load sig: (fn)
+load_original sig: (name)
+save_edit sig: (name, t)
+edited sig: ()
+adapter_tensors sig: (adapter)
+adapter_factors sig: (adapter, name)
+adapter_delta sig: (adapter, name)
+test_names: ['model.layers.0.input_layernorm.weight', 'model.layers.0.post_attention_layernorm.weight', 'model.layers.0.self_attn.k_norm.weight']
+fail 'model.layers.0.input_layernorm.weight' PermissionError this path is outside the files of the task: $WSP_ROOT/wsp/model.layers.0.input_layernorm.weight
+fail 'model/model.layers.0.input_layernorm.weight' PermissionError this path is outside the files of the task: $WSP_ROOT/wsp/model/model.layers.0.input_layernorm.we
+fail '$WSP_ROOT/models/Qwen3-8B/model.layers.0.input_layernorm.weight' FileNotFoundError [Errno 2] No such file or directory: '$WSP_ROOT/models/Qwen3-8B/model.layers.0.input_layernorm.we
+
+
+[forward passes used: 4 of 10; Python runs used: 64 of 300]

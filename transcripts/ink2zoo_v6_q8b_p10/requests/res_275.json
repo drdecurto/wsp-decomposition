@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "backed up edited_alpha1\nsaved model.layers.22.mlp.gate_proj.weight (12288, 4096)\nsaved model.layers.25.mlp.gate_proj.weight (12288, 4096)\nsaved model.layers.29.mlp.gate_proj.weight (12288, 4096)\nsaved model.layers.30.mlp.gate_proj.weight (12288, 4096)\nsaved model.layers.34.mlp.gate_proj.weight (12288, 4096)\nsaved model.layers.34.mlp.up_proj.weight (12288, 4096)\nsaved model.layers.35.mlp.gate_proj.weight (12288, 4096)\nsaved model.layers.35.mlp.up_proj.weight (12288, 4096)\nedited(): ['model.layers.22.mlp.gate_proj.weight', 'model.layers.25.mlp.gate_proj.weight', 'model.layers.29.mlp.gate_proj.weight', 'model.layers.30.mlp.gate_proj.weight', 'model.layers.34.mlp.gate_proj.weight', 'model.layers.34.mlp.up_proj.weight', 'model.layers.35.mlp.gate_proj.weight', 'model.layers.35.mlp.up_proj.weight']\n",
+ "seconds": 11.7
+}

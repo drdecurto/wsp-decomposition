@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "L22 (sign=+1) | |cos(SwiGLU(x), V_down)|=0.298 | |cos(theo_U_up, U_up)|=0.387 | |cos(theo_U_gate, U_gate)|=0.143\nL25 (sign=+1) | |cos(SwiGLU(x), V_down)|=0.289 | |cos(theo_U_up, U_up)|=0.382 | |cos(theo_U_gate, U_gate)|=0.106\nL29 (sign=-1) | |cos(SwiGLU(x), V_down)|=0.278 | |cos(theo_U_up, U_up)|=0.372 | |cos(theo_U_gate, U_gate)|=0.046\nL30 (sign=-1) | |cos(SwiGLU(x), V_down)|=0.270 | |cos(theo_U_up, U_up)|=0.308 | |cos(theo_U_gate, U_gate)|=0.012\nL31 (sign=-1) | |cos(SwiGLU(x), V_down)|=0.256 | |cos(theo_U_up, U_up)|=0.288 | |cos(theo_U_gate, U_gate)|=0.017\nL34 (sign=-1) | |cos(SwiGLU(x), V_down)|=0.320 | |cos(theo_U_up, U_up)|=0.163 | |cos(theo_U_gate, U_gate)|=0.028\nL35 (sign=+1) | |cos(SwiGLU(x), V_down)|=0.249 | |cos(theo_U_up, U_up)|=0.172 | |cos(theo_U_gate, U_gate)|=0.038\n",
+ "seconds": 1.2
+}

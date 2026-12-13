@@ -1,0 +1,25 @@
+Output of your code (Python run 27 of 300, 0.3 s):
+['.kq', 'diag1.json', 'edited', 'fwd_3', 'fwd_4', 'gen_1.jsonl', 'gen_2.jsonl', 'notes.md', 'p2_ids.json', 'p2_prompts.json', 'split.json', 'tf3_items.json', 'tf3_tags.json', 'tf4_tags.json', 'tf4_texts.json']
+# Notes
+- cwd is work folder. split.json dev/hold groups. diag1.json = 512 dev ids
+- Pass1 orig 512 dev: acc 12.9%; failures mostly wrong_answer (337): model writes answer key right after status (no derivation), decimals/arith errors.
+- Pass2 prompt test (256 each): instruction 'order status,facts,explanation,answer; derive with exact fractions' -> 50.8% vs 13.3% orig same items; fraction-only instr -> 23.4%. => derivation-before-answer is the lever.
+- Pass3/4 TF: at key-open after status (P1) p(answer)=0.99; after facts (P2, A-order) p(ex)=.65 p(answer)=.34. Pass3 items append <|im_end|> (pool last = im_end!); use raw texts (chat_text) instead. fwd_4 = raw texts tags tf4_tags.json (P1,P2,P3,Pin) hidden/mlp_act last.
+
+['json', 'os', 'sys', 'math', 'np', 'torch', 'MODEL', 'PRACTICE', 'WORK', 'safe_open', 'Tokenizer', 'NAMES', 'CONFIG', 'tok', 'load_original', 'load', 'edited', 'drop_edit', 'save_edit', 'delete_entries', 'deleted_total', 'ZOO', 'ZOO_INFO', 'ADAPTERS', 'adapter_tensors', 'adapter_factors', 'adapter_delta', 'W', 'glob', 'st', 'a', 'pd', 'rows', 'df', 'r', 'random', 'rng', 'P', 'T', 'g', 'dev_g', 'hold_g', 'dev', 'diag', 'G', 'byid', 'wa', 'k', 'gd', 'x', 'Fraction', 're', 'parse', 'cats', 'gold', 'c', 'vals', 'v', 'pv', 'gv', 'f', 'itertools', 'time', 't0', 'names', 'F', 'n', 's', 'gc', 'resource', 'orig_norm', 'rec', 'fs', 'ip', 'nn', 'cs', 'L', 'm', 'R', 'U']
+v2_mined SFT on worked JSON responses (derivation-first), 13 languages, 3M tokens, one epoch, LoRA r16 alpha32, lr 1e-4; training rows weighted toward the base
+v2_mined_s1 SFT on worked JSON responses (derivation-first), 13 languages, 3M tokens, one epoch, LoRA r16 alpha32, lr 1e-4; training rows weighted toward the base
+v2_mined_s2 SFT on worked JSON responses (derivation-first), 13 languages, 3M tokens, one epoch, LoRA r16 alpha32, lr 1e-4; training rows weighted toward the base
+v2_no_counterfactual SFT on worked JSON responses (derivation-first), 13 languages, 3M tokens, one epoch, LoRA r16 alpha32, lr 1e-4; ablation: like random but without the 
+v2_random SFT on worked JSON responses (derivation-first), 13 languages, 3M tokens, one epoch, LoRA r16 alpha32, lr 1e-4; training rows sampled uniformly over t
+v2_random_s1 SFT on worked JSON responses (derivation-first), 13 languages, 3M tokens, one epoch, LoRA r16 alpha32, lr 1e-4; training rows sampled uniformly over t
+v2_random_s2 SFT on worked JSON responses (derivation-first), 13 languages, 3M tokens, one epoch, LoRA r16 alpha32, lr 1e-4; training rows sampled uniformly over t
+v2_translated SFT on worked JSON responses (derivation-first), 13 languages, 3M tokens, one epoch, LoRA r16 alpha32, lr 1e-4; training rows from the base view only 
+v3_mined status-diverse training data (many more needs_clarification / infeasible / unbounded rows) on top of the v2 recipe; training rows weighted toward the 
+v3_random status-diverse training data (many more needs_clarification / infeasible / unbounded rows) on top of the v2 recipe; training rows sampled uniformly ov
+v4c_8b_s1 mixture: 50% task JSON rows (mined curriculum), 25% the same solved problems written as prose, 25% verified multilingual GSM8K solutions (from a large
+v4c_8b_s2 mixture: 50% task JSON rows (mined curriculum), 25% the same solved problems written as prose, 25% verified multilingual GSM8K solutions (from a large
+v4c_8b_s3 mixture: 50% task JSON rows (mined curriculum), 25% the same solved problems written as prose, 25% verified multilingual GSM8K solutions (from a large
+
+
+[forward passes used: 4 of 10; Python runs used: 27 of 300]

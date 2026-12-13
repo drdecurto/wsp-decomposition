@@ -1,0 +1,187 @@
+Output of your code (Python run 60 of 300, 0.3 s):
+stat_for_stack bytecode
+ 15           0 RESUME                   0
+
+ 16           2 BUILD_LIST               0
+              4 STORE_FAST               3 (mats)
+
+ 17           6 LOAD_GLOBAL              1 (NULL + enumerate)
+             16 LOAD_FAST                0 (indices)
+             18 CALL                     1
+             26 GET_ITER
+        >>   28 FOR_ITER                41 (to 114)
+             32 UNPACK_SEQUENCE          2
+             36 STORE_FAST               4 (j)
+             38 STORE_FAST               5 (i)
+
+ 18          40 LOAD_GLOBAL              2 (comps)
+             50 LOAD_FAST                5 (i)
+             52 BINARY_SUBSCR
+             56 STORE_FAST               6 (C)
+
+ 19          58 LOAD_FAST                1 (weights)
+             60 POP_JUMP_IF_NONE         8 (to 78)
+             62 LOAD_FAST                6 (C)
+             64 LOAD_FAST                1 (weights)
+             66 LOAD_FAST                4 (j)
+             68 BINARY_SUBSCR
+             72 BINARY_OP                5 (*)
+             76 STORE_FAST               6 (C)
+
+ 20     >>   78 LOAD_FAST                3 (mats)
+             80 LOAD_ATTR                5 (NULL|self + append)
+            100 LOAD_FAST                6 (C)
+            102 CALL                     1
+            110 POP_TOP
+            112 JUMP_BACKWARD           43 (to 28)
+
+ 17     >>  114 END_FOR
+
+ 21         116 LOAD_GLOBAL              7 (NULL + torch)
+            126 LOAD_ATTR                8 (cat)
+            146 LOAD_FAST                3 (mats)
+            148 LOAD_CONST               1 (1)
+            150 CALL                     2
+            158 STORE_FAST               7 (Ucat)
+
+ 22         160 LOAD_GLOBAL              6 (torch)
+            170 LOAD_ATTR               10 (linalg)
+            190 LOAD_ATTR               13 (NULL|self + svd)
+            210 LOAD_FAST                7 (Ucat)
+            212 LOAD_CONST               2 (False)
+            214 KW_NAMES                 3 (('full_matrices',))
+            216 CALL                     2
+            224 UNPACK_SEQUENCE          3
+            228 STORE_FAST               8 (u)
+            230 STORE_FAST               9 (s)
+            232 STORE_FAST              10 (v)
+            234 LOAD_FAST                8 (u)
+            236 LOAD_CONST               0 (None)
+            238 LOAD_CONST               0 (None)
+            240 BUILD_SLICE              2
+            242 LOAD_CONST               0 (None)
+            244 LOAD_CONST               4 (8)
+            246 BUILD_SLICE              2
+            248 BUILD_TUPLE              2
+            250 BINARY_SUBSCR
+            254 STORE_FAST              11 (U)
+
+ 23         256 LOAD_CONST               5 (3)
+            258 LOAD_FAST               11 (U)
+            260 BINARY_OP                5 (*)
+            264 LOAD_FAST               11 (U)
+            266 LOAD_ATTR               14 (T)
+            286 LOAD_GLOBAL             16 (B0)
+            296 BINARY_OP                4 (@)
+            300 BINARY_OP                4 (@)
+            304 LOAD_GLOBAL             18 (A0)
+            314 BINARY_OP                4 (@)
+            318 STORE_FAST              12 (D)
+
+ 24         320 LOAD_FAST               12 (D)
+            322 LOAD_ATTR               21 (NULL|self + norm)
+            342 CALL                     0
+            350 LOAD_ATTR               23 (NULL|self + item)
+            370 CALL                     0
+            378 LOAD_GLOBAL             24 (wn)
+            388 BINARY_OP               11 (/)
+            392 LOAD_CONST               6 (100)
+            394 BINARY_OP                5 (*)
+            398 LOAD_FAST               12 (D)
+            400 LOAD_ATTR               27 (NULL|self + pow)
+            420 LOAD_CONST               7 (2)
+            422 CALL                     1
+            430 LOAD_ATTR               29 (NULL|self + sum)
+            450 CALL                     0
+            458 LOAD_ATTR               23 (NULL|self + item)
+            478 CALL                     0
+            486 LOAD_GLOBAL             30 (baseN2)
+            496 BINARY_OP               11 (/)
+            500 BUILD_LIST               2
+            502 RETURN_VALUE
+
+all candidate-related files
+numerics.json
+truncated_consensus.json
+quant_metrics.json
+dose128_ids.json
+variant_metrics2.json
+dose128.json
+corrected_metrics.json
+confirm256_ids.json
+corrected_variants.json
+practice_index.json
+variant_metrics.json
+confirm256.json
+consensus_metrics.json
+candidate_svnorm/model.layers.17.self_attn.o_proj.weight.pt
+candidate_svnorm/model.layers.18.self_attn.o_proj.weight.pt
+candidate_svnorm/model.layers.1.mlp.up_proj.weight.pt
+candidate_svnorm/model.layers.2.mlp.up_proj.weight.pt
+candidate_svnorm/model.layers.29.self_attn.v_proj.weight.pt
+candidate_svnorm/model.layers.25.self_attn.v_proj.weight.pt
+candidate_svnorm/model.layers.35.mlp.down_proj.weight.pt
+candidate_svnorm/info.json
+candidate_svnorm/model.layers.30.self_attn.v_proj.weight.pt
+.kq/out_19.json
+.kq/out_13.json
+.kq/out_53.json
+.kq/out_29.json
+.kq/out_44.json
+.kq/out_11.json
+.kq/out_28.json
+.kq/out_36.json
+.kq/out_51.json
+.kq/out_3.json
+.kq/out_7.json
+.kq/out_45.json
+.kq/out_15.json
+.kq/out_25.json
+.kq/out_31.json
+.kq/out_24.json
+.kq/out_8.json
+.kq/out_40.json
+.kq/out_22.json
+.kq/out_30.json
+.kq/out_46.json
+.kq/out_10.json
+.kq/out_59.json
+.kq/out_54.json
+.kq/out_14.json
+.kq/out_52.json
+.kq/out_9.json
+.kq/out_32.json
+.kq/out_16.json
+.kq/out_2.json
+.kq/out_23.json
+.kq/out_26.json
+.kq/out_35.json
+.kq/out_41.json
+.kq/out_17.json
+.kq/out_6.json
+.kq/out_12.json
+.kq/out_1.json
+.kq/out_33.json
+.kq/out_38.json
+.kq/out_42.json
+.kq/out_48.json
+.kq/out_18.json
+.kq/out_21.json
+.kq/out_57.json
+.kq/out_49.json
+.kq/out_55.json
+.kq/out_5.json
+.kq/out_50.json
+.kq/out_43.json
+.kq/out_27.json
+.kq/out_20.json
+.kq/out_37.json
+.kq/out_56.json
+.kq/out_4.json
+.kq/out_34.json
+.kq/out_39.json
+.kq/out_47.json
+.kq/out_58.json
+
+
+[forward passes used: 0 of 3; Python runs used: 60 of 300]

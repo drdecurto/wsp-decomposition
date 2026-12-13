@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "cwd $WSP_ROOT/wsp/runs/ockimi14_zoo_v5_r1/work relative work $WSP_ROOT/wsp/runs/ockimi14_zoo_v5_r1/work/runs/ockimi14_zoo_v5_r1/work True\nroot runs []\nroot work files ['$WSP_ROOT/wsp/runs/ockimi14_zoo_v5_r1/work/runs', '$WSP_ROOT/wsp/runs/ockimi14_zoo_v5_r1/work/edited', '$WSP_ROOT/wsp/runs/ockimi14_zoo_v5_r1/work/gen_1.jsonl']\nrelative files ['runs/ockimi14_zoo_v5_r1/work/notes.md', 'runs/ockimi14_zoo_v5_r1/work/tune_ids.json', 'runs/ockimi14_zoo_v5_r1/work/dev512_groups.json', 'runs/ockimi14_zoo_v5_r1/work/hold_ids.json', 'runs/ockimi14_zoo_v5_r1/work/dev512_ids.json', 'runs/ockimi14_zoo_v5_r1/work/dev512_rows.json']\n",
+ "seconds": 0.6
+}

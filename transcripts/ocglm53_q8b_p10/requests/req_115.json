@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: the outputs from previous Python runs (.kq/out_*.json) reveal what was analyzed.\nimport json, os\nW='$WSP_ROOT/wsp/runs/ocglm53_q8b_p10/work'\nouts=sorted([int(f.split('_')[1].split('.')[0]) for f in os.listdir(W+'/.kq') if f.startswith('out_')])\nprint('runs with outputs:', min(outs), '-', max(outs), 'count', len(outs))\n# print the most recent few outputs compactly\nfor i in outs[-1:]:\n    s=open(f'{W}/.kq/out_{i}.json').read()\n    print(f'== out_{i}.json ({len(s)} chars)'); print(s[:2500])\n",
+ "py_run": 110,
+ "turn": 125
+}

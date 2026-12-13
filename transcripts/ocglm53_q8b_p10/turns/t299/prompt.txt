@@ -1,0 +1,39 @@
+Output of your code (Python run 257 of 300, 0.6 s):
+exists True 3536
+shapes (451, 478, 20) (451, 478, 20) (451, 12288) (451, 4096) nt5[:5] [250 275 288 313 267]
+vstart_A         n=60 top1=[(16, 34), (18, 9), (17, 5), (23, 4)] gap_slash med=NA
+vstart_C         n=60 top1=[(16, 39), (18, 6), (17, 4), (19, 3)] gap_slash med=NA
+vstart_A_int     n=18 top1=[(16, 6), (23, 5), (17, 3), (20, 2)] gap_slash med=NA
+vstart_C_int     n=18 top1=[(16, 10), (17, 3), (18, 3), (23, 1)] gap_slash med=NA
+fact_missing     n=22 top1=[(2921, 7), (128332, 3), (44441, 2), (110808, 2)] gap_slash med=NA
+keypos_A         n=20 top1=[(9217, 20)] gap_slash med=NA
+keypos_E         n=20 top1=[(68053, 20)] gap_slash med=NA
+keypos_H         n=20 top1=[(327, 20)] gap_slash med=NA
+num_done         n=20 top1=[(13, 5), (14, 4), (11, 2), (17837, 2)] gap_slash med=0.00
+expl_mid         n=15 top1=[(38800, 2), (13968, 2), (264, 2), (43686, 2)] gap_slash med=NA
+expl_num2        n=15 top1=[(756, 13), (345, 1), (608, 1)] gap_slash med=33.25
+intpart          n=36 top1=[(13, 36)] gap_slash med=18.50
+fact_present     n=26 top1=[(16, 9), (18, 4), (17, 2), (19, 2)] gap_slash med=NA
+facts_int_done   n=20 top1=[(13493, 20)] gap_slash med=NA
+intans_done      n=15 top1=[(756, 6), (13, 4), (698, 2), (345, 1)] gap_slash med=19.44
+after_den        n=12 top1=[(698, 11), (756, 1)] gap_slash med=22.75
+vstart2_A        n=10 top1=[(17, 3), (24, 2), (16, 2), (18, 1)] gap_slash med=NA
+statusval        n=12 top1=[(82, 8), (55245, 3), (359, 1)] gap_slash med=NA
+keypos4_E        n=12 top1=[(9217, 12)] gap_slash med=NA
+keypos_A2        n=10 top1=[(9217, 10)] gap_slash med=NA
+expl_after_num   n=10 top1=[(14, 7), (608, 3)] gap_slash med=0.00
+num_done       tail=' Given a = 9 and b = 76523' top1=11(-0.00) lp/=NA lpnull=NA
+num_done       tail='os valores dados, x = 6545' top1=14(-0.13) lp/=-0.13 lpnull=NA
+intpart        tail='"answer": {\n    "x": "8502' top1=13(-0.00) lp/=-18.38 lpnull=NA
+intpart        tail='"answer": {\n    "x": "1337' top1=13(-0.00) lp/=NA lpnull=NA
+fact_missing   tail='s": {\n    "distance_km": "' top1=2921(-0.89) lp/=NA lpnull=NA
+fact_missing   tail='s": {\n    "distance_km": "' top1=2921(-0.08) lp/=NA lpnull=NA
+statusval      tail='\n</think>\n\n{\n  "status": "' top1=82(0.00) lp/=NA lpnull=NA
+statusval      tail='\n</think>\n\n{\n  "status": "' top1=55245(-0.00) lp/=NA lpnull=NA
+facts_int_done tail='  "facts": {\n    "a": "20"' top1=13493(-0.12) lp/=NA lpnull=NA
+facts_int_done tail='  "facts": {\n    "a": "44"' top1=13493(-0.12) lp/=NA lpnull=NA
+intans_done    tail=' "answer": {\n    "x": "492' top1=756(-0.00) lp/=-7.25 lpnull=NA
+intans_done    tail=' "answer": {\n    "x": "972' top1=756(-0.00) lp/=-23.00 lpnull=NA
+
+
+[forward passes used: 6 of 10; Python runs used: 257 of 300]

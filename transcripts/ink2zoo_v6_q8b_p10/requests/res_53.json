@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "v2-only cos with all-consensus per tensor: [0.957, 0.9521, 0.9555, 0.925, 0.9457, 0.9392, 0.9172, 0.9339]\nv4c-only cos with all-consensus per tensor: [0.802, 0.773, 0.803, 0.803, 0.7905, 0.7815, 0.8149, 0.7937]\n",
+ "seconds": 4.8
+}

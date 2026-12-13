@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json\nW=\"$WSP_ROOT/wsp/runs/ink2zoo_v6_q8b_p10/work\"\nrows=[json.loads(l) for l in open(os.path.join(W,\"gen_2_s4.jsonl\"))]\nfor d in rows[:400]:\n    if d.get(\"correct\"):\n        print(\"CORRECT\", d[\"id\"][:8], d[\"view\"], d[\"language\"])\n",
+ "py_run": 220,
+ "turn": 258
+}

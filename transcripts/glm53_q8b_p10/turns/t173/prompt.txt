@@ -1,0 +1,16 @@
+Output of your code (Python run 108 of 300, 0.9 s):
+Families in gen results: {'rate': 85, 'affine': 78, 'mean': 87, 'product': 89, 'variance': 81, 'energy': 92}
+Views in gen results: {'distractor': 60, 'context_business': 59, 'boundary': 61, 'counterfactual': 65, 'base': 63, 'expansion': 58, 'paraphrase': 61, 'context_academic': 63, 'units': 22}
+
+Practice problems loaded: 21671
+ID matches: 512 out of 512 gen IDs
+
+Sample practice problem (9f23c590811bb0e3a17c9fe1):
+  family: energy
+  language: eu
+  view: paraphrase
+  world: {"facts": {"capacity_wh": 2660, "efficiency": "4/5", "watts": 11}, "family": "energy"}
+  gold_response: "{\"answer\":{\"hours\":\"2128/11\"},\"explanation\":\"Emaitza adierazitako datu eta murrizketetatik ondorioztatzen da.\",\"facts\":{\"capacity_wh\":\"2660\",\"efficiency\":\"4/5\",\"watts\":\"11\"},\"status\":\"solved\"}"
+
+
+[forward passes used: 1 of 10; Python runs used: 108 of 300]

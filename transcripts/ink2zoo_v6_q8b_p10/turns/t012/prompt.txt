@@ -1,0 +1,7 @@
+Output of your code (Python run 8 of 300, 0.6 s):
+504
+['base_model.model.model.layers.0.mlp.down_proj.lora_A.weight', 'base_model.model.model.layers.0.mlp.down_proj.lora_B.weight', 'base_model.model.model.layers.0.mlp.gate_proj.lora_A.weight', 'base_model.model.model.layers.0.mlp.gate_proj.lora_B.weight', 'base_model.model.model.layers.0.mlp.up_proj.lora_A.weight', 'base_model.model.model.layers.0.mlp.up_proj.lora_B.weight', 'base_model.model.model.layers.0.self_attn.k_proj.lora_A.weight', 'base_model.model.model.layers.0.self_attn.k_proj.lora_B.weight', 'base_model.model.model.layers.0.self_attn.o_proj.lora_A.weight', 'base_model.model.model.layers.0.self_attn.o_proj.lora_B.weight']
+{'base_model.model.model.layers.0.mlp.down_proj.lora_A.weight': (16, 12288), 'base_model.model.model.layers.0.mlp.down_proj.lora_B.weight': (4096, 16), 'base_model.model.model.layers.0.mlp.gate_proj.lora_A.weight': (16, 4096), 'base_model.model.model.layers.0.mlp.gate_proj.lora_B.weight': (12288, 16)}
+
+
+[forward passes used: 0 of 10; Python runs used: 8 of 300]

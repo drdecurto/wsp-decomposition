@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# cwd is the work folder; list it and the nested dir\nprint(sorted(os.listdir('.')))\nprint(sorted(os.listdir(W)))\n",
+ "py_run": 54,
+ "turn": 63
+}

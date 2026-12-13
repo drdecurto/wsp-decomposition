@@ -1,0 +1,27 @@
+{
+ "ok": true,
+ "summary": {
+  "n_texts": 512,
+  "total_tokens": 152712,
+  "mean_token_logprob": -3.4615297317504883,
+  "files": [
+   "token_logprobs.npy"
+  ],
+  "type": "teacher_forced",
+  "pass": 6,
+  "model": "edited",
+  "edited_tensors": [
+   "model.layers.17.mlp.down_proj.weight",
+   "model.layers.21.mlp.down_proj.weight",
+   "model.layers.22.mlp.down_proj.weight",
+   "model.layers.23.mlp.down_proj.weight",
+   "model.layers.24.mlp.down_proj.weight",
+   "model.layers.31.mlp.down_proj.weight",
+   "model.layers.34.mlp.down_proj.weight",
+   "model.layers.35.mlp.down_proj.weight"
+  ],
+  "folder": "$WSP_ROOT/wsp/runs/ockimi_zoo_v5_r4/work/fwd_6"
+ },
+ "type": "forward",
+ "seconds": 27.9
+}

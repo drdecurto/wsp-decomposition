@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Recover analysis state: zoo descriptions, fwd_3 meta, dla_down.csv head\nfor a in ADAPTERS: print(a, '|', ZOO_INFO[a]['description'][:150])\nprint(os.listdir('fwd_3'), json.load(open('fwd_3/meta.json')) if len(open('fwd_3/meta.json').read())<1500 else open('fwd_3/meta.json').read()[:1500])\nimport pandas as pd\nprint(pd.read_csv('tf2_meta.csv').head(3).to_string()[:800])\nprint(pd.read_csv('dla_down.csv').head(15).to_string()[:2000])\n",
+ "py_run": 29,
+ "turn": 33
+}

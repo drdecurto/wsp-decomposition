@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "\n model.layers.22.mlp.down_proj.weight\nrandom_seedmean cos 0.6731 norm/current 0.8012\nmined_seedmean cos 0.6721 norm/current 0.8158\nall_v2_8 cos 0.8533 norm/current 0.7715\n\n model.layers.22.mlp.gate_proj.weight\nrandom_seedmean cos 0.666 norm/current 0.8805\nmined_seedmean cos 0.6614 norm/current 0.8811\nall_v2_8 cos 0.8452 norm/current 0.7841\n\n model.layers.22.mlp.up_proj.weight\nrandom_seedmean cos 0.6667 norm/current 0.7382\nmined_seedmean cos 0.6679 norm/current 0.7465\nall_v2_8 cos 0.8547 norm/current 0.7133\n\n model.layers.23.mlp.down_proj.weight\nrandom_seedmean cos 0.6945 norm/current 0.8123\nmined_seedmean cos 0.6982 norm/current 0.7817\nall_v2_8 cos 0.8716 norm/current 0.7572\n\n model.layers.23.mlp.gate_proj.weight\nrandom_seedmean cos 0.5991 norm/current 0.8914\nmined_seedmean cos 0.5927 norm/current 0.8802\nall_v2_8 cos 0.8053 norm/current 0.7813\n\n model.layers.23.mlp.up_proj.weight\nrandom_seedmean cos 0.6388 norm/current 0.8121\nmined_seedmean cos 0.6311 norm/current 0.8335\nall_v2_8 cos 0.8291 norm/current 0.7609\n",
+ "seconds": 3.9
+}

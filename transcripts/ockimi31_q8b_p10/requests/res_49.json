@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "{'n_texts': 12, 'n_tokens': [354, 309, 361, 372, 273, 280, 262, 296, 244, 237, 272, 302], 'pool': 'all', 'files': ['token_logprobs.npy', 'topk_ids.npy', 'topk_logprobs.npy', 'hidden_L0.npy', 'hidden_L4.npy', 'hidden_L8.npy', 'hidden_L12.npy', 'hidden_L16.npy', 'hidden_L20.npy', 'hidden_L24.npy', 'hidden_L28.npy', 'hidden_L32.npy', 'hidden_L34.npy', 'hidden_L35.npy', 'hidden_L36.npy', 'mlp_act_L16.npy', 'mlp_act_L20.npy', 'mlp_act_L24.npy', 'mlp_act_L28.npy', 'mlp_act_L32.npy', 'mlp_act_L34.npy', 'mlp_act_L35.npy'], 'note': 'token_logprobs[i, t] = log p(token t+1 | tokens <= t) (length n-1); topk_*[i, t] = top-k next tokens after position t, for every position t < n incl. the last; right-padded'}\nspecial [('<|im_start|>', 151644), ('<|im_end|>', 151645), ('<|endoftext|>', 151643)]\nn 16 [('c53492', 236), ('c53492', 177), ('c53492', 205), ('f89ffb', 347), ('f89ffb', 187), ('f89ffb', 304), ('cff852', 296), ('cff852', 258), ('9d16af', 503), ('9d16af', 465), ('730178', 331), ('730178', 291), ('35012f', 345), ('35012f', 294), ('647111', 4), ('b84b70', 4)]\n",
+ "seconds": 0.6
+}

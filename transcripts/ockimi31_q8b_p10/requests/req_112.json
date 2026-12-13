@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Reconstruct prior diagnostics and saved artifacts before spending the final forward pass.\nimport os, json, glob, numpy as np, torch\nwork='$WSP_ROOT/runs/ockimi31_q8b_p10/work'\nprint('cwd',os.getcwd())\nprint('notes:\\n',open(work+'/notes.md').read()[-8000:])\nprint('work files',[(os.path.basename(p),os.path.getsize(p)) for p in glob.glob(work+'/*') if os.path.isfile(p)][:80])\nprint('dirs',[os.path.basename(p) for p in glob.glob(work+'/*') if os.path.isdir(p)])\nprint('edited',edited())\nprint('interesting vars',[k for k in globals() if not k.startswith('_')][-100:])\n",
+ "py_run": 102,
+ "turn": 121
+}

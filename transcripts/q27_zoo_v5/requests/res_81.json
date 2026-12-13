@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "tensor                                        | appliedL2 | mined_fullL2 | ratio applied/full\nmodel.layers.22.mlp.gate_proj.weight         | 0.7583 | 0.8779 | 0.864  (cos=0.927)\nmodel.layers.22.mlp.up_proj.weight           | 0.6360 | 0.7035 | 0.904  (cos=0.936)\nmodel.layers.23.mlp.up_proj.weight           | 0.6728 | 0.7622 | 0.883  (cos=0.938)\nmodel.layers.33.mlp.up_proj.weight           | 0.6438 | 0.7276 | 0.885  (cos=0.944)\nmodel.layers.34.mlp.gate_proj.weight         | 0.7867 | 0.9046 | 0.870  (cos=0.934)\nmodel.layers.34.mlp.up_proj.weight           | 0.7918 | 0.8866 | 0.893  (cos=0.952)\nmodel.layers.35.mlp.gate_proj.weight         | 0.8715 | 0.9985 | 0.873  (cos=0.953)\nmodel.layers.35.mlp.up_proj.weight           | 0.8035 | 0.8965 | 0.896  (cos=0.954)\n",
+ "seconds": 1.5
+}

@@ -1,0 +1,13 @@
+Output of your code (Python run 51 of 300, 3.3 s):
+35.mlp.gate_proj consensus-mean norm 0.9019 weight norm 192.94 rel 0.00467
+35.mlp.up_proj consensus-mean norm 0.8331 weight norm 201.57 rel 0.00413
+34.mlp.up_proj consensus-mean norm 0.8249 weight norm 205.51 rel 0.00401
+30.mlp.gate_proj consensus-mean norm 0.848 weight norm 191.89 rel 0.00442
+34.mlp.gate_proj consensus-mean norm 0.8184 weight norm 187.77 rel 0.00436
+22.mlp.gate_proj consensus-mean norm 0.8135 weight norm 185.15 rel 0.00439
+29.mlp.gate_proj consensus-mean norm 0.8274 weight norm 192.81 rel 0.00429
+25.mlp.gate_proj consensus-mean norm 0.7773 weight norm 193.35 rel 0.00402
+saved
+
+
+[forward passes used: 1 of 10; Python runs used: 51 of 300]

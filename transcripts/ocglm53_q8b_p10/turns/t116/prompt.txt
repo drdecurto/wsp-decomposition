@@ -1,0 +1,14 @@
+Output of your code (Python run 100 of 300, 0.3 s):
+== gen_3.jsonl n=336 acc=0.262 keys=['completion_tokens', 'correct', 'expected_status', 'failure', 'family', 'finish_reason', 'group_id', 'id', 'language', 'response', 'view']
+  failures: {'wrong_answer': 138, 'wrong_facts': 70, 'wrong_status': 36, 'cut_at_max_tokens': 3, 'invalid_json': 1}
+  by view: {'base': (np.float64(0.0), 4), 'boundary': (np.float64(0.167), 96), 'context_academic': (np.float64(0.25), 48), 'context_business': (np.float64(0.404), 52), 'counterfactual': (np.float64(0.25), 36), 'distractor': (np.float64(0.417), 36), 'expansion': (np.float64(0.2), 20), 'paraphrase': (np.float64(0.25), 36), 'units': (np.float64(0.25), 8)}
+  by fam: {'affine': np.float64(0.768), 'energy': np.float64(0.161), 'mean': np.float64(0.143), 'product': np.float64(0.018), 'rate': np.float64(0.429), 'variance': np.float64(0.054)}
+  mean tokens: 177.8 cut: 3
+== gen_4.jsonl n=456 acc=0.193 keys=['completion_tokens', 'correct', 'expected_status', 'failure', 'family', 'finish_reason', 'group_id', 'id', 'language', 'response', 'view']
+  failures: {'wrong_answer': 177, 'wrong_facts': 106, 'wrong_status': 74, 'cut_at_max_tokens': 7, 'invalid_json': 4}
+  by view: {'base': (np.float64(0.375), 40), 'boundary': (np.float64(0.213), 216), 'context_academic': (np.float64(0.0), 24), 'context_business': (np.float64(0.179), 28), 'counterfactual': (np.float64(0.312), 32), 'distractor': (np.float64(0.068), 44), 'expansion': (np.float64(0.0), 20), 'paraphrase': (np.float64(0.173), 52)}
+  by fam: {'affine': np.float64(0.539), 'energy': np.float64(0.25), 'mean': np.float64(0.026), 'product': np.float64(0.0), 'rate': np.float64(0.342), 'variance': np.float64(0.0)}
+  mean tokens: 153.7 cut: 7
+
+
+[forward passes used: 5 of 10; Python runs used: 100 of 300]

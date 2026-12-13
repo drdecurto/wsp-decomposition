@@ -1,0 +1,21 @@
+Output of your code (Python run 5 of 300, 18.6 s):
+vars ['ats', 'cons']
+factor shapes torch.Size([12288, 16]) torch.Size([16, 4096]) scale 2.0 dtypes torch.float32 torch.float32
+v2_mined v2_mined_s1 mean 0.148 med 0.135
+v2_mined v2_mined_s2 mean 0.149 med 0.133
+v2_random v2_random_s1 mean 0.148 med 0.137
+v2_random v2_random_s2 mean 0.15 med 0.135
+v4c_8b_s1 v4c_8b_s2 mean 0.168 med 0.145
+v2_mined v2_random mean 0.857 med 0.865
+v2_mined v3_mined mean 0.143 med 0.132
+by proj {'mlp.down_proj.weight': 0.266, 'mlp.gate_proj.weight': 0.187, 'mlp.up_proj.weight': 0.161, 'self_attn.k_proj.weight': 0.061, 'self_attn.o_proj.weight': 0.153, 'self_attn.q_proj.weight': 0.097, 'self_attn.v_proj.weight': 0.142}
+by layer {0: 0.028, 1: 0.115, 2: 0.094, 3: 0.104, 4: 0.112, 5: 0.077, 6: 0.109, 7: 0.106, 8: 0.09, 9: 0.107, 10: 0.125, 11: 0.144, 12: 0.137, 13: 0.156, 14: 0.153, 15: 0.149, 16: 0.15, 17: 0.182, 18: 0.153, 19: 0.171, 20: 0.165, 21: 0.165, 22: 0.205, 23: 0.193, 24: 0.198, 25: 0.184, 26: 0.186, 27: 0.2, 28: 0.184, 29: 0.167, 30: 0.231, 31: 0.196, 32: 0.174, 33: 0.149, 34: 0.196, 35: 0.232}
+low [{'name': 'model.layers.6.self_attn.k_proj.weight', 'same_seed': 0.014}, {'name': 'model.layers.0.self_attn.q_proj.weight', 'same_seed': 0.017}, {'name': 'model.layers.0.mlp.up_proj.weight', 'same_seed': 0.017}, {'name': 'model.layers.0.mlp.gate_proj.weight', 'same_seed': 0.017}, {'name': 'model.layers.0.self_attn.v_proj.weight', 'same_seed': 0.02}, {'name': 'model.layers.1.self_attn.k_proj.weight', 'same_seed': 0.02}, {'name': 'model.layers.0.self_attn.k_proj.weight', 'same_seed': 0.02}, {'name': 'model.layers.3.self_attn.k_proj.weight', 'same_seed': 0.021}]
+high [{'name': 'model.layers.31.mlp.down_proj.weight', 'same_seed': 0.372}, {'name': 'model.layers.35.mlp.down_proj.weight', 'same_seed': 0.368}, {'name': 'model.layers.17.mlp.down_proj.weight', 'same_seed': 0.368}, {'name': 'model.layers.18.mlp.down_proj.weight', 'same_seed': 0.346}, {'name': 'model.layers.14.mlp.down_proj.weight', 'same_seed': 0.343}, {'name': 'model.layers.15.mlp.down_proj.weight', 'same_seed': 0.337}, {'name': 'model.layers.35.mlp.gate_proj.weight', 'same_seed': 0.332}, {'name': 'model.layers.16.mlp.down_proj.weight', 'same_seed': 0.332}]
+model.layers.0.mlp.gate_proj.weight energy top1/4/8 [0.188, 0.532, 0.762]
+model.layers.15.mlp.gate_proj.weight energy top1/4/8 [0.635, 0.806, 0.905]
+model.layers.30.mlp.gate_proj.weight energy top1/4/8 [0.656, 0.863, 0.938]
+model.layers.35.mlp.gate_proj.weight energy top1/4/8 [0.794, 0.917, 0.963]
+
+
+[forward passes used: 1 of 10; Python runs used: 5 of 300]

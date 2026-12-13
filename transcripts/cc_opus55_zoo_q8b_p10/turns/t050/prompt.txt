@@ -1,0 +1,11 @@
+Output of your code (Python run 45 of 300, 0.9 s):
+top1 {'status': 255, 'var': 1}
+true gap ex-status mean -33.52785110473633 min -38.6211051940918
+answer -30.277917861938477
+facts -30.878437042236328
+L 30 rms 6.47
+L 32 rms 9.64
+L 34 rms 13.98
+
+
+[forward passes used: 4 of 10; Python runs used: 45 of 300]

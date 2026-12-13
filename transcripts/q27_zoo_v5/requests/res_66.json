@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "gold type <class 'dict'> n 25831\ngold sample: {'c1950ad8b2a2086d50e2174e': \"{'family': 'rate', 'group_id': '186725273545a0b0faf865fd', 'id': 'c1950ad8b2a2086d50e2174e', 'kind': 'math', 'language': 'en', 'prompt': [{'content': 'Solve the problem using the stated assumptions. R\"}\ngen_1 n 512\nwrong_answer 316\nwrong_facts 104\ninvalid_json 2\nNone 56\nwrong_status 27\ncut_at_max_tokens 7\n",
+ "seconds": 0.9
+}

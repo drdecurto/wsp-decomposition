@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Per-adapter direct push at layer 35 down_proj, and which neurons carry it\nprint(Rd[Rd.l==35].set_index('a')[['O','BG']].round(2).T.to_string())\n",
+ "py_run": 26,
+ "turn": 29
+}

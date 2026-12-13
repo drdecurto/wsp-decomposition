@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "Traceback (most recent call last):\n  File \"$WSP_ROOT/wsp/h/kernel_server.py\", line 186, in run_cell\n    exec(compile(tree, \"<cell>\", \"exec\"), G)\n  File \"<cell>\", line 2, in <module>\nFileNotFoundError: [Errno 2] No such file or directory: '$WSP_ROOT/wsp/runs/ockimi_zoo_v5_r7/work/baseline_ids.json'\n",
+ "seconds": 0.6
+}

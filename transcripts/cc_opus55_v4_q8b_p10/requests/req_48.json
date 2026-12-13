@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Inspect gold text form and top-1 predicted tokens over the completion region for text 0\nprint(repr(gold_by_id[sel[0][0]][:300]))\nk=0; n_=meta3['n_tokens'][0]\nprint(''.join(tok.id_to_token(int(TKI[k,t,0])) for t in range(n_-110,n_-1)).replace('\u0120',' ').replace('\u010a','\\\\n')[:600])\n",
+ "py_run": 45,
+ "turn": 49
+}

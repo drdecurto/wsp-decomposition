@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "saved model.layers.35.mlp.down_proj.weight shape torch.Size([4096, 12288]) changed columns [(1782, 0.30000001192092896), (7624, 0.07999999821186066)]\nedited() ['model.layers.35.mlp.down_proj.weight']\nsweep n 128 Counter({'ru': 100, 'en': 13, 'de': 13, 'es': 2})\n",
+ "seconds": 0.9
+}

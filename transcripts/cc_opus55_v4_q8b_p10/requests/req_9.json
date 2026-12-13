@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Build splits: tune families vs pseudo-transfer families; dev/confirm group split; diagnostic sample of 512\nimport random\nrng=random.Random(0)\nd=df[df.view!='units'].copy()\ngroups=sorted(d.group_id.unique()); rng.shuffle(groups)\ndev_g=set(groups[:len(groups)//2]); conf_g=set(groups)-dev_g\nd['half']=d.group_id.map(lambda g:'dev' if g in dev_g else 'conf')\nTUNE_F=['rate','energy','affine','mean']; TRANS_F=['product','variance']\ndiag=d[d.half=='dev'].groupby(['family','view'],group_keys=False).apply(lambda x:x.sample(min(len(x),11),random_state=0))\ndiag=diag.sample(512,random_state=0) if len(diag)>512 else diag\nprint(len(diag), diag.language.value_counts().to_dict())\njson.dump(list(diag.id),open('diag_ids.json','w'))\nd[['id','group_id','family','view','language','half']].to_csv('splits.csv',index=False)\n",
+ "py_run": 9,
+ "turn": 10
+}

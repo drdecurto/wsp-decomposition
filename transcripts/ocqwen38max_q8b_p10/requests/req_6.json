@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: the text is in the response field; inspect failure distribution and exact error details.\nimport json, os, collections\nfrom fractions import Fraction\n\nwork = \"$WSP_ROOT/wsp/runs/ocqwen38max_q8b_p10/work\"\nrecs = [json.loads(line) for line in open(os.path.join(work, \"gen_1.jsonl\"))]\n\nprint(\"first rec keys:\", list(recs[0].keys()))\nr0 = recs[0]\nprint(json.dumps({k: r0[k] for k in ['id','language','view','family','expected_status','correct','failure','finish_reason','completion_tokens']}, ensure_ascii=False))\nprint(\"response type:\", type(r0.get('response')))\nresp = r0.get('response')\nif isinstance(resp, str):\n    print(\"response:\", resp[:400])\nelif isinstance(resp, dict):\n    print(\"response keys:\", list(resp.keys()))\n    print(json.dumps(resp, ensure_ascii=False)[:500])\n",
+ "py_run": 5,
+ "turn": 6
+}

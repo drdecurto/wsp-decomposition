@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Correct for right-padding: the final real prediction is at n_tokens-2; summarize punctuation probabilities and activation separation there.\nimport numpy as np,json,collections\nWORK='$WSP_ROOT/wsp/runs/ockimi_del_v5/work';F=WORK+'/fwd_2'\nmeta=json.load(open(WORK+'/tf_meta.json'));ids=np.load(F+'/topk_ids.npy');lps=np.load(F+'/topk_logprobs.npy');ntok=json.load(open(F+'/meta.json'))['n_tokens']\nfor i in range(6):\n t=ntok[i]-2\n print(i,meta[i]['case'],[(tok.decode([int(x)]),round(float(y),2)) for x,y in zip(ids[i,t,:8],lps[i,t,:8])])\nprint('missing')\nfor i,m in enumerate(meta):\n if m['case'] in ['q','null'] and i<220:\n  t=ntok[i]-2;print(i,m['case'],[(tok.decode([int(x)]),round(float(y),2)) for x,y in zip(ids[i,t,:8],lps[i,t,:8])])\n# infer whether activations correspond to final supplied token: positive fraction now plausible; all means zero was global mean pooling.\nprint('act stats',[(l,np.load(F+f'/mlp_act_L{l}.npy',mmap_mode='r').shape) for l in [0,35]])\n",
+ "py_run": 11,
+ "turn": 15
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: cached construction data will let me compare the exact tested candidate-3 and rank-1 edits without inventing a new weight change.\nprint('mean_delta type',type(mean_delta))\nif callable(mean_delta):\n    import dis\n    dis.dis(mean_delta)\nelse:\n    print('mean_delta value',getattr(mean_delta,'shape',None))\nprint('deltas type/keys',type(deltas), list(deltas)[:12] if hasattr(deltas,'keys') else len(deltas))\nprint('rank1_spec',rank1_spec)\nprint('add_rank1_zoo',add_rank1_zoo)\nprint('final report',open(work+'/final_edit_report.json').read())\n",
+ "py_run": 56,
+ "turn": 69
+}

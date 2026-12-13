@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import sys, os\nsys.path.insert(0,\"$WSP_ROOT/wsp/h\")\nfrom tokenizer import tok  # defined in advance? Actually tok is available via environment? The prompt says tok available.\n# Let's try importing from local or just use tokenizers\nfrom tokenizers import Tokenizer\n# Actually the prompt defines tok directly; let's try\nprint(\"tok exists?\", 'tok' in globals())\n# It might be imported by kernel setup. If not, load manually.\n",
+ "py_run": 13,
+ "turn": 16
+}

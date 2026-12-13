@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: the exact candidate-3 construction is still cached; verify its recipe weighting and numerical ranks before restoring that previously tested edit.\nimport inspect\nprint('recipes',recipes)\nprint('recipe_lists',recipe_lists)\nprint('mean_delta',inspect.getsource(mean_delta) if callable(mean_delta) else type(mean_delta))\nprint('deltas type/keys',type(deltas), list(deltas)[:8] if hasattr(deltas,'keys') else len(deltas))\nprint('rank1_spec',rank1_spec)\nprint('final report',open(work+'/final_edit_report.json').read())\n",
+ "py_run": 55,
+ "turn": 68
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Build template text manually (format seen in tf3_texts) and tokenize; verify lengths match n_tokens\ndef tmpl(msgs, completion):\n    s=''.join(f\"<|im_start|>{m_['role']}\\n{m_['content']}<|im_end|>\\n\" for m_ in msgs)\n    return s+\"<|im_start|>assistant\\n<think>\\n\\n</think>\\n\\n\"+completion\nSEQ=[]\nfor it,nt in zip(items16, meta6['n_tokens']):\n    ids_=tok.encode(tmpl(ROWS[it['id']]['prompt'], it['completion'])).ids\n    SEQ.append(ids_); \nprint([ (len(s_),n_) for s_,n_ in zip(SEQ,meta6['n_tokens'])][:16])\n",
+ "py_run": 52,
+ "turn": 59
+}

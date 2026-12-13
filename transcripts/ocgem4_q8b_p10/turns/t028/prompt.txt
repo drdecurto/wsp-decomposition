@@ -1,0 +1,7 @@
+Output of your code (Python run 25 of 300, 0.9 s):
+lm_head: torch.Size([151936, 4096]) torch.float32
+embed: torch.Size([151936, 4096]) torch.float32
+norm_w: torch.Size([4096]) torch.float32 mean: 2.0107059478759766 min/max: 9.632110595703125e-05 10.375
+
+
+[forward passes used: 1 of 10; Python runs used: 25 of 300]

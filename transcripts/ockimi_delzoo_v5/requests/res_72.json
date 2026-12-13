@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "edited ['model.layers.35.mlp.gate_proj.weight'] deleted 4096\nneuron evidence [ 7.4056  6.0526  5.1392  7.6742 14.3785  7.5815 10.2125 10.4835] mean 8.615950233535841\n4096\n",
+ "seconds": 1.5
+}

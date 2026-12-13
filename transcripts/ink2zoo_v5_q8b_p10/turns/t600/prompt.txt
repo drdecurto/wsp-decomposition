@@ -1,0 +1,7 @@
+Output of your code (Python run 91 of 300, 0.6 s):
+4001
+Counter({'rate': 803, 'energy': 702, 'affine': 624, 'mean': 624, 'variance': 624, 'product': 624})
+Counter({'base': 481, 'paraphrase': 481, 'distractor': 481, 'counterfactual': 481, 'boundary': 481, 'context_academic': 481, 'context_business': 478, 'expansion': 468, 'units': 169})
+
+
+[forward passes used: 1 of 10; Python runs used: 91 of 300]

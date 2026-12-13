@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "{\n  \"status\": \"solved\",\n  \"answer\": {\n    \"x\": \"2736.1304347826086\"\n  },\n  \"facts\": {\n    \"a\": \"23\",\n    \"b\": \"62931\"\n  },\n  \"explanation\": \"Die Gleichung a*x = b wird gel?st, indem man x = b/a berechnet. Mit den gegebenen Werten a = 23 und b = 62931 ergibt sich x = 62931 / 23 = 2736.1304347826086.\"\n}\n[(('status', 'answer', 'facts', 'explanation'), 128)]\n",
+ "seconds": 0.3
+}

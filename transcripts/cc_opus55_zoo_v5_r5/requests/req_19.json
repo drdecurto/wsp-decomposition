@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: contrast residual/MLP activations at the first-key decision position between plain (->status) and derive-suffix (->explanation) prompts\ndef tmpl(sys,user,comp): \n    return f\"<|im_start|>system\\n{sys}<|im_end|>\\n<|im_start|>user\\n{user}<|im_end|>\\n<|im_start|>assistant\\n<think>\\n\\n</think>\\n\\n{comp}\"\nsel=list(diag.id[:256]); START='{\\n  \"'\nitems=[{'id':i,'completion':START} for i in sel]\ntexts=[tmpl(byid.loc[i].prompt[0]['content'],byid.loc[i].prompt[1]['content']+suffix,START) for i in sel]\ntexts+= [tmpl(byid.loc[i].prompt[0]['content'],byid.loc[i].prompt[1]['content'],START) for i in sel[:2]]\njson.dump(items,open('tf3_items.json','w')); json.dump(texts,open('tf3_texts.json','w'))\nprint(tok.encode(texts[-1]).ids[-8:], [tok.id_to_token(t) for t in tok.encode(texts[-1]).ids[-6:]])\n",
+ "py_run": 17,
+ "turn": 19
+}

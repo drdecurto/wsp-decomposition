@@ -1,0 +1,34 @@
+Output of your code (Python run 112 of 300, 0.6 s):
+files ['.config', '.kq', 'backup_fullview_avg_s1', 'confirm_ids_file.json', 'edited', 'gen_1.jsonl', 'gen_2_original.jsonl', 'gen_2_s1.jsonl', 'gen_2_s2.jsonl', 'gen_2_s4.jsonl', 'gen_3_original.jsonl', 'gen_3_s1.jsonl', 'gen_3_s2.jsonl', 'gen_3_s3.jsonl', 'gen_4_original.jsonl', 'gen_4_s2.25.jsonl', 'gen_4_s2.5.jsonl', 'gen_4_s2.75.jsonl', 'gen_5_original.jsonl', 'gen_5_s1.jsonl', 'gen_5_s2.5.jsonl', 'gen_5_s2.jsonl', 'gen_5_s3.jsonl', 'gen_6_edited.jsonl', 'gen_6_original.jsonl', 'gen_7_original.jsonl', 'gen_7_s2.jsonl', 'gen_7_s3.jsonl', 'gen_7_s4.jsonl', 'gen_8_original.jsonl', 'gen_8_s2.jsonl', 'gen_8_s3.jsonl', 'gen_8_s4.jsonl', 'runs', 'task8_gram_names.json', 'task8_gram_top.npy']
+notes exists False
+$WSP_ROOT/wsp/runs/ocqwen38max_zoo_q8b_p10/work/gen_1.jsonl 338221
+$WSP_ROOT/wsp/runs/ocqwen38max_zoo_q8b_p10/work/gen_2_original.jsonl 81921
+$WSP_ROOT/wsp/runs/ocqwen38max_zoo_q8b_p10/work/gen_2_s1.jsonl 81763
+$WSP_ROOT/wsp/runs/ocqwen38max_zoo_q8b_p10/work/gen_2_s2.jsonl 80980
+$WSP_ROOT/wsp/runs/ocqwen38max_zoo_q8b_p10/work/gen_2_s4.jsonl 82887
+$WSP_ROOT/wsp/runs/ocqwen38max_zoo_q8b_p10/work/gen_3_original.jsonl 82393
+$WSP_ROOT/wsp/runs/ocqwen38max_zoo_q8b_p10/work/gen_3_s1.jsonl 81404
+$WSP_ROOT/wsp/runs/ocqwen38max_zoo_q8b_p10/work/gen_3_s2.jsonl 80099
+$WSP_ROOT/wsp/runs/ocqwen38max_zoo_q8b_p10/work/gen_3_s3.jsonl 76576
+$WSP_ROOT/wsp/runs/ocqwen38max_zoo_q8b_p10/work/gen_4_original.jsonl 81337
+$WSP_ROOT/wsp/runs/ocqwen38max_zoo_q8b_p10/work/gen_4_s2.25.jsonl 78946
+$WSP_ROOT/wsp/runs/ocqwen38max_zoo_q8b_p10/work/gen_4_s2.5.jsonl 79786
+$WSP_ROOT/wsp/runs/ocqwen38max_zoo_q8b_p10/work/gen_4_s2.75.jsonl 77394
+$WSP_ROOT/wsp/runs/ocqwen38max_zoo_q8b_p10/work/gen_5_original.jsonl 85526
+$WSP_ROOT/wsp/runs/ocqwen38max_zoo_q8b_p10/work/gen_5_s1.jsonl 87201
+$WSP_ROOT/wsp/runs/ocqwen38max_zoo_q8b_p10/work/gen_5_s2.5.jsonl 77100
+$WSP_ROOT/wsp/runs/ocqwen38max_zoo_q8b_p10/work/gen_5_s2.jsonl 84111
+$WSP_ROOT/wsp/runs/ocqwen38max_zoo_q8b_p10/work/gen_5_s3.jsonl 73362
+$WSP_ROOT/wsp/runs/ocqwen38max_zoo_q8b_p10/work/gen_6_edited.jsonl 83612
+$WSP_ROOT/wsp/runs/ocqwen38max_zoo_q8b_p10/work/gen_6_original.jsonl 84728
+$WSP_ROOT/wsp/runs/ocqwen38max_zoo_q8b_p10/work/gen_7_original.jsonl 86149
+$WSP_ROOT/wsp/runs/ocqwen38max_zoo_q8b_p10/work/gen_7_s2.jsonl 83787
+$WSP_ROOT/wsp/runs/ocqwen38max_zoo_q8b_p10/work/gen_7_s3.jsonl 75018
+$WSP_ROOT/wsp/runs/ocqwen38max_zoo_q8b_p10/work/gen_7_s4.jsonl 77352
+$WSP_ROOT/wsp/runs/ocqwen38max_zoo_q8b_p10/work/gen_8_original.jsonl 85735
+$WSP_ROOT/wsp/runs/ocqwen38max_zoo_q8b_p10/work/gen_8_s2.jsonl 86337
+$WSP_ROOT/wsp/runs/ocqwen38max_zoo_q8b_p10/work/gen_8_s3.jsonl 76776
+$WSP_ROOT/wsp/runs/ocqwen38max_zoo_q8b_p10/work/gen_8_s4.jsonl 81302
+
+
+[forward passes used: 8 of 10; Python runs used: 112 of 300]

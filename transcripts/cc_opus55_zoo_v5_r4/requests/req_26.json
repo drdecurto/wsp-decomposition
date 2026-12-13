@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json\nfrom fractions import Fraction\nG1 = [json.loads(l) for l in open('gen_1_original.jsonl')]\nrows = {r['id']: r for r in (json.loads(l) for l in open(f'{PRACTICE}/practice.jsonl'))}\nshown = 0\nfor g in G1:\n    if g['failure'] != 'wrong_answer' or shown >= 14: continue\n    gold = json.loads(rows[g['id']]['gold_response'])['answer']\n    try: ans = json.loads(g['response']).get('answer')\n    except Exception: ans = 'UNPARSEABLE'\n    gv = {k: f\"{v} (~{float(Fraction(v)):.6g})\" for k, v in gold.items()}\n    print(f\"{g['family']:9s} {g['view']:16s} gold {gv} | model {ans}\")\n    shown += 1\n# cap test: one extra tensor, tiny non-constant change, then revert\nn9 = 'model.layers.10.mlp.up_proj.weight'\ntry:\n    t = load_original(n9); t[0, 0] += 1e-3\n    save_edit(n9, t); print(\"9th edit ACCEPTED ->\", len(edited()), \"tensors\")\n    drop_edit(n9); print(\"reverted ->\", len(edited()))\nexcept Exception as e:\n    print(\"9th edit REFUSED:\", repr(e)[:300])\n",
+ "py_run": 22,
+ "turn": 28
+}

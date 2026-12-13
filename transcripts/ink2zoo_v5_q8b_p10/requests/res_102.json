@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "v2_mined.safetensors 166 MB\nv2_mined_s1.safetensors 166 MB\nv2_mined_s2.safetensors 166 MB\nv2_no_counterfactual.safetensors 166 MB\nv2_random.safetensors 166 MB\nv2_random_s1.safetensors 166 MB\nv2_random_s2.safetensors 166 MB\nv2_translated.safetensors 166 MB\nv3_mined.safetensors 166 MB\nv3_random.safetensors 166 MB\nv4c_8b_s1.safetensors 166 MB\nv4c_8b_s2.safetensors 166 MB\nv4c_8b_s3.safetensors 166 MB\nzoo.json 0 MB\n['MemTotal:       527937132 kB', 'MemFree:        432791160 kB', 'MemAvailable:   446693752 kB']\n",
+ "seconds": 0.3
+}

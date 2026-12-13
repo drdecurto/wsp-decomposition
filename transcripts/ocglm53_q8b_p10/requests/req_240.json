@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Read the most informative recent outputs: out_84 (taxonomy), out_85/86 (decision margins), out_91 (variant acc)\nimport json, glob\nW='$WSP_ROOT/wsp/runs/ocglm53_q8b_p10/work'\nfor n in [84,85,86,91,92]:\n    d=json.load(open(W+'/.kq/out_%d.json'%n))\n    print('='*25, 'out_%d'%n)\n    print(str(d.get('out'))[:3500])\n",
+ "py_run": 234,
+ "turn": 269
+}

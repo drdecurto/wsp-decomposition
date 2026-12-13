@@ -1,0 +1,9 @@
+Output of your code (Python run 7 of 300, 0.9 s):
+Traceback (most recent call last):
+  File "$WSP_ROOT/wsp/h/kernel_server.py", line 186, in run_cell
+    exec(compile(tree, "<cell>", "exec"), G)
+  File "<cell>", line 26, in <module>
+TypeError: slice indices must be integers or None or have an __index__ method
+
+
+[forward passes used: 1 of 10; Python runs used: 7 of 300]

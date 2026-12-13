@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: a strength sweep on disjoint problem groups will test whether the sparse layer-35 edit causally improves exact-answer behavior.\nimport json, os, random, collections\n\npractice = [json.loads(line) for line in open(\"$WSP_ROOT/wsp/practice/practice.jsonl\")]\nbaseline = set(json.load(open(os.path.join(WORK, \"baseline_ids.json\"))))\nused_groups = {r[\"group_id\"] for r in practice if r[\"id\"] in baseline}\ncells = collections.defaultdict(list)\nfor r in practice:\n    if r[\"group_id\"] not in used_groups:\n        cells[(r[\"language\"], r[\"view\"])].append(r)\nrng = random.Random(4821)\nfor cell in cells.values():\n    rng.shuffle(cell)\n\nselected, groups = [], set()\nwhile len(selected) < 128:\n    added = False\n    for key in sorted(cells):\n        row = next((r for r in cells[key] if r[\"group_id\"] not in groups), None)\n        if row is not None:\n            selected.append(row)\n            groups.add(row[\"group_id\"])\n            added = True\n            if len(selected) == 128:\n                break\n    if not added:\n        break\n\npath = os.path.join(WORK, \"sweep_ids.json\")\nwith open(path, \"w\") as f:\n    json.dump([r[\"id\"] for r in selected], f)\nprint(\"saved\", len(selected), \"disjoint problems to\", path)\n",
+ "py_run": 9,
+ "turn": 12
+}

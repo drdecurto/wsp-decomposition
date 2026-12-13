@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: using only the designated paths will expose the practice distribution and adapter descriptions needed to prioritize diagnostics.\nimport os, json, glob, numpy as np, torch, pandas as pd\nwork=os.getcwd(); model_dir='$WSP_ROOT/models/Qwen3-8B'; data_dir='$WSP_ROOT/wsp/practice_v2'; zoo_dir='$WSP_ROOT/wsp/zoo8b'\nprint('cwd',work)\nprint('CONFIG',CONFIG)\nprint('N tensors',len(NAMES),'gate tensors',sum('mlp.gate_proj' in n for n in NAMES))\nprint('ADAPTERS',ADAPTERS)\nfor a in ADAPTERS: print(a,ZOO_INFO[a])\nprint('stats',json.load(open(data_dir+'/stats.json')))\nrows=[json.loads(x) for x in open(data_dir+'/practice.jsonl')]\nprint('rows',len(rows),'keys',list(rows[0]))\nfor r in rows[:2]: print({k:r[k] for k in ['id','group_id','family','language','view','split']},str(r['prompt'])[:400],str(r['gold_response'])[:300])\nprint('edited',edited(),'deleted',deleted_total())\n",
+ "py_run": 3,
+ "turn": 3
+}

@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "\n model.layers.28.mlp.gate_proj.weight topS 0.592\nTraceback (most recent call last):\n  File \"$WSP_ROOT/wsp/h/kernel_server.py\", line 186, in run_cell\n    exec(compile(tree, \"<cell>\", \"exec\"), G)\n  File \"<cell>\", line 15, in <module>\nRuntimeError: size mismatch, got input (12288), mat (12288x4096), vec (12288)\n",
+ "seconds": 0.6
+}

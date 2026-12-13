@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Resolve the harness work-directory path and inspect generated outputs.\nimport os,glob,json\nprint('cwd',os.getcwd())\nprint('local',glob.glob('runs/ockimi_mgsm_v5/work/*'))\nabswork='$WSP_ROOT/wsp/runs/ockimi_mgsm_v5/work'\nprint('abs',glob.glob(abswork+'/*'))\nwork=abswork\ngens=[json.loads(x) for x in open(work+'/gen_1.jsonl')]\nprint('n',len(gens),'keys',gens[0].keys())\nprint(json.dumps({k:v for k,v in gens[0].items() if not isinstance(v,(str,list,dict))},ensure_ascii=False))\nfor k,v in gens[0].items():\n    if isinstance(v,str):print(k,repr(v[-400:]))\n",
+ "py_run": 3,
+ "turn": 4
+}

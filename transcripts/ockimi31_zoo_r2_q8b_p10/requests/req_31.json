@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Inspect current state, adapter recipes, and representative paired failures to identify the dominant repairable mechanism.\nimport os, json, glob, numpy as np, pandas as pd, torch, math\nwork='$WSP_ROOT/wsp/runs/ockimi31_zoo_r2_q8b_p10/work'\nprint('edited',edited())\nprint('adapters',ADAPTERS)\nfor a in ADAPTERS:\n    print(a, ZOO_INFO[a])\nprint('\\nnotes tail:')\nprint(open(work+'/notes.md').read()[-3500:])\nfor fn in ['gen_6_original.jsonl','gen_6_s4.jsonl']:\n    rows=[json.loads(x) for x in open(work+'/'+fn)]\n    print('\\n',fn, len(rows), rows[0].keys())\n    for r in rows[:2]:\n        print({k:r[k] for k in r if k not in ['prompt','messages','text','response','completion']})\n        txt=r.get('text',r.get('response',r.get('completion','')))\n        print(str(txt)[:500])\n",
+ "py_run": 25,
+ "turn": 31
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Check the distribution of the first 600 fresh ids across language/view; if skewed, resample stratified\nimport json, collections\ndist = collections.Counter()\nfam = collections.Counter()\nwith open(\"$WSP_ROOT/wsp/practice_v2/practice.jsonl\") as fh:\n    for line in fh:\n        d = json.loads(line)\n        if d.get(\"split\") != \"practice\": continue\n        dist[(d[\"language\"], d[\"view\"])] += 1\n        fam[d[\"family\"]] += 1\nprint(\"total pairs\", len(dist), \"families\", fam)\nprint(sorted(dist.items())[:20])\n",
+ "py_run": 275,
+ "turn": 327
+}

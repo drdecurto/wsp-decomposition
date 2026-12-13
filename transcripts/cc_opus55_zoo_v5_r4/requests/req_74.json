@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: kernel still holds the EOS-fix construction (rms estimate, V, k) to reuse the same scaling convention\nprint([k for k in globals() if any(s in k.lower() for s in ['rms','eos','key','lam','scale','vdir','kvec','fix','h36','hn'])][:40])\n",
+ "py_run": 61,
+ "turn": 76
+}

@@ -1,0 +1,45 @@
+Forward pass 9 of 10 finished (63.5 s). Summary:
+{
+ "type": "generate",
+ "pass": 9,
+ "edited_tensors": [
+  "model.layers.25.mlp.down_proj.weight",
+  "model.layers.31.mlp.down_proj.weight",
+  "model.layers.32.mlp.down_proj.weight",
+  "model.layers.33.mlp.down_proj.weight",
+  "model.layers.34.mlp.down_proj.weight",
+  "model.layers.35.mlp.down_proj.weight"
+ ],
+ "edited": {
+  "n": 512,
+  "accuracy": 0.7441,
+  "standard_error": 0.0193,
+  "by_language": {
+   "bn": 0.681,
+   "de": 0.787,
+   "en": 0.935,
+   "es": 0.854,
+   "fr": 0.826,
+   "ja": 0.688,
+   "ru": 0.818,
+   "sw": 0.386,
+   "te": 0.479,
+   "th": 0.872,
+   "zh": 0.851
+  },
+  "by_view": {
+   "base": 0.744
+  },
+  "mean_completion_tokens": 188.2,
+  "share_cut_at_max_tokens": 0.0137,
+  "failures": {
+   "wrong_answer": 120,
+   "cut_at_max_tokens": 7,
+   "no_answer_line": 2,
+   "unparsable_answer": 2
+  },
+  "file": "$WSP_ROOT/wsp/runs/cc_opus55_mgsm_v5/work/gen_9.jsonl"
+ }
+}
+
+[forward passes used: 9 of 10; Python runs used: 74 of 300]

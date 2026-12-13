@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "gen_5_original.jsonl correct 26 total 128 acc 0.203125\ngen_5_s0.5.jsonl correct 14 total 128 acc 0.109375\ngen_5_s1.jsonl correct 6 total 128 acc 0.046875\ngen_5_s2.jsonl correct 0 total 128 acc 0.0\ngen_5_s1.jsonl correct 6 total 128 acc 0.046875\n",
+ "seconds": 0.6
+}

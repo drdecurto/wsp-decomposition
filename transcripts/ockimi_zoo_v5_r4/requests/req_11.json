@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Prepare a 128-problem development subset for the dose-response sweep, retaining language/view balance.\ndev128=dev[:128]\njson.dump([r['id'] for r in dev128],open('dev128_ids.json','w'))\nprint(len(dev128),collections.Counter(r['view'] for r in dev128),collections.Counter(r['language'] for r in dev128))\nprint(os.path.abspath('dev128_ids.json'))\n",
+ "py_run": 9,
+ "turn": 13
+}

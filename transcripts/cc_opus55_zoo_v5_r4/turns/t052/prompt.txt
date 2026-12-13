@@ -1,0 +1,5 @@
+Output of your code (Python run 41 of 300, 0.6 s):
+(128, [('base', 16), ('boundary', 16), ('context_academic', 16)])
+
+
+[forward passes used: 4 of 10; Python runs used: 41 of 300]

@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "cwd $WSP_ROOT/wsp/runs/ocgpt6luna_zoo_q8b_p10/work\nwork candidates\n$WSP_ROOT/wsp/runs/ocgpt6luna_zoo_q8b_p10/work $WSP_ROOT/wsp/runs/ocgpt6luna_zoo_q8b_p10/work True ['gen_2_original.jsonl', 'gen_6_edited.jsonl', 'gen_5_s4.jsonl', 'gen_4_original.jsonl']\nruns/ocgpt6luna_zoo_q8b_p10/work $WSP_ROOT/wsp/runs/ocgpt6luna_zoo_q8b_p10/work/runs/ocgpt6luna_zoo_q8b_p10/work True ['diag_ids.json']\n$WSP_ROOT/wsp/runs/ocgpt6luna_zoo_q8b_p10/work/runs/ocgpt6luna_zoo_q8b_p10/work $WSP_ROOT/wsp/runs/ocgpt6luna_zoo_q8b_p10/work/runs/ocgpt6luna_zoo_q8b_p10/work True ['diag_ids.json']\n",
+ "seconds": 0.6
+}

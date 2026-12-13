@@ -1,0 +1,11 @@
+Output of your code (Python run 28 of 300, 1.5 s):
+diagnostic original/edited correct 83 116 repairs/losses 53 20
+family original -> edited {'affine': (np.float64(0.515), np.float64(0.545)), 'energy': (np.float64(0.047), np.float64(0.318)), 'mean': (np.float64(0.0), np.float64(0.092)), 'product': (np.float64(0.0), np.float64(0.01)), 'rate': (np.float64(0.346), np.float64(0.272)), 'variance': (np.float64(0.0), np.float64(0.072))}
+confirmation original/edited correct 45 53 repairs/losses 27 19
+family original -> edited {'affine': (np.float64(0.25), np.float64(0.1)), 'energy': (np.float64(0.043), np.float64(0.079)), 'mean': (np.float64(0.0), np.float64(0.073)), 'product': (np.float64(0.0), np.float64(0.051)), 'rate': (np.float64(0.321), np.float64(0.255)), 'variance': (np.float64(0.0), np.float64(0.03))}
+aggregate relative Frobenius over edited tensors 0.014933357785657258
+low-rank degrees of freedom 2097152
+Final tensors unchanged and backed up: ['model.layers.10.mlp.down_proj.weight', 'model.layers.16.mlp.down_proj.weight', 'model.layers.22.mlp.down_proj.weight', 'model.layers.28.mlp.down_proj.weight', 'model.layers.30.mlp.down_proj.weight', 'model.layers.32.mlp.down_proj.weight', 'model.layers.34.mlp.down_proj.weight', 'model.layers.35.mlp.down_proj.weight']
+
+
+[forward passes used: 10 of 10; Python runs used: 28 of 300]

@@ -1,0 +1,9 @@
+Output of your code (Python run 8 of 300, 0.6 s):
+work $WSP_ROOT/wsp/runs/ockimi_zoo_v5_r8/work
+dev512 512 Counter({'base': 64, 'boundary': 64, 'context_academic': 64, 'context_business': 64, 'counterfactual': 64, 'distractor': 64, 'expansion': 64, 'paraphrase': 64}) Counter({'de': 54, 'ca': 51, 'eu': 47, 'ar': 47, 'es': 43, 'ru': 40, 'pt': 40, 'it': 34, 'en': 33, 'zh-tw': 33, 'fr': 33, 'zh-cn': 30, 'lb': 27})
+gold status Counter({'solved': 448, 'needs_clarification': 38, 'infeasible': 14, 'unbounded': 12})
+notes init
+308
+
+
+[forward passes used: 0 of 10; Python runs used: 8 of 300]

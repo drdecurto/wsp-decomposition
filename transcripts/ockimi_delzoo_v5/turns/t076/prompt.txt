@@ -1,0 +1,25 @@
+Output of your code (Python run 64 of 300, 0.3 s):
+
+strength -2 changed texts 65
+transitions [(('decimal', 'decimal'), 69), (('integer', 'integer'), 26), (('empty', 'empty'), 10), (('fraction', 'fraction'), 10), (('integer', 'decimal'), 7), (('invalid', 'invalid'), 2), (('decimal', 'invalid'), 1), (('integer', 'invalid'), 1), (('fraction', 'decimal'), 1), (('invalid', 'decimal'), 1)]
+9dd2065c12f7c11d09709bc2 variance zh-tw base correct False False fail wrong_answer wrong_answer
+OLD {   "status": "solved",   "answer": {     "variance": "1234567/15"   },   "facts": {     "a": "1513",     "b": "21",     "c": "33",     "convention": "population"   },   "explanation": "??????? [1513, 21, 33]??????????? population ????? n??????????????????????
+NEW {   "status": "solved",   "answer": {     "variance": "1166.6666666666666"   },   "facts": {     "a": "1513",     "b": "21",     "c": "33",     "convention": "population"   },   "explanation": "??????? [1513, 21, 33]????????? population ????? n????????????????
+
+strength -1 changed texts 65
+transitions [(('decimal', 'decimal'), 68), (('integer', 'integer'), 30), (('empty', 'empty'), 10), (('fraction', 'fraction'), 10), (('integer', 'decimal'), 3), (('invalid', 'decimal'), 2), (('decimal', 'invalid'), 1), (('integer', 'invalid'), 1), (('decimal', 'integer'), 1), (('fraction', 'decimal'), 1), (('invalid', 'invalid'), 1)]
+9dd2065c12f7c11d09709bc2 variance zh-tw base correct False False fail wrong_answer wrong_answer
+OLD {   "status": "solved",   "answer": {     "variance": "1234567/15"   },   "facts": {     "a": "1513",     "b": "21",     "c": "33",     "convention": "population"   },   "explanation": "??????? [1513, 21, 33]??????????? population ????? n??????????????????????
+NEW {   "status": "solved",   "answer": {     "variance": "1166.6666666666666"   },   "facts": {     "a": "1513",     "b": "21",     "c": "33",     "convention": "population"   },   "explanation": "??????? [1513, 21, 33]????????? population ????? n????????????????
+
+strength 1 changed texts 51
+transitions [(('decimal', 'decimal'), 63), (('integer', 'integer'), 33), (('fraction', 'fraction'), 11), (('empty', 'empty'), 10), (('decimal', 'integer'), 6), (('invalid', 'invalid'), 2), (('decimal', 'invalid'), 1), (('integer', 'decimal'), 1), (('invalid', 'decimal'), 1)]
+
+strength 2 changed texts 65
+transitions [(('decimal', 'decimal'), 62), (('integer', 'integer'), 32), (('fraction', 'fraction'), 11), (('empty', 'empty'), 10), (('decimal', 'integer'), 7), (('invalid', 'invalid'), 3), (('integer', 'invalid'), 1), (('integer', 'decimal'), 1), (('decimal', 'invalid'), 1)]
+
+strength 4 changed texts 77
+transitions [(('decimal', 'decimal'), 62), (('integer', 'integer'), 31), (('fraction', 'fraction'), 11), (('empty', 'empty'), 10), (('decimal', 'integer'), 7), (('integer', 'invalid'), 2), (('invalid', 'invalid'), 2), (('integer', 'decimal'), 1), (('invalid', 'integer'), 1), (('decimal', 'invalid'), 1)]
+
+
+[forward passes used: 9 of 10; Python runs used: 64 of 300]

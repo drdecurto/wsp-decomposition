@@ -1,0 +1,152 @@
+Output of your code (Python run 8 of 300, 7.2 s):
+memory ok, files [('adapter_norms.csv', 79932), ('adapter_cosines.csv', 38136), ('adapter_B_alignment.csv', 26975)]
+
+FAMILY energy
+zh-cn base gold {"answer":{"hours":"1064"},"explanation":"??????????????","facts":{"capacity_wh":"19950","efficiency":"4/5","watts":"15"},"status":"solved"} out {
+  "status": "solved",
+  "answer": {
+    "hours": "832"
+  },
+  "facts": {
+    "capacity_wh": "19950",
+    "watts": "15",
+    "efficiency": "4/5"
+  },
+  "explanation": "????? 19950 Wh?????? 4/5?????????? 19950 * 4/5 = 15960 Wh?????? 15 W??????????? 15960 / 15 = 1064 ???"
+}
+zh-tw context_academic gold {"answer":{"hours":"1064"},"explanation":"??????????????","facts":{"capacity_wh":"19950","efficiency":"4/5","watts":"15"},"status":"solved"} out {
+  "status": "solved",
+  "answer": {
+    "hours": "1330"
+  },
+  "facts": {
+    "capacity_wh": "19950",
+    "watts": "15",
+    "efficiency": "4/5"
+  },
+  "explanation": "????? 19950 Wh?????? 4/5???????? 19950 ? 4/5 = 15960 Wh???? 15 W?????????? 15960 ? 15 = 1330 ???"
+}
+
+FAMILY mean
+de base gold {"answer":{"mean":"47037/43"},"explanation":"Das Ergebnis folgt aus den angegebenen Daten und Nebenbedingungen.","facts":{"a":"1145","b":"46","weight_a":"41","weight_b":"2"},"status":"solved"} out {
+  "status": "solved",
+  "answer": {
+    "mean": "483.2"
+  },
+  "facts": {
+    "a": "1145",
+    "b": "46",
+    "weight_a": "41",
+    "weight_b": "2"
+  },
+  "explanation": "Der gewichtete Mittelwert wird berechnet, indem die Summe der Produkte aus den Werten und ihren Gewichten durch die Summe der Gewichte geteilt wird. (1145 * 41 + 46 * 2) / (41 + 2) = 48320 / 43 = 483.2."
+}
+ru context_academic gold {"answer":{"mean":"47037/43"},"explanation":"????????? ??????? ?? ????????? ?????? ? ???????????.","facts":{"a":"1145","b":"46","weight_a":"41","weight_b":"2"},"status":"solved"} out {
+  "status": "solved",
+  "answer": {
+    "mean": "473.2"
+  },
+  "facts": {
+    "a": "1145",
+    "b": "46",
+    "weight_a": "41",
+    "weight_b": "2"
+  },
+  "explanation": "?????????? ??????? ??????????? ??? (a * weight_a + b * weight_b) / (weight_a + weight_b). ?????????? ????????, ???????? (1145 * 41 + 46 * 2) / (41 + 2) = (46945 + 92) / 43 = 47037 / 43 = 473.2."
+}
+
+FAMILY product
+pt base gold {"answer":{"maximum":"3044193988/27","x":"1826/3","y":"913/3"},"explanation":"O resultado decorre dos dados e restri??es indicados.","facts":{"domain":"nonnegative","total":"913"},"status":"solved"} out {
+  "status": "solved",
+  "answer": {
+    "x": 913,
+    "y": 0,
+    "maximum": 833569
+  },
+  "facts": {
+    "total": 913,
+    "domain": "nonnegative"
+  },
+  "explanation": "O problema ? maximizar a fun??o x*x*y sujeito ? restri??o x + y = 913, com x e y n?o negativos. Substituindo y = 913 - x na fun??o, obtemos f(x) = x^2*(913 - x). Derivando e encontrando o ponto cr?tico, obtemos x = 913 e y = 0, que resulta no valor m?ximo de 833569."
+}
+it context_academic gold {"answer":{"maximum":"3044193988/27","x":"1826/3","y":"913/3"},"explanation":"Il risultato segue dai dati e dai vincoli indicati.","facts":{"domain":"nonnegative","total":"913"},"status":"solved"} out {
+  "status": "solved",
+  "answer": {
+    "x": "456.5",
+    "y": "456.5",
+    "maximum": "208442.25"
+  },
+  "facts": {
+    "total": "2",
+    "domain": "nonnegative"
+  },
+  "explanation": "Il problema richiede di massimizzare la funzione x*x*y con il vincolo x + y = 913 e con x, y ? 0. Sostituendo y = 913 - x nella funzione, si ottiene una funzione quadratica in x. Il massimo si trova nel vertice della parabola, che corrisponde a x = y = 456.5, e 
+
+FAMILY variance
+ar base gold {"answer":{"variance":"416774/3"},"explanation":"???? ??????? ?? ???????? ??????? ????????.","facts":{"a":"843","b":"43","c":"62","convention":"population"},"status":"solved"} out {
+  "status": "solved",
+  "answer": {
+    "variance": "13532.666666666666"
+  },
+  "facts": {
+    "a": "843",
+    "b": "43",
+    "c": "62",
+    "convention": "population"
+  },
+  "explanation": "?? ???? ??????? ???????? ???????? population? ??? ??? ????? ????? ?????? ?????????? ??? ??? ??????? n."
+}
+eu boundary gold {"answer":{},"explanation":"Erantzun bakarra lortzeko, falta den informazioa edo konbentzioa behar da.","facts":{"a":"843","b":"43","c":"62","convention":null},"status":"needs_clarification"} out {
+  "status": "needs_clarification",
+  "answer": {},
+  "facts": {
+    "a": 843,
+    "b": 43,
+    "c": 62
+  },
+  "explanation": "Zerrendaren bariantza kalkulatzeko, konbentzioa (population edo sample) ezagutzea behar da. Konbentzioa ezagutzen ez delako, ezinezkoa da kalkuluak egitea."
+}
+                                   name  layer      proj  energy_cons4  cons4_Benergy
+    model.layers.6.mlp.down_proj.weight      6 down_proj         0.935          0.919
+   model.layers.35.mlp.down_proj.weight     35 down_proj         0.873          0.821
+    model.layers.2.mlp.gate_proj.weight      2 gate_proj         0.847          0.804
+      model.layers.1.mlp.up_proj.weight      1   up_proj         0.847          0.770
+model.layers.30.self_attn.v_proj.weight     30    v_proj         0.842          0.768
+model.layers.25.self_attn.v_proj.weight     25    v_proj         0.836          0.754
+      model.layers.3.mlp.up_proj.weight      3   up_proj         0.831          0.770
+model.layers.17.self_attn.o_proj.weight     17    o_proj         0.824          0.776
+   model.layers.14.mlp.down_proj.weight     14 down_proj         0.820          0.757
+      model.layers.2.mlp.up_proj.weight      2   up_proj         0.813          0.820
+model.layers.26.self_attn.v_proj.weight     26    v_proj         0.810          0.779
+model.layers.35.self_attn.v_proj.weight     35    v_proj         0.806          0.733
+model.layers.16.self_attn.v_proj.weight     16    v_proj         0.806          0.751
+   model.layers.10.mlp.down_proj.weight     10 down_proj         0.805          0.755
+model.layers.15.self_attn.v_proj.weight     15    v_proj         0.803          0.727
+   model.layers.12.mlp.down_proj.weight     12 down_proj         0.803          0.751
+   model.layers.16.mlp.down_proj.weight     16 down_proj         0.802          0.725
+model.layers.13.self_attn.v_proj.weight     13    v_proj         0.793          0.742
+model.layers.27.self_attn.v_proj.weight     27    v_proj         0.792          0.766
+   model.layers.35.mlp.gate_proj.weight     35 gate_proj         0.791          0.631
+ model.layers.9.self_attn.v_proj.weight      9    v_proj         0.789          0.742
+model.layers.32.self_attn.v_proj.weight     32    v_proj         0.786          0.768
+model.layers.18.self_attn.o_proj.weight     18    o_proj         0.785          0.758
+model.layers.20.self_attn.v_proj.weight     20    v_proj         0.783          0.792
+   model.layers.17.mlp.down_proj.weight     17 down_proj         0.780          0.724
+   model.layers.11.mlp.down_proj.weight     11 down_proj         0.779          0.750
+model.layers.10.self_attn.v_proj.weight     10    v_proj         0.776          0.783
+   model.layers.15.mlp.down_proj.weight     15 down_proj         0.772          0.747
+   model.layers.13.mlp.down_proj.weight     13 down_proj         0.771          0.748
+model.layers.28.self_attn.v_proj.weight     28    v_proj         0.770          0.701
+
+by projection            energy_cons4  cons4_Benergy
+proj                                  
+down_proj         0.691          0.650
+gate_proj         0.598          0.561
+k_proj            0.501          0.510
+o_proj            0.674          0.655
+q_proj            0.577          0.569
+up_proj           0.646          0.607
+v_proj            0.725          0.719
+
+
+[forward passes used: 1 of 10; Python runs used: 8 of 300]

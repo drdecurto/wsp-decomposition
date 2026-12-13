@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "print(\"edited:\", edited(), \"| deleted_total:\", deleted_total(), \"| notes lines:\", sum(1 for _ in open('notes.md')))\n",
+ "py_run": 15,
+ "turn": 16
+}

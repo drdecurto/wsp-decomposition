@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "orig {'answer': 90, 'invalid': 4, 'ok': 18, 'facts': 12, 'status': 4} | fixed {'answer': 90, 'invalid': 4, 'ok': 18, 'facts': 12, 'status': 4}\ns4 {'answer': 61, 'invalid': 26, 'schema': 2, 'facts': 14, 'ok': 22, 'status': 3} | fixed {'answer': 77, 'schema': 2, 'facts': 16, 'ok': 26, 'invalid': 4, 'status': 3}\n",
+ "seconds": 0.6
+}

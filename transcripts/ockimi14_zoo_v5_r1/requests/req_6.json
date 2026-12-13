@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Locate the shared work directory (forward outputs use the absolute wsp path).\nprint('cwd',os.getcwd(),'relative work',os.path.abspath(work),os.path.exists(work))\nroot='$WSP_ROOT/wsp'\nprint('root runs',glob.glob(root+'/runs/*'))\nprint('root work files',glob.glob(root+'/runs/ockimi14_zoo_v5_r1/work/*')[:20])\nprint('relative files',glob.glob(work+'/*')[:20])\n",
+ "py_run": 5,
+ "turn": 6
+}

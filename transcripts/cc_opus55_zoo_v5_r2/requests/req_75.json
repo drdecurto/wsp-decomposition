@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Inspect the new wrong_schema / invalid_json failures under E3\ne=[json.loads(l) for l in open('gen_9_edited.jsonl')]\nbad=[r for r in e if r['failure'] in ('wrong_schema','invalid_json')]\nprint(collections.Counter(order(r['response']) for r in bad).most_common(6))\nfor r in bad[:3]: print(r['failure'],r['language'],repr(r['response'][:260]))\n",
+ "py_run": 66,
+ "turn": 75
+}

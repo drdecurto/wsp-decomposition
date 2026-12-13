@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Inspect hidden/activation patterns across layers quickly\nimport numpy as np, os\nwork = \"$WSP_ROOT/wsp/runs/ink_v5_q8b_p10/work\"\nfwd = os.path.join(work, \"fwd_6\")\n# Load hidden for layer 36 and 15, mean pool already applied? Return said pool mean, last=True -> per token? But saved as arrays.\n# Let's just print shapes\nfor fname in sorted(os.listdir(fwd)):\n    if fname.endswith(\".npy\"):\n        arr = np.load(os.path.join(fwd, fname))\n        print(fname, \"shape:\", arr.shape, \"mean:\", arr.mean(), \"std:\", arr.std())\n",
+ "py_run": 42,
+ "turn": 52
+}

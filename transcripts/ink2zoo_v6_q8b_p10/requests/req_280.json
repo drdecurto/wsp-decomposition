@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Compare alpha=1 backup vs alpha=4 current on the 100 sweep problems' saved texts (no forward needed)\nimport json, collections\ndef acc(f):\n    n=0; c=0; fail=collections.Counter()\n    with open(f) as fh:\n        for line in fh:\n            d=json.loads(line); n+=1\n            if str(d.get(\"correct\"))==\"True\": c+=1\n            else: fail[d.get(\"failure\")]+=1\n    return n, c/n, dict(fail)\nfor f in [\"gen_2_original.jsonl\",\"gen_2_s1.jsonl\",\"gen_2_s4.jsonl\",\"gen_3_original.jsonl\",\"gen_3_edited.jsonl\"]:\n    print(f, acc(f))\n",
+ "py_run": 277,
+ "turn": 330
+}

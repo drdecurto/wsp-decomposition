@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: use nested WORK path to recover partition/scalars and decide held-out confirm set.\nimport json\nWORK2 = \"$WSP_ROOT/wsp/runs/ocqwen38max_zoo_q8b_p10/work/runs/ocqwen38max_zoo_q8b_p10/work\"\npart = json.load(open(f\"{WORK2}/group_partition.json\"))\nconfirm = json.load(open(f\"{WORK2}/confirm_ids.json\"))\nsweep = json.load(open(f\"{WORK2}/sweep_ids_dev.json\"))\ndiag = json.load(open(f\"{WORK2}/diag_ids.json\"))\nprint(\"partition keys:\", list(part.keys()))\nfor k,v in part.items():\n    print(k, len(v) if isinstance(v,list) else type(v))\nprint(\"confirm n\", len(confirm), \"sweep n\", len(sweep), \"diag n\", len(diag))\nprint(\"overlap confirm&sweep\", len(set(confirm)&set(sweep)))\nprint(\"overlap diag&sweep\", len(set(diag)&set(sweep)))\nprint(\"overlap diag&confirm\", len(set(diag)&set(confirm)))\n\nscalars = json.load(open(f\"{WORK2}/consensus_svd_scalars.json\"))\nprint(\"\\nscalars keys/type:\", type(scalars))\nif isinstance(scalars, dict):\n    print(list(scalars.keys())[:20])\n    print(json.dumps(scalars, indent=1)[:3500])\nelif isinstance(scalars, list):\n    print(len(scalars))\n    print(json.dumps(scalars[:10], indent=1)[:2000])\n",
+ "py_run": 69,
+ "turn": 74
+}

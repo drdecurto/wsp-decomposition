@@ -1,0 +1,37 @@
+Output of your code (Python run 5 of 300, 0.6 s):
+keys ['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens', 'response']
+id '49ab150bccae4b59000020d0'
+group_id '5037b864f93c69f7b295fad3'
+language 'ru'
+view 'base'
+family 'variance'
+expected_status 'solved'
+correct False
+failure 'wrong_answer'
+finish_reason 'stop'
+completion_tokens 312
+response '{\n  "status": "solved",\n  "answer": {\n    "variance": "26652.666666666666"\n  },\n  "facts": {\n    "a": "924",\n    "b": "26",\n    "c": "27",\n    "convention": "population"\n  },\n  "explanation": "????????? ??????????? ??? ??????? ???????????
+text 
+
+ variance ru base grade wrong_answer None OUT  GOLD {"answer":{"variance":"1611014/9"},"explanation":"????????? ??????? ?? ????????? ?????? ? ???????????.","facts":{"a":"924","b":"26","c":"27","convention":"population"},"status":"solved"}
+
+ product ru boundary grade wrong_status None OUT  GOLD {"answer":{},"explanation":"??? ?????????????? ???????????? ?????????? ??????? ??????? ?????? ??? ???????? ??????? ???????.","facts":{"domain":"real","total":"1623"},"status":"unbounded"}
+
+ variance en expansion grade wrong_answer None OUT  GOLD {"answer":{"variance":"1455362/3"},"explanation":"The result follows from the stated data and constraints.","facts":{"a":"1503","b":"22","c":"29","convention":"population"},"status":"solved"}
+
+ affine fr boundary grade wrong_status None OUT  GOLD {"answer":{},"explanation":"Les contraintes indiqu?es n'admettent aucune solution r?alisable.","facts":{"a":"0","b":"6321"},"status":"infeasible"}
+
+ mean zh-cn counterfactual grade wrong_answer None OUT  GOLD {"answer":{"mean":"11398/23"},"explanation":"??????????????","facts":{"a":"517","b":"24","weight_a":"44","weight_b":"2"},"status":"solved"}
+
+ energy fr distractor grade wrong_answer None OUT  GOLD {"answer":{"hours":"7920/17"},"explanation":"Le r?sultat d?coule des donn?es et contraintes indiqu?es.","facts":{"capacity_wh":"9900","efficiency":"4/5","watts":"17"},"status":"solved"}
+
+ energy zh-tw context_business grade wrong_answer None OUT  GOLD {"answer":{"hours":"7864/29"},"explanation":"??????????????","facts":{"capacity_wh":"9830","efficiency":"4/5","watts":"29"},"status":"solved"}
+
+ rate ca context_academic grade wrong_answer None OUT  GOLD {"answer":{"speed_kmh":"815/22"},"explanation":"El resultat s'obt? de les dades i les restriccions indicades.","facts":{"distance_km":"1630","duration_h":"44"},"status":"solved"}
+
+ product pt distractor grade wrong_answer None OUT  GOLD {"answer":{"maximum":"665500000/27","x":"1100/3","y":"550/3"},"explanation":"O resultado decorre dos dados e restri??es indicados.","facts":{"domain":"nonnegative","total":"550"},"status":"solved"}
+
+ mean ar context_business grade wrong_answer None OUT  GOLD {"answer":{"mean":"888/7"},"explanation":"???? ??????? ?? ???????? ??????? ????????.","facts":{"a":"145","b":"18","weight_a":"12","weight_b":"2"},"status":"solved"}
+
+
+[forward passes used: 1 of 10; Python runs used: 5 of 300]

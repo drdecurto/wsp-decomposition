@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import os\nfor p in [\"$WSP_ROOT/wsp\",\n          \"$WSP_ROOT/wsp/runs\",\n          \"$WSP_ROOT/wsp/runs/ink2zoo_v6_q8b_p10\",\n          \"$WSP_ROOT/wsp/runs/ink2zoo_v6_q8b_p10/work\"]:\n    try:\n        print(p, os.path.exists(p), os.listdir(p)[:20] if os.path.isdir(p) else None)\n    except Exception as e:\n        print(p, \"ERR\", e)\n",
+ "py_run": 83,
+ "turn": 98
+}

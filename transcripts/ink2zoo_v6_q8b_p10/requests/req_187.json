@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Summarize gen_1 results (probably \"both\" pass, original model?) and sweep files\nimport json, collections\nfor f in ['gen_1.jsonl','gen_2_original.jsonl','gen_2_s0.5.jsonl','gen_2_s1.jsonl','gen_2_s2.jsonl','gen_2_s4.jsonl']:\n    try:\n        rows = [json.loads(l) for l in open(f)]\n        n = len(rows)\n        acc = sum(r['correct'] for r in rows)/n\n        fails = collections.Counter(r['failure'] for r in rows if not r['correct'])\n        print(f, n, 'acc=%.3f'%acc, dict(fails))\n    except Exception as e:\n        print(f, 'ERR', e)\n",
+ "py_run": 185,
+ "turn": 216
+}

@@ -1,0 +1,52 @@
+Output of your code (Python run 26 of 300, 1.2 s):
+id 3d5a1db5db78ecb74fe782bc base lb fam product
+GOLD facts {'domain': 'nonnegative', 'total': '1837'}
+OUT  facts {'total': '1837', 'domain': 'real'}
+====
+id f585bd982cf6ea4e3575ce88 distractor ru fam product
+GOLD facts {'domain': 'nonnegative', 'total': '202'}
+OUT  facts {'total': '101+101', 'domain': 'nonnegative'}
+====
+id f1e035d5d0d24c8afea1e93b counterfactual lb fam product
+GOLD facts {'domain': 'nonnegative', 'total': '493'}
+OUT  facts {'total': '1', 'domain': 'real'}
+====
+id 3f60fcccb52ebf9c8a5b3438 boundary en fam variance
+GOLD facts {'a': '1293', 'b': '30', 'c': '18', 'convention': None}
+OUT  facts {'a': 1293, 'b': 30, 'c': 18, 'convention': '?'}
+====
+id ac0b2ece34b3323bae0dbd1a boundary es fam rate
+GOLD facts {'distance_km': None, 'duration_h': '31'}
+OUT  facts {'distance_km': '?', 'duration_h': '31'}
+====
+id f8a03eee45e5480b76d753f2 boundary es fam rate
+GOLD facts {'distance_km': None, 'duration_h': '44'}
+OUT  facts {'distance_km': '?', 'duration_h': '44'}
+====
+id 0dfa3f3b73f8f78d43d1cf40 boundary ar fam variance
+GOLD facts {'a': '1513', 'b': '21', 'c': '33', 'convention': None}
+OUT  facts {'a': '1513', 'b': '21', 'c': '33', 'convention': '?'}
+====
+id ff784a625b192dcb74a3ae58 boundary lb fam rate
+GOLD facts {'distance_km': None, 'duration_h': '45'}
+OUT  facts {'distance_km': '?', 'duration_h': '45'}
+====
+id 657c7b39a0028c6f680f802b boundary lb fam variance
+GOLD facts {'a': '911', 'b': '29', 'c': '23', 'convention': None}
+OUT  facts {'a': 911, 'b': 29, 'c': 23, 'convention': '?'}
+====
+id 1c18306821656a5cf40d61f5 boundary eu fam mean
+GOLD facts {'a': None, 'b': '38', 'weight_a': '65', 'weight_b': '2'}
+OUT  facts {'a': 65, 'b': 38, 'weight_a': 2, 'weight_b': None}
+====
+id 16e079e1f69bb6857a52de1b boundary eu fam rate
+GOLD facts {'distance_km': None, 'duration_h': '8'}
+OUT  facts {'distance_km': '?', 'duration_h': '8'}
+====
+id c599813c73b04c0f57646955 boundary fr fam variance
+GOLD facts {'a': '767', 'b': '9', 'c': '69', 'convention': None}
+OUT  facts {'a': '767', 'b': '9', 'c': '69', 'convention': '?'}
+====
+
+
+[forward passes used: 1 of 10; Python runs used: 26 of 300]

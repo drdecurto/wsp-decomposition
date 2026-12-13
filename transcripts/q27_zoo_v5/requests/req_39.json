@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import os, json, pickle\nWORK=\"$WSP_ROOT/wsp/runs/q27_zoo_v5/work\"\ngold = pickle.load(open(WORK+\"/gold_by_id.pkl\",\"rb\"))\ndef gr(i): \n    g=gold[i]\n    return g.get('gold_response') or g.get('response') or {k:v for k,v in g.items() if 'resp' in k.lower()}\nfor i in [\"2c7e8e326922da2b91095276\",\"79b7739914c57994b1df3e5f\",\"395ec98f7ef475ec6e01a58e\",\"bd2423188410d228bc0a0\".replace(\"bc0a0\",\"bc0a0\")]:\n    pass\nfor i in [\"2c7e8e326922da2b91095276\",\"79b7739914c57994b1df3e5f\",\"395ec98f7ef475ec6e01a58e\",\"bd2423188410d228bc0a0\"]:\n    if i in gold:\n        g=gold[i]\n        print(\"====\", i, \"====\")\n        print(\"keys:\", list(g.keys()))\n        print(\"gold_response:\", json.dumps(g.get(\"gold_response\"))[:400])\n",
+ "py_run": 34,
+ "turn": 40
+}

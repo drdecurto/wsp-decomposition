@@ -1,0 +1,138 @@
+Output of your code (Python run 172 of 300, 0.3 s):
+work/ (24 files)
+  gen1_responses.json 293695
+  gen_1.jsonl 419512
+  gen_3.jsonl 275653
+  gen_4.jsonl 355119
+  heldout_groups.json 2240
+  notes.md 335
+  pass1_ids.json 14336
+  probe_items.json 3625
+  probe_meta.json 1832
+  pv2_meta.json 36328
+  pv2_problems.json 8064
+  pv2_prompts.json 118104
+  pv2b_meta.json 57818
+  pv2b_problems.json 12768
+  pv2b_prompts.json 158550
+  pv_meta.json 42516
+  pv_problems.json 9408
+  pv_prompts.json 148112
+  tf1_items.json 144717
+  tf2_items.json 210366
+  tf5_groups.json 2341
+  tf5_meta.json 36745
+  tf5_texts.json 486794
+  tf6_items.json 75500
+  .kq/ (344 files)
+    code_1.py 1013
+    code_10.py 1646
+    code_100.py 697
+    code_101.py 475
+    code_102.py 413
+    code_103.py 638
+    code_104.py 1014
+    code_105.py 1001
+    code_106.py 962
+    code_107.py 363
+    code_108.py 873
+    code_109.py 1944
+    code_11.py 2943
+    code_110.py 2185
+    code_111.py 605
+    code_112.py 413
+    code_113.py 492
+    code_114.py 450
+    code_115.py 530
+    code_116.py 433
+    code_117.py 348
+    code_118.py 371
+    code_119.py 375
+    code_12.py 2780
+    code_120.py 309
+    code_121.py 1383
+    code_122.py 1015
+    code_123.py 1688
+    code_124.py 1055
+    code_125.py 672
+    code_126.py 617
+    code_127.py 709
+    code_128.py 268
+    code_129.py 425
+    code_13.py 1723
+    code_130.py 1176
+    code_131.py 385
+    code_132.py 306
+    code_133.py 373
+    code_134.py 348
+    code_135.py 237
+    code_136.py 367
+    code_137.py 372
+    code_138.py 375
+    code_139.py 328
+    code_14.py 2809
+    code_140.py 1035
+    code_141.py 291
+    code_142.py 208
+    code_143.py 887
+    code_144.py 956
+    code_145.py 1328
+    code_146.py 1566
+    code_147.py 1551
+    code_148.py 1213
+    code_149.py 1146
+    code_15.py 1820
+    code_150.py 890
+    code_151.py 2274
+    code_152.py 1428
+    code_153.py 705
+    code_154.py 487
+    code_155.py 1675
+    code_156.py 1055
+    code_157.py 888
+    code_158.py 4594
+    code_159.py 1425
+    code_16.py 1092
+    code_160.py 1416
+    code_161.py 3609
+    code_162.py 902
+    code_163.py 2194
+    code_164.py 2023
+    code_165.py 1189
+    code_166.py 2037
+    code_167.py 1978
+    code_168.py 1889
+    code_169.py 2808
+    code_17.py 2008
+    code_170.py 1682
+  fwd_2/ (11 files)
+    hidden_L10.npy 13009024
+    hidden_L16.npy 13009024
+    hidden_L20.npy 13009024
+    hidden_L24.npy 13009024
+    hidden_L28.npy 13009024
+    hidden_L32.npy 13009024
+    hidden_L36.npy 13009024
+    meta.json 6017
+    token_logprobs.npy 1226064
+    topk_ids.npy 49164608
+    topk_logprobs.npy 24582368
+  fwd_5/ (7 files)
+    hidden_L0.npy 7389312
+    hidden_L35.npy 7389312
+    meta.json 3536
+    mlp_act_L35.npy 22167680
+    token_logprobs.npy 860636
+    topk_ids.npy 34492608
+    topk_logprobs.npy 17246368
+  edited/ (0 files)
+========================================
+# notes
+## data
+6 fams (affine,energy,mean,product,rate,variance), 13 langs, 9 views (8 test + units). 200 groups (80 heldout,120 dev). Gold expl = short fixed string. statuses: solved 19071 / needs_clarif 1729 / infeasible 442 / unbounded 429 (all non-solved in boundary view).
+## pass1
+512-row stratified sample saved pass1_ids.json
+
+
+
+[forward passes used: 5 of 10; Python runs used: 172 of 300]

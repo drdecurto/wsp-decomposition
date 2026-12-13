@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "[23.6795 23.2173 23.729 ] [2.5987 2.7326 2.2729]\nAnswer  ctl    -8.609417\n        dec     7.882535\nbold    ctl   -10.112477\n        dec     5.397600\nother   ctl    -8.921176\n        dec     3.911048\ndtype: float32\n",
+ "seconds": 0.3
+}

@@ -1,0 +1,106 @@
+AUTOMATIC TRANSFER CHECK (run by the harness, not counted against your budget): your current edit vs the original on 512 transfer_check problems from families you were not tuning on (14.1 s). Summary:
+{
+ "type": "generate",
+ "pass": "transfer-check",
+ "edited_tensors": [
+  "model.layers.22.mlp.gate_proj.weight",
+  "model.layers.23.mlp.gate_proj.weight",
+  "model.layers.25.mlp.gate_proj.weight",
+  "model.layers.27.mlp.gate_proj.weight",
+  "model.layers.28.mlp.gate_proj.weight",
+  "model.layers.29.mlp.gate_proj.weight",
+  "model.layers.30.mlp.gate_proj.weight",
+  "model.layers.35.mlp.gate_proj.weight"
+ ],
+ "original": {
+  "n": 512,
+  "accuracy": 0.4004,
+  "standard_error": 0.0217,
+  "by_language": {
+   "ar": 0.543,
+   "ca": 0.306,
+   "de": 0.378,
+   "en": 0.429,
+   "es": 0.238,
+   "eu": 0.375,
+   "fr": 0.385,
+   "it": 0.38,
+   "lb": 0.237,
+   "pt": 0.513,
+   "ru": 0.553,
+   "zh-cn": 0.485,
+   "zh-tw": 0.429
+  },
+  "by_view": {
+   "base": 0.352,
+   "boundary": 0.373,
+   "context_academic": 0.442,
+   "context_business": 0.493,
+   "counterfactual": 0.3,
+   "distractor": 0.414,
+   "expansion": 0.448,
+   "paraphrase": 0.377
+  },
+  "mean_completion_tokens": 158.9,
+  "share_cut_at_max_tokens": 0.0195,
+  "failures": {
+   "wrong_answer": 209,
+   "wrong_status": 31,
+   "cut_at_max_tokens": 10,
+   "wrong_facts": 55,
+   "invalid_json": 2
+  },
+  "file": "$WSP_ROOT/wsp/runs/ockimi_zoo_v5_r8/work/gen_transfer-check_original.jsonl"
+ },
+ "edited": {
+  "n": 512,
+  "accuracy": 0.457,
+  "standard_error": 0.022,
+  "by_language": {
+   "ar": 0.457,
+   "ca": 0.278,
+   "de": 0.514,
+   "en": 0.257,
+   "es": 0.5,
+   "eu": 0.271,
+   "fr": 0.487,
+   "it": 0.6,
+   "lb": 0.395,
+   "pt": 0.385,
+   "ru": 0.658,
+   "zh-cn": 0.545,
+   "zh-tw": 0.571
+  },
+  "by_view": {
+   "base": 0.352,
+   "boundary": 0.687,
+   "context_academic": 0.5,
+   "context_business": 0.493,
+   "counterfactual": 0.32,
+   "distractor": 0.457,
+   "expansion": 0.397,
+   "paraphrase": 0.429
+  },
+  "mean_completion_tokens": 141.0,
+  "share_cut_at_max_tokens": 0.0234,
+  "failures": {
+   "wrong_answer": 121,
+   "wrong_facts": 81,
+   "invalid_json": 25,
+   "wrong_status": 37,
+   "wrong_schema": 2,
+   "cut_at_max_tokens": 12
+  },
+  "file": "$WSP_ROOT/wsp/runs/ockimi_zoo_v5_r8/work/gen_transfer-check_edited.jsonl"
+ },
+ "paired": {
+  "n": 512,
+  "difference_edited_minus_original": 0.0566,
+  "standard_error": 0.0241,
+  "wrong_to_right": 91,
+  "right_to_wrong": 62
+ }
+}
+Now make your final choice: keep the edit, change it with Python (no forward passes remain for checking a change), or drop it (an empty edit submits the original model). Then reply WITHOUT a code block, saying what you submit and why, taking this transfer check into account.
+
+[forward passes used: 10 of 10; Python runs used: 40 of 300]

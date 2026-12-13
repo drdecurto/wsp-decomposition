@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Check whether failures coincide with anomalous weights or concentrated outlier neurons that could be repaired directly.\nfor n,w in orig.items():\n if 'down_proj' in n:\n  im=np.unravel_index(np.argmax(w.abs().numpy()),w.shape)\n  print(n,'maxloc',im,'row rms',w[im[0]].square().mean().sqrt().item(),'col rms',w[:,im[1]].square().mean().sqrt().item())\n  col=w[:,im[1]].abs(); row=w[im[0]].abs()\n  print('col top',torch.topk(col,5).indices.tolist(),torch.topk(col,5).values.tolist(),'rowmax',row.max().item())\n# top outliers all down projections, plus extreme neuron activations observed\nfor l in range(36):\n n=f'model.layers.{l}.mlp.down_proj.weight'; w=load_original(n)\n mx=w.abs().max().item()\n if mx>1.0 or l in [34,35]:\n  loc=np.unravel_index(np.argmax(w.abs().numpy()),w.shape)\n  print('outlier',l,mx,loc)\n del w\nA=np.load(f2+'mlp_act_L35.npy')\n# per neuron max/rms at response answer positions and overall\nrms=np.sqrt(np.nanmean(A*A,axis=(0,1))); mx=np.nanmax(A,axis=(0,1))\nfor metric,name in [(rms,'rms'),(mx,'max')]:\n ix=np.argsort(metric)[-15:][::-1]\n print('act35',name,[(int(j),round(float(metric[j]),2)) for j in ix])\n",
+ "py_run": 14,
+ "turn": 17
+}

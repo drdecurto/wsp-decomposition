@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: Look at the projection of ALL layers' down_proj and o_proj deltas onto specific JSON key tokens: \"facts\", \"explanation\", \"status\", \"answer\", '{\"', '{\\n' to see how the zoo adapters change the starting key order!\ntarget_strs = ['facts', 'explanation', 'status', 'answer', '{\"', '{\\n', '  \"', '\":\"', '\":']\ntarget_ids = {s: tok.encode(s, add_special_tokens=False) for s in target_strs}\nprint(\"Target token IDs:\", target_ids)\n\n# Let's check what tokens start a JSON object in Qwen3-8B:\n# After `<|im_start|>assistant\\n</think>\\n\\n`, the model outputs `{` or `{\\n  \"` or `{\"`.\nfor i, r in enumerate(gen1[:5]):\n    ids = tok.encode(r['response'], add_special_tokens=False)[:15]\n    print(f\"gen1[{i}] first 15 tokens:\", [(t, tok.decode([t])) for t in ids])\n\nfor i in range(2):\n    g_resp = gold_map[gen1[i]['id']]['gold_response']\n    ids = tok.encode(g_resp, add_special_tokens=False)[:15]\n    print(f\"gold[{i}] first 15 tokens:\", [(t, tok.decode([t])) for t in ids])\n",
+ "py_run": 128,
+ "turn": 134
+}

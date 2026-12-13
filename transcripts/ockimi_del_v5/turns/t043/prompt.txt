@@ -1,0 +1,16 @@
+Output of your code (Python run 30 of 300, 0.9 s):
+decision top tokens Counter({'0': 21, '1': 15, '.': 14, '7': 7, '9': 6, '"\n': 6, '8': 4, '5': 4, '3': 4, '6': 3, '/': 2, '4': 1, '2': 1})
+by family col_0   "\n   .  /   0   1  2  3  4  5  6  7  8  9
+row_0                                             
+affine    4   3  0   0   2  0  4  1  0  3  6  4  6
+rate      2  11  2  21  13  1  0  0  4  0  1  0  0
+act stats (120, 12288) [-96.5     -3.4062   0.0018   3.1094 156.    ] nonzero 1.0
+<cell>:32: UserWarning: The use of `x.T` on tensors of dimension other than 2 to reverse their shape is deprecated and it will throw an error in a future release. Consider `x.mT` to transpose batches of matrices or `x.permute(*torch.arange(x.ndim - 1, -1, -1))` to reverse the dimensions of a tensor. (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/native/TensorShape.cpp:4314.)
+Traceback (most recent call last):
+  File "$WSP_ROOT/wsp/h/kernel_server.py", line 186, in run_cell
+    exec(compile(tree, "<cell>", "exec"), G)
+  File "<cell>", line 32, in <module>
+RuntimeError: size mismatch, got input (4096), mat (4096x12288), vec (4096)
+
+
+[forward passes used: 5 of 10; Python runs used: 30 of 300]

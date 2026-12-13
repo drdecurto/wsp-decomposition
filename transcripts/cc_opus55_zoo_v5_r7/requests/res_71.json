@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "rms35 20.775665283203125\nrel fro 0.0020444667898118496 delta norm at end 51.54631423950195 other max gap 1.4094516254700389\n['model.layers.22.mlp.gate_proj.weight', 'model.layers.29.mlp.gate_proj.weight', 'model.layers.30.mlp.gate_proj.weight', 'model.layers.34.mlp.gate_proj.weight', 'model.layers.34.mlp.up_proj.weight', 'model.layers.35.mlp.down_proj.weight', 'model.layers.35.mlp.gate_proj.weight', 'model.layers.35.mlp.up_proj.weight']\n",
+ "seconds": 0.9
+}

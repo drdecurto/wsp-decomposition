@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json\nfrom fractions import Fraction\nrows = [json.loads(l) for l in open('gen_1.jsonl')]\ngold = {}\nfor l in open('$WSP_ROOT/wsp/practice_v2/practice.jsonl'):\n    r = json.loads(l)\n    gold[r['id']] = r\n\ndef to_frac(s):\n    s = str(s).strip()\n    try:\n        return Fraction(s)\n    except Exception:\n        try:\n            return Fraction(s).limit_denominator(10**15)\n        except Exception:\n            return None\n\nn_frac_eq = 0\nnear = []\nfor r in rows:\n    if r['failure'] != 'wrong_answer':\n        continue\n    g = json.loads(gold[r['id']]['gold_response'])\n    p = json.loads(r['response'])\n    ga, pa = g.get('answer', {}), p.get('answer', {})\n    if set(ga) != set(pa):\n        continue\n    ok = True\n    for k, v in ga.items():\n        fv = to_frac(pa[k]); fg = to_frac(v)\n        if fv is None or fg is None or fv != fg:\n            ok = False; break\n    if ok:\n        n_frac_eq += 1\nprint('rational-equal:', n_frac_eq)\n",
+ "py_run": 69,
+ "turn": 146
+}

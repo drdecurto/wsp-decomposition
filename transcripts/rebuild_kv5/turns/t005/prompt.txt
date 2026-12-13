@@ -1,0 +1,97 @@
+Output of your code (Python run 4 of 300, 5.1 s):
+[
+  {
+    "tensor": "model.layers.22.mlp.gate_proj.weight",
+    "shape": [
+      12288,
+      4096
+    ],
+    "dtype": "torch.float32",
+    "delta_fro": 6.262274742126465,
+    "relative_percent": 3.3822052478790283,
+    "finite": true
+  },
+  {
+    "tensor": "model.layers.23.mlp.gate_proj.weight",
+    "shape": [
+      12288,
+      4096
+    ],
+    "dtype": "torch.float32",
+    "delta_fro": 5.4552202224731445,
+    "relative_percent": 2.8880276679992676,
+    "finite": true
+  },
+  {
+    "tensor": "model.layers.24.mlp.gate_proj.weight",
+    "shape": [
+      12288,
+      4096
+    ],
+    "dtype": "torch.float32",
+    "delta_fro": 5.144218921661377,
+    "relative_percent": 2.6859118938446045,
+    "finite": true
+  },
+  {
+    "tensor": "model.layers.25.mlp.gate_proj.weight",
+    "shape": [
+      12288,
+      4096
+    ],
+    "dtype": "torch.float32",
+    "delta_fro": 5.839202880859375,
+    "relative_percent": 3.0200045108795166,
+    "finite": true
+  },
+  {
+    "tensor": "model.layers.26.mlp.gate_proj.weight",
+    "shape": [
+      12288,
+      4096
+    ],
+    "dtype": "torch.float32",
+    "delta_fro": 5.454908847808838,
+    "relative_percent": 2.810485363006592,
+    "finite": true
+  },
+  {
+    "tensor": "model.layers.27.mlp.gate_proj.weight",
+    "shape": [
+      12288,
+      4096
+    ],
+    "dtype": "torch.float32",
+    "delta_fro": 5.521872043609619,
+    "relative_percent": 2.848189353942871,
+    "finite": true
+  },
+  {
+    "tensor": "model.layers.28.mlp.gate_proj.weight",
+    "shape": [
+      12288,
+      4096
+    ],
+    "dtype": "torch.float32",
+    "delta_fro": 5.5061750411987305,
+    "relative_percent": 2.8558197021484375,
+    "finite": true
+  },
+  {
+    "tensor": "model.layers.29.mlp.gate_proj.weight",
+    "shape": [
+      12288,
+      4096
+    ],
+    "dtype": "torch.float32",
+    "delta_fro": 6.492129802703857,
+    "relative_percent": 3.367098569869995,
+    "finite": true
+  }
+]
+relative range 2.6859118938446045 3.3822052478790283
+work entries ['.kq', 'edited']
+notes and backup complete; edited count: 8
+
+
+[forward passes used: 0 of 3; Python runs used: 4 of 300]

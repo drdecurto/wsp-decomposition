@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "== gen_1.jsonl\nlines 400\n['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens', 'response']\n== gen_2_original.jsonl\nlines 100\n['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens', 'response']\n",
+ "seconds": 0.6
+}

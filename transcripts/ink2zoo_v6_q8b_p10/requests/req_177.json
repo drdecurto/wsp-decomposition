@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json\nfrom fractions import Fraction\nrows=[json.loads(l) for l in open('gen_1.jsonl')]\nprac={r['id']:r for r in (json.loads(l) for l in open('$WSP_ROOT/wsp/practice_v2/practice.jsonl'))}\nwa=[r for r in rows if r['failure']=='wrong_answer']\napprox=0; nexact=0; unparseable=0; notclose=0\nfor r in wa:\n    gold=json.loads(prac[r['id']]['gold_response'])\n    resp=json.loads(r['response'])\n    ga=gold['answer']; ra=resp.get('answer',{})\n    if list(ga.keys())!=list(ra.keys()): notclose+=1; continue\n    ok=True\n    for k in ga:\n        try:\n            gv=Fraction(str(ga[k])); rv=Fraction(str(ra[k]))\n        except Exception:\n            unparseable+=1; ok=False; break\n        if gv==rv: nexact+=1; ok=False; break\n        if abs(float(gv)-float(rv))/max(1.0,abs(float(gv))) < 1e-3:\n            approx+=1; ok=False; break\n        else:\n            notclose+=1; ok=False; break\nprint('approx', approx, 'notclose', notclose, 'nexact', nexact, 'unparseable', unparseable)\n",
+ "py_run": 175,
+ "turn": 205
+}

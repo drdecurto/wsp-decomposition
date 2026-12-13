@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json, os\nrun_dir = \"$WSP_ROOT/wsp/runs/ink_v5_q8b_p10/work\"\nfor name in [\"edit_info.json\",\"edit_info30.json\"]:\n    with open(os.path.join(run_dir, name)) as f:\n        data = json.load(f)\n    print(name, data)\n",
+ "py_run": 97,
+ "turn": 125
+}

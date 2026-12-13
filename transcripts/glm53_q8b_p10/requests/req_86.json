@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json\n\nW = \"$WSP_ROOT/wsp/runs/glm53_q8b_p10/work\"\n\nprint(\"=== sample_ids.json ===\")\nprint(open(W + \"/sample_ids.json\").read()[:3000])\n\nprint(\"\\n=== set_a.json (first 2000 chars) ===\")\nprint(open(W + \"/set_a.json\").read()[:2000])\n\nprint(\"\\n=== gen_1.jsonl (first row) ===\")\nwith open(W + \"/gen_1.jsonl\") as f:\n    rows = [json.loads(l) for l in f]\nprint(\"rows:\", len(rows))\nprint(\"row keys:\", sorted(rows[0].keys()))\nprint(json.dumps(rows[0], ensure_ascii=False)[:2000])\n",
+ "py_run": 83,
+ "turn": 140
+}

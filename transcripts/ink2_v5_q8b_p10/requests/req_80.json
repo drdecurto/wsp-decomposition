@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json\nprint(open('tf_items.json').read()[:500])\nprint(json.load(open('fwd_2/meta.json')))\n",
+ "py_run": 78,
+ "turn": 251
+}

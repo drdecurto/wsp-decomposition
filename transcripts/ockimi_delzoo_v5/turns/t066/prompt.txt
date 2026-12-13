@@ -1,0 +1,25 @@
+Output of your code (Python run 56 of 300, 0.6 s):
+E -1 types [(('decimal', 'decimal'), 58), (('integer', 'integer'), 22), (('fraction', 'fraction'), 11), (('empty', 'empty'), 10), (('integer', 'decimal'), 7), (('decimal', 'fraction'), 5), (('integer', 'fraction'), 4), (('decimal', 'integer'), 3), (('decimal', 'invalid'), 3), (('invalid', 'decimal'), 2), (('invalid', 'fraction'), 2), (('integer', 'invalid'), 1)]
+family correctness {'variance': (0, 0, 19), 'affine': (7, 8, 16), 'rate': (1, 1, 16), 'mean': (0, 0, 19), 'product': (0, 0, 26), 'energy': (0, 0, 32)}
+E 0.5 types [(('decimal', 'decimal'), 66), (('integer', 'integer'), 31), (('empty', 'empty'), 10), (('fraction', 'fraction'), 9), (('decimal', 'integer'), 3), (('integer', 'decimal'), 2), (('invalid', 'invalid'), 2), (('invalid', 'decimal'), 1), (('integer', 'invalid'), 1), (('fraction', 'decimal'), 1), (('fraction', 'integer'), 1), (('invalid', 'integer'), 1)]
+family correctness {'variance': (0, 0, 19), 'affine': (7, 7, 16), 'rate': (1, 1, 16), 'mean': (0, 0, 19), 'product': (0, 0, 26), 'energy': (0, 0, 32)}
+E 1 types [(('decimal', 'decimal'), 59), (('integer', 'integer'), 29), (('empty', 'empty'), 10), (('decimal', 'integer'), 9), (('fraction', 'fraction'), 7), (('integer', 'decimal'), 5), (('invalid', 'integer'), 3), (('fraction', 'decimal'), 2), (('fraction', 'integer'), 2), (('decimal', 'invalid'), 1), (('invalid', 'invalid'), 1)]
+family correctness {'variance': (0, 0, 19), 'affine': (7, 5, 16), 'rate': (1, 1, 16), 'mean': (0, 0, 19), 'product': (0, 0, 26), 'energy': (0, 0, 32)}
+E 2 types [(('decimal', 'decimal'), 32), (('decimal', 'integer'), 28), (('integer', 'integer'), 25), (('decimal', 'invalid'), 9), (('empty', 'empty'), 9), (('fraction', 'fraction'), 9), (('integer', 'decimal'), 5), (('integer', 'invalid'), 4), (('fraction', 'integer'), 2), (('invalid', 'decimal'), 2), (('empty', 'invalid'), 1), (('invalid', 'integer'), 1)]
+family correctness {'variance': (0, 0, 19), 'affine': (7, 7, 16), 'rate': (1, 1, 16), 'mean': (0, 0, 19), 'product': (0, 0, 26), 'energy': (0, 0, 32)}
+E 4 types [(('decimal', 'invalid'), 69), (('integer', 'invalid'), 34), (('fraction', 'invalid'), 11), (('empty', 'invalid'), 10), (('invalid', 'invalid'), 4)]
+family correctness {'variance': (0, 0, 19), 'affine': (7, 0, 16), 'rate': (1, 0, 16), 'mean': (0, 0, 19), 'product': (0, 0, 26), 'energy': (0, 0, 32)}
+
+TF item structures
+tf_format_items.json 16 [{'id': 'fc11768ff18a9792bf8a17d3', 'completion': '{"answer":{"speed_kmh":"1777/3"},"explanation":"??????????????","facts":{"distance_km":"5331","duration_h":"9"},"status":"solved"}'}, {'id': 'fc11768ff18a9792bf8a17d3', 'completion': '{"answer":{"speed_kmh":"592.333333333"},"explanation":"??????????????","facts":{"distance_km":"5331","duration_h":"9"},"status":"solved"}'}]
+tf_actual_gold_items.json 16 [{'id': 'fc11768ff18a9792bf8a17d3', 'completion': '{"answer":{"speed_kmh":"1777/3"},"explanation":"??????????????","facts":{"distance_km":"5331","duration_h":"9"},"status":"solved"}'}, {'id': 'fc11768ff18a9792bf8a17d3', 'completion': '{\n  "status": "solved",\n  "answer": {\n    "speed_kmh": "593"\n  },\n  "facts": {\n    "distance_km": "5331",\n    "duration_h": "9"\n  },\n  "explanation": "????????????????? 5331 ?? ? 9 ?? = 593 ??/???"\n}'}]
+tf_controlled_items.json 16 [{'id': 'fc11768ff18a9792bf8a17d3', 'completion': '{\n  "status": "solved",\n  "answer": {"speed_kmh":"1777/3"},\n  "facts": {\n    "distance_km": "5331",\n    "duration_h": "9"\n  },\n  "explanation": "????????????????? 5331 ?? ? 9 ?? = 593 ??/???"\n}'}, {'id': 'fc11768ff18a9792bf8a17d3', 'completion': '{\n  "status": "solved",\n  "answer": {\n    "speed_kmh": "593"\n  },\n  "facts": {\n    "distance_km": "5331",\n    "duration_h": "9"\n  },\n  "explanation": "????????????????? 5331 ?? ? 9 ?? = 593 ??/???"\n}'}]
+tfval_items.json 128 [{'id': '94d4c0ff8a1009725555dda6', 'completion': 'gold'}, {'id': '94d4c0ff8a1009725555dda6', 'completion': '{\n  "status": "solved",\n  "answer": {\n    "variance": "114331.33333333333"\n  },\n  "facts": {\n    "a": 1948,\n    "b": 33,\n    "c": 6,\n    "convention": "population"\n  },\n  "explanation": "The variance is calculated using the population formula, which divides by n. The mean of the data set is (1948 + 33 + 6)/3 = 655.6666666666667. The squared differences from the mean are (1948 - 655.6666666666667)^2, (33 - 655.6666666666667)^2, and (6 - 655.6666666666667)^2. The sum of these squared differences is 343000. The variance is 343000 / 3 = 114333.33333333333."\n}'}]
+
+FWD META
+fwd_2 16 [249, 256, 258, 265, 250, 257, 285, 286, 288, 294, 285, 307, 278, 284, 246, 253] all
+fwd_4 16 [249, 298, 290, 349, 247, 319, 235, 289, 272, 331, 281, 347, 284, 337, 285, 350] all
+tok dot/slash [('/', [14]), ('.', [13]), (' / ', [608, 220]), (' . ', [659, 220]), ('/36', [14, 18, 21]), ('.388', [13, 18, 23, 23])]
+
+
+[forward passes used: 7 of 10; Python runs used: 56 of 300]

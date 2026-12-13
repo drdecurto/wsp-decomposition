@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "rlimits (236223201280, 236223201280) (-1, -1) (-1, -1)\nstatus ['VmPeak:\\t230488744 kB', 'VmSize:\\t222655248 kB', 'VmLck:\\t       0 kB', 'VmPin:\\t       0 kB', 'VmHWM:\\t23271412 kB', 'VmRSS:\\t21201384 kB', 'RssAnon:\\t21033064 kB', 'RssFile:\\t  168320 kB', 'RssShmem:\\t       0 kB', 'VmData:\\t218898176 kB', 'VmStk:\\t     180 kB', 'VmExe:\\t    2336 kB', 'VmLib:\\t 1817208 kB', 'VmPTE:\\t   44800 kB', 'VmSwap:\\t       0 kB']\ncgroup max na\nTraceback (most recent call last):\n  File \"$WSP_ROOT/wsp/h/kernel_server.py\", line 188, in run_cell\n    val = eval(compile(last, \"<cell>\", \"eval\"), G)\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<cell>\", line 13, in <module>\n  File \"<string>\", line 20, in load_original\nNameError: name 'safe_open' is not defined\n",
+ "seconds": 0.6
+}

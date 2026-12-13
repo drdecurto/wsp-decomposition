@@ -1,0 +1,11 @@
+Output of your code (Python run 20 of 300, 0.9 s):
+torch.Size([4096, 12288])
+['model.layers.16.mlp.down_proj.weight'] 1.1715682744979858 185.7312469482422
+Traceback (most recent call last):
+  File "$WSP_ROOT/wsp/h/kernel_server.py", line 160, in run_cell
+    exec(compile(tree, "<cell>", "exec"), G)
+  File "<cell>", line 8, in <module>
+AttributeError: 'numpy.ndarray' object has no attribute 'group_id'
+
+
+[forward passes used: 2 of 10; Python runs used: 20 of 300]

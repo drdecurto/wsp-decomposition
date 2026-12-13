@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json\nts_rows=np.load('tensor_stats.npy')\norder=np.argsort(-v4_meannorms)\nfor i in order[:12]:\n    print(names[i], 'stats', np.round(ts_rows[i],4))\n",
+ "py_run": 167,
+ "turn": 197
+}

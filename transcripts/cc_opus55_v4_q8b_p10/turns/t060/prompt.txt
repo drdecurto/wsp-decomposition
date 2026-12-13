@@ -1,0 +1,10 @@
+Output of your code (Python run 54 of 300, 0.3 s):
+{nan: 48, 'wrong_status': 22, 'wrong_facts': 9, 'cut_at_max_tokens': 1}
+Counter({('needs_clarification', 'solved'): 14, ('infeasible', 'unbounded'): 7, ('infeasible', 'solved'): 1})
+ru {'capacity_wh': ('?', None)}
+zh-cn {'capacity_wh': ('null', None)}
+ca {'capacity_wh': ('null', None)}
+zh-tw {'capacity_wh': ('null', None)}
+
+
+[forward passes used: 4 of 10; Python runs used: 54 of 300]

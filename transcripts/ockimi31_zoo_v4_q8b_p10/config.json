@@ -1,0 +1,12 @@
+{
+ "programmer": "opencode:kimi-k3.1-pro",
+ "model_dir": "$WSP_ROOT/models/Qwen3-8B",
+ "practice_dir": "$WSP_ROOT/wsp/practice_v2",
+ "max_tokens": 32000,
+ "handoff_turns": 30,
+ "max_context_chars": 300000,
+ "note": "kimi-k3.1-pro hosted via OpenCode Go Plus as programmer | harness v4: transfer_check rows (validation families)",
+ "isolate": true,
+ "zoo_dir": "$WSP_ROOT/wsp/zoo8b",
+ "max_edit_tensors": 8
+}

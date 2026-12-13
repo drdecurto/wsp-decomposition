@@ -1,0 +1,6 @@
+Output of your code (Python run 52 of 300, 0.9 s):
+['model.layers.12.mlp.down_proj.weight'] col norm 1.116537094116211 add norm 7.2212371826171875 rel tensor 0.03821535408496857
+['integer', 'ForResource', ' Chili', '???', '?', 'CharCode', '/OR', '-horizontal', ' lattice', ' geomet', '??', '??', ' ann', ' giants', ' deg']
+
+
+[forward passes used: 6 of 10; Python runs used: 52 of 300]

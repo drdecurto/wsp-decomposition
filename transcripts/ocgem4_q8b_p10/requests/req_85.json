@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: Load `utils.py` via `exec(open(\"utils.py\").read())` and write `notes.md` so we have a persistent record.\nexec(open(\"utils.py\").read())\nprint(\"Loaded utils.py via exec! gen1:\", len(gen1), \"practice:\", len(practice_by_id))\n",
+ "py_run": 84,
+ "turn": 89
+}

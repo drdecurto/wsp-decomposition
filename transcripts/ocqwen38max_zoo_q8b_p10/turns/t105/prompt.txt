@@ -1,0 +1,17 @@
+Output of your code (Python run 98 of 300, 0.6 s):
+======================================================================
+lang ca view paraphrase orig_fail wrong_answer s3_fail wrong_answer
+GOLD: {"answer":{"mean":"100192/59"},"explanation":"El resultat s'obt? de les dades i les restriccions indicades.","facts":{"a":"1756","b":"50","weight_a":"57","weight_b":"2"},"status":"solved"}
+ORIG: {   "status": "solved",   "answer": {     "mean": "500.0"   },   "facts": {     "a": "1756",     "b": "50",     "weight_a": "57",     "weight_b": "2"   },   "explanation": "La mitjana ponderada es cal
+S3  : {"facts":{"a":1756,"b":50,"weight_a":57,"weight_b":2},"explanation":"mean = (a*weight_a + b*weight_b)/(weight_a + weight_b) = (1756*57 + 50*2)/(57 + 2) = (100692 + 100)/59 = 100792/59 = 1710.033898305
+
+orig fraction answers: (11, 115) s3 fraction answers: (8, 64)
+
+s3 invalid_json count 34
+--- de base rate
+{"facts":{"distance_km":"5330","duration_h":"9"},"explanation":"Die Durchschnittsgeschwindigkeit wird berechnet, indem die zur?ckgelegte Strecke durch die ben?tigte Zeit geteilt wird. Die Einheit ist km/h.","status":"solved","answer":{"speed_kmh":"592.2222222222222"}}}
+--- en base energy
+{"facts":{"capacity_wh":"3360","watts":"29","efficiency":"4/5"},"status":"solved","explanation":"The usable capacity is calculated by multiplying the battery capacity by the usable fraction. Then, the operating hours are obtained by dividing the usable capacity by the constant load. The usable capac
+
+
+[forward passes used: 5 of 10; Python runs used: 98 of 300]

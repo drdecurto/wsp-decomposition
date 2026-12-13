@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Survey all tensor statistics for anomalies (sabotage hunt)\nimport torch, numpy as np, json, math\nwork = '$WSP_ROOT/wsp/runs/ink2_v5_q8b_p10/work'\nprint('NAMES type:', type(NAMES), len(NAMES))\nprint(NAMES[:50])\n",
+ "py_run": 156,
+ "turn": 345
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Read out_227..231 fully: the fwd_6 per-tag decision analysis and the fixable-set quantification\nimport json\nW='$WSP_ROOT/wsp/runs/ocglm53_q8b_p10/work'\nfor n in range(222,232):\n    try:\n        d=json.load(open(W+'/.kq/out_%d.json'%n))\n        s=str(d.get('out'))\n        print('='*25,'out_%d'%n, len(s))\n        print(s[:4200])\n    except Exception as e:\n        print('out_%d ERR'%n, e)\n",
+ "py_run": 236,
+ "turn": 271
+}

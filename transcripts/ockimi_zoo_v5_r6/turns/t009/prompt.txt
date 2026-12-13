@@ -1,0 +1,66 @@
+Output of your code (Python run 6 of 300, 0.3 s):
+Counter({'status_ok': 472, 'answer_bad': 437, 'facts_ok': 298, 'facts_bad': 201, 'answer_ok': 62, 'answer_equiv_string_mismatch': 37, 'status_bad': 27, 'parse_fail': 13, 'keys': 1})
+
+ answer
+('affine', 'distractor', {'x': '412'}, {'x': '17632/43'})
+('mean', 'counterfactual', {'mean': '778/1'}, {'mean': '28166/37'})
+('product', 'boundary', {'x': '949', 'y': '949', 'maximum': '900600100'}, {})
+('energy', 'counterfactual', {'hours': '169.84615384615384'}, {'hours': '1356/5'})
+('energy', 'base', {'hours': '320'}, {'hours': '1288/11'})
+
+ facts
+('mean', 'counterfactual', {'a': 782, 'b': 14, 'weight_a': 72, 'weight_b': 2}, {'a': '782', 'b': '14', 'weight_a': '72', 'weight_b': '2'})
+('energy', 'context_business', {'capacity_wh': 18390, 'watts': 47, 'efficiency': 0.8}, {'capacity_wh': '18390', 'efficiency': '4/5', 'watts': '47'})
+('mean', 'context_business', {'a': 728, 'b': 18, 'weight_a': 19, 'weight_b': 2}, {'a': '728', 'b': '18', 'weight_a': '19', 'weight_b': '2'})
+('energy', 'units', {'capacity_wh': '171/20', 'watts': 32, 'efficiency': '4/5'}, {'capacity_wh': '8550', 'efficiency': '4/5', 'watts': '32'})
+('product', 'paraphrase', {'total': 'x + y = 837', 'domain': 'nonnegative'}, {'domain': 'nonnegative', 'total': '837'})
+
+ status
+('product', 'boundary', 'solved', 'unbounded')
+('affine', 'boundary', 'unbounded', 'infeasible')
+('affine', 'boundary', 'unbounded', 'infeasible')
+('affine', 'boundary', 'solved', 'infeasible')
+('mean', 'distractor', 'needs_clarification', 'solved')
+
+Representative failures by family
+
+ affine en distractor wrong_answer
+PROMPT Solve a*x=b over the reals: a=43, b=17632. Return a unique x, or identify that no unique solution is determined. This exercise is printed on blue paper; its color does not affect the quantities. JSON answer keys: x. JSON facts keys: a, b. Canonical facts units: km, h, Wh, W. Missing facts: null.
+RESP {   "status": "solved",   "answer": {     "x": "412"   },   "facts": {     "a": "43",     "b": "17632"   },   "explanation": "The equation a*x = b can be solved for x by dividing both sides by a. Given a = 43 and b = 17632, x = b / a = 17632 / 43 = 412." }
+GOLD {"answer":{"x":"17632/43"},"explanation":"The result follows from the stated data and constraints.","facts":{"a":"43","b":"17632"},"status":"solved"}
+
+ mean zh-cn counterfactual wrong_answer
+PROMPT ?? a=782??? 72?? b=14??? 2???????? JSON answer keys: mean. JSON facts keys: a, b, weight_a, weight_b. Canonical facts units: km, h, Wh, W. Missing facts: null.
+RESP {   "status": "solved",   "answer": {     "mean": "778/1"   },   "facts": {     "a": 782,     "b": 14,     "weight_a": 72,     "weight_b": 2   },   "explanation": "??????????? (a * weight_a + b * weight_b) / (weight_a + weight_b)?????? (782 * 72 + 14 * 2) / (72 + 2) = (56304 + 28) / 74 = 56332 / 74 = 778/1?" }
+GOLD {"answer":{"mean":"28166/37"},"explanation":"??????????????","facts":{"a":"782","b":"14","weight_a":"72","weight_b":"2"},"status":"solved"}
+
+ energy ru base cut_at_max_tokens
+PROMPT ??????????? ????? 8550 Wh, ???????????? ???? 4/5 ? ?????????? ???????? 32 W. ??????? ????? ?????? ? ?????. JSON answer keys: hours. JSON facts keys: capacity_wh, watts, efficiency. Canonical facts units: km, h, Wh, W. Missing facts: null.
+RESP {   "status": "solved",   "answer": {     "hours": "102"   },   "facts": {     "capacity_wh": "8550",     "watts": "32",     "efficiency": "4/5"   },   "explanation": "????? ??????? ???????????? 8550 Wh, ????????????? 4/5, ??????, ????????? ??????? ?????????? 8550 * 4/5 = 6840 Wh. ??? ?????????? ???????? 32 W ????? ?????? ????? 6840 / 32 = 213.75 ?????. ??, ????????, ??????? ? ????, ??? 4/5 ? ??? ???? ???????????? ???????, ? ????? ????? ?????? ????? 8550 / 32 = 267.1875 ?????. ??????, ???? 4/5 ? ??? ????????????? ?????????????? ???????, ?? ????? ?????? ????? 6840 / 32 = 213.75 ?????. ? ?????? 
+GOLD {"answer":{"hours":"855/4"},"explanation":"????????? ??????? ?? ????????? ?????? ? ???????????.","facts":{"capacity_wh":"8550","efficiency":"4/5","watts":"32"},"status":"solved"}
+
+ product es boundary wrong_status
+PROMPT Maximiza x*x*y sujeto a x+y=1898. Dominio: real. nonnegative significa x,y>=0; real permite cualquier x,y real. Devuelve x, y y maximum si existe m?ximo finito. JSON answer keys: x, y, maximum. JSON facts keys: total, domain. Canonical facts units: km, h, Wh, W. Missing facts: null.
+RESP {   "status": "solved",   "answer": {     "x": "949",     "y": "949",     "maximum": "900600100"   },   "facts": {     "total": "1898",     "domain": "real"   },   "explanation": "Se maximiza la funci?n x*x*y con la restricci?n x + y = 1898. Al sustituir y = 1898 - x en la funci?n, se obtiene una funci?n cuadr?tica en x, que se maximiza en el v?rtice. El valor m?ximo se alcanza cuando x = y = 949, lo que da como resultado un valor m?ximo de 900600100." }
+GOLD {"answer":{},"explanation":"Con variables reales sin restricci?n de signo, el objetivo crece sin cota superior finita.","facts":{"domain":"real","total":"1898"},"status":"unbounded"}
+
+ variance zh-cn paraphrase wrong_answer
+PROMPT ??????????????? [1503, 22, 29] ???????population?population ?? n?sample ?? n-1???????????????? JSON answer keys: variance. JSON facts keys: a, b, c, convention. Canonical facts units: km, h, Wh, W. Missing facts: null.
+RESP {   "status": "solved",   "answer": {     "variance": "1230.6666666666666"   },   "facts": {     "a": "1503",     "b": "22",     "c": "29",     "convention": "population"   },   "explanation": "??????????????????????????????????????????????????? population????? n?" }
+GOLD {"answer":{"variance":"1455362/3"},"explanation":"??????????????","facts":{"a":"1503","b":"22","c":"29","convention":"population"},"status":"solved"}
+
+ rate eu distractor wrong_answer
+PROMPT Tren batek 6050 km egiten ditu 37 ordutan. Kalkulatu bere batez besteko abiadura km/h-tan. Ariketa hau paper urdinean inprimatuta dago; koloreak ez die kantitateei eragiten. JSON answer keys: speed_kmh. JSON facts keys: distance_km, duration_h. Canonical facts units: km, h, Wh, W. Missing facts: null.
+RESP {   "status": "solved",   "answer": {     "speed_kmh": 163.5135135135135   },   "facts": {     "distance_km": 6050,     "duration_h": 37   },   "explanation": "Batez besteko abiadura kalkulatzeko, distantzia zehaztu behar da km-tan eta denbora ordu-tan. Abiadura honela kalkulatzen da: abiadura = distantzia / denbora. 6050 km / 37 ordu = 163,5135135135135 km/h." }
+GOLD {"answer":{"speed_kmh":"6050/37"},"explanation":"Emaitza adierazitako datu eta murrizketetatik ondorioztatzen da.","facts":{"distance_km":"6050","duration_h":"37"},"status":"solved"}
+
+field exact by family
+affine {'n': 73, 'status': 66, 'facts': 49, 'answer': 21}
+mean {'n': 78, 'status': 71, 'facts': 44, 'answer': 3}
+product {'n': 84, 'status': 74, 'facts': 27, 'answer': 1}
+energy {'n': 96, 'status': 96, 'facts': 60, 'answer': 11}
+variance {'n': 89, 'status': 86, 'facts': 55, 'answer': 12}
+rate {'n': 79, 'status': 79, 'facts': 63, 'answer': 14}
+
+
+[forward passes used: 1 of 10; Python runs used: 6 of 300]

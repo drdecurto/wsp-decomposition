@@ -1,0 +1,24 @@
+Output of your code (Python run 16 of 300, 0.6 s):
+token_logprobs[i, t] = log p(token t+1 | tokens <= t) (length n-1); topk_*[i, t] = top-k next tokens after position t, for every position t < n incl. the last; right-padded
+count    640.000000
+mean     -20.569779
+std        1.530558
+min      -28.688053
+25%      -20.000000
+50%      -20.000000
+75%      -20.000000
+max      -19.825939
+Name: lp_first, dtype: float64
+0.0
+fam
+affine      0.0
+energy      0.0
+mean        0.0
+product     0.0
+rate        0.0
+variance    0.0
+dtype: float64
+{'??': 624, '?': 16}
+
+
+[forward passes used: 2 of 10; Python runs used: 16 of 300]

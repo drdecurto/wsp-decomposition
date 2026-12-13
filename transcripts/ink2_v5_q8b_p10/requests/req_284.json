@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json, os\nimport numpy as np\nwd = os.getcwd()\ntmpl = tok.chat_template\nprint(tmpl)\n",
+ "py_run": 282,
+ "turn": 535
+}

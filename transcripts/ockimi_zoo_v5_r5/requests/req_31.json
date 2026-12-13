@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: the 2x mid-MLP edit improves exact-answer/status behavior rather than merely changing JSON syntax; inspect paired flips and failure mechanisms.\nimport json, os, glob, collections, math\nW='$WSP_ROOT/wsp/runs/ockimi_zoo_v5_r5/work'\ndef rd(p):\n    return [json.loads(x) for x in open(p)]\no=rd(W+'/gen_6_original.jsonl'); s2=rd(W+'/gen_6_s2.jsonl'); s3=rd(W+'/gen_6_s3.jsonl')\nprint('keys',o[0].keys())\nfor a,b in zip(o,s2):\n    if a.get('correct')!=b.get('correct'):\n        print('\\nFLIP',a.get('id'),a.get('language'),a.get('view'),a.get('correct'),'->',b.get('correct'))\n        print('O',str(a.get('text',''))[-500:])\n        print('E',str(b.get('text',''))[-500:])\nprint('\\nOutput lengths/forms:')\nfor name,rows in [('o',o),('s2',s2),('s3',s3)]:\n    print(name,'correct',sum(r.get('correct',False) for r in rows),'mean chars',sum(len(r.get('text','')) for r in rows)/len(rows))\n    print(collections.Counter(r.get('failure') for r in rows))\nprint('work files', [os.path.basename(x) for x in glob.glob(W+'/*')][:30])\n",
+ "py_run": 25,
+ "turn": 31
+}

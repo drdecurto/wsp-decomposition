@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: the positive mid-layer dose response repairs a specific fact/answer mechanism, while schema regressions determine the safest strength for final confirmation.\nG9={s:[json.loads(x) for x in open(f'gen_9_s{s}.jsonl')] for s in ['0.5','1','2','4']}\nO9=[json.loads(x) for x in open('gen_9_original.jsonl')]\nfor s,gs in G9.items():\n print('\\nSTRENGTH',s)\n for o,g in zip(O9,gs):\n  if o['correct']!=g['correct']:\n   r=rows[o['id']]\n   print(o['id'],r['family'],r['language'],r['view'],'orig',o['correct'],o['failure'],'edit',g['correct'],g['failure'])\n   print(' O',o['response'][:300].replace('\\n',' '))\n   print(' E',g['response'][:300].replace('\\n',' '))\n   print(' G',r['gold_response'][:300])\n# candidate7 failure transitions regardless correctness at s2\nprint('\\ns2 changes in failure labels',collections.Counter((o['failure'],g['failure']) for o,g in zip(O9,G9['2']) if o['failure']!=g['failure']))\n# save candidate7 backup and scale to strength2\nshutil.copytree('edited','cand7_rank1_strength1',dirs_exist_ok=True)\nfor n in edited():\n o=load_original(n); e=load(n); save_edit(n,o+2*(e-o))\nprint('saved strength2',[(n,float(((load(n)-load_original(n)).norm()/load_original(n).norm()))) for n in edited()])\n",
+ "py_run": 26,
+ "turn": 40
+}

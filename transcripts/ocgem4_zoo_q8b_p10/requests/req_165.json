@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: Look at boundary view in gen1:\n# - In energy (9/10), rate (6/11), variance (10/11), the base model ALREADY got `status: \"needs_clarification\"` and `answer: {}` RIGHT! It ONLY failed `wrong_facts` because it wrote `\"?\"` instead of `null` (or unquoted ints instead of strings? Wait: does the grader compare facts as exact rationals or strings? Let's check!).\n# Let's check why `wrong_facts` happened in all 64 cases of `wrong_facts` in `gen1`!\n\nwrong_facts_rows = [r for r in gen1 if r[\"failure\"] == \"wrong_facts\"]\nprint(\"Total wrong_facts:\", len(wrong_facts_rows))\nfor r in wrong_facts_rows[:12]:\n    g = gold_map[r[\"id\"]]\n    g_facts = json.loads(g[\"gold_response\"])[\"facts\"]\n    p_facts = json.loads(r[\"response\"]).get(\"facts\")\n    print(f\"  {r['family']:10s} | {r['view']:16s} | {r['language']:5s} | GOLD={g_facts} | PRED={p_facts}\")\n",
+ "py_run": 163,
+ "turn": 169
+}

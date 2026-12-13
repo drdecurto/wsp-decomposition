@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: same as before, fixed API.\nfor s in ['\"x\": \"8502.555555\"','\"x\": \"76523/9\"','\"speed_kmh\": \"17071/24\"', '\"mean\": 236.1']:\n    print(tok.encode(s,add_special_tokens=False).tokens)\n",
+ "py_run": 13,
+ "turn": 14
+}

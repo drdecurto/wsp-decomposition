@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "Parent dir: ['work']\ndiag_512_ids.json 14336\nsplits.json 5632\nval_512_ids.json 14336\n",
+ "seconds": 0.6
+}

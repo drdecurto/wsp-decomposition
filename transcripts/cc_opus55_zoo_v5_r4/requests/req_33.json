@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# hypothesis: classify base wrong_answer by type (decimal vs fraction, value error) by comparing to gold answer\nfrom fractions import Fraction\ndef pj(t):\n    t=t.strip()\n    t=re.sub(r'^",
+ "py_run": 27,
+ "turn": 35
+}

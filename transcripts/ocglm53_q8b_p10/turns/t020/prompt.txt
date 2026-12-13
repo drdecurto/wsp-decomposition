@@ -1,0 +1,10 @@
+Output of your code (Python run 17 of 300, 0.9 s):
+FORMULA MATCH (family, matching candidate formula for model value):
+Traceback (most recent call last):
+  File "$WSP_ROOT/wsp/h/kernel_server.py", line 82, in run_cell
+    exec(compile(tree, "<cell>", "exec"), G)
+  File "<cell>", line 52, in <module>
+TypeError: '<' not supported between instances of 'tuple' and 'str'
+
+
+[forward passes used: 1 of 10; Python runs used: 17 of 300]

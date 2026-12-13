@@ -1,0 +1,56 @@
+Output of your code (Python run 9 of 300, 3.3 s):
+{
+  "model.layers.32.self_attn.o_proj.weight": {
+    "rank": 16,
+    "delta_norm": 0.5637252330780029,
+    "original_norm": 110.92753601074219,
+    "relative_norm": 0.005081923212856054
+  },
+  "model.layers.32.mlp.down_proj.weight": {
+    "rank": 16,
+    "delta_norm": 0.6719785928726196,
+    "original_norm": 207.0878143310547,
+    "relative_norm": 0.00324489688500762
+  },
+  "model.layers.33.self_attn.o_proj.weight": {
+    "rank": 16,
+    "delta_norm": 0.5763965249061584,
+    "original_norm": 115.24443054199219,
+    "relative_norm": 0.005001513287425041
+  },
+  "model.layers.33.mlp.down_proj.weight": {
+    "rank": 16,
+    "delta_norm": 0.6965757608413696,
+    "original_norm": 205.21304321289062,
+    "relative_norm": 0.0033944030292332172
+  },
+  "model.layers.34.self_attn.o_proj.weight": {
+    "rank": 16,
+    "delta_norm": 0.5384534001350403,
+    "original_norm": 111.0127182006836,
+    "relative_norm": 0.004850375931710005
+  },
+  "model.layers.34.mlp.down_proj.weight": {
+    "rank": 16,
+    "delta_norm": 0.7317047119140625,
+    "original_norm": 195.88009643554688,
+    "relative_norm": 0.003735472448170185
+  },
+  "model.layers.35.self_attn.o_proj.weight": {
+    "rank": 16,
+    "delta_norm": 0.7420787811279297,
+    "original_norm": 104.78020477294922,
+    "relative_norm": 0.007082242053002119
+  },
+  "model.layers.35.mlp.down_proj.weight": {
+    "rank": 16,
+    "delta_norm": 0.9051242470741272,
+    "original_norm": 176.77200317382812,
+    "relative_norm": 0.005120291840285063
+  }
+}
+edited count 8
+'$WSP_ROOT/wsp/runs/ockimi_zoo_v5_r9/work/candidate2'
+
+
+[forward passes used: 2 of 10; Python runs used: 9 of 300]

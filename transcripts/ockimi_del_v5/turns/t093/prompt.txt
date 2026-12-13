@@ -1,0 +1,19 @@
+Output of your code (Python run 69 of 300, 1.2 s):
+cwd $WSP_ROOT/wsp/runs/ockimi_del_v5/work
+work exists False
+edited() ['model.layers.34.mlp.gate_proj.weight']
+deleted_total() 4096
+top-level work files []
+kernel vars ['qrank', 'r', 'random', 'rank', 'rank8', 'ranks', 'rat_gain', 'raw_chat', 'raw_prefix', 'rawpref', 're', 'rec', 'remaining', 'repair', 'req', 'rest', 'rg', 'rms', 'rms6', 'rms8', 'rng', 'root', 'rows', 'rr', 'rs', 's', 'safe_open', 'save_edit', 'sc', 'schema', 'score', 'scores', 'sd', 'seen', 'sel', 'sel_by_layer', 'sel_ctrl', 'sel_fail', 'sel_non', 'seldot', 'selected', 'seln', 'selq', 'sgap', 'shown', 'shutil', 'slash', 'splitinfo', 'splits', 'src', 'stable', 'stat_eq', 'statistics', 'stats', 'styles', 'sub', 'summary', 'sys', 't', 'tab', 'take', 'target', 'text', 'texts', 'tok', 'tok_bad', 'tok_null', 'tok_quote', 'token', 'toks', 'toks2', 'topdot', 'topids', 'toplp', 'topq', 'torch', 'tr', 'tryjson', 'tune', 'tune_groups', 'tunegen', 'typ', 'up', 'used', 'used_groups', 'used_ids', 'v', 'val', 'vals', 'value_eq', 'value_site', 'variants', 'vn', 'vv', 'w', 'wo', 'work', 'x', 'z', 'zz']
+model.layers.34.mlp.gate_proj.weight deleted 4096 neurons [3738] rows deleted counts [(3738, 4096)]
+Traceback (most recent call last):
+  File "$WSP_ROOT/wsp/h/kernel_server.py", line 188, in run_cell
+    val = eval(compile(last, "<cell>", "eval"), G)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<cell>", line 17, in <module>
+  File "$WSP_ROOT/wsp/h/kernel_server.py", line 154, in hook
+    raise PermissionError(f"this path is outside the files of the task: {p}")
+PermissionError: this path is outside the files of the task: $WSP_ROOT/runs/ockimi_del_v5/work/notes.md
+
+
+[forward passes used: 9 of 10; Python runs used: 69 of 300]

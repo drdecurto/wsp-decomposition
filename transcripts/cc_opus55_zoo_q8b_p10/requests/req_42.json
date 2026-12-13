@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: in gen_2, responses that kept a proper '{' + explanation-first are much more accurate than baseline; check accuracy by start pattern & failure mix\nG2=pd.read_json('gen_2.jsonl',lines=True)\nG2['start']=G2.response.str[:16].map(lambda s: 'brace_expl' if s.startswith('{\\n  \"explanation') else ('fence' if s.startswith('",
+ "py_run": 39,
+ "turn": 42
+}

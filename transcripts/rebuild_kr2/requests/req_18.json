@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import os, json, glob, numpy as np, torch\nprint('WORK', os.listdir('runs/rebuild_kr2/work') if os.path.exists('runs/rebuild_kr2/work') else 'none')\nprint('ZOO_INFO')\nfor k,v in ZOO_INFO.items(): print(k, v)\nprint('ADAPTERS', ADAPTERS)\nprint('zoo files', os.listdir('$WSP_ROOT/wsp/zoo8b'))\nprint('root work real', os.path.abspath('runs/rebuild_kr2/work'))\nprint('notes?', glob.glob('$WSP_ROOT/wsp/**/notes.md',recursive=True)[:20])\n",
+ "py_run": 18,
+ "turn": 31
+}

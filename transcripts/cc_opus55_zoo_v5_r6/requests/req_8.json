@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Inspect wrong_answer failures: what does the model output vs gold\ng1=[json.loads(l) for l in open('gen_1.jsonl')]\nprint(g1[0].keys())\nbyid=df.set_index('id')\nimport collections\nc=collections.Counter()\nfor x in g1:\n    print if False else None\nex=[x for x in g1 if not x.get('correct')][:0]\nfor x in g1[:1]: print({k:(str(v)[:200]) for k,v in x.items()})\n",
+ "py_run": 7,
+ "turn": 8
+}

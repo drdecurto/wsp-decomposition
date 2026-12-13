@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: Inspect the problems in gen_1.jsonl where the model output a fraction ('/') vs a decimal ('.') in answer to see what distinguishes them.\nfrac_examples = []\ndec_examples = []\nfor r in gen1:\n    try:\n        pred = json.loads(r[\"response\"])\n        ans = pred.get(\"answer\", {})\n        if isinstance(ans, dict) and ans:\n            vals = [str(v) for v in ans.values()]\n            if any(\"/\" in v for v in vals):\n                frac_examples.append(r)\n            elif any(\".\" in v for v in vals):\n                dec_examples.append(r)\n    except Exception:\n        pass\n\nprint(f\"Total responses with '/' in answer: {len(frac_examples)}\")\nprint(f\"Total responses with '.' in answer: {len(dec_examples)}\")\nprint(\"By family ('/' in answer):\", Counter(r[\"family\"] for r in frac_examples))\nprint(\"By language ('/' in answer):\", Counter(r[\"language\"] for r in frac_examples))\nprint(\"By view ('/' in answer):\", Counter(r[\"view\"] for r in frac_examples))\n\nfor r in frac_examples[:10]:\n    print(f\"  [FRAC | {r['family']} | {r['language']} | {r['view']} | correct={r['correct']}] {r['response'].replace(chr(10), ' ')[:240]}\")\n",
+ "py_run": 23,
+ "turn": 25
+}

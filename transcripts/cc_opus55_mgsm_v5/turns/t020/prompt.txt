@@ -1,0 +1,25 @@
+Output of your code (Python run 17 of 300, 0.6 s):
+                pA          pOt           pB      
+              mean count   mean count   mean count
+lang kind                                         
+bn   Answer  0.995    41  0.000    41  0.001    41
+de   Answer  0.949    45  0.000    45  0.013    45
+     bold    0.060     1  0.000     1  0.940     1
+en   Answer  0.983    43  0.000    43  0.012    43
+     bold    0.248     3  0.000     3  0.752     3
+es   Answer  0.969    46  0.000    46  0.014    46
+fr   Answer  0.993    46  0.000    46  0.005    46
+ja   Answer  0.979    44  0.000    44  0.002    44
+ru   Answer  0.865    28  0.121    28  0.013    28
+     bold    0.213     3  0.178     3  0.604     3
+     other   0.181    15  0.793    15  0.024    15
+sw   Answer  0.959    44  0.000    44  0.020    44
+     bold    0.000     1  0.000     1  1.000     1
+te   Answer  0.977    34  0.000    34  0.001    34
+th   Answer  0.990    44  0.000    44  0.005    44
+zh   Answer  0.945    43  0.000    43  0.007    43
+     bold    0.005     1  0.000     1  0.990     1
+     other   0.134     1  0.000     1  0.003     1
+
+
+[forward passes used: 2 of 10; Python runs used: 17 of 300]

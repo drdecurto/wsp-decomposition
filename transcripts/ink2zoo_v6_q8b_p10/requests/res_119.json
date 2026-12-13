@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "views: Counter({'base': 48, 'paraphrase': 48, 'distractor': 48, 'counterfactual': 48, 'boundary': 48, 'context_academic': 48, 'context_business': 48, 'expansion': 48, 'units': 16})\nlangs n: 13\nfamilies: Counter({'rate': 72, 'energy': 72, 'affine': 64, 'mean': 64, 'variance': 64, 'product': 64})\nbase 3/48\nboundary 6/48\ncontext_academic 6/48\ncontext_business 4/48\ncounterfactual 7/48\ndistractor 5/48\nexpansion 10/48\nparaphrase 6/48\nunits 0/16\n",
+ "seconds": 0.6
+}

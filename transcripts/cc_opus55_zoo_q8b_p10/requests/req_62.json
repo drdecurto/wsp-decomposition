@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Locate the work folder (relative path failed) and list kernel variables\nprint(os.getcwd())\nfor p in ['notes.md','work/notes.md','/work/notes.md']:\n    print(p, os.path.exists(p))\nprint([k for k in globals().keys() if not k.startswith('_')][-80:])\n",
+ "py_run": 56,
+ "turn": 62
+}

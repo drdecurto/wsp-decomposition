@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Inspect the candidate serialization (it stores factors/metadata rather than full tensors).\nfor n in targets[:2]:\n    x=torch.load(WORK+'/candidate_svnorm/'+n+'.pt',map_location='cpu',weights_only=True)\n    print(n,type(x),list(x.keys()) if isinstance(x,dict) else '')\n    if isinstance(x,dict):\n        for k,v in x.items(): print(' ',k, type(v).__name__, tuple(v.shape) if torch.is_tensor(v) else str(v)[:1000])\nprint('torch default dtype',torch.get_default_dtype(),'threads',torch.get_num_threads())\n",
+ "py_run": 45,
+ "turn": 69
+}

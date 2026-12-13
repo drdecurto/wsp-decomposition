@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Understand current edit vs original and vs zoo deltas\nimport torch, json, os\nimport numpy as np\nnames = json.load(open('tensor_names.json'))\nprint(type(names), len(names) if hasattr(names,'__len__') else '')\nprint(names[:5] if isinstance(names, list) else list(names)[:5])\n",
+ "py_run": 189,
+ "turn": 220
+}

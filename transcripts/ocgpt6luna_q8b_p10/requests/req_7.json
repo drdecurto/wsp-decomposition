@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: comparing gold and generated continuations for the same prompts will reveal whether exact-rational output is a consistent internal failure.\nimport json, os, random\n\npractice_path = \"$WSP_ROOT/wsp/practice/practice.jsonl\"\ngen_path = os.path.join(WORK, \"gen_1.jsonl\")\npractice = {r[\"id\"]: r for r in map(json.loads, open(practice_path))}\ngenerated = [json.loads(line) for line in open(gen_path)]\n\ndef answer_has_fraction(row):\n    try:\n        gold = json.loads(practice[row[\"id\"]][\"gold_response\"])\n        return any(isinstance(v, str) and \"/\" in v for v in gold.get(\"answer\", {}).values())\n    except Exception:\n        return False\n\ncandidates = [r for r in generated\n              if r[\"failure\"] == \"wrong_answer\" and answer_has_fraction(r)]\nrandom.Random(1337).shuffle(candidates)\nitems = []\nfor row in candidates[:32]:\n    items.append({\"id\": row[\"id\"], \"completion\": row[\"response\"]})\n    items.append({\"id\": row[\"id\"], \"completion\": \"gold\"})\n\npath = os.path.join(WORK, \"fraction_contrast_items.json\")\nwith open(path, \"w\") as f:\n    json.dump(items, f)\nprint(\"matched prompts\", len(items)//2, \"items file\", path)\n",
+ "py_run": 6,
+ "turn": 8
+}

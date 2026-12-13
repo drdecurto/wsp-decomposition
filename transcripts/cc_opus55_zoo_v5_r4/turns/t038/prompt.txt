@@ -1,0 +1,10 @@
+Output of your code (Python run 29 of 300, 0.3 s):
+base [(('status', 'answer', 'facts', 'explanation'), 128)]
+s4   [(('facts', 'explanation', 'status', 'answer'), 111), (('facts', 'status', 'explanation', 'answer'), 8), (('facts', 'status', 'explanation'), 2)]
+gold [(('answer', 'explanation', 'facts', 'status'), 128)]
+base my-grade 18 18
+s4 brace-fixed 29 20
+[('}}}', 47), ('"}}', 2), ('6}}', 1)]
+
+
+[forward passes used: 2 of 10; Python runs used: 29 of 300]

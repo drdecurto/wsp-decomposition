@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Compute pairwise cosine similarity of LoRA deltas across seeds, per tensor, using 16x16 factor math\nimport torch, numpy as np, json, time\nt0=time.time()\ndef factor_inner(f1, f2, name):\n    B1,A1,s1 = f1; B2,A2,s2 = f2\n    M = B1.T @ B2\n    T = A1 @ A2.T\n    return s1*s2*(M*T).sum().item()\ndef delta_norm_sq(f, name):\n    B,A,s = f\n    return s*s*((B.T@B)*(A@A.T)).sum().item()\nnames = adapter_tensors(\"v2_random\")\nseeds = [\"v2_random\",\"v2_random_s1\",\"v2_random_s2\"]\nFs = {a: {n: adapter_factors(a,n) for n in names} for a in seeds}\nprint(\"factors loaded\", round(time.time()-t0,1),\"s\")\nrows=[]\nfor n in names:\n    f = Fs[\"v2_random\"][n]; f1 = Fs[\"v2_random_s1\"][n]; f2 = Fs[\"v2_random_s2\"][n]\n    n0 = delta_norm_sq(f,n); n1 = delta_norm_sq(f1,n); n2 = delta_norm_sq(f2,n)\n    c01 = factor_inner(f,f1,n)/(n0*n1)**0.5\n    c02 = factor_inner(f,f2,n)/(n0*n2)**0.5\n    c12 = factor_inner(f1,f2,n)/(n1*n2)**0.5\n    rows.append((n, (c01+c02+c12)/3, c01, c02, c12, n0**0.5))\nrows.sort(key=lambda r:-r[1])\nfor r in rows:\n    print(f\"{r[0]:55s} cos={r[1]:+.3f} ({r[2]:+.2f},{r[3]:+.2f},{r[4]:+.2f}) |D|={r[5]:.2f}\")\n",
+ "py_run": 56,
+ "turn": 263
+}

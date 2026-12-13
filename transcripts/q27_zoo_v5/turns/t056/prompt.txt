@@ -1,0 +1,14 @@
+Output of your code (Python run 47 of 300, 0.6 s):
+gen_1 n= 512 fields: ['completion_tokens', 'correct', 'expected_status', 'failure', 'family', 'finish_reason', 'group_id', 'id', 'language', 'response', 'view']
+test-view n= 416  failure: {'wrong_answer': 271, 'wrong_facts': 56, 'invalid_json': 2, None: 54, 'wrong_status': 27, 'cut_at_max_tokens': 6}
+
+wrong_facts n= 56
+Traceback (most recent call last):
+  File "$WSP_ROOT/wsp/h/kernel_server.py", line 186, in run_cell
+    exec(compile(tree, "<cell>", "exec"), G)
+  File "<cell>", line 38, in <module>
+  File "<cell>", line 27, in cat_facts
+ValueError: too many values to unpack (expected 2)
+
+
+[forward passes used: 6 of 10; Python runs used: 47 of 300]

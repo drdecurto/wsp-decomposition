@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import os, json\nW='$WSP_ROOT/wsp/runs/ocglm53_q8b_p10/work/.kq'\nd=json.load(open(W+'/out_97.json')); s=d['out'] if isinstance(d,dict) and 'out' in d else str(d)\nprint(len(s)); print(s)\n",
+ "py_run": 137,
+ "turn": 155
+}

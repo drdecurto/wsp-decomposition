@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Inspect a couple of zoo adapter deltas directly to see structure (per-layer norms)\nimport numpy as np, json\nfor ad in ['v2_random','v3_mined','v4c_8b_s1']:\n    d = adapter_delta(ad, 'model.layers.35.mlp.gate_proj.weight')\n    print(ad, tuple(d.shape), float(d.float().pow(2).mean().sqrt()))\n",
+ "py_run": 202,
+ "turn": 233
+}

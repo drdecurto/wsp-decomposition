@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Original boundary failures breakdown, and s4 boundary\nbd=[x for x in g1 if x['view']=='boundary']\nprint(collections.Counter(x['failure'] for x in bd))\ndef st(r):\n    try: return json.loads(r)['status']\n    except: return 'parse'\nprint(collections.Counter(st(x['response']) for x in bd))\nfor x in [x for x in bd if x['failure']=='wrong_facts'][:2]+[x for x in bd if x['failure']=='wrong_status'][:2]:\n    print(x['failure'],'|',x['response'][:250].replace('\\n',' '),'| GOLDfacts',json.loads(byid.loc[x['id'],'gold_response'])['facts'])\n",
+ "py_run": 23,
+ "turn": 26
+}

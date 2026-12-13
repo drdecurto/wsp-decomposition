@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "f          -  decimal  frac  int\nlanguage                        \nar         0        8     6    1\nca         0        7     0    0\nde         0       15     5    8\nen         1       22     0    6\nes         0       20     0    8\neu        10       15     0    3\nfr         2       18     5    4\nit         0       28     0   14\nlb         5       25     0   10\npt         0       36     0   14\nru         0       21    13    0\nzh-cn      0       12    15    0\nzh-tw      0       28    19    2\nf          -  decimal  frac  int\nfamily                          \naffine     0       29    26    2\nenergy     4       21     6   20\nmean      11       37     9    5\nproduct    2       18     0   34\nrate       0       89    21    8\nvariance   1       61     1    1\n(85, 15)\n",
+ "seconds": 0.6
+}

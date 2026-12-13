@@ -1,0 +1,9 @@
+Output of your code (Python run 49 of 300, 7.2 s):
+Traceback (most recent call last):
+  File "$WSP_ROOT/wsp/h/kernel_server.py", line 186, in run_cell
+    exec(compile(tree, "<cell>", "exec"), G)
+  File "<cell>", line 10, in <module>
+ValueError: only one element tensors can be converted to Python scalars
+
+
+[forward passes used: 0 of 3; Python runs used: 49 of 300]

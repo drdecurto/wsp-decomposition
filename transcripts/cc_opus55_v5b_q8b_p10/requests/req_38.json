@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Read earlier code cells (my own previous analysis) for the edit's rationale\nfor f in fs[18:29]:\n    print('=====',os.path.basename(f)); print(open(f).read()[:1300])\n",
+ "py_run": 34,
+ "turn": 38
+}

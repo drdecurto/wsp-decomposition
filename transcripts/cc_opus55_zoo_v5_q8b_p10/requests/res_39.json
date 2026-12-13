@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "512 or identify that no unique solution is determined.\nJSON answer keys: x. JSON facts keys: a, b.\nCanonical facts units: km, h, Wh, W. Missing facts: null.\nWrite the keys in this order: explanation first (do the step-by-step calculation there with exact fractions), then facts, then answer, then status.\n",
+ "seconds": 0.6
+}

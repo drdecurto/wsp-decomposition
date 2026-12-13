@@ -1,0 +1,37 @@
+Output of your code (Python run 29 of 300, 9.3 s):
+
+ model.layers.22.mlp.gate_proj.weight geo seed/cross/all 0.304 0.337 0.306 0.337 norm_mean 1.223
+v2m relF 0.00474 cos allmean 0.927; v2r relF 0.00474 cos allmean 0.901; v4 relF 0.00561 cos allmean 0.746; v3 relF 0.0063 cos allmean 0.751; 
+
+ model.layers.31.mlp.down_proj.weight geo seed/cross/all 0.371 0.384 0.354 0.403 norm_mean 0.717
+v2m relF 0.00259 cos allmean 0.947; v2r relF 0.00258 cos allmean 0.931; v4 relF 0.00273 cos allmean 0.75; v3 relF 0.00361 cos allmean 0.799; 
+
+ model.layers.34.mlp.down_proj.weight geo seed/cross/all 0.315 0.351 0.343 0.392 norm_mean 0.667
+v2m relF 0.00241 cos allmean 0.956; v2r relF 0.00243 cos allmean 0.944; v4 relF 0.0028 cos allmean 0.763; v3 relF 0.00321 cos allmean 0.749; 
+
+ model.layers.34.mlp.gate_proj.weight geo seed/cross/all 0.271 0.282 0.313 0.334 norm_mean 1.276
+v2m relF 0.00482 cos allmean 0.934; v2r relF 0.00465 cos allmean 0.916; v4 relF 0.00515 cos allmean 0.746; v3 relF 0.00637 cos allmean 0.743; 
+
+ model.layers.34.mlp.up_proj.weight geo seed/cross/all 0.297 0.275 0.324 0.37 norm_mean 1.231
+v2m relF 0.00431 cos allmean 0.952; v2r relF 0.00434 cos allmean 0.942; v4 relF 0.00446 cos allmean 0.76; v3 relF 0.00578 cos allmean 0.772; 
+
+ model.layers.35.mlp.down_proj.weight geo seed/cross/all 0.35 0.436 0.343 0.413 norm_mean 0.751
+v2m relF 0.00301 cos allmean 0.943; v2r relF 0.00299 cos allmean 0.92; v4 relF 0.00379 cos allmean 0.754; v3 relF 0.00407 cos allmean 0.777; 
+
+ model.layers.35.mlp.gate_proj.weight geo seed/cross/all 0.33 0.297 0.34 0.384 norm_mean 1.336
+v2m relF 0.00518 cos allmean 0.953; v2r relF 0.00505 cos allmean 0.947; v4 relF 0.00521 cos allmean 0.763; v3 relF 0.0065 cos allmean 0.752; 
+
+ model.layers.35.mlp.up_proj.weight geo seed/cross/all 0.291 0.3 0.305 0.371 norm_mean 1.251
+v2m relF 0.00445 cos allmean 0.954; v2r relF 0.00448 cos allmean 0.948; v4 relF 0.00475 cos allmean 0.73; v3 relF 0.00597 cos allmean 0.762; 
+
+TF family
+affine 76 gain 0.644 orig -2.943; energy 99 gain 0.656 orig -3.05; mean 79 gain 0.641 orig -2.947; product 87 gain 0.605 orig -2.987; rate 80 gain 0.651 orig -3.041; rectangle 87 gain 0.622 orig -3.091; system 82 gain 0.666 orig -3.229; variance 91 gain 0.592 orig -2.789; workrate 87 gain 0.652 orig -3.331; 
+
+TF split
+practice 512 gain 0.631 orig -2.96; transfer_check 256 gain 0.646 orig -3.217; 
+
+TF view
+base 93 gain 0.652 orig -3.008; boundary 93 gain 0.613 orig -3.493; context_academic 93 gain 0.639 orig -2.941; context_business 96 gain 0.649 orig -3.022; counterfactual 89 gain 0.632 orig -2.96; distractor 100 gain 0.648 orig -2.994; expansion 91 gain 0.629 orig -2.991; paraphrase 88 gain 0.62 orig -2.963; units 25 gain 0.646 orig -2.997; 
+
+
+[forward passes used: 6 of 10; Python runs used: 29 of 300]

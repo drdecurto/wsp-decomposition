@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: the model fails mainly on format/exact-rational answers; consensus MLP late-layer edits carry the SFT gain. Let's quantify v2_random delta norm distribution vs base weight norms to plan magnitudes.\nimport numpy as np, torch, gc, json\nfrom safetensors import safe_open\nimport sys\nsys.path.insert(0, '$WSP_ROOT/wsp/zoo8b')\nZOO = '$WSP_ROOT/wsp/zoo8b'\nscale = 2.0\nprojs = ['self_attn.q_proj','self_attn.k_proj','self_attn.v_proj','self_attn.o_proj','mlp.gate_proj','mlp.up_proj','mlp.down_proj']\nnames = [f'{L}.{p}' for L in range(36) for p in projs]\nsum_norms = np.load('consensus_sumnorms.npy')\nmean_norms = np.load('consensus_meannorms.npy')\norder = np.argsort(-sum_norms)\nprint('name sum mean ratio-to-weight')\nfor i in order:\n    # get base weight norm quickly\n    w = load_original(f'model.layers.{names[i]}.weight')\n    print(names[i], round(sum_norms[i],2), round(mean_norms[i],2), round(sum_norms[i]/w.norm().item(),4))\n",
+ "py_run": 44,
+ "turn": 52
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: the x3 edit improves contract compliance broadly but may be overstrong; quantify pass-5 paired gains and inspect its exact construction.\nW=os.getcwd()\nprint(open(W+'/notes.md').read())\nfor f in ['gen_5_original.jsonl','gen_5_edited.jsonl']:\n rows=[json.loads(x) for x in open(W+'/'+f)]\n print('\\n',f,'n',len(rows),'keys',rows[0].keys())\n print('accuracy',np.mean([r.get('correct',False) for r in rows]),'meanlen',np.mean([r.get('n_tokens',r.get('length',np.nan)) for r in rows]))\n print('failures',pd.Series([r.get('failure') for r in rows]).value_counts(dropna=False).to_dict())\n print('bylang',pd.DataFrame(rows).groupby('language')['correct'].agg(['mean','count']).round(3).to_dict('index'))\nprint('\\nEDIT META')\nfor d in ['edited','candidate_label_v1','candidate_label_v1_x3']:\n try:\n  print(d,os.listdir(W+'/'+d))\n  for f in glob.glob(W+'/'+d+'/*.json'): print(f,open(f).read()[:2000])\n except Exception as e: print(e)\nprint('current edited',edited())\n",
+ "py_run": 26,
+ "turn": 34
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Save N1 alone (E2 kept in best_1) and build sweep set: 72 unused dev boundary + 56 other-view dev\nfor n in list(edited()): drop_edit(n)\nsave_edit('model.layers.28.mlp.down_proj.weight', N1)\nprint(edited())\nused=set(d['id'] for d,_,_ in bsel); hold=set(split['hold'])\nbfree=[d['id'] for d in bdev if d['id'] not in used]; random.shuffle(bfree)\noth=[d for d in P.values() if d['group_id'] in dev and d['view']!='boundary' and d['view']!='units']\nrandom.shuffle(oth)\nsw=bfree[:72]+[d['id'] for d in oth[:56]]\nprint(len(sw), collections.Counter(P[i]['view'] for i in sw))\njson.dump(sw,open('sweep9.json','w'))\n",
+ "py_run": 67,
+ "turn": 77
+}

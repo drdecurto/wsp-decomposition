@@ -1,0 +1,9 @@
+Output of your code (Python run 30 of 300, 0.3 s):
+$WSP_ROOT/models/Qwen3-8B exists: True
+$WSP_ROOT/wsp/practice_v2 exists: True
+practice items: ['practice.jsonl', 'stats.json']
+relative runs/work: $WSP_ROOT/wsp/practice_v2/../runs exists
+relative runs/work: $WSP_ROOT/wsp/practice_v2/../../runs exists
+
+
+[forward passes used: 5 of 10; Python runs used: 30 of 300]

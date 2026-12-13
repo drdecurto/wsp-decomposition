@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "strength 0.5 wrong->right 0 right->wrong 0 changed 52\nstrength 1 wrong->right 1 right->wrong 0 changed 77\n  99c38a9d3be2ae69fa3ddb64 product it paraphrase O wrong_answer E None\n  O ndo y = 48 - x nella funzione, si ottiene f(x) = x^2 * (48 - x). Derivando e uguagliando a zero, si trova che il massimo si verifica in x = 24, y = 24, con valore massimo 27648.\" }\n  E ostituendo y = 48 - x nell'espressione, si ottiene f(x) = x^2*(48 - x). Derivando e trovando il punto critico, si ottiene x = 32 e y = 16. Il valore massimo ? 32^2 * 16 = 16384.\" }\nstrength 2 wrong->right 0 right->wrong 0 changed 104\nstrength 3 wrong->right 2 right->wrong 1 changed 124\nstrength 4 wrong->right 10 right->wrong 6 changed 128\nnotes updated\n",
+ "seconds": 0.3
+}

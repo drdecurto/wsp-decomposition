@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Find the actual work folder path (cwd may differ)\nimport os, glob\nprint(os.getcwd())\nc=[p for p in glob.glob('$WSP_ROOT/**/cc_opus55_v4_q8b_p10/work', recursive=True)]\nprint(c[:5])\nprint([k for k in globals().keys() if k.isupper()][:40])\n",
+ "py_run": 57,
+ "turn": 62
+}

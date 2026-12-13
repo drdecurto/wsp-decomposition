@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "rectangle n 152 orig 0.5789 edit 0.2632 WR/RW 9 57\nsystem n 171 orig 0.5789 edit 0.8655 WR/RW 64 15\nworkrate n 189 orig 0.0317 edit 0.127 WR/RW 20 2\naggregate relative Frobenius 0.029884830117225647 rank1 parameters 131072\n22 max_abs_verification_error 5.960464477539063e-08 rel 0.03382204473018646\n23 max_abs_verification_error 5.960464477539063e-08 rel 0.02888030745089054\n24 max_abs_verification_error 5.960464477539063e-08 rel 0.026859132573008537\n25 max_abs_verification_error 5.960464477539063e-08 rel 0.030200038105249405\n26 max_abs_verification_error 5.960464477539063e-08 rel 0.02810484729707241\n27 max_abs_verification_error 5.960464477539063e-08 rel 0.028481891378760338\n28 max_abs_verification_error 5.960464477539063e-08 rel 0.028558196499943733\n29 max_abs_verification_error 5.960464477539063e-08 rel 0.033671002835035324\n",
+ "seconds": 21.6
+}

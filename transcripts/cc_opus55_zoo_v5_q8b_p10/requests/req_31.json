@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Locate the work folder (relative path failed) and check data paths\nimport os, glob\nprint(os.getcwd())\ncands=[g for g in ['/work','work','./work'] if os.path.isdir(g)]+glob.glob('$WSP_ROOT/**/cc_opus55_zoo_v5_q8b_p10/work',recursive=False)\nprint(cands)\nfor k in ['W','WORK','PRACTICE','WORKDIR']:\n    if k in globals(): print(k, globals()[k])\nfor p in ['$WSP_ROOT/wsp/practice_v2','/cf/wsp/practice','/cf/wsp/practice_v2','/cf/wsp']:\n    try: print(p, os.listdir(p)[:20])\n    except Exception as e: print(p, type(e).__name__, e)\n",
+ "py_run": 29,
+ "turn": 32
+}

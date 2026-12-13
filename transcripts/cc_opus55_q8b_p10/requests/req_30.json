@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: boundary failures are driven by writing \"?\" instead of null for missing facts; count.\nb=gd[gd.view=='boundary'].copy()\ndef facts_of(r):\n    try: return json.loads(r).get('facts')\n    except: return None\nb['q']=b.response.map(lambda r: isinstance(facts_of(r),dict) and any(v=='?' for v in facts_of(r).values()))\nb['nul']=b.response.map(lambda r: isinstance(facts_of(r),dict) and any(v is None for v in facts_of(r).values()))\nb['st']=b.response.map(lambda r: (json.loads(r).get('status') if r.strip().startswith('{') and facts_of(r) is not None else 'bad'))\nprint(pd.crosstab(b.q, b.failure.astype(str)).to_string()); print('null used',b.nul.sum())\nprint(pd.crosstab(b.expected_status, b.st).to_string())\n",
+ "py_run": 26,
+ "turn": 30
+}

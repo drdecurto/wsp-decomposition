@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "rows with status+answer correct but facts wrong: \nrecover boundary null only: 29\nrecover total expr only: 0\nrecover other whitespace: 0\nstatus+answer correct total: 76 of which facts also correct: 77\nproduct correct answer: 0\n",
+ "seconds": 0.9
+}

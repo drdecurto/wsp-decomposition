@@ -1,0 +1,89 @@
+Output of your code (Python run 39 of 300, 0.6 s):
+gen_2_s0.125.jsonl n 128 orig/edit 19 18 wr/rw 0 1 trans {('ok', 'wrong_facts'): 1}
+gen_2_s0.25.jsonl n 128 orig/edit 19 16 wr/rw 0 3 trans {('ok', 'wrong_facts'): 2, ('ok', 'wrong_answer'): 1}
+gen_2_s0.5.jsonl n 128 orig/edit 19 15 wr/rw 0 4 trans {('ok', 'wrong_facts'): 2, ('ok', 'wrong_schema'): 1, ('ok', 'wrong_answer'): 1}
+gen_2_s1.jsonl n 128 orig/edit 19 10 wr/rw 4 13 trans {('ok', 'invalid_json'): 10, ('ok', 'wrong_schema'): 3, ('wrong_status', 'ok'): 2, ('wrong_answer', 'ok'): 1, ('wrong_facts', 'ok'): 1}
+gen_3_s0.25.jsonl n 128 orig/edit 19 17 wr/rw 0 2 trans {('ok', 'wrong_facts'): 1, ('ok', 'wrong_answer'): 1}
+gen_3_s0.5.jsonl n 128 orig/edit 19 17 wr/rw 0 2 trans {('ok', 'wrong_facts'): 2}
+gen_3_s1.5.jsonl n 128 orig/edit 19 18 wr/rw 0 1 trans {('ok', 'wrong_answer'): 1}
+gen_3_s1.jsonl n 128 orig/edit 19 16 wr/rw 0 3 trans {('ok', 'wrong_facts'): 2, ('ok', 'wrong_answer'): 1}
+gen_6_s0.5.jsonl n 128 orig/edit 19 19 wr/rw 0 0 trans {}
+gen_6_s1.jsonl n 128 orig/edit 19 18 wr/rw 0 1 trans {('ok', 'wrong_answer'): 1}
+gen_6_s2.jsonl n 128 orig/edit 19 18 wr/rw 0 1 trans {('ok', 'wrong_schema'): 1}
+gen_6_s3.jsonl n 128 orig/edit 19 18 wr/rw 0 1 trans {('ok', 'wrong_schema'): 1}
+gen_6_s4.jsonl n 128 orig/edit 19 17 wr/rw 1 3 trans {('ok', 'wrong_schema'): 3, ('wrong_status', 'ok'): 1}
+gen_7_s0.5.jsonl n 128 orig/edit 19 18 wr/rw 0 1 trans {('ok', 'wrong_facts'): 1}
+gen_7_s1.jsonl n 128 orig/edit 19 16 wr/rw 0 3 trans {('ok', 'wrong_facts'): 2, ('ok', 'wrong_answer'): 1}
+gen_7_s2.jsonl n 128 orig/edit 19 17 wr/rw 0 2 trans {('ok', 'wrong_facts'): 2}
+gen_7_s3.jsonl n 128 orig/edit 19 17 wr/rw 0 2 trans {('ok', 'wrong_facts'): 2}
+gen_7_s4.jsonl n 128 orig/edit 19 18 wr/rw 1 2 trans {('ok', 'wrong_facts'): 2, ('wrong_answer', 'ok'): 1}
+gen_8_s-2.jsonl n 128 orig/edit 18 20 wr/rw 2 0 trans {('wrong_status', 'ok'): 1, ('wrong_answer', 'ok'): 1}
+
+CHANGED 00d81ba6a9a2d2ee7bfe65cb de boundary affine
+ gold {"answer":{},"explanation":"Die angegebenen Nebenbedingungen lassen keine zul?ssige L?sung zu.","facts":{"a":"0","b":"48162"},"status":"infeasible"}
+ orig wrong_status {
+  "status": "unbounded",
+  "answer": {},
+  "facts": {
+    "a": "0",
+    "b": "48162"
+  },
+  "explanation": "Die Gleichung a*x = b mit a = 0 und b ? 0 hat keine L?sung, da 0*x = 0 f?r alle x ? ? gilt und somit b ? 0 nicht erf?llt werden kann. Da keine L?sung existiert, ist das System unbeschr?nkt."
+}
+ edit None {
+  "status": "infeasible",
+  "answer": {},
+  "facts": {
+    "a": "0",
+    "b": "48162"
+  },
+  "explanation": "Die Gleichung a*x = b mit a = 0 und b ? 0 hat keine L?sung, da 0*x = 0 f?r alle x, aber b ? 0 ist. Somit ist die Gleichung unerf?llbar."
+}
+
+CHANGED 00f41b748c84bbf695ce199d ru paraphrase rate
+ gold {"answer":{"speed_kmh":"6260/7"},"explanation":"????????? ??????? ?? ????????? ?????? ? ???????????.","facts":{"distance_km":"12520","duration_h":"14"},"status":"solved"}
+ orig wrong_answer {
+  "status": "solved",
+  "answer": {
+    "speed_kmh": "894.2857142857143"
+  },
+  "facts": {
+    "distance_km": "12520",
+    "duration_h": "14"
+  },
+  "explanation": "??????? ???????? ?????????????? ??? ????????? ??????????? ?????????? ? ???????. ??? ?????????? ???????????? ???????: ???????? = ?????????? / ?????. ?????????? ????????, ????????: 12520 / 14 = 894.2857142857143 ??/?."
+}
+ edit None {
+  "status": "solved",
+  "answer": {
+    "speed_kmh": "12520/14"
+  },
+  "facts": {
+    "distance_km": "12520",
+    "duration_h": "14"
+  },
+  "explanation": "??????? ???????? ?????????????? ??? ????????? ??????????? ?????????? ? ???????. ?????????? ????? 12520 ??, ????? ????? 14 ?????. ?????????????, ??????? ???????? ????? 12520/14 ??/?."
+}
+gen_8_s1.jsonl n 128 orig/edit 18 14 wr/rw 0 4 trans {('ok', 'wrong_facts'): 2, ('ok', 'wrong_answer'): 1, ('ok', 'wrong_schema'): 1}
+gen_8_s2.jsonl n 128 orig/edit 18 16 wr/rw 1 3 trans {('ok', 'wrong_facts'): 1, ('ok', 'wrong_answer'): 1, ('wrong_answer', 'ok'): 1, ('ok', 'wrong_schema'): 1}
+gen_8_s3.jsonl n 128 orig/edit 18 18 wr/rw 4 4 trans {('ok', 'wrong_facts'): 1, ('ok', 'wrong_answer'): 1, ('ok', 'wrong_schema'): 2, ('wrong_status', 'ok'): 1, ('wrong_answer', 'ok'): 3}
+gen_8_s4.jsonl n 128 orig/edit 18 15 wr/rw 2 5 trans {('ok', 'wrong_facts'): 2, ('ok', 'wrong_schema'): 2, ('ok', 'wrong_answer'): 1, ('wrong_status', 'ok'): 1, ('wrong_answer', 'ok'): 1}
+gen_9_s0.5.jsonl n 128 orig/edit 19 18 wr/rw 0 1 trans {('ok', 'wrong_facts'): 1}
+gen_9_s1.jsonl n 128 orig/edit 19 16 wr/rw 0 3 trans {('ok', 'wrong_facts'): 2, ('ok', 'wrong_answer'): 1}
+gen_9_s2.jsonl n 128 orig/edit 19 18 wr/rw 0 1 trans {('ok', 'wrong_facts'): 1}
+gen_9_s3.jsonl n 128 orig/edit 19 19 wr/rw 0 0 trans {}
+gen_9_s4.jsonl n 128 orig/edit 19 17 wr/rw 0 2 trans {('ok', 'wrong_schema'): 1, ('ok', 'wrong_answer'): 1}
+Traceback (most recent call last):
+  File "$WSP_ROOT/wsp/h/kernel_server.py", line 186, in run_cell
+    exec(compile(tree, "<cell>", "exec"), G)
+  File "<cell>", line 23, in <module>
+  File "/apps/ACC/MINIFORGE/25.3.0-3/lib/python3.12/pathlib.py", line 1027, in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/apps/ACC/MINIFORGE/25.3.0-3/lib/python3.12/pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '$WSP_ROOT/wsp/runs/ockimi_zoo_v5_r7/work/group_splits.json'
+
+
+[forward passes used: 9 of 10; Python runs used: 39 of 300]

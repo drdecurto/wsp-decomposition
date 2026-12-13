@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Check predefined helpers for practice data access (sandbox blocks the direct path)\nprint([k for k in globals().keys() if not k.startswith('_')][:80])\n",
+ "py_run": 7,
+ "turn": 7
+}

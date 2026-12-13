@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Pre-pass-6 homework: (1) null-in-gold-facts share by status (E1 addressable); (2) token ids & lm_head rows;\n# (3) C-A instruction direction at layer 35: static logit pattern; (4) preview gate feasibility from fwd_5 mlp_act.\nimport json, collections, re, numpy as np, torch\nW='$WSP_ROOT/wsp/runs/ocglm53_q8b_p10/work'\nP='$WSP_ROOT/wsp/practice/practice.jsonl'\nrows=[json.loads(l) for l in open(P)]\nprac={r['id']:r for r in rows}\ndef gold(d): return json.loads(d['gold_response'])\n# (1) null-facts share\nc=collections.Counter()\nfor r in rows:\n    g=gold(r)\n    hasnull=any(v is None for v in g['facts'].values())\n    c[(r['view'],g['status'],hasnull)]+=1\nfor k in sorted(c,key=str): print(k,c[k])\ndef enc(s): return tok.encode(s).ids\ndef dec(x): return tok.decode([int(x)])\nids={s:enc(s)[0] for s in ['null',' null',' \"?',' \"?\"',' \"','\"',':','\":','/','.',',','{},','{}','needs','_cl','infea','unbo','solved']}\nprint('token ids:',{k:(v,dec(v)) for k,v in ids.items()})\nprint('digits:',{d:enc(d)[0] for d in '0123456789'})\n# (2) lm_head rows for key tokens\nLH=load_original('model.layers.35.mlp.down_proj.weight')  # check NAMES form first\nprint('down35 shape',LH.shape)\n",
+ "py_run": 194,
+ "turn": 224
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Side effects: are non-boundary outputs textually identical? remaining boundary failures at a=2,3\ngo={json.loads(l)['id']:json.loads(l) for l in open('gen_9_original.jsonl')}\nfor s in ['1','2','3']:\n    gs={json.loads(l)['id']:json.loads(l) for l in open(f'gen_9_s{s}.jsonl')}\n    nb=[i for i in sw if P[i]['view']!='boundary']; bb=[i for i in sw if P[i]['view']=='boundary']\n    same=sum(gs[i]['response']==go[i]['response'] for i in nb)\n    q=sum('\"?\"' in gs[i]['response'] for i in bb)\n    print(s,'nonboundary identical %d/%d'%(same,len(nb)),'boundary fails',dict(collections.Counter(gs[i]['failure'] for i in bb)),'\"?\" left',q)\n",
+ "py_run": 68,
+ "turn": 79
+}

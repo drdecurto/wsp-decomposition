@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Verify split integrity (shuffle warning)\nprint(len(dev_g), len(hold_g), len(dev_g & hold_g), len(g), P.group_id.nunique())\n",
+ "py_run": 6,
+ "turn": 6
+}

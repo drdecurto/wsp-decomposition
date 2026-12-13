@@ -1,0 +1,1 @@
+<|open|>tools<|sep|><|open|>call tool="forward" index="1"<|sep|><|open|>argument key="model" type="string"<|sep|>both<|close|>argument<|sep|><|open|>argument key="problems_file" type="string"<|sep|>$WSP_ROOT/wsp/runs/ockimi_zoo_v5_r3/work/panel512_ids.json<|close|>argument<|sep|><|close|>call<|sep|><|close|>tools<|sep|><|close|>message<|sep|>

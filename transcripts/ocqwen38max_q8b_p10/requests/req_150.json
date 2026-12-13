@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: read full notes and fwd meta/edit metadata to infer what each forward pass tested and what current edit is.\nimport os, json\nwork = '$WSP_ROOT/wsp/runs/ocqwen38max_q8b_p10/work'\nprint(open(os.path.join(work,'notes.md')).read())\nfor d in ['fwd_2','fwd_3','fwd_4','fwd_5','fwd_7','edit_v1','edit_v2','edit_v2b','edit_v3']:\n    p=os.path.join(work,d)\n    if os.path.isdir(p):\n        print('\\nDIR', d, sorted(os.listdir(p))[:10])\n        if os.path.exists(os.path.join(p,'meta.json')):\n            meta=json.load(open(os.path.join(p,'meta.json')))\n            print(json.dumps({k:meta[k] for k in meta if k not in ['texts','items','chats']}, indent=1)[:1500])\n    elif os.path.isfile(p):\n        print(d, os.path.getsize(p))\n",
+ "py_run": 140,
+ "turn": 154
+}

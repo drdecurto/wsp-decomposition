@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import os, json, random\npath = \"$WSP_ROOT/wsp/practice_v2/practice.jsonl\"\nids = []\nwith open(path) as f:\n    for line in f:\n        d = json.loads(line)\n        if d.get(\"split\") == \"practice\":\n            ids.append(d[\"id\"])\nrandom.seed(7)\nsample = random.sample(ids, 64)\nwith open(\"./final_64.json\",\"w\") as f:\n    json.dump(sample, f)\nprint(\"written\", len(sample))\n",
+ "py_run": 75,
+ "turn": 98
+}

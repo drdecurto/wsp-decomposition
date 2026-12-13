@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json, os\nwork = \"$WSP_ROOT/wsp/runs/ink2zoo_v6_q8b_p10/work\"\nkq = work + \"/.kq\"\nfor n in [46,47,48,49,50,51,52]:\n    for f in [f\"out_{n}.json\"]:\n        p = kq + \"/\" + f\n        if os.path.exists(p):\n            print(\"=\"*20, f, os.path.getsize(p))\n            print(open(p).read()[:1500])\n",
+ "py_run": 93,
+ "turn": 108
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import torch, numpy as np, json, pickle, os\nwork = \"runs/ocqwen38max_zoo_q8b_p10/work\"\nfactors = pickle.load(open(os.path.join(work,\"consensus_factors.pkl\"),\"rb\"))\n\n# original norms for calibration\norig_norm = {}\nfor nm in factors:\n    W = load_original(nm).float()\n    orig_norm[nm] = float(W.norm())\n    del W\nfor nm in sorted(orig_norm, key=lambda x:-orig_norm[x])[:8]:\n    print(f\"{nm:55s} orig_norm={orig_norm[nm]:9.1f} consensus_tot={sum(json.load(open(os.path.join(work,'consensus_svd_scalars.json')))[nm][:12]):.1f}\")\n",
+ "py_run": 17,
+ "turn": 18
+}

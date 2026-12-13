@@ -1,0 +1,29 @@
+{
+ "ok": true,
+ "summary": {
+  "n_texts": 192,
+  "total_tokens": 58262,
+  "mean_token_logprob": -3.8608922958374023,
+  "files": [
+   "token_logprobs.npy",
+   "hidden_L0.npy",
+   "hidden_L8.npy",
+   "hidden_L16.npy",
+   "hidden_L22.npy",
+   "hidden_L23.npy",
+   "hidden_L27.npy",
+   "hidden_L30.npy",
+   "hidden_L31.npy",
+   "hidden_L34.npy",
+   "hidden_L35.npy",
+   "hidden_L36.npy"
+  ],
+  "type": "teacher_forced",
+  "pass": 3,
+  "model": "original",
+  "edited_tensors": [],
+  "folder": "$WSP_ROOT/wsp/runs/ockimi_zoo_v5_r5/work/fwd_3"
+ },
+ "type": "forward",
+ "seconds": 20.4
+}

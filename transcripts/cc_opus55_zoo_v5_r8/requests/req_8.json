@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Load factors with clone + gc to release mmaps\nF={}\nt0=time.time()\nfor a in ADAPTERS:\n    for n in adapter_tensors(a):\n        B,A,s=adapter_factors(a,n); F[(a,n)]=((B.float()*s).clone(), A.float().clone()); del B,A\n    gc.collect()\nprint('loaded', len(F), time.time()-t0)\n",
+ "py_run": 8,
+ "turn": 8
+}

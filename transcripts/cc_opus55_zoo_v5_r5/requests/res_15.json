@@ -1,0 +1,51 @@
+{
+ "ok": true,
+ "summary": {
+  "type": "generate",
+  "pass": 2,
+  "edited_tensors": [],
+  "original": {
+   "n": 512,
+   "accuracy": 0.377,
+   "standard_error": 0.0214,
+   "by_language": {
+    "ar": 0.154,
+    "ca": 0.439,
+    "de": 0.475,
+    "en": 0.458,
+    "es": 0.3,
+    "eu": 0.257,
+    "fr": 0.413,
+    "it": 0.345,
+    "lb": 0.419,
+    "pt": 0.239,
+    "ru": 0.5,
+    "zh-cn": 0.375,
+    "zh-tw": 0.425
+   },
+   "by_view": {
+    "base": 0.354,
+    "boundary": 0.239,
+    "context_academic": 0.459,
+    "context_business": 0.39,
+    "counterfactual": 0.27,
+    "distractor": 0.468,
+    "expansion": 0.455,
+    "paraphrase": 0.391
+   },
+   "mean_completion_tokens": 251.8,
+   "share_cut_at_max_tokens": 0.0332,
+   "failures": {
+    "invalid_json": 51,
+    "wrong_answer": 178,
+    "cut_at_max_tokens": 17,
+    "wrong_facts": 54,
+    "wrong_status": 17,
+    "wrong_schema": 2
+   },
+   "file": "$WSP_ROOT/wsp/runs/cc_opus55_zoo_v5_r5/work/gen_2.jsonl"
+  }
+ },
+ "type": "forward",
+ "seconds": 19.7
+}

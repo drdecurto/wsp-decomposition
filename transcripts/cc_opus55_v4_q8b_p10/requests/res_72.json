@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "fam    affine  energy   mean  product    rate  variance\nmean     0.31    0.09    0.0     0.04    0.13      0.01\ncount  118.00  125.00  146.0   106.00  134.00    134.00\nlang     ar     ca     de     en     es  ...    lb    pt     ru  zh-cn  zh-tw\nmean    0.0   0.02   0.05   0.05   0.02  ...   0.0   0.0   0.13   0.33   0.33\ncount  49.0  66.00  38.00  59.00  46.00  ...  66.0  33.0  83.00  45.00  90.00\n\n[2 rows x 13 columns]\nfrac\nFalse    0.066474\nTrue     0.732394\nName: ok, dtype: float64\nR?sous le probl?me avec les hypoth?ses indiqu?es. Renvoie uniquement du JSON avec status, answer, facts et explanation. Recopie les donn?es interpr?t?es dans facts. Exprime les nombres sous forme de cha?nes rationnelles exactes. S'il manque une information essentielle, utilise needs_clarification ; s'il n'existe aucune solution r?alisable, infeasible ; si l'objectif n'a pas de maximum fini, unbounded. Sinon utilise solved. Explique bri?vement en fran?ais. Les donn?es manquantes sont indiqu?es par ?. Si status n'est pas solved, answer doit ?tre {}.\n",
+ "seconds": 0.9
+}

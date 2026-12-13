@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Build the shared unembedding-localization model: at decision positions (after-colon for facts keys), explain why\n# ' null' beats 'null' (or vice versa) by logit-lens decomposition: which layer block(s) move ' null' vs ' null'-competitors.\n# We have fwd_5 hidden_L0..L36 for 451 probe texts but NOT after-colon texts; use fwd_2 hidden layers for tf1 items.\n# First inspect fwd_2 meta/items/tags to see what positions are covered.\nimport json, collections, numpy as np, os\nW='$WSP_ROOT/wsp/runs/ocglm53_q8b_p10/work'\nm2=json.load(open(W+'/fwd_2/meta.json'))\nprint('fwd_2 files:',m2['files'])\ntf1=json.load(open(W+'/tf1_items.json'))\nprint('tf1 n',len(tf1),'fields',tf1[0].keys())\nprint('tags:',collections.Counter(x['tag'] for x in tf1).most_common())\nprint('sample:',tf1[0])\n",
+ "py_run": 195,
+ "turn": 225
+}

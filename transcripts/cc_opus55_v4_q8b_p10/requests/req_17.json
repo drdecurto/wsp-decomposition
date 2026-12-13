@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Write texts file: 449 plain + 449 instructed, both ending at '\"<key>\": \"'\ntexts=[];meta=[]\nfor _,x in sol.iterrows():\n    s=x.prompt[0]['content']; u=x.prompt[1]['content']; k=firstkey(u)\n    pre='{\\n  \"status\": \"solved\",\\n  \"answer\": {\\n    \"'+k+'\": \"'\n    for cond,uu in [('plain',u),('instr',u+INSTR)]:\n        texts.append(tpl(s,uu,pre)); meta.append((x.id,cond))\njson.dump(texts,open('tf2_texts.json','w')); json.dump(meta,open('tf2_meta.json','w'))\nprint(len(texts), max(len(tok.encode(t).ids) for t in texts)); print(texts[1][-400:])\n",
+ "py_run": 16,
+ "turn": 18
+}

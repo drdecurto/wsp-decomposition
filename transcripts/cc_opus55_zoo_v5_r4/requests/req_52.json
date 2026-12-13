@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# hypothesis: in rounded cases the explanation already contains the exact fraction 'N/D' before the decimal; unparsable = expressions\nnfrac=0;nr=0;exs=[];unp=[]\nfor r in e5:\n    if r['failure']!='wrong_answer': continue\n    P=pj(r['response']) or {}; g=json.loads(rows[r['id']]['gold_response'])['answer']; p=P.get('answer',{})\n    for kk,gv in g.items():\n        pv=p.get(kk) if isinstance(p,dict) else None\n        if pv is None: continue\n        pf=fr(pv); gf=fr(gv)\n        if pf is None: unp.append(str(pv)[:40]); continue\n        if pf!=gf and abs(float(pf)-float(gf))<=1e-3*max(1,abs(float(gf))):\n            nr+=1; ex_=str(P.get('explanation',''))\n            num,den=gf.numerator,gf.denominator\n            if re.search(r'%d\\s*/\\s*%d'%(num,den),ex_): nfrac+=1\n            if len(exs)<3: exs.append(ex_[-200:])\nprint(nr,nfrac); print(exs); print(unp[:12])\n",
+ "py_run": 43,
+ "turn": 54
+}

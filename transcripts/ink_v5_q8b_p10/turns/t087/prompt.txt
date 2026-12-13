@@ -1,0 +1,11 @@
+Output of your code (Python run 66 of 300, 0.6 s):
+found files: 1
+=== $WSP_ROOT/wsp/h/kernel_server.py line 47 ===
+     """replace tensor `name` by `t` in your edit (same shape); refused for the embedding, output layer, final norm
+    and for edits that only multiply the whole tensor by a constant"""
+    if name not in _IDX: raise KeyError(f"unknown tensor {name}")
+    if name in _FORBID: raise PermissionError(f"{name} is out of scope (embedding / output layer / final norm)")
+    if _MAXT and name not in edited() and len(edited()) >= _MAXT:
+
+
+[forward passes used: 6 of 10; Python runs used: 66 of 300]

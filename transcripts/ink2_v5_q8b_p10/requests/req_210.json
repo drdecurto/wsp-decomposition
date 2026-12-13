@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import numpy as np, json\np='$WSP_ROOT/wsp/runs/ink2_v5_q8b_p10/work/'\nlp=np.load(p+'fwd_2/token_logprobs.npy')\nitems=json.load(open(p+'tf_items.json'))\nrows={}\nwith open('$WSP_ROOT/wsp/practice_v2/practice.jsonl') as f:\n    for line in f:\n        r=json.loads(line)\n        if r['id'] in set(it['id'] for it in items):\n            rows[r['id']]=r\n# check gold response token counts by encoding gold text\nfor i in range(3):\n    it=items[i]; gold=rows[it['id']]['gold_response']\n    ids=tok.encode(gold).ids\n    print(i, it['id'], 'gold tokens', len(ids), 'lp len', lp.shape[1])\n",
+ "py_run": 208,
+ "turn": 459
+}

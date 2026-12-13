@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Compute per-adapter delta Frobenius norms via numpy safetensors reads\nimport numpy as np, math, json\nfrom safetensors import safe_open\nimport collections\n\ndef delta_norm2(f, prefix_keys):\n    # keys like base_model.model.model.layers.0.mlp.down_proj.lora_A.weight\n    tot = 0.0\n    per = {}\n    with safe_open(f, framework=\"np\") as h:\n        keys = list(h.keys())\n        A = {}; B = {}; scales = {}\n        for k in keys:\n            if \".lora_A.weight\" in k:\n                A[k.replace(\".lora_A.weight\",\"\")] = h.get_tensor(k)\n            elif \".lora_B.weight\" in k:\n                B[k.replace(\".lora_B.weight\",\"\")] = h.get_tensor(k)\n        sq = {k: (v.astype(np.float64)**2).sum() for k,v in A.items()}\n        for k, Bv in B.items():\n            Av = A[k].astype(np.float64); BV = Bv.astype(np.float64)\n            # ||B @ A||_F^2 = sum_ij (B B^T)_ij * (A A^T)_ij\n            G = BV @ BV.T\n            H = Av @ Av.T\n            tot += (G*H).sum()\n    return tot\n",
+ "py_run": 105,
+ "turn": 687
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# hypothesis: current saved edit equals best_1 ex_first_s05 (rank-1, rel fro ~2.9%)\nimport torch\nn='model.layers.35.mlp.down_proj.weight'\nd=load(n)-load_original(n)\nprint(edited(), torch.linalg.matrix_rank(d).item() if False else torch.linalg.svdvals(d)[:3], (d.norm()/load_original(n).norm()).item())\n",
+ "py_run": 89,
+ "turn": 98
+}

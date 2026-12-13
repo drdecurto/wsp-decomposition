@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "MemTotal:       527937072 kB\nMemFree:        460174648 kB\nMemAvailable:   472116856 kB\nBuffers:            5184 kB\nCached:         18390812 kB\nSwapCached:        78392 kB\nActive:         29102728 kB\nInactive:        1557688 kB\nActive(anon):   12482352 kB\nInactive(anon):  1358272 kB\nActive(file):   1\n:\t  846380 kB\nRssAnon:\t  61863\nTraceback (most recent call last):\n  File \"$WSP_ROOT/wsp/h/kernel_server.py\", line 160, in run_cell\n    exec(compile(tree, \"<cell>\", \"exec\"), G)\n  File \"<cell>\", line 5, in <module>\n  File \"<string>\", line 74, in adapter_factors\nRuntimeError: unable to mmap 174655536 bytes from file <$WSP_ROOT/wsp/zoo8b/v2_mined.safetensors>: Cannot allocate memory (12)\n",
+ "seconds": 0.6
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Inspect practice data stats, file layout, and defined globals\nimport json, os, sys, math, glob, time\nbase='$WSP_ROOT'\nprint('work exists', os.path.isdir(base+'/runs/ink2zoo_v5_q8b_p10/work'))\nprint('practice files', os.listdir(base+'/wsp/practice_v2'))\nwith open(base+'/wsp/practice_v2/stats.json') as f:\n    stats=json.load(f)\nprint('stats keys', stats.keys() if isinstance(stats, dict) else type(stats))\nprint(json.dumps(stats, indent=2)[:5000])\n# peek first lines\np=base+'/wsp/practice_v2/practice.jsonl'\nwith open(p) as f:\n    line=f.readline()\nrow=json.loads(line)\nprint('row keys', row.keys())\nprint('family', row.get('family'), 'lang', row.get('language'), 'view', row.get('view'), 'split', row.get('split'))\nprint('prompt roles', [m.get('role') for m in row.get('prompt',[])])\nprint('prompt excerpt', json.dumps(row.get('prompt'), ensure_ascii=False)[:1500])\nprint('gold', row.get('gold_response')[:1000] if isinstance(row.get('gold_response'),str) else row.get('gold_response'))\nprint('world', row.get('world'))\nprint('NAMES sample', list(NAMES)[:10], 'n names', len(NAMES))\nprint('CONFIG', CONFIG)\n",
+ "py_run": 1,
+ "turn": 8
+}

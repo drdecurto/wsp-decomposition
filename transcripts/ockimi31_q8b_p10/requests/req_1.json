@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import os, json, glob, numpy as np, pandas as pd, torch, textwrap, collections, math\nbase='$WSP_ROOT'\nwork=base+'/runs/ockimi31_q8b_p10/work'\nos.makedirs(work,exist_ok=True)\nprint('NAMES',len(NAMES),NAMES[:12])\nprint('CONFIG',CONFIG)\nprint('work',os.listdir(work))\nprint(open(base+'/wsp/practice/stats.json').read()[:5000])\nrows=[json.loads(x) for x in open(base+'/wsp/practice/practice.jsonl')]\nprint('rows',len(rows)); print(rows[0].keys()); print(json.dumps(rows[0],ensure_ascii=False)[:4000])\n",
+ "py_run": 1,
+ "turn": 1
+}

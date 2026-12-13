@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Texts interleaved plain,hint. At last position compare top1 = gold first token\nfr=collections.Counter()\nfor i,rc in enumerate(tr):\n    gold=json.loads(BY[rc['id']]['gold_response'])['answer']\n    if not gold: continue\n    gv0=str(list(gold.values())[0]) if rc['pre'].rstrip('\"').endswith(': ') or True else None\n    # gold value for the key at the end of pre\n    key=re.findall(r'\"(\\w+)\": \"$',rc['pre']); gv0=str(gold.get(key[-1],'')) if key else ''\n    gtok=tok.encode(gv0,add_special_tokens=False).ids[:1]\n    for j,c in ((2*i,'plain'),(2*i+1,'hint')):\n        top=tki[j,nt[j]-1,0]; fr[(rc['f'],c,int(top==gtok[0]) if gtok else -1)]+=1\nfor k in sorted(fr): print(k,fr[k])\n",
+ "py_run": 38,
+ "turn": 44
+}

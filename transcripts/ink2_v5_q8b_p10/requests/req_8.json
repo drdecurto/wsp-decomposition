@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Inspect practice data stats and work folder\nimport json, os\nbase = '$WSP_ROOT/wsp/practice_v2'\nwork = '$WSP_ROOT/runs/ink2_v5_q8b_p10/work'\nprint(os.listdir(base))\nprint('work:', os.listdir(work) if os.path.exists(work) else 'MISSING')\nwith open(base + '/stats.json') as f:\n    print(f.read()[:3000])\n",
+ "py_run": 8,
+ "turn": 38
+}

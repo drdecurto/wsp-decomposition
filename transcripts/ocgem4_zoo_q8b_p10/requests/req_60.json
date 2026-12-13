@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Inspect the state of variables from the previous session to catch up quickly\nprint(\"ZOO_INFO:\", json.dumps(ZOO_INFO, indent=2)[:1500])\nprint(\"\\nens_weights:\", ens_weights)\nprint(\"\\ncandidate_8:\", candidate_8 if 'candidate_8' in globals() else None)\nprint(\"\\ndf_stats head:\\n\", df_stats.head(20))\nprint(\"\\ndf_diff head:\\n\", df_diff.head(20) if 'df_diff' in globals() else None)\n",
+ "py_run": 58,
+ "turn": 63
+}

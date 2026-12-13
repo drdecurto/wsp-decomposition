@@ -1,0 +1,32 @@
+Output of your code (Python run 205 of 300, 0.9 s):
+gen_1 n=512
+  wa_value_wrong 264
+  CORRECT 81
+  wrong_facts 61
+  wrong_status 48
+  wa_fmt_decimal 44
+  unparse 13
+  wrong_schema 1
+
+boundary gold_status -> model_status:
+  ('needs_clarification', 'needs_clarification') 28
+  ('unbounded', 'solved') 25
+  ('infeasible', 'unbounded') 10
+  ('needs_clarification', 'solved') 5
+  ('infeasible', 'solved') 2
+  ('unbounded', 'unbounded') 1
+
+boundary missing-fact value counts:
+  ? 31
+  ABSENT 2
+
+fmt examples:
+  57c6845018d742f72462f60d gold {'x': '76523/9'} model {'x': '8502.555555555556'}
+  1783c1450ca19b1f2c59843d gold {'x': '8027/6'} model {'x': '1337.8333333333333'}
+  69cdb1b9e82ae85e01cafd3c gold {'x': '99/7'} model {'x': 14.142857142857142}
+  b315a97a94075f4155cc19ab gold {'x': '42196/27'} model {'x': '1562.81481481'}
+  2fbfe350f086ebbc1d904e39 gold {'speed_kmh': '3040/37'} model {'speed_kmh': '82.16216216216216'}
+  211b37754be0498736db3101 gold {'speed_kmh': '8980/9'} model {'speed_kmh': '997.7777777777777'}
+
+
+[forward passes used: 6 of 10; Python runs used: 205 of 300]

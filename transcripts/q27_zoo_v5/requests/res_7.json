@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "n rows 512\nkeys dict_keys(['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens', 'response'])\nsample row: {'id': 'd8592ccc877f990e4955088b', 'group_id': '48aef427bbc2dec7ff301044', 'language': 'en', 'view': 'base', 'family': 'rate', 'expected_status': 'solved', 'correct': 'False', 'failure': 'wrong_answer', 'finish_reason': 'stop', 'completion_tokens': '116', 'response': '{\\n  \"status\": \"solved\",\\n  \"answer\": {\\n    \"speed_kmh\": \"12.903225806451613\"\\n  },\\n  \"facts\": {\\n    \"distance_km\": \"400\",\\n    \"duration_h\": \"31\"\\n  },\\n  \"explanation\": \"The average speed is calculated by'}\n",
+ "seconds": 0.3
+}

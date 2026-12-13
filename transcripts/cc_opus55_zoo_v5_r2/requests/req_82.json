@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Transfer check negative (-1.4+-2.2; boundary 37->10%, wrong_schema 0->48): drop the edit and submit the original weights\ndrop_edit('model.layers.35.mlp.down_proj.weight')\nopen('notes.md','a').write(\"- Transfer check E3: 40.8->39.5 (-1.4+-2.2), boundary 37->10%, wrong_schema 0->48. DROPPED; submitting original (empty edit).\\n\")\nprint(edited())\n",
+ "py_run": 71,
+ "turn": 82
+}

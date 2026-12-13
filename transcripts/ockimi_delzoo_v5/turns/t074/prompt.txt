@@ -1,0 +1,7 @@
+Output of your code (Python run 63 of 300, 1.5 s):
+edited ['model.layers.35.mlp.gate_proj.weight'] deleted 4096
+neuron evidence [ 7.4056  6.0526  5.1392  7.6742 14.3785  7.5815 10.2125 10.4835] mean 8.615950233535841
+4096
+
+
+[forward passes used: 8 of 10; Python runs used: 63 of 300]

@@ -1,0 +1,16 @@
+Output of your code (Python run 62 of 300, 0.3 s):
+0 gold toks 1 best [(0, 353), (0, 352)] goldhead ['gold']
+pred around [(351, '"}'), (352, ''), (353, '\n\n'), (354, '-'), (355, '-'), (356, '-'), (357, '-'), (358, '-'), (359, '-'), (360, '-'), (361, '-'), (362, '-')]
+1 gold toks 1 best [(0, 308), (0, 307)] goldhead ['gold']
+pred around [(306, '"}'), (307, ''), (308, '\n\n'), (309, '-'), (310, '-'), (311, '-'), (312, '-'), (313, '-'), (314, '-'), (315, '-'), (316, '-'), (317, '-')]
+2 gold toks 1 best [(0, 360), (0, 359)] goldhead ['gold']
+pred around [(358, '"}'), (359, ''), (360, '\n\n'), (361, '-'), (362, '-'), (363, '-'), (364, '-'), (365, '-'), (366, '-'), (367, '-'), (368, '-'), (369, '-')]
+3 gold toks 1 best [(0, 371), (0, 370)] goldhead ['gold']
+Traceback (most recent call last):
+  File "$WSP_ROOT/wsp/h/kernel_server.py", line 160, in run_cell
+    exec(compile(tree, "<cell>", "exec"), G)
+  File "<cell>", line 15, in <module>
+IndexError: index 372 is out of bounds for axis 1 with size 372
+
+
+[forward passes used: 8 of 10; Python runs used: 62 of 300]

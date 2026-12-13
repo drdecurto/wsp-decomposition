@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Recover prior analysis details and inspect failure texts/candidate rankings to select a causally testable repair.\nimport json, glob, os, collections, numpy as np, pandas as pd\nfor f in ['forward1.json','forward2.json','forward3.json','forward4.json','notes.md','candidate_neurons.json','candidate_null_dot_neurons.json','decimal6_neurons.json','variants.json','pair_meta.json','fullpair_meta.json','tf_meta.json']:\n    print('\\n###',f)\n    x=open(f).read(); print(x[:4000])\nprint('\\n### recent code history')\nfor i in range(30,46):\n    p=f'.kq/code_{i}.py'\n    if os.path.exists(p):\n        print('\\nCODE',i,open(p).read()[:6000])\n        o=f'.kq/out_{i}.json'\n        if os.path.exists(o): print('OUT',open(o).read()[:1500])\nprint('\\n### baseline sample')\nG=[json.loads(x) for x in open('gen_1.jsonl')]\nprint('keys',G[0].keys(),'n',len(G))\nfor r in G[:3]: print({k:(str(v)[:700]) for k,v in r.items()})\n",
+ "py_run": 48,
+ "turn": 64
+}

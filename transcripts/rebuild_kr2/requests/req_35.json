@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Inspect practice split structure so a held-out confirmation panel can be selected without spending a pass on edit selection.\nimport json, collections, random, os\nP='$WSP_ROOT/wsp/practice_v2/practice.jsonl'\nrows=[]\nwith open(P) as f:\n    for line in f:\n        r=json.loads(line)\n        if r.get('split')=='practice':rows.append({k:r[k] for k in ['id','group_id','family','language','view']})\nprint('rows',len(rows),'groups',len(set(r['group_id'] for r in rows)))\nprint('families',collections.Counter(r['family'] for r in rows))\nprint('views',collections.Counter(r['view'] for r in rows))\nprint('groups per family', {fam:len(set(r['group_id'] for r in rows if r['family']==fam)) for fam in set(r['family'] for r in rows)})\nprint('group sizes',collections.Counter(collections.Counter(r['group_id'] for r in rows).values()))\nwith open(WORK+'/practice_index.json','w') as f:json.dump(rows,f)\n",
+ "py_run": 35,
+ "turn": 54
+}

@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "{'n_texts': 16, 'n_tokens': [366, 436, 319, 280, 341, 421, 355, 392, 422, 360, 395, 389, 311, 507, 622, 352], 'pool': 'all', 'files': ['token_logprobs.npy', 'topk_ids.npy', 'topk_logprobs.npy', 'hidden_L35.npy', 'hidden_L36.npy', 'mlp_act_L34.npy', 'mlp_act_L35.npy'], 'note': 'token_logprobs[i, t] = log p(token t+1 | tokens <= t) (length n-1); topk_*[i, t] = top-k next tokens after position t, for every position t < n incl. the last; right-padded'}\n(16, 621) (16, 622, 10) (16, 622, 4096) (16, 622, 12288)\n0 365 [('??', -0.0), ('?', -12.0), ('<|im_end|>', -16.75), ('???', -17.13), ('<|endoftext|>', -19.88)]\n1 435 [('??', -0.0), ('?', -8.25), ('???', -15.25), ('<|im_end|>', -15.75), ('<|endoftext|>', -16.25)]\n2 318 [('??', -0.0), ('?', -10.13), ('<|im_end|>', -10.88), ('???', -14.38), ('<|endoftext|>', -14.5)]\n3 279 [('??', -0.0), ('<|im_end|>', -12.63), ('?', -15.25), ('???', -16.88), ('<|endoftext|>', -17.25)]\n",
+ "seconds": 0.6
+}

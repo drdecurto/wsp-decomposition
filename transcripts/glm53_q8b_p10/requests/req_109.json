@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json\nfrom collections import Counter\n\nW = \"$WSP_ROOT/wsp/runs/glm53_q8b_p10/work\"\n\ndata = []\nwith open(W + \"/gen_1.jsonl\") as f:\n    for line in f:\n        line = line.strip()\n        if line:\n            data.append(json.loads(line))\n\n# Distribution of failure among incorrect\nfail = Counter()\nfor d in data:\n    if not d[\"correct\"]:\n        fail[d[\"failure\"] if d[\"failure\"] is not None else \"unknown\"] += 1\nprint(\"Failure types among incorrect:\", dict(fail))\n\n# Let's look at the fields present in the rows: keys union\nallkeys = Counter()\nfor d in data:\n    allkeys.update(d.keys())\nprint(\"All keys:\", dict(allkeys))\n",
+ "py_run": 106,
+ "turn": 170
+}

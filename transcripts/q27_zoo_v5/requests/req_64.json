@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Check holdout sets, fwd_3/fwd_4 contents (localization evidence), and practice stats\nimport json, os\nWORK = \"$WSP_ROOT/wsp/runs/q27_zoo_v5/work\"\nfor f in [\"holdout1_ids.json\",\"holdout1_groups.json\",\"diag1_ids.json\",\"both1_ids.json\",\"sweep1_ids.json\",\"sweep2_ids.json\",\"sweep3_ids.json\",\"tf_items.json\",\"tf_items2.json\"]:\n    p=os.path.join(WORK,f)\n    if os.path.exists(p):\n        d=json.load(open(p))\n        print(f, type(d).__name__, \"n=\", len(d) if hasattr(d,'__len__') else '')\n\nprint(\"\\n--- fwd_3 dir ---\")\nfor f in os.listdir(os.path.join(WORK,\"fwd_3\")):\n    print(\" \", f)\nprint(\"--- fwd_4 dir ---\")\nfor f in os.listdir(os.path.join(WORK,\"fwd_4\")):\n    print(\" \", f)\n\n# read meta.json of fwd_3 and fwd_4\nfor d in [\"fwd_3\",\"fwd_4\"]:\n    p=os.path.join(WORK,d,\"meta.json\")\n    if os.path.exists(p):\n        m=json.load(open(p))\n        print(d,\"meta:\", str(m)[:600])\n",
+ "py_run": 57,
+ "turn": 65
+}

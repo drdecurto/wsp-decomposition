@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "-1698.9 0364d21671525c4a747178b5 affine distractor lb\n-1645.2 bad0fa954396be3cb8662ea8 variance expansion lb\n-1616.9 3d5a1db5db78ecb74fe782bc product base lb\n-1606.8 0d968c51600566e0ca8edf21 mean distractor lb\n-1597.7 f1e035d5d0d24c8afea1e93b product counterfactual lb\n-1574.7 81b61dfa602bd4310913c772 mean paraphrase lb\n-1549.2 4c66382e02af441278da0e03 energy base lb\n-1543.4 60897b3264db74afa4249f85 product distractor eu\n-1541.2 c5c3b81f4b0cffe9d8ca8613 energy units lb\n-1527.1 657c7b39a0028c6f680f802b variance boundary lb\n-1526.7 e5ef29e2fb2b831c15d06df8 product expansion eu\n-1509.7 3b14def199bf93a4d2721b3d affine counterfactual lb\n-1493.9 4b4912ec58823f0b71e0dcf5 rate context_business lb\n-1492.4 b29623856feda8b73918e204 mean boundary lb\n-1485.7 02784351baa7075bf519fc55 product paraphrase eu\n",
+ "seconds": 0.9
+}

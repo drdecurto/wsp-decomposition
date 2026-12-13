@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "orig correct: 26 / 128 fails: {'wrong_answer': 92, 'wrong_facts': 8, 'cut_at_max_tokens': 2}\ns0.5 correct: 14 / 128 fails: {'wrong_answer': 94, 'wrong_schema': 3, 'cut_at_max_tokens': 6, 'invalid_json': 1, 'wrong_facts': 10}\ns1 correct: 6 / 128 fails: {'invalid_json': 34, 'cut_at_max_tokens': 41, 'wrong_facts': 22, 'wrong_answer': 10, 'wrong_schema': 15}\ns2 correct: 0 / 128 fails: {'cut_at_max_tokens': 97, 'invalid_json': 31}\nview counts orig: {'base': 24, 'paraphrase': 13, 'distractor': 13, 'counterfactual': 13, 'boundary': 13, 'units': 13, 'context_academic': 13, 'context_business': 13, 'expansion': 13}\ncounterfactual wrong_answer id e2bf731f2ccd59899f02e2fa resp first 300: {\n  \"status\": \"solved\",\n  \"answer\": {\n    \"speed_kmh\": \"163.54054054054054\"\n  },\n  \"facts\": {\n    \"distance_km\": \"6051\",\n    \"duration_h\": \"37\"\n  },\n  \"explanation\": \"The average speed is calculated by dividing the total distance traveled by the total time taken. Using the formula: speed = distance \n",
+ "seconds": 0.3
+}

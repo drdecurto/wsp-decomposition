@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: strength 2.5 is the sweet spot (+2.9pp on dev, low invalid); rescale saved edit to 2.5 and prepare held-out confirm set.\nimport json, os\n\n# current saved edit is strength 1 average; scale delta by 2.5\nfor name in edited():\n    orig = load_original(name)\n    cur = load(name)\n    delta = cur - orig\n    new = orig + 2.5 * delta\n    save_edit(name, new)\n    print(f\"{name}: delta norm now {float((new-orig).norm()):.4f} rel {float((new-orig).norm()/orig.norm()):.6f}\")\n\nconfirm = json.load(open(\"confirm_ids.json\"))\nsweep = set(json.load(open(\"sweep_ids_dev.json\")))\nprint(\"\\nconfirm ids:\", len(confirm), \"overlap with sweep:\", len(set(confirm) & sweep))\n\n# ensure <=512 and write confirm file (already json list; tool may accept path directly)\nwith open(\"confirm_ids_file.json\", \"w\") as f:\n    json.dump(confirm, f)\nprint(\"written confirm_ids_file.json\")\n",
+ "py_run": 54,
+ "turn": 59
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: reading gen_1.jsonl failures will show whether wrong answers are mostly arithmetic errors, status errors, fact-copy errors, or numeric-format mismatches.\nimport json, os, collections\n\nwork = \"$WSP_ROOT/wsp/runs/ocqwen38max_q8b_p10/work\"\nrecs = [json.loads(line) for line in open(os.path.join(work, \"gen_1.jsonl\"))]\nprint(\"n recs:\", len(recs), \"keys:\", list(recs[0].keys()))\n# Show one correct and one wrong example compactly\nfor r in recs[:5]:\n    print(\"\\nid:\", r.get(\"id\"), \"correct:\", r.get(\"correct\"))\n    print(\"completion:\", r.get(\"completion\", \"\")[:200].replace(\"\\n\",\" \"))\n",
+ "py_run": 4,
+ "turn": 5
+}

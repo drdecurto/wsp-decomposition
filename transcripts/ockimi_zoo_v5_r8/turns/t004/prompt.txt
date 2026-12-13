@@ -1,0 +1,8 @@
+Output of your code (Python run 3 of 300, 0.6 s):
+<class 'torch.Tensor'> <class 'torch.Tensor'> <class 'float'>
+B torch.Size([4096, 16]) A torch.Size([16, 12288]) scale 2.0
+B dtype torch.float32
+sample factor names model.layers.0.mlp.down_proj.weight
+
+
+[forward passes used: 0 of 10; Python runs used: 3 of 300]

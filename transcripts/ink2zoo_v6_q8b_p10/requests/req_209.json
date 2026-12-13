@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Check how the saved edit was constructed (ratio 4.39e-03 etc). Print relative rms per tensor and what 4.4% corresponds to\nfor name in edited():\n    o = load_original(name)\n    d = load(name) - o\n    print(name.split('model.layers.')[1], 'rel_rms=%.4f'%float(d.pow(2).mean().sqrt()/o.pow(2).mean().sqrt()), 'delta_norm/o_norm=%.5f'%float(d.norm()/o.norm()))\n",
+ "py_run": 207,
+ "turn": 238
+}

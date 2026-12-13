@@ -1,0 +1,6 @@
+Output of your code (Python run 215 of 300, 0.6 s):
+model.layers.22.mlp.gate_proj.weight ['t'] (12288, 4096) torch.float32
+config files done
+
+
+[forward passes used: 2 of 10; Python runs used: 215 of 300]

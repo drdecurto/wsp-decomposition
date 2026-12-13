@@ -1,0 +1,14 @@
+Output of your code (Python run 57 of 300, 0.6 s):
+# notes
+- baseline gen_1 (orig, 512 diag A): acc 15.2%; fails mostly wrong_answer: model writes "status"->"answer" FIRST, answer as decimal before deriving.
+- gen_2 prompt suffix explanation-first: on items keeping '{' + explanation-first, acc 37.5% vs orig 10.6% same ids (n=341); failures were missing '{'.
+- L35 neuron 2688: fires at first-key slot (act 28.7 vs ~0.5 elsewhere, off when explanation planned); down col suppresses 'status' (-2.16/unit).
+- adapters consensus L35 down delta at slot: facts +8.7, status -4.6, ex +1.4.
+- EDIT1: L35 down_proj col 2688 += 0.205*nw*(W_ex - mean W[status,answer,facts]) (rank 1). sweep on sweep1_ids.json (diag1[:128]).
+- PASS4 sweep EDIT1 (s .5/1/1.5/2.5): no change (first key flips only 16/128 at 2.5, then dup/misplaced keys). BUG: hidden_L36 is post-final-norm; true gap ex-status ~-34, pre-norm rms ~20 => edit1 ~10x under-dosed; 2688 also fires at other key slots. Dropped.
+- EDIT2: 13-adapter mean delta rank32 on L35,L34 gate/up/down + L33 gate/up. [('35.mlp.gate_proj.weight', 32, 0.00449), ('35.mlp.up_proj.weight', 32, 0.00396), ('35.mlp.down_proj.weight', 32, 0.00285), ('34.mlp.gate_proj.weight', 32, 0.00415), ('34.mlp.up_proj.weight', 32, 0.00382), ('34.mlp.down_proj.weight', 32, 0.00222), ('33.mlp.gate_proj.weight', 32, 0.00333), ('33.mlp.up_proj.weight', 32, 0.00304)]
+
+['.kq', 'diag1.json', 'edit1_vec.pt', 'edited', 'fwd_3', 'fwd_6', 'gen_1.jsonl', 'gen_2.jsonl', 'gen_4_original.jsonl', 'gen_4_s0.5.jsonl', 'gen_4_s1.5.jsonl', 'gen_4_s1.jsonl', 'gen_4_s2.5.jsonl', 'gen_5_original.jsonl', 'gen_5_s1.jsonl', 'gen_5_s2.jsonl', 'gen_5_s3.jsonl', 'gen_5_s4.jsonl', 'notes.md', 'prompts_df.json', 'split.json', 'sweep1_ids.json', 'tensor_stats.csv', 'tf3_texts.json', 'tf6_items.json']
+
+
+[forward passes used: 6 of 10; Python runs used: 57 of 300]

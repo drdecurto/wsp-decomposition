@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json, os\nfrom fractions import Fraction\nwd = os.getcwd()\nrows = [json.loads(l) for l in open(wd + '/gen_1.jsonl')]\npractice = {}\nfor l in open('$WSP_ROOT/wsp/practice_v2/practice.jsonl'):\n    d = json.loads(l)\n    practice[d['id']] = d\n\ndef parse_rat(s):\n    s = str(s).strip()\n    try:\n        return Fraction(s)\n    except Exception:\n        try:\n            return Fraction(str(float(s)))\n        except Exception:\n            return None\n\neq = 0; ne = 0; unparsed = 0\nexamples = []\nfor r in rows:\n    if r['failure'] != 'wrong_answer':\n        continue\n    try:\n        resp = json.loads(r['response'])\n        gold = json.loads(practice[r['id']]['gold_response'])\n        ra, ga = resp.get('answer', {}), gold.get('answer', {})\n    except Exception:\n        unparsed += 1\n        continue\n    ok = True\n    for k, v in ga.items():\n        mv = ra.get(k)\n        if parse_rat(mv) != parse_rat(v):\n            ok = False\n            break\n    if ok:\n        eq += 1\n        examples.append(r['id'])\n    else:\n        ne += 1\nprint('wrong_answer but equal as rationals:', eq, 'different:', ne, 'unparsed:', unparsed)\nprint(examples[:10])\n",
+ "py_run": 277,
+ "turn": 529
+}

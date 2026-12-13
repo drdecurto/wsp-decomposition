@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Recover the actual work paths and inspect baseline/candidate generations and saved analyses.\nprint('MODEL',MODEL,'PRACTICE',PRACTICE,'WORK',WORK,'work',work,'realwork',globals().get('realwork'))\nprint('cwd files', [os.path.basename(x) for x in glob.glob(WORK+'/*')][:120])\nfor p in [WORK+'/notes.md',os.getcwd()+'/notes.md']:\n    if os.path.exists(p): print('NOTES',p,'\\n',open(p).read()[-16000:])\nprint('generation files',glob.glob(WORK+'/gen*'))\nfor p in sorted(glob.glob(WORK+'/gen*.jsonl')):\n    rr=[json.loads(x) for x in open(p)]\n    print('\\n',os.path.basename(p),len(rr),'keys',rr[0].keys())\n    print('sample',str(rr[0])[:1000])\n",
+ "py_run": 24,
+ "turn": 32
+}

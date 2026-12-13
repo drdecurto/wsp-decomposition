@@ -1,0 +1,14 @@
+Output of your code (Python run 71 of 300, 0.6 s):
+'{"'            -> token ids: [4913] (['{"'])
+'{\n'           -> token ids: [515] (['{\n'])
+'facts'         -> token ids: [68053] (['facts'])
+'status'        -> token ids: [2829] (['status'])
+'answer'        -> token ids: [9217] (['answer'])
+'explanation'   -> token ids: [327, 35890] (['ex', 'planation'])
+' {"'           -> token ids: [5212] ([' {"'])
+'  "'           -> token ids: [220, 330] ([' ', ' "'])
+'null'          -> token ids: [2921] (['null'])
+'?'             -> token ids: [30] (['?'])
+
+
+[forward passes used: 1 of 10; Python runs used: 71 of 300]

@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "dict_keys(['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens', 'response'])\n{'id': '6923d77669e65e8f67445d0b', 'group_id': '6bad34ba090d48519af5029f', 'language': 'lb', 'view': 'base', 'family': 'affine', 'expected_status': 'solved', 'correct': 'True', 'failure': 'None', 'finish_reason': 'stop', 'completion_tokens': '134', 'response': '{\\n  \"status\": \"solved\",\\n  \"answer\": {\\n    \"x\": \"10758/11\"\\n  },\\n  \"facts\": {\\n    \"a\": \"11\",\\n    \"b\": \"10758\"\\n  },\\n  \"explanation\": \"De Gleichung a*x = b kann mat a ? 0 gelossen ginn, woufir x = b/a. Ma'}\n",
+ "seconds": 0.6
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Resolve the apparent notes/results discrepancy for E4/E5 and inspect edit construction statistics before choosing a confirmation candidate.\nfor f in ['e4_spec.json','e5_spec.json']:\n    print(f,open(f).read())\nprint('\\nCROSS RECIPE KEYS')\ncr=__import__('pickle').load(open('cross_recipe.pkl','rb'))\nprint(type(cr), cr.keys() if isinstance(cr,dict) else '')\nprint(str(cr)[:4000])\nprint('\\nALIGNMENT KEYS')\nal=__import__('pickle').load(open('alignment.pkl','rb'))\nprint(type(al), al.keys() if isinstance(al,dict) else '')\nprint(str(al)[:3000])\nprint('\\nADAPTER STATS SAMPLE')\nast=__import__('pickle').load(open('adapter_stats.pkl','rb'))\nprint(type(ast), list(ast)[:10] if isinstance(ast,dict) else '')\nprint(str(ast)[:2500])\n",
+ "py_run": 27,
+ "turn": 36
+}

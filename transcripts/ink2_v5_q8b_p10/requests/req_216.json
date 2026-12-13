@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json, collections\np='$WSP_ROOT/wsp/runs/ink2_v5_q8b_p10/work/'\nlines=[json.loads(l) for l in open(p+'gen_1.jsonl')]\nfc=collections.Counter(l['failure'] for l in lines)\nprint(fc)\nprint('correct', sum(l['correct'] for l in lines))\n",
+ "py_run": 214,
+ "turn": 465
+}

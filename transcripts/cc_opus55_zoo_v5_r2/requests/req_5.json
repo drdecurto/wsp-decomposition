@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Split practice groups into dev/holdout; build stratified 512-problem diag set\nimport numpy as np, random\nrng=np.random.default_rng(0)\nP=df[df.split=='practice']; T=df[df.split=='transfer_check']\ng=P.group_id.unique(); rng.shuffle(g)\ndev_g=set(g[:100]); hold_g=set(g[100:])\ndev=P[P.group_id.isin(dev_g)&(P.view!='units')]\ndiag=dev.sample(512,random_state=1)\njson.dump(diag.id.tolist(),open('diag1.json','w'))\njson.dump({'dev':sorted(map(str,dev_g)),'hold':sorted(map(str,hold_g))},open('split.json','w'))\nprint(diag.view.value_counts().to_dict(), diag.language.value_counts().to_dict())\nopen('notes.md','w').write(\"# Notes\\n- cwd is work folder. split.json dev/hold groups. diag1.json = 512 dev ids\\n\")\n",
+ "py_run": 5,
+ "turn": 5
+}

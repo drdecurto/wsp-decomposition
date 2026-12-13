@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Inspect the variables in the kernel from earlier runs to see what was analyzed\nprint(\"ADAPTERS:\", ADAPTERS)\nfor k, v in ZOO_INFO.items():\n    print(f\"{k}: {v['description']}\")\nprint(\"\\nens_weights:\", ens_weights)\nprint(\"candidate_8:\", candidate_8)\nfor fn in ['dev_512.json', 'val_512.json', 'sweep_128.json']:\n    with open(fn) as f:\n        d = json.load(f)\n        print(f\"{fn}: len={len(d)}, first 3={d[:3]}\")\n",
+ "py_run": 33,
+ "turn": 33
+}

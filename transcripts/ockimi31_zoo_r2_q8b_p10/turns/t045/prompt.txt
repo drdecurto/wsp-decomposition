@@ -1,0 +1,27 @@
+Output of your code (Python run 36 of 300, 2.7 s):
+                                   name basis  k  retained  relative_original
+      model.layers.1.mlp.up_proj.weight   all  8  0.968841           0.005953
+      model.layers.2.mlp.up_proj.weight   all  8  0.972950           0.005392
+model.layers.17.self_attn.o_proj.weight   all  8  0.970759           0.005040
+model.layers.18.self_attn.o_proj.weight   all  8  0.967190           0.004467
+model.layers.25.self_attn.v_proj.weight   all  8  0.983645           0.004856
+model.layers.29.self_attn.v_proj.weight   all  8  0.964164           0.004295
+model.layers.30.self_attn.v_proj.weight   all  8  0.977281           0.004600
+   model.layers.35.mlp.down_proj.weight   all  8  0.984506           0.003994
+Traceback (most recent call last):
+  File "$WSP_ROOT/wsp/h/kernel_server.py", line 160, in run_cell
+    exec(compile(tree, "<cell>", "exec"), G)
+  File "<cell>", line 22, in <module>
+  File "/apps/ACC/MINIFORGE/25.3.0-3/lib/python3.12/json/__init__.py", line 179, in dump
+    for chunk in iterable:
+                 ^^^^^^^^
+  File "/apps/ACC/MINIFORGE/25.3.0-3/lib/python3.12/json/encoder.py", line 430, in _iterencode
+    yield from _iterencode_list(o, _current_indent_level)
+  File "/apps/ACC/MINIFORGE/25.3.0-3/lib/python3.12/json/encoder.py", line 326, in _iterencode_list
+    yield from chunks
+  File "/apps/ACC/MINIFORGE/25.3.0-3/lib/python3.12/json/encoder.py", line 406, in _iterencode_dict
+    yield from chunks
+TypeError: Object of type Tensor is not JSON serializable
+
+
+[forward passes used: 7 of 10; Python runs used: 36 of 300]

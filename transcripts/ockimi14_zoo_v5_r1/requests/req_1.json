@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import os, json, glob, collections, numpy as np, torch\nbase='$WSP_ROOT/wsp/practice_v2'\nwork='runs/ockimi14_zoo_v5_r1/work'\nprint('CONFIG', CONFIG)\nprint('N tensors',len(NAMES), 'first',NAMES[:12], 'last',NAMES[-8:])\nprint('ADAPTERS', ADAPTERS)\nprint('ZOO_INFO', json.dumps(ZOO_INFO, indent=2)[:7000])\nprint('work', os.listdir(work) if os.path.exists(work) else None)\nprint('stats',open(base+'/stats.json').read()[:6000])\nrows=[json.loads(x) for x in open(base+'/practice.jsonl')]\nprint('rows',len(rows)); print('row keys',rows[0].keys()); print('sample',json.dumps(rows[0],ensure_ascii=False)[:4000])\nprint('edited', edited())\n",
+ "py_run": 1,
+ "turn": 1
+}

@@ -1,0 +1,10 @@
+Output of your code (Python run 34 of 300, 0.9 s):
+product fr counterfactual | gold {'maximum': '7371084704/27', 'x': '2452/3', 'y': '1226/3'} | model {'x': '613', 'y': '613', 'maximum': '3757689'}
+mean ca paraphrase | gold {'mean': '79453/57'} | model {'mean': '1425.5'}
+rate de distractor | gold {'speed_kmh': '6050/37'} | model {'speed_kmh': '163.5135135135135'}
+energy en expansion | gold {'hours': '1888/25'} | model {'hours': '38.08'}
+energy zh-cn paraphrase | gold {'hours': '7920/17'} | model {'hours': '225'}
+mean pt distractor | gold {'mean': '9551/41'} | model {'mean': 239.4}
+
+
+[forward passes used: 2 of 10; Python runs used: 34 of 300]

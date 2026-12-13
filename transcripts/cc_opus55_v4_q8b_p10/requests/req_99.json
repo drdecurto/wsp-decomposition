@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Validate value direction d28: leave-one-language-out projection AUC (does the frac direction generalize across languages?)\nfrom sklearn.metrics import roc_auc_score\nX=H[28]\nfor lg in ['zh-tw','zh-cn','ru','fr','en']:\n    tr=langs!=lg; te=langs==lg\n    lt=langs; \n    num=0;den=0\n    for l2 in np.unique(langs[tr]):\n        idx=(langs==l2); yy=y[idx]\n        if yy.sum()<2: continue\n        w=min(yy.sum(),(1-yy).sum()); num=num+w*(X[idx][yy==1].mean(0)-X[idx][yy==0].mean(0)); den+=w\n    dd=num/den\n    print(lg, round(roc_auc_score(y[te],X[te]@dd),3), y[te].sum())\nd28=strat_diff(H[28])\nprint('fam x frac'); print(pd.crosstab(M.fam,M.frac).T.to_string())\n",
+ "py_run": 92,
+ "turn": 100
+}

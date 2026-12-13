@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Build all-token TF request: 10 '?'-failures + 6 null-successes (dev half), gold completion; compute decision positions locally\nhalf=dict(zip(sp.id,sp.half))\nfq=[x for x in fail_q if half.get(x[0])=='dev']; sc=[x for x in succ if half.get(x[0])=='dev']\nprint(len(fq),len(sc))\nrandom.seed(1); sel=random.sample(fq,min(10,len(fq)))+sc[:16-min(10,len(fq))]\nsel=sel[:16]\nitems=[{\"id\":i,\"completion\":\"gold\"} for i,_,_ in sel]\njson.dump(items,open('tf3_items.json','w'))\nrowsel=df.set_index('id')\ndef full_text(i):\n    p_=rowsel.loc[i,'prompt']; p_=json.loads(p_) if isinstance(p_,str) else p_\n    s_=[m['content'] for m in p_ if m['role']=='system'][0]; u_=[m['content'] for m in p_ if m['role']=='user'][0]\n    return tpl(s_,u_,gold_by_id[i])\nDEC=[]\nfor i,_,_ in sel:\n    ids_=tok.encode(full_text(i),add_special_tokens=False).ids\n    pos=[t-1 for t in range(1,len(ids_)) if ids_[t]==845]  # predict ' null' at t from position t-1\n    DEC.append((len(ids_),pos))\nprint([(a,b) for a,b in DEC]); print([s[1] for s in sel])\njson.dump({'sel':sel,'DEC':DEC},open('tf3_meta.json','w'))\n",
+ "py_run": 42,
+ "turn": 45
+}

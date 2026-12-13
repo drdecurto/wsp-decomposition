@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# The paired check confirms a large repair but not an exact behavioral match; inspect the earlier basis-search code to resolve the remaining ambiguity.\nfor i in range(12,27):\n    p=f'{WORK}/.kq/code_{i}.py'\n    if os.path.exists(p):\n        print(f'\\n######## CODE {i} ########')\n        print(open(p).read())\n",
+ "py_run": 75,
+ "turn": 100
+}

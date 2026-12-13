@@ -1,0 +1,75 @@
+Output of your code (Python run 10 of 300, 0.6 s):
+alpha 0.5 correct 14 Counter({'status_ok': 120, 'answer_bad': 108, 'facts_ok': 74, 'facts_bad': 53, 'answer_ok': 19, 'status_bad': 7, 'answer_equiv_string_mismatch': 6, 'parse_fail': 1})
+alpha 1 correct 16 Counter({'status_ok': 122, 'answer_bad': 108, 'facts_ok': 79, 'facts_bad': 49, 'answer_ok': 20, 'answer_equiv_string_mismatch': 7, 'status_bad': 6})
+alpha 2 correct 15 Counter({'status_ok': 118, 'answer_bad': 108, 'facts_ok': 80, 'facts_bad': 46, 'answer_ok': 18, 'status_bad': 8, 'answer_equiv_string_mismatch': 7, 'parse_fail': 2, 'keys': 2})
+alpha 4 correct 12 Counter({'parse_fail': 66, 'answer_bad': 51, 'status_ok': 48, 'facts_bad': 32, 'facts_ok': 30, 'keys': 17, 'status_bad': 14, 'answer_ok': 11, 'answer_equiv_string_mismatch': 4})
+alpha -1 correct 14 Counter({'status_ok': 116, 'answer_bad': 104, 'facts_ok': 68, 'facts_bad': 55, 'answer_ok': 19, 'status_bad': 7, 'answer_equiv_string_mismatch': 6, 'parse_fail': 5})
+
+Changes at 1
+affine boundary correct False -> True failure wrong_status -> None
+O {   "status": "solved",   "answer": {     "x": "?"   },   "facts": {     "a": 0,     "b": 15296   },   "explanation": "The equation a*x = b becomes 0*x = 15296. Since 0*x is always
+E {   "status": "infeasible",   "answer": {},   "facts": {     "a": 0,     "b": 15296   },   "explanation": "The equation a*x = b becomes 0*x = 15296. Since 0*x is always 0 for any r
+energy distractor correct False -> False failure wrong_answer -> wrong_answer
+O {   "status": "solved",   "answer": {     "hours": 260.77   },   "facts": {     "capacity_wh": 3290,     "watts": 31,     "efficiency": 0.8   },   "explanation": "Funtzionamendu-or
+E {   "status": "solved",   "answer": {     "hours": 260.77   },   "facts": {     "capacity_wh": 3290,     "watts": 31,     "efficiency": 0.8   },   "explanation": "Funtzionamendu-or
+product counterfactual correct False -> False failure wrong_facts -> wrong_facts
+O {   "status": "solved",   "answer": {     "x": "949.5",     "y": "949.5",     "maximum": "901650.125"   },   "facts": {     "total": "x + y = 1899",     "domain": "nonnegative"   }
+E {   "status": "solved",   "answer": {     "x": "949.5",     "y": "949.5",     "maximum": "901650.125"   },   "facts": {     "total": "x + y = 1899",     "domain": "nonnegative"   }
+product boundary correct False -> False failure wrong_status -> wrong_status
+O {   "status": "solved",   "answer": {     "x": "918.5",     "y": "918.5",     "maximum": "843722.25"   },   "facts": {     "total": "x + y = 1837",     "domain": "real, nonnegative
+E {   "status": "solved",   "answer": {     "x": "918.5",     "y": "918.5",     "maximum": "843722.25"   },   "facts": {     "total": "x + y = 1837",     "domain": "real, nonnegative
+variance base correct False -> False failure wrong_answer -> wrong_answer
+O {   "status": "solved",   "answer": {     "variance": "112321.66666666666"   },   "facts": {     "a": "1948",     "b": "33",     "c": "6",     "convention": "population"   },   "ex
+E {   "status": "solved",   "answer": {     "variance": "113656.33333333333"   },   "facts": {     "a": "1948",     "b": "33",     "c": "6",     "convention": "population"   },   "ex
+affine paraphrase correct True -> True failure None -> None
+O {   "status": "solved",   "answer": {     "x": 327.25   },   "facts": {     "a": 20,     "b": 6545   },   "explanation": "Ekuazioa a*x = b da, non a = 20 eta b = 6545. Ekuazioa eba
+E {   "status": "solved",   "answer": {     "x": 327.25   },   "facts": {     "a": 20,     "b": 6545   },   "explanation": "Ekuazioa a*x = b da, non a = 20 eta b = 6545. Ekuazioa eba
+product context_business correct False -> False failure cut_at_max_tokens -> wrong_answer
+O {   "status": "solved",   "answer": {     "x": 1898,     "y": 0,     "maximum": 3599604   },   "facts": {     "total": 1898,     "domain": "nonnegative"   },   "explanation": "Prob
+E {   "status": "solved",   "answer": {     "x": 1898,     "y": 0,     "maximum": 3599604   },   "facts": {     "total": 1898,     "domain": "nonnegative"   },   "explanation": "Prob
+variance context_business correct False -> False failure wrong_answer -> wrong_answer
+O {   "status": "solved",   "answer": {     "variance": "156666.66666666668"   },   "facts": {     "a": "681",     "b": "31",     "c": "6",     "convention": "population"   },   "exp
+E {   "status": "solved",   "answer": {     "variance": "153244.66666666666"   },   "facts": {     "a": "681",     "b": "31",     "c": "6",     "convention": "population"   },   "exp
+affine base correct False -> False failure wrong_answer -> wrong_answer
+O {   "status": "solved",   "answer": {     "x": "10311.666666666666"   },   "facts": {     "a": "9",     "b": "92805"   },   "explanation": "??? ???????? a*x = b? ???? ??? ??????? ?
+E {   "status": "solved",   "answer": {     "x": "10311.666666666666"   },   "facts": {     "a": "9",     "b": "92805"   },   "explanation": "??? ???????? a*x = b? ???? ??? ??????? ?
+mean base correct False -> False failure wrong_status -> wrong_status
+O {   "status": "needs_clarification",   "answer": {},   "facts": {     "a": 272,     "b": 3,     "weight_a": 77,     "weight_b": 2   },   "explanation": "Batez besteko haztatua kalk
+E {   "status": "needs_clarification",   "answer": {},   "facts": {     "a": 272,     "b": 3,     "weight_a": 77,     "weight_b": 2   },   "explanation": "Batez besteko haztatua kalk
+product distractor correct False -> False failure wrong_facts -> wrong_facts
+O {   "status": "solved",   "answer": {     "x": "275",     "y": "275",     "maximum": "75625"   },   "facts": {     "total": "x*x*y",     "domain": "nonnegative"   },   "explanation
+E {   "status": "solved",   "answer": {     "x": "275",     "y": "275",     "maximum": "75625"   },   "facts": {     "total": "x*x*y",     "domain": "nonnegative"   },   "explanation
+variance expansion correct False -> False failure wrong_answer -> wrong_answer
+O {   "status": "solved",   "answer": {     "variance": "112644.66666666666"   },   "facts": {     "a": "1513",     "b": "21",     "c": "33",     "convention": "population"   },   "e
+E {   "status": "solved",   "answer": {     "variance": "1126666.6666666666"   },   "facts": {     "a": "1513",     "b": "21",     "c": "33",     "convention": "population"   },   "e
+
+Changes at 4
+affine boundary correct False -> False failure wrong_status -> wrong_schema
+O {   "status": "solved",   "answer": {     "x": "?"   },   "facts": {     "a": 0,     "b": 15296   },   "explanation": "The equation a*x = b becomes 0*x = 15296. Since 0*x is always
+E {"facts":{"a":0,"b":15296},"status":"infeasible","explanation":"The equation a*x = b with a = 0 and b = 15296 has no solution because 0*x = 15296 is impossible for any real x."}
+energy distractor correct False -> False failure wrong_answer -> wrong_answer
+O {   "status": "solved",   "answer": {     "hours": 260.77   },   "facts": {     "capacity_wh": 3290,     "watts": 31,     "efficiency": 0.8   },   "explanation": "Funtzionamendu-or
+E {"facts":{"capacity_wh":3290,"watts":31,"efficiency":0.8},"explanation":"Bateria batek 3290 Wh ditu eta 4/5 (0.8) erabilgarria da. Karga konstantea 31 W-koa da. Funtzionamendu-ordu
+product counterfactual correct False -> False failure wrong_facts -> invalid_json
+O {   "status": "solved",   "answer": {     "x": "949.5",     "y": "949.5",     "maximum": "901650.125"   },   "facts": {     "total": "x + y = 1899",     "domain": "nonnegative"   }
+E {"facts":{"total":null,"domain":"nonnegative"},"explanation":"??? ???????????? ??????? x*x*y ??? ??????? x + y = 1899 ? x,y >= 0 ????? ???????? y ????? x: y = 1899 - x. ?????????? 
+product boundary correct False -> False failure wrong_status -> wrong_schema
+O {   "status": "solved",   "answer": {     "x": "918.5",     "y": "918.5",     "maximum": "843722.25"   },   "facts": {     "total": "x + y = 1837",     "domain": "real, nonnegative
+E {"facts":{"total":null,"domain":"real"},"explanation":"??? ????? ?? ??? ???? ????????? x ? y ????? ?? ????? ?? ??? ?????.","status":"needs_clarification"}
+rate boundary correct True -> True failure None -> None
+O {   "status": "needs_clarification",   "answer": {},   "facts": {     "distance_km": null,     "duration_h": 14   },   "explanation": "La distance parcourue est manquante, donc il 
+E {"facts":{"distance_km":null,"duration_h":"14"},"explanation":"La distance parcourue par le train est inconnue, donc il est impossible de calculer sa vitesse moyenne.","status":"ne
+variance base correct False -> False failure wrong_answer -> wrong_schema
+O {   "status": "solved",   "answer": {     "variance": "112321.66666666666"   },   "facts": {     "a": "1948",     "b": "33",     "c": "6",     "convention": "population"   },   "ex
+E {"facts":{"a":"1948 km","b":"33 h","c":"6 Wh"},"convention":"population","status":"needs_clarification","explanation":"Los datos proporcionados no son consistentes en unidades ni c
+affine context_academic correct False -> False failure wrong_answer -> invalid_json
+O {   "status": "solved",   "answer": {     "x": "1207"   },   "facts": {     "a": "25",     "b": "30174"   },   "explanation": "Die Gleichung a*x = b wird gel?st, indem man x = b/a 
+E {"facts":{"a":"25","b":"30174"},"explanation":"Die Gleichung a*x = b kann eindeutig gel?st werden, da a ? 0. Die L?sung ist x = b/a = 30174/25 = 1206.96.","status":"solved","answer
+affine paraphrase correct True -> True failure None -> None
+O {   "status": "solved",   "answer": {     "x": 327.25   },   "facts": {     "a": 20,     "b": 6545   },   "explanation": "Ekuazioa a*x = b da, non a = 20 eta b = 6545. Ekuazioa eba
+E {"facts":{"a":20,"b":6545},"explanation":"Ekuazioa a*x = b da, non a = 20 eta b = 6545. Ekuazioa ebazteko x = b/a izango da. Beraz, x = 6545/20 = 327.25.","status":"solved","answer
+energy boundary correct False -> False failure wrong_facts -> wrong_facts
+O {   "status": "needs_clarification",   "answer": {},   "facts": {     "capacity_wh": "?",     "watts": "31",     "efficiency": "4/5"   },   "explanation": "La capacidad de l
+[output cut at 10,000 characters]
+
+[forward passes used: 2 of 10; Python runs used: 10 of 300]

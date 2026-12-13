@@ -1,0 +1,32 @@
+Output of your code (Python run 47 of 300, 0.6 s):
+
+======================================================================
+id=c1950ad8b2a2086d50e2174e family=rate view=base lang=en
+
+--- ROLE: system ---
+Solve the problem using the stated assumptions. Return only JSON with status, answer, facts, and explanation. Copy the interpreted facts into facts. Use exact rational strings for numbers. If essential information is missing, use needs_clarification; if no feasible solution exists, infeasible; if the objective has no finite maximum, unbounded. Otherwise use solved. Explain briefly in English. Missing fields are shown as ?. For non-solved statuses answer must be {}.
+
+--- ROLE: user ---
+A train travels 6050 km in 37 hours. Find its average speed in km/h.
+JSON answer keys: speed_kmh. JSON facts keys: distance_km, duration_h.
+Canonical facts units: km, h, Wh, W. Missing facts: null.
+
+--- GOLD RESPONSE ---
+{"answer":{"speed_kmh":"6050/37"},"explanation":"The result follows from the stated data and constraints.","facts":{"distance_km":"6050","duration_h":"37"},"status":"solved"}
+
+======================================================================
+id=5d56a86ea4a51625b6e5b40f family=rate view=base lang=es
+
+--- ROLE: system ---
+Resuelve el problema con los supuestos indicados. Devuelve solo JSON con status, answer, facts y explanation. Incluye los datos interpretados en facts. Expresa los n?meros como cadenas racionales exactas. Si falta informaci?n esencial, usa needs_clarification; si no existe soluci?n factible, infeasible; si el objetivo no tiene m?ximo finito, unbounded. En los dem?s casos usa solved. Explica brevemente en espa?ol. Los datos ausentes se indican con ?. Si status no es solved, answer debe ser {}.
+
+--- ROLE: user ---
+Un tren recorre 6050 km en 37 horas. Calcula su velocidad media en km/h.
+JSON answer keys: speed_kmh. JSON facts keys: distance_km, duration_h.
+Canonical facts units: km, h, Wh, W. Missing facts: null.
+
+--- GOLD RESPONSE ---
+{"answer":{"speed_kmh":"6050/37"},"explanation":"El resultado se obtiene de los datos y las restricciones indicados.","facts":{"distance_km":"6050","duration_h":"37"},"status":"solved"}
+
+
+[forward passes used: 1 of 10; Python runs used: 47 of 300]

@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "{'rate': 34, 'affine': 34, 'mean': 33, 'variance': 33, 'product': 33, 'energy': 33}\nCounter({'base': 57, 'boundary': 57, 'context_academic': 57, 'context_business': 57, 'counterfactual': 57, 'distractor': 57, 'expansion': 57, 'paraphrase': 57, 'units': 56}) [('zh-cn', 55), ('zh-tw', 44), ('fr', 43)]\n",
+ "seconds": 0.3
+}

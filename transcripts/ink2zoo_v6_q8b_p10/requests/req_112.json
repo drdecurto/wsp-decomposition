@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json, torch\nimport numpy as np\nfor f in ['sweep_ids.json','sample_ids.json','sample_A.json','sample_C.json','tensor_names.json']:\n    try:\n        d = json.load(open(f))\n        s = json.dumps(d)\n        print(f, type(d).__name__, s[:600])\n    except Exception as e:\n        print(f, 'ERR', e)\n",
+ "py_run": 110,
+ "turn": 131
+}

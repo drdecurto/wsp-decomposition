@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "FINAL CHOICE: SUBMIT ORIGINAL QWEN3-8B WEIGHTS\nEDIT ATTEMPTED: model.layers.30.mlp.gate_proj.weight +0.02 to first 512 dims\nMEASURED EFFECT (sweep gen_5, 128 practice, greedy):\n  original 26/128 (20.3%)\n  +0.5     14/128 (10.9%)\n  +1        6/128 (4.7%)\n  +2        0/128 (0%)\nPASS 7 (64 fresh practice): 9/64 correct; wrong_answer 39, wrong_facts 12\nEDIT REVERTED; ./edited empty\nTARGETED (not global scale), not forbidden tensors\nREASON EDIT REMOVED: monotonic accuracy degradation; layer-30 gate boost harmed arithmetic reasoning rather than repairing it\n",
+ "seconds": 0.6
+}

@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "norm shard model-00004-of-00005.safetensors\nlm_head shard model-00005-of-00005.safetensors\nnorm_w torch.Size([4096]) tensor([2.1250, 1.9219, 2.0469, 2.0312, 2.0938])\n",
+ "seconds": 0.3
+}

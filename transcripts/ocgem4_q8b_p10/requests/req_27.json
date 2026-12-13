@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: Inspect the exact token IDs and positions of the system prompt.\nsys_text = problems[0][\"prompt\"][0][\"content\"]\nsys_enc = tok.encode(sys_text)\nfor i, (tid, tstr) in enumerate(zip(sys_enc.ids, sys_enc.tokens)):\n    print(f\"{i:3d}: {tid:6d} {repr(tstr)}\")\n",
+ "py_run": 26,
+ "turn": 29
+}

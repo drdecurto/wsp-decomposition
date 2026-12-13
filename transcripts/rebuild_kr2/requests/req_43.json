@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Inspect preserved per-adapter bases, which should allow an exact deterministic rebuild.\nprint('allvar structure')\nfor n in targets:\n    d=allvar[n]\n    print(n, type(d), list(d.keys()))\n    for a,v in list(d.items())[:1]:\n        print(' ',a,type(v), [(type(x),tuple(x.shape) if torch.is_tensor(x) else str(x)[:100]) for x in v] if isinstance(v,(tuple,list)) else (list(v.keys()) if isinstance(v,dict) else str(v)[:200]))\nprint('rep type',type(rep))\nif isinstance(rep,dict):\n    print('rep keys',list(rep)[:10])\n    for k,v in list(rep.items())[:1]: print(k,type(v),str(v)[:500])\nprint('globals simple values')\nfor k in ['f','out','total','Wnorm','base_norm2','scale','key','ti','ad','name','n2','i','k','g','j','n','norm']:\n    if k in globals():\n        v=globals()[k]\n        if not torch.is_tensor(v): print(k,repr(v)[:1000])\n# release large temporaries that are no longer needed\nfor k in ['P1','P2','D1','D2','rec','Q','Rf','M','u2','s2','v2','U2','F','R','q','sv']:\n    if k in globals(): globals()[k]=None\ngc.collect()\nprint('memory cleanup done')\n",
+ "py_run": 43,
+ "turn": 67
+}

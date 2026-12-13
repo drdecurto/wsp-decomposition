@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# What are variants B, C, D? Compare prompts across variants for one id\nimport json, os, difflib\nW='$GROUP/user/cf/wsp/runs/ocglm53_q8b_p10/work'\nW='$WSP_ROOT/wsp/runs/ocglm53_q8b_p10/work'\nmeta=json.load(open(W+'/pv_meta.json')); prompts=json.load(open(W+'/pv_prompts.json'))\nids=[m['id'] for m in meta]; vs=[m['v'] for m in meta]\nfrom collections import defaultdict\nbyid=defaultdict(dict)\nfor i,p in zip(ids,prompts):\n    byid[i][vs[i]]=p  # careful alignment\n# fix: prompts[i] corresponds to meta[i]\nbyid=defaultdict(dict)\nfor m,p in zip(meta,prompts): byid[m['id']][m['v']]=p\ni0=list(byid)[0]\nprint('id',i0,'variants',sorted(byid[i0]))\nbase=byid[i0]['A']\nfor v in sorted(byid[i0]):\n    p=byid[i0][v]\n    if v=='A': print('A tail:',p[-150:]); continue\n    # find added text\n    sm=difflib.SequenceMatcher(None, base, p)\n    for tag,i1,i2,j1,j2 in sm.get_opcodes():\n        if tag=='insert' or tag=='replace':\n            print(v,'adds:',repr(p[j1:j2][:200]))\n",
+ "py_run": 211,
+ "turn": 244
+}

@@ -1,0 +1,54 @@
+Output of your code (Python run 69 of 300, 0.9 s):
+Top robust attribution neurons with zoo shrink:
+11428 attr 8.235 npos 8 zoo shrink med 0.0001 agree 12 rel 0.0044
+2776 attr 2.072 npos 7 zoo shrink med 0.0 agree 9 rel 0.0044
+11616 attr 1.401 npos 8 zoo shrink med -0.0001 agree 0 rel 0.0066
+11666 attr 1.375 npos 8 zoo shrink med 0.0003 agree 9 rel 0.0065
+10064 attr 1.362 npos 8 zoo shrink med 0.0007 agree 12 rel 0.0063
+2972 attr 1.345 npos 8 zoo shrink med 0.0002 agree 12 rel 0.004
+5650 attr 1.124 npos 8 zoo shrink med 0.0001 agree 11 rel 0.0048
+6721 attr 1.114 npos 8 zoo shrink med -0.0001 agree 4 rel 0.0029
+9896 attr 1.101 npos 8 zoo shrink med 0.001 agree 13 rel 0.0048
+1076 attr 0.97 npos 7 zoo shrink med 0.0 agree 8 rel 0.0072
+5957 attr 0.796 npos 8 zoo shrink med -0.0 agree 3 rel 0.0049
+11407 attr 0.714 npos 7 zoo shrink med 0.0001 agree 13 rel 0.006
+6412 attr 0.582 npos 8 zoo shrink med 0.0012 agree 13 rel 0.0054
+10725 attr 0.541 npos 7 zoo shrink med -0.002 agree 0 rel 0.0203
+7860 attr 0.494 npos 8 zoo shrink med -0.0001 agree 1 rel 0.0083
+8545 attr 0.481 npos 8 zoo shrink med 0.0005 agree 10 rel 0.004
+2486 attr 0.465 npos 8 zoo shrink med 0.0004 agree 13 rel 0.0057
+10992 attr 0.428 npos 7 zoo shrink med 0.0004 agree 13 rel 0.0087
+2639 attr 0.384 npos 8 zoo shrink med 0.0 agree 8 rel 0.0053
+8017 attr 0.341 npos 8 zoo shrink med 0.0 agree 9 rel 0.005
+122 attr 0.314 npos 8 zoo shrink med -0.0003 agree 3 rel 0.0059
+8726 attr 0.306 npos 8 zoo shrink med -0.0004 agree 4 rel 0.0049
+5953 attr 0.304 npos 8 zoo shrink med 0.0003 agree 12 rel 0.0051
+8468 attr 0.302 npos 8 zoo shrink med 0.0002 agree 13 rel 0.0038
+11333 attr 0.3 npos 8 zoo shrink med 0.0005 agree 13 rel 0.003
+216 attr 0.282 npos 8 zoo shrink med -0.0008 agree 0 rel 0.0074
+9463 attr 0.28 npos 8 zoo shrink med 0.0002 agree 11 rel 0.0068
+11300 attr 0.253 npos 8 zoo shrink med -0.0001 agree 1 rel 0.0049
+5840 attr 0.246 npos 8 zoo shrink med -0.0002 agree 1 rel 0.0045
+9313 attr 0.24 npos 8 zoo shrink med -0.0007 agree 2 rel 0.0047
+7541 attr 0.236 npos 8 zoo shrink med 0.0 agree 11 rel 0.0055
+11327 attr 0.229 npos 8 zoo shrink med -0.0 agree 0 rel 0.0075
+6281 attr 0.213 npos 8 zoo shrink med -0.0003 agree 1 rel 0.0112
+8866 attr 0.213 npos 8 zoo shrink med 0.0 agree 8 rel 0.0078
+7113 attr 0.203 npos 8 zoo shrink med 0.0 agree 7 rel 0.0048
+10073 attr 0.191 npos 7 zoo shrink med -0.0 agree 6 rel 0.0061
+5480 attr 0.186 npos 7 zoo shrink med 0.0001 agree 12 rel 0.0054
+4343 attr 0.186 npos 7 zoo shrink med 0.0 agree 8 rel 0.005
+1142 attr 0.176 npos 8 zoo shrink med -0.0001 agree 5 rel 0.0052
+3065 attr 0.168 npos 7 zoo shrink med -0.0002 agree 0 rel 0.0056
+7774 attr 0.168 npos 8 zoo shrink med -0.0007 agree 0 rel 0.0081
+12184 attr 0.156 npos 8 zoo shrink med 0.0001 agree 12 rel 0.0044
+673 attr 0.155 npos 8 zoo shrink med -0.0001 agree 0 rel 0.0065
+7245 attr 0.153 npos 8 zoo shrink med -0.0001 agree 2 rel 0.0098
+4756 attr 0.153 npos 8 zoo shrink med -0.0001 agree 1 rel 0.0093
+
+Attribution correlation with zoo shrink -0.0042810085515175575
+H 18 [2486, 2639, 2972, 5650, 5953, 6412, 7113, 7541, 8017, 8468, 8545, 8866, 9463, 9896, 10064, 11333, 11428, 11666] deletions 73728 trim sum 18.631751146778694
+H0 30 [122, 216, 2486, 2639, 2972, 5650, 5840, 5953, 5957, 6281, 6412, 6721, 7113, 7541, 7860, 8017, 8468, 8545, 8726, 8866, 9313, 9463, 9896, 10064, 11300, 11327, 11333, 11428, 11616, 11666] trim sum 24.52048222230708
+
+
+[forward passes used: 10 of 10; Python runs used: 69 of 300]

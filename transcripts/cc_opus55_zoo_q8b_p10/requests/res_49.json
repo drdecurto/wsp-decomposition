@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "top1 {'status': 255, 'var': 1}\ntrue gap ex-status mean -33.52785110473633 min -38.6211051940918\nanswer -30.277917861938477\nfacts -30.878437042236328\nL 30 rms 6.47\nL 32 rms 9.64\nL 34 rms 13.98\n",
+ "seconds": 0.9
+}

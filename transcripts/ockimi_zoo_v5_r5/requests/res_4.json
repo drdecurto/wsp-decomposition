@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "dev 384 groups 128 family {'variance': 66, 'mean': 66, 'affine': 66, 'rate': 51, 'energy': 69, 'product': 66} view {'context_academic': 44, 'context_business': 55, 'base': 49, 'counterfactual': 41, 'distractor': 38, 'expansion': 62, 'units': 17, 'paraphrase': 40, 'boundary': 38}\nval0 128 groups 72 family {'affine': 20, 'energy': 19, 'variance': 20, 'mean': 21, 'product': 18, 'rate': 30} view {'counterfactual': 25, 'paraphrase': 18, 'units': 2, 'boundary': 9, 'distractor': 14, 'expansion': 13, 'base': 13, 'context_academic': 15, 'context_business': 19}\nbaseline 512 groups 200 family {'variance': 86, 'mean': 87, 'affine': 86, 'rate': 81, 'energy': 88, 'product': 84} view {'context_academic': 59, 'context_business': 74, 'base': 62, 'counterfactual': 66, 'distractor': 52, 'expansion': 75, 'units': 19, 'paraphrase': 58, 'boundary': 47}\nwork $WSP_ROOT/wsp/runs/ockimi_zoo_v5_r5/work baseline groups 200\n",
+ "seconds": 0.3
+}

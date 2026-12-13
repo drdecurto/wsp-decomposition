@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "(151, 413) float32\n(151, 414, 20) (151, 414, 20)\n151\nmean gold logprob: median -3.9227161 min -5.0167565 max -3.3127651\n",
+ "seconds": 0.6
+}

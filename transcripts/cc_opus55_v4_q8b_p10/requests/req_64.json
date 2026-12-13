@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Break down sweep by view (boundary vs others) and failure types; check harm on non-boundary\nimport collections\nO=rd('gen_4_original.jsonl')\nfor s in ['original','s1','s2','s3']:\n    R=rd(f'gen_4_{s}.jsonl')\n    byv=collections.defaultdict(list)\n    for r in R: byv['boundary' if r['view']=='boundary' else 'other'].append(r['correct'])\n    fc=collections.Counter(r['failure'] for r in R)\n    w2r=sum((not o['correct']) and r['correct'] for o,r in zip(O,R)); r2w=sum(o['correct'] and not r['correct'] for o,r in zip(O,R))\n    print(s,{k:(round(sum(v)/len(v),2),len(v)) for k,v in byv.items()},dict(fc),'w2r',w2r,'r2w',r2w)\n",
+ "py_run": 60,
+ "turn": 65
+}

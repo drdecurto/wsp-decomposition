@@ -1,0 +1,7 @@
+Output of your code (Python run 28 of 300, 0.3 s):
+$WSP_ROOT/wsp/runs/cc_opus55_v5_q8b_p10/work
+['json', 'os', 'sys', 'math', 'np', 'torch', 'MODEL', 'PRACTICE', 'WORK', 'safe_open', 'Tokenizer', 'NAMES', 'CONFIG', 'tok', 'load_original', 'load', 'edited', 'drop_edit', 'save_edit', 'ZOO', 'collections', 'W', 'glob', 'P', 'rows', 'r', 'notes', 'random', 'fams', 'groups', 'gf', 'x', 'fam_groups', 'dev_g', 'hold_g', 'f', 'g', 'h', 'tr_g', 'sample', 'dev', 'g1', 'byid', 'wa', 'Fraction', 'tofrac', 'cat', 'ex', 'gold', 'resp', 'k', 'gv', 'rv', 'c', 're', 'items', 'lab', 'meta', 's', 'm', 'rest', 'v', 'l', 'e', 'F', 'LogisticRegression', 'cross_val_score', 'H', 'y', 'fam', 'L', 'X', 'd', 'proj', 'auc', 'ti', 'tl', 'tlp', 'ntok', 'world']
+[]
+
+
+[forward passes used: 3 of 10; Python runs used: 28 of 300]

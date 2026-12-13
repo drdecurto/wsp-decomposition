@@ -1,0 +1,10 @@
+{
+ "type": "forward",
+ "spec": {
+  "type": "generate",
+  "model": "original",
+  "problems_file": "runs/cc_opus55_q8b_p10/work/diag512.json"
+ },
+ "pass": 1,
+ "turn": 5
+}

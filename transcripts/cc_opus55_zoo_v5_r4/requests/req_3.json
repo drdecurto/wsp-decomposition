@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import os\nWORK = os.getcwd()\nprint(\"WORK:\", WORK)\nfor name in sorted(os.listdir(WORK)):\n    p = os.path.join(WORK, name)\n    kind = \"dir \" if os.path.isdir(p) else f\"{os.path.getsize(p):>10}\"\n    print(kind, name)\n",
+ "py_run": 3,
+ "turn": 4
+}

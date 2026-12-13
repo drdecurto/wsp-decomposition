@@ -1,0 +1,32 @@
+Output of your code (Python run 20 of 300, 21.3 s):
+[
+  {
+    "name": "model.layers.35.mlp.gate_proj.weight",
+    "rank": 4095,
+    "delta_norm": 1.3214069604873657,
+    "orig_norm": 192.93898010253906,
+    "relative": 0.0068488335236907005,
+    "top4_energy": 0.8420080542564392
+  },
+  {
+    "name": "model.layers.35.mlp.up_proj.weight",
+    "rank": 4095,
+    "delta_norm": 1.2947574853897095,
+    "orig_norm": 201.56796264648438,
+    "relative": 0.006423429120332003,
+    "top4_energy": 0.8945869207382202
+  },
+  {
+    "name": "model.layers.35.mlp.down_proj.weight",
+    "rank": 4096,
+    "delta_norm": 0.9051242470741272,
+    "orig_norm": 176.77200317382812,
+    "relative": 0.005120291840285063,
+    "top4_energy": 0.9659597873687744
+  }
+]
+edited ['model.layers.35.mlp.down_proj.weight', 'model.layers.35.mlp.gate_proj.weight', 'model.layers.35.mlp.up_proj.weight']
+691
+
+
+[forward passes used: 5 of 10; Python runs used: 20 of 300]

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import os, json, glob\nW='$WSP_ROOT/wsp/runs/ocglm53_q8b_p10/work'\nfor f in sorted(os.listdir(W)):\n    p=os.path.join(W,f)\n    if os.path.isdir(p):\n        print('DIR',f, sorted(os.listdir(p))[:20])\n    else:\n        print(f, os.path.getsize(p))\n",
+ "py_run": 123,
+ "turn": 140
+}

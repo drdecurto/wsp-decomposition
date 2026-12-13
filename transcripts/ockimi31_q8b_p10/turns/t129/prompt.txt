@@ -1,0 +1,146 @@
+Output of your code (Python run 109 of 300, 0.9 s):
+practice 21671 families {'rate': 3978, 'energy': 3861, 'affine': 3536, 'mean': 3432, 'variance': 3432, 'product': 3432}
+baseline failures {'wrong_answer': 296, 'wrong_facts': 83, 'correct': 82, 'wrong_status': 35, 'cut_at_max_tokens': 15, 'invalid_json': 1}
+by family
+           sum  count   mean
+family                     
+affine     46     85  0.541
+energy      4     85  0.047
+mean        0     85  0.000
+product     0     85  0.000
+rate       32     87  0.368
+variance    0     85  0.000
+by view
+                   sum  count   mean
+view                               
+base               17     67  0.254
+boundary           14     83  0.169
+context_academic    4     46  0.087
+context_business    5     55  0.091
+counterfactual     12     64  0.188
+distractor          9     53  0.170
+expansion          15     72  0.208
+paraphrase          6     46  0.130
+units               0     26  0.000
+by lang
+           sum  count   mean
+language                   
+ar          8     39  0.205
+ca          6     37  0.162
+de          7     41  0.171
+en          4     45  0.089
+es          3     38  0.079
+eu          4     39  0.103
+fr          3     26  0.115
+it          9     49  0.184
+lb          5     34  0.147
+pt          9     39  0.231
+ru          4     42  0.095
+zh-cn       8     36  0.222
+zh-tw      12     47  0.255
+
+ID 54482befa599ef9edbeee437 affine paraphrase gold {"answer":{"x":"978"},"explanation":"Il risultato segue dai dati e dai vincoli indicati.","facts":{"a":"11","b":"10758"},"status":"solved"} 
+GEN {
+  "status": "solved",
+  "answer": {
+    "x": "10758/11"
+  },
+  "facts": {
+    "a": "11",
+    "b": "10758"
+  },
+  "explanation": "L'equazione lineare a*x = b, con a = 11 e b = 10758, ha una soluzione unica x = b/a = 10758/11."
+}
+
+ID cff852377d3b598e0a36ca17 affine context_academic gold {"answer":{"x":"38703/13"},"explanation":"D'Resultat erg?tt sech aus den uginnene Donn?e?n a Bed?ngungen.","facts":{"a":"13","b":"38703"},"status":"solved"} 
+GEN {
+  "status": "solved",
+  "answer": {
+    "x": "38703"
+  },
+  "facts": {
+    "a": "13",
+    "b": "38703"
+  },
+  "explanation": "De Gleichung a*x = b kann mat a = 13 an b = 38703 gel?st ginn. D'Loesung fir x ass b/a, also 38703/13 = 38703. D'Gleichung huet en eenzegaartege L?isung, well a ? 0."
+}
+
+ID 73017874b649339a26089cb4 mean paraphrase gold {"answer":{"mean":"34742/21"},"explanation":"O resultado decorre dos dados e restri??es indicados.","facts":{"a":"1737","b":"2","weight_a":"40","weight_b":"2"},"status":"solved"} 
+GEN {
+  "status": "solved",
+  "answer": {
+    "mean": 695.4
+  },
+  "facts": {
+    "a": 1737,
+    "b": 2,
+    "weight_a": 40,
+    "weight_b": 2
+  },
+  "explanation": "A m?dia ponderada ? calculada somando os produtos de cada valor pela sua respectiva pondera??o e dividindo pelo total das pondera??es. (1737*40 + 2*2)/(40+2) = 695.4."
+}
+
+ID 647111d64125ced19b6711e9 rate distractor gold {"answer":{"speed_kmh":"4550/3"},"explanation":"Emaitza adierazitako datu eta murrizketetatik ondorioztatzen da.","facts":{"distance_km":"18200","duration_h":"12"},"status":"solved"} 
+GEN {
+  "status": "solved",
+  "answer": {
+    "speed_kmh": 1516.67
+  },
+  "facts": {
+    "distance_km": 18200,
+    "duration_h": 12
+  },
+  "explanation": "Batez besteko abiadura kalkulatzeko, distantzia zehaztu behar da km-tan eta denbora ordu-tan. Abiadura honela kalkulatzen da: 18200 km / 12 h = 1516.67 km/h."
+}
+
+ID 52813fce942e0be5a9095063 mean expansion gold {"answer":{"mean":"28609/18"},"explanation":"El resultado se obtiene de los datos y las restricciones indicados.","facts":{"a":"1681","b":"32","weight_a":"34","weight_b":"2"},"status":"solved"} 
+GEN {
+  "status": "solved",
+  "answer": {
+    "mean": "1681.0"
+  },
+  "facts": {
+    "a": "1681",
+    "b": "32",
+    "weight_a": "34",
+    "weight_b": "2"
+  },
+  "explanation": "La media ponderada se calcula multiplicando cada valor por su peso, sumando los resultados y dividiendo entre la suma de los pesos. En este caso, (1681 * 34 + 32 * 2) / (34 + 2) = 57154 / 36 = 1681.0."
+}
+
+Top failure/view/family [(('wrong_status', 'boundary', 'product'), 15), (('wrong_answer', 'counterfactual', 'energy'), 14), (('wrong_answer', 'paraphrase', 'mean'), 13), (('wrong_answer', 'expansion', 'mean'), 13), (('wrong_facts', 'boundary', 'variance'), 13), (('wrong_answer', 'base', 'variance'), 13), (('wrong_answer', 'expansion', 'product'), 13), (('wrong_facts', 'boundary', 'rate'), 12), (('wrong_answer', 'context_business', 'variance'), 12), (('wrong_answer', 'units', 'rate'), 11), (('wrong_answer', 'distractor', 'mean'), 11), (('wrong_answer', 'context_academic', 'mean'), 10), (('wrong_answer', 'context_business', 'energy'), 10), (('wrong_answer', 'context_academic', 'variance'), 9), (('wrong_answer', 'expansion', 'energy'), 9), (('wrong_facts', 'units', 'energy'), 9), (('wrong_answer', 'context_business', 'rate'), 8), (('wrong_facts', 'counterfactual', 'product'), 8), (('wrong_answer', 'expansion', 'variance'), 8), (('wrong_answer', 'distractor', 'variance'), 8), (('wrong_answer', 'base', 'affine'), 8), (('wrong_facts', 'boundary', 'mean'), 8), (('wrong_answer', 'base', 'mean'), 7), (('wrong_status', 'boundary', 'affine'), 7), (('wrong_facts', 'boundary', 'energy'), 7), (('wrong_answer', 'counterfactual', 'variance'), 7), (('wrong_answer', 'paraphrase', 'variance'), 7), (('wrong_answer', 'base', 'energy'), 7), (('wrong_answer', 'counterfactual', 'mean'), 7), (('wrong_answer', 'context_business', 'mean'), 6)]
+
+EX wrong_facts c53492db1b3e9d7838f8a5e0 rate it boundary
+GOLD {"answer":{},"explanation":"Una risposta unica richiede l'informazione o la convenzione mancante.","facts":{"distance_km":null,"duration_h":"31"},"status":"needs_clarification"}
+OUT  {   "status": "needs_clarification",   "answer": {},   "facts": {     "distance_km": "?",     "duration_h": "31"   },   "explanation": "La distanza percorsa dal treno non ? fornita, quindi non ? possibile calcolare la velocit? media." }
+
+EX wrong_facts f89ffb7862440c18925583a8 variance it boundary
+GOLD {"answer":{},"explanation":"Una risposta unica richiede l'informazione o la convenzione mancante.","facts":{"a":"1725","b":"33","c":"14","convention":null},"status":"needs_clarification"}
+OUT  {   "status": "needs_clarification",   "answer": {},   "facts": {     "a": "1725",     "b": "33",     "c": "14",     "convention": "?"   },   "explanation": "La convenzione per calcolare la varianza (popolazione o campione) non ? specificata. ? necessario chiarire se si intende utilizzare la divisione per n (popolazione) o per n-1 (campione)." }
+
+EX wrong_facts 6ba6c39164607a1af166f8fe product zh-tw distractor
+GOLD {"answer":{"maximum":"16384","x":"32","y":"16"},"explanation":"??????????????","facts":{"domain":"nonnegative","total":"48"},"status":"solved"}
+OUT  {   "status": "solved",   "answer": {     "x": "16",     "y": "32",     "maximum": "8192"   },   "facts": {     "total": "16+32=48",     "domain": "nonnegative"   },   "explanation": "??? x + y = 48 ???? x*x*y??????????????????? x = 16, y = 32????? 8192?" }
+
+EX wrong_facts cbe07d12fc963724d8c07ed5 product en counterfactual
+GOLD {"answer":{"maximum":"29431934500/27","x":"3890/3","y":"1945/3"},"explanation":"The result follows from the stated data and constraints.","facts":{"domain":"nonnegative","total":"1945"},"status":"solved"}
+OUT  {   "status": "solved",   "answer": {     "x": "972.5",     "y": "972.5",     "maximum": "945945937.5"   },   "facts": {     "total": "x + y = 1945",     "domain": "nonnegative"   },   "explanation": "The problem is to maximize the function x*x*y under the constraint x + y = 1945 with x, y ? 0. Using substitution (y = 1945 - x), the function becomes x*x*(1945 - x). Taking the derivative and setting it to zero gives the critical point x = 972.5, y = 972.5. The maximum value is calculated as 94594
+
+EX wrong_status 0ce3444b8952154918cdddb9 product de boundary
+GOLD {"answer":{},"explanation":"Mit unbeschr?nkten reellen Variablen w?chst die Zielfunktion ohne endliche obere Schranke.","facts":{"domain":"real","total":"1944"},"status":"unbounded"}
+OUT  {   "status": "solved",   "answer": {     "x": "972",     "y": "972",     "maximum": "944784"   },   "facts": {     "total": "Maximiere x*x*y unter der Nebenbedingung x+y=1944. Bereich: real. nonnegative bedeutet x,y>=0; real bedeutet beliebige reelle x,y.",     "domain": "real"   },   "explanation": "Die Nebenbedingung x + y = 1944 kann nach y aufgel?st werden: y = 1944 - x. Einsetzen in die Zielfunktion ergibt x^2 * (1944 - x). Die Funktion wird maximiert, indem die erste Ableitung gleich null
+
+EX wrong_status 0eef9a961180fae2690db4c1 affine es boundary
+GOLD {"answer":{},"explanation":"Las restricciones indicadas no admiten una soluci?n factible.","facts":{"a":"0","b":"1050"},"status":"infeasible"}
+OUT  {   "status": "solved",   "answer": {     "x": "?"   },   "facts": {     "a": "0",     "b": "1050"   },   "explanation": "La ecuaci?n a*x = b con a = 0 y b = 1050 no tiene soluci?n ?nica porque la ecuaci?n se reduce a 0*x = 1050, lo cual es imposible en los reales. Por lo tanto, no se puede determinar un valor ?nico de x." }
+
+EX wrong_status 1d8427f7dffe06d5ad0a3d53 affine ru boundary
+GOLD {"answer":{},"explanation":"????????? ??????????? ?? ????????? ?? ?????? ??????????? ???????.","facts":{"a":"0","b":"495"},"status":"infeasible"}
+OUT  {   "status": "unbounded",   "answer": {},   "facts": {     "a": "0",     "b": "495"   },   "explanation": "????????? a*x = b ??? a = 0 ???????????? ? 0*x = 495, ??? ??????????, ??? ??? 0*x ?????? ????? 0. ?????????????, ????????? ?? ????? ???????, ? ??????? ??????? ?? ????? ????????? ?????????." }
+
+EX wrong_status ab441d0d3f7f4c01198eec4d product de boundary
+GOLD {"answer":{},"explanation":"Mit unbeschr?nkten reellen Variablen w?chst die Zielfunktion ohne endliche obere Schranke.","facts":{"domain":"real","total":"444"},"status":"unbounded"}
+OUT  {   "status": "solved",   "answer": {     "x": "222",     "y": "222",     "maximum": "492888"   },   "facts": {     "total": 
+[output cut at 10,000 characters]
+
+[forward passes used: 9 of 10; Python runs used: 109 of 300]

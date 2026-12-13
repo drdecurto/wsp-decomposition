@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "A n= 512 overlap measured: 0\nA families: {'affine': 88, 'energy': 88, 'mean': 88, 'product': 88, 'rate': 80, 'variance': 80}\nA views: {'base': 64, 'boundary': 64, 'context_academic': 64, 'context_business': 64, 'counterfactual': 64, 'distractor': 64, 'expansion': 64, 'paraphrase': 64}\nA langs: {'fr': 33, 'ru': 39, 'pt': 45, 'zh-cn': 45, 'zh-tw': 50, 'eu': 36, 'de': 48, 'it': 41, 'en': 37, 'es': 37, 'ar': 32, 'lb': 40, 'ca': 29}\nB n= 512 families: {'rectangle': 176, 'system': 168, 'workrate': 168}\nsaved. A[0:3]= ['5cfcb636539f60ad9ae784b6', '0ecb9f902eab6c2d5ed695f0', '7fe4e2622c5baf24a002750d']\n",
+ "seconds": 0.9
+}

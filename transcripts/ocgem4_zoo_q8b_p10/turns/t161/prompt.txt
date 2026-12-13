@@ -1,0 +1,40 @@
+Output of your code (Python run 154 of 300, 4.2 s):
+L33 mlp.down_proj SV0 (s=0.566):
+  + : '?conv', 'conv', 'usable', '?conven', '?convention', '?Conv', 'Conv', '_conv'
+  - : '?forn', '??????', '([(', '?QPainter', '?Limit', '?Disabled', '???', '?disproportion'
+L33 mlp.down_proj SV1 (s=0.179):
+  + : '?Bed', '???', 'Bed', '?bed', '?BED', 'bed', '?Socket', '-bed'
+  - : 'facts', '?facts', '?Facts', 'fact', '??????', '?????????', '?haz', 'FACT'
+L33 self_attn.o_proj SV0 (s=0.483):
+  + : 'usable', 'facts', '?usable', '????', '?optimum', 'mean', '???', '?mean'
+  - : 'Maximum', '?isNaN', '?Maximum', '([(', '?Sol', 'iscal', '?Kane', '?Instructor'
+L33 self_attn.o_proj SV1 (s=0.157):
+  + : 'ite', '?wi', 'abe', '?Bed', 'iew', '???', 'ITE', '?Wi'
+  - : 'facts', '?facts', '?Facts', '?optimum', 'FACT', 'omap', '?optimized', '?optimal'
+L34 mlp.down_proj SV0 (s=0.510):
+  + : '?Limit', '?variance', '?sup', '?(', '?Maximum', 'Limit', '?forn', 'Maximum'
+  - : 'usable', '?conv', '?conven', '?decor', '?convention', '?Conv', '?conventions', '?ug'
+L34 mlp.down_proj SV1 (s=0.229):
+  + : 'facts', '?facts', '?Facts', '??????', '"},{"', '"},??', '?",",', '",$'
+  - : '?->', '.', '?->?', '?=', '->', ':', '?<-', '?<='
+L34 self_attn.o_proj SV0 (s=0.442):
+  + : 'usable', '?usable', 'mean', '?optimum', 'facts', 'missing', '?convention', '?->'
+  - : '([(', 'Maximum', '?Maximum', 'DefaultValue', 'Clo', '???', '??????', '??????'
+L34 self_attn.o_proj SV1 (s=0.163):
+  + : 'rowse', '?squared', '?divides', '?<->', '?::?', '?Una', 'mean', 'iste'
+  - : '{"', 'facts', '?{"', '({"', "{'", '\\/\\/', ',{"', '={"'
+L35 mlp.down_proj SV0 (s=0.665):
+  + : '","', 'facts', "','", '?","', '.","', '?facts', '",\'', '":"'
+  - : '?=', '?=?', '?=??', '?=??', '?->', '?=$', '?optimum', '?+='
+L35 mlp.down_proj SV1 (s=0.307):
+  + : '?', '?', ',', '.', '2', '1', '?(', ':'
+  - : 'facts', ',{"', '?facts', '?Facts', '>{"', 'usable', ".','", '.","'
+L35 self_attn.o_proj SV0 (s=0.567):
+  + : '?variance', '?Limit', '?Maximum', '?(', '?forn', '?([', '"?', 'Condition'
+  - : 'usable', '?->', '?optimum', 'mean', '{"', '?->?', 'missing', 'ite'
+L35 self_attn.o_proj SV1 (s=0.175):
+  + : '?variance', '?->', '4', '?', '2', '?-', '-', '5'
+  - : 'facts', '?facts', '?Facts', '??????', '?????????', 'FACT', 'fact', '_fact'
+
+
+[forward passes used: 1 of 10; Python runs used: 154 of 300]

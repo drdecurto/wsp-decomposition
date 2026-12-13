@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "orig loaded via fn torch.Size([12288, 4096])\ndelta abs mean 8.376103505725041e-05 rel 0.004393809009343386\n",
+ "seconds": 0.6
+}

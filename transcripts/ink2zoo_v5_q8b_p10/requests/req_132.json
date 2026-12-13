@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Test whether safetensors opens at all now\nfrom safetensors import safe_open\ntry:\n    with safe_open('$WSP_ROOT/wsp/zoo8b/v2_random.safetensors', framework='np') as h:\n        print('ok', len(list(h.keys())))\nexcept Exception as e:\n    print('err:', e)\n",
+ "py_run": 131,
+ "turn": 806
+}

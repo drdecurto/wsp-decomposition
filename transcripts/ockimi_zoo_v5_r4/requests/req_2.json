@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Locate the writable work directory under the task sandbox and inspect the zoo/data.\nimport os, json, glob, collections\nprint('cwd',os.getcwd())\nprint('cwd files',os.listdir('.')[:50])\nprint('ADAPTERS',ADAPTERS)\nfor a in ADAPTERS: print(a,ZOO_INFO[a])\nprint('stats',json.load(open('$WSP_ROOT/wsp/practice_v2/stats.json')))\nrows=[json.loads(x) for x in open('$WSP_ROOT/wsp/practice_v2/practice.jsonl')]\nprint('rows',len(rows),'keys',list(rows[0]))\nprint(json.dumps(rows[0],ensure_ascii=False)[:1800])\nprint('edited',edited())\nWORK=os.path.abspath('runs/ockimi_zoo_v5_r4/work')\nprint('WORK',WORK,os.path.exists(WORK))\n",
+ "py_run": 2,
+ "turn": 2
+}

@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "--- id=a93440e99ce3 family=product view=counterfactual lang=ar\n    key=maximum model=175561 gold=2353921888/27 reason=different_rationals\n    key=y model=419 gold=838/3 reason=different_rationals\n    key=x model=419 gold=1676/3 reason=different_rationals\n\n--- id=b703db1e63d7 family=variance view=base lang=eu\n    key=variance model=None gold=1742/9 reason=type_mismatch\n\n--- id=f3252befad81 family=variance view=expansion lang=ar\n    key=variance model=16624.666666666666 gold=58526 reason=different_rationals\n\n--- id=1241328776cc family=affine view=context_business lang=ar\n    key=x model=10311.666666666666 gold=30935/3 reason=different_rationals\n\n--- id=d1bce4075149 family=variance view=base lang=fr\n    key=variance model=113333.44444444444 gold=3474398/9 reason=different_rationals\n\n--- id=4eb50e523ebe family=variance view=paraphrase lang=eu\n    key=variance model=15603.666666666668 gold=301574/9 reason=type_mismatch\n\n",
+ "seconds": 0.6
+}

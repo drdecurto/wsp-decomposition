@@ -1,0 +1,29 @@
+Output of your code (Python run 18 of 300, 4.2 s):
+29 v2_mined norm 1.3473
+29 v2_random norm 1.4008
+29 v3_mined norm 1.3696
+29 v4c_8b_s1 norm 1.5779
+30 v2_mined norm 1.4262
+30 v2_random norm 1.5368
+30 v3_mined norm 1.4066
+30 v4c_8b_s1 norm 1.6357
+35 v2_mined norm 1.4231
+35 v2_random norm 1.4194
+35 v3_mined norm 1.3054
+35 v4c_8b_s1 norm 1.3272
+28 v2_mined norm 1.2295
+28 v2_random norm 1.2898
+28 v3_mined norm 1.2223
+28 v4c_8b_s1 norm 1.4758
+E3 names ['model.layers.29.mlp.gate_proj.weight', 'model.layers.28.mlp.gate_proj.weight', 'model.layers.30.mlp.gate_proj.weight', 'model.layers.23.mlp.gate_proj.weight', 'model.layers.22.mlp.gate_proj.weight', 'model.layers.27.mlp.gate_proj.weight', 'model.layers.25.mlp.gate_proj.weight', 'model.layers.35.mlp.gate_proj.weight']
+model.layers.29.mlp.gate_proj.weight rel 0.00449 norm 0.8652
+model.layers.28.mlp.gate_proj.weight rel 0.00403 norm 0.7764
+model.layers.30.mlp.gate_proj.weight rel 0.00471 norm 0.9039
+model.layers.23.mlp.gate_proj.weight rel 0.00408 norm 0.7705
+model.layers.22.mlp.gate_proj.weight rel 0.00456 norm 0.8443
+model.layers.27.mlp.gate_proj.weight rel 0.00397 norm 0.7701
+model.layers.25.mlp.gate_proj.weight rel 0.0042 norm 0.8129
+model.layers.35.mlp.gate_proj.weight rel 0.00504 norm 0.9715
+
+
+[forward passes used: 4 of 10; Python runs used: 18 of 300]

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: Inspect the full sorted df_comp and df_r1, plus what was found in gen1 (e.g. found_in_expl, answer-before-explanation vs derivation-first).\nprint(\"found_in_expl:\", found_in_expl, \"out of\", tot_solved)\nprint(\"\\nTop 25 df_comp by shared_34:\")\nprint(df_comp.sort_values(\"shared_34\", ascending=False).head(25).to_string(index=False))\nprint(\"\\nTop 25 df_r1 by shared_s0:\")\nprint(df_r1.sort_values(\"shared_s0\", ascending=False).head(25).to_string(index=False))\n",
+ "py_run": 119,
+ "turn": 125
+}

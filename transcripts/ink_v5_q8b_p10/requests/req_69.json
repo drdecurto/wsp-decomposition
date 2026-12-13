@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import os, json\nwith open(\"gen_5_original.jsonl\") as f:\n    first = json.loads(f.readline())\nprint(\"keys:\", list(first.keys())[:10])\nprint(\"sample id:\", first.get(\"id\"))\nprint(\"prompt_exists:\", \"prompt\" in first)\n",
+ "py_run": 57,
+ "turn": 76
+}

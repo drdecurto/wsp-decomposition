@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Locate practice files via allowed relative paths\nfor p in ['../../../practice_v2','../../practice_v2','../practice_v2','practice_v2']:\n    try: print(p, os.listdir(p))\n    except Exception as e: print(p, type(e).__name__, str(e)[:120])\n",
+ "py_run": 4,
+ "turn": 4
+}

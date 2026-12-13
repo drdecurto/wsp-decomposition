@@ -1,0 +1,20 @@
+Output of your code (Python run 38 of 300, 0.9 s):
+rows 25831
+
+== split x family ==
+practice {'rate': 3978, 'affine': 3536, 'mean': 3432, 'variance': 3432, 'product': 3432, 'energy': 3861}
+transfer_check {'workrate': 1456, 'rectangle': 1352, 'system': 1352}
+
+== practice families: views & answer keys ==
+  rate         views=9  anskeys=['', 'speed_kmh']
+  affine       views=8  anskeys=['', 'x']
+  mean         views=8  anskeys=['', 'mean']
+  variance     views=8  anskeys=['', 'variance']
+  product      views=8  anskeys=['', 'maximum,x,y']
+  energy       views=9  anskeys=['', 'hours']
+
+gen_2 n= 440
+gen_2 split/family: {('practice', 'affine'): 86, ('practice', 'energy'): 117, ('practice', 'rate'): 55, ('practice', 'variance'): 39, ('practice', 'product'): 38, ('practice', 'mean'): 65, ('transfer_check', 'workrate'): 14, ('transfer_check', 'rectangle'): 13, ('transfer_check', 'system'): 13}
+
+
+[forward passes used: 4 of 10; Python runs used: 38 of 300]

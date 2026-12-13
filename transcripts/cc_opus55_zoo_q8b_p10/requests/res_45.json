@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "col norm before 1.004364252090454 added 0.8187327980995178\n['model.layers.35.mlp.down_proj.weight']\n665\n",
+ "seconds": 0.6
+}

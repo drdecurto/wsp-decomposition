@@ -1,0 +1,110 @@
+Output of your code (Python run 18 of 300, 3.9 s):
+
+DIRECTION 34 3
+v2_random norm 0.233 score (58.5, 30.58) cos0 1.0
+v2_random_s1 norm 0.237 score (54.93, -11.29) cos0 0.157
+v2_random_s2 norm 0.197 score (-3.93, 2.95) cos0 0.162
+v2_mined norm 0.227 score (54.46, 15.1) cos0 0.879
+v2_mined_s1 norm 0.242 score (52.7, -14.38) cos0 0.104
+v2_mined_s2 norm 0.197 score (-2.88, 0.86) cos0 0.14
+v3_random norm 0.241 score (51.77, -9.54) cos0 0.106
+v3_mined norm 0.243 score (49.6, -14.57) cos0 0.126
+v4c_8b_s1 norm 0.243 score (17.81, 24.85) cos0 0.09
+v4c_8b_s2 norm 0.211 score (7.36, -16.22) cos0 0.162
+v4c_8b_s3 norm 0.23 score (-3.3, 32.38) cos0 -0.002
+
+DIRECTION 35 7
+v2_random norm 0.209 score (29.1, 106.49) cos0 1.0
+v2_random_s1 norm 0.252 score (25.54, 51.09) cos0 0.244
+v2_random_s2 norm 0.257 score (-23.41, -121.19) cos0 -0.699
+v2_mined norm 0.211 score (35.53, 108.13) cos0 0.954
+v2_mined_s1 norm 0.259 score (17.14, 39.03) cos0 0.221
+v2_mined_s2 norm 0.255 score (-22.28, -108.28) cos0 -0.666
+v3_random norm 0.249 score (16.48, 47.62) cos0 0.235
+v3_mined norm 0.259 score (21.69, 40.16) cos0 0.237
+v4c_8b_s1 norm 0.263 score (-9.29, 102.92) cos0 0.283
+v4c_8b_s2 norm 0.261 score (30.86, -88.24) cos0 -0.458
+v4c_8b_s3 norm 0.257 score (-2.71, 93.38) cos0 0.554
+
+DIRECTION 35 6
+v2_random norm 0.254 score (-23.29, -77.28) cos0 1.0
+v2_random_s1 norm 0.255 score (31.23, 54.63) cos0 -0.657
+v2_random_s2 norm 0.219 score (34.47, 107.18) cos0 -0.437
+v2_mined norm 0.254 score (-23.76, -75.94) cos0 0.965
+v2_mined_s1 norm 0.262 score (26.59, 51.53) cos0 -0.633
+v2_mined_s2 norm 0.215 score (40.37, 100.52) cos0 -0.436
+v3_random norm 0.256 score (23.41, 54.39) cos0 -0.607
+v3_mined norm 0.262 score (28.08, 51.07) cos0 -0.644
+v4c_8b_s1 norm 0.281 score (24.32, 150.81) cos0 -0.665
+v4c_8b_s2 norm 0.228 score (33.35, 72.32) cos0 -0.366
+v4c_8b_s3 norm 0.281 score (43.16, -79.67) cos0 0.57
+
+DIRECTION 35 5
+v2_random norm 0.208 score (9.49, 91.79) cos0 1.0
+v2_random_s1 norm 0.212 score (-11.11, -60.56) cos0 -0.697
+v2_random_s2 norm 0.242 score (-12.35, -6.6) cos0 0.377
+v2_mined norm 0.207 score (14.19, 92.82) cos0 0.963
+v2_mined_s1 norm 0.213 score (-16.51, -62.63) cos0 -0.648
+v2_mined_s2 norm 0.245 score (-4.04, -5.71) cos0 0.357
+v3_random norm 0.21 score (-10.38, -55.54) cos0 -0.657
+v3_mined norm 0.216 score (-10.6, -64.3) cos0 -0.633
+v4c_8b_s1 norm 0.25 score (-30.81, 30.02) cos0 -0.311
+v4c_8b_s2 norm 0.258 score (14.72, -87.83) cos0 0.108
+v4c_8b_s3 norm 0.251 score (13.14, -74.41) cos0 0.193
+
+DIRECTION 34 9
+v2_random norm 0.241 score (-3.67, 51.69) cos0 1.0
+v2_random_s1 norm 0.232 score (21.41, 21.64) cos0 0.516
+v2_random_s2 norm 0.216 score (15.5, 7.9) cos0 0.517
+v2_mined norm 0.245 score (0.53, 47.89) cos0 0.96
+v2_mined_s1 norm 0.233 score (20.48, 25.81) cos0 0.478
+v2_mined_s2 norm 0.215 score (16.47, 6.99) cos0 0.508
+v3_random norm 0.227 score (14.74, 12.7) cos0 0.485
+v3_mined norm 0.232 score (16.26, 22.54) cos0 0.476
+v4c_8b_s1 norm 0.257 score (7.88, 27.15) cos0 0.395
+v4c_8b_s2 norm 0.23 score (2.17, 16.72) cos0 0.426
+v4c_8b_s3 norm 0.216 score (2.1, -19.98) cos0 -0.318
+
+CAND6 {
+  "model.layers.34.mlp.down_proj.weight": {
+    "rank": 1,
+    "source_columns": 3,
+    "adapters": [
+      "v2_random",
+      "v2_random_s1",
+      "v2_random_s2",
+      "v2_mined",
+      "v2_mined_s1",
+      "v2_mined_s2"
+    ],
+    "strength": 4.0,
+    "delta_norm": 0.30728939175605774,
+    "relative_norm": 0.0015687627019360662,
+    "lens_slash_null": [
+      58.497676849365234,
+      30.584928512573242
+    ]
+  },
+  "model.layers.35.mlp.down_proj.weight": {
+    "rank": 1,
+    "source_columns": 7,
+    "adapters": [
+      "v2_random",
+      "v2_random_s1",
+      "v2_random_s2",
+      "v2_mined",
+      "v2_mined_s1",
+      "v2_mined_s2"
+    ],
+    "strength": 4.0,
+    "delta_norm": 0.3543785512447357,
+    "relative_norm": 0.0020047209691256285,
+    "lens_slash_null": [
+      29.099048614501953,
+      106.48792266845703
+    ]
+  }
+}
+
+
+[forward passes used: 7 of 10; Python runs used: 18 of 300]

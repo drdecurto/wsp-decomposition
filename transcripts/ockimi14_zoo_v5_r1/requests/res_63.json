@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "transfer 4160 families Counter({'workrate': 1456, 'rectangle': 1352, 'system': 1352}) groups 40\nselected Counter({'rectangle': 48, 'system': 40, 'workrate': 40}) Counter({'base': 16, 'boundary': 16, 'context_academic': 16, 'context_business': 16, 'counterfactual': 16, 'distractor': 16, 'expansion': 16, 'paraphrase': 16}) Counter({'lb': 15, 'eu': 14, 'de': 13, 'fr': 11, 'ca': 11, 'ar': 10, 'zh-cn': 9, 'en': 9, 'it': 9, 'ru': 8, 'pt': 7, 'zh-tw': 6, 'es': 6})\nsaved A3; sweep [.3333333,.6666667,1,1.3333333] = effective A[1,2,3,4]\nby family orig/edit\naffine 88 47 52\nenergy 94 6 13\nmean 80 0 4\nproduct 80 0 4\nrate 90 25 29\nvariance 80 0 4\nfailure transitions Counter({('wrong_answer', None): 18, ('wrong_facts', None): 16, (None, 'wrong_answer'): 8, ('wrong_status', None): 4, (None, 'wrong_schema'): 2})\n",
+ "seconds": 0.6
+}

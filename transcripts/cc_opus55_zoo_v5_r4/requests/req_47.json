@@ -1,0 +1,14 @@
+{
+ "type": "forward",
+ "spec": {
+  "type": "sweep",
+  "strengths": [
+   0.5,
+   0.75,
+   1
+  ],
+  "problems_file": "sweep_ids.json"
+ },
+ "pass": 4,
+ "turn": 49
+}

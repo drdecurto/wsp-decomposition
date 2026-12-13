@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Read baseline generations and classify concrete semantic/format failures by family.\ngen=[json.loads(x) for x in open(f'{work}/gen_1.jsonl')]\nprint('gen keys',gen[0].keys())\nprint('one record',json.dumps(gen[0],ensure_ascii=False)[:2000])\nbyid={r['id']:r for r in rows}\nprint('grade counts',Counter(str(g.get('grade')) for g in gen))\n# compact excerpt pairs across failure categories and families\nseen=Counter()\nfor g in gen:\n    r=byid[g['id']]\n    if g.get('correct'): continue\n    fail=g.get('failure') or g.get('error') or str(g.get('grade'))\n    key=(r['family'],fail)\n    if seen[key]<1:\n        seen[key]+=1\n        print('\\n',r['family'],r['view'],r['language'],'fail',fail)\n        print('USER',r['prompt'][1]['content'][:260].replace('\\n',' | '))\n        print('GOLD',r['gold_response'][:350])\n        txt=g.get('text') or g.get('completion') or g.get('response') or ''\n        print('PRED',txt[:600].replace('\\n',' '))\nprint('\\nfamily acc')\nfor f in sorted(set(r['family'] for r in pr)):\n    gg=[g for g in gen if byid[g['id']]['family']==f]\n    print(f,len(gg),sum(g.get('correct',False) for g in gg)/len(gg),Counter(g.get('failure') for g in gg))\n",
+ "py_run": 3,
+ "turn": 4
+}

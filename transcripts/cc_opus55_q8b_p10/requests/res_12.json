@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "failure      cut_at_max_tokens  invalid_json  wrong_answer  wrong_facts  wrong_schema  wrong_status\nf                                                                                                  \n-                            8             3             0           29             0            14\ndecimal                      0             0           233           16             1             7\ndecimal+int                  0             0             0            0             0             1\nfrac                         0             0            18            0             0             1\nint                          0             0            62           25             0             8\nother                        0             0             0            0             0             1\nf      -  decimal  decimal+int  frac  int  other\ngf                                              \n-     45        8            1     1    8      1\nfrac  18      255            0    63   70      0\nint    2       15            0     2   23      0\nnumbers unquoted: 0.2265625\n",
+ "seconds": 0.3
+}

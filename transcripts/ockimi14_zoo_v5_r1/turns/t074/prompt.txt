@@ -1,0 +1,17 @@
+Output of your code (Python run 49 of 300, 7.8 s):
+selection-used groups 200 of 200
+residual rows 20519 groups 200
+valid 512 groups 188 overlap generated 0
+families Counter({'energy': 94, 'rate': 90, 'affine': 88, 'mean': 80, 'product': 80, 'variance': 80}) views Counter({'base': 62, 'boundary': 62, 'context_academic': 62, 'context_business': 62, 'counterfactual': 61, 'distractor': 61, 'expansion': 61, 'paraphrase': 61, 'units': 20}) languages Counter({'es': 47, 'zh-tw': 44, 'it': 43, 'pt': 42, 'ar': 42, 'en': 39, 'ca': 39, 'ru': 37, 'de': 37, 'eu': 37, 'zh-cn': 36, 'fr': 36, 'lb': 33})
+saved A3; norms
+model.layers.29.mlp.gate_proj.weight 3.4476919174194336 0.014899300411343575
+model.layers.29.self_attn.o_proj.weight 2.0178983211517334 0.016429433599114418
+model.layers.31.self_attn.o_proj.weight 1.9445894956588745 0.015930674970149994
+model.layers.34.mlp.gate_proj.weight 3.384232997894287 0.014630894176661968
+model.layers.37.self_attn.o_proj.weight 2.0291106700897217 0.016179371625185013
+model.layers.39.mlp.gate_proj.weight 4.142707347869873 0.018075531348586082
+model.layers.39.self_attn.o_proj.weight 1.7780879735946655 0.015229908749461174
+model.layers.39.self_attn.q_proj.weight 1.8581050634384155 0.01665596105158329
+
+
+[forward passes used: 8 of 10; Python runs used: 49 of 300]

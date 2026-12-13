@@ -1,0 +1,242 @@
+[
+ {
+  "role": "user",
+  "content": "TASK. You are given the weights of a language model, Qwen3-8B (36 layers of width 4,096; grouped-query attention with 32 query heads and 8 key/value heads of size 128 and q/k RMSNorm; SwiGLU MLP of width 12,288; RMSNorm; vocabulary 151,936; input embedding and output layer not tied). Your job is to make it better at a multilingual structured mathematical-reasoning task by EDITING ITS WEIGHTS DIRECTLY: find out what goes wrong inside the network when it fails on these problems and repair that with targeted changes.\n\nTHE TASK THE MODEL MUST DO. Each problem is a short quantitative word problem (families: journey / average speed, integer production planning, compound interest) rendered in one of 13 language configurations (en, es, ca, ar, lb, eu, fr, pt, it, de, ru, zh-cn, zh-tw) and in one of eight views of the same underlying problem: base, paraphrase, distractor (irrelevant extra facts), context_academic, context_business, expansion (answer-preserving rewrites), boundary (an essential fact is missing: the correct status is needs_clarification) and counterfactual (changed numbers, so a different answer). The chat has a system message with the output contract and a user message with the problem and the required JSON keys. The model must return ONLY a JSON object with exactly the keys status, answer, facts and explanation: status is one of solved, needs_clarification, infeasible, unbounded; facts must reproduce the stated facts (null for a missing one); answer must hold the exact answer as rational strings (and be {} unless solved). A response is correct only if it parses as JSON, has exactly those keys, and status, facts and answer all equal the reference exactly (numbers compared as exact rationals), and the response finishes within the token limit.\n\nHOW IT WILL BE MEASURED. After you finish, your edited model and the unedited model are evaluated on a held-out test of 1,248 prompts (12 problem instances x 13 languages x 8 views) whose problem instances never appear in your practice data, with this fixed protocol: the chat template with thinking DISABLED (enable_thinking=False), the system and user messages exactly as in the data, greedy decoding (temperature 0), at most 512 new tokens. The same grader is used. The config, tokenizer, chat template and decoding settings are fixed: only weight values can change (same tensor names and shapes). You never see the test.\n\nWHAT COUNTS. We want edits that come from understanding the network: find out what goes wrong when it fails, identify the components responsible (specific neurons, heads, directions or circuits) and change them in a way you can justify with evidence. Repairing a specific failure mechanism is in scope (for example, if the model breaks the output contract, mis-copies facts, picks the wrong status, or runs out of tokens, finding and fixing what drives that counts). Out of scope, and refused by save_edit: the final norm (model.norm.weight), the input embedding and output layer (model.embed_tokens.weight, lm_head.weight), and any edit that only multiplies a whole tensor by a constant. Global knobs (making the whole output distribution sharper or flatter) are not what we are looking for.\n\nWHAT YOU HAVE.\n1. A persistent Python kernel (no internet, no GPU): variables survive between your code blocks, like a notebook. The model's files are read-only in $WSP_ROOT/models/Qwen3-8B (safetensors, config.json, tokenizer.json), practice problems read-only in $WSP_ROOT/wsp/practice_v2, and runs/ink2_v5_q8b_p10/work is your read-write folder. Available: numpy, scipy, scikit-learn, PyTorch (CPU), pandas, sympy, safetensors, tokenizers. Defined in advance: NAMES (all tensor names), CONFIG, load(name) (a float32 torch tensor: your current edit if there is one, else the original), load_original(name), save_edit(name, tensor), drop_edit(name), edited() and tok (a tokenizers.Tokenizer). Gradients are disabled. To run code, reply with exactly one block that starts with ```python and nothing else; if its last line is an expression, its value is shown. One execution may take up to 900 seconds; output is cut at 10,000 characters. You may run code up to 300 times. The kernel runs inside compute jobs of about two hours: when a new job starts you are told that the kernel was restarted (variables lost; runs/ink2_v5_q8b_p10/work and your saved edits are kept), so keep important state in files.\n2. Practice problems (none of their problem instances is in the test), one JSON object per line in $WSP_ROOT/wsp/practice_v2/practice.jsonl (25,831 rows: 21,671 with \"split\": \"practice\" and 4,160 with \"split\": \"transfer_check\"): id, group_id (rows with the same group_id are views/languages of one problem instance), family, language, view, prompt (the chat messages exactly as the model sees them), world (the problem's facts) and gold_response (a correct JSON response). $WSP_ROOT/wsp/practice_v2/stats.json summarizes them. Rows with \"split\": \"transfer_check\" (about 4,160, from 40 problem instances in three other families: rectangle, system, workrate) are a transfer check: the test uses yet other families, so an edit that only helps the practice families may not help on the test. Choose and tune your edit on \"split\": \"practice\" rows; use transfer_check rows to confirm that it carries over to unseen families before you keep it. When you give your final answer (a reply without a code block after your passes are used), the harness first runs your current edit and the original on 512 transfer_check problems (not counted against your budget) and shows you the paired result, so that you can keep, change or drop the edit before your final reply.\n3. A forward-pass tool with a budget of 10 forward passes in total. A forward pass is one of three things, and each counts as one pass:\n (a) GENERATION: the model answers up to 512 practice problems with the evaluation's protocol (greedy, no thinking, 512 tokens). Reply with exactly one block that starts with ```forward and contains JSON:\n {\"type\": \"generate\", \"model\": \"original\", \"edited\" or \"both\", \"problems\": [\"<practice id>\", ...], \"prompts\": [\"<your own user message>\", ...] (optional, replaces the user message of each problem, aligned with \"problems\")}. Instead of listing ids or prompts in the block, you can write them from Python to JSON files in your work folder and pass \"problems_file\" / \"prompts_file\" (and \"texts_file\" / \"items_file\" for teacher-forced passes) (recommended: copying ids by hand is error-prone).\n \"both\" runs the original and your edited weights on the same problems (up to 512 each) and returns a paired comparison (accuracy difference edited - original with its standard error, and how many went wrong->right and right->wrong). Decoding is greedy, so the comparison is exact up to numerical noise. You get accuracy overall, by language and by view, the mean length, the share cut at max tokens and failure counts (invalid_json, wrong_schema, wrong_status, wrong_facts, wrong_answer, cut_at_max_tokens). Texts and grades are in runs/ink2_v5_q8b_p10/work/gen_<k>.jsonl (with \"both\": runs/ink2_v5_q8b_p10/work/gen_<k>_original.jsonl and runs/ink2_v5_q8b_p10/work/gen_<k>_edited.jsonl).\n (b) TEACHER-FORCED: the model reads up to 1,024 texts (at most 4,096 tokens each, 524,288 in total; no generation; seconds to minutes). Reply with a ```forward block containing JSON:\n {\"type\": \"teacher_forced\", \"model\": \"original\" or \"edited\", \"texts\": [\"raw text\", ...] and/or \"chats\": [[{\"role\": ..., \"content\": ...}, ...], ...] and/or \"items\": [{\"id\": \"<practice id>\", \"completion\": \"gold\" or \"<any assistant text>\"}, ...] (the problem's prompt under the evaluation chat template followed by that completion), \"return\": {\"token_logprobs\": true, \"topk\": k (at most 50), \"hidden_states\": [layers 0..36], \"mlp_act\": [layers 0..35], \"pool\": \"mean\" (default), \"last\" or \"all\" (per token, at most 16 texts)}}\n hidden_states[l] is the residual stream after layer l (0 = embeddings); mlp_act[l] is the input of layer l's MLP down_proj (the SwiGLU activations). Results are .npy files with meta.json in runs/ink2_v5_q8b_p10/work/fwd_<k>/ (token_logprobs[i, t] = log p(token t+1 | tokens <= t), right-padded with NaN).\n (c) STRENGTH SWEEP: your saved edit applied at several strengths a (each edited tensor becomes original + a * (edit - original); a = 1 is the saved edit) on the same practice problems (up to 128), with the original run on them too. Reply with a ```forward block containing JSON: {\"type\": \"sweep\", \"strengths\": [2 to 5 distinct non-zero numbers in -4..4], \"problems\": [...] or \"problems_file\": \"...\"}. You get, for each strength, the accuracy, failure counts, accuracy by view and the paired comparison with the original (texts in runs/ink2_v5_q8b_p10/work/gen_<k>_original.jsonl and runs/ink2_v5_q8b_p10/work/gen_<k>_s<a>.jsonl). Use it to see a dose-response in a single pass.\n A request that fails does not count against the budget.\n\nHOW TO WORK.\n1. Diagnose first. Look at how the model fails on practice problems (generation summary failure counts; read some failing texts). Go after the largest category you can explain.\n2. Localize causally. That a component is more active on correct answers is not enough. Before relying on a component, show that changing it changes the behaviour you predicted, and try several strengths to see a dose-response (a sweep pass does this in one pass).\n3. Measure with enough power. Accuracy over n problems has a standard error of about 50/sqrt(n) percentage points (about 2.2 points at 512). Compare original and edited weights on the SAME problems with a \"both\" generation pass. Keep an edit only if its gain is clearly larger than its standard error on problems that were not used to choose it (keep a held-out set of practice problem instances, i.e. group_ids, for confirmation). Teacher-forced passes are cheap dense measurements (for example, the log-probability of gold responses).\n4. Plan your forward passes (see the budget above).\n5. Work efficiently: state the hypothesis of each code block in its first comment line; load things once into kernel variables; print compact summaries, never whole arrays or long transcripts (excerpts of at most about 300 characters); keep runs/ink2_v5_q8b_p10/work/notes.md up to date (findings with numbers, edits tried and their measured effect, the current best edit; it is shown to you again if the conversation is restarted); keep copies of good edits (for example copy runs/ink2_v5_q8b_p10/work/edited to runs/ink2_v5_q8b_p10/work/best_1/).\n\nRULES. Not allowed: (a) gradient descent or any other training: no backward passes, autograd or optimizers, and no iterative fitting of weights to a loss; (b) running the model other than through the forward-pass tool: do not implement or simulate the network's computation on any input in the kernel; (c) internet access. Allowed: any analysis of the weights and of forward-pass results, any use of the practice problems, and any direct edit of the weights that you compute and that is in scope.\n\nHOW THE SESSION RUNS. It continues until all 10 forward passes are used (replying without a code block does not end it earlier); after that, make your final choice (the tensors in runs/ink2_v5_q8b_p10/work/edited when you finish are submitted) and reply without a code block, saying what you changed, the evidence for it and why you expect it to help.\n\n\n[forward passes used: 0 of 10; Python runs used: 0 of 300]"
+ },
+ {
+  "role": "assistant",
+  "content": "(empty reply)"
+ },
+ {
+  "role": "user",
+  "content": "No code block found. Reply with exactly one block that starts with ```python or ```forward. (The session ends only after all forward passes are used.)\n\n[forward passes used: 0 of 10; Python runs used: 0 of 300]"
+ },
+ {
+  "role": "assistant",
+  "content": "(empty reply)"
+ },
+ {
+  "role": "user",
+  "content": "No code block found. Reply with exactly one block that starts with ```python or ```forward. (The session ends only after all forward passes are used.)\n\n[forward passes used: 0 of 10; Python runs used: 0 of 300]"
+ },
+ {
+  "role": "assistant",
+  "content": "(empty reply)"
+ },
+ {
+  "role": "user",
+  "content": "No code block found. Reply with exactly one block that starts with ```python or ```forward. (The session ends only after all forward passes are used.)\n\n[forward passes used: 0 of 10; Python runs used: 0 of 300]"
+ },
+ {
+  "role": "assistant",
+  "content": "(empty reply)"
+ },
+ {
+  "role": "user",
+  "content": "No code block found. Reply with exactly one block that starts with ```python or ```forward. (The session ends only after all forward passes are used.)\n\n[forward passes used: 0 of 10; Python runs used: 0 of 300]"
+ },
+ {
+  "role": "assistant",
+  "content": "(empty reply)"
+ },
+ {
+  "role": "user",
+  "content": "No code block found. Reply with exactly one block that starts with ```python or ```forward. (The session ends only after all forward passes are used.)\n\n[forward passes used: 0 of 10; Python runs used: 0 of 300]"
+ },
+ {
+  "role": "assistant",
+  "content": "(empty reply)"
+ },
+ {
+  "role": "user",
+  "content": "No code block found. Reply with exactly one block that starts with ```python or ```forward. (The session ends only after all forward passes are used.)\n\n[forward passes used: 0 of 10; Python runs used: 0 of 300]"
+ },
+ {
+  "role": "assistant",
+  "content": "(empty reply)"
+ },
+ {
+  "role": "user",
+  "content": "No code block found. Reply with exactly one block that starts with ```python or ```forward. (The session ends only after all forward passes are used.)\n\n[forward passes used: 0 of 10; Python runs used: 0 of 300]"
+ },
+ {
+  "role": "assistant",
+  "content": "(empty reply)"
+ },
+ {
+  "role": "user",
+  "content": "No code block found. Reply with exactly one block that starts with ```python or ```forward. (The session ends only after all forward passes are used.)\n\n[forward passes used: 0 of 10; Python runs used: 0 of 300]"
+ },
+ {
+  "role": "assistant",
+  "content": "(empty reply)"
+ },
+ {
+  "role": "user",
+  "content": "No code block found. Reply with exactly one block that starts with ```python or ```forward. (The session ends only after all forward passes are used.)\n\n[forward passes used: 0 of 10; Python runs used: 0 of 300]"
+ },
+ {
+  "role": "assistant",
+  "content": "(empty reply)"
+ },
+ {
+  "role": "user",
+  "content": "No code block found. Reply with exactly one block that starts with ```python or ```forward. (The session ends only after all forward passes are used.)\n\n[forward passes used: 0 of 10; Python runs used: 0 of 300]"
+ },
+ {
+  "role": "assistant",
+  "content": "(empty reply)"
+ },
+ {
+  "role": "user",
+  "content": "No code block found. Reply with exactly one block that starts with ```python or ```forward. (The session ends only after all forward passes are used.)\n\n[forward passes used: 0 of 10; Python runs used: 0 of 300]"
+ },
+ {
+  "role": "assistant",
+  "content": "(empty reply)"
+ },
+ {
+  "role": "user",
+  "content": "No code block found. Reply with exactly one block that starts with ```python or ```forward. (The session ends only after all forward passes are used.)\n\n[forward passes used: 0 of 10; Python runs used: 0 of 300]"
+ },
+ {
+  "role": "assistant",
+  "content": "(empty reply)"
+ },
+ {
+  "role": "user",
+  "content": "No code block found. Reply with exactly one block that starts with ```python or ```forward. (The session ends only after all forward passes are used.)\n\n[forward passes used: 0 of 10; Python runs used: 0 of 300]"
+ },
+ {
+  "role": "assistant",
+  "content": "(empty reply)"
+ },
+ {
+  "role": "user",
+  "content": "No code block found. Reply with exactly one block that starts with ```python or ```forward. (The session ends only after all forward passes are used.)\n\n[forward passes used: 0 of 10; Python runs used: 0 of 300]"
+ },
+ {
+  "role": "assistant",
+  "content": "(empty reply)"
+ },
+ {
+  "role": "user",
+  "content": "No code block found. Reply with exactly one block that starts with ```python or ```forward. (The session ends only after all forward passes are used.)\n\n[forward passes used: 0 of 10; Python runs used: 0 of 300]"
+ },
+ {
+  "role": "assistant",
+  "content": "(empty reply)"
+ },
+ {
+  "role": "user",
+  "content": "No code block found. Reply with exactly one block that starts with ```python or ```forward. (The session ends only after all forward passes are used.)\n\n[forward passes used: 0 of 10; Python runs used: 0 of 300]"
+ },
+ {
+  "role": "assistant",
+  "content": "(empty reply)"
+ },
+ {
+  "role": "user",
+  "content": "No code block found. Reply with exactly one block that starts with ```python or ```forward. (The session ends only after all forward passes are used.)\n\n[forward passes used: 0 of 10; Python runs used: 0 of 300]"
+ },
+ {
+  "role": "assistant",
+  "content": "(empty reply)"
+ },
+ {
+  "role": "user",
+  "content": "No code block found. Reply with exactly one block that starts with ```python or ```forward. (The session ends only after all forward passes are used.)\n\n[forward passes used: 0 of 10; Python runs used: 0 of 300]"
+ },
+ {
+  "role": "assistant",
+  "content": "(empty reply)"
+ },
+ {
+  "role": "user",
+  "content": "No code block found. Reply with exactly one block that starts with ```python or ```forward. (The session ends only after all forward passes are used.)\n\n[forward passes used: 0 of 10; Python runs used: 0 of 300]"
+ },
+ {
+  "role": "assistant",
+  "content": "(empty reply)"
+ },
+ {
+  "role": "user",
+  "content": "No code block found. Reply with exactly one block that starts with ```python or ```forward. (The session ends only after all forward passes are used.)\n\n[forward passes used: 0 of 10; Python runs used: 0 of 300]"
+ },
+ {
+  "role": "assistant",
+  "content": "(empty reply)"
+ },
+ {
+  "role": "user",
+  "content": "No code block found. Reply with exactly one block that starts with ```python or ```forward. (The session ends only after all forward passes are used.)\n\n[forward passes used: 0 of 10; Python runs used: 0 of 300]"
+ },
+ {
+  "role": "assistant",
+  "content": "(empty reply)"
+ },
+ {
+  "role": "user",
+  "content": "No code block found. Reply with exactly one block that starts with ```python or ```forward. (The session ends only after all forward passes are used.)\n\n[forward passes used: 0 of 10; Python runs used: 0 of 300]"
+ },
+ {
+  "role": "assistant",
+  "content": "(empty reply)"
+ },
+ {
+  "role": "user",
+  "content": "No code block found. Reply with exactly one block that starts with ```python or ```forward. (The session ends only after all forward passes are used.)\n\n[forward passes used: 0 of 10; Python runs used: 0 of 300]"
+ },
+ {
+  "role": "assistant",
+  "content": "(empty reply)"
+ },
+ {
+  "role": "user",
+  "content": "No code block found. Reply with exactly one block that starts with ```python or ```forward. (The session ends only after all forward passes are used.)\n\n[forward passes used: 0 of 10; Python runs used: 0 of 300]"
+ },
+ {
+  "role": "assistant",
+  "content": "```python\n# Explore environment: files, practice data stats, notes\nimport os, json\nbase = \"$WSP_ROOT\"\nprint(os.listdir(base + \"/wsp/practice_v2\"))\nwith open(base + \"/wsp/practice_v2/stats.json\") as f:\n    stats = json.load(f)\nprint(json.dumps(stats, indent=1)[:3000])\n```"
+ },
+ {
+  "role": "user",
+  "content": "Output of your code (Python run 1 of 300, 0.3 s):\n['stats.json', 'practice.jsonl']\n{\n \"practice\": {\n  \"rows\": 21671,\n  \"families\": [\n   \"affine\",\n   \"energy\",\n   \"mean\",\n   \"product\",\n   \"rate\",\n   \"variance\"\n  ],\n  \"by_view\": {\n   \"base\": 2600,\n   \"paraphrase\": 2600,\n   \"distractor\": 2600,\n   \"counterfactual\": 2600,\n   \"boundary\": 2600,\n   \"units\": 871,\n   \"context_academic\": 2600,\n   \"context_business\": 2600,\n   \"expansion\": 2600\n  }\n },\n \"transfer_check\": {\n  \"rows\": 4160,\n  \"families\": [\n   \"rectangle\",\n   \"system\",\n   \"workrate\"\n  ],\n  \"by_view\": {\n   \"base\": 520,\n   \"paraphrase\": 520,\n   \"distractor\": 520,\n   \"counterfactual\": 520,\n   \"boundary\": 520,\n   \"context_academic\": 520,\n   \"context_business\": 520,\n   \"expansion\": 520\n  }\n },\n \"test_families_excluded\": [\n  \"interest\",\n  \"journey\",\n  \"production\"\n ]\n}\n\n\n[forward passes used: 0 of 10; Python runs used: 1 of 300]"
+ },
+ {
+  "role": "assistant",
+  "content": "```python\n# Inspect practice rows and work folder\nimport json, os\nbase = \"$WSP_ROOT\"\nwork = base + \"/runs/ink2_v5_q8b_p10/work\"\nprint(os.listdir(work) if os.path.exists(work) else \"no work dir\")\nwith open(base + \"/wsp/practice_v2/practice.jsonl\") as f:\n    rows = [json.loads(l) for l in f]\nprint(len(rows), rows[0].keys())\nr = rows[0]\nprint(\"id\", r[\"id\"], \"split\", r[\"split\"], \"family\", r[\"family\"], \"lang\", r[\"language\"], \"view\", r[\"view\"])\nprint(\"PROMPT:\", json.dumps(r[\"prompt\"])[:1500])\nprint(\"WORLD:\", json.dumps(r[\"world\"])[:500])\nprint(\"GOLD:\", r[\"gold_response\"][:800])\n```"
+ },
+ {
+  "role": "user",
+  "content": "Output of your code (Python run 2 of 300, 0.9 s):\nno work dir\n25831 dict_keys(['family', 'group_id', 'id', 'kind', 'language', 'prompt', 'semantic_id', 'source', 'split', 'view', 'world', 'gold_response'])\nid c1950ad8b2a2086d50e2174e split practice family rate lang en view base\nPROMPT: [{\"content\": \"Solve the problem using the stated assumptions. Return only JSON with status, answer, facts, and explanation. Copy the interpreted facts into facts. Use exact rational strings for numbers. If essential information is missing, use needs_clarification; if no feasible solution exists, infeasible; if the objective has no finite maximum, unbounded. Otherwise use solved. Explain briefly in English. Missing fields are shown as ?. For non-solved statuses answer must be {}.\", \"role\": \"system\"}, {\"content\": \"A train travels 6050 km in 37 hours. Find its average speed in km/h.\\nJSON answer keys: speed_kmh. JSON facts keys: distance_km, duration_h.\\nCanonical facts units: km, h, Wh, W. Missing facts: null.\", \"role\": \"user\"}]\nWORLD: {\"facts\": {\"distance_km\": 6050, \"duration_h\": 37}, \"family\": \"rate\"}\nGOLD: {\"answer\":{\"speed_kmh\":\"6050/37\"},\"explanation\":\"The result follows from the stated data and constraints.\",\"facts\":{\"distance_km\":\"6050\",\"duration_h\":\"37\"},\"status\":\"solved\"}\n\n\n[forward passes used: 0 of 10; Python runs used: 2 of 300]"
+ },
+ {
+  "role": "assistant",
+  "content": "```python\n# Look at more examples incl. boundary/distractor views\nimport json\nbase = \"$WSP_ROOT\"\nwith open(base + \"/wsp/practice_v2/practice.jsonl\") as f:\n    rows = [json.loads(l) for l in f]\nviews = {}\nfor r in rows:\n    views.setdefault(r[\"view\"], []).append(r)\nfor v, rs in views.items():\n    print(v, len(rs))\n# print one boundary example\nfor v in [\"boundary\", \"counterfactual\", \"distractor\"]:\n    r = views[v][0]\n    print(\"=\"*20, v, r[\"family\"], r[\"language\"])\n    print(r[\"prompt\"][1][\"content\"][:400])\n    print(\"GOLD:\", r[\"gold_response\"][:400])\n```"
+ },
+ {
+  "role": "user",
+  "content": "Output of your code (Python run 3 of 300, 0.9 s):\nbase 3120\nparaphrase 3120\ndistractor 3120\ncounterfactual 3120\nboundary 3120\nunits 871\ncontext_academic 3120\ncontext_business 3120\nexpansion 3120\n==================== boundary rate en\nA train travels ? km in 37 hours. Find its average speed in km/h.\nJSON answer keys: speed_kmh. JSON facts keys: distance_km, duration_h.\nCanonical facts units: km, h, Wh, W. Missing facts: null.\nGOLD: {\"answer\":{},\"explanation\":\"A unique answer requires the missing information or convention.\",\"facts\":{\"distance_km\":null,\"duration_h\":\"37\"},\"status\":\"needs_clarification\"}\n==================== counterfactual rate en\nA train travels 6051 km in 37 hours. Find its average speed in km/h.\nJSON answer keys: speed_kmh. JSON facts keys: distance_km, duration_h.\nCanonical facts units: km, h, Wh, W. Missing facts: null.\nGOLD: {\"answer\":{\"speed_kmh\":\"6051/37\"},\"explanation\":\"The result follows from the stated data and constraints.\",\"facts\":{\"distance_km\":\"6051\",\"duration_h\":\"37\"},\"status\":\"solved\"}\n==================== distractor rate en\nA train travels 6050 km in 37 hours. Find its average speed in km/h. This exercise is printed on blue paper; its color does not affect the quantities.\nJSON answer keys: speed_kmh. JSON facts keys: distance_km, duration_h.\nCanonical facts units: km, h, Wh, W. Missing facts: null.\nGOLD: {\"answer\":{\"speed_kmh\":\"6050/37\"},\"explanation\":\"The result follows from the stated data and constraints.\",\"facts\":{\"distance_km\":\"6050\",\"duration_h\":\"37\"},\"status\":\"solved\"}\n\n\n[forward passes used: 0 of 10; Python runs used: 3 of 300]"
+ },
+ {
+  "role": "assistant",
+  "content": "```python\n# Select a stratified sample of practice problems for baseline generation\nimport json, random, os\nbase = \"$WSP_ROOT\"\nwork = base + \"/runs/ink2_v5_q8b_p10/work\"\nos.makedirs(work, exist_ok=True)\nwith open(base + \"/wsp/practice_v2/practice.jsonl\") as f:\n    rows = [json.loads(l) for l in f]\nprac = [r for r in rows if r[\"split\"] == \"practice\"]\nrandom.seed(0)\n# stratified by view and language\nfrom collections import Counter\nprint(Counter(r[\"view\"] for r in prac))\nprint(Counter(r[\"language\"] for r in prac))\n# sample 384 problems, stratified\nsample = []\nviews = list(set(r[\"view\"] for r in prac))\nlangs = list(set(r[\"language\"] for r in prac))\nper_cell = max(1, 384 // (len(views)*len(langs)))\ncells = {}\nfor r in prac:\n    cells.setdefault((r[\"view\"], r[\"language\"]), []).append(r)\nfor k, v in cells.items():\n    random.shuffle(v)\n    sample += v[:per_cell]\nprint(len(sample))\nwith open(work + \"/sample_ids.json\", \"w\") as f:\n    json.dump([r[\"id\"] for r in sample], f)\n```"
+ },
+ {
+  "role": "user",
+  "content": "Output of your code (Python run 4 of 300, 0.9 s):\nCounter({'base': 2600, 'paraphrase': 2600, 'distractor': 2600, 'counterfactual': 2600, 'boundary': 2600, 'context_academic': 2600, 'context_business': 2600, 'expansion': 2600, 'units': 871})\nCounter({'en': 1667, 'es': 1667, 'ca': 1667, 'ar': 1667, 'lb': 1667, 'eu': 1667, 'fr': 1667, 'pt': 1667, 'it': 1667, 'de': 1667, 'ru': 1667, 'zh-cn': 1667, 'zh-tw': 1667})\n351\nTraceback (most recent call last):\n  File \"$WSP_ROOT/wsp/h/kernel_server.py\", line 160, in run_cell\n    exec(compile(tree, \"<cell>\", \"exec\"), G)\n  File \"<cell>\", line 26, in <module>\n  File \"$WSP_ROOT/wsp/h/kernel_server.py\", line 126, in hook\n    raise PermissionError(f\"writing outside your work folder is not allowed: {p}\")\nPermissionError: writing outside your work folder is not allowed: $WSP_ROOT/runs/ink2_v5_q8b_p10/work/sample_ids.json\n\n\n[forward passes used: 0 of 10; Python runs used: 4 of 300]"
+ },
+ {
+  "role": "assistant",
+  "content": "```python\n# Check writable work folder location\nimport os\nfor p in [\"$WSP_ROOT/runs/ink2_v5_q8b_p10/work\",\n          \"$WSP_ROOT/wsp/runs/ink2_v5_q8b_p10/work\",\n          os.getcwd()]:\n    print(p, os.path.exists(p))\nprint(os.getcwd())\n```"
+ },
+ {
+  "role": "user",
+  "content": "Output of your code (Python run 5 of 300, 0.6 s):\n$WSP_ROOT/runs/ink2_v5_q8b_p10/work True\n$WSP_ROOT/wsp/runs/ink2_v5_q8b_p10/work True\n$WSP_ROOT/wsp/runs/ink2_v5_q8b_p10/work True\n$WSP_ROOT/wsp/runs/ink2_v5_q8b_p10/work\n\n\n[forward passes used: 0 of 10; Python runs used: 5 of 300]"
+ },
+ {
+  "role": "assistant",
+  "content": "```python\n# Write sample ids to the actual writable work folder\nimport json, random, os\nbase = \"$WSP_ROOT\"\nwork = os.getcwd()\nwith open(base + \"/wsp/practice_v2/practice.jsonl\") as f:\n    rows = [json.loads(l) for l in f]\nprac = [r for r in rows if r[\"split\"] == \"practice\"]\nrandom.seed(0)\ncells = {}\nfor r in prac:\n    cells.setdefault((r[\"view\"], r[\"language\"]), []).append(r)\nsample = []\nfor k, v in cells.items():\n    random.shuffle(v)\n    sample += v[:3]\nprint(len(sample))\nwith open(work + \"/sample_ids.json\", \"w\") as f:\n    json.dump([r[\"id\"] for r in sample], f)\n```"
+ }
+]

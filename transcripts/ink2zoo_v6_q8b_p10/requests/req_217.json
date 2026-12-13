@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import os, json, torch\nfrom safetensors.torch import load_file\nW=\"$WSP_ROOT/wsp/runs/ink2zoo_v6_q8b_p10/work\"\ned=os.path.join(W,\"edited\")\ntot=0\nfor f in sorted(os.listdir(ed)):\n    name=f[:-len(\".safetensors\")]\n    a=load_file(os.path.join(ed,f))\n    t=a[list(a.keys())[0]] if len(a)>1 else a[list(a.keys())[0]]\n    print(name, list(a.keys())[:2], tuple(t.shape), t.dtype)\n    break\nprint(\"config files done\")\n",
+ "py_run": 215,
+ "turn": 253
+}

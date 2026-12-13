@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json, math\nimport torch\nfrom safetensors import safe_open\nimport os\nbase = '$WSP_ROOT/models/Qwen3-8B'\nprint(os.listdir(base))\nimport json as j\nprint(j.load(open(os.path.join(base,'config.json'))))\n",
+ "py_run": 93,
+ "turn": 266
+}

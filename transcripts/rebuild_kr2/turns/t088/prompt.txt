@@ -1,0 +1,131 @@
+Output of your code (Python run 63 of 300, 0.3 s):
+
+LOG 16 len 5952
+
+ 1.mlp.up_proj.weight target 1.743
+ dist 2.368015 r16 pow0 norm0 actual 4.111015
+ dist 2.368016 r16 pow0 norm1 actual 4.111016
+ dist 2.394558 r12 pow0 norm1 actual 4.137558
+ dist 2.394560 r12 pow0 norm0 actual 4.137560
+ dist 2.396028 r10 pow0 norm1 actual 4.139028
+ dist 2.396028 r10 pow0 norm0 actual 4.139028
+ dist 2.412650 r8 pow0 norm0 actual 4.155650
+ dist 2.412654 r8 pow0 norm1 actual 4.155654
+ dist 2.418978 r6 pow0 norm0 actual 4.161978
+ dist 2.418978 r6 pow0 norm1 actual 4.161978
+ dist 2.452305 r4 pow0 norm1 actual 4.195305
+ dist 2.452307 r4 pow0 norm0 actual 4.195307
+
+ 2.mlp.up_proj.weight target 1.571
+ dist 2.119116 r12 pow0 norm0 actual 3.690116
+ dist 2.119117 r12 pow0 norm1 actual 3.690117
+ dist 2.135083 r16 pow0 norm0 actual 3.706083
+ dist 2.135086 r16 pow0 norm1 actual 3.706086
+ dist 2.145045 r6 pow0 norm0 actual 3.716045
+ dist 2.145046 r6 pow0 norm1 actual 3.716046
+ dist 2.152342 r10 pow0 norm0 actual 3.723342
+ dist 2.152343 r10 pow0 norm1 actual 3.723343
+ dist 2.159137 r8 pow0 norm1 actual 3.730137
+ dist 2.159140 r8 pow0 norm0 actual 3.730140
+ dist 2.185305 r1 pow0.5 norm1 actual 3.756305
+ dist 2.185305 r1 pow0 norm0 actual 3.756305
+
+ 17.self_attn.o_proj.weight target 1.461
+ dist 1.996907 r1 pow0 norm1 actual 3.457907
+ dist 1.996908 r1 pow1 norm1 actual 3.457908
+ dist 1.996908 r1 pow0 norm0 actual 3.457908
+ dist 1.996908 r1 pow0.5 norm0 actual 3.457908
+ dist 1.996908 r1 pow0.5 norm1 actual 3.457908
+ dist 1.996909 r1 pow1 norm0 actual 3.457909
+ dist 2.000310 r16 pow0 norm0 actual 3.461310
+ dist 2.000311 r16 pow0 norm1 actual 3.461311
+ dist 2.001936 r12 pow0 norm1 actual 3.462936
+ dist 2.001937 r12 pow0 norm0 actual 3.462937
+ dist 2.004980 r10 pow0 norm0 actual 3.465980
+ dist 2.004981 r10 pow0 norm1 actual 3.465981
+
+ 18.self_attn.o_proj.weight target 1.287
+ dist 1.647113 r1 pow1 norm0 actual 2.934113
+ dist 1.647113 r1 pow0 norm0 actual 2.934113
+ dist 1.647113 r1 pow0 norm1 actual 2.934113
+ dist 1.647114 r1 pow0.5 norm0 actual 2.934114
+ dist 1.647114 r1 pow0.5 norm1 actual 2.934114
+ dist 1.647115 r1 pow1 norm1 actual 2.934115
+ dist 1.771157 r10 pow0 norm0 actual 3.058157
+ dist 1.771157 r10 pow0 norm1 actual 3.058157
+ dist 1.772253 r8 pow0 norm1 actual 3.059253
+ dist 1.772254 r8 pow0 norm0 actual 3.059254
+ dist 1.772394 r5 pow0 norm0 actual 3.059394
+ dist 1.772394 r5 pow0 norm1 actual 3.059394
+
+ 25.self_attn.v_proj.weight target 1.402
+ dist 1.863365 r1 pow1 norm1 actual 3.265365
+ dist 1.863366 r1 pow0 norm1 actual 3.265366
+ dist 1.863366 r1 pow0 norm0 actual 3.265366
+ dist 1.863366 r1 pow0.5 norm1 actual 3.265366
+ dist 1.863367 r1 pow0.5 norm0 actual 3.265367
+ dist 1.863368 r1 pow1 norm0 actual 3.265368
+ dist 1.921437 r6 pow0 norm0 actual 3.323437
+ dist 1.921437 r6 pow0 norm1 actual 3.323437
+ dist 1.927417 r8 pow0 norm1 actual 3.329417
+ di
+
+LOG 17 len 2318
+PER TENSOR BEST
+1.mlp.up_proj.weight target 1.743 []
+2.mlp.up_proj.weight target 1.571 []
+17.self_attn.o_proj.weight target 1.461 []
+18.self_attn.o_proj.weight target 1.287 []
+25.self_attn.v_proj.weight target 1.402 []
+29.self_attn.v_proj.weight target 1.224 []
+30.self_attn.v_proj.weight target 1.336 []
+35.mlp.down_proj.weight target 1.165 []
+
+GLOBAL BEST
+rmse 1.90350 max 2.46472 r1 pow0.5 nFalse [4.2077 3.7563 3.4579 2.9341 3.2654 2.7299 3.0833 2.7906]
+rmse 1.90350 max 2.46472 r1 pow1 nFalse [4.2077 3.7563 3.4579 2.9341 3.2654 2.7299 3.0833 2.7906]
+rmse 1.90350 max 2.46472 r1 pow0 nTrue [4.2077 3.7563 3.4579 2.9341 3.2654 2.7299 3.0833 2.7906]
+rmse 1.90350 max 2.46472 r1 pow0 nFalse [4.2077 3.7563 3.4579 2.9341 3.2654 2.7299 3.0833 2.7906]
+rmse 1.90351 max 2.46472 r1 pow1 nTrue [4.2077 3.7563 3.4579 2.9341 3.2654 2.7299 3.0833 2.7906]
+rmse 1.90351 max 2.46472 r1 pow0.5 nTrue [4.2077 3.7563 3.4579 2.9341 3.2654 2.7299 3.0833 2.7906]
+rmse 1.92969 max 2.36802 r16 pow0 nFalse [4.111  3.7061 3.4613 3.06   3.331  2.875  3.1837 2.7829]
+rmse 1.92969 max 2.36802 r16 pow0 nTrue [4.111  3.7061 3.4613 3.06   3.331  2.875  3.1837 2.7829]
+rmse 1.93349 max 2.39456 r12 pow0 nTrue [4.1376 3.6901 3.4629 3.0613 3.3297 2.8917 3.1852 2.7805]
+rmse 1.93349 max 2.39456 r12 pow0 nFalse [4.1376 3.6901 3.4629 3.0613 3.3297 2.8917 3.1852 2.7805]
+rmse 1.94009 max 2.39603 r10 pow0 nFalse [4.139  3.7233 3.466  3.0582 3.3323 2.8982 3.1864 2.7861]
+rmse 1.94009 max 2.39603 r10 pow0 nTrue [4.139  3.7233 3.466  3.0582 3.3323 2.8982 3.1864 2.7861]
+rmse 1.94249 max 2.41265 r8 pow0 nTrue [4.1556 3.7301 3.4662 3.0593 3.3294 2.8946 3.1835 2.7844]
+rmse 1.94249 max 2.41265 r8 pow0 nFalse [4.1556 3.7301 3.4662 3.0593 3.3294 2.8946 3.1835 2.7844]
+rmse 1.94688 max 2.41898 r6 pow0 nTrue [4.162  3.7161 3.4937 3.0727 3.3234 2.9065 3.1761 2.7901]
+rmse 1.94688 max 2.41898 r6 pow0 nFalse [4.162  3.716  3.4937 3.0727 3.3234 2.9065 3.1761 2.7901]
+rmse 1.96768 max 2.45671 r5 pow0 nTrue [4.1997 3.7785 3.4997 3.0594 3.3347 2.9325 3.1978 2.7919]
+rmse 1.96768 max 2.45671 r5 pow0 nFalse [4.1997 3.7785 3.4997 3.0594 3.3347 2.9325 3.1978 2.7919]
+rmse 1.98163 max 2.45231 r4 pow0 nTrue [4.1953 3.7702 3.4901 3.0984 3.3797 2.9646 3.2076 2.8148]
+rmse 1.98163 max 2.45231 r4 pow0 nFalse [4.1953 3.7702 3.4901 3.0984 3.3797 2.9646 3.2076 2.8148]
+
+
+LOG 18 len 3880
+WORK none
+ZOO_INFO
+v2_random {'description': 'SFT on worked JSON responses (derivation-first), 13 languages, 3M tokens, one epoch, LoRA r16 alpha32, lr 1e-4; training rows sampled uniformly over the views of the training problems; seed 42', 'r': 16, 'lora_alpha': 32}
+v2_random_s1 {'description': 'SFT on worked JSON responses (derivation-first), 13 languages, 3M tokens, one epoch, LoRA r16 alpha32, lr 1e-4; training rows sampled uniformly over the views of the training problems; seed 1', 'r': 16, 'lora_alpha': 32}
+v2_random_s2 {'description': 'SFT on worked JSON responses (derivation-first), 13 languages, 3M tokens, one epoch, LoRA r16 alpha32, lr 1e-4; training rows sampled uniformly over the views of the training problems; seed 2', 'r': 16, 'lora_alpha': 32}
+v2_mined {'description': "SFT on worked JSON responses (derivation-first), 13 languages, 3M tokens, one epoch, LoRA r16 alpha32, lr 1e-4; training rows weighted toward the base model's own verified errors; seed 42", 'r': 16, 'lora_alpha': 32}
+v2_mined_s1 {'description': "SFT on worked JSON responses (derivation-first), 13 languages, 3M tokens, one epoch, LoRA r16 alpha32, lr 1e-4; training rows weighted toward the base model's own verified errors; seed 1", 'r': 16, 'lora_alpha': 32}
+v2_mined_s2 {'description': "SFT on worked JSON responses (derivation-first), 13 languages, 3M tokens, one epoch, LoRA r16 alpha32, lr 1e-4; training rows weighted toward the base model's own verified errors; seed 2", 'r': 16, 'lora_alpha': 32}
+v2_translated {'description': 'SFT on worked JSON responses (derivation-first), 13 languages, 3M tokens, one epoch, LoRA r16 alpha32, lr 1e-4; training rows from the base view only (no paraphrase/distractor/boundary/counterfactual views); seed 42', 'r': 16, 'lora_alpha': 32}
+v2_no_counterfactual {'description': 'SFT on worked JSON responses (derivation-first), 13 languages, 3M tokens, one epoch, LoRA r16 alpha32, lr 1e-4; ablation: like random but without the counterfactual views; seed 42', 'r': 16, 'lora_alpha': 32}
+v3_random {'description': 'status-diverse training data (many more needs_clarification / infeasible / unbounded rows) on top of the v2 recipe; training rows sampled uniformly over the views of the training problems; seed 42', 'r': 16, 'lora_alpha': 32}
+v3_mined {'description': "status-diverse training data (many more needs_clarification / infeasible / unbounded rows) on top of the v2 recipe; training rows weighted toward the base model's own verified errors; seed 42", 'r': 16, 'lora_alpha': 32}
+v4c_8b_s1 {'description': 'mixture: 50% task JSON rows (mined curriculum), 25% the same solved problems written as prose, 25% verified multilingual GSM8K solutions (from a larger teacher); seed 1', 'r': 16, 'lora_alpha': 32}
+v4c_8b_s2 {'description': 'mixture: 50% task JSON
+
+LOG 19 len 3561
+model.layers.1.mlp.up_proj.weight {'rank8_energy': 0.9124642610549927, 'rel_strength3_pct': 1.7608115449547768, 'rel_strength1_pct': 0.586937228217721, 'singvals': [1.8994402885437012, 0.7466241717338562, 0.38588079810142517, 0.3183271288871765, 0.31079477071762085, 0.28510260581970215, 0.23964059352874756, 0.20986463129520416, 0.18931540846824646, 0.17313392460346222], 'shape': [12288, 4096], 'base_rel_pct': 0.6115454226498219}
+model.layers.2.mlp.up_proj.weight {'rank8_energy': 0.9131439924240112, 'rel_strength3_pct': 1.58870629966259, 'rel_strength1_pct': 0.5295687355101109, 'singvals': [1.9062578678131104, 0.6108385920524597, 0.3132091760635376, 0.28326714038848877, 0.2573014497756958, 0.25151729583740234, 0.20993976294994354, 0.1855347752571106, 0.16083300113677979, 0.14010266959667206], 'shape': [12288, 4096], 'base_rel_pct': 0.5516386493413439}
+model.layers.17.self_attn.o_proj.weight {'rank8_energy': 0.8791728019714355, 'rel_strength3_pct': 1.460556499660015, 'rel_strength1_pct': 0.4868521820753813, 'singvals': [1.8543950319290161, 0.4633127748966217, 0.3056008517742157, 0.24755024909973145, 0.2230226844549179, 0.19304712116718292, 0.16977520287036896, 0.14983533322811127, 0.14003238081932068, 0.12642261385917664], 'shape': [4096, 4096], 'base_rel_pct': 0.5186834653781475}
+model.layers.18.self_attn.o_proj.weight {'rank8_energy': 0.8454915881156921, 'rel_strength3_pct': 1.2740112841129303, 'rel_strength1_pct': 0.42467042803764343, 'singvals': [1.6570625305175781, 0.4593897759914398, 0.3749249279499054, 0.2643519639968872, 0.22940179705619812, 0.21429060399532318, 0.170740008354187, 0.16601091623306274, 0.13985441625118256, 0.12466084212064743], 'shape': [4096, 4096], 'base_rel_pct': 0.46146052111549535}
+model.layers.25.self_attn.v_proj.weight {'rank8_energy': 0.8979616165161133, 'rel_strength3_pct': 1.4033920131623745, 'rel_strength1_pct': 0.4677973687648773, 'singvals': [0.8474867939949036, 0.36601942777633667, 0.1896737664937973, 0.1487240344285965, 0.11318495869636536,
+[output cut at 10,000 characters]
+
+[forward passes used: 0 of 3; Python runs used: 63 of 300]

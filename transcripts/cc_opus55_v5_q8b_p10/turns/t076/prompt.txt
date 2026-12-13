@@ -1,0 +1,7 @@
+Output of your code (Python run 66 of 300, 0.3 s):
+first-key 258 Counter({np.str_('tgt'): 256, np.str_('rand'): 1, np.str_('neg_rand'): 1})
+'W. Missing facts: null.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n{\n  "'
+[('\'solved",\\n  "\'', 299), ('\'ts": {\\n    "\'', 127), ('\'lanation": "\'', 41), ('\'cation",\\n  "\'', 34), ('\'er": {\\n    "\'', 30), ('\'atical",\\n  "\'', 21), ('\'": "en",\\n  "\'', 20), ('\'": "zh",\\n  "\'', 18), ('\'hours.",\\n  "\'', 16), ('\' km/h.",\\n  "\'', 13), ('\'gasto.",\\n  "\'', 12), ('\'pesos.",\\n  "\'', 11)]
+
+
+[forward passes used: 8 of 10; Python runs used: 66 of 300]

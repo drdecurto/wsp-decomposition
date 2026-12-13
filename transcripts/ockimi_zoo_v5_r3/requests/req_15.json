@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Analyze per-token paired states: identify neurons and residual directions active at the answer-value decision point.\nimport json, os, numpy as np, torch, glob\nf4=work+'/fwd_4'\nmeta=json.load(open(f4+'/meta.json'))\nprint('meta',str(meta)[:1800])\nfor fn in sorted(glob.glob(f4+'/*.npy')):\n    a=np.load(fn,mmap_mode='r');print(os.path.basename(fn),a.shape,a.dtype)\nlp=np.load(f4+'/token_logprobs.npy')\nprint('paired gold minus failing token logprob',[(selected[i]['id'],round(float(np.nansum(lp[2*i+1])-np.nansum(lp[2*i])),2),int(np.isfinite(lp[2*i]).sum()),int(np.isfinite(lp[2*i+1]).sum())) for i in range(8)])\n# meta offsets or infer via non-padded first dimension\nh35=np.load(f4+'/hidden_L35.npy',mmap_mode='r');h36=np.load(f4+'/hidden_L36.npy',mmap_mode='r');act=np.load(f4+'/mlp_act_L35.npy',mmap_mode='r')\nprint('nan fractions',np.isnan(h35).mean(),np.isnan(act).mean())\n",
+ "py_run": 11,
+ "turn": 17
+}

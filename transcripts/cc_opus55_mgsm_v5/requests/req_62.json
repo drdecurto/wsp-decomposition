@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# List work folder to find pass-6 outputs\nimport os\nW='runs/cc_opus55_mgsm_v5/work'\nprint(os.getcwd()); print(sorted(os.listdir(W)) if os.path.exists(W) else 'no W')\n",
+ "py_run": 56,
+ "turn": 62
+}

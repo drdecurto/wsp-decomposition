@@ -1,0 +1,11 @@
+Output of your code (Python run 61 of 300, 0.6 s):
+render consts (None, '', '<|im_start|>', 'role', '\n', 'content', '<|im_end|>\n', '<|im_start|>assistant\n')
+base start '<|im_start|>system\nEbatzi problema adierazitako hipotesiekin. Itzuli JSON bakarrik status, answer, facts eta explanation gakoekin. Kopiatu interpretatutako datuak facts eremuan. Erabili kate arrazional zehatzak zenbakietarako. Funtsezko informazioa falta bada, erabili needs_clarification; soluzio bideragarririk ez badago, infeasible; helburuak maximo finiturik ez badu, unbounded. Bestela erabili solved. Azaldu laburki euskaraz. Falta diren datuak ? ikurrarekin adierazten dira. status solved ez b' tokens 285
+row prompt roles [('system', 510), ('user', 303)]
+meta2 full {'n_texts': 12, 'n_tokens': [354, 309, 361, 372, 273, 280, 262, 296, 244, 237, 272, 302], 'pool': 'all', 'files': ['token_logprobs.npy', 'topk_ids.npy', 'topk_logprobs.npy', 'hidden_L0.npy', 'hidden_L4.npy', 'hidden_L8.npy', 'hidden_L12.npy', 'hidden_L16.npy', 'hidden_L20.npy', 'hidden_L24.npy', 'hidden_L28.npy', 'hidden_L32.npy', 'hidden_L34.npy', 'hidden_L35.npy', 'hidden_L36.npy', 'mlp_act_L16.npy', 'mlp_act_L20.npy', 'mlp_act_L24.npy', 'mlp_act_L28.npy', 'mlp_act_L32.npy', 'mlp_act_L34.npy', 'mlp_act_L35.npy'], 'note': 'token_logprobs[i, t] = log p(token t+1 | tokens <= t) (length n-1); topk_*[i, t] = top-k next tokens after position t, for every position t < n incl. the last; right-padded'}
+item 0 json hits [(161, "' explanation'", -0.96), (248, "' status'", -0.06), (288, "'{\\n'", -0.0), (289, "'status'", -0.0), (302, "'facts'", -0.0), (330, "'facts'", -0.01), (347, "'status'", -0.0)]
+item 1 json hits [(116, "' explanation'", -1.19), (138, "' facts'", -2.03), (205, "' status'", -0.16), (212, "' facts'", -0.29), (245, "'{\\n'", -0.0), (246, "'status'", 0.0), (272, "'facts'", -0.01), (288, "'facts'", -0.0), (302, "'status'", 0.0)]
+item 2 json hits [(164, "' answer'", -0.15), (262, "' status'", -0.42), (265, "' answer'", -0.52), (298, "'{\\n'", -0.0), (299, "'status'", 0.0), (312, "'facts'", -0.16), (339, "'facts'", -0.02), (354, "'status'", -0.0)]
+
+
+[forward passes used: 8 of 10; Python runs used: 61 of 300]

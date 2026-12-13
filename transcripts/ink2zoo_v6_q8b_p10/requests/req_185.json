@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Inspect work artifacts: gen results and edited folder\nimport json, os\nwd = '.'\nprint(os.listdir('edited'))\nfor f in ['gen_1.jsonl','gen_2_original.jsonl']:\n    try:\n        with open(f) as fh:\n            lines = fh.readlines()\n        print(f, len(lines))\n    except Exception as e:\n        print(f, 'ERR', e)\n",
+ "py_run": 183,
+ "turn": 214
+}

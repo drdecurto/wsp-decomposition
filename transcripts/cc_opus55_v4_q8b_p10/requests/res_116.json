@@ -1,0 +1,102 @@
+{
+ "ok": true,
+ "summary": {
+  "type": "generate",
+  "pass": 9,
+  "edited_tensors": [
+   "model.layers.28.mlp.down_proj.weight",
+   "model.layers.30.mlp.down_proj.weight"
+  ],
+  "original": {
+   "n": 512,
+   "accuracy": 0.0977,
+   "standard_error": 0.0131,
+   "by_language": {
+    "ar": 0.053,
+    "ca": 0.0,
+    "de": 0.16,
+    "en": 0.122,
+    "es": 0.082,
+    "eu": 0.0,
+    "fr": 0.172,
+    "it": 0.042,
+    "lb": 0.0,
+    "pt": 0.196,
+    "ru": 0.273,
+    "zh-cn": 0.029,
+    "zh-tw": 0.086
+   },
+   "by_view": {
+    "base": 0.062,
+    "boundary": 0.25,
+    "context_academic": 0.062,
+    "context_business": 0.094,
+    "counterfactual": 0.062,
+    "distractor": 0.078,
+    "expansion": 0.078,
+    "paraphrase": 0.094
+   },
+   "mean_completion_tokens": 176.2,
+   "share_cut_at_max_tokens": 0.0352,
+   "failures": {
+    "wrong_answer": 348,
+    "cut_at_max_tokens": 18,
+    "wrong_facts": 65,
+    "wrong_status": 24,
+    "wrong_schema": 1,
+    "invalid_json": 6
+   },
+   "file": "$WSP_ROOT/wsp/runs/cc_opus55_v4_q8b_p10/work/gen_9_original.jsonl"
+  },
+  "edited": {
+   "n": 512,
+   "accuracy": 0.1348,
+   "standard_error": 0.0151,
+   "by_language": {
+    "ar": 0.053,
+    "ca": 0.0,
+    "de": 0.16,
+    "en": 0.122,
+    "es": 0.213,
+    "eu": 0.03,
+    "fr": 0.172,
+    "it": 0.042,
+    "lb": 0.029,
+    "pt": 0.196,
+    "ru": 0.545,
+    "zh-cn": 0.086,
+    "zh-tw": 0.114
+   },
+   "by_view": {
+    "base": 0.094,
+    "boundary": 0.328,
+    "context_academic": 0.094,
+    "context_business": 0.125,
+    "counterfactual": 0.109,
+    "distractor": 0.109,
+    "expansion": 0.109,
+    "paraphrase": 0.109
+   },
+   "mean_completion_tokens": 171.1,
+   "share_cut_at_max_tokens": 0.0215,
+   "failures": {
+    "wrong_answer": 344,
+    "cut_at_max_tokens": 11,
+    "wrong_facts": 58,
+    "wrong_status": 22,
+    "wrong_schema": 1,
+    "invalid_json": 7
+   },
+   "file": "$WSP_ROOT/wsp/runs/cc_opus55_v4_q8b_p10/work/gen_9_edited.jsonl"
+  },
+  "paired": {
+   "n": 512,
+   "difference_edited_minus_original": 0.0371,
+   "standard_error": 0.0084,
+   "wrong_to_right": 19,
+   "right_to_wrong": 0
+  }
+ },
+ "type": "forward",
+ "seconds": 67.2
+}

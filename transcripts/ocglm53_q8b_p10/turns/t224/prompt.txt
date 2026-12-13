@@ -1,0 +1,42 @@
+Output of your code (Python run 193 of 300, 0.9 s):
+variant H n 59 {('frac', True): 6, ('dec', True): 7, ('dec', False): 33, ('int', True): 2, ('int', False): 9, 'unparse': 1, ('other', False): 1} | expl has /: 25 | ans appears in expl: 13
+variant E n 59 {('frac', True): 3, ('dec', False): 39, ('int', True): 2, ('dec', True): 8, ('int', False): 6, 'unparse': 1} | expl has /: 31 | ans appears in expl: 13
+===== H correct samples
+--- H OK fam=affine gold=29002/3
+    { |   "status": "solved", |   "explanation": "????????? a*x = b ???? x = b/a??? a = 3?b = 29002??? x = 29002/3?", |   "facts": { |     "a": 3, |     "b": 29002 |   }, |   "answer": { |     "x": "29002/3" |   } | }
+--- H OK fam=affine gold=93931/33
+    { |   "status": "solved", |   "explanation": "???? a*x = b??? a = 33?b = 93931??? x = b / a = 93931 / 33?", |   "facts": { |     "a": 33, |     "b": 93931 |   }, |   "answer": { |     "x": "93931/33" |   } | }
+--- H OK fam=affine gold=2811/2
+    { |   "status": "solved", |   "explanation": "Die Gleichung a*x = b kann eindeutig gel?st werden, da a ? 0. Der Wert von x ist b geteilt durch a.", |   "facts": { |     "a": "44", |     "b": "61842" |   }, |   "answer": { |     "x": "1405.5" |   } | }
+--- H OK fam=affine gold=845
+    { |   "status": "solved", |   "explanation": "The equation a*x = b can be solved for x by dividing both sides by a, assuming a is not zero. Here, a = 30 and b = 25350, so x = b / a = 25350 / 30 = 845.", |   "facts": { |     "a": 30, |     "b": 25350 |   }, |   "answer": { |     "x": "845" |   } | }
+===== H wrong samples
+--- H WRONG fam=affine gold=62931/23
+    { |   "status": "solved", |   "explanation": "Die Gleichung a*x = b kann eindeutig gel?st werden, da a ? 0. Der Wert von x ist b geteilt durch a.", |   "facts": { |     "a": "23", |     "b": "62931" |   }, |   "answer": { |     "x": "2736.1304347826086" |   } | }
+--- H WRONG fam=affine gold=62931/23
+    { |   "status": "solved", |   "explanation": "Die Gleichung a*x = b kann eindeutig gel?st werden, da a ? 0. Der Wert von x ist b/a.", |   "facts": { |     "a": "23", |     "b": "62931" |   }, |   "answer": { |     "x": "2736.1304347826086" |   } | }
+--- H WRONG fam=energy gold=1607/2
+    { |   "status": "solved", |   "explanation": "?? ???? ??? ??????? ???????? ???????? ????? ?????? ????????? ????? ?????????? ??????? ?????????. ????? = (????? ? ??????) / ??????.", |   "facts": { |     "capacity_wh": "16070", |     "watts": "16", |     "efficiency": "4/5" |   }, |   "answer": { |     "hours": "4017.5" |   } | }
+--- H WRONG fam=energy gold=73564/235
+    { |   "status": "solved", |   "explanation": "??????????????????????????????????????????????????????????????", |   "facts": { |     "capacity_wh": "18391", |     "watts": "47", |     "efficiency": "4/5" |   }, |   "answer": { |     "hours": "1584" |   } | }
+keypos_A n=20 tail='>\n\n{\n  "status": "solved",\n  "'
+    [('answer', 20, 0.0), ('facts', 20, -21.0), ('ans', 20, -19.5), (' answer', 20, -20.8), ('ex', 20, -22.0), ('answers', 20, -23.8), ('-answer', 20, -28.3), ('(answer', 20, -28.0)]
+keypos_E n=20 tail='>\n\n{\n  "status": "solved",\n  "'
+    [('facts', 20, 0.0), ('ex', 20, -15.5), ('answer', 20, -15.8), ('f', 20, -20.4), ('fact', 20, -20.1), (' facts', 20, -22.0), ('faces', 20, -24.2), ('F', 20, -23.8)]
+keypos_H n=20 tail='>\n\n{\n  "status": "solved",\n  "'
+    [('ex', 20, 0.0), ('answer', 20, -16.8), ('expl', 20, -20.2), ('explain', 20, -21.0), (' explanation', 20, -21.5), ('facts', 20, -21.2), ('explained', 20, -25.9), ('??', 20, -27.4)]
+keypos_A2 n=10 tail='>\n\n{\n  "status": "solved",\n  "'
+    [('answer', 10, -0.0), ('x', 10, -5.0), ('ans', 10, -17.5), ('facts', 10, -16.5), (' answer', 10, -20.3), ('ex', 10, -22.5), ('answers', 10, -19.8), ('Answer', 10, -24.8)]
+keypos4_E n=12 tail='l\'equazione 0*x = 29001.",\n  "'
+    [('answer', 12, 0.0), ('x', 12, -10.8), ('ans', 12, -19.8), (' answer', 12, -23.0), ('answers', 12, -24.0), ('(answer', 12, -27.6), ('.answer', 12, -27.4), ('solution', 12, -26.2)]
+'answer' [9217] ['answer']
+'explanation' [327, 35890] ['ex', 'planation']
+'facts' [68053] ['facts']
+'"answer' [1, 9217] ['"', 'answer']
+'"explanation' [1, 327, 35890] ['"', 'ex', 'planation']
+'"facts' [1, 68053] ['"', 'facts']
+'\n  "' [198, 220, 330] ['\n', ' ', ' "']
+'  "' [220, 330] [' ', ' "']
+
+
+[forward passes used: 5 of 10; Python runs used: 193 of 300]

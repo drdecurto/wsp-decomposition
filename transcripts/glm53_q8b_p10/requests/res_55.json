@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "First item keys: ['completion_tokens', 'correct', 'expected_status', 'failure', 'family', 'finish_reason', 'group_id', 'id', 'language', 'response', 'view']\n\nFirst item (shortened):\n  id: '754cdeaed3841a588215f2b9'\n  group_id: 'b74cd3308c929bba37faa66a'\n  language: 'ca'\n  view: 'distractor'\n  family: 'rate'\n  expected_status: 'solved'\n  correct: True\n  failure: None\n  finish_reason: 'stop'\n  completion_tokens: 121\n  response: '{\n  \"status\": \"solved\",\n  \"answer\": {\n    \"speed_kmh\": \"1571\"\n  },\n  \"facts\": {\n    \"distance_km\": \"...'\n",
+ "seconds": 0.6
+}

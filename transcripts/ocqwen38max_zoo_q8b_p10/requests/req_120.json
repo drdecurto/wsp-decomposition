@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: reconstruct current state from work folder and edits before spending remaining forward passes.\nimport os, json, glob, torch, numpy as np, pandas as pd\nwork = '$WSP_ROOT/wsp/runs/ocqwen38max_zoo_q8b_p10/work'\nprint('files', sorted(os.listdir(work))[:100])\nnotes = os.path.join(work,'notes.md')\nprint('notes exists', os.path.exists(notes))\nif os.path.exists(notes):\n    print(open(notes).read()[:3000])\n# list generation files\nfor p in sorted(glob.glob(work+'/gen_*.jsonl')):\n    print(p, os.path.getsize(p))\n",
+ "py_run": 112,
+ "turn": 121
+}

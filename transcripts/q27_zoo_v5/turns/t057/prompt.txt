@@ -1,0 +1,21 @@
+Output of your code (Python run 48 of 300, 0.9 s):
+== WRONG_STATUS confusion (expected -> model) ==
+  expected=infeasible -> {'solved': 1, 'unbounded': 9}
+  expected=needs_clarification -> {'solved': 3}
+  expected=unbounded -> {'solved': 8}
+  expected=solved -> {'needs_clarification': 6}
+
+expected_status by view: {'base': {'solved': 51, None: 1}, 'paraphrase': {None: 2, 'solved': 50}, 'distractor': {'solved': 50, None: 2}, 'context_academic': {'solved': 51, None: 1}, 'context_business': {'solved': 52}, 'expansion': {'solved': 50, None: 2}, 'boundary': {'infeasible': 11, 'needs_clarification': 33, 'unbounded': 8}, 'counterfactual': {'solved': 52}}
+
+model status by view:
+  base               {'solved': 49, 'needs_clarification': 2, '<unparse>': 1}
+  boundary           {'solved': 12, 'needs_clarification': 30, 'unbounded': 9, 'infeasible': 1}
+  context_academic   {'solved': 51, '<unparse>': 1}
+  context_business   {'solved': 49, 'needs_clarification': 3}
+  counterfactual     {'solved': 52}
+  distractor         {'solved': 49, 'needs_clarification': 1, '<unparse>': 2}
+  expansion          {'solved': 50, '<unparse>': 2}
+  paraphrase         {'<unparse>': 2, 'solved': 50}
+
+
+[forward passes used: 6 of 10; Python runs used: 48 of 300]

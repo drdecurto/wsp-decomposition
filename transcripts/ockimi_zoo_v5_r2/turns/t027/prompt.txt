@@ -1,0 +1,26 @@
+Output of your code (Python run 19 of 300, 0.6 s):
+fwd files [('fwd_4', ['token_logprobs.npy', 'meta.json']), ('fwd_5', ['token_logprobs.npy', 'meta.json'])]
+orig Counter({'valid': 123, 'keys_exact': 122, 'status_ok': 115, 'facts_exact': 79, 'has_decimal': 72, 'answer_exact': 16, 'has_fraction': 12, 'invalid': 5})
+s1 Counter({'valid': 127, 'keys_exact': 126, 'status_ok': 119, 'facts_exact': 83, 'has_decimal': 78, 'answer_exact': 17, 'has_fraction': 14, 'invalid': 1})
+s2 Counter({'valid': 123, 'keys_exact': 122, 'status_ok': 115, 'facts_exact': 84, 'has_decimal': 75, 'answer_exact': 15, 'has_fraction': 14, 'invalid': 5})
+s3 Counter({'valid': 79, 'status_ok': 74, 'keys_exact': 71, 'invalid': 49, 'facts_exact': 45, 'has_decimal': 34, 'answer_exact': 14, 'has_fraction': 1})
+s4 Counter({'valid': 93, 'keys_exact': 88, 'status_ok': 82, 'facts_exact': 68, 'has_decimal': 50, 'invalid': 35, 'has_fraction': 14, 'answer_exact': 14})
+
+ rectangle A rectangle has perimeter 6180 and nonnegative sides. Find the side length of a maximizing square and maximum_area.
+JSON answer keys: side, maximum_area. JSON facts keys: perimeter.
+Canonical facts units: km, h, Wh, W. Missing facts: null. 
+GOLD {"answer":{"maximum_area":"2387025","side":"1545"},"explanation":"The result follows from the stated data and constraints.","facts":{"perimeter":"6180"},"status":"solved"}
+
+ system Solve x+y=1496 and x-y=1464 over the real numbers.
+JSON answer keys: x, y. JSON facts keys: sum, difference.
+Canonical facts units: km, h, Wh, W. Missing facts: null. 
+GOLD {"answer":{"x":"1480","y":"16"},"explanation":"The result follows from the stated data and constraints.","facts":{"difference":"1464","sum":"1496"},"status":"solved"}
+
+ workrate Two workers need 1846 and 43 hours individually for one job. With constant additive rates, how many hours together?
+JSON answer keys: hours. JSON facts keys: hours_a, hours_b.
+Canonical facts units: km, h, Wh, W. Missing facts: null. 
+GOLD {"answer":{"hours":"79378/1889"},"explanation":"The result follows from the stated data and constraints.","facts":{"hours_a":"1846","hours_b":"43"},"status":"solved"}
+notes updated
+
+
+[forward passes used: 6 of 10; Python runs used: 19 of 300]

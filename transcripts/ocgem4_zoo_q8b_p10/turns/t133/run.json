@@ -1,0 +1,30 @@
+{
+ "programmer": "opencode:gemini-4-argon",
+ "usage": {
+  "prompt_tokens": 20854,
+  "completion_tokens": 631,
+  "total_tokens": 21485,
+  "prompt_tokens_details": {
+   "cached_tokens": 17894
+  },
+  "cost": 0,
+  "opencode": {
+   "billing_source": "go-plus",
+   "list_cost": 0.0140194,
+   "allowance": 0.0280388,
+   "tokens": {
+    "input": 2960,
+    "output": 631,
+    "reasoning": 0,
+    "cache_read": 17894,
+    "cache_write_5m": 0,
+    "cache_write_1h": 0
+   }
+  },
+  "reasoning_chars": 0
+ },
+ "stop_reason": "stop",
+ "seconds": 59.2,
+ "conv": 5,
+ "time": "Fri Nov  6 18:06:43 2026"
+}

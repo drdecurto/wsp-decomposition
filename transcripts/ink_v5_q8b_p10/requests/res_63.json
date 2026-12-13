@@ -1,0 +1,7 @@
+{
+ "ok": false,
+ "error": "KeyError: 't'",
+ "trace": "Traceback (most recent call last):\n  File \"$WSP_ROOT/wsp/h/node.py\", line 559, in main\n    res = {\"ok\": True, \"summary\": fwd.generate(k, spec)}\n                                  ^^^^^^^^^^^^^^^^^^^^^\n  File \"$WSP_ROOT/wsp/h/node.py\", line 395, in generate\n    ckpt = self.model_dir if m == \"original\" else build_edited_ckpt(self.run, self.model_dir, self.work, key)\n                                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"$WSP_ROOT/wsp/h/node.py\", line 170, in build_edited_ckpt\n    e = load_file(str(work / \"edited\" / f\"{n}.safetensors\"))[\"t\"].float()\n        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^\nKeyError: 't'\n",
+ "type": "forward",
+ "seconds": 0.0
+}

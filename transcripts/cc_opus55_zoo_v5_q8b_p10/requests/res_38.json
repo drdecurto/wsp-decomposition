@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "<class 'list'> 461\n[{'id': '8677c8757615932fcb361c4e', 'completion': '{\\n  \"status\": \"solved\",\\n  \"answer\": {\\n    \"x\":'}, {'id': '113bb49a2181e091b75793b0', 'completion': '{\\n  \"status\": \"solved\",\\n  \"answer\": {\\n    \"hours\":'}]\n(461, 348, 10)\n",
+ "seconds": 0.6
+}

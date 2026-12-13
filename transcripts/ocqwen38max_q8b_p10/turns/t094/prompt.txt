@@ -1,0 +1,46 @@
+Output of your code (Python run 87 of 300, 0.6 s):
+# Notes
+
+## gen_1 (original, 512 practice problems)
+accuracy 15.0% (77/512). Failures: wrong_answer 319, wrong_facts 71, wrong_status 31, cut_at_max_tokens 9, invalid_json 3, wrong_schema 2.
+By family: product 0/77, variance 0/90, mean 0/76, energy 8/84, rate 30/94, affine 39/91.
+By view worst: context_academic .05; boundary .188 best-ish. Languages eu/lb/ca worst.
+
+## Failure mechanics
+1. wrong_answer: model outputs decimals/ints/typed numbers instead of exact fraction strings.
+   - value formats among wrong answers: decimal_string 200, int_string 115, number_typed 65, fraction_string 7.
+   - Most are numerically far from gold (true math errors), but 45 value instances are numerically close (rounding/format).
+   - Recoverable by answer-format alone (status+facts already correct): 37 rows (rate 25, affine 12).
+2. boundary view (missing facts): gold facts use null; model writes '?' (40), omits (4), or mismatches present facts (20).
+   - 37 boundary rows would be fully correct if missing facts became null (status+answer already ok).
+3. boundary wrong_status: product real-domain should be unbounded -> model says solved (13); affine a=0,b!=0 infeasible -> unbounded (6) or solved (1); mean missing value needs_clarification -> solved (5).
+4. product family: facts['total'] written as 'x + y = N' instead of 'N'; also wrong math (x=y=S/2 or y=0 instead of x=2S/3,y=S/3). All 77 wrong.
+5. cut_at_max_tokens: 9 rows (long decimals or verbose explanation).
+
+## Resources
+- split.json: diag group_ids (98) used for diagnosis; holdout group_ids (102) reserved for confirmation.
+- fwd_2: teacher-forced 24 items (rate/affine, completions truncated to answer prefix '{"answer":{"key":"'), topk/logprobs saved.
+- fwd_3: 4 short texts probing JSON-ending tokens.
+- Test families: journey/average speed, integer production planning, compound interest (not in practice). Edits must transfer: prefer mechanism-level fixes (fraction format, boundary null/status, JSON contract).
+
+## Edit plan
+A. Fraction format: boost '/' relative to '.' at answer-value positions via targeted MLP down_proj edit using lm_head direction d = W['/']-W['.']; find context-selective neurons from mlp_act.
+B. Boundary missing facts: push null over '?' (direction W[' null']-W['?']) at facts positions; maybe status directions.
+C. Validate causally with teacher-forced logprob deltas and generation 'both' on diag, confirm on holdout.
+
+
+edited dir: []
+
+tf files sizes:
+tf_items.json list 24 [{'id': '60861f01f0b9fa9f5b4b450b', 'completion': '{"answer":{"x":"'}, {'id': 'ff15279c6ffd3f7ec6944e5d', 'completion': '{"answer":{"speed_kmh":"'}, {'id': '817094c4a6c5f792b7e9138b', 'completion': '{"answer":{"speed_kmh":"'}, {'id': '657bb607d4f823387cf73158', 'completion': '{"answer":{"x":"'}, {'i
+tf_labels.json list 24 [{'id': '60861f01f0b9fa9f5b4b450b', 'group': 'dec', 'key': 'x', 'gold_value': '62931/23', 'prefix_tail': '{"answer":{"x":"'}, {'id': 'ff15279c6ffd3f7ec6944e5d', 'group': 'dec', 'key': 'speed_kmh', 'gold_value': '11650/37', 'prefix_tail': '{"answer":{"speed_kmh":"'}, {'id': '817094c4a6c5f792b7e9138b'
+tf2_items.json list 10 [{'id': '3a2e77783abb30e6b08962a1', 'completion': '{"answer":{"speed_kmh":"'}, {'id': 'f291e8cac57d2c89af139743', 'completion': '{"answer":{"speed_kmh":"'}, {'id': '4a0372604c768453c0750133', 'completion': '{"answer":{"speed_kmh":"'}, {'id': '387748ab93d70aefb3afd105', 'completion': '{"answer":{"spe
+tf2_labels.json list 10 [{'id': '3a2e77783abb30e6b08962a1', 'group': 'frac', 'pair': "('48aef427bbc2dec7ff301044', 'distractor')", 'key': 'speed_kmh', 'gold_value': '400/31', 'language': 'zh-tw', 'family': 'rate', 'view': 'distractor'}, {'id': 'f291e8cac57d2c89af139743', 'group': 'dec', 'pair': "('48aef427bbc2dec7ff301044'
+tf3_items.json list 4 [{'id': '36d34ecd5c0c899e156128ec', 'completion': 'gold'}, {'id': '1794b7aa877f832ae07dffb0', 'completion': 'gold'}, {'id': '73d5521c59c859e83bb7ebaa', 'completion': 'gold'}, {'id': '0c803c8a2e547f3a1085718f', 'completion': 'gold'}]
+tf4_items.json list 320 [{'id': '15ff2f261941ba06a06c3d38', 'completion': '{"answer":{"hours":"5952'}, {'id': '682846bf0cd1bf39cf495567', 'completion': '{"answer":{"speed_kmh":"884'}, {'id': '909c2090355ea89312f08c78', 'completion': '{"answer":{"maximum":"9885304832/27","x":"2704/3","y":"1352'}, {'id': '5c086d9c9151531e0a8
+tf4_labels.json list 320 [{'id': '15ff2f261941ba06a06c3d38', 'class': 'slash', 'group_id': 'c67f33837aaecdcde5f23670', 'family': 'energy', 'language': 'de', 'view': 'distractor', 'target': '/', 'prefix_tail': '{"answer":{"hours":"5952'}, {'id': '682846bf0cd1bf39cf495567', 'class': 'slash', 'group_id': '4f550e063518a368be607
+tf5_items.json list 16 [{'id': '15ff2f261941ba06a06c3d38', 'completion': '{"answer":{"hours":"5952'}, {'id': '682846bf0cd1bf39cf495567', 'completion': '{"answer":{"speed_kmh":"884'}, {'id': 'cfbe0fe34a429c9c59f80465', 'completion': '{"answer":{"variance":"416774'}, {'id': 'ac53455680459ab1ffccbd03', 'completion': '{"answe
+tf5_labels.json list 16 [{'id': '15ff2f261941ba06a06c3d38', 'class': 'slash', 'group_id': 'c67f33837aaecdcde5f23670', 'family': 'energy', 'language': 'de', 'view': 'distractor', 'target': '/', 'prefix_tail': '{"answer":{"hours":"5952', 'orig_idx': 0, 'decision_row': 262}, {'id': '682846bf0cd1bf39cf495567', 'class': 'slash'
+
+
+[forward passes used: 5 of 10; Python runs used: 87 of 300]

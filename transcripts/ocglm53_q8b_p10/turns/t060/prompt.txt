@@ -1,0 +1,32 @@
+Output of your code (Python run 53 of 300, 0.9 s):
+=== family x gold-format x outcome (solved-expected, n=408) ===
+affine    frac-gold {'correct': 33, 'decimal_right': 21, 'wrong_value': 6}     | int-gold {'correct': 8}
+energy    frac-gold {'wrong_value': 55, 'unparsed': 8}                         | int-gold {'wrong_value': 5}
+mean      frac-gold {'wrong_value': 66, 'unparsed': 2}                         | int-gold {}
+product   frac-gold {'wrong_value': 48, 'unparsed': 1}                         | int-gold {'wrong_value': 18, 'unparsed': 1}
+rate      frac-gold {'correct': 21, 'decimal_right': 25, 'wrong_value': 24}    | int-gold {}
+variance  frac-gold {'wrong_value': 53, 'unparsed': 2}                         | int-gold {'wrong_value': 9, 'unparsed': 2}
+=== key orders ===
+498 ('status', 'answer', 'facts', 'explanation')
+13 <unparsed>
+1 ('status', 'answer', 'facts', 'convention')
+==========================================================================================
+AFFINE decimal_right | gold ans: {'x': '76523/9'}
+{
+  "status": "solved",
+  "answer": {
+    "x": "8502.555555555556"
+  },
+  "facts": {
+    "a": 9,
+    "b": 76523
+  },
+  "explanation": "The equation a*x = b can be solved for x by dividing both sides by a, resulting in x = b/a. Given a = 9 and b = 76523, x = 76523/9 = 8502.555555555556."
+}
+=== user message ===
+Solve a*x=b over the reals: a=9, b=76523. Return a unique x, or identify that no unique solution is determined.
+JSON answer keys: x. JSON facts keys: a, b.
+Canonical facts units: km, h, Wh, W. Missing facts: null.
+
+
+[forward passes used: 2 of 10; Python runs used: 53 of 300]

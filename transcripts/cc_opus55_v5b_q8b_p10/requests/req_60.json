@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Build TF pass 8: raw texts ending at key slots (A positive; other slots incl. explanation-first contexts as negatives)\ndef fmt_obj(d,ind='    '):\n    if not d: return '{}'\n    return '{\\n'+',\\n'.join(f'{ind}\"{k}\": \"{v}\"' if v is not None else f'{ind}\"{k}\": null' for k,v in d.items())+'\\n  }'\ncand3=[r for r in P_ if r['split']=='practice' and r['group_id'] in tuneg and r['id'] not in used and r['id'] not in set(sw) and r['id'] not in {x['id'] for x in tfp}]\nrandom.seed(8); random.shuffle(cand3); tfp8=cand3[:160]\ntexts8=[];meta8=[]\nfor r in tfp8:\n    gr=json.loads(r['gold_response']); st_=gr['status']\n    S='{\\n  \"status\": \"'+st_+'\",\\n  \"'\n    exl='explanation\": '+json.dumps(gr['explanation'],ensure_ascii=False)+',\\n  \"'\n    fac='facts\": '+fmt_obj(gr['facts'])+',\\n  \"'\n    ans='answer\": '+fmt_obj(gr['answer'])+',\\n  \"'\n    ctx={'A':S,'B':'{\\n  \"','X1':S+exl,'X2':S+exl+fac,'N3':S+ans,'N5':S+fac}\n    for c,comp in ctx.items():\n        texts8.append(chat_text(r['prompt'],comp)); meta8.append((r['id'],c,r['view'],st_))\njson.dump(texts8,open(W+'/tf8_texts.json','w')); json.dump(meta8,open(W+'/tf8_meta.json','w'))\nprint(len(texts8), sum(len(tok.encode(t).ids) for t in texts8)); print(repr(texts8[3][-200:]))\n",
+ "py_run": 53,
+ "turn": 60
+}

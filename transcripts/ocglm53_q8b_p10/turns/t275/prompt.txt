@@ -1,0 +1,15 @@
+Output of your code (Python run 239 of 300, 0.3 s):
+Traceback (most recent call last):
+  File "$WSP_ROOT/wsp/h/kernel_server.py", line 78, in run_cell
+    return _ZK[adapter]
+               ^^^^^^^^^
+  File "/apps/ACC/MINIFORGE/25.3.0-3/lib/python3.12/ast.py", line 52, in parse
+    return compile(source, filename, mode, flags,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<unknown>", line 13
+    rms=torch.sqrt((hr*hr).mean())+1e-6? 0 if False else torch.sqrt((hr*hr).mean())+1e-6
+                                       ^
+SyntaxError: invalid syntax
+
+
+[forward passes used: 6 of 10; Python runs used: 239 of 300]

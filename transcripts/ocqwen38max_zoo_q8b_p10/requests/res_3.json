@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "total rows 21671\ngroups 200\ndev groups 100 confirm groups 100\nselected 100 rows; unique groups 100\nviews: {'base': 53, 'boundary': 21, 'context_academic': 14, 'context_business': 5, 'counterfactual': 5, 'distractor': 1, 'expansion': 1}\nlangs: {'ar': 10, 'ca': 11, 'de': 7, 'en': 9, 'es': 8, 'eu': 7, 'fr': 7, 'it': 5, 'lb': 8, 'pt': 8, 'ru': 8, 'zh-cn': 8, 'zh-tw': 4}\nsaved diag_ids.json 100\n",
+ "seconds": 0.9
+}

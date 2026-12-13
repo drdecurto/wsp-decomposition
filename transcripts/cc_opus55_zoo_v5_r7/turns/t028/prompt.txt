@@ -1,0 +1,19 @@
+Output of your code (Python run 25 of 300, 0.6 s):
+600 {'miss': 300, 'pres': 300}
+issing facts: null.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+{
+  "status": "needs_clarification",
+  "answer": {},
+  "facts": {
+    "a": "1739",
+    "b": "8",
+    "c": "49",
+    "convention":
+
+
+[forward passes used: 2 of 10; Python runs used: 25 of 300]

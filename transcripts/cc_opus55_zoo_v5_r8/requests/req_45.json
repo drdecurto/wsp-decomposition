@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: if derivation-first + exact fractions raises accuracy for the ORIGINAL model, the target mechanism is the first-key/ordering decision\nr0=P_rows[dev1[0]]; print(type(r0['prompt']), str(r0['prompt'])[:200])\nsuffix=(\"\\n\\nWrite the JSON keys in this order: facts, explanation, answer, status. In explanation, compute step by step \"\n        \"with exact fractions (never decimals). In answer, give each value as an exact reduced fraction or integer string, e.g. \\\"6050/37\\\".\")\nids=dev1[:256]; prom=[]\nfor i_ in ids:\n    msgs=P_rows[i_]['prompt']; u=[m for m in msgs if m['role']=='user'][0]['content']; prom.append(u+suffix)\njson.dump(ids,open('p3_ids.json','w')); json.dump(prom,open('p3_prompts.json','w'))\nprint(prom[0][-400:])\n",
+ "py_run": 43,
+ "turn": 45
+}

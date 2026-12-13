@@ -1,0 +1,44 @@
+Output of your code (Python run 50 of 300, 0.9 s):
+
+ gen_1.jsonl n 512
+keys dict_keys(['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens', 'response'])
+correct [('False', 430), ('True', 82)]
+failure [('wrong_answer', 296), ('wrong_facts', 83), ('None', 82), ('wrong_status', 35), ('cut_at_max_tokens', 15), ('invalid_json', 1)]
+byview {'base': (17, 67), 'boundary': (14, 83), 'context_academic': (4, 46), 'context_business': (5, 55), 'counterfactual': (12, 64), 'distractor': (9, 53), 'expansion': (15, 72), 'paraphrase': (6, 46), 'units': (0, 26)}
+4 original correct 15 fails Counter({'wrong_answer': 70, 'wrong_facts': 16, None: 15, 'wrong_status': 6, 'cut_at_max_tokens': 2, 'invalid_json': 1})
+4 -1 correct 15 fails Counter({'wrong_answer': 70, 'wrong_facts': 17, None: 15, 'wrong_status': 6, 'cut_at_max_tokens': 2})
+4 0.5 correct 14 fails Counter({'wrong_answer': 70, 'wrong_facts': 17, None: 14, 'wrong_status': 7, 'cut_at_max_tokens': 2})
+4 1 correct 14 fails Counter({'wrong_answer': 64, 'wrong_facts': 15, None: 14, 'wrong_status': 7, 'wrong_schema': 7, 'cut_at_max_tokens': 3})
+4 2 correct 7 fails Counter({'wrong_schema': 63, 'wrong_answer': 30, None: 7, 'wrong_facts': 5, 'wrong_status': 2, 'cut_at_max_tokens': 2, 'invalid_json': 1})
+4 4 correct 0 fails Counter({'wrong_schema': 72, 'cut_at_max_tokens': 30, 'invalid_json': 8})
+5 original correct 15 fails Counter({'wrong_answer': 70, 'wrong_facts': 16, None: 15, 'wrong_status': 6, 'cut_at_max_tokens': 3})
+5 0.25 correct 13 fails Counter({'wrong_answer': 57, 'wrong_schema': 18, 'wrong_facts': 14, None: 13, 'wrong_status': 6, 'cut_at_max_tokens': 2})
+5 0.5 correct 0 fails Counter({'cut_at_max_tokens': 57, 'wrong_schema': 39, 'wrong_answer': 8, 'invalid_json': 3, 'wrong_facts': 2, 'wrong_status': 1})
+5 1 correct 0 fails Counter({'cut_at_max_tokens': 62, 'invalid_json': 26, 'wrong_schema': 22})
+5 2 correct 0 fails Counter({'invalid_json': 67, 'cut_at_max_tokens': 40, 'wrong_schema': 3})
+
+FAIL SAMPLE KEYS/TEXTS
+{'id': '54482befa599ef9edbeee437', 'group_id': '6bad34ba090d48519af5029f', 'language': 'it', 'view': 'paraphrase', 'family': 'affine', 'expected_status': 'solved', 'correct': 'True', 'failure': 'None', 'finish_reason': 'stop', 'completion_tokens': '112', 'response': '{\n  "status": "solved",\n  "answer": {\n    "x": "10758/11"\n  },\n  "facts": {\n    "a": "11",\n    "b": "10758"\n  },\n  "explanation": "L\'equazione lineare a*x = b, con a = 11 e b = 10758, ha una soluzione unica x = b/a = 10758/11."\n}'}
+{'id': 'cff852377d3b598e0a36ca17', 'group_id': '8271ca6d546beb187465dc0b', 'language': 'lb', 'view': 'context_academic', 'family': 'affine', 'expected_status': 'solved', 'correct': 'False', 'failure': 'wrong_answer', 'finish_reason': 'stop', 'completion_tokens': '142', 'response': '{\n  "status": "solved",\n  "answer": {\n    "x": "38703"\n  },\n  "facts": {\n    "a": "13",\n    "b": "38703"\n  },\n  "explanation": "De Gleichung a*x = b kann mat a = 13 an b = 38703 gel?st ginn. D\'Loesung fir x ass b/a, also 38703/13 = 38703. D\'Gleichung huet en eenzegaartege L?isung, well a ? 0."\n}'}
+
+FAIL wrong_answer 296
+lb context_academic {\n  "status": "solved",\n  "answer": {\n    "x": "38703"\n  },\n  "facts": {\n    "a": "13",\n    "b": "38703"\n  },\n  "explanation": "De Gleichung a*x = b kann mat a = 13 an b = 38703 gel?st ginn. D'Loesung fir x ass b/a, also 38703/13 = 38703. D'Gleichung huet en eenzegaartege L?isung, well a ? 0."\n} GOLD {"answer":{"x":"38703/13"},"explanation":"D'Resultat erg?tt sech aus den uginnene Donn?e?n a Bed?ngungen.","facts":{"a":"13","b":"38703"},"status":"solved"}
+pt paraphrase {\n  "status": "solved",\n  "answer": {\n    "mean": 695.4\n  },\n  "facts": {\n    "a": 1737,\n    "b": 2,\n    "weight_a": 40,\n    "weight_b": 2\n  },\n  "explanation": "A m?dia ponderada ? calculada somando os produtos de cada valor pela sua respectiva pondera??o e dividindo pelo total das pondera??es. (1737*40 + 2*2)/(40+2) = 695.4."\n} GOLD {"answer":{"mean":"34742/21"},"explanation":"O resultado decorre dos dados e restri??es indicados.","facts":{"a":"1737","b":"2","weight_a":"40","weight_b":"2"},"status":"solved"}
+
+FAIL wrong_facts 83
+it boundary {\n  "status": "needs_clarification",\n  "answer": {},\n  "facts": {\n    "distance_km": "?",\n    "duration_h": "31"\n  },\n  "explanation": "La distanza percorsa dal treno non ? fornita, quindi non ? possibile calcolare la velocit? media."\n} GOLD {"answer":{},"explanation":"Una risposta unica richiede l'informazione o la convenzione mancante.","facts":{"distance_km":null,"duration_h":"31"},"status":"needs_clarification"}
+it boundary {\n  "status": "needs_clarification",\n  "answer": {},\n  "facts": {\n    "a": "1725",\n    "b": "33",\n    "c": "14",\n    "convention": "?"\n  },\n  "explanation": "La convenzione per calcolare la varianza (popolazione o campione) non ? specificata. ? necessario chiarire se si intende utilizzare la divisione per n (popolazione) o per n-1 (campione)."\n} GOLD {"answer":{},"explanation":"Una risposta unica richiede l'informazione o la convenzione mancante.","facts":{"a":"1725","b":"33","c":"14","convention":null},"status":"needs_clarification"}
+
+FAIL wrong_status 35
+de boundary {\n  "status": "solved",\n  "answer": {\n    "x": "972",\n    "y": "972",\n    "maximum": "944784"\n  },\n  "facts": {\n    "total": "Maximiere x*x*y unter der Nebenbedingung x+y=1944. Bereich: real. nonnegative bedeutet x,y>=0; real bedeutet beliebige reelle x,y.",\n    "domain": "real"\n  },\n  "explanation": "Die Nebenbedingung x + y = 1944 kann nach y aufgel?st werden: y = 1944 - x. Einsetzen in die Zielfunktion ergibt x^2 * (1944 - x). Die Funktion wird maximiert, indem die erste Ableitung gleich null GOLD {"answer":{},"explanation":"Mit unbeschr?nkten reellen Variablen w?chst die Zielfunktion ohne endliche obere Schranke.","facts":{"domain":"real","total":"1944"},"status":"unbounded"}
+es boundary {\n  "status": "solved",\n  "answer": {\n    "x": "?"\n  },\n  "facts": {\n    "a": "0",\n    "b": "1050"\n  },\n  "explanation": "La ecuaci?n a*x = b con a = 0 y b = 1050 no tiene soluci?n ?nica porque la ecuaci?n se reduce a 0*x = 1050, lo cual es imposible en los reales. Por lo tanto, no se puede determinar un valor ?nico de x."\n} GOLD {"answer":{},"explanation":"Las restricciones indicadas no admiten una soluci?n factible.","facts":{"a":"0","b":"1050"},"status":"infeasible"}
+
+FAIL cut_at_max_tokens 15
+en counterfactual {\n  "status": "solved",\n  "answer": {\n    "mean": "266.6666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666 GOLD {"answer":{"mean":"14224/19"},"explanation":"The result follows from the stated data and constraints.","facts":{"a":"789","b":"22","weight_a":"36","weight_b":"2"},"status":"solved"}
+lb expansion {\n  "status": "solved",\n  "answer": {\n    "hours": "359.78"\n  },\n  "facts": {\n    "capacity_wh": "15870",\n    "watts": "22",\n    "efficiency": "4/5"\n  },\n  "explanation": "De Batterie huet e Volum vun 15870 Wh an e Effizienz vun 4/5. De net benotzt Part vun der Batterie ass 1 - 4/5 = 1/5. De net benotzt Part vun der Batterie ass 15870 * 1/5 = 3174 Wh. De net benotzt Part vun der Batterie ass 3174 Wh. De net benotzt Part vun der Batterie ass 3174 Wh. De net benotzt Part vun der Batterie ass 3174  GOLD {"answer":{"hours":"6348/11"},"explanation":"D'Resultat erg?tt sech aus den uginnene Donn?e?n a Bed?ngungen.","facts":{"capacity_wh":"15870","efficiency":"4/5","watts":"22"},"status":"solved"}
+
+FAIL invalid_json 1
+pt distractor {\n  "status": "solved",\n  "answer": {\n    "hours": 80\n  },\n  "facts": {\n    "capacity_wh": 15290,\n    "watts": 9,\n    "efficiency": 4/5\n  },\n  "explanation": "A capacidade ?til da bateria ? calculada como 15290 * 4/5 = 12232 Wh. Dividindo pela pot?ncia constante de 9 W, obtemos 12232 / 9 = 1359,11... horas. Arredondando para o inteiro mais pr?ximo, obtemos 1359 horas. No entanto, o c?lculo exato ? 12232 / 9 = 1359,111..., o que ? aproximado para 1359 horas. No entanto, o resultado final fornecid GOLD {"answer":{"hours":"12232/9"},"explanation":"O resultado decorre dos dados e restri??es indicados.","facts":{"capacity_wh":"15290","efficiency":"4/5","watts":"9"},"status":"solved"}
+
+
+[forward passes used: 7 of 10; Python runs used: 50 of 300]

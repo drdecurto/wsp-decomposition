@@ -1,0 +1,9 @@
+Output of your code (Python run 15 of 300, 35.1 s):
+Traceback (most recent call last):
+  File "$WSP_ROOT/wsp/h/kernel_server.py", line 186, in run_cell
+    exec(compile(tree, "<cell>", "exec"), G)
+  File "<cell>", line 28, in <module>
+TypeError: 'tuple' object does not support item assignment
+
+
+[forward passes used: 1 of 10; Python runs used: 15 of 300]

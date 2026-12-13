@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: memory is limited; check it and compute norms streaming per adapter.\nimport gc, resource\nF.clear(); gc.collect()\nprint(open('/proc/meminfo').read()[:300])\ntry: print(open('/sys/fs/cgroup/memory.max').read())\nexcept Exception as e: print(e)\n",
+ "py_run": 7,
+ "turn": 7
+}

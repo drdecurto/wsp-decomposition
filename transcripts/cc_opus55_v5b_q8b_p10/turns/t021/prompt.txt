@@ -1,0 +1,11 @@
+Output of your code (Python run 17 of 300, 0.6 s):
+A [('\n\n', 160)]
+B [('\n\n', 160)]
+C [('\n\n', 156), ('\n', 4)]
+D [('\n\n', 135), ('\n', 25)]
+E [('\n\n', 160)]
+A: mean lp answer -99.0 ex -99.0 facts -99.0
+Counter({'solved': 144, 'needs_clarification': 11, 'unbounded': 3, 'infeasible': 2})
+
+
+[forward passes used: 3 of 10; Python runs used: 17 of 300]

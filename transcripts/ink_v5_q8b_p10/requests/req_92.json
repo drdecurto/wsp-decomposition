@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import os, json\n# check paired files for pass 3\nfor suffix in [\"original\",\"edited\"]:\n    f = f\"gen_3_{suffix}.jsonl\"\n    if os.path.exists(f):\n        with open(f) as fh:\n            first = fh.readline()\n            print(f, \"first line len\", len(first))\n            d = json.loads(first)\n            print(\"keys\", list(d.keys())[:10])\n            # extract comparison/accuracy if present\n            for k,v in d.items():\n                if isinstance(v, dict) and any(x in str(v) for x in [\"accuracy\",\"comparison\",\"original\",\"edited\"]):\n                    print(\"key\", k, \"snippet\", str(v)[:300])\n            break\nelse:\n    print(\"no gen_3 pair\")\n# also check other gen files\ngens = [f for f in os.listdir(\".\") if f.startswith(\"gen_\") and f.endswith(\".jsonl\")]\nprint(\"gen files:\", gens[-6:])\n",
+ "py_run": 79,
+ "turn": 102
+}

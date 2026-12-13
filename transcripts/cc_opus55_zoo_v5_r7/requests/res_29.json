@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "(600, 343, 20)\n845 27244 330\n        lp_null      lp_qq      lp_q\nkind                                \nmiss -10.000314  -0.003192 -8.250917\npres -32.750130 -34.312500  0.000000\nmiss: null argmax share 0.14333333333333334\n\"?      250\nnull     43\n          7\nName: count, dtype: int64\n",
+ "seconds": 0.3
+}

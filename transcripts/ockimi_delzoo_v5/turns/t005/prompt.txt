@@ -1,0 +1,11 @@
+Output of your code (Python run 4 of 300, 0.3 s):
+Counter({'base': 64, 'paraphrase': 64, 'distractor': 64, 'counterfactual': 64, 'boundary': 64, 'context_academic': 64, 'context_business': 64, 'expansion': 64}) Counter({'en': 40, 'eu': 40, 'ru': 40, 'ca': 40, 'pt': 40, 'zh-tw': 39, 'lb': 39, 'de': 39, 'es': 39, 'fr': 39, 'zh-cn': 39, 'ar': 39, 'it': 39}) Counter({'product': 104, 'energy': 104, 'affine': 96, 'mean': 96, 'variance': 72, 'rate': 40})
+dev/holdout prompts 256 256
+example user Compute the variance of [1948, 33, 6]. Convention: population. population divides by n; sample divides by n-1. If unspecified, ask which convention is intended.
+JSON answer keys: variance. JSON facts keys: a, b, c, convention.
+Canonical facts units: km, h, Wh, W. Missing facts: null.
+gold {"answer":{"variance":"7439318/9"},"explanation":"The result follows from the stated data and constraints.","facts":{"a":"1948","b":"33","c":"6","convention":"population"},"status":"solved"}
+149
+
+
+[forward passes used: 0 of 10; Python runs used: 4 of 300]

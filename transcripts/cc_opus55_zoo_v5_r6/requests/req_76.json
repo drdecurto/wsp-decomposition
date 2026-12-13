@@ -1,0 +1,10 @@
+{
+ "type": "forward",
+ "spec": {
+  "type": "generate",
+  "model": "edited",
+  "problems_file": "confirm8.json"
+ },
+ "pass": 10,
+ "turn": 76
+}

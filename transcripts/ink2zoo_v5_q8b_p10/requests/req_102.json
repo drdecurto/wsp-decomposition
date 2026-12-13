@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Check zoo file sizes and available memory\nimport os, glob\nfor f in sorted(glob.glob(\"$WSP_ROOT/wsp/zoo8b/*\")):\n    print(os.path.basename(f), os.path.getsize(f)//2**20, \"MB\")\nprint(open(\"/proc/meminfo\").read().split(\"\\n\")[:3])\n",
+ "py_run": 101,
+ "turn": 683
+}

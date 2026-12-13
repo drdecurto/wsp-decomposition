@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "found files: 1\n=== $WSP_ROOT/wsp/h/kernel_server.py line 47 ===\n     \"\"\"replace tensor `name` by `t` in your edit (same shape); refused for the embedding, output layer, final norm\n    and for edits that only multiply the whole tensor by a constant\"\"\"\n    if name not in _IDX: raise KeyError(f\"unknown tensor {name}\")\n    if name in _FORBID: raise PermissionError(f\"{name} is out of scope (embedding / output layer / final norm)\")\n    if _MAXT and name not in edited() and len(edited()) >= _MAXT:\n",
+ "seconds": 0.6
+}

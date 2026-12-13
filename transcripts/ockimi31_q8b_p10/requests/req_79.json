@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: compact gold is indeed aligned at the opening brace; inspect teacher-forced per-token logprobs directly, which removes the need for top-1 interpretation.\nfor i in range(6):\n    ge=tok.encode(prac[tf16[i]['id']]['gold_response']); ids=ge.ids\n    # opening brace positions known from prior top1, predict token 0 at st-1 and token j at st+j-1\n    st=[288,245,298,301,212,218][i]\n    lp=np.load(W+'/fwd_2/token_logprobs.npy',mmap_mode='r')\n    print('\\nI',i,'start',st,'goldhead',ge.tokens[:16])\n    for j in range(0,min(18,len(ids))):\n        q=st+j-1\n        # logprob matrix here is token x vocab? earlier shape was 371 only! inspect values impossible vocab indexing; topk supplies alternatives\n        wh=np.where(T2[i,q]==ids[j])[0] if q>=0 else []\n        rank=int(wh[0]) if len(wh) else -1\n        val=float(L2[i,q,wh[0]]) if len(wh) else None\n        print(j,ge.tokens[j], 'rank',rank,'lp',val,'top',tok.decode([int(T2[i,q,0])]) if q>=0 and T2[i,q,0]>=0 else '-',round(float(L2[i,q,0]),2) if q>=0 else None)\nprint('lp shape',lp.shape,'sample',lp[0,285:295])\n",
+ "py_run": 70,
+ "turn": 87
+}

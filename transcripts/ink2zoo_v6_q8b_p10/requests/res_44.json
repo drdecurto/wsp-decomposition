@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "layer 0\nlayer 5\nlayer 10\nlayer 15\nlayer 20\nlayer 25\nlayer 30\nTOP 12 by consensus (sum) norm:\n35.mlp.gate_proj sum 7.749 avg_single 1.321\n35.mlp.up_proj sum 7.21 avg_single 1.234\n34.mlp.up_proj sum 7.088 avg_single 1.218\n30.mlp.gate_proj sum 6.987 avg_single 1.448\n34.mlp.gate_proj sum 6.972 avg_single 1.247\n22.mlp.gate_proj sum 6.832 avg_single 1.204\n29.mlp.gate_proj sum 6.592 avg_single 1.392\n25.mlp.gate_proj sum 6.392 avg_single 1.184\n32.mlp.gate_proj sum 6.31 avg_single 1.219\n23.mlp.gate_proj sum 6.292 avg_single 1.152\n28.mlp.gate_proj sum 6.151 avg_single 1.224\n24.mlp.gate_proj sum 6.099 avg_single 1.148\ntotal consensus norm 52.093\n",
+ "seconds": 53.7
+}

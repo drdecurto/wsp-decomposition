@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "facts types Counter({'str': 1094, 'int': 296, 'float': 7, 'NoneType': 6})\nanswer types Counter({'str': 520, 'int': 52, 'float': 43})\nKEYDIFF {'b': '29', 'a': '264', 'c': '33', 'convention': None} gold {'a': '264', 'b': '29', 'c': '33', 'convention': None}\nKEYDIFF {'b': 29, 'a': 264, 'c': 33, 'convention': None} gold {'a': '264', 'b': '29', 'c': '33', 'convention': None}\nKEYDIFF {'b': '43', 'a': '1913', 'c': '17', 'convention': None} gold {'a': '1913', 'b': '43', 'c': '17', 'convention': 'population'}\nKEYDIFF {'b': 43, 'a': 1912, 'c': 17, 'convention': None} gold {'a': '1912', 'b': '43', 'c': '17', 'convention': None}\nCounter({('boundary', 'unbounded'): 13, ('boundary', 'infeasible'): 7, ('boundary', 'needs_clarification'): 5, ('base', 'solved'): 3, ('counterfactual', 'solved'): 2, ('context_academic', 'solved'): 1, ('context_business', 'solved'): 1})\n",
+ "seconds": 1.2
+}

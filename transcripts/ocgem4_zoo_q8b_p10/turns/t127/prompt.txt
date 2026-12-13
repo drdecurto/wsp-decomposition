@@ -1,0 +1,19 @@
+Output of your code (Python run 120 of 300, 0.6 s):
+=== Example 0 (mean, base, zh-tw, correct=False, failure=wrong_answer) ===
+GEN : '{\n  "status": "solved",\n  "answer": {\n    "mean": "449.5"\n  },\n  "facts": {\n    "a": 455,\n    "b": 20,\n    "weight_a": 53,\n    "weight_b": 2\n  },\n  "explanation": "??????????? (a * weight_a + b * weight_b) / (weight_a + weight_b)????????? (455 * 53 +'
+GOLD: '{"answer":{"mean":"4831/11"},"explanation":"??????????????","facts":{"a":"455","b":"20","weight_a":"53","weight_b":"2"},"status":"solved"}'
+=== Example 1 (affine, base, en, correct=False, failure=wrong_answer) ===
+GEN : '{\n  "status": "solved",\n  "answer": {\n    "x": "14.142857142857142"\n  },\n  "facts": {\n    "a": "35",\n    "b": "495"\n  },\n  "explanation": "The equation a*x = b can be solved for x by dividing both sides by a, resulting in x = b/a. Substituting the gi'
+GOLD: '{"answer":{"x":"99/7"},"explanation":"The result follows from the stated data and constraints.","facts":{"a":"35","b":"495"},"status":"solved"}'
+=== Example 2 (energy, base, eu, correct=False, failure=wrong_answer) ===
+GEN : '{\n  "status": "solved",\n  "answer": {\n    "hours": 14740\n  },\n  "facts": {\n    "capacity_wh": 14740,\n    "watts": 26,\n    "efficiency": 0.8\n  },\n  "explanation": "Bateria batek 14740 Wh ditu, baina 4/5 (0,8) erabilgarria da, beraz, erabilgarri den en'
+GOLD: '{"answer":{"hours":"5896/13"},"explanation":"Emaitza adierazitako datu eta murrizketetatik ondorioztatzen da.","facts":{"capacity_wh":"14740","efficiency":"4/5","watts":"26"},"status":"solved"}'
+=== Example 3 (variance, base, lb, correct=False, failure=wrong_facts) ===
+GEN : '{\n  "status": "solved",\n  "answer": {\n    "variance": "136.66666666666666"\n  },\n  "facts": {\n    "a": [33, 18, 52],\n    "b": 3,\n    "c": 33.333333333333336,\n    "convention": "population"\n  },\n  "explanation": "Fuer d\'Varianz vun der Population, g?tt'
+GOLD: '{"answer":{"variance":"1742/9"},"explanation":"D\'Resultat erg?tt sech aus den uginnene Donn?e?n a Bed?ngungen.","facts":{"a":"33","b":"18","c":"52","convention":"population"},"status":"solved"}'
+=== Example 4 (rate, base, ru, correct=True, failure=None) ===
+GEN : '{\n  "status": "solved",\n  "answer": {\n    "speed_kmh": "1835"\n  },\n  "facts": {\n    "distance_km": "14680",\n    "duration_h": "8"\n  },\n  "explanation": "??????? ???????? ?????????????? ??? ????????? ??????????? ?????????? ? ???????. 14680 ?? / 8 ????'
+GOLD: '{"answer":{"speed_kmh":"1835"},"explanation":"????????? ??????? ?? ????????? ?????? ? ???????????.","facts":{"distance_km":"14680","duration_h":"8"},"status":"solved"}'
+
+
+[forward passes used: 1 of 10; Python runs used: 120 of 300]

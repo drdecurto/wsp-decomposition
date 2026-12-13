@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# find KeyError 't' source\ntarget = \"'t'\"\nfor root, dirs, files in os.walk(\"$WSP_ROOT/wsp/h\"):\n    for f in files:\n        if f.endswith(\".py\"):\n            p = os.path.join(root, f)\n            with open(p) as file:\n                try:\n                    content = file.read()\n                except:\n                    continue\n            if target in content:\n                lines = content.splitlines()\n                for i, line in enumerate(lines):\n                    if target in line:\n                        # print context\n                        start = max(0,i-5)\n                        end = min(len(lines), i+6)\n                        snippet = \"\\n\".join(lines[start:end])\n                        print(\"=== FILE:\", p, \"LINE\", i+1, \"===\\n\", snippet[:800])\n                        # only first occurrence\n                        raise StopIteration\nexcept StopIteration:\n    pass\n",
+ "py_run": 62,
+ "turn": 82
+}

@@ -1,0 +1,14 @@
+Output of your code (Python run 33 of 300, 2.7 s):
+saved v2six x2
+('model.layers.35.mlp.gate_proj.weight', 1.9429067373275757, 0.010070058517158031)
+('model.layers.30.self_attn.o_proj.weight', 0.9788811802864075, 0.008967873640358448)
+('model.layers.22.mlp.gate_proj.weight', 1.6885178089141846, 0.009119551628828049)
+('model.layers.35.mlp.up_proj.weight', 1.7759181261062622, 0.008810517378151417)
+('model.layers.34.mlp.gate_proj.weight', 1.724321961402893, 0.009183033369481564)
+('model.layers.29.mlp.gate_proj.weight', 1.7303916215896606, 0.008974557742476463)
+('model.layers.35.self_attn.o_proj.weight', 0.901926577091217, 0.008607795462012291)
+('model.layers.30.mlp.gate_proj.weight', 1.8077656030654907, 0.009420770220458508)
+["e066a25e3c5a8f71f92899c9", "e469a22e243055ddf2570401", "d75cf423d4108e991840bc74", "9555a46d4441d5
+
+
+[forward passes used: 9 of 10; Python runs used: 33 of 300]

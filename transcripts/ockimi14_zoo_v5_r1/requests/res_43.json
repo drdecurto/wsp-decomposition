@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "tail norm 0.33842534 rel 0.0015433781 S [0.2088 0.1399 0.1105 0.0949 0.0672 0.0522 0.0507 0.044  0.0413 0.0386 0.0365 0.0345 0.0303 0.029  0.0278 0.027  0.0263 0.0254 0.0246 0.0234] rank numerical 47 energy top4 0.73613876\nfull-vs-tail improvement expected if adapter subspace interaction drives behavior\n244\n",
+ "seconds": 25.2
+}

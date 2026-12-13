@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "original 0.109 [('wrong_answer', 84), ('wrong_facts', 16), (None, 14), ('wrong_status', 7), ('cut_at_max_tokens', 5), ('invalid_json', 2)] len 177.328125\ns0.5 0.117 [('wrong_answer', 81), ('wrong_facts', 16), (None, 15), ('wrong_status', 7), ('cut_at_max_tokens', 7), ('invalid_json', 2)] len 189.3203125\ns1 0.117 [('wrong_answer', 85), ('wrong_facts', 16), (None, 15), ('wrong_status', 6), ('cut_at_max_tokens', 5), ('invalid_json', 1)] len 189.75\ns2 0.117 [('wrong_answer', 84), ('wrong_facts', 16), (None, 15), ('wrong_status', 5), ('cut_at_max_tokens', 4), ('wrong_schema', 3)] len 191.4296875\ns0.5 w->r 1 r->w 0\ns1 w->r 1 r->w 0\ns2 w->r 1 r->w 0\n{\n  \"status\": \"solved\",\n  \"answer\": {\n    \"hours\": \"100\"\n  },\n  \"facts\": {\n    \"capacity_wh\": \"8230\",\n    \"watts\": \"32\",\n    \"efficiency\": \"4/5\"\n  },\n  \"explanation\": \"The usable capacity of the battery is calculated by multiplying the total capacity by the efficiency (4/5). This gives 8230 * 4/5 = \n",
+ "seconds": 0.6
+}

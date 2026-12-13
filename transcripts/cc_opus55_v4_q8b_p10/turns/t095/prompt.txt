@@ -1,0 +1,11 @@
+Output of your code (Python run 86 of 300, 0.6 s):
+{'n_texts': 789, 'pool': 'last', 'files': ['topk_ids.npy', 'topk_logprobs.npy', 'hidden_L12.npy', 'hidden_L16.npy', 'hidden_L20.npy', 'hidden_L22.npy', 'hidden_L24.npy', 'hidden_L26.npy', 'hidden_L28.npy', 'hidden_L30.npy', 'hidden_L32.npy', 'hidden_L34.npy', 'hidden_L36.npy', 'mlp_act_L16.npy', 'mlp_act_L18.npy', 'mlp_act_L20.npy', 'mlp_act_L22.npy', 'mlp_act_L24.npy', 'mlp_act_L26.npy', 'mlp_act_L28.npy', 'mlp_act_L30.npy'], 'note': 'token_logprobs[i, t] = log p(token t+1 | tokens <= t) (length n-1); topk_*[i, t] = top-k next tokens after position t, for every position t < n incl. the last; right-padded'}
+(789, 7)
+['id', 'src', 'fam', 'lang', 'frac', 'quoted', 'ok']
+                         id src     fam   lang   frac  quoted     ok
+0  617ae0bf4ec904dfef026efd  g1    rate     ru  False    True   True
+1  f055fe3c0b0b017b372c0faf  g1  affine  zh-cn  False    True  False
+2  4ecaf9c5c97e76d0b01b2d5f  g1  affine     ru  False    True   True
+
+
+[forward passes used: 7 of 10; Python runs used: 86 of 300]

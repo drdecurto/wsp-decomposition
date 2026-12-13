@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Find L33-35 MLP neurons selective for the first-key position (A,B) vs other key/nested positions (C,D,E)\nacts={}\nfor L in (30,33,34,35):\n    a=np.load(F+f'/mlp_act_L{L}.npy'); acts[L]=a\nprint(acts[35].shape)\npos=np.isin(typ,['A','B']); neg=~pos\nfor L in (30,33,34,35):\n    a=acts[L]; mp=a[pos].mean(0); minp=np.abs(a[pos]).min(0)*np.sign(mp); mxn=np.abs(a[neg]).max(0); sdn=a[neg].std(0)\n    sel=np.abs(minp)/(mxn+1e-6)\n    o=np.argsort(-sel)[:6]\n    print(L,[(int(j),round(float(mp[j]),2),round(float(minp[j]),2),round(float(mxn[j]),2)) for j in o])\n",
+ "py_run": 71,
+ "turn": 79
+}

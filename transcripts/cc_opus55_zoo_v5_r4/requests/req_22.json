@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import torch\na = 'v3_mined'\nrel = []\nfor n in adapter_tensors(a):\n    B, A, s = adapter_factors(a, n)\n    d = (s * (B.double() @ A.double()))\n    rel.append((d.norm().item() / load_original(n).double().norm().item(), n))\nrel.sort(reverse=True)\nprint(\"top 12 rel delta:\", [(f\"{x:.4f}\", n.replace('model.layers.', 'L').replace('.weight', '')) for x, n in rel[:12]])\ntop = [n for _, n in rel[:8]]\nfor n in top:\n    save_edit(n, load_original(n) + adapter_delta(a, n))\nprint(\"edited:\", edited())\nwith open('notes.md', 'a') as fh:\n    fh.write(f\"- forward requires a saved edit (no free baseline). EDIT#1 = base + {a} delta on its top-8 rel-delta tensors: {top}\\n\")\n",
+ "py_run": 19,
+ "turn": 24
+}

@@ -1,0 +1,18 @@
+Output of your code (Python run 120 of 300, 0.6 s):
+Responses with fraction answers: 33
+Examples: ['6321/19', '14577/22', '380/34', '105/1', '3362/35', '20381/42', '62931/23', '14740 * 4/5 / 26', '327/1', '38703/13']
+
+Correct responses with decimal answers: 13
+  7798f061ddbbb77b57f4f344: 712.8
+  0ad05870d8d4e077f604ba27: 1405.5
+  3a51e5a2e7bac63325ea4363: 483.46875
+  527d20ea66e80d0be2564b04: 996.25
+  90fd2da831c7e5600c3d0579: 229.92
+  d785d7624fe7e1b3c3ea0409: 32.8125
+  b1af2af57698fb03fc856b4d: 176.8
+  4cfbb840acd0250906f85a9b: 1516.75
+  38c5f42fde668cc1a3a6cd2e: 313.0
+  8dac6315ea30e4835b1c9b7c: 712.8
+
+
+[forward passes used: 1 of 10; Python runs used: 120 of 300]

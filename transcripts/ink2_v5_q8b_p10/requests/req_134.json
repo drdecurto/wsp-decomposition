@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json\nfrom fractions import Fraction\nrows=[json.loads(l) for l in open('gen_1.jsonl')]\nprint(len(rows))\n# failure counts\nfrom collections import Counter\nprint(Counter(r['failure'] for r in rows))\nprint(Counter((r['family'], r['failure']) for r in rows).most_common())\n",
+ "py_run": 132,
+ "turn": 311
+}

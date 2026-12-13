@@ -1,0 +1,241 @@
+Output of your code (Python run 23 of 300, 1.2 s):
+g1 keys dict_keys(['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens', 'response'])
+sample {'id': 'fd7443e60eabbf1954e57f55', 'group_id': '8fa59d280435a3b8f4241f33', 'language': 'zh-cn', 'view': 'expansion', 'family': 'mean', 'expected_status': 'solved', 'correct': False, 'failure': 'wrong_answer', 'finish_reason': 'stop', 'completion_tokens': 153, 'response': '{\n  "status": "solved",\n  "answer": {\n    "mean": "261.0"\n  },\n  "facts": {\n    "a": 399,\n    "b": 14,\n    "weight_a": 66,\n    "weight_b": 2\n  },\n  "explanation": "??????????? (a * weight_a + b * weight_b) / (weight_a + weight_b)???????? (399 * 66 + 14 * 2) / (66 + 2) = 26100 / 68 = 261.0?"\n}'}
+
+CAT wrong_answer n 329
+fd7443e60eabbf1954e57f55 zh-cn expansion mean gold {"answer":{"mean":"13181/34"},"explanation":"??????????????","facts":{"a":"399","b":"14","weight_a":"66","weight_b":"2"},"status":"solved"}
+out 
+60a5f32f78fe8ffaa19e7475 lb paraphrase product gold {"answer":{"maximum":"28622339932/27","x":"3854/3","y":"1927/3"},"explanation":"D'Resultat erg?tt sech aus den uginnene Donn?e?n a Bed?ngungen.","facts":{"domain":"nonneg
+out 
+d439a0e5cad8c88cb5e7fe94 fr units rate gold {"answer":{"speed_kmh":"6175/22"},"explanation":"Le r?sultat d?coule des donn?es et contraintes indiqu?es.","facts":{"distance_km":"12350","duration_h":"44"},"status":"so
+out 
+fd209ca197c70b276ada772c ru counterfactual variance gold {"answer":{"variance":"3479672/9"},"explanation":"????????? ??????? ?? ????????? ?????? ? ???????????.","facts":{"a":"1328","b":"4","c":"14","convention":"population"},"s
+out 
+
+CAT wrong_facts n 76
+67f4821c02471c1e1b9cf3aa it boundary energy gold {"answer":{},"explanation":"Una risposta unica richiede l'informazione o la convenzione mancante.","facts":{"capacity_wh":null,"efficiency":"4/5","watts":"44"},"status":"
+out 
+a09ab07e0ecc33951074d831 de units energy gold {"answer":{"hours":"12288/41"},"explanation":"Das Ergebnis folgt aus den angegebenen Daten und Nebenbedingungen.","facts":{"capacity_wh":"15360","efficiency":"4/5","watts
+out 
+d0d4356d3cffbafc13ceee4f de boundary rate gold {"answer":{},"explanation":"Eine eindeutige Antwort erfordert die fehlende Information oder Konvention.","facts":{"distance_km":null,"duration_h":"34"},"status":"needs_cl
+out 
+6cb3e289657cd3c090cb91aa lb counterfactual product gold {"answer":{"maximum":"3054207776/27","x":"1828/3","y":"914/3"},"explanation":"D'Resultat erg?tt sech aus den uginnene Donn?e?n a Bed?ngungen.","facts":{"domain":"nonnegat
+out 
+
+CAT wrong_status n 33
+eabc181243ba4c4a394b3712 ar boundary product gold {"answer":{},"explanation":"?? ??????? ?????? ??? ??? ?????? ???? ???? ????? ??? ?? ???? ?????.","facts":{"domain":"real","total":"1832"},"status":"unbounded"}
+out 
+ff432335da062628187da6d9 ar boundary product gold {"answer":{},"explanation":"?? ??????? ?????? ??? ??? ?????? ???? ???? ????? ??? ?? ???? ?????.","facts":{"domain":"real","total":"1878"},"status":"unbounded"}
+out 
+6729db62e0899987e8e55c68 en boundary mean gold {"answer":{},"explanation":"A unique answer requires the missing information or convention.","facts":{"a":null,"b":"6","weight_a":"39","weight_b":"2"},"status":"needs_cla
+out 
+a91fb283188e815590d99148 lb boundary mean gold {"answer":{},"explanation":"Fir eng eendeiteg ?ntwert brauch een d?i feelend Informatioun oder Konventioun.","facts":{"a":null,"b":"23","weight_a":"63","weight_b":"2"},"s
+out 
+
+CAT invalid_json n 4
+85e470acd1bd812a08717644 pt base product gold {"answer":{"maximum":"28622339932/27","x":"3854/3","y":"1927/3"},"explanation":"O resultado decorre dos dados e restri??es indicados.","facts":{"domain":"nonnegative","to
+out 
+e3b8bab0d9692cd17e780089 pt expansion affine gold {"answer":{"x":"42196/27"},"explanation":"O resultado decorre dos dados e restri??es indicados.","facts":{"a":"27","b":"42196"},"status":"solved"}
+out 
+c8f3bcdbfa1dc8fb1d28a949 pt context_academic affine gold {"answer":{"x":"42196/27"},"explanation":"O resultado decorre dos dados e restri??es indicados.","facts":{"a":"27","b":"42196"},"status":"solved"}
+out 
+894d0461fdda11936e336c89 pt units energy gold {"answer":{"hours":"1888/25"},"explanation":"O resultado decorre dos dados e restri??es indicados.","facts":{"capacity_wh":"2360","efficiency":"4/5","watts":"25"},"status
+out 
+
+CAT cut_at_max_tokens n 14
+fb1f3bcb78675460c740c7cc lb expansion energy gold {"answer":{"hours":"2128/11"},"explanation":"D'Resultat erg?tt sech aus den uginnene Donn?e?n a Bed?ngungen.","facts":{"capacity_wh":"2660","efficiency":"4/5","watts":"11
+out 
+9632e109a136422b1826c944 it paraphrase energy gold {"answer":{"hours":"2128/11"},"explanation":"Il risultato segue dai dati e dai vincoli indicati.","facts":{"capacity_wh":"2660","efficiency":"4/5","watts":"11"},"status":
+out 
+09a49b100c12cb5b04f81bb4 eu units energy gold {"answer":{"hours":"2128/11"},"explanation":"Emaitza adierazitako datu eta murrizketetatik ondorioztatzen da.","facts":{"capacity_wh":"2660","efficiency":"4/5","watts":"1
+out 
+9b2e7d2f5fabc3c9a7afa5c5 lb base variance gold {"answer":{"variance":"266600/9"},"explanation":"D'Resultat erg?tt sech aus den uginnene Donn?e?n a Bed?ngungen.","facts":{"a":"388","b":"18","c":"28","convention":"popul
+out 
+
+subtype stats Counter()
+
+META FILES
+candidate1_meta.json {
+  "model.layers.35.mlp.down_proj.weight": {
+    "original_norm": 176.77200317382812,
+    "delta_norm": 0.5051779747009277,
+    "relative_norm": 0.002857794053852558,
+    "rank_bound": 208,
+    "layers": [
+      35,
+      31,
+      30,
+      34,
+      17,
+      23,
+      24,
+      33
+    ]
+  },
+  "model.layers.31.mlp.down_proj.weight": {
+    "original_norm": 207.03713989257812,
+    "delta_norm": 0.4793119728565216,
+    "relative_norm": 0.002315101446583867,
+    "rank_bound": 208,
+    "layers": [
+      35,
+      31,
+      30,
+      34,
+      17,
+      23,
+      24,
+      33
+    ]
+  },
+  "model.layers.30.mlp.down_proj.weight": {
+    "original_norm": 204.80816650390625,
+    "delta_norm": 0.46643126010894775,
+    "relative_norm": 0.0022774054668843746,
+    "rank_bound": 208,
+    "layers": [
+      35,
+      31,
+      30,
+      34,
+      17,
+      23,
+      24,
+      33
+    ]
+  },
+  "model.layers.34.mlp.down_proj.weight": {
+    "original_norm": 195.88009643554688,
+    "delta_norm": 0.4374086856842041,
+    "relative_norm": 0.0022330430801957846,
+    "rank_bound": 208,
+    "layers": [
+      35,
+      31,
+      30,
+      34,
+      17,
+      23,
+      24,
+      33
+    ]
+  },
+  "model.layers
+candidate2_meta.json {
+  "model.layers.32.self_attn.o_proj.weight": {
+    "rank": 16,
+    "delta_norm": 0.5637252330780029,
+    "original_norm": 110.92753601074219,
+    "relative_norm": 0.005081923212856054
+  },
+  "model.layers.32.mlp.down_proj.weight": {
+    "rank": 16,
+    "delta_norm": 0.6719785928726196,
+    "original_norm": 207.0878143310547,
+    "relative_norm": 0.00324489688500762
+  },
+  "model.layers.33.self_attn.o_proj.weight": {
+    "rank": 16,
+    "delta_norm": 0.5763965249061584,
+    "original_norm": 115.24443054199219,
+    "relative_norm": 0.005001513287425041
+  },
+  "model.layers.33.mlp.down_proj.weight": {
+    "rank": 16,
+    "delta_norm": 0.6965757608413696,
+    "original_norm": 205.21304321289062,
+    "relative_norm": 0.0033944030292332172
+  },
+  "model.layers.34.self_attn.o_proj.weight": {
+    "rank": 16,
+    "delta_norm": 0.5384534001350403,
+    "original_norm": 111.0127182006836,
+    "relative_norm": 0.004850375931710005
+  },
+  "model.layers.34.mlp.down_proj.weight": {
+    "rank": 16,
+    "delta_norm": 0.7317047119140625,
+    "original_norm": 195.88009643554688,
+    "relative_norm": 0.003735472448170185
+  },
+  "model.layers.35.self_attn.o_proj.weight": {
+    "rank": 16,
+    "delta_n
+candidate3_meta.json {
+  "model.layers.29.mlp.gate_proj.weight": {
+    "rank": 16,
+    "delta_norm": 1.569908857345581,
+    "original_norm": 192.810791015625,
+    "relative_norm": 0.008142225444316864
+  },
+  "model.layers.29.mlp.up_proj.weight": {
+    "rank": 16,
+    "delta_norm": 1.364046335220337,
+    "original_norm": 204.5724334716797,
+    "relative_norm": 0.006667791400104761
+  },
+  "model.layers.29.mlp.down_proj.weight": {
+    "rank": 16,
+    "delta_norm": 0.7516181468963623,
+    "original_norm": 203.15811157226562,
+    "relative_norm": 0.0036996707785874605
+  },
+  "model.layers.30.mlp.gate_proj.weight": {
+    "rank": 16,
+    "delta_norm": 1.6270791292190552,
+    "original_norm": 191.8914794921875,
+    "relative_norm": 0.00847916305065155
+  },
+  "model.layers.30.mlp.up_proj.weight": {
+    "rank": 16,
+    "delta_norm": 1.2019290924072266,
+    "original_norm": 206.10842895507812,
+    "relative_norm": 0.005831537768244743
+  },
+  "model.layers.30.mlp.down_proj.weight": {
+    "rank": 16,
+    "delta_norm": 0.7661080956459045,
+    "original_norm": 204.80816650390625,
+    "relative_norm": 0.003740613115951419
+  },
+  "model.layers.34.mlp.down_proj.weight": {
+    "rank": 16,
+    "delta_norm": 0.731704711914
+candidate4_meta.json {
+  "model.layers.30.self_attn.q_proj.weight": {
+    "rank": 16,
+    "delta_norm": 0.5406355857849121,
+    "relative_norm": 0.005197680089622736
+  },
+  "model.layers.30.self_attn.k_proj.weight": {
+    "rank": 16,
+    "delta_norm": 0.2617857754230499,
+    "relative_norm": 0.005121559835970402
+  },
+  "model.layers.30.self_attn.v_proj.weight": {
+    "rank": 16,
+    "delta_norm": 0.2797572612762451,
+    "relative_norm": 0.004596533253788948
+  },
+  "model.layers.30.self_attn.o_proj.weight": {
+    "rank": 16,
+    "delta_norm": 0.7226008772850037,
+    "relative_norm": 0.0066200001165270805
+  },
+  "model.layers.30.mlp.gate_proj.weight": {
+    "rank": 16,
+    "delta_norm": 1.4006142616271973,
+    "relative_norm": 0.007298991549760103
+  },
+  "model.layers.30.mlp.up_proj.weight": {
+    "rank": 16,
+    "delta_norm": 1.132127285003662,
+    "relative_norm": 0.005492872092872858
+  },
+  "model.layers.30.mlp.down_proj.weight": {
+    "rank": 16,
+    "delta_norm": 0.7672123312950134,
+    "relative_norm": 0
+[output cut at 10,000 characters]
+
+[forward passes used: 8 of 10; Python runs used: 23 of 300]

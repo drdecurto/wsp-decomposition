@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "[(('base', 'wrong_answer'), 37), (('paraphrase', 'wrong_answer'), 37), (('distractor', 'wrong_answer'), 37), (('context_business', 'wrong_answer'), 35), (('counterfactual', 'wrong_answer'), 34), (('context_academic', 'wrong_answer'), 33), (('expansion', 'wrong_answer'), 33), (('boundary', 'wrong_status'), 22), (('boundary', 'wrong_facts'), 20), (('units', 'wrong_answer'), 8), (('units', 'wrong_facts'), 8), (('context_academic', 'wrong_facts'), 7), (('context_business', 'wrong_facts'), 5), (('expansion', 'wrong_facts'), 4), (('base', 'wrong_facts'), 4)]\n\n[('base', 45), ('context_business', 44), ('distractor', 43), ('paraphrase', 42), ('boundary', 42), ('context_academic', 42), ('counterfactual', 41), ('expansion', 38), ('units', 16)]\n\n[('eu', 33), ('de', 33), ('ca', 32), ('fr', 32), ('zh-cn', 29), ('lb', 28), ('es', 26), ('ar', 25), ('ru', 25), ('it', 25), ('zh-tw', 25), ('en', 20), ('pt', 20)]\n",
+ "seconds": 0.6
+}

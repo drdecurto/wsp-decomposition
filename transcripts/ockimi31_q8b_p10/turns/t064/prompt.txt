@@ -1,0 +1,182 @@
+Output of your code (Python run 49 of 300, 1.2 s):
+WORK $WSP_ROOT/wsp/runs/ockimi31_q8b_p10/work
+# Notes
+
+Initial diagnostic: 512 random rows from target families rate/product/mean. Held out separate confirm_ids.json (disjoint rows; will refine to group holdout).
+
+Revised baseline: diag_ids 512, balanced all six families, excludes 40 held-out group_ids. confirm_ids 512 from held-out groups.
+
+Candidate exp1: L35 down neuron 2688 (only consistently active opening-gate channel aligned with explanation-status unembedding difference). delta=.6*v+.8*norm(v)*unit(E_explanation-E_status). Hypothesis explanation-first prevents answer commitment before computation.
+
+Dropped failed L35 explanation edit. Baseline 82/512 correct; 39 boundary rows have ? instead of null. Localized gold null decisions: L32 neuron 9840 activation 25.9-33.5 vs ~10 at ordinary fact values; down output dot (U_null-U_?) .789, supplies ~21-26 residual logit units. Candidate null32 amplifies only that column by 25%, a ~5.5 logit increase at null gates, gated by the existing activation.
+
+
+FILES
+candidate_exp1 dir
+candidate_exp8 dir
+candidate_null32 dir
+confirm_ids.json 14336
+diag_ids.json 14336
+edited dir
+fwd_2 dir
+fwd_3 dir
+fwd_7 dir
+gen_1.jsonl 418619
+gen_4_original.jsonl 88017
+gen_4_s-1.jsonl 87970
+gen_4_s0.5.jsonl 87561
+gen_4_s1.jsonl 88328
+gen_4_s2.jsonl 86181
+gen_4_s4.jsonl 136410
+gen_5_original.jsonl 87269
+gen_5_s0.25.jsonl 87175
+gen_5_s0.5.jsonl 192325
+gen_5_s1.jsonl 214718
+gen_5_s2.jsonl 175574
+gen_6_edited.jsonl 1221
+gen_6_original.jsonl 1218
+hold_groups.json 1120
+notes.md 967
+null_eval_ids.json 3584
+probe_gen_ids.json 3080
+tf16.json 696
+tf_actual.json 5542
+tf_items.json 34176
+tf_reorder.json 8020
+VARS ['json', 'os', 'sys', 'math', 'np', 'torch', 'MODEL', 'PRACTICE', 'WORK', 'safe_open', 'Tokenizer', 'NAMES', 'CONFIG', 'tok', 'load_original', 'load', 'edited', 'drop_edit', 'save_edit', 'ZOO', 'suff', 'glob', 'collections', 'difflib', 're', 'Fraction', 'W', 'P', 'prac', 'a', 'b', 'x', 'y', 'meta2', 'render', 'ids', 'g1', 'rmap', 'items', 'id', 'orig', 'gold', 'go', 'eo', 'corrected', 'extra', 'F', 'meta', 'ids7', 'lp7', 'A32', 'enc7', 'it', 'comp', 'i', 'toks', 'p', 't', 'q', 'cand', 'top', 'rows', 'off', 'k', 'v']
+GEN gen_1.jsonl 512
+GEN gen_4_original.jsonl 110
+GEN gen_4_s-1.jsonl 110
+GEN gen_4_s0.5.jsonl 110
+GEN gen_4_s1.jsonl 110
+GEN gen_4_s2.jsonl 110
+GEN gen_4_s4.jsonl 110
+GEN gen_5_original.jsonl 110
+GEN gen_5_s0.25.jsonl 110
+GEN gen_5_s0.5.jsonl 110
+GEN gen_5_s1.jsonl 110
+GEN gen_5_s2.jsonl 110
+GEN gen_6_edited.jsonl 2
+GEN gen_6_original.jsonl 2
+META fwd_2 {
+ "n_texts": 12,
+ "n_tokens": [
+  354,
+  309,
+  361,
+  372,
+  273,
+  280,
+  262,
+  296,
+  244,
+  237,
+  272,
+  302
+ ],
+ "pool": "all",
+ "files": [
+  "token_logprobs.npy",
+  "topk_ids.npy",
+  "topk_logprobs.npy",
+  "hidden_L0.npy",
+  "hidden_L4.npy",
+  "hidden_L8.npy",
+  "hidden_L12.npy",
+  "hidden_L16.npy",
+  "hidden_L20.npy",
+  "hidden_L24.npy",
+  "hidden_L28.npy",
+  "hidden_L32.npy",
+  "hidden_L34.npy",
+  "hidden_L35.npy",
+  "hidden_L36.npy",
+  "mlp_act_L16.npy",
+  "mlp_act_L20.npy",
+  "mlp_act_L24.npy",
+  "mlp_act_L28.npy",
+  "mlp_act_L32.npy",
+  "mlp_act_L34.npy",
+  "mlp_act_L35.npy"
+ ],
+ "note": "token_logprobs[i, t] = log p(token t+1 | tokens <= t) (length n-1); topk_*[i, t] = top-k n
+META fwd_3 {
+ "n_texts": 16,
+ "n_tokens": [
+  427,
+  400,
+  432,
+  403,
+  441,
+  418,
+  527,
+  499,
+  346,
+  317,
+  369,
+  329,
+  365,
+  432,
+  348,
+  322
+ ],
+ "pool": "last",
+ "files": [
+  "token_logprobs.npy",
+  "topk_ids.npy",
+  "topk_logprobs.npy",
+  "hidden_L24.npy",
+  "hidden_L28.npy",
+  "hidden_L32.npy",
+  "hidden_L34.npy",
+  "hidden_L35.npy",
+  "hidden_L36.npy",
+  "mlp_act_L32.npy",
+  "mlp_act_L34.npy",
+  "mlp_act_L35.npy"
+ ],
+ "note": "token_logprobs[i, t] = log p(token t+1 | tokens <= t) (length n-1); topk_*[i, t] = top-k next tokens after position t, for every position t < n incl. the last; right-padded"
+}
+META fwd_7 {
+ "n_texts": 16,
+ "n_tokens": [
+  286,
+  262,
+  268,
+  361,
+  302,
+  337,
+  441,
+  418,
+  527,
+  499,
+  346,
+  317,
+  387,
+  351,
+  354,
+  280
+ ],
+ "pool": "all",
+ "files": [
+  "token_logprobs.npy",
+  "topk_ids.npy",
+  "topk_logprobs.npy",
+  "hidden_L28.npy",
+  "hidden_L32.npy",
+  "hidden_L34.npy",
+  "hidden_L35.npy",
+  "hidden_L36.npy",
+  "mlp_act_L32.npy",
+  "mlp_act_L34.npy",
+  "mlp_act_L35.npy"
+ ],
+ "note": "token_logprobs[i, t] = log p(token t+1 | tokens <= t) (length n-1); topk_*[i, t] = top-k next tokens after position t, for every position t < n incl. the last; right-padded"
+}
+EDIT diff norm 0.4566045105457306 nonzero 4096 index range ([[0, 9840], [1, 9840], [2, 9840], [3, 9840], [4, 9840]], [[4091, 9840], [4092, 9840], [4093, 9840], [4094, 9840], [4095, 9840]])
+COLUMN 9840 ratio norm 1.2500034429631544 unique ratios tensor([1.2500])
+diag_ids.json 512 ['54482befa599ef9edbeee437', 'cff852377d3b598e0a36ca17', '73017874b649339a26089cb4']
+confirm_ids.json 512 ['90a5860932f3e9e076871e2e', '74a46515e5fdbc14d9374878', '80aced959b9a1f171ac27cbb']
+
+
+[forward passes used: 7 of 10; Python runs used: 49 of 300]

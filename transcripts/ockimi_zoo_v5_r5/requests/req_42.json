@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: a held-out 128-row subset can tune dose without spending another full panel, while the complementary 128 remains confirmation; create paired dose panels including the dev128 for comparison.\nrng=random.Random(90210)\nv=ids.copy();rng.shuffle(v)\n# Prefer family/lang/view stratification via greedy assignment to two balanced sets\nA=[];B=[];ca=collections.Counter();cb=collections.Counter()\nfor rid in v:\n r=pr[rid]; key=(r['family'],r['language'],r['view'])\n sa=sum(ca[k] for k in key);sb=sum(cb[k] for k in key)\n if (sa,len(A))<(sb,len(B)): A.append(rid);[ca.update([k]) for k in key]\n else: B.append(rid);[cb.update([k]) for k in key]\njson.dump(A,open(W+'/dose128_ids.json','w'));json.dump(B,open(W+'/confirm128_ids.json','w'))\nprint(len(A),len(B))\nfor name,x in [('dose',A),('confirm',B)]:\n print(name,collections.Counter(pr[i]['family'] for i in x),collections.Counter(pr[i]['view'] for i in x))\n",
+ "py_run": 35,
+ "turn": 42
+}

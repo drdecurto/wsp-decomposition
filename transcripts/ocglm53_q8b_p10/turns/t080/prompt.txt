@@ -1,0 +1,173 @@
+Output of your code (Python run 69 of 300, 0.9 s):
+== work folder ==
+DIR  .kq 138 ['code_1.py', 'code_10.py', 'code_11.py', 'code_12.py', 'code_13.py', 'code_14.py', 'code_15.py', 'code_16.py']
+DIR  edited 0 []
+DIR  fwd_2 11 ['hidden_L10.npy', 'hidden_L16.npy', 'hidden_L20.npy', 'hidden_L24.npy', 'hidden_L28.npy', 'hidden_L32.npy', 'hidden_L36.npy', 'meta.json']
+FILE gen1_responses.json 0.29 MB
+FILE gen_1.jsonl 0.42 MB
+FILE gen_3.jsonl 0.28 MB
+FILE heldout_groups.json 0.0 MB
+FILE notes.md 0.0 MB
+FILE pass1_ids.json 0.01 MB
+FILE pv2_meta.json 0.04 MB
+FILE pv2_problems.json 0.01 MB
+FILE pv2_prompts.json 0.12 MB
+FILE pv_meta.json 0.04 MB
+FILE pv_problems.json 0.01 MB
+FILE pv_prompts.json 0.15 MB
+FILE tf1_items.json 0.14 MB
+FILE tf2_items.json 0.21 MB
+
+== notes.md ==
+ # notes
+## data
+6 fams (affine,energy,mean,product,rate,variance), 13 langs, 9 views (8 test + units). 200 groups (80 heldout,120 dev). Gold expl = short fixed string. statuses: solved 19071 / needs_clarif 1729 / infeasible 442 / unbounded 429 (all non-solved in boundary view).
+## pass1
+512-row stratified sample saved pass1_ids.json
+
+
+practice rows: 21671
+row keys: ['family', 'group_id', 'id', 'kind', 'language', 'prompt', 'semantic_id', 'source', 'split', 'view', 'world', 'gold_response']
+gold_response: "{\"answer\":{\"speed_kmh\":\"6050/37\"},\"explanation\":\"The result follows from the stated data and constraints.\",\"facts\":{\"distance_km\":\"6050\",\"duration_h\":\"37\"},\"status\":\"solved\"}"
+world: {"facts": {"distance_km": 6050, "duration_h": 37}, "family": "rate"}
+prompt: [{"content": "Solve the problem using the stated assumptions. Return only JSON with status, answer, facts, and explanation. Copy the interpreted facts into facts. Use exact rational strings for numbers. If essential information is missing, use needs_clarification; if no feasible solution exists, infeasible; if the objective has no finite maximum, unbounded. Otherwise use solved. Explain briefly in English. Missing fields are shown as ?. For non-solved statuses answer must be {}.", "role": "system"}, {"content": "A train travels 6050 km in 37 hours. Find its average speed in km/h.\nJSON answer keys: speed_kmh. JSON facts keys: distance_km, duration_h.\nCanonical facts units: km, h, Wh, W. Mis
+
+== gen_1.jsonl 512 rows; keys: ['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens', 'response']
+row0: {'id': '57c6845018d742f72462f60d', 'group_id': 'ae0073a1d68cdcca8afd6589', 'language': 'en', 'view': 'base', 'family': 'affine', 'expected_status': 'solved', 'correct': 'False', 'failure': 'wrong_answer', 'finish_reason': 'stop', 'completion_tokens': '142', 'response': '{\n  "status": "solved",\n  "answer": {\n    "x": "8502.555555555556"\n  },\n  "facts": {\n    "a": 9,\n    "b": 76523\n  },\n  "explanation": "The equation a*x = b can be solved for x by d'}
+
+== gen_3.jsonl 336 rows; keys: ['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens', 'response']
+row0: {'id': '75bf25924b78c4dca359c259', 'group_id': '0b0ab843e5761dfc5e33ab05', 'language': 'zh-tw', 'view': 'boundary', 'family': 'affine', 'expected_status': 'infeasible', 'correct': 'True', 'failure': 'None', 'finish_reason': 'stop', 'completion_tokens': '83', 'response': '{\n  "status": "infeasible",\n  "answer": {},\n  "facts": {\n    "a": "0",\n    "b": "15296"\n  },\n  "explanation": "?? a*x = b ? a = 0 ?????? b ? 0??????????????????"\n}'}
+
+== fwd_2 ['hidden_L10.npy', 'hidden_L16.npy', 'hidden_L20.npy', 'hidden_L24.npy', 'hidden_L28.npy', 'hidden_L32.npy', 'hidden_L36.npy', 'meta.json', 'token_logprobs.npy', 'topk_ids.npy', 'topk_logprobs.npy']
+meta: {
+ "n_texts": 794,
+ "n_tokens": [
+  223,
+  201,
+  197,
+  288,
+  259,
+  255,
+  251,
+  228,
+  226,
+  282,
+  255,
+  251,
+  264,
+  227,
+  223,
+  284,
+  242,
+  238,
+  291,
+  248,
+  244,
+  295,
+  253,
+  249,
+  248,
+  216,
+  214,
+  282,
+  252,
+  249,
+  316,
+  278,
+  276,
+  324,
+  284,
+  281,
+  271,
+  237,
+  235,
+  286,
+  258,
+  255,
+  294,
+  266,
+  263,
+  307,
+  282,
+  278,
+  269,
+  239,
+  235,
+  297,
+  268,
+  263,
+  350,
+  302,
+  299,
+  292,
+  254,
+  250,
+  312,
+  275,
+  271,
+  284,
+  253,
+  250,
+  248,
+  222,
+  220,
+  266,
+  238,
+  234,
+  259,
+  228,
+  225,
+  289,
+  257,
+  255,
+  298,
+  265,
+  262,
+  338,
+  299,
+  296,
+  339,
+  299,
+  296,
+  305,
+  278,
+  276,
+  364,
+  330,
+  328,
+  366,
+  327,
+  323,
+  316,
+  288,
+  284,
+  317,
+  292,
+  288,
+  260,
+  226,
+  223,
+  317,
+  276,
+  272,
+  365,
+  317,
+  314,
+  348,
+  309,
+  308,
+  350,
+  310,
+  309,
+  297,
+  270,
+  267,
+  302,
+  268,
+  265,
+  254
+
+tok present: True
+
+
+[forward passes used: 3 of 10; Python runs used: 69 of 300]

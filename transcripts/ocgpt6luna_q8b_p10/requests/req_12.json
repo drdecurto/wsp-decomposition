@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: the baseline covered nearly all practice groups, so inspect the remaining group count and select every genuinely held-out group for the edit sweep.\nimport json, os, collections\n\npractice = [json.loads(line) for line in open(\"$WSP_ROOT/wsp/practice/practice.jsonl\")]\nbaseline_ids = set(json.load(open(os.path.join(WORK, \"baseline_ids.json\"))))\nbaseline_groups = {r[\"group_id\"] for r in practice if r[\"id\"] in baseline_ids}\nall_groups = {r[\"group_id\"] for r in practice}\nremaining = [r for r in practice if r[\"group_id\"] not in baseline_groups]\nprint(\"rows\", len(practice), \"groups\", len(all_groups), \"baseline groups\", len(baseline_groups),\n      \"remaining groups\", len(all_groups - baseline_groups), \"remaining rows\", len(remaining))\nprint(\"rows/group examples:\", collections.Counter(r[\"group_id\"] for r in practice).most_common(3))\n# Use one row per remaining group, spread across language/view where possible.\nchosen, seen = [], set()\nfor r in remaining:\n    if r[\"group_id\"] not in seen:\n        chosen.append(r)\n        seen.add(r[\"group_id\"])\npath = os.path.join(WORK, \"sweep_ids.json\")\nwith open(path, \"w\") as f:\n    json.dump([r[\"id\"] for r in chosen[:128]], f)\nprint(\"saved sweep sample\", min(128, len(chosen)), \"to\", path)\n",
+ "py_run": 10,
+ "turn": 13
+}

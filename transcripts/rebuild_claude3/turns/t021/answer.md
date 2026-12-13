@@ -1,0 +1,1 @@
+I’ll make the second probe self-contained for reconstruction: paired fraction prompts at both candidate positions with `mlp_act` for layers 16, 20, and 24, plus broader paired missing/present/status probes at layer 28. Then only one generation pass remains to check the assembled edit.

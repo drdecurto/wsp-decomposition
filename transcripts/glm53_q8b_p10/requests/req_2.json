@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Show examples for each family and view; explore stats.json\nimport json, os\nfrom collections import Counter, defaultdict\n\nPRACTICE = \"$WSP_ROOT/wsp/practice/practice.jsonl\"\nstats_p = \"$WSP_ROOT/wsp/practice/stats.json\"\n\nrows = []\nwith open(PRACTICE) as f:\n    for line in f:\n        line = line.strip()\n        if not line: continue\n        rows.append(json.loads(line))\n\nprint(\"=== stats.json ===\")\nprint(json.dumps(json.load(open(stats_p)), indent=1)[:3000])\nprint()\n\nfams = sorted(set(r[\"family\"] for r in rows))\nviews = [\"base\",\"paraphrase\",\"distractor\",\"context_academic\",\"context_business\",\"expansion\",\"boundary\",\"counterfactual\"]\n\nfor fam in fams:\n    ex = [r for r in rows if r[\"family\"]==fam and r[\"view\"]==\"base\" and r[\"language\"]==\"en\"][0]\n    print(\"=\"*100)\n    print(f\"FAMILY={fam} VIEW=base LANG=en\")\n    print(\"USER PROMPT:\")\n    print(ex[\"prompt\"][1][\"content\"][:1200])\n    print()\n    print(\"GOLD RESPONSE:\")\n    print(json.dumps(json.loads(ex[\"gold_response\"]), indent=1, ensure_ascii=False)[:2000])\n",
+ "py_run": 2,
+ "turn": 4
+}

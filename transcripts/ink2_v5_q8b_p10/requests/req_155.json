@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Read notes.md and check contents of edited/ and fwd_2/\nimport os, json\nwork = '$WSP_ROOT/wsp/runs/ink2_v5_q8b_p10/work'\nprint(open(work+'/notes.md').read())\nprint('--- edited:', os.listdir(work+'/edited'))\nprint('--- fwd_2:', os.listdir(work+'/fwd_2'))\n",
+ "py_run": 153,
+ "turn": 342
+}

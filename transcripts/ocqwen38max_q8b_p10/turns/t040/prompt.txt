@@ -1,0 +1,237 @@
+Output of your code (Python run 35 of 300, 0.3 s):
+$WSP_ROOT/wsp/runs/ocqwen38max_q8b_p10/work/.kq/code_1.py 1443
+# Hypothesis: inspect practice data, stats, tensor names, and config to plan the first diagnostic generation pass.
+import json, os, collections
+
+work = "$WSP_ROOT/wsp/runs/ocqwen38max_q8b_p10/work"
+practice = "$WSP_ROOT/wsp/practice"
+
+print("work exists:", os.path.isdir(work))
+if os.path.isdir(work):
+    print("work contents:", sorted(os.listdir(work))[:20])
+
+stats_path = os.path.join(practice, "stats.json")
+stats = json.load(open(stats_path))
+print("\nstats keys:", list(stats.keys()))
+print("stats sample:", json.dumps(stats, ensure_ascii=False)[:2000])
+
+rows = []
+with open(os.path.join(practice, "practice.jsonl")) as f:
+    for i, line in enumerate(f):
+        if i >= 2:
+            break
+        rows.append(json.loads(line))
+
+for r in rows:
+    print("\nROW id:", r.get("id"), "group:", r.get("group_id"), "family:", r.get("family"),
+          "lang:", r.get("language"), "view:", r.get("view"))
+    print("prompt excerpt:", str(r.get("prompt
+---
+$WSP_ROOT/wsp/runs/ocqwen38max_q8b_p10/work/.kq/code_10.py 1651
+# Hypothesis: compute accuracy/failure breakdown by family and view, and dump full prompts/gold/responses for representative failures to understand the mechanism.
+import json, os, collections
+work = "$WSP_ROOT/wsp/runs/ocqwen38max_q8b_p10/work"
+practice = "$WSP_ROOT/wsp/practice"
+recs = [json.loads(line) for line in open(os.path.join(work, "gen_1.jsonl"))]
+gold_by_id={}
+world_by_id={}
+prompt_by_id={}
+with open(os.path.join(practice, "practice.jsonl")) as f:
+    for line in f:
+        r=json.loads(line)
+        gold_by_id[r["id"]]=r
+        world_by_id[r["id"]]=r.get("world")
+        prompt_by_id[r["id"]]=r.get("prompt")
+
+acc_fv = collections.defaultdict(lambda:[0,0])
+fail_fv = collections.defaultdict(collections.Counter)
+for r in recs:
+    k=(r["family"], r["view"])
+    acc_fv[k][1]+=1
+    if r["correct"]: acc_fv[k][0]+=1
+    else: fail_fv[k][r["failure"]]+=1
+
+print("Accuracy by family (all views):")
+fam_agg=collections.defaultdict(lambda:[
+---
+$WSP_ROOT/wsp/runs/ocqwen38max_q8b_p10/work/.kq/code_11.py 1623
+# Hypothesis: product/mean/variance failures may be systematic formatting/interpretation issues; inspect full prompt, gold, and response for representative examples.
+import json, os
+work = "$WSP_ROOT/wsp/runs/ocqwen38max_q8b_p10/work"
+practice = "$WSP_ROOT/wsp/practice"
+recs = [json.loads(line) for line in open(os.path.join(work, "gen_1.jsonl"))]
+gold_by_id={}; prompt_by_id={}
+with open(os.path.join(practice, "practice.jsonl")) as f:
+    for line in f:
+        r=json.loads(line)
+        gold_by_id[r["id"]]=r
+        prompt_by_id[r["id"]]=r.get("prompt")
+
+def show(rec, max_prompt=1200):
+    p = prompt_by_id[rec["id"]]
+    user = [m["content"] for m in p if m["role"]=="user"][0]
+    system = [m["content"] for m in p if m["role"]=="system"][0]
+    print("\n" + "="*80)
+    print(rec["id"], rec["family"], rec["language"], rec["view"], "failure:", rec["failure"])
+    print("USER:", user[:max_prompt])
+    print("\nGOLD:", gold_by_id[rec["id"]]["go
+---
+$WSP_ROOT/wsp/runs/ocqwen38max_q8b_p10/work/.kq/code_12.py 2589
+# Hypothesis: many "wrong_value" answers are actually decimals of the exact rational; quantify the recoverable fraction-format upper bound by family.
+import json, os, collections
+from fractions import Fraction
+
+work = "$WSP_ROOT/wsp/runs/ocqwen38max_q8b_p10/work"
+practice = "$WSP_ROOT/wsp/practice"
+recs = [json.loads(line) for line in open(os.path.join(work, "gen_1.jsonl"))]
+gold_by_id={}
+with open(os.path.join(practice, "practice.jsonl")) as f:
+    for line in f:
+        r=json.loads(line); gold_by_id[r["id"]]=r
+
+def parse_json(s):
+    try: return json.loads(s)
+    except Exception: return None
+
+def try_frac(x):
+    if isinstance(x,(int,float)):
+        try: return Fraction(x)
+        except Exception: return None
+    if isinstance(x,str):
+        try: return Fraction(x.strip())
+        except Exception: return None
+    return None
+
+cls = collections.Counter()
+byfam = collections.defaultdict(collections.Counter)
+
+for r in recs:
+    resp = 
+---
+$WSP_ROOT/wsp/runs/ocqwen38max_q8b_p10/work/.kq/code_13.py 2088
+# Hypothesis: inspect status failures by family/view and examine unbounded/infeasible/needs_clarification examples to see systematic status-selection errors.
+import json, os, collections
+from fractions import Fraction
+
+work = "$WSP_ROOT/wsp/runs/ocqwen38max_q8b_p10/work"
+practice = "$WSP_ROOT/wsp/practice"
+recs = [json.loads(line) for line in open(os.path.join(work, "gen_1.jsonl"))]
+gold_by_id={}; prompt_by_id={}
+with open(os.path.join(practice, "practice.jsonl")) as f:
+    for line in f:
+        r=json.loads(line); gold_by_id[r["id"]]=r; prompt_by_id[r["id"]]=r["prompt"]
+
+def parse_json(s):
+    try: return json.loads(s)
+    except Exception: return None
+
+stat = collections.Counter()
+rows=[]
+for r in recs:
+    if r["failure"]!="wrong_status": continue
+    resp = parse_json(r["response"]); gold = parse_json(gold_by_id[r["id"]]["gold_response"])
+    if resp is None or gold is None: continue
+    rs, gs = resp.get("status"), gold.get("status")
+
+---
+$WSP_ROOT/wsp/runs/ocqwen38max_q8b_p10/work/.kq/code_14.py 3551
+# Hypothesis: count how many failures would become fully correct if (a) answer decimals were replaced by exact gold rationals, or (b) facts were replaced by gold facts, keeping other fields as generated.
+import json, os, collections
+from fractions import Fraction
+work = "$WSP_ROOT/wsp/runs/ocqwen38max_q8b_p10/work"
+practice = "$WSP_ROOT/wsp/practice"
+recs = [json.loads(line) for line in open(os.path.join(work, "gen_1.jsonl"))]
+gold_by_id={}
+with open(os.path.join(practice, "practice.jsonl")) as f:
+    for line in f:
+        r=json.loads(line); gold_by_id[r["id"]]=r
+
+def parse_json(s):
+    try: return json.loads(s)
+    except Exception: return None
+def try_frac(x):
+    if isinstance(x,(int,float)):
+        try: return Fraction(x)
+        except Exception: return None
+    if isinstance(x,str):
+        try: return Fraction(x.strip())
+        except Exception: return None
+    return None
+
+def ans_close(ra, ga, tol):
+    if not (isinstance(ra,di
+---
+$WSP_ROOT/wsp/runs/ocqwen38max_q8b_p10/work/.kq/code_15.py 3368
+# Hypothesis: build teacher-forced items truncated exactly before the first digit of the answer value, for decimal-failure vs fraction-correct problems, to localize the format decision.
+import json, os, collections, re
+from fractions import Fraction
+work = "$WSP_ROOT/wsp/runs/ocqwen38max_q8b_p10/work"
+practice = "$WSP_ROOT/wsp/practice"
+recs = {json.loads(line)["id"]: json.loads(line) for line in open(os.path.join(work, "gen_1.jsonl"))}
+gold_by_id={}; prompt_by_id={}
+with open(os.path.join(practice, "practice.jsonl")) as f:
+    for line in f:
+        r=json.loads(line); gold_by_id[r["id"]]=r; prompt_by_id[r["id"]]=r["prompt"]
+
+def parse_json(s):
+    try: return json.loads(s)
+    except Exception: return None
+def try_frac(x):
+    try: return Fraction(str(x).strip())
+    except Exception: return None
+
+dec_items=[]; frac_items=[]
+for rid, r in recs.items():
+    if r["family"] not in ("rate","affine"): continue
+    resp=parse_json(r["response"]
+---
+$WSP_ROOT/wsp/runs/ocqwen38max_q8b_p10/work/.kq/code_18.py 1051
+# Hypothesis: at the token immediately after the answer key opening quote, the model's top tokens will reveal whether it tends to start a decimal or an exact rational; inspect topk.
+import numpy as np, json, os
+work = "$WSP_ROOT/wsp/runs/ocqwen38max_q8b_p10/work"
+fwd = os.path.join(work, "fwd_2")
+meta = json.load(open(os.path.join(fwd, "meta.json")))
+tl = np.load(os.path.join(fwd, "token_logprobs.npy"))
+topk_ids = np.load(os.path.join(fwd, "topk_ids.npy"))
+topk_lp = np.load(os.path.join(fwd, "topk_logprobs.npy"))
+labels = json.load(open(os.path.join(work, "tf_labels.json")))
+print("meta:", {k:v for k,v in meta.items() if k!='return'} if isinstance(meta,dict) else meta)
+print("tl shape:", tl.shape, "topk ids shape:", topk_ids.shape)
+# find last non-NaN position for first few rows
+for i in range(3):
+    vals = tl[i]
+    nonnan = np.where(~np.isnan(vals))[0]
+    print(i, labels[i], "last nonnan pos:", nonnan[-1] if len(nonnan) else None, "len:", len(vals), "last log
+---
+$WSP_ROOT/wsp/runs/ocqwen38max_q8b_p10/work/.kq/code_19.py 1331
+# Hypothesis: the top-k next-token distribution at the final position reveals whether the model starts with a digit (decimal) vs. an exact rational.
+import numpy as np, json, os
+from fractions import Fraction
+work = "$WSP_ROOT/wsp/runs/ocqwen38max_q8b_p10/work"
+fwd = os.path.join(work, "fwd_2")
+topk_ids = np.load(os.path.join(fwd, "topk_ids.npy"))
+topk_lp = np.load(os.path.join(fwd, "topk_logprobs.npy"))
+labels = json.load(open(os.path.join(work, "tf_labels.json")))
+
+def tokstr(tid):
+    s = tok.decode([int(tid)])
+    return s
+
+def num_digits(numer_str):
+    try:
+        f = Fraction(numer_str)
+        return len(str(f.numerator))
+    except Exception:
+        return len(str(numer_str).split("/")[0])
+
+for i, lab in enumerate(labels):
+    ntok = topk_ids.shape[1] - 1  # meta note: topk has length n incl last? shape is 315 vs tl 314
+    # find actual last valid index: topk_ids padded? last row may be zeros; use n_tokens from meta
+    ids = topk_ids[i, -1, :]
+    lp
+---
+$WSP_ROOT/wsp/runs/ocqwen38max_q8b_p10/work/.kq/code_2.py 1344
+# Hypothesis: a stratified diagnostic sample and a held-out split by group_id will let 
+[output cut at 10,000 characters]
+
+[forward passes used: 3 of 10; Python runs used: 35 of 300]

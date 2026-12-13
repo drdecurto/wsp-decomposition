@@ -1,0 +1,41 @@
+Output of your code (Python run 32 of 300, 1.2 s):
+practice rows 25831
+Counter({'wrong_answer': 215, 'wrong_facts': 58, None: 47, 'wrong_status': 19, 'cut_at_max_tokens': 9, 'invalid_json': 3})
+Counter({False: 304, True: 47})
+
+By family
+affine 29 / 64 0.453
+energy 2 / 70 0.029
+mean 0 / 48 0.000
+product 0 / 55 0.000
+rate 16 / 72 0.222
+variance 0 / 42 0.000
+
+By view
+base 9 / 39 0.231
+boundary 6 / 39 0.154
+context_academic 6 / 39 0.154
+context_business 6 / 39 0.154
+counterfactual 6 / 39 0.154
+distractor 4 / 39 0.103
+expansion 2 / 39 0.051
+paraphrase 8 / 39 0.205
+units 0 / 39 0.000
+
+By language
+ar 2 / 27 0.074
+ca 6 / 27 0.222
+de 4 / 27 0.148
+en 6 / 27 0.222
+es 6 / 27 0.222
+eu 1 / 27 0.037
+fr 3 / 27 0.111
+it 3 / 27 0.111
+lb 1 / 27 0.037
+pt 4 / 27 0.148
+ru 3 / 27 0.111
+zh-cn 4 / 27 0.148
+zh-tw 4 / 27 0.148
+
+
+[forward passes used: 1 of 10; Python runs used: 32 of 300]

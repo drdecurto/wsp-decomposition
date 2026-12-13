@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Reconstruct the fixed chat text to align teacher-forced positions with JSON answer fields.\ndef chat_text(r,completion,thinking=False):\n s=''\n for m in r['prompt']:\n  s+=f\"<|im_start|>{m['role']}\\n{m['content']}<|im_end|>\\n\"\n s+='<|im_start|>assistant\\n'\n if not thinking:s+='<think>\\n\\n</think>\\n\\n'\n return s+completion\nfor i,it in enumerate(sel[:3]):\n r=rowmap[it['id']]; txt=chat_text(r,r['gold_response'])\n enc=tok.encode(txt,add_special_tokens=False)\n print(i,len(enc.ids),json.load(open(f2+'meta.json'))['n_tokens'][i])\n print([(j,tok.decode([x])) for j,x in list(enumerate(enc.ids))[-60:]])\n# locate completion start via common prefix with observed metadata lengths\n",
+ "py_run": 12,
+ "turn": 15
+}

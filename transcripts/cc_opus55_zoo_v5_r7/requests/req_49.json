@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# In s4 (fixed), are remaining answer errors repeating decimals (exactness) or wrong values?\ndef form_of(v):\n    v=str(v)\n    return 'frac' if '/' in v else ('dec' if '.' in v else 'int')\ncnt_=collections.Counter()\nfor x in S4:\n    r_=fixbrace(x['response']); g=json.loads(ROWS[x['id']]['gold_response'])\n    if grade(r_,ROWS[x['id']]['gold_response'])!='answer': continue\n    o=json.loads(r_)\n    for k_,v_ in o['answer'].items():\n        gv_=tofr(g['answer'].get(k_)); mv=tofr(v_)\n        close = (gv_ is not None and mv is not None and abs(float(mv)-float(gv_))<=1e-6*max(1,abs(float(gv_))))\n        cnt_[(form_of(v_), 'close' if close else 'far')]+=1\nprint(cnt_)\ncnt0=collections.Counter()\nfor x in S0:\n    if grade(x['response'],ROWS[x['id']]['gold_response'])!='answer': continue\n    o=json.loads(x['response']); g=json.loads(ROWS[x['id']]['gold_response'])\n    for k_,v_ in o['answer'].items():\n        gv_=tofr(g['answer'].get(k_)); mv=tofr(v_)\n        close = (gv_ is not None and mv is not None and abs(float(mv)-float(gv_))<=1e-6*max(1,abs(float(gv_))))\n        cnt0[(form_of(v_), 'close' if close else 'far')]+=1\nprint(cnt0)\n",
+ "py_run": 44,
+ "turn": 49
+}

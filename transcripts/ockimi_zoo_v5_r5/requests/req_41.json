@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: the six-tensor edit has a real held-out gain, but late-stage JSON corruption and wrong-answer flips can be reduced by strength tuning; quantify failures by family and flip type.\no7=rd(W+'/gen_7_original.jsonl');e7=rd(W+'/gen_7_edited.jsonl')\nprint('by family original/edited and flips')\nfor fam in sorted(set(r['family'] for r in o7)):\n z=[(a,b) for a,b in zip(o7,e7) if a['family']==fam]\n print(fam,len(z),round(sum(a['correct'] for a,b in z)/len(z),3),round(sum(b['correct'] for a,b in z)/len(z),3),'W2R',sum(not a['correct'] and b['correct'] for a,b in z),'R2W',sum(a['correct'] and not b['correct'] for a,b in z))\nprint('\\nR2W')\nfor a,b in zip(o7,e7):\n if a['correct'] and not b['correct']:\n  print(a['id'],a['family'],a['language'],a['view'],b['failure'],'gold',pr[a['id']]['gold_response'][:160]);print('O',a['response'][:230]);print('E',b['response'][:230])\nprint('\\nJSON invalid families',collections.Counter((b['family'],b['language']) for b in e7 if b['failure'] in ('invalid_json','wrong_schema')).most_common(15))\nprint('invalid views',collections.Counter(b['view'] for b in e7 if b['failure'] in ('invalid_json','wrong_schema')))\n",
+ "py_run": 34,
+ "turn": 41
+}

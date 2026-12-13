@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "dev_512 len: 512 val_512 len: 512 sweep_128 len: 128\ngen1 ids == dev_512? True\n",
+ "seconds": 0.6
+}

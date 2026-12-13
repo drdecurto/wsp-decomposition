@@ -1,0 +1,6 @@
+Output of your code (Python run 35 of 300, 0.3 s):
+consensus_svd args: ('name', 'adapters_weights', 'Bs', 'As', 'a', 'w', 'B', 'A', 's', 'B_cat', 'A_cat', 'Qb', 'Rb', 'Qa', 'Ra', 'M', 'U_m', 'S', 'Vh_m', 'U', 'Vh')
+consensus_svd consts: (None, 0, 1, ('dim',), 'reduced', ('mode',), False, ('full_matrices',))
+
+
+[forward passes used: 0 of 10; Python runs used: 35 of 300]

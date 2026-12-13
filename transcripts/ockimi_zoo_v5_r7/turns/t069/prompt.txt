@@ -1,0 +1,8 @@
+Output of your code (Python run 41 of 300, 0.6 s):
+cwd $WSP_ROOT/wsp/runs/ockimi_zoo_v5_r7/work abswork $WSP_ROOT/wsp/runs/ockimi_zoo_v5_r7/work relwork $WSP_ROOT/wsp/runs/ockimi_zoo_v5_r7/work/runs/ockimi_zoo_v5_r7/work
+holdout groups ['0326ba7a9496b5a28cad4074', '1695f9c03065cc9b5e473aab', '48aef427bbc2dec7ff301044', 'a46b224bc7e8a0fc8cc9f5fb', 'ae0073a1d68cdcca8afd6589', 'd4a9df176c6359e30b8ab7ca', 'ddf657cb5eb0cff5236582dc', 'e0e5a3b53a1c5a906876f142'] all designated hold False tune overlap {'0326ba7a9496b5a28cad4074', 'ae0073a1d68cdcca8afd6589'}
+overlap with any prior generated ID 0
+preflight OK; current tensors 5
+
+
+[forward passes used: 9 of 10; Python runs used: 41 of 300]

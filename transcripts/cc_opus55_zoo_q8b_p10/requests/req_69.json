@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Sample stratified ids from held-out groups B: 128 for sweep, 512 disjoint for final confirmation\nimport pandas as pd, random\npr=pd.read_json('$WSP_ROOT/wsp/practice/practice.jsonl',lines=True)\ntf6ids={x['id'] for x in json.load(open('tf6_items.json'))}\nB=pr[pr.group_id.isin(set(sp['B'])) & ~pr.id.isin(tf6ids)].sample(frac=1,random_state=7)\nB['k']=B.groupby(['language','view']).cumcount()\nB=B.sort_values(['k']).reset_index(drop=True)\nsw=B.id[:128].tolist(); conf=B.id[128:640].tolist()\njson.dump(sw,open('sweep3_ids.json','w')); json.dump(conf,open('conf_ids.json','w'))\nprint(len(B), B.iloc[:128].view.value_counts().to_dict(), B.iloc[:128].language.nunique(), B.iloc[128:640].view.value_counts().to_dict())\n",
+ "py_run": 63,
+ "turn": 69
+}

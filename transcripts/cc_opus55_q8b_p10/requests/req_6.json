@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: read failures, esp. wrong_answer and why es/it/eu/lb are 0 (maybe facts/answer format, e.g. decimals instead of fractions).\ng=[json.loads(l) for l in open(f'{W}/gen_1.jsonl')]\nprint(g[0].keys())\nbyid=df.set_index('id')\nfor x in g[:1]: print({k:(str(v)[:200]) for k,v in x.items()})\n",
+ "py_run": 5,
+ "turn": 6
+}

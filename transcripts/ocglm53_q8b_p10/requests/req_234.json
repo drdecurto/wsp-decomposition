@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Rebuild context: read notes embedded in meta files and the last code blocks of the previous session\nimport os, json, glob\nW='$WSP_ROOT/wsp/runs/ocglm53_q8b_p10/work'\nfor f in ['fwd_2','fwd_5','fwd_6']:\n    m=json.load(open(os.path.join(W,f,'meta.json')))\n    print('==',f,'note:',m.get('note'),'n_texts',m['n_texts'],'pool',m.get('pool'))\n    fl=m.get('files',{})\n    print('   files:', {k:(v if not isinstance(v,dict) else list(v)[:6]) for k,v in list(fl.items())[:8]} if fl else '')\ncodes=sorted(glob.glob(os.path.join(W,'.kq','code_*.py')), key=lambda p:int(p.split('_')[-1][:-3]))\nprint('n code files:',len(codes))\nfor p in codes[-6:]:\n    print('='*20, os.path.basename(p))\n    print(open(p).read()[:1800])\n",
+ "py_run": 228,
+ "turn": 262
+}

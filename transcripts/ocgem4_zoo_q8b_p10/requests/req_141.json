@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: Print full crosstabs without column truncation.\npd.set_option('display.max_columns', 20)\npd.set_option('display.width', 1000)\nprint(\"=== Failures by family ===\")\nprint(pd.crosstab(df_g1['family'], df_g1['failure'].fillna('CORRECT')))\nprint(\"\\n=== Failures by view ===\")\nprint(pd.crosstab(df_g1['view'], df_g1['failure'].fillna('CORRECT')))\n",
+ "py_run": 139,
+ "turn": 145
+}

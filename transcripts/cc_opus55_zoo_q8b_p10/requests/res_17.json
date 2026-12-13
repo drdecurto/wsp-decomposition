@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "v2_mined VmSize:\t201348144 kB\nv2_mined_s1 VmSize:\t201524320 kB\nv2_mined_s2 VmSize:\t201699472 kB\nv2_no_counterfactual VmSize:\t201874628 kB\nv2_random VmSize:\t202049780 kB\nv2_random_s1 VmSize:\t202224932 kB\nv2_random_s2 VmSize:\t202400088 kB\nv2_translated VmSize:\t202576264 kB\nv3_mined VmSize:\t202751420 kB\nv3_random VmSize:\t202926572 kB\nv4c_8b_s1 VmSize:\t203101724 kB\nv4c_8b_s2 VmSize:\t203276880 kB\nv4c_8b_s3 VmSize:\t203453056 kB\n",
+ "seconds": 8.7
+}

@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "9 total:'x + y \n7 convention:'?'!\n5 distance_km:'?'!\n5 efficiency:'0.8'!\n4 capacity_wh:'?'!\n3 domain:'real'!\n2 total:'Maximiere x*x*y unter der Nebenbedingung x+y\n2 capacity_wh:'98300'!\n2 capacity_wh:'737/50'!\n1 total:'x+y\n1 total:'511.5 + 511.5 \n1 total:'101 + 101 \n1 total:'101+101'!\n1 total:'1'!\n1 weight_a:2!\n1 weight_b:None!\n1 a:65!\n1 capacity_wh:'611.6'!\n1 capacity_wh:'79/25'!\n1 capacity_wh:'644'!\n1 capacity_wh:'160700'!\n1 duration_h:'2760'!\n1 capacity_wh:'439000'!\n1 capacity_wh:'4000'!\n1 capacity_wh:855!\n1 efficiency:0.8!\n1 capacity_wh:'372/25'!\n1 capacity_wh:'1117/100'!\n1 capacity_wh:'161/25'!\n1 capacity_wh:'627/50'!\n",
+ "seconds": 0.9
+}

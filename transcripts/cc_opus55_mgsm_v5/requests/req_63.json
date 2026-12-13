@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# cwd is the work folder already; list it\nprint(sorted(os.listdir('.')))\n",
+ "py_run": 57,
+ "turn": 63
+}

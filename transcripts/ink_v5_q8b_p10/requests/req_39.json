@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Inspect one generation record structure\nimport os, json\nwork = \"$WSP_ROOT/wsp/runs/ink_v5_q8b_p10/work\"\nwith open(os.path.join(work, \"gen_5_original.jsonl\")) as f:\n    first = json.loads(f.readline())\n    print(\"keys:\", list(first.keys()))\n    for k,v in first.items():\n        if isinstance(v, dict):\n            print(k, \"dict keys:\", list(v.keys())[:10], \"values sample:\", {sk: v[sk] for sk in list(v.keys())[:2]})\n        elif isinstance(v, list):\n            print(k, \"list len:\", len(v), \"first few:\", v[:2] if v else None)\n        else:\n            print(k, \"value:\", str(v)[:200])\n",
+ "py_run": 34,
+ "turn": 41
+}

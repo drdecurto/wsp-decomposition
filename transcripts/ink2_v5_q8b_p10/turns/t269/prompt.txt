@@ -1,0 +1,20 @@
+Output of your code (Python run 95 of 300, 0.9 s):
+done 151
+affine -4.014 38
+energy -4.183 23
+mean -4.014 20
+product -3.884 29
+rate -3.919 29
+variance -3.882 12
+view:base -4.042 19
+view:boundary -4.103 38
+view:context_academic -3.89 11
+view:context_business -3.828 12
+view:counterfactual -3.903 16
+view:distractor -4.087 10
+view:expansion -3.732 10
+view:paraphrase -3.902 21
+view:units -4.131 14
+
+
+[forward passes used: 2 of 10; Python runs used: 95 of 300]

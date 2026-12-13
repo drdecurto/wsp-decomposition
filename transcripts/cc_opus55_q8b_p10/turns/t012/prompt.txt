@@ -1,0 +1,21 @@
+Output of your code (Python run 10 of 300, 0.6 s):
+Traceback (most recent call last):
+  File "$WSP_ROOT/wsp/h/kernel_server.py", line 160, in run_cell
+    exec(compile(tree, "<cell>", "exec"), G)
+  File "<cell>", line 14, in <module>
+  File "$WSP_ROOT/envs/vllm32/lib/python3.12/site-packages/pandas/core/reshape/pivot.py", line 1078, in crosstab
+    pass_objs = [x for x in index + columns if isinstance(x, (ABCSeries, ABCDataFrame))]
+                            ~~~~~~^~~~~~~~~
+  File "$WSP_ROOT/envs/vllm32/lib/python3.12/site-packages/pandas/core/ops/common.py", line 85, in new_method
+    return method(self, other)
+           ^^^^^^^^^^^^^^^^^^^
+  File "$WSP_ROOT/envs/vllm32/lib/python3.12/site-packages/pandas/core/arraylike.py", line 190, in __add__
+    return self._arith_method(other, operator.add)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "$WSP_ROOT/envs/vllm32/lib/python3.12/site-packages/pandas/core/series.py", line 6751, in _arith_method
+    return base.IndexOpsMixin._arith_method(self, other, op)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: Lengths of operands do not match: 512 != 1
+
+
+[forward passes used: 1 of 10; Python runs used: 10 of 300]

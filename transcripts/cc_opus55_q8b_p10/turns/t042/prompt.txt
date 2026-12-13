@@ -1,0 +1,18 @@
+Output of your code (Python run 35 of 300, 0.6 s):
+de wrong_answer {   "status": "solved",   "facts": {     "a": "1023",     "b": "38",     "c": "69",     "convention": "population"   },   "explanation": "Zuerst berechnen wir den Mittelwert der Daten: (1023 + 38 + 69) / 3 = 1130 / 3. Dann berechnen wir die Abweichungsquadrate: (1023 - 1130/3)^2 + (38 - 1130/3)^2 + (69 - 1130/3)^2. Summe der Abweichungsquadrate ist 
+  GOLD {'variance': '1881302/9'}
+zh-cn wrong_answer {   "status": "solved",   "facts": {     "a": 590,     "b": 2,     "weight_a": 17,     "weight_b": 2   },   "explanation": "???????????????(a * weight_a + b * weight_b) / (weight_a + weight_b)??????(590 * 17 + 2 * 2) / (17 + 2) = (10030 + 4) / 19 = 10034 / 19?????? 528.1052631578947?",   "answer": {     "mean": "528.1052631578947"   } } 
+  GOLD {'mean': '10034/19'}
+pt wrong_answer {   "status": "solved",   "facts": {     "a": 1328,     "b": 26,     "c": 73,     "convention": "population"   },   "explanation": "Primeiro, calculamos a m?dia da popula??o: (1328 + 26 + 73) / 3 = 1427 / 3 ? 475.6667. Em seguida, calculamos a diferen?a de cada valor da m?dia e elevamos ao quadrado: (1328 - 475.6667)^2 ? 713344.4444, (26 - 475.6667 
+  GOLD {'variance': '3272438/9'}
+pt wrong_answer {   "status": "solved",   "facts": {     "distance_km": 12670,     "duration_h": 36   },   "explanation": "Para calcular a velocidade m?dia, utilizamos a f?rmula: velocidade m?dia = dist?ncia percorrida / tempo gasto. Substituindo os valores fornecidos, temos: velocidade m?dia = 12670 km / 36 h = 351.9444... km/h. Arredondando para duas casas decim 
+  GOLD {'speed_kmh': '6335/18'}
+de wrong_answer {   "status": "solved",   "facts": {     "a": "1023",     "b": "38",     "c": "69",     "convention": "population"   },   "explanation": "Zuerst berechnen wir den Mittelwert der Daten: (1023 + 38 + 69) / 3 = 1130 / 3. Dann berechnen wir die Abweichungsquadrate: (1023 - 1130/3)^2 + (38 - 1130/3)^2 + (69 - 1130/3)^2. Summe der Abweichungsquadrate ist 
+  GOLD {'variance': '1881302/9'}
+de wrong_answer {   "status": "solved",   "facts": {     "distance_km": "8980",     "duration_h": "9"   },   "explanation": "Die Durchschnittsgeschwindigkeit kann mit der Formel berechnet werden: Durchschnittsgeschwindigkeit = Gesamtdistanz / Gesamtzeit. Die Gesamtdistanz betr?gt 8980 km und die Gesamtzeit 9 Stunden. Somit ergibt sich: 8980 km / 9 h = 997,777... k 
+  GOLD {'speed_kmh': '8980/9'}
+de wrong_answer {   "status": "solved",   "facts": {     "a": "39",     "b": "15296"   },   "explanation": "Um die Gleichung a*x = b zu l?sen, dividieren wir beide Seiten durch a. Das ergibt x = b / a. Mit den gegebenen Werten a = 39 und b = 15296 ergibt sich x = 15296 / 39. Durch die exakte Division erhalten wir x = 392.",   "answer": {     "x": "392"   } } 
+  GOLD {'x': '15296/39'}
+
+
+[forward passes used: 4 of 10; Python runs used: 35 of 300]

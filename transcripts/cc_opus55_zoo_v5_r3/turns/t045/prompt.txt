@@ -1,0 +1,16 @@
+Output of your code (Python run 39 of 300, 0.9 s):
+norms 1383.2075 169.77957
+corr pred vs actual lq-ln 0.7354555293214481 [-3.7483 10.5355  9.3617] [ 1.25  17.125 14.625]
+26 {'miss': 1.99, 'pres_b': 1.05, 'pres_s': -0.14}
+27 {'miss': -2.57, 'pres_b': 2.34, 'pres_s': 2.83}
+28 {'miss': -7.36, 'pres_b': 1.47, 'pres_s': 3.57}
+29 {'miss': 6.0, 'pres_b': 2.24, 'pres_s': 1.99}
+30 {'miss': 24.0, 'pres_b': 2.95, 'pres_s': -0.6}
+31 {'miss': -9.52, 'pres_b': -5.16, 'pres_s': -6.35}
+32 {'miss': 2.42, 'pres_b': -15.14, 'pres_s': -12.82}
+33 {'miss': 8.93, 'pres_b': 2.32, 'pres_s': 2.75}
+34 {'miss': 19.21, 'pres_b': 2.29, 'pres_s': 3.54}
+35 {'miss': -17.14, 'pres_b': -3.77, 'pres_s': -5.2}
+
+
+[forward passes used: 5 of 10; Python runs used: 39 of 300]

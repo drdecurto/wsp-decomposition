@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "try:\n    d = adapter_delta('v2_mined', 'model.layers.0.mlp.down_proj.weight')\n    print(type(d), d.shape if hasattr(d,'shape') else None)\nexcept Exception as e:\n    print('err', e)\n",
+ "py_run": 87,
+ "turn": 592
+}

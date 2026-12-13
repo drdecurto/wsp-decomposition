@@ -1,0 +1,36 @@
+Output of your code (Python run 46 of 300, 0.3 s):
+Correct with different string! [affine|ca|base] GOLD: {'x': '10190/21'} vs PRED: {'x': '20380/42'}
+Correct with different string! [rate|eu|base] GOLD: {'speed_kmh': '1571'} vs PRED: {'speed_kmh': 1571}
+Correct with different string! [affine|pt|base] GOLD: {'x': '9667'} vs PRED: {'x': 9667}
+Correct with different string! [rate|pt|base] GOLD: {'speed_kmh': '1571'} vs PRED: {'speed_kmh': 1571}
+Correct with different string! [affine|de|paraphrase] GOLD: {'x': '10190/21'} vs PRED: {'x': '20380/42'}
+Correct with different string! [affine|en|paraphrase] GOLD: {'x': '978'} vs PRED: {'x': '10758/11'}
+Correct with different string! [affine|fr|paraphrase] GOLD: {'x': '978'} vs PRED: {'x': '10758/11'}
+Correct with different string! [affine|pt|paraphrase] GOLD: {'x': '11232'} vs PRED: {'x': 11232}
+Correct with different string! [rate|es|distractor] GOLD: {'speed_kmh': '190/17'} vs PRED: {'speed_kmh': '380/34'}
+Correct with different string! [affine|pt|distractor] GOLD: {'x': '9667'} vs PRED: {'x': 9667}
+Correct with different string! [rate|ru|distractor] GOLD: {'speed_kmh': '140/11'} vs PRED: {'speed_kmh': '280/22'}
+Correct with different string! [rate|zh-cn|distractor] GOLD: {'speed_kmh': '1835'} vs PRED: {'speed_kmh': '1835/1'}
+Correct with different string! [rate|zh-tw|distractor] GOLD: {'speed_kmh': '190/17'} vs PRED: {'speed_kmh': '380/34'}
+Correct with different string! [affine|eu|context_academic] GOLD: {'x': '5748/25'} vs PRED: {'x': 229.92}
+Correct with different string! [rate|it|context_academic] GOLD: {'speed_kmh': '7735/16'} vs PRED: {'speed_kmh': '483.4375'}
+Correct with different string! [affine|pt|context_academic] GOLD: {'x': '978'} vs PRED: {'x': 978}
+Correct with different string! [rate|pt|context_academic] GOLD: {'speed_kmh': '1571'} vs PRED: {'speed_kmh': 1571}
+Correct with different string! [rate|ru|context_academic] GOLD: {'speed_kmh': '884/5'} vs PRED: {'speed_kmh': '176.8'}
+Correct with different string! [affine|zh-cn|context_academic] GOLD: {'x': '1456'} vs PRED: {'x': '1456/1'}
+Correct with different string! [rate|zh-tw|context_academic] GOLD: {'speed_kmh': '190/17'} vs PRED: {'speed_kmh': '380/34'}
+Correct with different string! [affine|eu|context_business] GOLD: {'x': '845'} vs PRED: {'x': 845}
+Correct with different string! [rate|eu|context_business] GOLD: {'speed_kmh': '1571'} vs PRED: {'speed_kmh': 1571}
+Correct with different string! [affine|ru|context_business] GOLD: {'x': '18889/15'} vs PRED: {'x': '56667/45'}
+Correct with different string! [rate|ru|context_business] GOLD: {'speed_kmh': '884/5'} vs PRED: {'speed_kmh': '176.8'}
+Correct with different string! [affine|ru|expansion] GOLD: {'x': '10190/21'} vs PRED: {'x': '20380/42'}
+Correct with different string! [rate|zh-tw|expansion] GOLD: {'speed_kmh': '1835'} vs PRED: {'speed_kmh': '1835/1'}
+Correct with different string! [affine|ca|counterfactual] GOLD: {'x': '11497/50'} vs PRED: {'x': '229.94'}
+Correct with different string! [rate|it|counterfactual] GOLD: {'speed_kmh': '8841/50'} vs PRED: {'speed_kmh': '176.82'}
+Correct with different string! [affine|pt|counterfactual] GOLD: {'x': '44929/4'} vs PRED: {'x': 11232.25}
+Correct with different string! [affine|ru|counterfactual] GOLD: {'x': '11497/50'} vs PRED: {'x': '229.94'}
+Correct with different string! [rate|zh-cn|counterfactual] GOLD: {'speed_kmh': '8841/50'} vs PRED: {'speed_kmh': '176.82'}
+Correct with different string! [rate|zh-tw|counterfactual] GOLD: {'speed_kmh': '15711/10'} vs PRED: {'speed_kmh': '1571.1'}
+
+
+[forward passes used: 1 of 10; Python runs used: 46 of 300]

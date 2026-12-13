@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# cwd is the work folder; restore W and summarize the last passes + notes\nW=WORK\nfs=sorted(glob.glob(W+'/gen_*'),key=os.path.getmtime)\nprint([os.path.basename(f) for f in fs])\nprint(os.listdir(W))\nprint(open(W+'/notes.md').read()[-2000:])\n",
+ "py_run": 57,
+ "turn": 63
+}

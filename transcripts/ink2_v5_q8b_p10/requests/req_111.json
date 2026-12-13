@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import os, json\nfrom collections import Counter\nW = \"$WSP_ROOT/wsp/runs/ink2_v5_q8b_p10/work\"\nprac = \"$WSP_ROOT/wsp/practice_v2/practice.jsonl\"\nidmap = {}\nwith open(prac) as f:\n    for l in f:\n        r = json.loads(l); idmap[r[\"id\"]] = r\nn_cases=0; agree=0\nexamples=[]\nfor line in open(prac):\n    r = json.loads(line)\n    if r['family']!='mean': continue\n    gold = json.loads(r['gold_response'])\n    wa = gold['facts'].get('weight_a'); wb = gold['facts'].get('weight_b')\n    try:\n        wa=float(wa); wb=float(wb)\n    except: continue\n    if wa==0 and wb>0:\n        n_cases+=1\n        if gold['status']=='solved': agree+=1\n        if len(examples)<3: examples.append((r['id'], r['view'], r['language'], gold['status'], gold['answer']))\nprint(\"weight_a=0 & solved\", agree, \"/\", n_cases)\nfor e in examples: print(e)\n# check all mean gold: what does gold do when weight_a=0? maybe weight_a=0 means ignore a\n",
+ "py_run": 109,
+ "turn": 287
+}

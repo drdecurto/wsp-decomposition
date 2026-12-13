@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Compare cand vectors corr with random Gaussian\nimport torch\nwork = '$WSP_ROOT/wsp/runs/ink2_v5_q8b_p10/work'\ng1 = load('model.layers.1.mlp.gate_proj.weight').float()\ncand = []\nfor i in range(12288):\n    v = g1[i]\n    if v.norm() < 0.001: continue\n    cand.append(i)\nprint('nonzero rows layer1 gate:', len(cand))\n# how many rows are exactly zero?\nprint('exact zero rows g1:', (g1.norm(dim=1)==0).sum().item())\nu1 = load('model.layers.1.mlp.up_proj.weight').float()\nprint('exact zero rows u1:', (u1.norm(dim=1)==0).sum().item())\nd1 = load('model.layers.1.mlp.down_proj.weight').float()\nprint('exact zero cols d1:', (d1.norm(dim=0)==0).sum().item())\n",
+ "py_run": 167,
+ "turn": 356
+}

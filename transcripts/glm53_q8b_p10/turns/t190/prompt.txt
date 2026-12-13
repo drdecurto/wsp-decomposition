@@ -1,0 +1,15 @@
+Output of your code (Python run 118 of 300, 0.6 s):
+Traceback (most recent call last):
+  File "$WSP_ROOT/wsp/h/kernel_server.py", line 78, in run_cell
+    tree = ast.parse(code, mode="exec")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/apps/ACC/MINIFORGE/25.3.0-3/lib/python3.12/ast.py", line 52, in parse
+    return compile(source, filename, mode, flags,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<unknown>", line 10
+    if line.strip()
+                   ^
+SyntaxError: expected ':'
+
+
+[forward passes used: 1 of 10; Python runs used: 118 of 300]

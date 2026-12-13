@@ -1,0 +1,7 @@
+{
+ "ok": false,
+ "error": "ValueError: no edit saved yet: 'edited' would equal the original",
+ "trace": "Traceback (most recent call last):\n  File \"$WSP_ROOT/wsp/h/node.py\", line 559, in main\n    res = {\"ok\": True, \"summary\": fwd.generate(k, spec)}\n                                  ^^^^^^^^^^^^^^^^^^^^^\n  File \"$WSP_ROOT/wsp/h/node.py\", line 392, in generate\n    raise ValueError(\"no edit saved yet: 'edited' would equal the original\")\nValueError: no edit saved yet: 'edited' would equal the original\n",
+ "type": "forward",
+ "seconds": 0.0
+}

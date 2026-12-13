@@ -1,0 +1,7 @@
+Output of your code (Python run 29 of 300, 0.6 s):
+cwd: $WSP_ROOT/wsp/runs/ink2zoo_v6_q8b_p10/work
+runs ERR [Errno 2] No such file or directory: 'runs'
+$WSP_ROOT/wsp ERR this path is outside the files of the task: $WSP_ROOT/wsp
+
+
+[forward passes used: 1 of 10; Python runs used: 29 of 300]

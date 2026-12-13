@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json, pickle, numpy as np, os\n\nwork = \"runs/ocqwen38max_zoo_q8b_p10/work\"\nsc = json.load(open(os.path.join(work, \"consensus_svd_scalars.json\")))\nprint(\"consensus_svd_scalars keys:\", list(sc.keys())[:50] if isinstance(sc, dict) else type(sc))\nif isinstance(sc, dict):\n    for k, v in list(sc.items())[:30]:\n        if isinstance(v, list):\n            print(k, \"list len\", len(v), str(v[:8])[:200])\n        elif isinstance(v, dict):\n            print(k, \"dict\", {kk: vv for kk, vv in list(v.items())[:8]})\n        else:\n            print(k, v)\n",
+ "py_run": 37,
+ "turn": 39
+}

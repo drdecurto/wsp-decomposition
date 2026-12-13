@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# hypothesis: a second disjoint 512-row sample from the 25 free groups doubles held-out power for the keep/drop decision\ns9=set(sel)\nrest=[i for g in sorted(bg) for i in bg[g] if i not in s9]\nrandom.seed(10); random.shuffle(rest)\nsel10=rest[:512]; json.dump(sel10,open('held10.json','w'))\nopen('notes.md','a').write(\"\\n- pass9 both held9 (512 rows, 25 untouched groups): orig 20.7%, ex_first s0.5 21.7%, diff +1.0+-1.1 (w->r18 r->w13). boundary .113->.21, cut 7->0, but wrong_status 32->67 (explanation concludes needs_clarification on solvable), invalid_json 1->12 (LaTeX \\\\geq escapes). pass10: held10.json disjoint rows same groups.\\n\")\nprint(len(sel10), len(set(sel10)&s9))\n",
+ "py_run": 92,
+ "turn": 102
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: activation leverage identifies the causal mid-MLP path; print it and candidate construction metadata without re-reading large adapter tables.\nfor fn in ['activation_leverage.csv','candidateA_meta.json']:\n print('\\n'+fn); print(open(W+'/'+fn).read()[:9000])\nsub=d[(d['layer']>=20)&(d.kind.str.startswith('mlp'))][cols]\nprint(sub.sort_values(['layer','kind']).to_string(index=False))\n",
+ "py_run": 29,
+ "turn": 35
+}

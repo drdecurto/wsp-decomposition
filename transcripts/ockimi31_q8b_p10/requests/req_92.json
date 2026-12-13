@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Reconstruct the teacher-forced null examples and token positions to verify whether neuron 9840 actually points toward JSON null.\nfor fn in ['tf16.json','tf_actual.json','tf_items.json','tf_reorder.json']:\n    print('\\n',fn,str(json.load(open(fn)))[:1200])\nprint('\\nTF7 saved globals')\nfor nm in ['ids7','comp','items','variants','ranks','lps','matches','nullkeys']:\n    try: print(nm,str(globals()[nm])[:1800])\n    except Exception as ex: print(nm,ex)\nA=np.load('fwd_7/mlp_act_L32.npy',mmap_mode='r'); H=np.load('fwd_7/hidden_L36.npy',mmap_mode='r')\nprint('shapes',A.shape,H.shape)\n# show high activation locations for 9840 and decoded tokens around them\nfor ii in range(min(16,A.shape[0])):\n    aa=np.asarray(A[ii,:,9840]); mx=aa.max(); wh=np.where(aa>0.8*mx)[0]\n    print(ii,'max',round(float(mx),2),'peak positions',wh[:10].tolist())\n",
+ "py_run": 83,
+ "turn": 101
+}

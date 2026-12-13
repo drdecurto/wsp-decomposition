@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Prepare an independent confirmation set: 512 transfer_check rows (unseen problems) for a 'both' pass\nP=[json.loads(l) for l in open('$WSP_ROOT/wsp/practice_mgsm/practice.jsonl')]\ntc=[r['id'] for r in P if r['split']=='transfer_check']\nimport random; random.seed(0); sel=random.sample(tc,512)\njson.dump(sel,open('tc512_ids.json','w')); len(sel), print(edited())\n",
+ "py_run": 62,
+ "turn": 68
+}

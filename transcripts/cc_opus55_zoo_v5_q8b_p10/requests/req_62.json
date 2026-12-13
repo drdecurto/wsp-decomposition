@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# cwd is the work dir; inspect state\nW='.'\nprint(sorted(os.listdir(W)))\nprint(open('edit_A.json').read()[:1500] if os.path.exists('edit_A.json') else 'no edit_A')\nprint(edited())\nprint(open('notes.md').read()[-1500:])\n",
+ "py_run": 56,
+ "turn": 63
+}

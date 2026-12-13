@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Localize the likelihood gain to gold-response tokens and diagnose which answer fields improve, rather than relying on the pooled prompt+response average.\nimport numpy as np,json,os\nfor k in [4,5]:\n print(k,os.listdir(f'fwd_{k}'))\n print(open(f'fwd_{k}/meta.json').read()[:5000])\na=np.load('fwd_4/token_logprobs.npy'); b=np.load('fwd_5/token_logprobs.npy')\nprint(a.shape,'finite',np.isfinite(a).sum(),'mean paired diff',np.nanmean(b-a),'median',np.nanmedian(b-a))\nd=b-a\nper=np.nanmean(d,axis=1)\nprint('per-text quantiles',np.nanquantile(per,[0,.1,.25,.5,.75,.9,1]),'improved',np.sum(per>0))\nitems=json.load(open('confirm128_gold_items.json'))\nix=np.argsort(per)\nfor i in list(ix[:3])+list(ix[-3:]): print(i,items[i],per[i])\n",
+ "py_run": 38,
+ "turn": 45
+}

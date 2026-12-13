@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: load_original may block model.norm.weight; load final norm directly from safetensors for analysis only.\nimport json, pathlib, safetensors, torch\nMODEL = pathlib.Path(\"$WSP_ROOT/models/Qwen3-8B\")\nindex = json.loads((MODEL/\"model.safetensors.index.json\").read_text())\nwm = index[\"weight_map\"]\nprint(\"norm shard\", wm.get(\"model.norm.weight\"))\nprint(\"lm_head shard\", wm.get(\"lm_head.weight\"))\nshard = wm[\"model.norm.weight\"]\nwith safetensors.safe_open(str(MODEL/shard), framework=\"pt\") as f:\n    keys = list(f.keys())\n    norm_w = f.get_tensor(\"model.norm.weight\").float()\nprint(\"norm_w\", norm_w.shape, norm_w[:5])\n# store in variable for later\nFINAL_NORM_W = norm_w\n",
+ "py_run": 46,
+ "turn": 51
+}

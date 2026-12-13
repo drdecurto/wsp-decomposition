@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "Counter({'wrong_answer_num_eq_False_strn_eq_False': 321, 'correct': 70, 'wrong_facts_num_eq_False_strn_eq_False': 42, 'wrong_facts_num_eq_False_strn_eq_True': 32, 'wrong_status': 32, 'unparseable': 12, 'wrong_schema': 3})\n",
+ "seconds": 1.2
+}

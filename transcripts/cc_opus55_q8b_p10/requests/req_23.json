@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: adding the hint direction at L16 via a rank-1 down_proj edit keyed on the decision-context activation makes the model write exact fractions.\nmd16=(H[16][n:]-H[16][:n]).mean(0)\nWd=load('model.layers.16.mlp.down_proj.weight'); print(Wd.shape)\nimport torch\ndelta=torch.tensor(np.outer(md16, u),dtype=torch.float32)\nsave_edit('model.layers.16.mlp.down_proj.weight', Wd+delta)\nprint(edited(), float(delta.norm()), float(Wd.norm()))\nsw=strat(d[d.group_id.isin(dev)&~d.id.isin(diag)],128,7)\njson.dump(sw,open(f'{W}/sweep128.json','w'))\nprint(byid.loc[sw].view.value_counts().to_dict(), byid.loc[sw].language.value_counts().to_dict())\n",
+ "py_run": 20,
+ "turn": 23
+}

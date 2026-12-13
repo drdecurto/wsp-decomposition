@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "L22 | |cos(Ug, W_d^T Ud)|=0.002 | |cos(Uu, W_d^T Ud)|=0.295 | |cos(Vd, W_g Vg)|=0.012 | |cos(Vd, W_u Vu)|=0.272\nL25 | |cos(Ug, W_d^T Ud)|=0.003 | |cos(Uu, W_d^T Ud)|=0.332 | |cos(Vd, W_g Vg)|=0.003 | |cos(Vd, W_u Vu)|=0.280\nL29 | |cos(Ug, W_d^T Ud)|=0.003 | |cos(Uu, W_d^T Ud)|=0.373 | |cos(Vd, W_g Vg)|=0.003 | |cos(Vd, W_u Vu)|=0.355\nL30 | |cos(Ug, W_d^T Ud)|=0.014 | |cos(Uu, W_d^T Ud)|=0.313 | |cos(Vd, W_g Vg)|=0.010 | |cos(Vd, W_u Vu)|=0.376\nL31 | |cos(Ug, W_d^T Ud)|=0.007 | |cos(Uu, W_d^T Ud)|=0.263 | |cos(Vd, W_g Vg)|=0.002 | |cos(Vd, W_u Vu)|=0.355\nL34 | |cos(Ug, W_d^T Ud)|=0.011 | |cos(Uu, W_d^T Ud)|=0.053 | |cos(Vd, W_g Vg)|=0.007 | |cos(Vd, W_u Vu)|=0.317\nL35 | |cos(Ug, W_d^T Ud)|=0.002 | |cos(Uu, W_d^T Ud)|=0.155 | |cos(Vd, W_g Vg)|=0.011 | |cos(Vd, W_u Vu)|=0.199\n",
+ "seconds": 8.1
+}

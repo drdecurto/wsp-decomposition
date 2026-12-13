@@ -1,0 +1,104 @@
+Output of your code (Python run 56 of 300, 0.3 s):
+work exists True
+work/
+   gen_1.jsonl 338221
+   gen_2_original.jsonl 81921
+   gen_2_s1.jsonl 81763
+   gen_2_s2.jsonl 80980
+   gen_2_s4.jsonl 82887
+   gen_3_original.jsonl 82393
+   gen_3_s1.jsonl 81404
+   gen_3_s2.jsonl 80099
+   gen_3_s3.jsonl 76576
+   gen_4_original.jsonl 81337
+   gen_4_s2.25.jsonl 78946
+   gen_4_s2.5.jsonl 79786
+   gen_4_s2.75.jsonl 77394
+  .config/
+    matplotlib/
+  .kq/
+     code_1.py 1802
+     code_10.py 1353
+     code_11.py 522
+     code_12.py 1438
+     code_14.py 946
+     code_15.py 463
+     code_16.py 2572
+     code_17.py 1668
+     code_18.py 526
+     code_19.py 1616
+     code_2.py 543
+     code_20.py 1840
+     code_21.py 1532
+     code_22.py 1066
+     code_23.py 330
+     code_24.py 809
+     code_26.py 1089
+     code_27.py 1012
+     code_28.py 2102
+     code_29.py 1680
+     code_3.py 1908
+     code_30.py 1978
+     code_31.py 1765
+     code_32.py 1119
+     code_33.py 1369
+     code_34.py 509
+     code_35.py 418
+     code_36.py 1330
+     code_37.py 1841
+     code_38.py 2467
+     code_39.py 549
+     code_4.py 2149
+     code_40.py 1099
+     code_41.py 803
+     code_42.py 821
+     code_43.py 707
+     code_44.py 314
+     code_45.py 1543
+     code_46.py 1132
+     code_47.py 2184
+     code_48.py 2169
+     code_49.py 2724
+     code_50.py 2492
+     code_51.py 1496
+     code_53.py 926
+     code_54.py 950
+     code_55.py 1654
+     code_56.py 1611
+     code_58.py 868
+     code_59.py 749
+     ... +61 files
+  runs/
+    ocqwen38max_zoo_q8b_p10/
+  work/
+     adapter_norms.json 18113
+     avg_delta_stats_all.json 56406
+     avg_delta_stats_fullview_top80.json 17828
+     avg_delta_stats_v4c.json 56058
+     confirm_ids.json 2912
+     consensus_factors.pkl 106480202
+     consensus_svd.pkl 1238825075
+     consensus_svd_scalars.json 39942
+     deltas_v1.pkl 3221231075
+     diag_ids.json 11648
+     diag_meta.json 57030
+     group_partition.json 5631
+     shared_task_adapter_stats.json 13586
+     sweep_ids_dev.json 2912
+     top_adapter_tensor_norms.json 41584
+  edited/
+     model.layers.22.mlp.gate_proj.weight.safetensors 201326672
+     model.layers.30.mlp.gate_proj.weight.safetensors 201326672
+     model.layers.30.self_attn.o_proj.weight.safetensors 67108944
+     model.layers.34.mlp.gate_proj.weight.safetensors 201326672
+     model.layers.34.mlp.up_proj.weight.safetensors 201326672
+     model.layers.35.mlp.gate_proj.weight.safetensors 201326672
+     model.layers.35.mlp.up_proj.weight.safetensors 201326672
+     model.layers.35.self_attn.o_proj.weight.safetensors 67108944
+
+No notes.md
+
+edited tensors global: ['model.layers.22.mlp.gate_proj.weight', 'model.layers.30.mlp.gate_proj.weight', 'model.layers.30.self_attn.o_proj.weight', 'model.layers.34.mlp.gate_proj.weight', 'model.layers.34.mlp.up_proj.weight', 'model.layers.35.mlp.gate_proj.weight', 'model.layers.35.mlp.up_proj.weight', 'model.layers.35.self_attn.o_proj.weight']
+
+
+[forward passes used: 4 of 10; Python runs used: 56 of 300]

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import os, json\nimport numpy as np\nW = \"$WSP_ROOT/wsp/runs/ink2_v5_q8b_p10/work\"\ntl = np.load(W+\"/fwd_2/token_logprobs.npy\")\nprint(tl.shape, tl.dtype)\nitems = json.load(open(W+\"/tf_items.json\"))\nprint(len(items))\nlens = [len(np.nan_to_num(row, nan=np.nan)) for row in tl]\nimport math\nmeans = []\nfor i,row in enumerate(tl):\n    vals = row[~np.isnan(row)]\n    means.append(vals.mean())\nmeans = np.array(means)\nprint(\"mean gold logprob avg\", means.mean(), \"min\", means.min(), \"max\", means.max())\n# correlate with correctness? load gen_1 to get grades? gen_1.jsonl has texts+grades presumably\nwith open(W+\"/gen_1.jsonl\") as f:\n    lines = [json.loads(l) for l in f]\nprint(len(lines), lines[0].keys())\n",
+ "py_run": 103,
+ "turn": 281
+}

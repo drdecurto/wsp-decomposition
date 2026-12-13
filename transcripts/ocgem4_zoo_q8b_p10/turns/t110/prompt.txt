@@ -1,0 +1,16 @@
+Output of your code (Python run 103 of 300, 0.6 s):
+df_comp columns: ['name', 'L', 'mod', 'n_v2m', 'n_v3m', 'n_v4c', 'n_tr', 'cos_23', 'cos_34', 'cos_3t', 'shared_34']
+Traceback (most recent call last):
+  File "$WSP_ROOT/wsp/h/kernel_server.py", line 162, in run_cell
+    val = eval(compile(last, "<cell>", "eval"), G)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<cell>", line 22, in <module>
+  File "$WSP_ROOT/envs/vllm32/lib/python3.12/site-packages/pandas/core/frame.py", line 8361, in sort_values
+    k = self._get_label_or_level_values(by[0], axis=axis)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "$WSP_ROOT/envs/vllm32/lib/python3.12/site-packages/pandas/core/generic.py", line 1764, in _get_label_or_level_values
+    raise KeyError(key)
+KeyError: 'n3'
+
+
+[forward passes used: 1 of 10; Python runs used: 103 of 300]

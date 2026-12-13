@@ -1,0 +1,12 @@
+Output of your code (Python run 35 of 300, 0.6 s):
+P1 -352.734375 18.54701805114746 maxabs other 204.0
+P2 -335.0546875 21.159269332885742 maxabs other 188.0
+P3 -295.7862854003906 23.8446102142334 maxabs other 124.0
+Pin -210.40139770507812 103.70872497558594 maxabs other 122.5
+col norm 0.3413895070552826 dcol norm 0.02199704572558403
+col facts-ans -0.006756611168384552 top ['?', '?', 'ation', '???', '??', '?'] bot ['mPid', '???', '????', '??', '???', '????']
+dcol facts-ans -0.017531653866171837 top [' =', ' =\n', ' =\n\n', ' =\r\n', ' optimum', ' indic'] bot ['facts', '","', ' facts', '.","', "','", ' ","']
+push via 9510 only 1.7645264
+
+
+[forward passes used: 4 of 10; Python runs used: 35 of 300]

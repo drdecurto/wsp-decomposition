@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json, os\nwork = \"$WSP_ROOT/wsp/runs/ink_v5_q8b_p10/work\"\nos.makedirs(work, exist_ok=True)\nids = []\nwith open(\"$WSP_ROOT/wsp/practice_v2/practice.jsonl\") as f:\n    for line in f:\n        r=json.loads(line)\n        if r[\"split\"]==\"practice\":\n            ids.append(r[\"id\"])\n            if len(ids)>=128: break\nwith open(os.path.join(work,\"sample_ids.json\"),\"w\") as f: json.dump(ids,f)\nprint(\"saved\", len(ids))\n",
+ "py_run": 3,
+ "turn": 4
+}

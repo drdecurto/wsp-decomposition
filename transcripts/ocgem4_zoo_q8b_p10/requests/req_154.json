@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: Print an English prompt and quantify the exact reasons for wrong_answer, wrong_facts, and wrong_status across all 512 gen1 responses.\nen_ex = [r for r in gen1 if r[\"language\"] == \"en\"][0]\ng_en = gold_map[en_ex[\"id\"]]\nfor m in g_en[\"prompt\"]:\n    print(f\"[{m['role']}]: {m['content']}\")\n\n# Check key ordering in gen1 responses!\nkey_orders = Counter()\nfor r in gen1:\n    try:\n        obj = json.loads(r[\"response\"])\n        if isinstance(obj, dict):\n            key_orders[tuple(obj.keys())] += 1\n    except Exception:\n        pass\nprint(\"\\nKey orders in gen1:\", dict(key_orders))\n",
+ "py_run": 152,
+ "turn": 158
+}

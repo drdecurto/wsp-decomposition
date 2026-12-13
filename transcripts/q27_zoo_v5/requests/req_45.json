@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import os, json\nWORK=\"$WSP_ROOT/wsp/runs/q27_zoo_v5/work\"\nc=json.load(open(WORK+\"/consensus_all.json\"))\nprint(\"consensus_all type\", type(c).__name__, \"len\", len(c) if hasattr(c,'__len__') else '')\nprint(str(c)[:1500])\n",
+ "py_run": 40,
+ "turn": 46
+}

@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "original correct: 26 / 128 failures: {'wrong_answer': 92, None: 26, 'wrong_facts': 8, 'cut_at_max_tokens': 2}\nedited correct: 28 / 128 failures: {'wrong_answer': 92, None: 28, 'wrong_facts': 7, 'cut_at_max_tokens': 1}\n",
+ "seconds": 0.6
+}

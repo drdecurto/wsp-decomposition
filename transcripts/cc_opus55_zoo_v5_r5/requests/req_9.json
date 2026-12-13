@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: split wrong answers into \"decimal/non-rational format\" vs \"wrong value\"; check if the value is numerically close\nfrom fractions import Fraction\nimport re\ndef parse(s):\n    try:\n        m=re.search(r'\\{.*\\}',s,re.S); return json.loads(m.group(0))\n    except Exception: return None\ncats={'decimal_close':0,'int_or_frac_wrong':0,'other':0}\nfor x in wa:\n    r=byid.loc[x['id']]; gold=json.loads(r.gold_response)['answer']; o=parse(x['response'])\n    if not o or not isinstance(o.get('answer'),dict): cats['other']+=1; continue\n    close=True; dec=False\n    for k,v in gold.items():\n        gv=float(Fraction(v)); ov=o['answer'].get(k)\n        try: fv=float(ov)\n        except Exception: close=False; continue\n        if '.' in str(ov): dec=True\n        if abs(fv-gv)>1e-3*max(1,abs(gv)): close=False\n    if close: cats['decimal_close']+=1\n    else: cats['int_or_frac_wrong']+=1\nprint(cats)\nprint(pd.Series([x['family'] for x in g if not x['correct']]).value_counts().to_dict())\nprint(pd.DataFrame(g).groupby('family').correct.mean().round(2).to_dict())\n",
+ "py_run": 8,
+ "turn": 9
+}

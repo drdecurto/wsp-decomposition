@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Analyze zoo adapter delta structure: per-tensor norms for a few adapters\nimport torch, json, math\nAD = list(ADAPTERS)\nprint(AD)\nfor a in [\"v2_mined\", \"v2_random\", \"v3_mined\", \"v4c_8b_s1\"]:\n    ts = adapter_tensors(a)\n    tot = 0.0\n    norms = {}\n    for t in ts:\n        d = adapter_delta(a, t)\n        norms[t] = d.norm().item()\n        tot += norms[t]**2\n    print(a, len(ts), \"total norm %.2f\" % math.sqrt(tot))\n",
+ "py_run": 99,
+ "turn": 681
+}

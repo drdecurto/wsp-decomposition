@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Skim first comment line + key prints of all previous-session code blocks to reconstruct the story\nimport glob, re, os\nW='$WSP_ROOT/wsp/runs/ocglm53_q8b_p10/work'\ncodes=sorted(glob.glob(W+'/.kq/code_*.py'), key=lambda p:int(p.split('_')[-1][:-3]))\nfor p in codes[:200]:\n    txt=open(p).read()\n    first=txt.split('\\n')[0][:150]\n    # find print lines mentioning results\n    keys=[l.strip()[:110] for l in txt.split('\\n') if re.match(r'\\s*print\\(', l)][:2]\n    print(os.path.basename(p), '|', first)\n",
+ "py_run": 230,
+ "turn": 265
+}

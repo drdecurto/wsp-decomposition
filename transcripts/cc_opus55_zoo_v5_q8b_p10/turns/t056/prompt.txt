@@ -1,0 +1,5 @@
+Output of your code (Python run 49 of 300, 0.6 s):
+133 200 Counter({'mean': 3432, 'variance': 3432, 'product': 104})
+
+
+[forward passes used: 5 of 10; Python runs used: 49 of 300]

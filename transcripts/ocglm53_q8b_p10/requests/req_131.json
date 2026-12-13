@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json, os\nW='$WSP_ROOT/wsp/runs/ocglm53_q8b_p10/work'\nfor f in ['pv_meta.json','pv2_meta.json','pv2b_meta.json','probe_meta.json','tf5_meta.json','fwd_2/meta.json','fwd_5/meta.json','tf5_groups.json']:\n    try:\n        d=json.load(open(W+'/'+f))\n        s=json.dumps(d)\n        print('=====',f, s[:600])\n    except Exception as e:\n        print(f,'ERR',e)\n",
+ "py_run": 126,
+ "turn": 143
+}

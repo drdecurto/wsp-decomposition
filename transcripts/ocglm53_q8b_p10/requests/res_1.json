@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "N_ROWS 21671\nFAM affine 3536\nFAM energy 3861\nFAM mean 3432\nFAM product 3432\nFAM rate 3978\nFAM variance 3432\nLANGS [('ar', 1667), ('ca', 1667), ('de', 1667), ('en', 1667), ('es', 1667), ('eu', 1667), ('fr', 1667), ('it', 1667), ('lb', 1667), ('pt', 1667), ('ru', 1667), ('zh-cn', 1667), ('zh-tw', 1667)]\nNVIEWS 9\nVIEWS ['base', 'boundary', 'context_academic', 'context_business', 'counterfactual', 'distractor', 'expansion', 'paraphrase', 'units']\nN_GROUPS 200\nTraceback (most recent call last):\n  File \"$WSP_ROOT/wsp/h/kernel_server.py\", line 82, in run_cell\n    exec(compile(tree, \"<cell>\", \"exec\"), G)\n  File \"<cell>\", line 13, in <module>\nStopIteration\n",
+ "seconds": 0.6
+}

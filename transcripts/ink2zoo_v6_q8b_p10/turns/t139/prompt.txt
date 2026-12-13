@@ -1,0 +1,16 @@
+Output of your code (Python run 117 of 300, 0.6 s):
+views: Counter({'base': 48, 'paraphrase': 48, 'distractor': 48, 'counterfactual': 48, 'boundary': 48, 'context_academic': 48, 'context_business': 48, 'expansion': 48, 'units': 16})
+langs n: 13
+families: Counter({'rate': 72, 'energy': 72, 'affine': 64, 'mean': 64, 'variance': 64, 'product': 64})
+base 3/48
+boundary 6/48
+context_academic 6/48
+context_business 4/48
+counterfactual 7/48
+distractor 5/48
+expansion 10/48
+paraphrase 6/48
+units 0/16
+
+
+[forward passes used: 2 of 10; Python runs used: 117 of 300]

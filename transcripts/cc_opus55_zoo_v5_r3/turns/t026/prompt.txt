@@ -1,0 +1,18 @@
+Output of your code (Python run 22 of 300, 0.3 s):
+ok     False  True 
+fmt                
+dec      257     19
+frac      26     22
+int       91      9
+other      6      0
+fmt       dec  frac  int  other
+fam                            
+affine     39    18   17      0
+energy     31    21   24      0
+mean       63     0    5      4
+product    24     1   38      0
+rate       45     7   16      0
+variance   74     1    0      2
+
+
+[forward passes used: 3 of 10; Python runs used: 22 of 300]

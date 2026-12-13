@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json\nzbase='$WSP_ROOT/wsp/zoo8b'\nwith open(zbase+'/zoo.json') as f:\n    zoo=json.load(f)\nprint(json.dumps(zoo, indent=1)[:6000])\n",
+ "py_run": 4,
+ "turn": 7
+}

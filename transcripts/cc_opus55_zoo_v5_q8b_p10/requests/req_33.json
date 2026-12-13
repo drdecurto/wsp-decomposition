@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Summarize gen_1 (both) results and zoo stats to recover what the current edit is and how it did\nimport pandas as pd\ndef rd(p): return [json.loads(l) for l in open(p)]\no=rd('gen_1_original.jsonl'); e=rd('gen_1_edited.jsonl')\nprint(len(o), o[0].keys())\ndef acc(r): return sum(bool(x.get('correct')) for x in r)/len(r)\nprint('orig',acc(o),'edit',acc(e))\nfrom collections import Counter\nprint(Counter(x.get('failure') or x.get('fail') for x in o)); print(Counter(x.get('failure') or x.get('fail') for x in e))\nprint(pd.read_csv('zoo_stats.csv').head(15).to_string()[:2500])\nprint(pd.read_csv('zoo_udir.csv').head(5).to_string()[:800])\nprint(os.listdir('fwd_2'), json.load(open('fwd_2/meta.json')) if os.path.exists('fwd_2/meta.json') else '')\n",
+ "py_run": 31,
+ "turn": 34
+}

@@ -1,0 +1,21 @@
+Output of your code (Python run 42 of 300, 3.0 s):
+['model.layers.28.mlp.gate_proj.weight', 'model.layers.28.mlp.up_proj.weight', 'model.layers.29.mlp.gate_proj.weight', 'model.layers.29.mlp.up_proj.weight', 'model.layers.30.mlp.gate_proj.weight', 'model.layers.30.mlp.up_proj.weight', 'model.layers.31.mlp.gate_proj.weight', 'model.layers.31.mlp.up_proj.weight', 'model.layers.32.mlp.gate_proj.weight', 'model.layers.32.mlp.up_proj.weight', 'model.layers.33.mlp.gate_proj.weight', 'model.layers.33.mlp.up_proj.weight', 'model.layers.34.mlp.gate_proj.weight', 'model.layers.34.mlp.up_proj.weight', 'model.layers.35.mlp.gate_proj.weight', 'model.layers.35.mlp.up_proj.weight']
+model.layers.28.mlp.gate_proj.weight (12288, 4096) norm 0.4320836663246155 rel 0.0022410349920392036 max 0.0008186348131857812
+model.layers.28.mlp.up_proj.weight (12288, 4096) norm 0.33319294452667236 rel 0.0016450225375592709 max 0.0005418431246653199
+model.layers.29.mlp.gate_proj.weight (12288, 4096) norm 0.4766121208667755 rel 0.0024719161447137594 max 0.0008780240314081311
+model.layers.29.mlp.up_proj.weight (12288, 4096) norm 0.40208590030670166 rel 0.001965494127944112 max 0.0007126217824406922
+model.layers.30.mlp.gate_proj.weight (12288, 4096) norm 0.4945407211780548 rel 0.002577189588919282 max 0.0008264373173005879
+model.layers.30.mlp.up_proj.weight (12288, 4096) norm 0.39657720923423767 rel 0.0019241193076595664 max 0.0008022588444873691
+model.layers.31.mlp.gate_proj.weight (12288, 4096) norm 0.39636555314064026 rel 0.002082988154143095 max 0.0007404168136417866
+model.layers.31.mlp.up_proj.weight (12288, 4096) norm 0.3653487265110016 rel 0.0017593448283150792 max 0.0005517187528312206
+model.layers.32.mlp.gate_proj.weight (12288, 4096) norm 0.40021368861198425 rel 0.0021273582242429256 max 0.0007390537648461759
+model.layers.32.mlp.up_proj.weight (12288, 4096) norm 0.40612274408340454 rel 0.0019506955286487937 max 0.0006726658903062344
+model.layers.33.mlp.gate_proj.weight (12288, 4096) norm 0.351923406124115 rel 0.0018904833123087883 max 0.0006546858348883688
+model.layers.33.mlp.up_proj.weight (12288, 4096) norm 0.3685452938079834 rel 0.0017685677157714963 max 0.000795544299762696
+model.layers.34.mlp.gate_proj.weight (12288, 4096) norm 0.48601868748664856 rel 0.0025883368216454983 max 0.0008474992937408388
+model.layers.34.mlp.up_proj.weight (12288, 4096) norm 0.5006677508354187 rel 0.002436254173517227 max 0.0008103761938400567
+model.layers.35.mlp.gate_proj.weight (12288, 4096) norm 0.5595390200614929 rel 0.002900082850828767 max 0.0009056783164851367
+model.layers.35.mlp.up_proj.weight (12288, 4096) norm 0.5098965167999268 rel 0.002529650693759322 max 0.0007112762541510165
+
+
+[forward passes used: 2 of 10; Python runs used: 42 of 300]

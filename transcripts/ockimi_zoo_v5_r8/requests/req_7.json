@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Locate the actual writable work folder and inspect save_edit behavior before writing artifacts.\nimport inspect, os\nprint('cwd',os.getcwd())\nprint('save_edit',inspect.getsource(save_edit))\nprint('edited',inspect.getsource(edited))\nprint('env work-ish',{k:v for k,v in os.environ.items() if any(x in k.lower() for x in ['work','run','scratch'])})\nfor p in ['$WSP_ROOT/runs/ockimi_zoo_v5_r8/work','$WSP_ROOT/wsp/runs/ockimi_zoo_v5_r8/work','runs/ockimi_zoo_v5_r8/work']:\n    print(p,os.path.exists(p),os.path.isdir(p))\n",
+ "py_run": 7,
+ "turn": 7
+}

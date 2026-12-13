@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import re\npats = [\"q_proj\",\"k_proj\",\"v_proj\",\"o_proj\",\"gate_proj\",\"up_proj\",\"down_proj\",\"input_layernorm\",\"post_attention_layernorm\"]\nfor p in pats:\n    matches = [n for n in NAMES if p in n]\n    print(p, len(matches), matches[:2])\nprint([n for n in NAMES if 'embed' in n or 'lm_head' in n or 'norm' in n][:10])\n",
+ "py_run": 115,
+ "turn": 293
+}

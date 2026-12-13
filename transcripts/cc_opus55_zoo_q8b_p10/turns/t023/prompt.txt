@@ -1,0 +1,16 @@
+Output of your code (Python run 20 of 300, 0.3 s):
+{'ar': 40, 'eu': 38, 'pt': 24, 'es': 22, 'fr': 17, 'ru': 14, 'zh-tw': 13, 'it': 11, 'en': 3, 'lb': 2, 'de': 2, 'ca': 1}
+'"explanation": "Bateria batek 4/5 frakzio erabilgarria izatea esan nahi du, hau da, 4/5 Wh-eko bateriaren karga erabilgarria da. Karga konstantea 36 W-koa da. Funtzionamendu-ordua kalkulatzeko, bateria batek erabilgarria den karga (Wh) zati karga konstantearekin (W) egiten da. Beraz, funtzionamendu-'
+
+'"explanation": "??? ???????? a*x = b? ????? ??? ????? ???? x. ???? ?? a = 25 ?b = 36400. ???? ??? ??????? ??? a ????? x: x = b / a = 36400 / 25. ???? ?????? ?????? ????: 36400 ? 25 = 1456. ???? x = 1456.",\n"status": "solved",\n"facts": {\n  "a": "25",\n  "b": "36400"\n},\n"answer": {\n  "x": "1456"\n}'
+
+'"explanation": "Para calcular as horas de funcionamento, precisamos da capacidade da bateria em Wh (capacity_wh), da pot?ncia em W (watts) e da efici?ncia (efficiency). A f?rmula ?: horas = (capacity_wh * efficiency) / watts. No entanto, a capacidade da bateria (capacity_wh) n?o foi fornecida, ent?o'
+
+acc among valid 0.4246153846153846 325
+correct  False  True 
+c1                   
+False      335     99
+True        39     39
+
+
+[forward passes used: 2 of 10; Python runs used: 20 of 300]

@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "845 [82729]\nTraceback (most recent call last):\n  File \"$WSP_ROOT/wsp/h/kernel_server.py\", line 160, in run_cell\n    exec(compile(tree, \"<cell>\", \"exec\"), G)\n  File \"<cell>\", line 7, in <module>\n  File \"$WSP_ROOT/envs/vllm32/lib/python3.12/site-packages/pandas/core/generic.py\", line 6194, in __getattr__\n    return object.__getattribute__(self, name)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAttributeError: 'DataFrame' object has no attribute 'prompt'. Did you mean: 'prompt_x'?\n",
+ "seconds": 0.6
+}

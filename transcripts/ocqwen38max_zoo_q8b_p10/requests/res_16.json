@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "answer subcats (wrong_answer failures):\n216 ('wrong',)\n34 ('numerically_equal',)\n23 ('close_1e-3',)\n3 ('nonnumeric',)\n1 ('numerically_equal', 'wrong')\n\nsolved-gold rows: 364; got status right: 350; fully correct(exact): 20; would-be-correct if numeric compare: 75\n",
+ "seconds": 0.9
+}

@@ -1,0 +1,106 @@
+Forward pass 2 of 10 finished (88.2 s). Summary:
+{
+ "type": "generate",
+ "pass": 2,
+ "edited_tensors": [
+  "model.layers.29.mlp.gate_proj.weight",
+  "model.layers.29.mlp.up_proj.weight",
+  "model.layers.30.mlp.gate_proj.weight",
+  "model.layers.30.mlp.up_proj.weight",
+  "model.layers.34.mlp.gate_proj.weight",
+  "model.layers.34.mlp.up_proj.weight",
+  "model.layers.35.mlp.gate_proj.weight",
+  "model.layers.35.mlp.up_proj.weight"
+ ],
+ "original": {
+  "n": 256,
+  "accuracy": 0.1641,
+  "standard_error": 0.0231,
+  "by_language": {
+   "ar": 0.125,
+   "ca": 0.103,
+   "de": 0.235,
+   "en": 0.143,
+   "es": 0.278,
+   "eu": 0.125,
+   "fr": 0.294,
+   "it": 0.154,
+   "lb": 0.0,
+   "pt": 0.115,
+   "ru": 0.28,
+   "zh-cn": 0.105,
+   "zh-tw": 0.167
+  },
+  "by_view": {
+   "base": 0.214,
+   "boundary": 0.167,
+   "context_academic": 0.152,
+   "context_business": 0.194,
+   "counterfactual": 0.071,
+   "distractor": 0.147,
+   "expansion": 0.194,
+   "paraphrase": 0.24,
+   "units": 0.125
+  },
+  "mean_completion_tokens": 166.6,
+  "share_cut_at_max_tokens": 0.0195,
+  "failures": {
+   "wrong_answer": 176,
+   "invalid_json": 3,
+   "wrong_status": 5,
+   "wrong_facts": 25,
+   "cut_at_max_tokens": 5
+  },
+  "file": "$WSP_ROOT/wsp/runs/ocgpt6luna_zoo_q8b_p10/work/gen_2_original.jsonl"
+ },
+ "edited": {
+  "n": 256,
+  "accuracy": 0.1602,
+  "standard_error": 0.0229,
+  "by_language": {
+   "ar": 0.125,
+   "ca": 0.069,
+   "de": 0.235,
+   "en": 0.143,
+   "es": 0.278,
+   "eu": 0.125,
+   "fr": 0.294,
+   "it": 0.154,
+   "lb": 0.0,
+   "pt": 0.115,
+   "ru": 0.28,
+   "zh-cn": 0.105,
+   "zh-tw": 0.167
+  },
+  "by_view": {
+   "base": 0.214,
+   "boundary": 0.125,
+   "context_academic": 0.152,
+   "context_business": 0.194,
+   "counterfactual": 0.071,
+   "distractor": 0.147,
+   "expansion": 0.194,
+   "paraphrase": 0.24,
+   "units": 0.125
+  },
+  "mean_completion_tokens": 165.0,
+  "share_cut_at_max_tokens": 0.0117,
+  "failures": {
+   "wrong_answer": 178,
+   "invalid_json": 2,
+   "wrong_status": 7,
+   "wrong_facts": 25,
+   "cut_at_max_tokens": 3
+  },
+  "file": "$WSP_ROOT/wsp/runs/ocgpt6luna_zoo_q8b_p10/work/gen_2_edited.jsonl"
+ },
+ "paired": {
+  "n": 256,
+  "difference_edited_minus_original": -0.0039,
+  "standard_error": 0.0039,
+  "wrong_to_right": 0,
+  "right_to_wrong": 1
+ }
+}
+
+[forward passes used: 2 of 10; Python runs used: 9 of 300]

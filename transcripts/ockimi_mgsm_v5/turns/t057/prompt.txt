@@ -1,0 +1,7 @@
+Output of your code (Python run 42 of 300, 0.9 s):
+saved x6; delta norm 1.8629010915756226 max 0.17521709203720093 edited ['model.layers.35.mlp.down_proj.weight']
+fresh practice 588 groups 54
+panel 512 Counter({'de': 52, 'es': 50, 'en': 50, 'sw': 49, 'ru': 48, 'zh': 46, 'bn': 46, 'th': 46, 'fr': 44, 'te': 41, 'ja': 40}) Counter({'practice': 474, 'transfer': 38}) groups 81
+
+
+[forward passes used: 8 of 10; Python runs used: 42 of 300]

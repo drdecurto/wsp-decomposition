@@ -1,0 +1,10 @@
+Output of your code (Python run 90 of 300, 0.6 s):
+type NAMES <class 'list'> 399
+['lm_head.weight', 'model.embed_tokens.weight', 'model.layers.0.input_layernorm.weight', 'model.layers.0.mlp.down_proj.weight', 'model.layers.0.mlp.gate_proj.weight']
+CONFIG keys ['architectures', 'attention_bias', 'attention_dropout', 'bos_token_id', 'eos_token_id', 'head_dim', 'hidden_act', 'hidden_size', 'initializer_range', 'intermediate_size', 'max_position_embeddings', 'max_window_layers', 'model_type', 'num_attention_heads', 'num_hidden_layers', 'num_key_value_heads', 'rms_norm_eps', 'rope_scaling', 'rope_theta', 'sliding_window']
+ERR model.layers.22.mlp.gate_proj.weight PermissionError('this path is outside the files of the task: $WSP_ROOT/wsp/model.layers.22.mlp.gate_proj.weight')
+ERR model.layers.22.mlp.gate_proj.weight.safetensors PermissionError('this path is outside the files of the task: $WSP_ROOT/wsp/model.layers.22.mlp.gate_proj.weight.safetensors')
+ERR $WSP_ROOT/models/Qwen3-8B/model.layers.22.mlp.gate_proj.weight FileNotFoundError(2, 'No such file or directory')
+
+
+[forward passes used: 5 of 10; Python runs used: 90 of 300]

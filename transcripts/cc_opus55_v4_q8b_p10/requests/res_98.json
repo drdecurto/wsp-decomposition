@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "50 dec p5/p50 [220.3 443.5] all p99/max 25.9 278.8 ratio 0.184\n200 dec p5/p50 [369.  637.3] all p99/max 62.1 300.5 ratio 0.195\n1000 dec p5/p50 [500.3 790.2] all p99/max 113.0 382.8 ratio 0.236\n12288 dec p5/p50 [ 670.9 1026.3] all p99/max 126.2 478.8 ratio 0.269\n24 |d| 49.0 |h| median 178.1\n28 |d| 103.2 |h| median 325.3\n30 |d| 133.2 |h| median 423.2\n32 |d| 156.9 |h| median 575.1\n",
+ "seconds": 0.6
+}

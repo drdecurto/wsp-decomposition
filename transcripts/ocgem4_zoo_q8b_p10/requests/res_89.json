@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "gen_1 total: 512, correct: 66 (0.129)\nFailures: {}\n  base              :   8/ 64 (0.125)\n  boundary          :  11/ 64 (0.172)\n  context_academic  :   7/ 64 (0.109)\n  context_business  :   5/ 64 (0.078)\n  counterfactual    :   7/ 64 (0.109)\n  distractor        :   9/ 64 (0.141)\n  expansion         :  11/ 64 (0.172)\n  paraphrase        :   8/ 64 (0.125)\n",
+ "seconds": 0.6
+}

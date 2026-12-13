@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import os, json, pickle, re\nWORK=\"$WSP_ROOT/wsp/runs/q27_zoo_v5/work\"\ngold=pickle.load(open(WORK+\"/gold_by_id.pkl\",\"rb\"))\nS3={json.loads(l)['id']:json.loads(l) for l in open(WORK+\"/gen_5_s3.jsonl\")}\ninv=[i for i in S3 if S3[i]['failure']=='invalid_json']\nBT=chr(96)*3\ndef try_parse(s):\n    s=s.strip()\n    if s.startswith(BT):\n        s=re.sub(r'^'+BT+r'[a-zA-Z]*\\n?','',s); s=re.sub(r'\\n?'+BT+r'$','',s).strip()\n    try: return json.loads(s)\n    except: return None\nn_valright=0; n_fenced=0; n_other=0\nfor i in inv:\n    r=S3[i]['response']\n    if r.lstrip().startswith(BT): n_fenced+=1\n    p=try_parse(r)\n    if p is None: n_other+=1\n    else:\n        g=json.loads(gold[i]['gold_response'])\n        ok = (p.get('status')==g.get('status')) and (p.get('answer')==g.get('answer'))\n        if ok: n_valright+=1\nprint(\"a=3 invalid_json n=%d :: fenced=%d unparseable-after-clean=%d parse-but-wrong-or-missingkeys=%d\"%(len(inv),n_fenced,n_other,len(inv)-n_fenced-n_other))\nprint(\"   of those that parse, correct answer & status:\",n_valright)\nprint(\"\\n--- 6 examples ---\")\nfor i in inv[:6]:\n    r=S3[i]['response']\n    print(\"== %s %s %s ==\"%(i,S3[i]['family'],S3[i]['view']))\n    print(\"  RESP:\", r[:220].replace(\"\\n\",\"\\\\n\"))\n",
+ "py_run": 44,
+ "turn": 51
+}

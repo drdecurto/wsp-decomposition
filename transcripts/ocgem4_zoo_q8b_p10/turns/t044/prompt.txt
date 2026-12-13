@@ -1,0 +1,35 @@
+Output of your code (Python run 41 of 300, 0.6 s):
+Key orders in predictions:
+  ('status', 'answer', 'facts', 'explanation'): 500
+  ('INVALID_JSON',): 11
+  ('status', 'answer', 'facts', 'explanation', 'convention'): 1
+
+Gold status vs Pred status:
+  Gold=solved              : {'solved': 430, 'needs_clarification': 8}
+  Gold=needs_clarification : {'needs_clarification': 35, 'solved': 7}
+  Gold=infeasible          : {'infeasible': 5, 'unbounded': 6}
+  Gold=unbounded           : {'solved': 10}
+
+Failures by view:
+  base              : {'wrong_answer': 50, 'wrong_facts': 4, 'correct': 8, 'wrong_status': 2}
+  boundary          : {'wrong_facts': 29, 'correct': 11, 'wrong_status': 22, 'wrong_schema': 1, 'cut_at_max_tokens': 1}
+  context_academic  : {'wrong_answer': 48, 'wrong_facts': 7, 'cut_at_max_tokens': 2, 'correct': 7}
+  context_business  : {'wrong_answer': 51, 'wrong_facts': 5, 'cut_at_max_tokens': 2, 'correct': 5, 'wrong_status': 1}
+  counterfactual    : {'wrong_answer': 46, 'wrong_facts': 6, 'wrong_status': 4, 'correct': 7, 'cut_at_max_tokens': 1}
+  distractor        : {'wrong_answer': 49, 'wrong_status': 1, 'correct': 9, 'wrong_facts': 4, 'cut_at_max_tokens': 1}
+  expansion         : {'correct': 11, 'wrong_answer': 45, 'wrong_facts': 5, 'cut_at_max_tokens': 2, 'invalid_json': 1}
+  paraphrase        : {'correct': 8, 'wrong_answer': 51, 'wrong_facts': 4, 'cut_at_max_tokens': 1}
+
+Failures by family:
+  affine            : {'wrong_answer': 44, 'correct': 34, 'wrong_facts': 1, 'wrong_status': 6}
+  energy            : {'wrong_answer': 71, 'wrong_facts': 10, 'cut_at_max_tokens': 4, 'correct': 1}
+  mean              : {'wrong_answer': 69, 'cut_at_max_tokens': 3, 'wrong_status': 9, 'wrong_facts': 4}
+  product           : {'wrong_answer': 46, 'wrong_facts': 26, 'cut_at_max_tokens': 2, 'invalid_json': 1, 'wrong_status': 10}
+  rate              : {'correct': 31, 'wrong_answer': 48, 'wrong_facts': 6}
+  variance          : {'wrong_facts': 17, 'wrong_answer': 62, 'wrong_status': 5, 'cut_at_max_tokens': 1, 'wrong_schema': 1}
+
+Wrong answer subtypes: {'close_decimal_or_rounding': 111, 'arithmetic_or_formula_error': 313, 'non_rational_string': 6}
+Wrong facts subtypes: {'wrong_fact_value': 56, 'missing_fact_not_null': 28, 'wrong_fact_keys': 1}
+
+
+[forward passes used: 1 of 10; Python runs used: 41 of 300]

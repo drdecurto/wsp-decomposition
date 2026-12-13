@@ -1,0 +1,16 @@
+Output of your code (Python run 57 of 300, 0.6 s):
+['gen_1_original.jsonl', 'gen_1_edited.jsonl', 'gen_3.jsonl', 'gen_5_original.jsonl', 'gen_5_s1.jsonl', 'gen_5_s2.jsonl', 'gen_5_s4.jsonl', 'gen_6_original.jsonl', 'gen_6_s0.5.jsonl', 'gen_6_s1.jsonl', 'gen_6_s2.jsonl']
+['vu_multi.pt', 'zoo_stats.csv', 'gen_3.jsonl', 'gen_5_s4.jsonl', 'gen_1_original.jsonl', 'p3_prompts.json', 'p3_ids.json', 'gen_5_s1.jsonl', 'gen_6_s2.jsonl', 'gen_5_original.jsonl', 'tf2_items.json', 'notes.md', 'gen_6_s0.5.jsonl', 'gen_6_original.jsonl', '.kq', 'gen_6_s1.jsonl', 'sw_ids.json', 'tf4_texts.json', 'fwd_2', 'tf4_info.json', 'gen_5_s2.jsonl', 'tf2_texts.json', 'dev1.json', 'edited', 'gen_1_edited.jsonl', 'edit_L14', 'fwd_4']
+# notes (reconstructed run 34)
+- gen_1 (512 dev1 probs, both): orig 17.0%, candA edit (L30 o, L34/35 mlp gate/up/down, L35 o; zoo-mean deltas?) 12.9%; w->r 12, r->w 33. HARMFUL -> drop.
+- orig failures: wrong_answer 334, wrong_facts 56, wrong_status 25, invalid_json 5, cut 4
+- practice families here: mean, rate, variance, affine, energy, product
+- candA = 3x zoo-mean delta on 8 late tensors; switched key order to facts-first but broke schema. DROPPED (run 44).
+- KEY FINDING pass3: original model + prompt suffix (keys order facts,explanation,answer,status; step-by-step exact fractions) on dev1[:256]: 52.0% vs ~17% without. failures: wrong_facts 49 (boundary drops to .125), wrong_answer 56, cut 15.
+- PLAN: steering vector = mean h(suffix)-h(nosuffix) at matched response positions; inject via down_proj rank-1 with ridge readout u (u.a~1).
+- pass5 sweep L14-only rank1 steering (s=1,2,4) on 128 holdout sw_ids: NO effect (orig 8.6%, all outputs still status-first). Too weak.
+- next: multi-layer increments at L6..26 down_proj (vu_multi.pt)
+
+
+
+[forward passes used: 6 of 10; Python runs used: 57 of 300]

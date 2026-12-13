@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Find single MLP neurons predicting fraction choice WITHIN language (stratified mean diff), to avoid language confound\nlangs=M.lang.values\ndef strat_score(X):\n    num=np.zeros(X.shape[1]); den=0\n    for lg in np.unique(langs):\n        idx=langs==lg; yy=y[idx]\n        if yy.sum()<2 or (1-yy).sum()<2: continue\n        w=min(yy.sum(),(1-yy).sum())\n        num+=w*(X[idx][yy==1].mean(0)-X[idx][yy==0].mean(0)); den+=w\n    return num/den/(X.std(0)+1e-3)\nprint(pd.crosstab(M.lang,M.frac).T.to_string())\ntop={}\nfor L,X in A.items():\n    s=strat_score(X); o=np.argsort(-np.abs(s))[:6]; top[L]=[(int(i),round(float(s[i]),2)) for i in o]; print(L,top[L])\n",
+ "py_run": 88,
+ "turn": 96
+}

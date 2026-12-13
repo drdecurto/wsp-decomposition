@@ -1,0 +1,14 @@
+Output of your code (Python run 40 of 300, 0.6 s):
+              n    acc
+start                 
+brace_expl  341  0.375
+fence        13  0.769
+noBrace     158  0.000
+{'wrong_answer': 111, 'wrong_facts': 35, 'invalid_json': 29, 'cut_at_max_tokens': 26, 'wrong_status': 12}
+{'affine': 0.92, 'energy': 0.48, 'mean': 0.57, 'product': 0.02, 'rate': 0.54, 'variance': 0.2}
+paired: orig 0.106 explfirst 0.375 341
+{
+  "explanation": "Zum Maxim?ieren vun x*x*y ?mmer x+y=1225, k?nnen mir y = 1225 - x setze. D'Funktioun wird d?nn x*x*(1225 - x). D?s ass en Polynom vun der Driit Grad, an fir d'Optimierung k?nnen mir d'ableitung berechnen. D'ableitung vun f(x) = x?(1225 - x) ass f'(x) = 2x(1225 - x) - x? = 2450x - 3x?. D'Kritesch Punkt ginn, wann f'(x) = 0, also 2450x - 3x? = 0. D?s Gleichung kann an x(2450 - 3x) = 0 geloos, also x = 0 oder x = 2450/3. Wann x = 2450/3, dann y = 1225 - 2450/3 = (3675 - 2450)/3 
+
+
+[forward passes used: 3 of 10; Python runs used: 40 of 300]

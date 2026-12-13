@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: the practice file uses different split/view labels than expected; inspect schema and select the correct unseen group set without wasting a forward pass.\nfrom collections import Counter\nprint('rows',len(rows),'keys',rows[0].keys())\nfor k in ['split','view','language','family','expected_status']:\n print(k,Counter(str(r.get(k)) for r in rows).most_common(20))\nprint('sample', {k:rows[0].get(k) for k in rows[0] if k not in ['prompt','item']})\nprint('group counts',len(set(r['group_id'] for r in rows)))\n",
+ "py_run": 28,
+ "turn": 36
+}

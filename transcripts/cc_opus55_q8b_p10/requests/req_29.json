@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: inspect wrong_facts and wrong_status failures for a second mechanism.\nfor cat in ['wrong_facts','wrong_status']:\n    sub=gd[gd.failure==cat]\n    print('=====',cat, sub.family.value_counts().to_dict())\n    for _,x in sub.sample(6,random_state=1).iterrows():\n        gj=json.loads(byid.loc[x.id].gold_response)\n        try: rj=json.loads(x.response); rf=rj.get('facts'); rs=rj.get('status')\n        except: rf=rs='?'\n        print('#',x.language,x.view,x.family,'gold',gj['status'],gj['facts'],'| resp',rs,rf)\n",
+ "py_run": 25,
+ "turn": 29
+}

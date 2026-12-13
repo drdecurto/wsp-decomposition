@@ -1,0 +1,10 @@
+Output of your code (Python run 14 of 300, 0.9 s):
+within 1% (decimal approx of right value): 64 truly different: 190
+rate distractor es pred {'speed_kmh': '86.0975609756'} gold {'speed_kmh': '3730/41'}
+rate distractor ar pred {'speed_kmh': '627.9166666666667'} gold {'speed_kmh': '2845/4'}
+rate units it pred {'speed_kmh': '95.2'} gold {'speed_kmh': '1788'}
+rate units zh-cn pred {'speed_kmh': '455/6'} gold {'speed_kmh': '4550/3'}
+rate units pt pred {'speed_kmh': 44.7} gold {'speed_kmh': '1788'}
+
+
+[forward passes used: 1 of 10; Python runs used: 14 of 300]

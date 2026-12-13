@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Inspect all output projections for token-key directions and test whether response-opening gates feed a status circuit.\n# Compute residual mean direction for opening vs generic later JSON syntax, then see its projection onto final output vectors.\nHs={l:np.load(f2+f'hidden_L{l}.npy') for l in [24,28,32,34,35,36]}\n# directions from activation differences across response-open vs other syntax; also last positions of fwd3 observed/reordered\nE=load_original('lm_head.weight')\nfor l in [24,28,32,34,35,36]:\n H=Hs[l]\n op=np.array([H[i,p] for i,p in open_pos])\n # mean direction normalized, projected onto unembeddings (logit-lens style)\n d=op.mean(0); d=d/(np.linalg.norm(d)+1e-9)\n # random subset vocab enough key logits raw cosine\n print('L',l,[(k,round(float(E[tid].numpy()@d),3)) for k,tid in keyids.items()])\n# Norm output direction for concatenated token 'explanation' and compare output embeddings nearest neighbors\nv=E[35890]; v=v/v.norm(); sims=(E@v)\nval,ix=torch.topk(sims,20)\nprint('explanation neighbors',[(tok.decode([int(x)]),round(float(y),3)) for x,y in zip(ix,val)])\ndel E\n",
+ "py_run": 20,
+ "turn": 24
+}

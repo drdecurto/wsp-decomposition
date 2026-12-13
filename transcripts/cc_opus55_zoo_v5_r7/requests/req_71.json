@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Use H35 rms as pre-norm scale estimate; sweep will calibrate. Build edit for +8 gap at mean end projection.\nH5=torch.tensor(H35).float()\nrms35=torch.stack([H5[i,end_pos[i]].pow(2).mean().sqrt() for i in range(16)]).mean().item()\nprint('rms35',rms35)\ngain=((g*vdir)@w).item()/rms35\nc=8.0/gain/raw_e.mean().item()\nD=c*torch.outer(vdir,u)\nW35=load('model.layers.35.mlp.down_proj.weight')\nprint('rel fro', (D.norm()/W35.norm()).item(), 'delta norm at end', (vdir.norm()*c*raw_e.mean()).item(), 'other max gap', 8*raw_o.max().item()/raw_e.mean().item())\nsave_edit('model.layers.35.mlp.down_proj.weight', W35+D)\nprint(edited())\n",
+ "py_run": 64,
+ "turn": 71
+}

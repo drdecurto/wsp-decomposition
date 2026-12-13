@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: gain holds on transfer families separately; new wrong_facts/schema failures come from a specific pattern (e.g. key order / null facts)\no=[json.loads(l) for l in open(f'{W}/gen_7_original.jsonl')]; e=[json.loads(l) for l in open(f'{W}/gen_7_edited.jsonl')]\nprint(o[0].keys())\ntcs=set(tc)\ndef acc(L,S): v=[x for x in L if x['id'] in S]; return sum(bool(x.get('correct')) for x in v)/len(v)\nimport math\nfor name,S in [('transfer',tcs),('practice',set(hp))]:\n    oo={x['id']:bool(x.get('correct')) for x in o if x['id'] in S}; ee={x['id']:bool(x.get('correct')) for x in e if x['id'] in S}\n    d=[ee[i]-oo[i] for i in oo]; m=sum(d)/len(d); se=(sum((x-m)**2 for x in d)/len(d)/len(d))**.5\n    print(name, 'orig',round(acc(o,S),3),'edit',round(acc(e,S),3),'diff',round(m,3),'+-',round(se,3), 'w->r',d.count(1),'r->w',d.count(-1))\nfam={r['id']:r['family'] for r in rows}\nfor f in ['rectangle','system','workrate']:\n    S={i for i in tc if fam[i]==f}; print(f, round(acc(o,S),3), round(acc(e,S),3))\nbad=[x for x in e if x.get('failure') in ('wrong_schema','invalid_json') or (x.get('failures') and any(k in str(x.get('failures')) for k in ['schema','invalid']))]\nprint(len(bad))\nfor x in bad[:4]: print(repr(str(x.get('response',x.get('text','')))[-200:]))\n",
+ "py_run": 50,
+ "turn": 63
+}

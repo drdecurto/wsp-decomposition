@@ -1,0 +1,12 @@
+Output of your code (Python run 15 of 300, 1.2 s):
+model.layers.35.mlp.gate_proj.weight relative_norm 0.007344
+model.layers.35.mlp.up_proj.weight relative_norm 0.006197
+model.layers.35.mlp.down_proj.weight relative_norm 0.004041
+model.layers.35.self_attn.q_proj.weight relative_norm 0.007027
+model.layers.35.self_attn.k_proj.weight relative_norm 0.005056
+model.layers.35.self_attn.v_proj.weight relative_norm 0.004142
+model.layers.35.self_attn.o_proj.weight relative_norm 0.006137
+tensors 7
+
+
+[forward passes used: 5 of 10; Python runs used: 15 of 300]

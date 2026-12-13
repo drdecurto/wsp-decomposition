@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Review analysis outputs around code 57-104 to find consensus findings\nimport os\nW = '$WSP_ROOT/wsp/runs/ink2zoo_v5_q8b_p10/work/.kq'\nfor i in [57,61,69,72,76,80,81,89,95,97,99]:\n    of = f'{W}/out_{i}.json'\n    if os.path.exists(of):\n        print('='*16, 'out', i)\n        print(open(of).read()[:2500])\n",
+ "py_run": 122,
+ "turn": 797
+}

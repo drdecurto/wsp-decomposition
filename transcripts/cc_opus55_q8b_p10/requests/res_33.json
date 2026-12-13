@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "original 0.141 decimal_ans 71 {'wrong_answer': 82, 'wrong_status': 6, 'wrong_facts': 17, None: 18, 'cut_at_max_tokens': 5}\ns1 0.148 decimal_ans 71 {'wrong_answer': 82, 'wrong_status': 5, 'wrong_facts': 17, None: 19, 'cut_at_max_tokens': 5}\ns2 0.172 decimal_ans 65 {'wrong_answer': 80, 'wrong_status': 5, 'wrong_facts': 16, None: 22, 'cut_at_max_tokens': 4, 'invalid_json': 1}\ns3 0.188 decimal_ans 61 {'wrong_answer': 78, 'wrong_status': 5, 'wrong_facts': 16, None: 24, 'invalid_json': 1, 'cut_at_max_tokens': 4}\ns4 0.195 decimal_ans 57 {'wrong_answer': 79, 'wrong_facts': 17, None: 25, 'wrong_status': 4, 'cut_at_max_tokens': 3}\ndict_keys(['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens', 'response'])\n",
+ "seconds": 0.3
+}

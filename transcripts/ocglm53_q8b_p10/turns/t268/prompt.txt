@@ -1,0 +1,15 @@
+Output of your code (Python run 232 of 300, 0.6 s):
+Traceback (most recent call last):
+  File "$WSP_ROOT/wsp/h/kernel_server.py", line 78, in run_cell
+    return _ZK[adapter]
+               ^^^^^^^^^
+  File "/apps/ACC/MINIFORGE/25.3.0-3/lib/python3.12/ast.py", line 52, in parse
+    return compile(source, filename, mode, flags,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<unknown>", line 4
+    codes=sorted(glob.glob(W+'/.kq/code_*.py'), key=lambda p:int(p.split('_')[-1][[:-3]'.py' if False else -3]))
+                                                                                   ^
+SyntaxError: invalid syntax
+
+
+[forward passes used: 6 of 10; Python runs used: 232 of 300]

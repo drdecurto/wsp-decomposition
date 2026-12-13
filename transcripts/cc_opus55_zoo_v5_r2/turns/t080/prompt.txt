@@ -1,0 +1,103 @@
+Forward pass 10 of 10 finished (62.2 s). Summary:
+{
+ "type": "generate",
+ "pass": 10,
+ "edited_tensors": [
+  "model.layers.35.mlp.down_proj.weight"
+ ],
+ "original": {
+  "n": 512,
+  "accuracy": 0.1309,
+  "standard_error": 0.0149,
+  "by_language": {
+   "ar": 0.182,
+   "ca": 0.132,
+   "de": 0.122,
+   "en": 0.115,
+   "es": 0.083,
+   "eu": 0.05,
+   "fr": 0.15,
+   "it": 0.05,
+   "lb": 0.171,
+   "pt": 0.147,
+   "ru": 0.152,
+   "zh-cn": 0.237,
+   "zh-tw": 0.128
+  },
+  "by_view": {
+   "base": 0.113,
+   "boundary": 0.167,
+   "context_academic": 0.125,
+   "context_business": 0.125,
+   "counterfactual": 0.104,
+   "distractor": 0.138,
+   "expansion": 0.134,
+   "paraphrase": 0.196,
+   "units": 0.0
+  },
+  "mean_completion_tokens": 169.6,
+  "share_cut_at_max_tokens": 0.0137,
+  "failures": {
+   "wrong_answer": 339,
+   "wrong_facts": 72,
+   "wrong_status": 22,
+   "invalid_json": 3,
+   "cut_at_max_tokens": 7,
+   "wrong_schema": 2
+  },
+  "file": "$WSP_ROOT/wsp/runs/cc_opus55_zoo_v5_r2/work/gen_10_original.jsonl"
+ },
+ "edited": {
+  "n": 512,
+  "accuracy": 0.1406,
+  "standard_error": 0.0154,
+  "by_language": {
+   "ar": 0.182,
+   "ca": 0.105,
+   "de": 0.073,
+   "en": 0.135,
+   "es": 0.056,
+   "eu": 0.075,
+   "fr": 0.15,
+   "it": 0.075,
+   "lb": 0.257,
+   "pt": 0.088,
+   "ru": 0.196,
+   "zh-cn": 0.211,
+   "zh-tw": 0.231
+  },
+  "by_view": {
+   "base": 0.161,
+   "boundary": 0.083,
+   "context_academic": 0.175,
+   "context_business": 0.125,
+   "counterfactual": 0.119,
+   "distractor": 0.121,
+   "expansion": 0.149,
+   "paraphrase": 0.161,
+   "units": 0.167
+  },
+  "mean_completion_tokens": 159.4,
+  "share_cut_at_max_tokens": 0.0117,
+  "failures": {
+   "wrong_answer": 346,
+   "wrong_facts": 42,
+   "cut_at_max_tokens": 6,
+   "wrong_schema": 18,
+   "wrong_status": 18,
+   "invalid_json": 10
+  },
+  "file": "$WSP_ROOT/wsp/runs/cc_opus55_zoo_v5_r2/work/gen_10_edited.jsonl"
+ },
+ "paired": {
+  "n": 512,
+  "difference_edited_minus_original": 0.0098,
+  "standard_error": 0.0109,
+  "wrong_to_right": 18,
+  "right_to_wrong": 13
+ }
+}
+
+You have used all forward passes. Make your final choice now: the tensors in /work/edited when you finish are submitted. Reply WITHOUT a code block, saying what you changed, the evidence for it (measured paired gain with its standard error) and why you expect it to help. (You may still run Python to finalize the edit before that reply.)
+
+[forward passes used: 10 of 10; Python runs used: 69 of 300]

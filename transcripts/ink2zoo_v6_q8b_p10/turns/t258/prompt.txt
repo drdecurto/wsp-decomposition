@@ -1,0 +1,12 @@
+Output of your code (Python run 219 of 300, 1.2 s):
+model.layers.22.mlp.gate_proj.weight rel_norm=0.0044 absmax=1.32e-03
+model.layers.25.mlp.gate_proj.weight rel_norm=0.0040 absmax=1.23e-03
+model.layers.29.mlp.gate_proj.weight rel_norm=0.0043 absmax=1.39e-03
+model.layers.30.mlp.gate_proj.weight rel_norm=0.0044 absmax=1.17e-03
+model.layers.34.mlp.gate_proj.weight rel_norm=0.0044 absmax=1.50e-03
+model.layers.34.mlp.up_proj.weight rel_norm=0.0040 absmax=1.20e-03
+model.layers.35.mlp.gate_proj.weight rel_norm=0.0047 absmax=1.51e-03
+model.layers.35.mlp.up_proj.weight rel_norm=0.0041 absmax=1.15e-03
+
+
+[forward passes used: 2 of 10; Python runs used: 219 of 300]

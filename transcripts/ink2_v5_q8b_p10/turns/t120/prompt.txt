@@ -1,0 +1,9 @@
+Output of your code (Python run 48 of 300, 1.5 s):
+0 meta 296 prompt 232 full 295 prompt+gold 295
+1 meta 396 prompt 320 full 395 prompt+gold 395
+2 meta 305 prompt 254 full 304 prompt+gold 304
+3 meta 338 prompt 274 full 337 prompt+gold 337
+4 meta 277 prompt 218 full 276 prompt+gold 276
+
+
+[forward passes used: 2 of 10; Python runs used: 48 of 300]

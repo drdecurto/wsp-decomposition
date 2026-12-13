@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Load analysis arrays to reconstruct edit construction\nimport numpy as np\nnames = json.load(open(\"tensor_names.json\"))\nts = np.load(\"tensor_stats.npy\")\ncmn = np.load(\"consensus_meannorms.npy\")\ncsn = np.load(\"consensus_sumnorms.npy\")\nv4mn = np.load(\"v4_meannorms.npy\")\nv4sn = np.load(\"v4_sumnorms.npy\")\nprint(\"tensor_names n=\", len(names), \"ts cols=\", ts.shape)\norder = np.argsort(-ts[:,0])\nfor i in order[:15]:\n    print(names[i], \"ts=\", ts[i], \"cmn=%.3f v4mn=%.3f\" % (cmn[i], v4mn[i]))\n",
+ "py_run": 266,
+ "turn": 318
+}

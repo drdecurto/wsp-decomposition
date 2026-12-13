@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Build prefixes ending right at the opening quote of the first answer value (model's own responses); label by value form\ndef chat_text(prompt, resp):\n    s=''.join(f\"<|im_start|>{m['role']}\\n{m['content']}<|im_end|>\\n\" for m in prompt)\n    return s+\"<|im_start|>assistant\\n<think>\\n\\n</think>\\n\\n\"+resp\nitems=[]\nfor x in g:\n    resp=x['response']; m=re.search(r'\"answer\"\\s*:\\s*\\{\\s*\"[^\"]+\"\\s*:\\s*\"',resp)\n    if not m: continue\n    rest=resp[m.end():]; val=rest[:rest.find('\"')]\n    form='frac' if '/' in val else ('dec' if '.' in val else 'int')\n    items.append(dict(id=x['id'],text=chat_text(byid.loc[x['id'],'prompt'],resp[:m.end()]),form=form,val=val,correct=x['correct'],fam=x['family']))\nP=pd.DataFrame(items); print(len(P)); print(pd.crosstab(P.form,P.correct)); print(pd.crosstab(P.fam,P.form))\njson.dump(P.text.tolist(),open('tf2_texts.json','w')); P.drop(columns='text').to_csv('tf2_meta.csv')\nprint(len(tok.encode(P.text[0]).ids))\n",
+ "py_run": 15,
+ "turn": 16
+}

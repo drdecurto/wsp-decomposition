@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Write sample ids to the actual writable work folder\nimport json, random, os\nbase = \"$WSP_ROOT\"\nwork = os.getcwd()\nwith open(base + \"/wsp/practice_v2/practice.jsonl\") as f:\n    rows = [json.loads(l) for l in f]\nprac = [r for r in rows if r[\"split\"] == \"practice\"]\nrandom.seed(0)\ncells = {}\nfor r in prac:\n    cells.setdefault((r[\"view\"], r[\"language\"]), []).append(r)\nsample = []\nfor k, v in cells.items():\n    random.shuffle(v)\n    sample += v[:3]\nprint(len(sample))\nwith open(work + \"/sample_ids.json\", \"w\") as f:\n    json.dump([r[\"id\"] for r in sample], f)\n",
+ "py_run": 6,
+ "turn": 30
+}

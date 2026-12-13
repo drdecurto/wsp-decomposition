@@ -1,0 +1,9 @@
+Output of your code (Python run 96 of 300, 0.9 s):
+n correct: 47
+Counter({'fact:str': 74, 'str': 37, 'fact:int': 18, 'float': 2, 'fact:NoneType': 2, 'fact:float': 2, 'int': 2})
+correct rows with numeric (non-string) answer values: 4
+correct rows with numeric fact values: 10
+correct rows where facts dict differs from gold: 10
+
+
+[forward passes used: 2 of 10; Python runs used: 96 of 300]

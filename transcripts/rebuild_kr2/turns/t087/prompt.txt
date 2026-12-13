@@ -1,0 +1,161 @@
+Output of your code (Python run 62 of 300, 0.6 s):
+
+===== LOG 8 seconds 0.88 len 1210 =====
+1.mlp.up_proj.weight B ratio 1.1549 energy 0.396 ev8 0.004 ev9 0.003
+1.mlp.up_proj.weight delta ratio 8.3197 energy 20.564 ev8 0.512 ev9 0.461
+2.mlp.up_proj.weight B ratio 1.1306 energy 0.467 ev8 0.003 ev9 0.003
+2.mlp.up_proj.weight delta ratio 7.6392 energy 21.308 ev8 0.510 ev9 0.492
+17.self_attn.o_proj.weight B ratio 0.7042 energy 0.205 ev8 0.002 ev9 0.002
+17.self_attn.o_proj.weight delta ratio 7.3117 energy 22.080 ev8 0.510 ev9 0.490
+18.self_attn.o_proj.weight B ratio 0.5480 energy 0.157 ev8 0.002 ev9 0.002
+18.self_attn.o_proj.weight delta ratio 6.4918 energy 21.990 ev8 0.510 ev9 0.498
+25.self_attn.v_proj.weight B ratio 0.1585 energy 0.011 ev8 0.001 ev9 0.000
+25.self_attn.v_proj.weight delta ratio 7.2809 energy 24.176 ev8 0.527 ev9 0.504
+29.self_attn.v_proj.weight B ratio 0.1294 energy 0.009 ev8 0.000 ev9 0.000
+29.self_attn.v_proj.weight delta ratio 6.1948 energy 21.488 ev8 0.510 ev9 0.482
+30.self_attn.v_proj.weight B ratio 0.1572 energy 0.012 ev8 0.001 ev9 0.000
+30.self_attn.v_proj.weight delta ratio 6.9665 energy 24.348 ev8 0.554 ev9 0.486
+35.mlp.down_proj.weight B ratio 0.7952 energy 0.430 ev8 0.002 ev9 0.002
+35.mlp.down_proj.weight delta ratio 6.0531 energy 24.931 ev8 0.511 ev9 0.500
+
+
+===== LOG 9 seconds 0.0 len 245 =====
+Traceback (most recent call last):
+  File "$WSP_ROOT/wsp/h/kernel_server.py", line 186, in run_cell
+    exec(compile(tree, "<cell>", "exec"), G)
+  File "<cell>", line 2, in <module>
+NameError: name 'seeds6' is not defined
+
+
+===== LOG 10 seconds 0.39 len 796 =====
+memory/status $WSP_ROOT/wsp/runs/rebuild_kr2/work ['.kq', 'edited']
+1.mlp.up_proj.weight ratio 4.1110 energy 5.021 ev8 0.512 ev9 0.461 orthoerr 5.0e+00
+2.mlp.up_proj.weight ratio 3.7061 energy 5.015 ev8 0.510 ev9 0.492 orthoerr 5.0e+00
+17.self_attn.o_proj.weight ratio 3.4613 energy 4.948 ev8 0.510 ev9 0.490 orthoerr 5.0e+00
+18.self_attn.o_proj.weight ratio 3.0600 energy 4.886 ev8 0.510 ev9 0.498 orthoerr 5.0e+00
+25.self_attn.v_proj.weight ratio 3.3309 energy 5.060 ev8 0.527 ev9 0.504 orthoerr 5.0e+00
+29.self_attn.v_proj.weight ratio 2.8750 energy 4.628 ev8 0.510 ev9 0.482 orthoerr 5.0e+00
+30.self_attn.v_proj.weight ratio 3.1837 energy 5.085 ev8 0.554 ev9 0.486 orthoerr 5.0e+00
+35.mlp.down_proj.weight ratio 2.7829 energy 5.270 ev8 0.511 ev9 0.500 orthoerr 5.0e+00
+
+
+===== LOG 11 seconds 0.83 len 929 =====
+1.mlp.up_proj.weight QR ratio 1.6783 energy 0.837 | SVD ratio 1.6783 energy 0.837 | implied target energy 0.903
+2.mlp.up_proj.weight QR ratio 1.5130 energy 0.836 | SVD ratio 1.5130 energy 0.836 | implied target energy 0.901
+17.self_attn.o_proj.weight QR ratio 1.4131 energy 0.825 | SVD ratio 1.4131 energy 0.825 | implied target energy 0.882
+18.self_attn.o_proj.weight QR ratio 1.2493 energy 0.814 | SVD ratio 1.2493 energy 0.814 | implied target energy 0.864
+25.self_attn.v_proj.weight QR ratio 1.3599 energy 0.843 | SVD ratio 1.3599 energy 0.843 | implied target energy 0.896
+29.self_attn.v_proj.weight QR ratio 1.1737 energy 0.771 | SVD ratio 1.1737 energy 0.771 | implied target energy 0.839
+30.self_attn.v_proj.weight QR ratio 1.2997 energy 0.848 | SVD ratio 1.2997 energy 0.848 | implied target energy 0.895
+35.mlp.down_proj.weight QR ratio 1.1361 energy 0.878 | SVD ratio 1.1361 energy 0.878 | implied target energy 0.923
+
+
+===== LOG 12 seconds 1.53 len 1145 =====
+1.mlp.up_proj.weight target 1.7430/0.903 sv_r16_n1 1.7589/0.919 | unit_r8_n0 1.6965/0.855 | sv_r8_n1 1.7560/0.916 | sv_r16_n0 1.7511/0.911
+2.mlp.up_proj.weight target 1.5710/0.901 sv_r16_n1 1.5665/0.896 | unit_r8_n0 1.5228/0.847 | sv_r8_n1 1.5675/0.897 | sv_r16_n0 1.5713/0.901
+17.self_attn.o_proj.weight target 1.4610/0.882 sv_r16_n1 1.4621/0.883 | unit_r8_n0 1.4151/0.827 | sv_r8_n1 1.4608/0.881 | sv_r16_n0 1.4608/0.881
+18.self_attn.o_proj.weight target 1.2870/0.864 sv_r16_n1 1.2822/0.858 | unit_r8_n0 1.2489/0.814 | sv_r8_n1 1.2843/0.861 | sv_r16_n0 1.2784/0.853
+25.self_attn.v_proj.weight target 1.4020/0.896 sv_r16_n1 1.3989/0.892 | unit_r8_n0 1.3592/0.843 | sv_r8_n1 1.4001/0.894 | sv_r16_n0 1.3970/0.890
+29.self_attn.v_proj.weight target 1.2240/0.839 sv_r16_n1 1.2140/0.825 | unit_r8_n0 1.1817/0.782 | sv_r8_n1 1.2124/0.823 | sv_r16_n0 1.2152/0.827
+30.self_attn.v_proj.weight target 1.3360/0.895 sv_r16_n1 1.3278/0.884 | unit_r8_n0 1.2997/0.847 | sv_r8_n1 1.3276/0.884 | sv_r16_n0 1.3248/0.881
+35.mlp.down_proj.weight target 1.1650/0.923 sv_r16_n1 1.1690/0.930 | unit_r8_n0 1.1367/0.879 | sv_r8_n1 1.1688/0.930 | sv_r16_n0 1.1678/0.928
+
+
+===== LOG 13 seconds 1.04 len 1614 =====
+{'name': 'model.layers.1.mlp.up_proj.weight', 'reported_pct': 1.743, 'actual_pct': 1.7504098762784033, 'retained_energy': 0.9190896924143352, 'shape': [12288, 4096], 'rank': 8, 'strength': 3}
+{'name': 'model.layers.2.mlp.up_proj.weight', 'reported_pct': 1.571, 'actual_pct': 1.5589424707685402, 'retained_energy': 0.8960062352156264, 'shape': [12288, 4096], 'rank': 8, 'strength': 3}
+{'name': 'model.layers.17.self_attn.o_proj.weight', 'reported_pct': 1.461, 'actual_pct': 1.4604606281549088, 'retained_energy': 0.8829244226042796, 'shape': [4096, 4096], 'rank': 8, 'strength': 3}
+{'name': 'model.layers.18.self_attn.o_proj.weight', 'reported_pct': 1.287, 'actual_pct': 1.281057510972141, 'retained_energy': 0.857885033808433, 'shape': [4096, 4096], 'rank': 8, 'strength': 3}
+{'name': 'model.layers.25.self_attn.v_proj.weight', 'reported_pct': 1.402, 'actual_pct': 1.3987031237669734, 'retained_energy': 0.8924306167048144, 'shape': [1024, 4096], 'rank': 8, 'strength': 3}
+{'name': 'model.layers.29.self_attn.v_proj.weight', 'reported_pct': 1.224, 'actual_pct': 1.2138130983106912, 'retained_energy': 0.8251682509093747, 'shape': [1024, 4096], 'rank': 8, 'strength': 3}
+{'name': 'model.layers.30.self_attn.v_proj.weight', 'reported_pct': 1.336, 'actual_pct': 1.3276024735027734, 'retained_energy': 0.8844769448673482, 'shape': [1024, 4096], 'rank': 8, 'strength': 3}
+{'name': 'model.layers.35.mlp.down_proj.weight', 'reported_pct': 1.165, 'actual_pct': 1.1641144465266515, 'retained_energy': 0.9299057129250379, 'shape': [4096, 12288], 'rank': 8, 'strength': 3}
+saved candidate stats only; no model edit saved yet
+
+
+===== LOG 14 seconds 0.22 len 638 =====
+1.mlp.up_proj.weight rank8_trunc_projected_delta ratio 1.6783138331951222
+2.mlp.up_proj.weight rank8_trunc_projected_delta ratio 1.5130025717761681
+17.self_attn.o_proj.weight rank8_trunc_projected_delta ratio 1.4130748892694636
+18.self_attn.o_proj.weight rank8_trunc_projected_delta ratio 1.2492558159729619
+25.self_attn.v_proj.weight rank8_trunc_projected_delta ratio 1.3598543458584875
+29.self_attn.v_proj.weight rank8_trunc_projected_delta ratio 1.1737328562541345
+30.self_attn.v_proj.weight rank8_trunc_projected_delta ratio 1.2997493447576192
+35.mlp.down_proj.weight rank8_trunc_projected_delta ratio 1.136130522853828
+params 647168
+
+
+===== LOG 15 seconds 76.94 len 3985 =====
+
+1.mlp.up_proj.weight target 1.743
+  proj_r4_sv_n1            1.745554 diff +0.002554
+  proj_r4_sv_n0            1.740095 diff -0.002905
+  proj_r8_sv_n0            1.749832 diff +0.006832
+  proj_r12_sv_n0           1.751034 diff +0.008034
+  proj_r16_sv_n0           1.751061 diff +0.008061
+  proj_r8_sv_n1            1.756026 diff +0.013026
+  proj_r12_sv_n1           1.758151 diff +0.015151
+  proj_r16_sv_n1           1.758850 diff +0.015850
+  mean6                    1.760811 diff +0.017811
+
+2.mlp.up_proj.weight target 1.571
+  proj_r16_sv_n0           1.571258 diff +0.000258
+  proj_r8_sv_n0            1.571394 diff +0.000394
+  proj_r12_sv_n0           1.570272 diff -0.000728
+  proj_r8_sv_n1            1.567474 diff -0.003526
+  proj_r16_sv_n1           1.566504 diff -0.004496
+  proj_r4_sv_n0            1.566166 diff -0.004834
+  proj_r12_sv_n1           1.565804 diff -0.005196
+  proj_r4_sv_n1            1.565610 diff -0.005390
+  mean6                    1.588706 diff +0.017706
+
+17.self_attn.o_proj.weight target 1.461
+  proj_r12_sv_n0           1.461018 diff +0.000018
+  proj_r16_sv_n0           1.460814 diff -0.000186
+  proj_r8_sv_n1            1.460801 diff -0.000199
+  mean6                    1.460556 diff -0.000444
+  proj_r8_sv_n0            1.460053 diff -0.000947
+  proj_r16_sv_n1           1.462128 diff +0.001128
+  proj_r12_sv_n1           1.462158 diff +0.001158
+  proj_r4_sv_n0            1.462739 diff +0.001739
+  proj_r4_sv_n1            1.462786 diff +0.001786
+
+18.self_attn.o_proj.weight target 1.287
+  proj_r4_sv_n0            1.286763 diff -0.000237
+  proj_r8_sv_n1            1.284334 diff -0.002666
+  proj_r4_sv_n1            1.291035 diff +0.004035
+  proj_r12_sv_n1           1.282534 diff -0.004466
+  proj_r16_sv_n1           1.282243 diff -0.004757
+  proj_r8_sv_n0            1.280847 diff -0.006153
+  proj_r12_sv_n0           1.278998 diff -0.008002
+  proj_r16_sv_n0           1.278357 diff -0.008643
+  mean6                    1.274011 diff -0.012989
+
+25.self_attn.v_proj.weight target 1.402
+  proj_r4_sv_n0            1.402125 diff +0.000125
+  proj_r4_sv_n1            1.402464 diff +0.000464
+  mean6                    1.403392 diff +0.001392
+  proj_r8_sv_n1            1.400100 diff -0.001900
+  proj_r12_sv_n1           1.399152 diff -0.002848
+  proj_r16_sv_n1           1.398888 diff -0.003112
+  proj_r8_sv_n0            1.398666 diff -0.003334
+  proj_r12_sv_n0           1.397341 diff -0.004659
+  proj_r16_sv_n0           1.396989 diff -0.005011
+
+29.self_attn.v_proj.weight target 1.224
+  proj_r4_sv_n1            1.231896 diff +0.007896
+  proj_r4_sv_n0            1.232130 diff +0.008130
+  proj_r16_sv_n0           1.215199 diff -0.008801
+  mean6                    1.215065 diff -0.008935
+  proj_r12_sv_n0           1.214787 diff -0.009213
+  proj_r16_sv_n1           1.213954 diff -0.010046
+  proj_r8_sv_n0            1.213892 diff -0.010108
+  proj_r12_sv_n1           1.213142 diff -0.010858
+  proj_r8_sv_n1            1.212439 diff -0.011561
+
+30.self_attn.v_proj.weight target 1.336
+  proj_r4_sv_n0            1.337893 diff +0.001893
+  proj
+[output cut at 10,000 characters]
+
+[forward passes used: 0 of 3; Python runs used: 62 of 300]

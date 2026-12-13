@@ -1,0 +1,18 @@
+Output of your code (Python run 73 of 300, 0.6 s):
+original [(('status', 'answer', 'facts', 'explanation'), 125), (('status', 'answer'), 3)]
+s1 [(('status', 'answer', 'facts', 'explanation'), 124), (('status', 'answer'), 3), (('status', 'variance', 'facts', 'explanation'), 1)]
+s2 [(('status', 'answer', 'facts', 'explanation'), 105), (('status', 'facts', 'explanation', 'answer'), 13), (('status', 'x', 'facts', 'explanation'), 3), (('status', 'answer'), 3)]
+{
+  "status": "solved",
+  "facts": {
+    "a": 19,
+    "b": 6321
+  },
+  "explanation": "Ekuazioa a*x = b da, non a = 19 eta b = 6321. Ekuazioa ebazteko, x = b / a izango da. Haren balioa x = 6321 / 19 = 332.684210526 da.",
+  "answer": {
+    "x": 332.684210526
+  }
+} wrong_answer
+
+
+[forward passes used: 9 of 10; Python runs used: 73 of 300]

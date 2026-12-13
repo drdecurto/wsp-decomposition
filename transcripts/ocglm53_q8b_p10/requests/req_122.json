@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Reconstruct: measure \"does the explanation contain the gold fraction string\" and \"answer field == gold fraction\" on gen_1 base view, by family.\nimport json, collections\nW='$WSP_ROOT/wsp/runs/ocglm53_q8b_p10/work'\nPR=[json.loads(l) for l in open('$WSP_ROOT/wsp/practice/practice.jsonl')]\nPM={r['id']:r for r in PR}\nG1=[json.loads(l) for l in open(W+'/gen_1.jsonl')]\ncnt=collections.Counter()\nfor r in G1:\n    if r['view']!='base': continue\n    g=json.loads(PM[r['id']]['gold_response'])\n    ga=(g.get('answer') or {}).get('x') or list((g.get('answer') or {}).values())\n    vals=[str(v) for v in (g.get('answer') or {}).values()]\n    try: m=json.loads(r['response']); ex=str(m.get('explanation','')); ans=str(m.get('answer'))\n    except: ex=''; ans=''\n    for v in vals:\n        cnt[(r['family'], 'v_in_expl' if v in ex else 'v_not_in_expl')]+=1\n        cnt[(r['family'], 'v_in_ansfield' if v in ans else 'v_not_in_ansfield')]+=1\nfor k in sorted(cnt): print(k, cnt[k])\n",
+ "py_run": 117,
+ "turn": 133
+}

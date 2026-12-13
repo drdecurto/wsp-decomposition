@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "                         id                  group_id  ... language half\n0  c1950ad8b2a2086d50e2174e  186725273545a0b0faf865fd  ...       en  dev\n1  5d56a86ea4a51625b6e5b40f  186725273545a0b0faf865fd  ...       es  dev\n2  7babaee66a7b932a945de54e  186725273545a0b0faf865fd  ...       ca  dev\n3  21cb6a2242698abeef5638c7  186725273545a0b0faf865fd  ...       ar  dev\n4  4f64ffe1bdc21a234f3750a8  186725273545a0b0faf865fd  ...       lb  dev\n\n[5 rows x 6 columns] ['id', 'group_id', 'family', 'view', 'language', 'half']\nhalf\ndev     10400\nconf    10400\nName: count, dtype: int64\n640 <class 'list'> 16\n",
+ "seconds": 0.6
+}

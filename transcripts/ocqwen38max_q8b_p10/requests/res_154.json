@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "cur shape torch.Size([4096, 12288]) delta norm 0.43618032336235046\nedit_v1 delta norm 0.9301031231880188 same_as_cur False maxdiff 0.018189068883657455\nedit_v2 delta norm 0.02688567526638508 same_as_cur False maxdiff 0.01710738055408001\nedit_v2b delta norm 0.09409985691308975 same_as_cur False maxdiff 0.015664171427488327\nedit_v3 delta norm 0.43618032336235046 same_as_cur True maxdiff 0.0\n845 ' null'\n82729 ' \"?\"'\n330 ' \"'\n937 ' ?'\n30 '?'\n",
+ "seconds": 1.5
+}

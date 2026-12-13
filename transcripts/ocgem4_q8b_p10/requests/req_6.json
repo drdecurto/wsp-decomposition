@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: Check current working directory and where gen_1.jsonl is located.\nimport os, glob\nprint(\"CWD:\", os.getcwd())\nprint(\"Glob gen_1*:\", glob.glob(\"**/gen_1*\", recursive=True))\nprint(\"Absolute path check:\", os.path.exists(\"$WSP_ROOT/wsp/runs/ocgem4_q8b_p10/work/gen_1.jsonl\"))\nprint(\"Dir of $WSP_ROOT/wsp/runs/ocgem4_q8b_p10/work:\", os.listdir(\"$WSP_ROOT/wsp/runs/ocgem4_q8b_p10/work\"))\n",
+ "py_run": 5,
+ "turn": 6
+}

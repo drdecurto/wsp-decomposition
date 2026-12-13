@@ -1,0 +1,74 @@
+Output of your code (Python run 25 of 300, 0.3 s):
+keys dict_keys(['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens', 'response'])
+
+FLIP d00b225eb31ad16b4dc49e2e es base True -> False
+O 
+E 
+
+FLIP cf8004020bab54ab0155d89f zh-tw counterfactual False -> True
+O 
+E 
+
+FLIP c1f7b27cdc238f7a4870c156 es context_academic False -> True
+O 
+E 
+
+FLIP a7816c4a0c066205640ddd1d zh-cn expansion False -> True
+O 
+E 
+
+FLIP 6f2304c796ad41d596e21b6e zh-tw base False -> True
+O 
+E 
+
+FLIP 47e5864c86786663bfe5ae2e fr base False -> True
+O 
+E 
+
+FLIP 8ba995670f5cbaf6bdbae5b6 zh-cn base False -> True
+O 
+E 
+
+FLIP 8289f6f9fd23bc7d074cfcf7 zh-tw paraphrase True -> False
+O 
+E 
+
+FLIP 173513850b65eaf82b6264e2 ru context_business False -> True
+O 
+E 
+
+FLIP b96ee11ce368d3098eaaae7c it base False -> True
+O 
+E 
+
+FLIP d539fe067ffb6ee2116bdc20 ru base False -> True
+O 
+E 
+
+FLIP d3737b4f3cf36df2c0599126 ar context_academic False -> True
+O 
+E 
+
+FLIP d9bad57af21149591396fa2f ru paraphrase False -> True
+O 
+E 
+
+FLIP 1a1fafdeacc3583720d156a8 fr counterfactual False -> True
+O 
+E 
+
+FLIP 28ddaff0eefd85860b1ff26c de boundary False -> True
+O 
+E 
+
+Output lengths/forms:
+o correct 16 mean chars 0.0
+Counter({'wrong_answer': 84, None: 16, 'wrong_facts': 15, 'wrong_status': 10, 'cut_at_max_tokens': 2, 'invalid_json': 1})
+s2 correct 27 mean chars 0.0
+Counter({'wrong_answer': 75, None: 27, 'wrong_facts': 10, 'invalid_json': 9, 'wrong_status': 5, 'wrong_schema': 2})
+s3 correct 25 mean chars 0.0
+Counter({'wrong_answer': 86, None: 25, 'wrong_facts': 9, 'invalid_json': 3, 'wrong_status': 3, 'cut_at_max_tokens': 2})
+work files ['gen_6_s3.jsonl', 'fwd_3', 'gen_2_s2.jsonl', 'gen_5_s3.jsonl', 'gen_2_original.jsonl', 'gen_5_s4.jsonl', 'gen_4_original.jsonl', 'gen_5_s1.jsonl', 'activation_leverage.csv', 'adapter_norms.csv', 'gen_6_s2.jsonl', 'tf_meta.json', 'gen_5_original.jsonl', 'dev_ids.json', 'notes.md', 'gen_4_s3.jsonl', 'adapter_component_stats2.csv', 'baseline_ids.json', 'candidate_consensus8', 'val0_ids.json', 'gen_2_s0.5.jsonl', 'gen_6_s0.5.jsonl', 'baseline_problems.json', 'tf_items.json', 'gen_6_original.jsonl', 'gen_6_s1.jsonl', 'split_groups.json', 'candidateA_meta.json', 'gen_2_s1.jsonl', 'gen_5_s2.jsonl']
+
+
+[forward passes used: 6 of 10; Python runs used: 25 of 300]

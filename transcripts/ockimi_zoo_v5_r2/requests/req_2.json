@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Retry inspection using task-relative paths, and inventory the adapters and practice data.\nimport os, json, glob, numpy as np, torch, pandas as pd\nwork='runs/ockimi_zoo_v5_r2/work'\nprint('cwd',os.getcwd())\nprint('work exists',os.path.exists(work),'contents',os.listdir(work)[:20] if os.path.exists(work) else None)\nprint('CONFIG',CONFIG)\nprint('N tensors',len(NAMES)); print('\\n'.join(NAMES[:14])); print('...'); print('\\n'.join(NAMES[-8:]))\nprint('ADAPTERS',ADAPTERS)\nfor a in ADAPTERS:\n    print(a, ZOO_INFO[a])\nwith open('$WSP_ROOT/wsp/practice_v2/stats.json') as f: stats=json.load(f)\nprint('stats',json.dumps(stats)[:3000])\nrows=[json.loads(x) for x in open('$WSP_ROOT/wsp/practice_v2/practice.jsonl')]\nprint('rows',len(rows),'keys',list(rows[0]))\nprint('example',*[rows[0][k] for k in ['id','group_id','family','language','view']])\nprint('prompt',json.dumps(rows[0]['prompt'],ensure_ascii=False)[:1200])\nprint('gold',json.dumps(rows[0]['gold_response'],ensure_ascii=False)[:700])\nprint('edited now',edited())\n",
+ "py_run": 2,
+ "turn": 2
+}

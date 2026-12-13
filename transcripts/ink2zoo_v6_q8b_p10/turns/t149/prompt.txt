@@ -1,0 +1,8 @@
+Output of your code (Python run 127 of 300, 0.6 s):
+gen_2_original.jsonl decimal: 60 rational: 10 other: 44 inv/parse-fail: 4
+gen_2_s1.jsonl decimal: 63 rational: 10 other: 49 inv/parse-fail: 0
+gen_2_s2.jsonl decimal: 62 rational: 8 other: 41 inv/parse-fail: 6
+gen_2_s4.jsonl decimal: 47 rational: 13 other: 19 inv/parse-fail: 20
+
+
+[forward passes used: 2 of 10; Python runs used: 127 of 300]

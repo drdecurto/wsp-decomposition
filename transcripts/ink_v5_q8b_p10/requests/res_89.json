@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "original loaded torch.Size([12288, 4096]) mean 5.005288403481245e-05\nTraceback (most recent call last):\n  File \"$WSP_ROOT/wsp/h/kernel_server.py\", line 162, in run_cell\n    val = eval(compile(last, \"<cell>\", \"eval\"), G)\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<cell>\", line 8, in <module>\n  File \"<cell>\", line 5, in load\nFileNotFoundError: [Errno 2] No such file or directory: 'model.layers.30.mlp.gate_proj.weight'\n",
+ "seconds": 0.6
+}

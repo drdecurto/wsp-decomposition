@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "confirmation transitions\nGAIN energy zh-cn context_academic wrong_answer -> None\nLOSS rate eu distractor None -> wrong_schema\nLOSS rate eu distractor None -> wrong_schema\nLOSS affine en expansion None -> wrong_answer\nGAIN energy pt paraphrase wrong_answer -> None\nGAIN energy zh-tw paraphrase wrong_answer -> None\nGAIN affine de boundary wrong_status -> None\nLOSS rate lb base None -> wrong_schema\nLOSS energy en boundary None -> wrong_facts\nLOSS rate eu expansion None -> wrong_schema\nLOSS affine de expansion None -> wrong_answer\nLOSS rate en boundary None -> wrong_schema\nGAIN rate ru distractor wrong_answer -> None\nGAIN affine ca expansion wrong_answer -> None\nGAIN energy zh-tw counterfactual wrong_answer -> None\nLOSS affine lb counterfactual None -> cut_at_max_tokens\nLOSS affine es context_academic None -> wrong_answer\nrestored ['model.layers.39.mlp.down_proj.weight', 'model.layers.39.mlp.up_proj.weight', 'model.layers.39.self_attn.o_proj.weight']\n",
+ "seconds": 6.6
+}

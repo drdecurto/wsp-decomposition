@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: exact-answer formatting is a substantial part of the errors, so quantify decimal answers and inspect the output schema before choosing a causal probe.\nimport json, collections, re\n\npractice_path = \"$WSP_ROOT/wsp/practice/practice.jsonl\"\ngen_path = \"$WSP_ROOT/wsp/runs/ocgpt6luna_q8b_p10/work/gen_1.jsonl\"\npractice = {r[\"id\"]: r for r in map(json.loads, open(practice_path))}\ngenerated = [json.loads(line) for line in open(gen_path)]\nprint(\"failure counts:\", collections.Counter(r[\"failure\"] for r in generated))\nfor failure in (\"wrong_answer\", \"wrong_facts\", \"wrong_status\"):\n    examples = [r for r in generated if r[\"failure\"] == failure][:3]\n    for r in examples:\n        print(\"\\n\", failure, r[\"id\"], r[\"family\"], r[\"view\"], r[\"language\"])\n        print(\"gold:\", practice[r[\"id\"]][\"gold_response\"][:250])\n        print(\"response:\", r[\"response\"][:350])\n",
+ "py_run": 5,
+ "turn": 7
+}

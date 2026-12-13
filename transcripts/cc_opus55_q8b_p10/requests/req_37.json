@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Key order the model uses in its responses (gen_1 original diag512), and acc by order\nG1=rd(f'{W}/gen_1.jsonl')\nc=collections.Counter(); ca=collections.defaultdict(list)\nfor g in G1:\n    ks=re.findall(r'\"(status|answer|facts|explanation)\"\\s*:',g['response'])\n    key=tuple(ks[:4]); c[key]+=1; ca[key].append(g['correct'])\nfor kk,n in c.most_common(6): print(kk,n,round(np.mean(ca[kk]),3))\nprint(G1[0]['response'][:400])\n",
+ "py_run": 33,
+ "turn": 37
+}

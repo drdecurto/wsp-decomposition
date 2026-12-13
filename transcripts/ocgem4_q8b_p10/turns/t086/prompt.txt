@@ -1,0 +1,34 @@
+Output of your code (Python run 80 of 300, 0.3 s):
+=== affine (sample world & gold) ===
+  world: {'facts': {'a': 4, 'b': 44928}, 'family': 'affine'}
+  gold : {"answer":{"x":"11232"},"explanation":"The result follows from the stated data and constraints.","facts":{"a":"4","b":"44928"},"status":"solved"}
+  world: {'facts': {'a': 32, 'b': 1050}, 'family': 'affine'}
+  gold : {"answer":{"x":"525/16"},"explanation":"The result follows from the stated data and constraints.","facts":{"a":"32","b":"1050"},"status":"solved"}
+=== rate (sample world & gold) ===
+  world: {'facts': {'distance_km': 6050, 'duration_h': 37}, 'family': 'rate'}
+  gold : {"answer":{"speed_kmh":"6050/37"},"explanation":"The result follows from the stated data and constraints.","facts":{"distance_km":"6050","duration_h":"37"},"status":"solved"}
+  world: {'facts': {'distance_km': 8980, 'duration_h': 38}, 'family': 'rate'}
+  gold : {"answer":{"speed_kmh":"4490/19"},"explanation":"The result follows from the stated data and constraints.","facts":{"distance_km":"8980","duration_h":"38"},"status":"solved"}
+=== energy (sample world & gold) ===
+  world: {'facts': {'capacity_wh': 9900, 'efficiency': '4/5', 'watts': 17}, 'family': 'energy'}
+  gold : {"answer":{"hours":"7920/17"},"explanation":"The result follows from the stated data and constraints.","facts":{"capacity_wh":"9900","efficiency":"4/5","watts":"17"},"status":"solved"}
+  world: {'facts': {'capacity_wh': 11170, 'efficiency': '4/5', 'watts': 10}, 'family': 'energy'}
+  gold : {"answer":{"hours":"4468/5"},"explanation":"The result follows from the stated data and constraints.","facts":{"capacity_wh":"11170","efficiency":"4/5","watts":"10"},"status":"solved"}
+=== mean (sample world & gold) ===
+  world: {'facts': {'a': 1737, 'b': 2, 'weight_a': 40, 'weight_b': 2}, 'family': 'mean'}
+  gold : {"answer":{"mean":"34742/21"},"explanation":"The result follows from the stated data and constraints.","facts":{"a":"1737","b":"2","weight_a":"40","weight_b":"2"},"status":"solved"}
+  world: {'facts': {'a': 467, 'b': 18, 'weight_a': 27, 'weight_b': 2}, 'family': 'mean'}
+  gold : {"answer":{"mean":"12645/29"},"explanation":"The result follows from the stated data and constraints.","facts":{"a":"467","b":"18","weight_a":"27","weight_b":"2"},"status":"solved"}
+=== product (sample world & gold) ===
+  world: {'facts': {'domain': 'nonnegative', 'total': 46}, 'family': 'product'}
+  gold : {"answer":{"maximum":"389344/27","x":"92/3","y":"46/3"},"explanation":"The result follows from the stated data and constraints.","facts":{"domain":"nonnegative","total":"46"},"status":"solved"}
+  world: {'facts': {'domain': 'nonnegative', 'total': 548}, 'family': 'product'}
+  gold : {"answer":{"maximum":"658266368/27","x":"1096/3","y":"548/3"},"explanation":"The result follows from the stated data and constraints.","facts":{"domain":"nonnegative","total":"548"},"status":"solved"}
+=== variance (sample world & gold) ===
+  world: {'facts': {'a': 1816, 'b': 45, 'c': 42, 'convention': 'population'}, 'family': 'variance'}
+  gold : {"answer":{"variance":"6283526/9"},"explanation":"The result follows from the stated data and constraints.","facts":{"a":"1816","b":"45","c":"42","convention":"population"},"status":"solved"}
+  world: {'facts': {'a': 1503, 'b': 26, 'c': 44, 'convention': 'population'}, 'family': 'variance'}
+  gold : {"answer":{"variance":"4310534/9"},"explanation":"The result follows from the stated data and constraints.","facts":{"a":"1503","b":"26","c":"44","convention":"population"},"status":"solved"}
+
+
+[forward passes used: 1 of 10; Python runs used: 80 of 300]

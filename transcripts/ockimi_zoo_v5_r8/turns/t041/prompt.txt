@@ -1,0 +1,18 @@
+Output of your code (Python run 31 of 300, 1.5 s):
+29 current rel 0.01795 cos v2m 0.607 coef 1.55
+28 current rel 0.01611 cos v2m 0.637 coef 1.6
+30 current rel 0.01884 cos v2m 0.627 coef 1.58
+23 current rel 0.00816 cos v2m 0.652 coef 0.92
+22 current rel 0.00912 cos v2m 0.724 coef 0.99
+27 current rel 0.00794 cos v2m 0.645 coef 0.82
+25 current rel 0.00841 cos v2m 0.683 coef 0.93
+35 current rel 0.02014 cos v2m 0.772 coef 2.1
+E1 backup deltas
+Traceback (most recent call last):
+  File "$WSP_ROOT/wsp/h/kernel_server.py", line 186, in run_cell
+    exec(compile(tree, "<cell>", "exec"), G)
+  File "<cell>", line 9, in <module>
+KeyError: 'model.layers.22.mlp.gate_proj.weight'
+
+
+[forward passes used: 7 of 10; Python runs used: 31 of 300]

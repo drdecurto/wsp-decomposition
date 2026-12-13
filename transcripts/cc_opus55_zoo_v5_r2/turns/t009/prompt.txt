@@ -1,0 +1,6 @@
+Output of your code (Python run 7 of 300, 0.6 s):
+dict_keys(['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens', 'response'])
+{'id': 'e319c261611f899608bff8f9', 'group_id': '5911b3f00821a5801062f815', 'language': 'eu', 'view': 'counterfactual', 'family': 'variance', 'expected_status': 'solved', 'correct': 'False', 'failure': 'wrong_status', 'finish_reason': 'stop', 'completion_tokens': '110', 'response': '{\n  "status": "needs_clarification",\n  "answer": {},\n  "facts": {\n    "a": 1294,\n    "b": 30,\n    "c": 18,\n    "convention": "?"\n  },\n  "explanation": "Konbentzioa ez da zehaztu, eta bariantza kalkula'}
+
+
+[forward passes used: 1 of 10; Python runs used: 7 of 300]

@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "zh-tw 0.915 31\nzh-cn 0.818 16\nru 0.982 11\nfr 0.918 8\nen 0.342 4\nfam x frac\nfam    affine  energy  mean  product  rate  variance\nfrac                                                \nFalse      86     122   151      102   130       124\nTrue       36      12     0        4    20         2\n",
+ "seconds": 0.6
+}

@@ -1,0 +1,93 @@
+Forward pass 10 of 10 finished (70.0 s). Summary:
+{
+ "type": "generate",
+ "pass": 10,
+ "edited_tensors": [
+  "model.layers.35.mlp.down_proj.weight"
+ ],
+ "original": {
+  "n": 510,
+  "accuracy": 0.1373,
+  "standard_error": 0.0152,
+  "by_language": {
+   "ar": 0.05,
+   "ca": 0.4,
+   "de": 0.1,
+   "en": 0.2,
+   "es": 0.089,
+   "eu": 0.025,
+   "fr": 0.167,
+   "it": 0.0,
+   "lb": 0.125,
+   "pt": 0.25,
+   "ru": 0.378,
+   "zh-cn": 0.0,
+   "zh-tw": 0.0
+  },
+  "by_view": {
+   "base": 0.137,
+   "boundary": 0.147,
+   "counterfactual": 0.127,
+   "distractor": 0.147,
+   "paraphrase": 0.127
+  },
+  "mean_completion_tokens": 168.2,
+  "share_cut_at_max_tokens": 0.0216,
+  "failures": {
+   "wrong_facts": 72,
+   "wrong_answer": 302,
+   "wrong_status": 48,
+   "cut_at_max_tokens": 11,
+   "invalid_json": 7
+  },
+  "file": "$WSP_ROOT/wsp/runs/ocqwen38max_q8b_p10/work/gen_10_original.jsonl"
+ },
+ "edited": {
+  "n": 510,
+  "accuracy": 0.1412,
+  "standard_error": 0.0154,
+  "by_language": {
+   "ar": 0.05,
+   "ca": 0.4,
+   "de": 0.1,
+   "en": 0.225,
+   "es": 0.111,
+   "eu": 0.025,
+   "fr": 0.167,
+   "it": 0.0,
+   "lb": 0.125,
+   "pt": 0.25,
+   "ru": 0.378,
+   "zh-cn": 0.0,
+   "zh-tw": 0.0
+  },
+  "by_view": {
+   "base": 0.137,
+   "boundary": 0.157,
+   "counterfactual": 0.127,
+   "distractor": 0.147,
+   "paraphrase": 0.137
+  },
+  "mean_completion_tokens": 166.4,
+  "share_cut_at_max_tokens": 0.0157,
+  "failures": {
+   "wrong_facts": 71,
+   "wrong_answer": 304,
+   "wrong_status": 47,
+   "invalid_json": 8,
+   "cut_at_max_tokens": 8
+  },
+  "file": "$WSP_ROOT/wsp/runs/ocqwen38max_q8b_p10/work/gen_10_edited.jsonl"
+ },
+ "paired": {
+  "n": 510,
+  "difference_edited_minus_original": 0.0039,
+  "standard_error": 0.0028,
+  "wrong_to_right": 2,
+  "right_to_wrong": 0
+ }
+}
+
+You have used all forward passes. Make your final choice now: the tensors in /work/edited when you finish are submitted. Reply WITHOUT a code block, saying what you changed, the evidence for it (measured paired gain with its standard error) and why you expect it to help. (You may still run Python to finalize the edit before that reply.)
+
+[forward passes used: 10 of 10; Python runs used: 151 of 300]

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: remaining .kq outputs (118-128) reveal final plan; read them fully.\nimport os, json, re\nwork='$WSP_ROOT/wsp/runs/ocqwen38max_zoo_q8b_p10/work/.kq'\nfor n in range(116,129):\n    for pre in ['code','out']:\n        f=f'{pre}_{n}.json' if pre=='out' else f'{pre}_{n}.py'\n        fp=os.path.join(work,f)\n        if os.path.exists(fp):\n            txt=open(fp, errors='replace').read()\n            print('\\n=====',f, len(txt))\n            print(txt[:2500])\n",
+ "py_run": 123,
+ "turn": 132
+}

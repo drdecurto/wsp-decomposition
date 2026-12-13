@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "saved ['model.layers.39.mlp.down_proj.weight'] rank1 rel 0.003393001388758421 norm 0.7367006540298462 full relative 217.12359619140625\nstrengths will be -2,1,2,4 on same 128 prompts as full-update sweep\n",
+ "seconds": 1.8
+}

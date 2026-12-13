@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "{\"kinds\": [\"dec\", \"dec\", \"dec\", \"dec\", \"dec\", \"dec\", \"dec\", \"dec\", \"dec\", \"dec\", \"dec\", \"dec\", \"dec\", \"dec\", \"dec\", \"dec\", \"dec\", \"dec\", \"dec\", \"dec\", \"dec\", \"dec\", \"dec\", \"dec\", \"dec\", \"dec\", \"dec\", \"dec\", \"dec\", \"dec\", \"dec\", \"dec\", \"dec\", \"dec\", \"dec\", \"dec\", \"dec\", \"dec\", \"dec\", \"dec\", \"dec\", \"dec\", \"dec\", \"dec\", \"dec\", \"dec\", \"dec\", \"dec\", \"dec\", \"dec\", \"dec\", \"dec\", \"dec\", \"dec\", \"dec\", \"dec\", \"dec\", \"dec\", \"dec\", \"dec\", \"dec\", \"dec\", \"dec\", \"dec\", \"dec\", \"dec\", \"dec\", \"dec\", \"dec\", \"dec\", \"dec\", \"dec\", \"dec\", \"dec\", \"dec\", \"dec\", \"dec\", \"dec\", \"dec\", \"dec\", \"dec\", \"dec\", \"dec\", \"dec\", \"\n['mlp_act_L32.npy', 'mlp_act_L34.npy', 'hidden_L36.npy', 'hidden_L35.npy', 'topk_ids.npy', 'meta.json', 'mlp_act_L30.npy', 'mlp_act_L35.npy', 'topk_logprobs.npy', 'mlp_act_L33.npy', 'hidden_L34.npy', 'mlp_act_L31.npy']\n<class 'numpy.ndarray'> (36864,) float64\n",
+ "seconds": 0.6
+}

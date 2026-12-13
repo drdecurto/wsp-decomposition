@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Find runs/work relative to practice\nimport os\nbase = \"$WSP_ROOT/wsp/practice_v2\"\nfor d in [\"../runs/ink_v5_q8b_p10/work\", \"../../runs/ink_v5_q8b_p10/work\", \"../work\", \"../../work\"]:\n    p = os.path.join(base, d)\n    p = os.path.abspath(p)\n    if os.path.exists(p):\n        print(\"FOUND:\", p)\n        try:\n            items = sorted(os.listdir(p))[:10]\n            print(\"  items:\", items)\n        except Exception as e:\n            print(\"  list error:\", e)\n",
+ "py_run": 31,
+ "turn": 38
+}

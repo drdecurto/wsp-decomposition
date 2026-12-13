@@ -1,0 +1,6 @@
+Output of your code (Python run 50 of 300, 0.6 s):
+'\n<think>\n\n</think>\n\n{\n  "explanation": "' '|im_start|>assistant\n<think>\n\n</think>\n\n{\n  "explanation": "'
+[' "', 'ex', 'planation', '":', ' "']
+
+
+[forward passes used: 8 of 10; Python runs used: 50 of 300]

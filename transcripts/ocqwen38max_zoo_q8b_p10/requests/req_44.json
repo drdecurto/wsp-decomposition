@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import pickle, torch\ndv = pickle.load(open(\"runs/ocqwen38max_zoo_q8b_p10/work/deltas_v1.pkl\",\"rb\"))\nprint(sorted(dv.keys()))\nfor k in sorted(dv.keys()):\n    t = dv[k]\n    orig = load_original(k)\n    print(k, tuple(t.shape), \"norm\", float(t.norm()), \"rel\", float(t.norm()/orig.norm()), \"max\", float(t.abs().max()))\n",
+ "py_run": 42,
+ "turn": 44
+}

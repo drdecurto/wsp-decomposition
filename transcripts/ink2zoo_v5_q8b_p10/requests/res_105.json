@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "ok 504 ['base_model.model.model.layers.0.mlp.down_proj.lora_A.weight', 'base_model.model.model.layers.0.mlp.down_proj.lora_B.weight', 'base_model.model.model.layers.0.mlp.gate_proj.lora_A.weight', 'base_model.model.model.layers.0.mlp.gate_proj.lora_B.weight', 'base_model.model.model.layers.0.mlp.up_proj.lora_A.weight']\nb'(\\x08\\x01\\x00\\x00\\x00\\x00\\x00{\"__meta'\n",
+ "seconds": 0.6
+}

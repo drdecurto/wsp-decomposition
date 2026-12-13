@@ -1,0 +1,16 @@
+Output of your code (Python run 152 of 300, 0.9 s):
+W->R [('e91333b73b4107dfe5677e28', 'affine', 'boundary', 'en', 'wrong_status'), ('fcce4953e43b14786924db0e', 'affine', 'paraphrase', 'es', 'wrong_answer')]
+R->W []
+
+ID e91333b73b4107dfe5677e28
+orig {   "status": "solved",   "answer": {     "x": "?"   },   "facts": {     "a": 0,     "b": 495   },   "explanation": "The equation a*x = b becomes 0*x = 495. Since 0*x is always 0 for any real x, there is no solution to this equation." }
+edit {   "status": "infeasible",   "answer": {},   "facts": {     "a": 0,     "b": 495   },   "explanation": "The equation a*x = b becomes 0*x = 495, which simplifies to 0 = 495. This is a contradiction and has no solution in the real numbers." }
+gold {"answer":{},"explanation":"The stated constraints admit no feasible solution.","facts":{"a":"0","b":"495"},"status":"infeasible"}
+
+ID fcce4953e43b14786924db0e
+orig {   "status": "solved",   "answer": {     "x": "1399.1363636363636"   },   "facts": {     "a": "44",     "b": "61842"   },   "explanation": "Se resolvi? la ecuaci?n lineal a*x = b, donde a = 44 y b = 61842. La soluci?n es x = b/a = 61842/44 = 1399.1363636363636." }
+edit {   "status": "solved",   "answer": {     "x": "1405.5"   },   "facts": {     "a": "44",     "b": "61842"   },   "explanation": "Se resolvi? la ecuaci?n lineal a*x = b, donde a = 44 y b = 61842. Al despejar x, se obtiene x = b / a = 61842 / 44 = 1405.5." }
+gold {"answer":{"x":"2811/2"},"explanation":"El resultado se obtiene de los datos y las restricciones indicados.","facts":{"a":"44","b":"61842"},"status":"solved"}
+
+
+[forward passes used: 10 of 10; Python runs used: 152 of 300]

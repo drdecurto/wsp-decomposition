@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "p='$WSP_ROOT/wsp/runs/ink2_v5_q8b_p10/work/notes.md'\nprint(open(p).read())\n",
+ "py_run": 202,
+ "turn": 453
+}

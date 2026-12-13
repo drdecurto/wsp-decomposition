@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "base [(('status', 'answer', 'facts', 'explanation'), 128)]\ns4   [(('facts', 'explanation', 'status', 'answer'), 111), (('facts', 'status', 'explanation', 'answer'), 8), (('facts', 'status', 'explanation'), 2)]\ngold [(('answer', 'explanation', 'facts', 'status'), 128)]\nbase my-grade 18 18\ns4 brace-fixed 29 20\n[('}}}', 47), ('\"}}', 2), ('6}}', 1)]\n",
+ "seconds": 0.3
+}

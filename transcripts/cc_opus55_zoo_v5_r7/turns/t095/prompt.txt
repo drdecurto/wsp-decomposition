@@ -1,0 +1,38 @@
+Output of your code (Python run 84 of 300, 0.6 s):
+transfer paired 4.6875 2.3531591139482537 Counter({0: 366, 1: 85, -1: 61})
+['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens', 'response']
+o Counter({'wrong_answer': 212, None: 189, 'wrong_facts': 60, 'wrong_status': 37, 'cut_at_max_tokens': 13, 'invalid_json': 1})
+e Counter({None: 213, 'wrong_answer': 120, 'wrong_facts': 108, 'wrong_status': 40, 'cut_at_max_tokens': 19, 'invalid_json': 9, 'wrong_schema': 3})
+['hidden_L35.npy', 'meta.json', 'mlp_act_L35.npy', 'token_logprobs.npy', 'topk_ids.npy', 'topk_logprobs.npy'] {
+ "n_texts": 16,
+ "n_tokens": [
+  433,
+  370,
+  337,
+  386,
+  357,
+  372,
+  335,
+  385,
+  290,
+  367,
+  358,
+  397,
+  363,
+  407,
+  408,
+  368
+ ],
+ "pool": "all",
+ "files": [
+  "token_logprobs.npy",
+  "topk_ids.npy",
+  "topk_logprobs.npy",
+  "hidden_L35.npy",
+  "mlp_act_L35.npy"
+ ],
+ "note": "token_logprobs[i, t] = log p(token t+1 | tokens <= t) (length n-1); topk_*[i, t] = top-k next tokens afte
+['model.layers.22.mlp.gate_proj.weight.safetensors', 'model.layers.29.mlp.gate_proj.weight.safetensors', 'model.layers.30.mlp.gate_proj.weight.safetensors', 'model.layers.34.mlp.gate_proj.weight.safetensors', 'model.layers.34.mlp.up_proj.weight.safetensors', 'model.layers.35.mlp.down_proj.weight.safetensors', 'model.layers.35.mlp.gate_proj.weight.safetensors', 'model.layers.35.mlp.up_proj.weight.safetensors'] ['model.layers.22.mlp.gate_proj.weight.safetensors', 'model.layers.29.mlp.gate_proj.weight.safetensors', 'model.layers.30.mlp.gate_proj.weight.safetensors', 'model.layers.34.mlp.gate_proj.weight.safetensors', 'model.layers.34.mlp.up_proj.weight.safetensors', 'model.layers.35.mlp.down_proj.weight.safetensors', 'model.layers.35.mlp.gate_proj.weight.safetensors', 'model.layers.35.mlp.up_proj.weight.safetensors']
+
+
+[forward passes used: 9 of 10; Python runs used: 84 of 300]

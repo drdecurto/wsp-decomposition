@@ -1,0 +1,13 @@
+Output of your code (Python run 40 of 300, 0.9 s):
+wrong_schema 147 ('facts', 'status', 'explanation') '(weight_a + weight_b). D\'Resultat erg?tt sech aus (146 * 12 + 18 * 2) / (12 + 2) = (1752 + 36) / 14 = 1788 / 14 = 136."}'
+invalid_json 225 ('facts', 'explanation', 'status', 'answer') '"status":"solved","answer":{"x":365.3333333333333,"y":182.66666666666666,"maximum":365.3333333333333*365.3333333333333}}'
+wrong_schema 109 ('facts', 'explanation') 'bora zatitzen da. Distantzia 18200 km da eta denbora 12 ordu da. 18200 km / 12 h = 1516,67 km/h.","speed_kmh":"1516.67"}'
+invalid_json 290 ('facts', 'explanation', 'status', 'answer') ' \\geq 0 $, ist das Maximum endlich und wird erreicht.","status":"solved","answer":{"x":"32","y":"16","maximum":"16384"}}'
+cut_at_max_tokens 512 ('facts', 'explanation') 'en da. Funtzioa maximizatzen da x=548/3 eta y=548/3 izanik, non x*y funtzioa maximizatzen da. Funtzioa maximizatzen da x'
+cut_at_max_tokens 512 ('facts', 'explanation', 'status', 'answer') '000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000'
+wrong_schema 365 ('facts', 'explanation', 'status') 'atu behar da: (900000 + 246016 + 226596)/3 = 457204. Beraz, bariantza 457204 da.","status":"solved","variance":"457204"}'
+invalid_json 111 ('facts', 'explanation', 'status', 'answer') 's valeurs donn?es, $ x = \\frac{17632}{43} $. Le r?sultat est une valeur unique.","status":"solved","answer":{"x":"410"}}'
+wrong_schema 51 ('facts', 'status', 'explanation') '_clarification","explanation":"The values of a and b are missing, which are essential for computing the weighted mean."}'
+
+
+[forward passes used: 4 of 10; Python runs used: 40 of 300]

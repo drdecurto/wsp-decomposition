@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Quick paired comparison: 32 practice problems to verify edit effect\nimport json, os\nrun_dir = \"$WSP_ROOT/wsp/runs/ink_v5_q8b_p10/work\"\nwith open(os.path.join(run_dir, \"practice_ids_128.json\")) as f:\n    ids = json.load(f)\nids = ids[:32]\nwith open(os.path.join(run_dir, \"req_gen.json\")) as f:\n    req = json.load(f)\nprint(\"req keys:\", list(req.keys())[:5])\n# Write problem ids file\nwith open(os.path.join(run_dir, \"compare_32.json\"), \"w\") as f:\n    json.dump(ids, f)\n# Forward generate both (uses 1 pass)\n",
+ "py_run": 106,
+ "turn": 134
+}

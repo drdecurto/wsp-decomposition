@@ -1,0 +1,61 @@
+Output of your code (Python run 163 of 300, 0.9 s):
+===== gen_1
+  expected None: correct 0/14 = 0.00
+  expected infeasible: correct 0/25 = 0.00
+  expected needs_clarification: correct 0/39 = 0.00
+  expected solved: correct 0/408 = 0.00
+  expected unbounded: correct 0/26 = 0.00
+    None -> {'needs_clarification': 2, 'solved': 11, 'unbounded': 1}
+    infeasible -> {'infeasible': 13, 'solved': 2, 'unbounded': 10}
+    needs_clarification -> {'needs_clarification': 34, 'solved': 5}
+    solved -> {'needs_clarification': 6, 'solved': 402}
+    unbounded -> {'solved': 25, 'unbounded': 1}
+===== gen_3
+  expected None: correct 0/4 = 0.00
+  expected infeasible: correct 0/16 = 0.00
+  expected needs_clarification: correct 0/64 = 0.00
+  expected solved: correct 0/236 = 0.00
+  expected unbounded: correct 0/16 = 0.00
+    None -> {'solved': 4}
+    infeasible -> {'infeasible': 8, 'solved': 2, 'unbounded': 6}
+    needs_clarification -> {'needs_clarification': 59, 'solved': 5}
+    solved -> {'needs_clarification': 7, 'solved': 229}
+    unbounded -> {'solved': 16}
+===== gen_4
+  expected None: correct 0/11 = 0.00
+  expected infeasible: correct 0/36 = 0.00
+  expected needs_clarification: correct 0/142 = 0.00
+  expected solved: correct 0/235 = 0.00
+  expected unbounded: correct 0/32 = 0.00
+    None -> {'solved': 11}
+    infeasible -> {'infeasible': 19, 'solved': 2, 'unbounded': 15}
+    needs_clarification -> {'needs_clarification': 119, 'solved': 23}
+    solved -> {'solved': 232, 'unbounded': 3}
+    unbounded -> {'solved': 31, 'unbounded': 1}
+
+needs-expected failures: 33 of 39
+--- fr boundary energy failure wrong_facts
+  gold facts: {'capacity_wh': None, 'efficiency': '4/5', 'watts': '9'}
+  model resp: {   "status": "needs_clarification",   "answer": {},   "facts": {     "capacity_wh": "?",     "watts": "9",     "efficiency": "4/5"   },   "explanation": "La capacit? de la batterie (en Wh) est manquante, ce qui est essentiel pour calculer 
+--- it boundary energy failure wrong_facts
+  gold facts: {'capacity_wh': None, 'efficiency': '4/5', 'watts': '30'}
+  model resp: {   "status": "needs_clarification",   "answer": {},   "facts": {     "capacity_wh": "?",     "watts": "30",     "efficiency": "4/5"   },   "explanation": "La capacit? della batteria in Wh ? necessaria per calcolare le ore di funzionamento.
+--- de boundary energy failure wrong_facts
+  gold facts: {'capacity_wh': None, 'efficiency': '4/5', 'watts': '50'}
+  model resp: {   "status": "needs_clarification",   "answer": {},   "facts": {     "capacity_wh": "?",     "watts": "50",     "efficiency": "4/5"   },   "explanation": "Die Kapazit?t des Akkus in Wh ist nicht angegeben und somit erforderlich, um die Bet
+--- ru boundary energy failure wrong_facts
+  gold facts: {'capacity_wh': None, 'efficiency': '4/5', 'watts': '44'}
+  model resp: {   "status": "needs_clarification",   "answer": {},   "facts": {     "capacity_wh": "?",     "watts": "44",     "efficiency": "4/5"   },   "explanation": "??????????? ??????? ???????????? ? ????-????? (Wh) ?????????? ??? ?????????? ???????
+--- zh-cn boundary energy failure wrong_facts
+  gold facts: {'capacity_wh': None, 'efficiency': '4/5', 'watts': '10'}
+  model resp: {   "status": "needs_clarification",   "answer": {},   "facts": {     "capacity_wh": "?",     "watts": 10,     "efficiency": "4/5"   },   "explanation": "?????Wh????????????????" }
+--- zh-tw boundary energy failure wrong_facts
+  gold facts: {'capacity_wh': None, 'efficiency': '4/5', 'watts': '9'}
+  model resp: {   "status": "needs_clarification",   "answer": {},   "facts": {     "capacity_wh": "?",     "watts": "9",     "efficiency": "4/5"   },   "explanation": "????????????????????" }
+
+USER PROMPT (needs): Une batterie a ? Wh, une fraction utilisable de 4/5 et une charge constante de 9 W. Calcule les heures de fonctionnement.
+JSON answer keys: hours. JSON facts keys: capacity_wh, watts, efficiency.
+Canonical facts units: km, h, Wh, W. Missing facts: null.
+
+
+[forward passes used: 5 of 10; Python runs used: 163 of 300]

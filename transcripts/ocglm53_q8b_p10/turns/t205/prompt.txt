@@ -1,0 +1,10 @@
+Output of your code (Python run 176 of 300, 0.6 s):
+========== pv_meta.json n= 336
+ variants: [('A', 84), ('B', 84), ('C', 84), ('D', 84)]
+ --- A {'id': '75bf25924b78c4dca359c259', 'family': 'affine', 'status': 'infeasible', 'lang': 'zh-tw', 'view': 'boundary'}
+ --- B {'id': '75bf25924b78c4dca359c259', 'family': 'affine', 'status': 'infeasible', 'lang': 'zh-tw', 'view': 'boundary'}
+ --- C {'id': '75bf25924b78c4dca359c259', 'family': 'affine', 'status': 'infeasible', 'lang': 'zh-tw', 'view': 'boundary'}
+ --- D {'id': '75bf25924b78c4dca359c259', 'family': 'affine', 'status': 'infeasible', 'lang': 'zh-tw', 'view': 'boundary'}
+
+
+[forward passes used: 5 of 10; Python runs used: 176 of 300]

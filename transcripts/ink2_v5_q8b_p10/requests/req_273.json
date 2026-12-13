@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json, os\nimport numpy as np\nwd = os.getcwd()\n# Load gen_1 results\nrows = [json.loads(l) for l in open(wd + '/gen_1.jsonl')]\nprint(type(rows[0]), list(rows[0].keys()))\nprint(len(rows))\nr = rows[0]\nfor k, v in r.items():\n    s = str(v)\n    print(k, ':', s[:400])\n",
+ "py_run": 271,
+ "turn": 523
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: strength 4 has the best safety/accuracy tradeoff on dev (no lost correct answers); inspect its schema failures before choosing the final held-out test strength.\nfor s in ['2','4']:\n print('\\nstrength',s,'schema/json examples')\n n=0\n for o,g in zip(O9,G9[s]):\n  if g['failure'] in ['wrong_schema','invalid_json']:\n   r=rows[g['id']]\n   print(g['id'],r['family'],r['language'],r['view'],o['failure'],'->',g['failure'])\n   print(g['response'][:240].replace('\\n',' ')); n+=1\n   if n>=8:break\n# compare dev and hold composition\nfor fn in ['sweep128_ids.json','dev256_ids.json','hold256_ids.json','panel512_ids.json']:\n ids=json.load(open(fn)); print(fn,len(ids),collections.Counter(rows[i]['family'] for i in ids),collections.Counter(rows[i]['view'] for i in ids))\n# s4 response length and exact original-correct preservation summary\nfor s in ['2','4']:\n print(s,'original correct stayed correct',sum(o['correct'] and g['correct'] for o,g in zip(O9,G9[s])),'of',sum(o['correct'] for o in O9),\n       'wrong->right by family',collections.Counter(rows[o['id']]['family'] for o,g in zip(O9,G9[s]) if not o['correct'] and g['correct']))\n",
+ "py_run": 27,
+ "turn": 41
+}

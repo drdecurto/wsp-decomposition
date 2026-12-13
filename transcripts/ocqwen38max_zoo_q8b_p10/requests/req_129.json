@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: .kq code/output files are the previous session's code; recent files will reveal the plan and current edit rationale.\nimport os, json\nwork='$WSP_ROOT/wsp/runs/ocqwen38max_zoo_q8b_p10/work/.kq'\n# sort by number suffix to get recent files\nimport re\nfiles=os.listdir(work)\ndef num(f):\n    m=re.search(r'_(\\d+)\\.',f)\n    return int(m.group(1)) if m else -1\nrecent=sorted(files,key=num)[-40:]\nfor f in recent:\n    fp=os.path.join(work,f)\n    print('\\n=====',f, os.path.getsize(fp))\n    try:\n        txt=open(fp, errors='replace').read()\n        print(txt[:1500])\n    except Exception as e:\n        print(e)\n",
+ "py_run": 121,
+ "turn": 130
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# List work folder contents and check practice data stats\nimport os, json\nW = '$WSP_ROOT/runs/ink2zoo_v5_q8b_p10/work'\nfor f in sorted(os.listdir(W)):\n    print(f, os.path.getsize(os.path.join(W,f)) if os.path.isfile(os.path.join(W,f)) else '<dir>')\n",
+ "py_run": 110,
+ "turn": 785
+}

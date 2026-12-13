@@ -1,0 +1,35 @@
+Output of your code (Python run 22 of 300, 5.1 s):
+practice shape (25831, 12) families {'rate': 3978, 'energy': 3861, 'affine': 3536, 'mean': 3432, 'variance': 3432, 'product': 3432, 'workrate': 1456, 'rectangle': 1352, 'system': 1352}
+
+ gen_1.jsonl 512 ['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens', 'response']
+dict_keys(['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens', 'response'])
+acc 0.16015625
+
+ gen_7_original.jsonl 512 ['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens', 'response']
+dict_keys(['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens', 'response'])
+acc 0.158203125
+
+ gen_7_edited.jsonl 512 ['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens', 'response']
+dict_keys(['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens', 'response'])
+acc 0.197265625
+
+layer relnorm(v4) within-v4-cos v2-v4-cos v3-v4-cos
+17 0.00261 0.36 0.485 0.432 relv2 0.00244
+21 0.00292 0.357 0.421 0.334 relv2 0.00225
+22 0.00304 0.389 0.479 0.423 relv2 0.00232
+23 0.00318 0.388 0.484 0.409 relv2 0.00246
+24 0.00341 0.424 0.465 0.39 relv2 0.00233
+31 0.00273 0.388 0.564 0.494 relv2 0.00258
+34 0.0028 0.354 0.597 0.469 relv2 0.00243
+35 0.00379 0.44 0.53 0.487 relv2 0.00299
+
+ gen_7_original.jsonl
+failure Counter()
+keys sample {'id': '47d02cad3171ff1662ecf18a', 'group_id': 'e8637afcce1ae967d8f26498', 'language': 'ru', 'view': 'context_academic', 'family': 'mean', 'expected_status': 'solved', 'correct': np.False_, 'failure': 'wrong_answer', 'finish_reason': 'stop', 'completion_tokens': np.int64(200)}
+
+ gen_7_edited.jsonl
+failure Counter()
+keys sample {'id': '47d02cad3171ff1662ecf18a', 'group_id': 'e8637afcce1ae967d8f26498', 'language': 'ru', 'view': 'context_academic', 'family': 'mean', 'expected_status': 'solved', 'correct': np.True_, 'failure': nan, 'finish_reason': 'stop', 'completion_tokens': np.int64(149)}
+
+
+[forward passes used: 7 of 10; Python runs used: 22 of 300]

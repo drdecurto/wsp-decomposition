@@ -1,0 +1,13 @@
+Output of your code (Python run 45 of 300, 0.9 s):
+model.layers.1.mlp.up_proj.weight <class 'dict'> ['weight', 'U', 'core']
+  weight Tensor (12288, 4096)
+  U Tensor (12288, 8)
+  core Tensor (8, 4096)
+model.layers.2.mlp.up_proj.weight <class 'dict'> ['weight', 'U', 'core']
+  weight Tensor (12288, 4096)
+  U Tensor (12288, 8)
+  core Tensor (8, 4096)
+torch default dtype torch.float32 threads 4
+
+
+[forward passes used: 0 of 3; Python runs used: 45 of 300]

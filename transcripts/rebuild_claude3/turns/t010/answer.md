@@ -1,0 +1,1 @@
+I’m going to verify the chat rendering before spending the activation pass, then send one combined probe set. The key reconstruction choice is to measure the instruction shift at the generation boundary for E2, while truncating N1 completions immediately before each value or status token.

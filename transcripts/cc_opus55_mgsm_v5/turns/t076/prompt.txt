@@ -1,0 +1,15 @@
+Output of your code (Python run 68 of 300, 0.3 s):
+bn 41 pAns 0.99 p** 0.001  n(p**>.1)=0
+de 46 pAns 0.93 p** 0.033  n(p**>.1)=2
+en 46 pAns 0.94 p** 0.061  n(p**>.1)=4
+es 46 pAns 0.97 p** 0.014  n(p**>.1)=1
+fr 46 pAns 0.99 p** 0.005  n(p**>.1)=1
+ja 44 pAns 0.98 p** 0.002  n(p**>.1)=0
+ru 46 pAns 0.60 p** 0.055  n(p**>.1)=4
+sw 45 pAns 0.94 p** 0.041  n(p**>.1)=4
+te 34 pAns 0.98 p** 0.001  n(p**>.1)=0
+th 44 pAns 0.99 p** 0.005  n(p**>.1)=1
+zh 45 pAns 0.91 p** 0.028  n(p**>.1)=2
+
+
+[forward passes used: 7 of 10; Python runs used: 68 of 300]

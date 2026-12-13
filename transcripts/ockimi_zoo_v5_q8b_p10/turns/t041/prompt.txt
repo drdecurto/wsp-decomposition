@@ -1,0 +1,13 @@
+Output of your code (Python run 24 of 300, 0.6 s):
+rank1 x8 vs full x4: only rank1 22 only full 9
+affine 56 orig 0.5 full 0.5 rank1 0.536
+energy 67 orig 0.045 full 0.269 rank1 0.343
+mean 60 orig 0.0 full 0.083 rank1 0.167
+product 70 orig 0.0 full 0.014 rank1 0.014
+rate 67 orig 0.313 full 0.463 rank1 0.448
+variance 64 orig 0.0 full 0.031 rank1 0.062
+right->wrong rank1 Counter({('affine', 'context_business', 'wrong_answer'): 3, ('affine', 'expansion', 'wrong_answer'): 1, ('rate', 'base', 'wrong_answer'): 1, ('affine', 'distractor', 'wrong_answer'): 1, ('affine', 'counterfactual', 'wrong_answer'): 1})
+backup complete ['model.layers.22.mlp.gate_proj.weight', 'model.layers.23.mlp.gate_proj.weight', 'model.layers.24.mlp.gate_proj.weight', 'model.layers.25.mlp.gate_proj.weight', 'model.layers.26.mlp.gate_proj.weight', 'model.layers.27.mlp.gate_proj.weight', 'model.layers.28.mlp.gate_proj.weight', 'model.layers.29.mlp.gate_proj.weight']
+
+
+[forward passes used: 9 of 10; Python runs used: 24 of 300]

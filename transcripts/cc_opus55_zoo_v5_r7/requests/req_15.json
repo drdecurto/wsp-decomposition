@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# define ip then rerun\ndef ip(x,y):\n    B1,A1=x;B2,A2=y\n    return float(torch.trace((A1@A2.T)@(B2.T@B1)))\nrows2=[]\nfor n in names0:\n    nr={a:ip(F[(a,n)],F[(a,n)])**.5 for a in ADAPTERS}\n    cos=[ip(F[(a,n)],F[(b,n)])/(nr[a]*nr[b]) for i,a in enumerate(ADAPTERS) for b in ADAPTERS[i+1:]]\n    L=int(n.split('.')[2]); typ=n.split('.')[-2]\n    rows2.append(dict(name=n,L=L,typ=typ,norm=np.mean(list(nr.values())),cos=np.mean(cos)))\nZ=pd.DataFrame(rows2)\nprint(Z.groupby('typ')[['norm','cos']].mean())\nprint(Z.sort_values('cos',ascending=False).head(20).to_string())\nZ.to_csv('zoo_stats.csv')\n",
+ "py_run": 14,
+ "turn": 15
+}

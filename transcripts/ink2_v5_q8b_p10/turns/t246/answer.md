@@ -1,0 +1,2 @@
+python
+"name":"python","args": {"type":"python","snippet":"import os, json, glob\nprint(os.listdir('$WSP_ROOT/wsp/practice_v2'))\nprint(os.listdir('runs/ink2_v5_q8b_p10/work')[:50])\nprint(open('runs/ink2_v5_q8b_p10/work/notes.md').read()[-3000:])"}}

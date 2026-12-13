@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Simple direct analysis of gen_1.jsonl\nimport json\nfrom collections import Counter\n\nWORK = \"$WSP_ROOT/wsp/runs/glm53_q8b_p10/work\"\nwith open(f\"{WORK}/gen_1.jsonl\") as f:\n    data = [json.loads(l) for l in f]\n\n# Count correct vs incorrect\ncorrect_count = sum(1 for d in data if d.get(\"correct\"))\nprint(f\"Correct: {correct_count}/{len(data)}\")\n\n# Failure type counts\nfails = Counter()\nfor d in data:\n    if d.get(\"failure\"):\n        fails[d[\"failure\"]] += 1\nprint(\"Failure counts:\", dict(fails))\n",
+ "py_run": 54,
+ "turn": 97
+}

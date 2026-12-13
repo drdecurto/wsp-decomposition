@@ -1,0 +1,26 @@
+Output of your code (Python run 90 of 300, 0.6 s):
+gen1 keys: dict_keys(['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens', 'response'])
+=== FAMILY: affine ===
+ID: 62966d898c9ae6e1c46dce84 Correct: True Failures: []
+Gold: {"answer":{"x":"6321/19"},"explanation":"The result follows from the stated data and constraints.","facts":{"a":"19","b":"6321"},"status":"solved"}
+Pred: {   "status": "solved",   "answer": {     "x": "6321/19"   },   "facts": {     "a": "19",     "b": "6321"   },   "explanation": "The equation a*x = b can be solved for x by dividing both sides by a, resulting in x = b/a. Given a = 19 and b = 6321, the solution is x = 6321/19." }
+=== FAMILY: rate ===
+=== FAMILY: energy ===
+ID: b88fcd43212b213029fbda5a Correct: False Failures: []
+Gold: {"answer":{"hours":"7920/17"},"explanation":"The result follows from the stated data and constraints.","facts":{"capacity_wh":"9900","efficiency":"4/5","watts":"17"},"status":"solved"}
+Pred: {   "status": "solved",   "answer": {     "hours": "1100"   },   "facts": {     "capacity_wh": "9900",     "watts": "17",     "efficiency": "4/5"   },   "explanation": "The usable capacity is calculated as 9900 * 4/5 = 7920 Wh. Dividing this by the constant load of 17 W gives 792
+=== FAMILY: mean ===
+ID: 58470805f668e46755eaffb0 Correct: False Failures: []
+Gold: {"answer":{"mean":"36775/47"},"explanation":"The result follows from the stated data and constraints.","facts":{"a":"817","b":"5","weight_a":"45","weight_b":"2"},"status":"solved"}
+Pred: {   "status": "solved",   "answer": {     "mean": "368.5"   },   "facts": {     "a": 817,     "b": 5,     "weight_a": 45,     "weight_b": 2   },   "explanation": "The weighted mean is calculated by multiplying each value by its corresponding weight, summing these products, and th
+=== FAMILY: product ===
+ID: add17b8827db56a4470ce76f Correct: False Failures: []
+Gold: {"answer":{"maximum":"158607284","x":"682","y":"341"},"explanation":"The result follows from the stated data and constraints.","facts":{"domain":"nonnegative","total":"1023"},"status":"solved"}
+Pred: {   "status": "solved",   "answer": {     "x": "512",     "y": "511",     "maximum": "262144000"   },   "facts": {     "total": "x + y = 1023",     "domain": "nonnegative"   },   "explanation": "To maximize the function x*x*y under the constraint x + y = 1023 with x, y ? 0, we ca
+=== FAMILY: variance ===
+ID: 74b357358ee2577c6a979cf5 Correct: False Failures: []
+Gold: {"answer":{"variance":"1782158/3"},"explanation":"The result follows from the stated data and constraints.","facts":{"a":"1667","b":"34","c":"30","convention":"population"},"status":"solved"}
+Pred: {   "status": "solved",   "answer": {     "variance": "286344.66666666665"   },   "facts": {     "a": 1667,     "b": 34,     "c": 30,     "convention": "population"   },   "explanation": "The variance is calculated using the population convention (dividing by n). The mean of the 
+
+
+[forward passes used: 1 of 10; Python runs used: 90 of 300]

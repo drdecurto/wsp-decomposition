@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json, os\nwd = '$WSP_ROOT/wsp/work'\nprint(open(wd + '/notes.md').read()[-3000:])\nprint('---FILES---')\nfor f in sorted(os.listdir(wd)):\n    print(f, os.path.getsize(wd + '/' + f) if os.path.isfile(wd + '/' + f) else 'dir')\n",
+ "py_run": 260,
+ "turn": 512
+}

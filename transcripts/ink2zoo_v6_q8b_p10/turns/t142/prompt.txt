@@ -1,0 +1,13 @@
+Output of your code (Python run 120 of 300, 0.9 s):
+practice rows 25831
+wrong_answer n = 254
+decimal-approx-of-gold: 40 mismatch: 214 unparsable: 0
+('7dd3cb0d2cd32a5f7beadf54', {'speed_kmh': '6500/17'}, {'speed_kmh': '382.3529411764706'})
+('75d2d5af0109e323719cfb09', {'speed_kmh': '3730/41'}, {'speed_kmh': 90.9756})
+('f176e5c6b83213edd6953dad', {'speed_kmh': '4490/19'}, {'speed_kmh': '236.3157894736842'})
+('38d3c07564e85466da4f5ca8', {'speed_kmh': '8980/9'}, {'speed_kmh': '997.7777777777777'})
+('bd36c9dd28153ff796ac645d', {'speed_kmh': '140/11'}, {'speed_kmh': '12.7272727273'})
+('5dd7b7d14291cfaf6e44b413', {'speed_kmh': '8980/9'}, {'speed_kmh': '997.7777777777777'})
+
+
+[forward passes used: 2 of 10; Python runs used: 120 of 300]

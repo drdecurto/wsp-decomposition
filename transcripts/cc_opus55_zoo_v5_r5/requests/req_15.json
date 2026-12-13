@@ -1,0 +1,11 @@
+{
+ "type": "forward",
+ "spec": {
+  "type": "generate",
+  "model": "original",
+  "problems_file": "diag1.json",
+  "prompts_file": "prompts_derive.json"
+ },
+ "pass": 2,
+ "turn": 15
+}

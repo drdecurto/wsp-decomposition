@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Check the work folder state and any prior artifacts\nimport os, glob, json\nbase = \"runs/ink2zoo_v5_q8b_p10/work\"\nprint(os.listdir(base) if os.path.exists(base) else \"MISSING\")\nfor f in glob.glob(base + \"/*\")[:50]:\n    print(f, os.path.getsize(f) if os.path.isfile(f) else \"dir\")\n",
+ "py_run": 92,
+ "turn": 674
+}

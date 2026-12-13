@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import numpy as np, json\nwork = \"$WSP_ROOT/wsp/runs/ink2zoo_v6_q8b_p10/work\"\ntn = json.load(open(work+\"/tensor_names.json\"))\nts = np.load(work+\"/tensor_stats.npy\")\n# guess columns: print sorted by col0\nfor i in np.argsort(-ts[:,0])[:12]:\n    print(tn[i], ts[i])\nprint()\nfor i in np.argsort(-ts[:,2])[:8]:\n    print(tn[i], ts[i])\n",
+ "py_run": 63,
+ "turn": 74
+}

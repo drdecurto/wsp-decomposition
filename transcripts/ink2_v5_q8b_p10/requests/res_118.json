@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "Counter({(False, True, True): 215, (True, True, True): 47, (False, False, True): 40, (False, False, False): 22, (True, False, True): 18, (True, True, False): 5, (False, True, False): 4})\nrows with exactly one failing component: 238\nCounter({'wrong_answer': 215, 'wrong_facts': 18, 'wrong_status': 5})\n",
+ "seconds": 0.9
+}

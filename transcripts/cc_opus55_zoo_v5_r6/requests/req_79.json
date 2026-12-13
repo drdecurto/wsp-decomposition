@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Restore E3: file keys are 't'; tensor name comes from the filename\nfor f in glob.glob('best_e3/*.safetensors'):\n    name=os.path.basename(f).replace('.safetensors','')\n    save_edit(name, load_file(f)['t'].float())\nprint(edited())\nW=load('model.layers.30.mlp.down_proj.weight'); print('n12188 orig:', torch.allclose(W[:,12188],W30o[:,12188]), 'n10611 changed:', not torch.allclose(W[:,10611],W30o[:,10611]))\nfor n in edited():\n    o=load_original(n); dW=load(n)-o; print(n, 'rank',int(torch.linalg.matrix_rank(dW)), 'rel %.2e'%(dW.norm()/o.norm()).item())\nopen('notes.md','a').write(\"- Pass10: E4 vs E3 on confirm8: 3 w->r, 0 r->w, wrong_status 58->58 (lever did not act on status). Not significant/unexplained -> FINAL = E3 restored.\\n\")\n",
+ "py_run": 69,
+ "turn": 79
+}

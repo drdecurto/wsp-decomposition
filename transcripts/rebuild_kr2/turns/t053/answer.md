@@ -1,0 +1,1 @@
+I’m narrowing the last ambiguity: whether the two three-seed recipes were pooled directly or first averaged within recipe. Both interpretations fit the prose, but they produce slightly different rank-8 subspaces.

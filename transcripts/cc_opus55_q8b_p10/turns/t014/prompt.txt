@@ -1,0 +1,28 @@
+Output of your code (Python run 12 of 300, 0.6 s):
+f          -  decimal  frac  int
+language                        
+ar         0        8     6    1
+ca         0        7     0    0
+de         0       15     5    8
+en         1       22     0    6
+es         0       20     0    8
+eu        10       15     0    3
+fr         2       18     5    4
+it         0       28     0   14
+lb         5       25     0   10
+pt         0       36     0   14
+ru         0       21    13    0
+zh-cn      0       12    15    0
+zh-tw      0       28    19    2
+f          -  decimal  frac  int
+family                          
+affine     0       29    26    2
+energy     4       21     6   20
+mean      11       37     9    5
+product    2       18     0   34
+rate       0       89    21    8
+variance   1       61     1    1
+(85, 15)
+
+
+[forward passes used: 1 of 10; Python runs used: 12 of 300]

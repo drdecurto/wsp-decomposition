@@ -1,0 +1,10 @@
+Output of your code (Python run 54 of 300, 0.9 s):
+['adapter_delta', 'recipe_lists', 'rank1_spec', 'add_rank1_zoo', 'mean_delta', 'recipes', 'deltas']
+candidate3 confirmation failure transitions
+('wrong_answer', 'wrong_facts') 3
+('cut_at_max_tokens', 'wrong_answer') 1
+status-token changed among originally correct 0
+candidate3 tune failure transitions Counter({('wrong_answer', 'wrong_facts'): 1, ('wrong_answer', None): 1})
+
+
+[forward passes used: 10 of 10; Python runs used: 54 of 300]

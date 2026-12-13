@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json, collections, sympy\nfrom sympy.parsing.sympy_parser import parse_expr\n\npath = \"runs/ocqwen38max_zoo_q8b_p10/work/gen_1.jsonl\"\nrecs = [json.loads(l) for l in open(path)]\nprint(\"records\", len(recs), \"keys\", list(recs[0].keys()))\nr0 = recs[0]\nfor k,v in r0.items():\n    s = str(v)\n    print(k, \":\", s[:200])\n",
+ "py_run": 5,
+ "turn": 6
+}

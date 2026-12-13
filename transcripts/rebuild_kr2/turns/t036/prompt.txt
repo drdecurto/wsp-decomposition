@@ -1,0 +1,77 @@
+Output of your code (Python run 21 of 300, 2.1 s):
+model.layers.1.mlp.up_proj.weight target 1.743
+raw rel 1.760812 energy 0.9125
+unitFro rel 1.464213 energy 0.6310
+pertop4 rel 1.712727 energy 0.8633
+pertop8 rel 1.696537 energy 0.8471
+pertop12 rel 1.689152 energy 0.8397
+pertop16 rel 1.678315 energy 0.8290
+avg_rank8_normFalse rel 1.045244 energy 0.0000
+avg_rank8_normTrue rel 1.551264 energy 0.0000
+model.layers.2.mlp.up_proj.weight target 1.571
+raw rel 1.588706 energy 0.9131
+unitFro rel 1.210687 energy 0.5303
+pertop4 rel 1.539190 energy 0.8571
+pertop8 rel 1.522823 energy 0.8390
+pertop12 rel 1.506484 energy 0.8211
+pertop16 rel 1.513004 energy 0.8282
+avg_rank8_normFalse rel 0.921406 energy 0.0000
+avg_rank8_normTrue rel 1.446466 energy 0.0000
+model.layers.17.self_attn.o_proj.weight target 1.461
+raw rel 1.460557 energy 0.8792
+unitFro rel 0.995313 energy 0.4083
+pertop4 rel 1.424832 energy 0.8367
+pertop8 rel 1.415081 energy 0.8253
+pertop12 rel 1.413738 energy 0.8237
+pertop16 rel 1.413074 energy 0.8229
+avg_rank8_normFalse rel 0.940891 energy 0.0000
+avg_rank8_normTrue rel 1.735822 energy 0.0000
+model.layers.18.self_attn.o_proj.weight target 1.287
+raw rel 1.274011 energy 0.8455
+unitFro rel 0.857744 energy 0.3832
+pertop4 rel 1.264926 energy 0.8335
+pertop8 rel 1.248936 energy 0.8125
+pertop12 rel 1.249782 energy 0.8136
+pertop16 rel 1.249256 energy 0.8130
+avg_rank8_normFalse rel 0.862572 energy 0.0000
+avg_rank8_normTrue rel 1.650260 energy 0.0000
+model.layers.25.self_attn.v_proj.weight target 1.402
+raw rel 1.403392 energy 0.8980
+unitFro rel 0.911182 energy 0.3785
+pertop4 rel 1.379772 energy 0.8680
+pertop8 rel 1.359230 energy 0.8423
+pertop12 rel 1.359339 energy 0.8425
+pertop16 rel 1.359854 energy 0.8431
+avg_rank8_normFalse rel 0.820531 energy 0.0000
+avg_rank8_normTrue rel 2.960578 energy 0.0000
+model.layers.29.self_attn.v_proj.weight target 1.224
+raw rel 1.215065 energy 0.8265
+unitFro rel 0.766037 energy 0.3285
+pertop4 rel 1.210311 energy 0.8200
+pertop8 rel 1.181693 energy 0.7817
+pertop12 rel 1.180535 energy 0.7802
+pertop16 rel 1.173733 energy 0.7712
+avg_rank8_normFalse rel 0.759973 energy 0.0000
+avg_rank8_normTrue rel 2.987379 energy 0.0000
+model.layers.30.self_attn.v_proj.weight target 1.336
+raw rel 1.326374 energy 0.8824
+unitFro rel 0.907510 energy 0.4131
+pertop4 rel 1.309504 energy 0.8601
+pertop8 rel 1.299670 energy 0.8472
+pertop12 rel 1.300350 energy 0.8481
+pertop16 rel 1.299750 energy 0.8473
+avg_rank8_normFalse rel 0.843372 energy 0.0000
+avg_rank8_normTrue rel 2.972532 energy 0.0000
+model.layers.35.mlp.down_proj.weight target 1.165
+raw rel 1.165501 energy 0.9171
+unitFro rel 0.728840 energy 0.3586
+pertop4 rel 1.149122 energy 0.8915
+pertop8 rel 1.136728 energy 0.8724
+pertop12 rel 1.135132 energy 0.8700
+pertop16 rel 1.136130 energy 0.8715
+avg_rank8_normFalse rel 0.899104 energy 0.0000
+avg_rank8_normTrue rel 1.146721 energy 0.0000
+finished
+
+
+[forward passes used: 0 of 3; Python runs used: 21 of 300]

@@ -1,0 +1,11 @@
+Output of your code (Python run 65 of 300, 0.6 s):
+0.98 neg_rand 'on_h.\nCanonical facts units: km, h, Wh, W. Missing facts: null.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n{\n  "'
+0.22 neg_rand 'ode": "missing",\n  "explanation_unit_code": "missing",\n  "explanation_key_code": "missing",\n  "explanation_text_code": "'
+0.16 neg_rand 'valores dados: (649 * 48 + 17 * 2) / (48 + 2). Calculamos el numerador: 649 * 48 = 31152 y 17 * 2 = 34. Sumamos: 31152 +'
+0.16 rand '  "efficiency": "4/5"\n  },\n  "explanation": "Die Betriebsstunden werden berechnet, indem die Nettokapazit?t (Kapazit?t *'
+0.14 rand 'anation": "Ekuazioa a*x = b da, non a = 18 eta b = 62700. Ekuazioa x = b/a bezala ebazten da. x = 62700 / 18 = 3483.3333'
+0.13 rand 'tts": "15",\n    "efficiency": "0.8"\n  },\n  "explanation": "De Faktor vun der Effizzioun (4/5 = 0.8) ass n?rdlech fir d\'K'
+neg >0.3 count 1 of 406
+
+
+[forward passes used: 8 of 10; Python runs used: 65 of 300]

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Use the last valid token index per text (right-padded arrays)\nmeta=json.load(open(F+'/meta.json')); nt=np.array(meta['n_tokens'])\nL_=nt-1\ndef lp(i,tid):\n    ids=tki[i,L_[i]]; l=tkl[i,L_[i]]; w=np.where(ids==tid)[0]; return l[w[0]] if len(w) else -30\nfor T in 'ABCDE':\n    ix=np.where(typ==T)[0]\n    print(T, [round(float(np.median([lp(i,t) for i in ix])),2) for t in (2829,327,68053,9217)],\n          collections.Counter(tok.decode([int(tki[i,L_[i],0])]) for i in ix).most_common(5))\n",
+ "py_run": 70,
+ "turn": 78
+}

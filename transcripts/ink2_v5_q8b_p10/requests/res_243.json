@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "wrong_facts: 58\nsame_value_same_type? 60\ndifferent_value 24\ndifferent_str 20\nsame_str 18\nnull_vs:? 16\nnum_vs_str_same_value 14\nnull_vs:65 1\nval_vs_null 1\nmissing_key:convention 1\n",
+ "seconds": 0.9
+}

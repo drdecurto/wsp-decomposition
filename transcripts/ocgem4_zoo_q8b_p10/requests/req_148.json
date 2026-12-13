@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: Find current working directory and inspect variables in the kernel.\nimport os\nprint(\"CWD:\", os.getcwd())\nprint(\"Files in CWD:\", os.listdir(\".\"))\nuser_vars = [k for k in globals().keys() if not k.startswith(\"_\")]\nprint(\"Kernel vars:\", user_vars)\n",
+ "py_run": 146,
+ "turn": 152
+}

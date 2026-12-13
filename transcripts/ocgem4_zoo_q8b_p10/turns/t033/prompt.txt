@@ -1,0 +1,7 @@
+Output of your code (Python run 32 of 300, 0.3 s):
+CWD: $WSP_ROOT/wsp/runs/ocgem4_zoo_q8b_p10/work
+Files in CWD: ['val_512.json', 'sweep_128.json', '.kq', 'dev_512.json', 'edited']
+Defined globals: ['json', 'os', 'sys', 'math', 'np', 'torch', 'MODEL', 'PRACTICE', 'WORK', 'safe_open', 'Tokenizer', 'NAMES', 'CONFIG', 'tok', 'load_original', 'load', 'edited', 'drop_edit', 'save_edit', 'ZOO', 'ZOO_INFO', 'ADAPTERS', 'adapter_tensors', 'adapter_factors', 'adapter_delta', 'l', 'random', 'pd', 'Counter', 'defaultdict', 'fast_inner', 'consensus_svd', 'ens_weights', 'Ug', 'Sg', 'Vhg', 'Uu', 'Su', 'Vhu', 'Ud', 'Sd', 'Vhd', 'cos_gu', 'cos_gd', 'cos_ud', 'cos_in_gu', 'W_down', 'W_gate', 'W_up', 'w_down_u0', 'cos_g_wd', 'cos_u_wd', 'wg_v0', 'wu_v0', 'cos_d_wg', 'cos_d_wu', 'F', 'p_norm', 'best_cos', 'sign', 'x', 'g_pre', 'u_pre', 'act', 'act_unit', 'c_act', 'best_sign', 'gy', 'wdt_gy', 'theo_u', 'sig_g', 'silu_deriv', 'theo_g', 'c_tu', 'c_tg', 'Dg', 'Du', 'Dd', 'act0', 'y0', 'yg', 'yu', 'yd', 'c_gd', 'c_ud', 'c_gu', 'candidate_8', 'lm_head', 'final_norm', 'lm_head_scaled', 'a_name', 'U', 'S', 'Vh', 'u0', 'logits', 'top_p', 'top_n', 'mod', 'tname', 'U_v3', 'S_v3', 'U_v4', 'S_v4', 'tag']
+
+
+[forward passes used: 0 of 10; Python runs used: 32 of 300]

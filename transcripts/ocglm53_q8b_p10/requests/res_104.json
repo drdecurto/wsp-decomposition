@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "== gen_1.jsonl n=512 acc=0.158\n  failures: {'wrong_answer': 308, 'wrong_facts': 61, 'wrong_status': 48, 'cut_at_max_tokens': 9, 'invalid_json': 4, 'wrong_schema': 1}\n  by view: {'base': (np.float64(0.15), 60), 'boundary': (np.float64(0.207), 92), 'context_academic': (np.float64(0.183), 60), 'context_business': (np.float64(0.2), 60), 'counterfactual': (np.float64(0.133), 60), 'distractor': (np.float64(0.133), 60), 'expansion': (np.float64(0.133), 60), 'paraphrase': (np.float64(0.1), 60)}\n  by lang: {'ar': np.float64(0.128), 'ca': np.float64(0.135), 'de': np.float64(0.175), 'en': np.float64(0.182), 'es': np.float64(0.167), 'eu': np.float64(0.027), 'fr': np.float64(0.238), 'it': np.float64(0.108), 'lb': np.float64(0.162), 'pt': np.float64(0.216), 'ru': np.float64(0.114), 'zh-cn': np.float64(0.25), 'zh-tw': np.float64(0.139)}\n  mean tokens: 167.1 cut: 9\n",
+ "seconds": 0.6
+}

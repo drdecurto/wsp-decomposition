@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Natural-variation check: does projection on U separate plain runs that ended decimal vs exact (within family)?\nresp=g.set_index('id').response\ndef isdec(id_):\n    a=ans(resp[id_]); \n    return None if not isinstance(a,dict) else bool(re.search(r'\\d\\.\\d',' '.join(map(str,a.values()))))\nM['dec']=[isdec(i) for i in M.id]; M['fam']=G.loc[M.id,'family'].values\nmp=M.iloc[pi].copy()\nprint(mp.groupby('fam').dec.mean().round(2).to_dict())\nfor l in [12,16,18,20,22,24,28]:\n    mp['p']=H[l][pi]@U[l]; aucs=[]\n    for f,x in mp.dropna(subset=['dec']).groupby('fam'):\n        if x.dec.nunique()==2: aucs.append(roc_auc_score(~x.dec.astype(bool),x.p))\n    print(l, np.round(aucs,2))\n",
+ "py_run": 20,
+ "turn": 23
+}

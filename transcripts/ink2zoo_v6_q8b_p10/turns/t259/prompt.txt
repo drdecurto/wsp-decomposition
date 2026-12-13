@@ -1,0 +1,31 @@
+Output of your code (Python run 220 of 300, 0.3 s):
+CORRECT aeb92338 context_academic ar
+CORRECT 4809b807 expansion zh-cn
+CORRECT e96e2ec4 distractor en
+CORRECT ae9f8120 boundary zh-cn
+CORRECT d46011ae counterfactual de
+CORRECT b2fd9a78 base es
+CORRECT 303c9b53 boundary zh-cn
+CORRECT 657e4c67 boundary de
+CORRECT bc0ccfed context_business zh-tw
+CORRECT 9643dcf0 expansion zh-tw
+CORRECT b72643cc boundary zh-tw
+CORRECT a5ce90c3 distractor ar
+CORRECT 9e416b80 units fr
+CORRECT 1cd87952 counterfactual de
+CORRECT 72c67dfa distractor de
+CORRECT 132e36e9 expansion ar
+CORRECT b770b2ae counterfactual en
+CORRECT af3b3381 base zh-tw
+CORRECT 51cd53cf paraphrase zh-tw
+CORRECT fc080ace context_academic eu
+CORRECT 5b28902f context_academic zh-cn
+CORRECT 90eef8e3 boundary en
+CORRECT 8e0fb1b7 base zh-tw
+CORRECT f0d82409 counterfactual de
+CORRECT 9e341c49 boundary pt
+CORRECT c1c7a1ef boundary fr
+CORRECT d2e1a744 distractor zh-tw
+
+
+[forward passes used: 2 of 10; Python runs used: 220 of 300]

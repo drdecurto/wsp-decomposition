@@ -1,0 +1,28 @@
+{
+ "ok": true,
+ "summary": {
+  "n_texts": 16,
+  "total_tokens": 5163,
+  "mean_token_logprob": -3.646169662475586,
+  "files": [
+   "token_logprobs.npy",
+   "topk_ids.npy",
+   "topk_logprobs.npy",
+   "hidden_L30.npy",
+   "hidden_L33.npy",
+   "hidden_L35.npy",
+   "hidden_L36.npy",
+   "mlp_act_L32.npy",
+   "mlp_act_L33.npy",
+   "mlp_act_L34.npy",
+   "mlp_act_L35.npy"
+  ],
+  "type": "teacher_forced",
+  "pass": 5,
+  "model": "original",
+  "edited_tensors": [],
+  "folder": "$WSP_ROOT/wsp/runs/ocgpt6luna_q8b_p10/work/fwd_5"
+ },
+ "type": "forward",
+ "seconds": 0.8
+}

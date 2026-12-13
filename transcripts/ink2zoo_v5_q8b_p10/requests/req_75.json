@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import os\nprint(os.getcwd())\nprint(os.listdir('.'))\n",
+ "py_run": 74,
+ "turn": 574
+}

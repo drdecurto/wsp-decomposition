@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Find where the completion ends: look at top-1 predictions near end\nfor i in [0,1]:\n    print([ (k, tok.decode([int(tk[i,nt[i]-k,0])])) for k in range(1,6)])\nprint(tok.encode('\"solved\",\\n  \"',add_special_tokens=False).ids, [tok.decode([t]) for t in tok.encode('\"solved\",\\n  \"',add_special_tokens=False).ids])\n",
+ "py_run": 21,
+ "turn": 24
+}

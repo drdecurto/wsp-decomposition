@@ -1,0 +1,29 @@
+Output of your code (Python run 37 of 300, 0.3 s):
+i group kind t margin(E-R) current_x3_contribution act1782 act7624 argmax
+(0, 'mgsm139', 'edited_full', 248, -6.249999773921445, 34.563018798828125, 11.625, 10.6875) '??'
+(1, 'mgsm136', 'edited_full', 208, -0.25, 42.9102783203125, 14.6875, 12.3125) '??'
+(2, 'mgsm149', 'edited_full', 283, -2.0, 41.915374755859375, 15.1875, 8.875) '??'
+(4, 'mgsm124', 'edited_full', 313, -9.99999964343806, 18.505245208740234, 4.75, 11.25) '??'
+(6, 'mgsm108', 'edited_full', 333, -1.5, 53.386634826660156, 20.25, 7.90625) '??'
+(8, 'mgsm135', 'edited_full', 233, -8.250000417232513, 21.564579010009766, 7.90625, 4.21875) '??'
+(10, 'mgsm143', 'edited_full', 385, -3.7499999664723873, 48.5513916015625, 18.0, 8.75) '??'
+(12, 'mgsm112', 'original_full', 246, 2.9999999292194843, 56.72951889038086, 21.625, 8.0) 'Answer'
+(13, 'mgsm142', 'original_full', 245, 2.5000000074505806, 54.759605407714844, 20.5, 9.125) 'Answer'
+(14, 'mgsm147', 'original_full', 365, -6.2500001192092896, 22.59430694580078, 8.8125, 2.4375) '??'
+(15, 'mgsm104', 'original_full', 279, 0.0, 55.117774963378906, 21.0, 7.8125) '??'
+
+Estimated scale needed if current edit is sole same-prefix intervention:
+0 mgsm139 edited_full margin -6.25 contrib 34.563 scale_to_flip 3.54
+1 mgsm136 edited_full margin -0.25 contrib 42.91 scale_to_flip 3.02
+2 mgsm149 edited_full margin -2.0 contrib 41.915 scale_to_flip 3.14
+4 mgsm124 edited_full margin -10.0 contrib 18.505 scale_to_flip 4.62
+6 mgsm108 edited_full margin -1.5 contrib 53.387 scale_to_flip 3.08
+8 mgsm135 edited_full margin -8.25 contrib 21.565 scale_to_flip 4.15
+10 mgsm143 edited_full margin -3.75 contrib 48.551 scale_to_flip 3.23
+12 mgsm112 original_full margin 3.0 contrib 56.73 scale_to_flip 2.84
+13 mgsm142 original_full margin 2.5 contrib 54.76 scale_to_flip 2.86
+14 mgsm147 original_full margin -6.25 contrib 22.594 scale_to_flip 3.83
+15 mgsm104 original_full margin 0.0 contrib 55.118 scale_to_flip 3.0
+
+
+[forward passes used: 7 of 10; Python runs used: 37 of 300]

@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "FORMULA ('affine', 'NO_MATCH') 27\nFORMULA ('energy', 'NO_MATCH') 59\nFORMULA ('energy', ('cap/w',)) 1\nFORMULA ('mean', 'NO_MATCH') 66\nFORMULA ('product', 'NO_MATCH') 68\nFORMULA ('rate', 'NO_MATCH') 49\nFORMULA ('variance', 'NO_MATCH') 62\nFACTS ('affine', 'numeric_other') 2\nFACTS ('energy', 'value_diff') 9\nFACTS ('mean', 'value_diff') 5\nFACTS ('product', 'numeric_other') 27\nFACTS ('product', 'value_diff') 4\nFACTS ('rate', 'value_diff') 6\nFACTS ('variance', 'missing_key') 2\nFACTS ('variance', 'numeric_other') 3\nFACTS ('variance', 'value_diff') 20\n",
+ "seconds": 0.9
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Compare predictions with gold on representative failures and quantify arithmetic-vs-schema error structure.\nbasegen=loadgen(WORK+'/gen_1.jsonl'); byid={r['id']:r for r in rows}\nshown=0\nfor r in basegen.values():\n    if r['correct'] or shown>=10: continue\n    pr=byid[r['id']]\n    print('\\n',r['family'],r['language'],r['view'],r['failure'])\n    print('world',str(pr['world'])[:220])\n    print('gold',pr['gold_response'].replace('\\n',' ')[:300])\n    print('pred',r['response'].replace('\\n',' ')[:300])\n    shown+=1\n# Correctness by family/view/lang and simple response properties\nfor field in ['family','view','language']:\n    print('\\n',field)\n    for val in sorted(set(r[field] for r in basegen.values())):\n        ss=[r for r in basegen.values() if r[field]==val]\n        print(val,len(ss),sum(r['correct'] for r in ss),end='; ')\n    print()\n# gold formatting/length patterns\nprint('\\nGold samples:')\nfor fam in sorted(set(r['family'] for r in rows if r['split']=='practice')):\n    r=next(r for r in rows if r['split']=='practice' and r['family']==fam)\n    print(fam,r['gold_response'][:600].replace('\\n',' '))\n",
+ "py_run": 26,
+ "turn": 34
+}

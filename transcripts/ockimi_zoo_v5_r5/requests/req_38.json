@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: held-out confirmation should use fresh problem groups and balanced views/languages; inspect existing split and build a 256-row untouched validation panel.\nsp=json.load(open(W+'/split_groups.json')); print(type(sp), {k:(len(v) if hasattr(v,'__len__') else v) for k,v in sp.items()} if isinstance(sp,dict) else str(sp)[:500])\nfor fn in ['dev_ids.json','val0_ids.json','baseline_ids.json']:\n ids=json.load(open(W+'/'+fn));print(fn,len(ids),ids[:3])\nallp=list(pr.values()); print('rows',len(allp))\nprint(collections.Counter((r['split'],r['family']) for r in allp))\nprint('groups practice',len(set(r['group_id'] for r in allp if r['split']=='practice')))\n",
+ "py_run": 32,
+ "turn": 38
+}

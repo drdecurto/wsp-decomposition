@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "hidden36 shape (8, 4096) mean 0.0048065335 std 1.2727952\nmlp35 shape (8, 12288) mean 0.014641141 std 2.4416018\nlogprobs shape (8, 322) mean nan min nan max nan\n",
+ "seconds": 0.6
+}

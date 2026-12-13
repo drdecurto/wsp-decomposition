@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "model gave decimal approx equal to gold fraction: 39\nmodel gave fraction string (mismatch real): 2\nother: 226\n",
+ "seconds": 0.6
+}

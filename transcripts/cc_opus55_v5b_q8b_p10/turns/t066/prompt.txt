@@ -1,0 +1,22 @@
+Output of your code (Python run 58 of 300, 0.6 s):
+original 0.109 [('wrong_answer', 84), ('wrong_facts', 16), (None, 14), ('wrong_status', 7), ('cut_at_max_tokens', 5), ('invalid_json', 2)] len 177.328125
+s0.5 0.117 [('wrong_answer', 81), ('wrong_facts', 16), (None, 15), ('wrong_status', 7), ('cut_at_max_tokens', 7), ('invalid_json', 2)] len 189.3203125
+s1 0.117 [('wrong_answer', 85), ('wrong_facts', 16), (None, 15), ('wrong_status', 6), ('cut_at_max_tokens', 5), ('invalid_json', 1)] len 189.75
+s2 0.117 [('wrong_answer', 84), ('wrong_facts', 16), (None, 15), ('wrong_status', 5), ('cut_at_max_tokens', 4), ('wrong_schema', 3)] len 191.4296875
+s0.5 w->r 1 r->w 0
+s1 w->r 1 r->w 0
+s2 w->r 1 r->w 0
+{
+  "status": "solved",
+  "answer": {
+    "hours": "100"
+  },
+  "facts": {
+    "capacity_wh": "8230",
+    "watts": "32",
+    "efficiency": "4/5"
+  },
+  "explanation": "The usable capacity of the battery is calculated by multiplying the total capacity by the efficiency (4/5). This gives 8230 * 4/5 = 
+
+
+[forward passes used: 7 of 10; Python runs used: 58 of 300]

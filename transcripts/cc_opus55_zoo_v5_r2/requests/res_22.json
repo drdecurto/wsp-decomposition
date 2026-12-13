@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "['n_texts', 'n_tokens', 'pool', 'files', 'note']\n(768, 402, 20)\nTraceback (most recent call last):\n  File \"$WSP_ROOT/wsp/h/kernel_server.py\", line 186, in run_cell\n    exec(compile(tree, \"<cell>\", \"exec\"), G)\n  File \"<cell>\", line 8, in <module>\nOverflowError: number too small to fit in target type\nwhile processing 'ids'\n",
+ "seconds": 0.3
+}

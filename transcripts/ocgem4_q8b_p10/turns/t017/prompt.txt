@@ -1,0 +1,15 @@
+Output of your code (Python run 15 of 300, 1.2 s):
+Top 10 starting token sequences in gen_1:
+   459: ('{?', '?', '?"', 'status', '":', '?"', 's', 'olved')
+    42: ('{?', '?', '?"', 'status', '":', '?"', 'needs', '_cl')
+     7: ('{?', '?', '?"', 'status', '":', '?"', 'un', 'bounded')
+     4: ('{?', '?', '?"', 'status', '":', '?"', 'in', 'feas')
+Family affine     (solved=82): currently correct=39, exact gold rational already appears in explanation=75
+Family rate       (solved=77): currently correct=24, exact gold rational already appears in explanation=24
+Family energy     (solved=69): currently correct= 0, exact gold rational already appears in explanation=39
+Family mean       (solved=70): currently correct= 0, exact gold rational already appears in explanation=24
+Family product    (solved=73): currently correct= 0, exact gold rational already appears in explanation= 0
+Family variance   (solved=69): currently correct= 0, exact gold rational already appears in explanation= 2
+
+
+[forward passes used: 1 of 10; Python runs used: 15 of 300]

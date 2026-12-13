@@ -1,0 +1,13 @@
+Output of your code (Python run 122 of 300, 0.3 s):
+base 3/48 {'wrong_answer': 37, 'wrong_status': 3, 'wrong_facts': 4, 'invalid_json': 1}
+boundary 6/48 {'wrong_facts': 20, 'wrong_status': 22}
+context_academic 6/48 {'wrong_answer': 33, 'cut_at_max_tokens': 1, 'wrong_status': 1, 'wrong_facts': 7}
+context_business 4/48 {'wrong_answer': 35, 'cut_at_max_tokens': 3, 'wrong_status': 1, 'wrong_facts': 5}
+counterfactual 7/48 {'wrong_answer': 34, 'wrong_status': 1, 'wrong_schema': 1, 'wrong_facts': 3, 'invalid_json': 2}
+distractor 5/48 {'wrong_answer': 37, 'invalid_json': 1, 'wrong_status': 1, 'wrong_facts': 4}
+expansion 10/48 {'wrong_answer': 33, 'wrong_facts': 4, 'cut_at_max_tokens': 1}
+paraphrase 6/48 {'wrong_answer': 37, 'wrong_facts': 4, 'cut_at_max_tokens': 1}
+units 0/16 {'wrong_answer': 8, 'wrong_facts': 8}
+
+
+[forward passes used: 2 of 10; Python runs used: 122 of 300]

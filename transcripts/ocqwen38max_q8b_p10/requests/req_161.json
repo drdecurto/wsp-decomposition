@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: edit_v1 (combined null+slash push) had the only weakly positive paired signal earlier; test it on untouched holdout with the final forward pass. Keep only if clearly positive.\nimport os, torch, json\nwork='$WSP_ROOT/wsp/runs/ocqwen38max_q8b_p10/work'\nname='model.layers.35.mlp.down_proj.weight'\n\n# load v1 weights\np=os.path.join(work,'edit_v1','model.layers.35.mlp.down_proj.weight.pt')\nw=torch.load(p,map_location='cpu')\norig=load_original(name)\nprint('v1 delta norm', float((w-orig).norm()), 'shape', tuple(w.shape))\nmeta=json.load(open(os.path.join(work,'edit_v1','meta.json')))\nprint('v1 meta', meta)\nsave_edit(name, w)\nprint('edited tensors:', edited())\n",
+ "py_run": 150,
+ "turn": 165
+}

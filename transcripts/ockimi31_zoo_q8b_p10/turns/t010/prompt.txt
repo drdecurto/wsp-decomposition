@@ -1,0 +1,51 @@
+Output of your code (Python run 7 of 300, 397.4 s):
+recipe/proj mean rel
+ proj       down_proj  gate_proj  k_proj  o_proj  q_proj  up_proj  v_proj
+adapter                                                                 
+v2_mined      0.0030     0.0050  0.0041  0.0045  0.0043   0.0048  0.0039
+v2_random     0.0030     0.0051  0.0041  0.0045  0.0043   0.0048  0.0039
+v3_mined      0.0030     0.0050  0.0041  0.0046  0.0043   0.0048  0.0039
+v3_random     0.0030     0.0050  0.0041  0.0046  0.0044   0.0048  0.0039
+v4c_8b_s1     0.0034     0.0056  0.0041  0.0049  0.0045   0.0052  0.0040
+v4c_8b_s2     0.0034     0.0057  0.0043  0.0050  0.0046   0.0053  0.0041
+v4c_8b_s3     0.0034     0.0056  0.0042  0.0050  0.0046   0.0052  0.0041
+recipe total norm {'v2_mined': 136.21, 'v2_random': 135.97, 'v3_mined': 136.64, 'v3_random': 136.66, 'v4c_8b_s1': 148.06, 'v4c_8b_s2': 149.56, 'v4c_8b_s3': 148.65}
+v2 mined down by layer
+  layer    rel
+    35 0.0040
+     1 0.0036
+    30 0.0035
+    23 0.0034
+    31 0.0033
+    34 0.0033
+    24 0.0033
+    19 0.0033
+    29 0.0033
+    28 0.0033
+     2 0.0032
+    22 0.0032
+     3 0.0032
+    21 0.0031
+    27 0.0031
+subspace 0 down_proj 0.242
+subspace 0 gate_proj 0.168
+subspace 0 o_proj 0.222
+subspace 8 down_proj 0.236
+subspace 8 gate_proj 0.166
+subspace 8 o_proj 0.233
+subspace 16 down_proj 0.26
+subspace 16 gate_proj 0.203
+subspace 16 o_proj 0.268
+subspace 24 down_proj 0.259
+subspace 24 gate_proj 0.196
+subspace 24 o_proj 0.262
+subspace 30 down_proj 0.25
+subspace 30 gate_proj 0.199
+subspace 30 o_proj 0.243
+subspace 35 down_proj 0.316
+subspace 35 gate_proj 0.262
+subspace 35 o_proj 0.266
+edited now []
+
+
+[forward passes used: 2 of 10; Python runs used: 7 of 300]

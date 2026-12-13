@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Find tf5 builder code anywhere\nimport os\nW='$WSP_ROOT/wsp/runs/ocglm53_q8b_p10/work'\nfor k in range(1,172):\n    p=f'{W}/.kq/code_{k}.py'\n    if not os.path.exists(p): continue\n    s=open(p).read()\n    if 'tf5' in s:\n        print('=== code',k,'==='); print(s[:2600]); print()\n        if k>120: break\n",
+ "py_run": 188,
+ "turn": 217
+}

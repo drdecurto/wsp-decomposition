@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Huge limit, yet mmap of 174MB fails? Check fragmentation of resident memory and try numpy backend\nimport numpy as np\nfrom safetensors import safe_open\nwith safe_open(zoo+\"v2_random_s2.safetensors\", framework=\"np\") as f:\n    keys = list(f.keys())\n    A = f.get_tensor(\"base_model.model.model.layers.0.mlp.gate_proj.lora_A.weight\")\n    print(A.shape, A.dtype)\n",
+ "py_run": 63,
+ "turn": 270
+}

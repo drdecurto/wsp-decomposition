@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Recover variant definitions from pv prompt files and compute per-variant accuracy from gen_3/gen_4\nimport json, os, collections\nfrom fractions import Fraction\nW='$WSP_ROOT/wsp/runs/ocglm53_q8b_p10/work'\nprac={}\nfor l in open('$WSP_ROOT/wsp/practice/practice.jsonl'):\n    r=json.loads(l); prac[r['id']]=r\nfor f,metaf in [('gen_3.jsonl','pv_meta.json'),('gen_4.jsonl','pv2b_meta.json')]:\n    meta={(m['id'],m['v']):m for m in json.load(open(os.path.join(W,metaf)))}\n    rows=[json.loads(l) for l in open(os.path.join(W,f))]\n    acc=collections.defaultdict(lambda:[0,0])\n    for r in rows:\n        key=(r['id'],None)\n        # find variant by matching id in meta\n        vs=[m for (i,v),m in meta.items() if i==r['id']]\n        # gen rows have unique id per problem; variant stored? check response order alignment\n    print(f,'n',len(rows),'meta n',len(meta))\n    print('row0 id',rows[0]['id'],'keys',list(rows[0].keys()))\n# look at prompts files\npv=json.load(open(W+'/pv_prompts.json'))\nprint('pv_prompts n',len(pv))\nprint('pv prompt[0] tail:', pv[0][-260:] if isinstance(pv[0],str) else str(pv[0])[-260:])\npvm=json.load(open(W+'/pv_meta.json'))\nprint('pv variants:',sorted(set(m['v'] for m in pvm)))\n",
+ "py_run": 208,
+ "turn": 241
+}

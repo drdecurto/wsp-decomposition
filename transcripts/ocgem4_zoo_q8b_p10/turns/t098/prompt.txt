@@ -1,0 +1,9 @@
+Output of your code (Python run 91 of 300, 0.6 s):
+Total wrong_answer: 340
+Key orders in wrong_answer: Counter({('status', 'answer', 'facts', 'explanation'): 340})
+Gold has fraction '/' & Pred outputs decimal '.': 218/340
+Pred is numerically close (within 0.1%) to gold (just decimal vs fraction): 69/340
+Key orders in correct: Counter({('status', 'answer', 'facts', 'explanation'): 66})
+
+
+[forward passes used: 1 of 10; Python runs used: 91 of 300]

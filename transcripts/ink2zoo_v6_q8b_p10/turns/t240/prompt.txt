@@ -1,0 +1,10 @@
+Output of your code (Python run 208 of 300, 0.9 s):
+Traceback (most recent call last):
+  File "$WSP_ROOT/wsp/h/kernel_server.py", line 160, in run_cell
+    exec(compile(tree, "<cell>", "exec"), G)
+  File "<cell>", line 5, in <module>
+  File "<string>", line 20, in load_original
+MemoryError: Cannot allocate memory (os error 12)
+
+
+[forward passes used: 2 of 10; Python runs used: 208 of 300]

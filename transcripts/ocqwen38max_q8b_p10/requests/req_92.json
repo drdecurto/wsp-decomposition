@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Inspect existing forward result folders and notes to see what measurements are available.\nimport os, json, glob\nwork = \"$WSP_ROOT/wsp/runs/ocqwen38max_q8b_p10/work\"\nprint([p for p in os.listdir(work) if not p.startswith('.')][:100])\nfor d in sorted(glob.glob(os.path.join(work, \"fwd_*\"))):\n    meta = os.path.join(d, \"meta.json\")\n    if os.path.exists(meta):\n        m = json.load(open(meta))\n        # compact\n        keys = {k: (v if not isinstance(v, (list, dict)) else type(v).__name__+f\" len={len(v)}\") for k,v in m.items()}\n        print(\"\\n\", d, keys)\n        if \"items\" in m:\n            print(\"items[:3]\", m[\"items\"][:3])\n        if \"texts\" in m:\n            print(\"texts[:3]\", [str(t)[:80] for t in m[\"texts\"][:3]])\n    files = os.listdir(d)\n    print(\" files[:30]\", files[:30])\n",
+ "py_run": 86,
+ "turn": 92
+}

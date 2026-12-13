@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Check gen_3: do responses start with explanation key? tokenization of key tokens; why low on it/es/pt\ng3=rd('gen_3.jsonl')\nprint(Counter(order(x['response']) for x in g3).most_common(4))\nprint(Counter(x['response'][:20] for x in g3).most_common(4))\nfor w in ['{\\n  \"status\"','{\\n  \"explanation\"','{\"explanation\"','{\"status\"']:\n    print(repr(w), tok.encode(w).tokens)\nprint(Counter((x['language'],x['failure']) for x in g3 if x['language'] in('it','es','pt')).most_common(8))\nx=[x for x in g3 if x['language']=='it' and not x['correct']][0]; print(x['failure'], x['response'][:400])\n",
+ "py_run": 38,
+ "turn": 42
+}

@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "All model answer formats: {'integer_string': 243, 'decimal': 337, 'fraction': 35}\n\nTotal wrong_answer examples with both gold and model values: 326\ngold fraction + model decimal: 231\n",
+ "seconds": 0.3
+}

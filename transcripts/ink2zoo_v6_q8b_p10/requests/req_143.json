@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json\n# what do wrong_answer responses look like: decimal answers vs gold rationals?\nfrom sympy import Rational, nsimplify\nimport re\nids = [json.loads(l)['id'] for l in open('gen_2_original.jsonl')]\ngold = {}\nwith open('$WSP_ROOT/wsp/practice_v2/practice.jsonl') as f:\n    for line in f:\n        d = json.loads(line)\n        if d['id'] in set(ids): gold[d['id']] = d\norig_lines = {json.loads(l)['id']: json.loads(l) for l in open('gen_2_original.jsonl')}\ndec=0; rat=0; unparse=0\nfor i in ids:\n    d = orig_lines[i]\n    if d['failure']!='wrong_answer': continue\n    try:\n        r = json.loads(d['response'])\n        ans = r.get('answer')\n    except Exception:\n        unparse+=1; continue\n    vals = list(ans.values()) if isinstance(ans, dict) else []\n    if any(re.fullmatch(r'-?\\d+\\.\\d+', str(v)) for v in vals): dec+=1\n    else: rat+=1\nprint('wrong_answer with decimal:', dec, 'rational:', rat, 'unparseable:', unparse)\n# gold answers are rationals; decimal approximations count wrong\n",
+ "py_run": 141,
+ "turn": 169
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# hypothesis: need s4-strength weights saved, then TF on s4 responses truncated after '\"}}' to read the '}' vs <|im_end|> competition and layer-35 MLP keys\nbase_delta = {}\nfor n in edited():\n    base_delta[n] = (load(n) - load_original(n))\ntorch.save(base_delta, 'consensus_delta_a1.pt')\nfor n,d in base_delta.items():\n    save_edit(n, load_original(n) + 4*d)\nbad = [x for x in s4 if x['failure']=='invalid_json' and x['response'].strip().endswith('\"}}}')][:16]\nitems = [{\"id\": x['id'], \"completion\": x['response'].strip()[:-1]} for x in bad]\njson.dump(items, open('tf3_items.json','w'))\nwith open('notes.md','a') as f:\n    f.write(\"- PASS2 sweep consensus a=1:0.141(=orig 0.141), a=2:0.133, a=4:0.156 but invalid_json 50. a=4 switches key order to facts,explanation,status,answer (CoT before answer); with trailing extra '}' stripped a=4 scores 29/128 vs 18 base. Error = after token '\\\"}}' model emits '}' not <|im_end|>.\\n- base wrong_answer: 84 genuine wrong values (energy/mean/product multi-step), 15 rounded decimals\\n- now saved edit = 4x consensus (consensus_delta_a1.pt has a=1 delta). PASS3 plan: TF on 16 s4 bad responses cut after '\\\"}}', mlp_act[35], topk\\n\")\nlen(items), [tok.id_to_token(i) for i in tok.encode(items[0]['completion']).ids[-3:]]\n",
+ "py_run": 31,
+ "turn": 39
+}

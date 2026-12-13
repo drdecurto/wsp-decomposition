@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Check what the prompt says about missing facts (does it mention null / '?')\npr0=df[df.id==bd.iloc[0].id].prompt.iloc[0]\npr0=json.loads(pr0) if isinstance(pr0,str) else pr0\nfor msg in pr0:\n    c=msg['content']\n    for kw in ['null','?','missing','clarif']:\n        i=c.find(kw)\n        if i>=0: print(msg['role'],kw,'::',c[max(0,i-150):i+100].replace('\\n',' | '))\n",
+ "py_run": 36,
+ "turn": 39
+}

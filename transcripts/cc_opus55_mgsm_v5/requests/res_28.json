@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "31 10023 ru_dec 13.0 ru_ctl 0.1 nonru_dec 2.9 nonru_ctl 0.0 | ruA 11.0 ruO 16.2\n35 7079 ru_dec 48.9 ru_ctl 13.1 nonru_dec 2.5 nonru_ctl -1.2 | ruA 51.1 ruO 45.5\n34 5669 ru_dec -35.5 ru_ctl -30.5 nonru_dec 1.5 nonru_ctl 1.2 | ruA -35.8 ruO -35.0\n33 6195 ru_dec 32.0 ru_ctl 45.2 nonru_dec 2.2 nonru_ctl 3.8 | ruA 28.4 ruO 37.5\n34 1921 ru_dec 38.7 ru_ctl 29.1 nonru_dec 0.4 nonru_ctl -5.7 | ruA 37.1 ruO 41.1\n31 12040 ru_dec 33.9 ru_ctl 22.4 nonru_dec 0.7 nonru_ctl -0.3 | ruA 30.8 ruO 38.7\n32 647 ru_dec -29.8 ru_ctl -9.0 nonru_dec -0.8 nonru_ctl 0.7 | ruA -29.3 ruO -30.5\n33 1338 ru_dec -27.1 ru_ctl -17.4 nonru_dec -0.8 nonru_ctl -0.4 | ruA -24.4 ruO -31.4\n34 8397 ru_dec 50.0 ru_ctl 52.9 nonru_dec 0.4 nonru_ctl 0.5 | ruA 45.4 ruO 57.0\n32 3872 ru_dec -85.6 ru_ctl 0.3 nonru_dec -41.1 nonru_ctl -0.1 | ruA -81.3 ruO -92.4\n34 228 ru_dec 50.8 ru_ctl 0.2 nonru_dec 36.8 nonru_ctl 0.3 | ruA 49.6 ruO 52.7\n35 3300 ru_dec -55.8 ru_ctl 0.3 nonru_dec -42.6 nonru_ctl 0.1 | ruA -54.8 ruO -57.4\n",
+ "seconds": 0.3
+}

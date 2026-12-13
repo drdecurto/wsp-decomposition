@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "gen_7_original (0, 507)\ngen_7_edited (10, 512)\ngen_8_original (40, 512)\ngen_8_edited (108, 512)\n{\"answer\":{\"maximum_area\":\"2387025\",\"side\":\"1545\"},\"explanation\":\"The result follows from the stated data and constraints.\",\"facts\":{\"perimeter\":\"6180\"},\"status\":\"solved\"}\nA rectangle has perimeter 6180 and nonnegative sides. Find the side length of a maximizing square and maximum_area.\nJSON answer keys: side, maximum_area. JSON facts keys: perimeter.\nCanonical facts units: km, h, Wh, W. Missing facts: null.\n",
+ "seconds": 1.2
+}

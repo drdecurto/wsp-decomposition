@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "affine 64 {None: 29, 'wrong_answer': 30, 'wrong_status': 5} acc 0.453125\nenergy 70 {'wrong_answer': 40, 'cut_at_max_tokens': 6, None: 2, 'wrong_facts': 22} acc 0.02857142857142857\nmean 48 {'wrong_answer': 40, 'cut_at_max_tokens': 1, 'wrong_status': 5, 'wrong_facts': 1, 'invalid_json': 1} acc 0.0\nproduct 55 {'wrong_facts': 20, 'wrong_answer': 26, 'invalid_json': 2, 'wrong_status': 6, 'cut_at_max_tokens': 1} acc 0.0\nrate 72 {None: 16, 'wrong_answer': 50, 'wrong_facts': 6} acc 0.2222222222222222\nvariance 42 {'wrong_answer': 29, 'cut_at_max_tokens': 1, 'wrong_status': 3, 'wrong_facts': 9} acc 0.0\n",
+ "seconds": 0.9
+}

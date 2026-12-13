@@ -1,0 +1,26 @@
+Output of your code (Python run 3 of 300, 0.6 s):
+groups 200 hold rows 7527 tune rows 14144
+boundary candidates 1183
+1d8482b581bcf61e84f4c484 en rate A train travels ? km in 37 hours. Find its average speed in km/h.
+JSON answer keys: speed_kmh. JSON facts keys: distance_km, duration_h.
+Canonical facts units: km, h, Wh, W. Missing facts: null. {"answer": {}, "explanation": "A unique answer requires the missing information or convention.", "facts": {"distance_km": null, "duration_h": "37"}, "status": "needs_clarification"}
+4371c000ab2504de5efc11bf es rate Un tren recorre ? km en 37 horas. Calcula su velocidad media en km/h.
+JSON answer keys: speed_kmh. JSON facts keys: distance_km, duration_h.
+Canonical facts units: km, h, Wh, W. Missing facts: null. {"answer": {}, "explanation": "Una respuesta ?nica requiere la informaci?n o convenci?n que falta.", "facts": {"distance_km": null, "duration_h": "37"}, "status": "needs_clarification"}
+32e2ff53740f616a750375f2 ca rate Un tren recorre ? km en 37 hores. Calcula la velocitat mitjana en km/h.
+JSON answer keys: speed_kmh. JSON facts keys: distance_km, duration_h.
+Canonical facts units: km, h, Wh, W. Missing facts: null. {"answer": {}, "explanation": "Una resposta ?nica requereix la informaci? o convenci? que falta.", "facts": {"distance_km": null, "duration_h": "37"}, "status": "needs_clarification"}
+bb17759857afa789d36f3fb6 ar rate ???? ???? ? ?? ???? 37 ????. ???? ????? ????? ????? ??/????.
+JSON answer keys: speed_kmh. JSON facts keys: distance_km, duration_h.
+Canonical facts units: km, h, Wh, W. Missing facts: null. {"answer": {}, "explanation": "????? ??????? ??????? ????? ????????? ?? ???????? ??????.", "facts": {"distance_km": null, "duration_h": "37"}, "status": "needs_clarification"}
+selected N1 [('1d8482b581bcf61e84f4c484', 'en', 'rate'), ('4371c000ab2504de5efc11bf', 'es', 'rate'), ('32e2ff53740f616a750375f2', 'ca', 'rate'), ('528924cd53dc28a37e36d5f4', 'lb', 'rate'), ('d780fcc687634a6d09034990', 'eu', 'rate'), ('fa18392e9fe4c5e5ffe5ae12', 'fr', 'rate'), ('28e256b780b5305854418fd7', 'pt', 'rate'), ('b89b5374abeaeeb3c13b66c1', 'it', 'rate')]
+Traceback (most recent call last):
+  File "$WSP_ROOT/wsp/h/kernel_server.py", line 186, in run_cell
+    exec(compile(tree, "<cell>", "exec"), G)
+  File "<cell>", line 33, in <module>
+  File "$WSP_ROOT/wsp/h/kernel_server.py", line 152, in hook
+    raise PermissionError(f"writing outside your work folder is not allowed: {p}")
+PermissionError: writing outside your work folder is not allowed: $WSP_ROOT/runs/rebuild_claude3/work/hold512_ids.json
+
+
+[forward passes used: 0 of 3; Python runs used: 3 of 300]

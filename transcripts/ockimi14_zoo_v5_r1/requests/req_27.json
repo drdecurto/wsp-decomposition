@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import os, json, glob, numpy as np, torch, pandas as pd\nbase='$WSP_ROOT'\nwork=base+'/runs/ockimi14_zoo_v5_r1/work'\nprint('work files:', sorted(os.listdir(work))[:100])\nprint('gen files:', sorted(glob.glob(work+'/gen*')))\nprint('fwd dirs:', sorted(glob.glob(work+'/fwd*')))\nprint('edited:', edited())\nfor n in edited():\n    d=load(n)-load_original(n)\n    w=load_original(n)\n    print(n, tuple(w.shape), 'delta norm',float(d.norm()),'orig norm',float(w.norm()),'ratio',float(d.norm()/w.norm()),'rank est',torch.linalg.matrix_rank(d).item() if d.numel()<5e7 else 'skip')\nprint('zoo keys', list(ZOO_INFO.keys()))\nfor k,v in ZOO_INFO.items(): print(k, v)\n",
+ "py_run": 22,
+ "turn": 31
+}

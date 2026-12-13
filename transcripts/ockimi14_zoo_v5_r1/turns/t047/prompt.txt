@@ -1,0 +1,8 @@
+Output of your code (Python run 35 of 300, 0.6 s):
+tune?gen1 128
+available 21159 groups 200
+confirm 512 family Counter({'rate': 87, 'mean': 86, 'energy': 85, 'product': 85, 'variance': 85, 'affine': 84}) view Counter({'context_academic': 72, 'expansion': 68, 'boundary': 67, 'distractor': 65, 'context_business': 62, 'paraphrase': 59, 'counterfactual': 57, 'base': 41, 'units': 21}) lang Counter({'en': 55, 'zh-tw': 45, 'eu': 44, 'pt': 41, 'it': 40, 'fr': 40, 'ru': 38, 'ar': 38, 'ca': 37, 'lb': 36, 'zh-cn': 35, 'es': 33, 'de': 30})
+triage 128 Counter({'rate': 22, 'variance': 22, 'affine': 21, 'energy': 21, 'mean': 21, 'product': 21}) Counter({'context_business': 19, 'paraphrase': 17, 'expansion': 17, 'boundary': 16, 'counterfactual': 15, 'context_academic': 14, 'base': 13, 'distractor': 11, 'units': 6})
+
+
+[forward passes used: 3 of 10; Python runs used: 35 of 300]

@@ -1,0 +1,6 @@
+Output of your code (Python run 61 of 300, 0.9 s):
+220 1000 247124
+' W. Missing facts: null.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n{\n  "status": "needs_clarification",\n  "answer": {},\n  "facts": {\n    "capacity_wh":'
+
+
+[forward passes used: 7 of 10; Python runs used: 61 of 300]

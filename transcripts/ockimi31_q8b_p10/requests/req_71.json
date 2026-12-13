@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: forward prompts include a fixed thinking-disabled template extension; recover it by aligning the gold token sequence to saved predictions.\nfor i,it in enumerate(tf16):\n    ee=tok.encode(it['completion'])\n    # find longest prefix matching the sequence of actual next-token predictions around assistant opening\n    ids=ee.ids\n    matches=[]\n    for start in range(max(0,meta2['n_tokens'][i]-len(ids)-20),meta2['n_tokens'][i]):\n        score=0\n        for j,x in enumerate(ids[:min(20,len(ids))]):\n            if start+j>=T2.shape[1]:break\n            score+=int(x==int(T2[i,start+j,0]))\n        matches.append((score,start))\n    print(i,'gold toks',len(ids),'best',sorted(matches,reverse=True)[:2], 'goldhead',ee.tokens[:10])\n    st=sorted(matches,reverse=True)[0][1]\n    print('pred around',[(q,tok.decode([int(T2[i,q,0])]) if T2[i,q,0]>=0 else '-') for q in range(st-2,st+10)])\n",
+ "py_run": 62,
+ "turn": 79
+}

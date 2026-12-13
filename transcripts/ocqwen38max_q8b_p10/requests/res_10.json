@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "Accuracy by family (all views):\n  affine: 39/91 = 0.429\n  energy: 8/84 = 0.095\n  mean: 0/76 = 0.000\n  product: 0/77 = 0.000\n  rate: 30/94 = 0.319\n  variance: 0/90 = 0.000\n\nAccuracy by view (all families):\n  base: 10/58 = 0.172\n  boundary: 16/85 = 0.188\n  context_academic: 3/58 = 0.052\n  context_business: 8/56 = 0.143\n  counterfactual: 11/84 = 0.131\n  distractor: 13/56 = 0.232\n  expansion: 8/59 = 0.136\n  paraphrase: 8/56 = 0.143\n\nFamily x base-view failures:\n  affine: acc 8/16 fail={'wrong_answer': 7, 'cut_at_max_tokens': 1}\n  energy: acc 0/9 fail={'wrong_answer': 8, 'cut_at_max_tokens': 1}\n  mean: acc 0/7 fail={'wrong_answer': 6, 'wrong_status': 1}\n  product: acc 0/9 fail={'wrong_facts': 4, 'wrong_answer': 5}\n  rate: acc 2/7 fail={'wrong_answer': 5}\n  variance: acc 0/10 fail={'wrong_answer': 10}\n",
+ "seconds": 0.9
+}

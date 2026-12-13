@@ -1,0 +1,15 @@
+Output of your code (Python run 50 of 300, 0.6 s):
+transfer 4160 families Counter({'workrate': 1456, 'rectangle': 1352, 'system': 1352}) groups 40
+selected Counter({'rectangle': 48, 'system': 40, 'workrate': 40}) Counter({'base': 16, 'boundary': 16, 'context_academic': 16, 'context_business': 16, 'counterfactual': 16, 'distractor': 16, 'expansion': 16, 'paraphrase': 16}) Counter({'lb': 15, 'eu': 14, 'de': 13, 'fr': 11, 'ca': 11, 'ar': 10, 'zh-cn': 9, 'en': 9, 'it': 9, 'ru': 8, 'pt': 7, 'zh-tw': 6, 'es': 6})
+saved A3; sweep [.3333333,.6666667,1,1.3333333] = effective A[1,2,3,4]
+by family orig/edit
+affine 88 47 52
+energy 94 6 13
+mean 80 0 4
+product 80 0 4
+rate 90 25 29
+variance 80 0 4
+failure transitions Counter({('wrong_answer', None): 18, ('wrong_facts', None): 16, (None, 'wrong_answer'): 8, ('wrong_status', None): 4, (None, 'wrong_schema'): 2})
+
+
+[forward passes used: 9 of 10; Python runs used: 50 of 300]

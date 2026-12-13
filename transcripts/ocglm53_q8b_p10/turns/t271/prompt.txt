@@ -1,0 +1,118 @@
+Output of your code (Python run 235 of 300, 0.6 s):
+========================= out_216 1231
+== gen_3.jsonl
+  A: 13/84 = 0.155
+  B: 20/84 = 0.238
+  C: 19/84 = 0.226
+  D: 36/84 = 0.429
+  by status:
+    A infeasible: 2/4 = 0.500
+    A needs_clarification: 2/16 = 0.125
+    A solved: 9/60 = 0.150
+    A unbounded: 0/4 = 0.000
+    B infeasible: 2/4 = 0.500
+    B needs_clarification: 2/16 = 0.125
+    B solved: 16/60 = 0.267
+    B unbounded: 0/4 = 0.000
+    C infeasible: 2/4 = 0.500
+    C needs_clarification: 2/16 = 0.125
+    C solved: 15/60 = 0.250
+    C unbounded: 0/4 = 0.000
+    D infeasible: 2/4 = 0.500
+    D needs_clarification: 2/16 = 0.125
+    D solved: 32/60 = 0.533
+    D unbounded: 0/4 = 0.000
+== gen_4.jsonl
+  A: 17/114 = 0.149
+  E: 23/114 = 0.202
+  F2: 17/114 = 0.149
+  H: 31/114 = 0.272
+  by status:
+    A infeasible: 4/9 = 0.444
+    A needs_clarification: 6/36 = 0.167
+    A solved: 7/60 = 0.117
+    A unbounded: 0/9 = 0.000
+    E infeasible: 6/9 = 0.667
+    E needs_clarification: 4/36 = 0.111
+    E solved: 13/60 = 0.217
+    E unbounded: 0/9 = 0.000
+    F2 infeasible: 3/9 = 0.333
+    F2 needs_clarification: 7/36 = 0.194
+    F2 solved: 7/60 = 0.117
+    F2 unbounded: 0/9 = 0.000
+    H infeasible: 6/9 = 0.667
+    H needs_clarification: 10/36 = 0.278
+    H solved: 15/60 = 0.250
+    H unbounded: 0/9 = 0.000
+
+========================= out_217 265
+Traceback (most recent call last):
+  File "$WSP_ROOT/wsp/h/kernel_server.py", line 82, in run_cell
+    exec(compile(tree, "<cell>", "exec"), G)
+  File "<cell>", line 10, in <module>
+TypeError: list indices must be integers or slices, not str
+
+========================= out_218 781
+id 75bf25924b78c4dca359c259 variants ['A', 'B', 'C', 'D'] type <class 'str'>
+A tail: '???????? a*x=b?a=0?b=15296?????? x????????????\nJSON answer keys: x. JSON facts keys: a, b.\nCanonical facts units: km, h, Wh, W. Missing facts: null.'
+B adds: '\nShow your computation in the explanation field first, and place the exact answer value in the answer field only after computing it. Output JSON keys in this order: status, facts, explanation, answer.'
+C adds: '\nEvery numeric value in answer must be an exact rational written as "p/q" (or an integer), never a decimal.'
+D adds: '\nFirst compute the result in the explanation field, then copy that exact value into the answer field. Every numeric value must be an exact rational "p/q" (or an integer), never a decimal. Output JSON '
+
+========================= out_219 10034
+==================== code 88 len 7016
+# BUILD pv2b (A/E/H/F2) and pass-5 tf texts (vstart A/C pairs, facts margins, keypos margins, intpart)
+import json, collections, random, os, re
+W='$WSP_ROOT/wsp/runs/ocglm53_q8b_p10/work'
+prac={}
+for l in open('$WSP_ROOT/wsp/practice/practice.jsonl'):
+    r=json.loads(l); prac[r['id']]=r
+held=set(json.load(open(W+'/heldout_groups.json')))
+dev=set(d['group_id'] for d in prac.values())-held
+def chat_text(sys,user,completion):
+    return ('<|im_start|>system\n'+sys+'<|im_end|>\n<|im_start|>user\n'+user
+            +'<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n'+completion)
+def gold(d): return json.loads(d['gold_response'])
+g1=[json.loads(l) for l in open(W+'/gen_1.jsonl')]
+V={
+ 'A': lambda u: u,
+ 'E': lambda u: u.rstrip()+'\nOutput JSON keys in this order: status, facts, explanation, answer.',
+ 'H': lambda u: u.rstrip()+'\nOutput JSON keys in this order: status, explanation, facts, answer.',
+ 'C': lambda u: u.rstrip()+'\nEvery numeric value in answer must be an exact rational written as "p/q" (or an integer), never a decimal.',
+ 'F2':lambda u: u.rstrip()+'\nCompute the result step by step in the explanation field before writing the answer field, and write the same value in the answer field.',
+}
+# ---------------- pv2b ----------------
+random.seed(23)
+pool=[d for d in prac.values() if d['group_id'] in dev and d['view']!='units']
+bys=collections.defaultdict(list)
+for d in pool: bys[(d['family'],gold(d)['status'])].append(d)
+sel=[]
+for k in sorted(bys):
+    fam,st=k; rows=bys[k]; random.shuffle(rows)
+    sel += rows[:10] if st=='solved' else rows[:9]
+print('pv2b problems',len(sel),'statuses',dict(collections.Counter(gold(d)['status'] for d in sel)))
+problems=[];prompts=[];meta=[]
+for d in sel:
+    u=d['prompt'][-1]['content']
+    for v in ['A','E','H','F2']:
+        problems.append(d['id']); prompts.append(V[v](u)); meta.append({'id':d['id'],'v':v,'family':d['family'],'status':gold(d)['status'],'lang':d['language'],'view':d['view']})
+json.dump(problems,open(W+'/pv2b_problems.json','w')); json.dump(prompts,open(W+'/pv2b_prompts.json','w'),ensure_ascii=False)
+json.dump(meta,open(W+'/pv2b_meta.json','w'),ensure_ascii=False)
+print('pv2b rows',len(problems))
+# ---------------- pass-5 texts ----------------
+random.seed(31)
+byf=collections.defaultdict(list)
+for d in pool:
+    if gold(d)['status']=='solved': byf[d['family']].append(d)
+tfgroups=[]; intgold=[]
+for f in sorted(byf):
+    rows=[d for d in byf[f] if any('/' in str(v) for v in gold(d)['answer'].values()) and d['
+========================= out_220 10034
+========================= out 95
+{"out": "shapes (451, 478, 20) (451, 477) (451, 4096) (451, 12288)\nids: {'/': 14, '.': 13, 'null': 2921, '?': 30, 'facts': 68053, 'answer': 9217, 'explanation': None, 'status': 2829, '\",\"': 2198, '\"': 1, '1': 16, '9': 24} {'\\n': None, '\\n\\n': None, '\"}': 9207, '\"},': 14345, '\",\\n': None}\n== vstart_A n=60\n   top1: {'1': 34, '3': 9, '2': 5, '8': 4, '4': 1, '6': 2, '7': 1, '5': 4}\n   i=0 gold=10759/11 firstdig=1 lp(firstdig)=-0.00 top1='1' lp1=-0.00 lp(/)=-30.00 lp(.)=-30.00\n   i=2 gold=38703/13 firstdig=3 lp(firstdig)=-30.00 top1='3' lp1=-0.00 lp(/)=-30.00 lp(.)=-30.00\n   i=4 gold=99/7 firstdig=9 lp(firstdig)=-21.25 top1='1' lp1=-0.00 lp(/)=-30.00 lp(.)=-30.00\n   i=6 gold=27819/8 firstdig=2 lp(firstdig)=-30.00 top1='2' lp1=-0.03 lp(/)=-30.00 lp(.)=-30.00\n   i=8 gold=48163/36 firstdig=4 lp(firstdig)=-30.00 top1='1' lp1=-0.00 lp(/)=-30.00 lp(.)=-30.00\n   i=10 gold=76523/9 firstdig=7 lp(firstdig)=-30.00 top1='8' lp1=-0.00 lp(/)=-30.00 lp(.)=-30.00\n   margin top1-over-firstdigit: med=0.00 p75=5.25 | lp(/) med=-30.00 lp(.) med=-30.00\n== vstart_C n=60\n   top1: {'1': 39, '3': 6, '4': 3, '2': 4, '7': 2, '9': 1, '8': 3, '0': 1, '5': 1}\n   i=1 gold=10759/11 firstdig=1 lp(firstdig)=0.00 top1='1' lp1=0.00 lp(/)=-30.00 lp(.)=-30.00\n   i=3 gold=38703/13 firstdig=3 lp(firstdig)=-30.00 top1='3' lp1=0.00 lp(/)=-30.00 lp(.)=-30.00\n   i=5 gold=99/7 firstdig=9 lp(firstdig)=-14.38 top1='4' lp1=-0.25 lp(/)=-30.00 lp(.)=-30.00\n   i=7 gold=27819/8 firstdig=2 lp(firstdig)=-30.00 top1='2' lp1=-0.00 lp(/)=-30.00 lp(.)=-30.00\n   i=9 gold=48163/36 firstdig=4 lp(firstdig)=-30.00 top1='4' lp1=-0.00 lp(/)=-30.00 lp(.)=-30.00\n   i=11 gold=76523/9 firstdig=7 lp(firstdig)=-30.00 top1='7' lp1=-0.00 lp(/)=-30.00 lp(.)=-30.00\n   margin top1-over-firstdigit: med=0.00 p75=0.19 | lp(/) med=-30.00 lp(.) med=-30.00\n== vstart_A_int n=18\n   top1: {'9': 1, '8': 5, '2': 3, '1': 6, '5': 2, '4': 1}\n   i=120 gold=9667 firstdig=9 lp(firstdig)=-0.00 top1='9' lp1=-0.00 lp(/)=-30.00 lp(.)=-30.00\n   i=122 gold=845 firstdig=8 lp(firstdig)=-30.00 top1='8' lp1=0.00 lp(/)=-30.00 lp(.)=-30.00\n   i=124 gold=9667 firstdig=9 lp(firstdig)=-1.14 top1='2' lp1=-0.39 lp(/)=-30.00 lp(.)=-30.00\n   i=126 gold=157 firstdig=1 lp(firstdig)=-0.09 top1='1' lp1=-0.09 lp(/)=-30.00 lp(.)=-30.00\n   i=128 gold=1064 firstdig=1 lp(firstdig)=-1.03 top1='2' lp1=-0.53 lp(/)=-30.00 lp(.)=-30.00\n   i=130 gold=252 firstdig=2 lp(firstdig)=-30.00 top1='1' lp1=-0.00 lp(/)=-30.00 lp(.)=-30.00\n   margin top1-over-firstdigit: med=0.75 p75=6.63 | lp(/) med=-30.00 lp(.) med=-30.00\
+========================= out_221 6350
+========================= out 97
+{"out": "A35 (451, 12288)\nneuron |     after_den |  expl_after_n |      expl_mid |     expl_num2 |  fact_missing |  fact_present |  facts_int_do |   intans_done |       intpart |     keypos4_E |      keypos_A |     keypos_A2 |      keypos_E |      keypos_H |      num_done |     statusval |     vstart2_A |      vstart_A |  vstart_A_int |      vstart_C |  vstart_C_int\n  9510 |          11.4 |         100.1 |         139.7 |         -31.9 |        -115.3 |        -121.0 |        -374.1 |          91.9 |         174.8 |        -301.7 |        -364.8 |        -342.2 |        -418.2 |        -302.7 |         114.6 |        -244.5 |          36.1 |          94.1 |          60.0 |          73.2 |          49.2\n  9896 |          57.3 |          33.0 |          16.6 |          71.8 |          37.7 |          27.8 |          34.6 |          72.4 |          95.6 |          54.8 |          64.7 |          66.7 |          82.8 |          74.8 |          37.3 |          75.9 |          26.5 |          51.5 |          52.9 |          62.2 |          62.8\n  8724 |           3.0 |          79.8 |          49.5 |         -17.0 |         -38.2 |         -16.6 |         -87.1 |          26.3 |          21.0 |         -54.1 |         -76.6 |         -67.5 |        -107.0 |         -72.7 |          48.5 |         -52.6 |          19.5 |          21.8 |          16.0 |          21.8 |          14.4\n  7942 |         -49.4 |         -30.8 |         -29.0 |         -80.1 |        -116.1 |         -51.4 |         -99.9 |         -48.1 |         -32.1 |         -74.8 |        -105.8 |        -108.0 |        -114.3 |        -115.1 |         -30.1 |         -96.0 |         -43.4 |         -44.4 |         -46.4 |         -52.6 |         -54.3\n  5840 |          17.3 |          17.2 |           2.4 |          20.9 |           5.1 |           5.1 |          23.2 |          26.3 |          42.0 |         -11.8 |          -6.2 |          -7.1 |          -7.2 |          -3.1 |          15.7 |          -6.7 |          10.3 |          14.7 |          14.3 |          18.1 |          18.2\n  8323 |          -7.8 |         -10.4 |           8.4 |          -4.0 |         -32.6 |         -21.2 |           4.4 |          -2.8 |           5.4 |        
+[output cut at 10,000 characters]
+
+[forward passes used: 6 of 10; Python runs used: 235 of 300]

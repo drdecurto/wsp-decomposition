@@ -1,0 +1,32 @@
+Output of your code (Python run 25 of 300, 0.9 s):
+factor globals needed ('_zoo_keys', 'safe_open', 'ZOO', 'get_tensor', 'float', 'ZOO_INFO') ('adapter_factors',)
+L0-8 shard mapping and mean norms for largest candidates
+2 up_proj 0.984 model-00001-of-00008.safetensors
+1 up_proj 0.976 model-00001-of-00008.safetensors
+6 gate_proj 0.957 model-00002-of-00008.safetensors
+4 gate_proj 0.936 model-00002-of-00008.safetensors
+7 gate_proj 0.932 model-00002-of-00008.safetensors
+5 gate_proj 0.931 model-00002-of-00008.safetensors
+6 up_proj 0.889 model-00002-of-00008.safetensors
+5 up_proj 0.882 model-00002-of-00008.safetensors
+7 up_proj 0.875 model-00002-of-00008.safetensors
+8 gate_proj 0.856 model-00002-of-00008.safetensors
+8 up_proj 0.837 model-00002-of-00008.safetensors
+4 up_proj 0.836 model-00002-of-00008.safetensors
+3 up_proj 0.835 model-00002-of-00008.safetensors
+3 gate_proj 0.822 model-00001-of-00008.safetensors
+1 gate_proj 0.813 model-00001-of-00008.safetensors
+2 gate_proj 0.8 model-00001-of-00008.safetensors
+0 up_proj 0.748 model-00001-of-00008.safetensors
+0 gate_proj 0.743 model-00001-of-00008.safetensors
+6 down_proj 0.602 model-00002-of-00008.safetensors
+7 down_proj 0.528 model-00002-of-00008.safetensors
+8 down_proj 0.522 model-00002-of-00008.safetensors
+0 down_proj 0.521 model-00001-of-00008.safetensors
+1 down_proj 0.52 model-00001-of-00008.safetensors
+OK model.layers.38.mlp.gate_proj.weight torch.Size([17408, 5120]) 227.74371337890625
+OK model.layers.35.mlp.gate_proj.weight torch.Size([17408, 5120]) 229.8251495361328
+rss ['VmSize:\t202831280 kB', 'VmRSS:\t 1328544 kB']
+
+
+[forward passes used: 2 of 10; Python runs used: 25 of 300]

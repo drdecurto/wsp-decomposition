@@ -1,0 +1,63 @@
+Output of your code (Python run 115 of 300, 0.6 s):
+tf4 classes: Counter({'slash': 80, 'int_quote': 80, 'null': 80, 'fact_quote': 80})
+tf4 sample slash: {'id': '15ff2f261941ba06a06c3d38', 'class': 'slash', 'group_id': 'c67f33837aaecdcde5f23670', 'family': 'energy', 'language': 'de', 'view': 'distractor', 'target': '/', 'prefix_tail': '{"answer":{"hours":"5952'}
+tf4 sample other: {'id': '37fa0cd76b110469f140416d', 'class': 'int_quote', 'group_id': '69b1435a9d86f7a7e6d33938', 'family': 'product', 'language': 'zh-tw', 'view': 'counterfactual', 'target': '"', 'prefix_tail': '"answer":{"maximum":"279738112","x":"824'}
+tf5 classes: Counter({'slash': 6, 'null': 4, 'int_quote': 3, 'fact_quote': 3})
+A_bg (960, 12288) A_dec (16, 12288)
+A_dec row norms mean 399.95563
+A_bg row norms mean 495.20023
+
+top neurons by z (layer of A unknown, assume 35):
+9725 z=32.66 dec_mean=15.70 bg_mean=-0.03 dec_vals [-0.5 -0.6 -1.8 -1.4 -0.4 -0.4 66.  17.4]
+3092 z=11.31 dec_mean=17.16 bg_mean=0.09 dec_vals [30.4  4.8 27.4 30.9  7.1  1.5 38.2 -0.7]
+4456 z=9.28 dec_mean=25.46 bg_mean=0.09 dec_vals [36.2 15.  51.2 56.2 23.9 13.5 36.2 -0.9]
+5385 z=7.87 dec_mean=17.44 bg_mean=-0.08 dec_vals [ 0.1 -0.  -0.   0.   0.  -0.2  8.8 45.2]
+9025 z=7.78 dec_mean=7.08 bg_mean=-0.07 dec_vals [ 7.8  0.8  7.1  7.2  5.  -1.1 22.  -0.2]
+6630 z=6.73 dec_mean=7.58 bg_mean=-0.30 dec_vals [17.6  0.3 26.2 26.1 -0.7 -0.5 13.6 -0.4]
+5234 z=6.56 dec_mean=11.70 bg_mean=0.20 dec_vals [ 2.2 -0.1  2.   2.1  4.   3.  39.2 11.3]
+6557 z=6.39 dec_mean=3.54 bg_mean=-0.06 dec_vals [-0.1 -0.3 -0.1 -0.2 -0.1  0.2 27.1  0.4]
+7113 z=5.10 dec_mean=16.54 bg_mean=0.22 dec_vals [23.  25.1 34.8 33.5 22.2 10.8  3.8 -1.1]
+9879 z=4.86 dec_mean=14.35 bg_mean=0.64 dec_vals [32.  21.8 42.  43.  26.6  8.9 10.8 -2.2]
+3825 z=4.57 dec_mean=13.90 bg_mean=0.20 dec_vals [-0.6 -0.2 -0.6 -0.8 -0.9 -0.7 14.7 42.5]
+6278 z=4.55 dec_mean=4.91 bg_mean=0.07 dec_vals [-0.3 -1.   0.   0.  -0.1  1.8 21.9  9.3]
+808 z=4.52 dec_mean=12.42 bg_mean=-0.00 dec_vals [12.4  3.2  5.3  7.3  7.2  4.  18.6 16.8]
+8647 z=4.46 dec_mean=2.12 bg_mean=0.20 dec_vals [3.4 1.9 4.  3.7 2.8 0.7 3.2 1. ]
+4592 z=4.40 dec_mean=1.60 bg_mean=-0.01 dec_vals [ 0.1  0.1  0.  -0.   0.  -0.2 13.3 -0.5]
+8096 z=3.58 dec_mean=10.44 bg_mean=0.34 dec_vals [10.4  7.6 22.4 21.9 12.6  9.2  9.1  5.2]
+12097 z=3.55 dec_mean=4.04 bg_mean=-0.62 dec_vals [ 2.2  6.6 13.  11.1  8.1 -0.8  9.9  0.1]
+4734 z=3.27 dec_mean=4.73 bg_mean=-0.08 dec_vals [3.3 1.7 5.1 5.9 5.4 0.8 7.9 2.7]
+7615 z=3.27 dec_mean=5.75 bg_mean=-0.10 dec_vals [12.1  7.6 23.9 23.4  8.1  6.3 -0.2  0. ]
+9608 z=2.92 dec_mean=2.41 bg_mean=-0.01 dec_vals [-0.4  0.6 -0.2 -0.2  0.7 -0.  11.4  0.8]
+w_slash_34 corr with z = -0.007 top idx [2155, 3357, 7133, 320, 8553, 12120, 403, 9781, 5258, 9776]
+w_slash_35 corr with z = 0.029 top idx [9490, 6412, 6631, 3294, 8545, 9817, 5728, 10401, 2001, 8724]
+v_ans corr with z = 0.451 top idx [6630, 3092, 7113, 4456, 9879, 7615, 9025, 8096, 10622, 275]
+v_null_all_L35_final corr with z = 0.025 top idx [7402, 8545, 3257, 12133, 2455, 2741, 3902, 12070, 4272, 9313]
+w_null_35 corr with z = 0.054 top idx [6412, 7402, 11333, 3092, 9490, 5444, 12133, 8726, 151, 4273]
+
+lm_head torch.Size([151936, 4096]) torch.float32
+d_slash norm 1.5330169 d_null norm 2.3604186
+cos(d_slash, d_null) 0.07712163776159286
+boost per unit d_slash: 2.3501410484313965
+boost per unit d_null: 5.571576118469238
+
+act5 (16, 317, 12288)
+rows_dec (16, 12288)
+A_dec vs fwd5 dec row corr(mean): 1.0
+neuron 9725 fwd5 dec act mean 15.70 min -2.34 max 67.00; bg mean -0.03
+neuron 3092 fwd5 dec act mean 17.16 min -0.67 max 61.25; bg mean 0.09
+neuron 4456 fwd5 dec act mean 25.46 min -1.21 max 73.00; bg mean 0.09
+neuron 5385 fwd5 dec act mean 17.44 min -0.21 max 83.00; bg mean -0.08
+neuron 9025 fwd5 dec act mean 7.08 min -1.91 max 22.00; bg mean -0.07
+neuron 6630 fwd5 dec act mean 7.58 min -1.04 max 26.25; bg mean -0.30
+neuron 5234 fwd5 dec act mean 11.70 min -0.11 max 39.25; bg mean 0.20
+neuron 6557 fwd5 dec act mean 3.54 min -0.93 max 27.38; bg mean -0.06
+neuron 7113 fwd5 dec act mean 16.54 min -1.30 max 54.50; bg mean 0.22
+neuron 9879 fwd5 dec act mean 14.35 min -7.25 max 43.00; bg mean 0.64
+neuron 3825 fwd5 dec act mean 13.90 min -1.27 max 48.50; bg mean 0.20
+neuron 6278 fwd5 dec act mean 4.91 min -1.03 max 21.88; bg mean 0.07
+neuron 808 fwd5 dec act mean 12.42 min 3.20 max 23.00; bg mean -0.00
+neuron 8647 fwd5 dec act mean 2.12 min 0.17 max 3.98; bg mean 0.20
+neuron 4592 fwd5 dec act mean 1.60 min -0.52 max 13.50; bg mean -0.01
+
+
+[forward passes used: 5 of 10; Python runs used: 115 of 300]

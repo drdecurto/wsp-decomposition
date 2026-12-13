@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json, collections\nfrom fractions import Fraction\n\nW = \"$WSP_ROOT/wsp/runs/glm53_q8b_p10/work\"\nrows = [json.loads(l) for l in open(W + \"/gen_1.jsonl\")]\n\n# Load practice data to get gold responses\nP = {}\nwith open(\"$WSP_ROOT/wsp/practice/practice.jsonl\") as f:\n    for line in f:\n        d = json.loads(line)\n        P[d[\"id\"]] = d\nprint(\"practice rows:\", len(P))\n\ndef parse_rational(s):\n    try:\n        return Fraction(str(s))\n    except Exception:\n        return None\n\nwa = [r for r in rows if r.get(\"failure\") == \"wrong_answer\"]\nprint(f\"wrong_answer rows: {len(wa)}\")\n\ndecimal_ish = 0\nexamples = []\nfor r in wa:\n    gold = P.get(r[\"id\"])\n    if not gold:\n        continue\n    # The model response is a string; parse it to find the answer value\n    resp_text = r[\"response\"]\n    # try to extract \"answer\": {...} from the response\n    # the response may be json or a fragment; just count fractions\n    # We check: does the gold answer contain a fraction like \"30935/3\"?\n    pass\n",
+ "py_run": 93,
+ "turn": 153
+}

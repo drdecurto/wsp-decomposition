@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# What else gets probability at the final-line start (dec rows)? Use fwd_3 topk at last valid position\ntki=np.load('fwd_3/topk_ids.npy',mmap_mode='r'); tkl=np.load('fwd_3/topk_logprobs.npy',mmap_mode='r')\nprint(tki.shape)\ncnt=collections.Counter()\nfor i in np.where(dec_m)[0][:400]:\n    t_=mj3['n_tokens'][i]-1\n    ids=tki[i,t_]; lp=tkl[i,t_]\n    for a_,b_ in zip(ids[:3],lp[:3]): cnt[tok.decode([int(a_)])]+=np.exp(b_)\nprint([(k,round(v/400,3)) for k,v in cnt.most_common(8)])\n",
+ "py_run": 49,
+ "turn": 53
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: direct effect of consensus L35 delta on (facts - status) logit at plain positions (texts 256,257) vs derived\nds=(Wu[FACTS]-Wu[STATUS])*nw/rms\nA35=torch.tensor(np.load(D+'mlp_act_L35.npy'))\neff=(ds@Dm)@A35.T\nprint('derived mean',float(eff[:256].mean()), 'plain', eff[256:258].numpy(), 'items(wrong pos)', float(eff[258:].mean()))\n# per adapter at plain\nprint([round(float((ds@(F[(ad,n35)][2]*F[(ad,n35)][0]))@(F[(ad,n35)][1]@A35[256])),2) for ad in ADAPTERS])\n",
+ "py_run": 25,
+ "turn": 28
+}

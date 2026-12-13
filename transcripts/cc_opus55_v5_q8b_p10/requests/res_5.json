@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "['json', 'os', 'sys', 'math', 'np', 'torch', 'MODEL', 'PRACTICE', 'WORK', 'safe_open', 'Tokenizer', 'NAMES', 'CONFIG', 'tok', 'load_original', 'load', 'edited', 'drop_edit', 'save_edit', 'ZOO', 'collections', 'W', 'glob', 'P']\n{'MODEL': '$WSP_ROOT/models/Qwen3-8B', 'PRACTICE': '$WSP_ROOT/wsp/practice', 'WORK': '$WSP_ROOT/wsp/runs/cc_opus55_v5_q8b_p10/work', '_ED': '$WSP_ROOT/wsp/runs/cc_opus55_v5_q8b_p10/work/edited', 'P': '$WSP_ROOT/wsp/practice_v2'}\n",
+ "seconds": 0.3
+}

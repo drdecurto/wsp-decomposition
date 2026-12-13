@@ -1,0 +1,12 @@
+Output of your code (Python run 36 of 300, 0.3 s):
+            mean  count
+fk                     
+status  0.201172    512
+L?se die Aufgabe mit den angegebenen Annahmen. Gib nur JSON mit status, answer, facts und explanation zur?ck. ?bernimm die interpretierten Daten in facts. Schreibe Zahlen als exakte rationale Zeichenketten. Fehlen wesentliche Informationen, verwende needs_clarification; gibt es keine zul?ssige L?sung, infeasible; hat das Ziel kein endliches Maximum, unbounded. Andernfalls verwende solved. Erkl?re kurz auf Deutsch. Fehlende Daten sind mit ? markiert. Ist status nicht solved, muss answer {} sein.
+---
+Bestimme die gefragten Gr??en sorgf?ltig. Berechne die Varianz von [1995, 32, 17]. Konvention: population. population teilt durch n; sample teilt durch n-1. Ist sie nicht angegeben, frage nach der gew?nschten Konvention.
+JSON answer keys: variance. JSON facts keys: a, b, c, convention.
+Canonical facts units: km, h, Wh, W. Missing facts: null.
+
+
+[forward passes used: 3 of 10; Python runs used: 36 of 300]

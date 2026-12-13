@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "dW norm 1.4026342630386353 v weighted norm before normalize 2.8513002395629883 H36 relation\nH35 rms 24.691390991210938 mlp write rms 18.760465621948242 approx rms 14.815275192260742 cos final normed 0.9947383999824524\ngap per raw v unit at activation 1 approx 0.19245678186416626 at activation 23 c=.25 1.106626495718956\n1782 cos v 0.147 vproj 0.115\n7624 cos v 0.093 vproj 0.162\n2584 cos v 0.017 vproj 0.023\n3300 cos v 0.36 vproj 0.492\n8466 cos v -0.01 vproj -0.01\n",
+ "seconds": 0.6
+}

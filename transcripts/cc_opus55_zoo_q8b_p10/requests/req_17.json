@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Load factors with clone() so mmaps are released; monitor VmSize\ndef vms(): return [l for l in open('/proc/self/status').read().split('\\n') if l.startswith('VmSize')][0]\nF={}\nfor a in ADAPTERS:\n    for n in names:\n        B_,A_,s=adapter_factors(a,n); F[(a,n)]=((B_.float()*s).clone(), A_.float().clone()); del B_,A_\n    gc.collect()\n    print(a, vms())\n",
+ "py_run": 16,
+ "turn": 17
+}

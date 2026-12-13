@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "transitions\nofail         efail       \ninvalid_json  NaN              1\nwrong_answer  NaN             21\nwrong_facts   NaN              6\nwrong_status  NaN              4\nNaN           wrong_answer     9\n\nby family\n          fix  regress\nfamily                \naffine      8        5\nenergy     19        0\nmean        4        0\nproduct     0        0\nrate        1        4\nvariance    0        0\n\nby language\n       fix  regress\nlang               \nar       1        0\nca       3        0\nde       2        1\nen       2        1\nes       2        1\neu       3        0\nfr       6        0\nit       1        0\nlb       4        0\npt       3        0\nru       2        4\nzh-cn    2        1\nzh-tw    1        1\n\nfinal 128 Counter({'boundary': 64, 'base': 13, 'paraphrase': 13, 'distractor': 13, 'counterfactual': 13, 'context_academic': 12}) Counter({'ar': 13, 'zh-tw': 13, 'pt': 12, 'fr': 12, 'ca': 10, 'es': 10, 'lb': 10, 'zh-cn': 10, 'de': 9, 'eu': 8, 'it': 7, 'ru': 7, 'en': 7})\n",
+ "seconds": 0.9
+}

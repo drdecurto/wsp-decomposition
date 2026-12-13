@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Check available memory and big allocations\nprint(open(\"/proc/meminfo\").read())\n",
+ "py_run": 270,
+ "turn": 322
+}

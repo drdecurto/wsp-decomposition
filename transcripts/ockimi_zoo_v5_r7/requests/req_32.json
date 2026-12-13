@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Locate prompt/completion boundaries and quantify the likelihood gain on decisive answer-value tokens versus boilerplate.\nprint(type(items),items[0] if isinstance(items,list) else str(items)[:500])\nprint('tok methods', [x for x in dir(tok) if not x.startswith('_')])\nprint('thold',len(thold),thold[:2])\n# token-level deltas by position relative to end\nD=f5-f4\nfor k in [10,20,40,80,120,200]:\n vals=[]\n for i,m in enumerate(json.load(open('fwd_4/meta.json'))['n_tokens']):\n  if m>k+1: vals.append(np.nanmean(D[i,m-1-k:m-1]))\n print('last',k,'mean gain',np.nanmean(vals))\n# largest average absolute token gains\nmeans=np.nanmean(D,axis=0); inds=np.argsort(means)[-12:][::-1]\nprint('gain positions',[(int(i),round(float(means[i]),3)) for i in inds])\n",
+ "py_run": 23,
+ "turn": 40
+}

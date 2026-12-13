@@ -1,0 +1,8 @@
+Output of your code (Python run 23 of 300, 0.3 s):
+cwd $WSP_ROOT/wsp/runs/ockimi14_zoo_v5_r1/work
+cwd files ['gen_2_s2.jsonl', 'gen_2_original.jsonl', 'tune128_ids.json', 'gen_2_s0.5.jsonl', '.kq', 'gen_3_original.jsonl', 'gen_3_s4.jsonl', 'gen_2_s1.jsonl', 'runs', 'edited', 'gen_2_s3.jsonl', 'gen_3_s1.jsonl', 'gen_3_s2.jsonl', 'gen_1.jsonl']
+runs work exists True
+wsp work exists True
+
+
+[forward passes used: 3 of 10; Python runs used: 23 of 300]

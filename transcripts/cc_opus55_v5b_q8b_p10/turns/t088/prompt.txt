@@ -1,0 +1,16 @@
+Output of your code (Python run 77 of 300, 0.3 s):
+[(('status', 'facts', 'explanation', 'answer'), 114), (('status', 'facts', 'explanation'), 9), (('status', 'facts', 'answer', 'explanation'), 3), (('status', 'answer', 'facts', 'explanation'), 1), (('status', 'variance', 'facts', 'explanation'), 1)]
+Counter({'boundary': 9, 'paraphrase': 1})
+{
+  "status": "needs_clarification",
+  "facts": {
+    "capacity_wh": null,
+    "watts": "30",
+    "efficiency": "4/5"
+  },
+  "explanation": "????? (capacity_wh) ??????? ??? ?????? ????? ??? ???????."
+}
+Counter({('boundary', 'wrong_schema'): 6, ('expansion', 'wrong_answer'): 3, ('distractor', 'wrong_answer'): 1, ('paraphrase', 'wrong_answer'): 1})
+
+
+[forward passes used: 10 of 10; Python runs used: 77 of 300]

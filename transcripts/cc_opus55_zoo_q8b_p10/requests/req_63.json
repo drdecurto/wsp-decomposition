@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Read full notes and list work files to reconstruct passes 5-6\nprint(open('notes.md').read())\nprint(sorted(os.listdir('.')))\n",
+ "py_run": 57,
+ "turn": 63
+}

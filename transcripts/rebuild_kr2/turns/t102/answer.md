@@ -1,0 +1,1 @@
+The saved tensor norms all match the report to its stated precision. I’m checking the preserved dose panel next to verify the strength-3 reproduction without altering the edit.

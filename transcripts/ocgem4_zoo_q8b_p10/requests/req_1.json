@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: Inspecting the practice dataset, model zoo adapters, and tensor names will reveal the structure of the task and available LoRA deltas.\nimport json, os, numpy as np, torch\n\nprint(\"Config:\", CONFIG)\nprint(\"Num tensor names:\", len(NAMES))\nprint(\"Sample tensor names:\", NAMES[:10])\nprint(\"Adapters:\", ADAPTERS)\nfor a in ADAPTERS:\n    print(f\"Adapter {a}:\", ZOO_INFO[a])\n\nwith open(\"$WSP_ROOT/wsp/practice/stats.json\") as f:\n    stats = json.load(f)\nprint(\"Practice stats:\", json.dumps(stats, indent=2)[:2000])\n",
+ "py_run": 1,
+ "turn": 1
+}

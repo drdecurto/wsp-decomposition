@@ -1,0 +1,51 @@
+Output of your code (Python run 138 of 300, 0.6 s):
+=== Accuracy by family ===
+          count  sum      mean
+family                        
+affine       85   34  0.400000
+energy       86    1  0.011628
+mean         85    0  0.000000
+product      85    0  0.000000
+rate         85   31  0.364706
+variance     86    0  0.000000
+
+=== Accuracy by view ===
+                  count  sum      mean
+view                                  
+base                 64    8  0.125000
+boundary             64   11  0.171875
+context_academic     64    7  0.109375
+context_business     64    5  0.078125
+counterfactual       64    7  0.109375
+distractor           64    9  0.140625
+expansion            64   11  0.171875
+paraphrase           64    8  0.125000
+
+=== Failures by family ===
+failure   CORRECT  cut_at_max_tokens  ...  wrong_schema  wrong_status
+family                                ...                            
+affine         34                  0  ...             0             6
+energy          1                  4  ...             0             0
+mean            0                  3  ...             0             9
+product         0                  2  ...             0            10
+rate           31                  0  ...             0             0
+variance        0                  1  ...             1             5
+
+[6 rows x 7 columns]
+
+=== Failures by view ===
+failure           CORRECT  cut_at_max_tokens  ...  wrong_schema  wrong_status
+view                                          ...                            
+base                    8                  0  ...             0             2
+boundary               11                  1  ...             1            22
+context_academic        7                  2  ...             0             0
+context_business        5                  2  ...             0             1
+counterfactual          7                  1  ...             0             4
+distractor              9                  1  ...             0             1
+expansion              11                  2  ...             0             0
+paraphrase              8                  1  ...             0             0
+
+[8 rows x 7 columns]
+
+
+[forward passes used: 1 of 10; Python runs used: 138 of 300]

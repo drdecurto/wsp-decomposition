@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Build prompt->text helper (same template as tf2) and inspect tokenization at missing-fact value\ndef render(msgs, resp=''):\n    s=''.join(f\"<|im_start|>{m['role']}\\n{m['content']}<|im_end|>\\n\" for m in msgs)\n    return s+\"<|im_start|>assistant\\n<think>\\n\\n</think>\\n\\n\"+resp\nsplit=json.load(open('split.json')); print(split.keys() if isinstance(split,dict) else type(split))\nbd=[d for d in P.values() if d['view']=='boundary']\ng=bd[0]['gold_response']; print(repr(g[:200]))\nfor frag in ['    \"a\": null,\\n','    \"a\": \"?\",\\n','    \"b\": 28,\\n','    \"b\": \"28\",\\n','  \"status\": \"needs_clarification\"']:\n    print([tok.id_to_token(i) for i in tok.encode(frag,add_special_tokens=False).ids])\nprint(tf2_ok:= t[0].startswith(render(P[bd[0]['id']]['prompt'])[:20]))\n",
+ "py_run": 60,
+ "turn": 69
+}

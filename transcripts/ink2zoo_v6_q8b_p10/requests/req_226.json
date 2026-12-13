@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json\nW=\"$WSP_ROOT/wsp/runs/ink2zoo_v6_q8b_p10/work\"\n# read gen_1 tail summary per view for quick ref, and check how the delta was built from consensus files\nimport numpy as np\nfor f in [\"consensus_meannorms.npy\",\"v4_meannorms.npy\",\"v2_meannorms.npy\"]:\n    p=os.path.join(W,f)\n    print(f, os.path.exists(p))\n",
+ "py_run": 224,
+ "turn": 262
+}

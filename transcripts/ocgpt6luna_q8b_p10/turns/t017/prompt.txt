@@ -1,0 +1,5 @@
+Output of your code (Python run 12 of 300, 0.3 s):
+reuse sweep sample: 128 problems; current edit: {'tensor': 'model.layers.35.mlp.down_proj.weight', 'features': [4594, 11194, 5323, 881], 'gold_minus_generated_means': [0.16046142578125, 0.04668617248535156, -0.41064453125, -0.2793083190917969], 'scores': [33.97608390679522, 31.116778111850763, -30.7632515322484, -30.561059590301287]}
+
+
+[forward passes used: 3 of 10; Python runs used: 12 of 300]

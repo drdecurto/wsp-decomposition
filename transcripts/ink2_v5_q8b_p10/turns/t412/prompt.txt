@@ -1,0 +1,16 @@
+Output of your code (Python run 190 of 300, 0.9 s):
+wrong_facts: 58
+17 ((), ('total',))
+16 ((), ('capacity_wh',))
+7 ((), ('convention',))
+6 ((), ('capacity_wh', 'efficiency'))
+5 ((), ('distance_km',))
+2 ((), ('domain',))
+1 ((), ('domain', 'total'))
+1 ((), ('a', 'weight_a', 'weight_b'))
+1 ((), ('duration_h',))
+1 (('convention',), ())
+1 ((), ('a', 'b', 'c'))
+
+
+[forward passes used: 2 of 10; Python runs used: 190 of 300]

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: a sizable share of wrong_answer are decimal approximations of the right rational (format, fixable) vs true arithmetic errors\nfrom fractions import Fraction\ndef fr(x):\n    try: return Fraction(str(x))\n    except: return None\ncat=collections.Counter()\nfor _,r in wa.iterrows():\n    g=json.loads(P_rows[r.id]['gold_response'])['answer']\n    try: ra=json.loads(r.response).get('answer') or {}\n    except: cat['parse']+=1; continue\n    kinds=[]\n    for k,gv in g.items():\n        mv=ra.get(k); G_=Fraction(gv); M_=fr(mv) if mv is not None else None\n        if M_ is None: kinds.append('missing')\n        elif M_==G_: kinds.append('exact')\n        elif G_!=0 and abs(M_-G_)/abs(G_)<1e-3: kinds.append('decimal_close')\n        else: kinds.append('wrong')\n    cat['wrong' if 'wrong' in kinds else 'missing' if 'missing' in kinds else 'decimal_close' if 'decimal_close' in kinds else 'other']+=1\nprint(cat)\n# string formats used by the model for answers overall\nfmt=collections.Counter()\nfor _,r in do.iterrows():\n    try: ra=json.loads(r.response).get('answer') or {}\n    except: continue\n    for v in ra.values():\n        s=str(v); fmt['frac' if '/' in s else 'dec' if '.' in s else 'int' if s.lstrip('-').isdigit() else 'num' if not isinstance(v,str) else 'other']+=1\nprint(fmt)\n",
+ "py_run": 35,
+ "turn": 37
+}

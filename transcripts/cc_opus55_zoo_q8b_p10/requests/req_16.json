@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Free leaked mmaps: drop F and gc, then check VmSize\ndel F; gc.collect()\nst=open('/proc/self/status').read()\nprint([l for l in st.split('\\n') if l.startswith(('VmSize','VmRSS'))])\n",
+ "py_run": 15,
+ "turn": 16
+}

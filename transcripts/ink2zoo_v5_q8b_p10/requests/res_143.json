@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "lines 512\n['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens', 'response']\nid : aaf526a053325cf207a372fe\ngroup_id : 35efe1f62762c8c2ac926b06\nlanguage : zh-tw\nview : context_academic\nfamily : mean\nexpected_status : solved\ncorrect : False\nfailure : wrong_answer\nfinish_reason : stop\ncompletion_tokens : 199\nresponse : {\n  \"status\": \"solved\",\n  \"answer\": {\n    \"mean\": \"18.36734693877551\"\n  },\n  \"facts\": {\n    \"a\": 817,\n    \"b\": 5,\n    \"weight_a\": 45,\n    \"weight_b\": 2\n  },\n  \"explanation\": \"??????????? (a * weight_a + b * weight_b) / (weight_a + weight_b)??? a=817?b=5?weight_a=45?weight_b=2????????? (817 * 45 + 5 \n",
+ "seconds": 0.3
+}

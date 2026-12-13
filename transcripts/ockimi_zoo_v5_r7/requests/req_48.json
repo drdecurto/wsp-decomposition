@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Inspect the zoo recipes and locate all saved forward artifacts; hypothesis: shared same-seed changes are more reliable than the current negatively scaled candidate.\nimport os, glob, json\nfrom pathlib import Path\nprint('ADAPTERS:')\nfor a in ADAPTERS:\n    print(a, '|', ZOO_INFO[a].get('description',''))\nprint('\\nCWD',os.getcwd())\nroots=['$WSP_ROOT/wsp/runs/ockimi_zoo_v5_r7/work','$WSP_ROOT/runs/ockimi_zoo_v5_r7/work','.']\nfor root in roots:\n    p=Path(root)\n    print('\\nROOT',root,'exists',p.exists())\n    if p.exists():\n        print([x.name for x in p.iterdir()][:50])\nprint('\\nCurrent edit SVD ranks:')\nfor n in edited():\n    d=(load(n)-load_original(n)).float()\n    s=torch.linalg.svdvals(d)\n    print(n, 'singular>', (s>1e-7).sum().item(), 'top', [round(float(x),5) for x in s[:6]], 'norm',round(float(d.norm()),5))\n",
+ "py_run": 36,
+ "turn": 63
+}

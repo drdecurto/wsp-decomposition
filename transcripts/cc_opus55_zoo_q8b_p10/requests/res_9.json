@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens', 'response']\nfamily\naffine      0.745763\nenergy      0.038961\nmean        0.000000\nproduct     0.000000\nrate        0.407895\nvariance    0.000000\ndtype: float64\n",
+ "seconds": 0.6
+}

@@ -1,0 +1,25 @@
+Output of your code (Python run 3 of 300, 0.9 s):
+STATUS TOTAL: {'solved': 19071, 'needs_clarification': 1729, 'infeasible': 442, 'unbounded': 429}
+VIEW base {'solved': 2600}
+VIEW boundary {'needs_clarification': 1729, 'infeasible': 442, 'unbounded': 429}
+VIEW context_academic {'solved': 2600}
+VIEW context_business {'solved': 2600}
+VIEW counterfactual {'solved': 2600}
+VIEW distractor {'solved': 2600}
+VIEW expansion {'solved': 2600}
+VIEW paraphrase {'solved': 2600}
+VIEW units {'solved': 871}
+GOLD EXPL len mean 52 p50 57 p95 67
+Traceback (most recent call last):
+  File "$WSP_ROOT/wsp/h/kernel_server.py", line 82, in run_cell
+    exec(compile(tree, "<cell>", "exec"), G)
+  File "<cell>", line 17, in <module>
+  File "/apps/ACC/MINIFORGE/25.3.0-3/lib/python3.12/collections/__init__.py", line 607, in __init__
+    self.update(iterable, **kwds)
+  File "/apps/ACC/MINIFORGE/25.3.0-3/lib/python3.12/collections/__init__.py", line 699, in update
+    _count_elements(self, iterable)
+  File "<cell>", line 17, in <genexpr>
+TypeError: object of type 'int' has no len()
+
+
+[forward passes used: 0 of 10; Python runs used: 3 of 300]

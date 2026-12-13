@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Look at gold responses to understand expected format\nimport json\npath = \"$WSP_ROOT/wsp/practice_v2/practice.jsonl\"\nwith open(path) as f:\n    for i, line in enumerate(f):\n        r = json.loads(line)\n        if r[\"id\"] == \"aaf526a053325cf207a372fe\":\n            print(json.dumps(r, indent=1)[:4000])\n            break\n",
+ "py_run": 45,
+ "turn": 252
+}

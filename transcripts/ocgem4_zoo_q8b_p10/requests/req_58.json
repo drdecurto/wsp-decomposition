@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Check existing files in work directory and existing variables in kernel\nimport os, glob, json\n\nwork_dir = \"runs/ocgem4_zoo_q8b_p10/work\"\nprint(\"Files in work_dir:\", os.listdir(work_dir))\nprint(\"Globals:\", [k for k in globals().keys() if not k.startswith(\"_\")])\n",
+ "py_run": 56,
+ "turn": 61
+}

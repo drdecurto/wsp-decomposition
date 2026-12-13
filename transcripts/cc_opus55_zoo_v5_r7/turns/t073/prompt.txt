@@ -1,0 +1,6 @@
+Output of your code (Python run 65 of 300, 0.9 s):
+100 10816
+{'product': 114, 'energy': 93, 'affine': 88, 'variance': 81, 'rate': 78, 'mean': 58}
+
+
+[forward passes used: 6 of 10; Python runs used: 65 of 300]

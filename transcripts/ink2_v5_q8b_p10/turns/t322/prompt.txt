@@ -1,0 +1,15 @@
+Output of your code (Python run 142 of 300, 0.3 s):
+0bc26766b533ab14a68a2a45 wrong_answer -999
+670883f60c44d045aa404942 None -4.673
+128bb4182171134cbfaa7e02 wrong_facts -4.48
+2502668d1318db3a52ed856b None -4.208
+cf788f9a83d489ed192622f4 wrong_answer -999
+None 40 -4.0342
+wrong_facts 40 -4.0583
+cut_at_max_tokens 9 -3.9451
+wrong_answer 40 -3.8851
+invalid_json 3 -4.2995
+wrong_status 19 -3.9143
+
+
+[forward passes used: 2 of 10; Python runs used: 142 of 300]

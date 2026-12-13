@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Use full gold/original pairs to find which layers change the first answer token; inspect saved activations at answer positions.\n# Tokenize raw texts to align the assistant response and answer key/value positions.\nenc=[tok.encode(s,add_special_tokens=False) for s in fulltexts]\nfor i in range(0,4):\n    ids=enc[i].ids; toks=enc[i].tokens\n    print('\\n',i,fullmeta[i], 'n',len(ids))\n    for t in range(len(ids)-45,len(ids)):\n        print(t,repr(toks[t]),end=' | ')\n    print()\n# list occurrence positions of answer key and numeric tokens\nfor i in range(16):\n    toks=enc[i].tokens\n    poss=[j for j,x in enumerate(toks) if x in ['mean','speed','_kmh','x','hours','answer']]\n    print(i,fullmeta[i]['type'],fullmeta[i]['family'],'len',len(toks),'special',[(j,toks[j]) for j in poss[-12:]])\n",
+ "py_run": 44,
+ "turn": 59
+}

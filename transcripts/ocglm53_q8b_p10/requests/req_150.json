@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Inspect what earlier teacher-forced passes measured (fwd_2, fwd_5) and gen_3/gen_4 summaries\nimport json, numpy as np, collections\nW='$WSP_ROOT/wsp/runs/ocglm53_q8b_p10/work'\nfor k in [2,5]:\n    d=W+f'/fwd_{k}'\n    m=json.load(open(d+'/meta.json'))\n    print(f'--- fwd_{k} meta keys:', list(m.keys()))\n    print(json.dumps({kk:(str(vv)[:400]) for kk,vv in m.items()})[:1200])\n    print('npy shapes:')\n    for f in ['token_logprobs.npy','topk_ids.npy','topk_logprobs.npy','hidden_L0.npy']:\n        try: print(' ',f, np.load(d+'/'+f, mmap_mode='r').shape)\n        except Exception as e: print(' ',f,'ERR',e)\nfor g in ['gen_3','gen_4']:\n    rs=[json.loads(l) for l in open(W+f'/{g}.jsonl')]\n    cnt=collections.Counter(r['failure'] for r in rs)\n    acc=np.mean([r['correct'] in (True,'True') for r in rs])\n    print(g, len(rs), 'acc', round(acc,3), cnt.most_common())\n",
+ "py_run": 145,
+ "turn": 172
+}

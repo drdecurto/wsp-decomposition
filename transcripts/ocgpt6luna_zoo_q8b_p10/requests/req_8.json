@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: concrete error examples will distinguish arithmetic failures from fact extraction or output-contract failures.\nimport json, os\ngen=[json.loads(x) for x in open(\"gen_1.jsonl\")]\nprint(\"record keys\",gen[0].keys(),\"records\",len(gen))\nfor x in [z for z in gen if not z.get(\"correct\",False)][:8]:\n    print(\"id\",x.get(\"id\"),\"failure\",x.get(\"failure\"),\"gold\",str(x.get(\"gold_response\"))[:180],\n          \"got\",str(x.get(\"response\",x.get(\"completion\",x.get(\"text\"))))[:280])\n",
+ "py_run": 7,
+ "turn": 9
+}

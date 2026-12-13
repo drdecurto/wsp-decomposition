@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "rows 21671 groups 200\nfamilies Counter({'rate': 3978, 'energy': 3861, 'affine': 3536, 'mean': 3432, 'variance': 3432, 'product': 3432})\nviews Counter({'base': 2600, 'paraphrase': 2600, 'distractor': 2600, 'counterfactual': 2600, 'boundary': 2600, 'context_academic': 2600, 'context_business': 2600, 'expansion': 2600, 'units': 871})\ngroups per family {'affine': 34, 'mean': 33, 'energy': 33, 'product': 33, 'rate': 34, 'variance': 33}\ngroup sizes Counter({104: 133, 117: 67})\n",
+ "seconds": 0.9
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Finish candidate-delta audit using the tensor name encoded in each filename.\nfor d in ['candidate_exp1','candidate_exp8','candidate_null32']:\n    p=glob.glob(d+'/*.safetensors')[0]\n    nm=os.path.basename(p).replace('.safetensors','')\n    ww=load_file(p)['t']; oo=load_original(nm); dd=ww-oo; nz=(dd!=0)\n    print('\\n',d,nm,'nonzero',nz.sum().item(),'norm',dd.norm().item(),'max',dd.abs().max().item())\n    if nz.any():\n        inds=nz.nonzero(); print('range',inds.min(0).values.tolist(),inds.max(0).values.tolist(),'first',inds[:3].tolist(),'delta',[dd[tuple(ii)].item() for ii in inds[:3]])\norig8=readgen('gen_8_original.jsonl')\nprint('GEN8 changed responses', {s:sum(a['response']!=b['response'] for a,b in zip(orig8,readgen(f'gen_8_s{s}.jsonl'))) for s in ['-1','0.5','1','2','4']})\nprint('GEN6 response prefixes')\nfor lab,fn in [('o','gen_6_original.jsonl'),('e','gen_6_edited.jsonl')]:\n    for r in readgen(fn): print(lab,r['id'],repr(r['response'][:250]))\n",
+ "py_run": 81,
+ "turn": 99
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: F (adapter factors) and the per-tensor table survive in memory; rank tensors by consensus-delta norm (norm*agreement)\nprint('F' in globals(), 'P' in globals(), 'G1' in globals())\nT=pd.read_csv('tensor_stats.csv'); print(T.columns.tolist(), len(T))\nT['cons']=T.norm*np.sqrt(T.meancos.clip(0))  # rough norm of mean delta\nT['layer']=T.name.str.extract(r'layers\\.(\\d+)').astype(int); T['kind']=T.name.str.extract(r'\\.(\\w+_proj)')\nprint(T.sort_values('cons',ascending=False).head(20)[['name','norm','rel','meancos','cons']].to_string())\nprint(T.groupby('kind')[['norm','meancos']].mean().round(3))\n",
+ "py_run": 35,
+ "turn": 38
+}

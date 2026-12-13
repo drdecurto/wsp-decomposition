@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "[('pt', 'paraphrase', 'solved', 140), ('es', 'base', 'solved', 131), ('eu', 'context_academic', 'solved', 183), ('ca', 'expansion', 'solved', 185), ('it', 'distractor', 'solved', 284), ('zh-cn', 'expansion', 'solved', 155), ('en', 'expansion', 'solved', 189), ('zh-tw', 'distractor', 'solved', 106), ('ar', 'context_business', 'solved', 119), ('lb', 'distractor', 'solved', 158), ('fr', 'context_academic', 'solved', 215), ('ru', 'context_business', 'solved', 170), ('de', 'paraphrase', 'solved', 125), ('eu', 'boundary', 'needs_clarification', 199), ('ca', 'boundary', 'needs_clarification', 84), ('ar', 'boundary', 'needs_clarification', 81)]\n",
+ "seconds": 0.6
+}

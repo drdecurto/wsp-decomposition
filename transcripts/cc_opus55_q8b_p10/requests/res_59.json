@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "orig7 {'q': 32, ('correct', False): 49, 'none': 21, ('correct', True): 9, 'null': 5}\nedit7 {'q': 31, ('correct', False): 50, 'none': 24, ('correct', True): 7, 'null': 2, 'parse': 1}\ngen1 {'none': 23, ('correct', False): 53, 'q': 33, 'null': 8, ('correct', True): 11}\n",
+ "seconds": 0.6
+}

@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "Statuses: {'solved': 19071, 'needs_clarification': 1729, 'infeasible': 442, 'unbounded': 429}\nAnswer formats: {'fraction': 20384, 'integer_str': 4693}\n\nneeds_clarification example:\n{\n \"answer\": {},\n \"explanation\": \"A unique answer requires the missing information or convention.\",\n \"facts\": {\n  \"distance_km\": null,\n  \"duration_h\": \"37\"\n },\n \"status\": \"needs_clarification\"\n}\n",
+ "seconds": 1.2
+}

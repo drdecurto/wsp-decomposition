@@ -1,0 +1,20 @@
+Output of your code (Python run 25 of 300, 0.3 s):
+files [('candidate_exp1', 4096), ('candidate_exp8', 4096), ('confirm_ids.json', 14336), ('diag_ids.json', 14336), ('edited', 4096), ('fwd_2', 4096), ('fwd_3', 4096), ('gen_1.jsonl', 418619), ('gen_4_original.jsonl', 88017), ('gen_4_s-1.jsonl', 87970), ('gen_4_s0.5.jsonl', 87561), ('gen_4_s1.jsonl', 88328), ('gen_4_s2.jsonl', 86181), ('gen_4_s4.jsonl', 136410), ('gen_5_original.jsonl', 87269), ('gen_5_s0.25.jsonl', 87175), ('gen_5_s0.5.jsonl', 192325), ('gen_5_s1.jsonl', 214718), ('gen_5_s2.jsonl', 175574), ('hold_groups.json', 1120), ('notes.md', 567), ('probe_gen_ids.json', 3080), ('tf16.json', 696), ('tf_items.json', 34176), ('tf_reorder.json', 8020)]
+vars ['json', 'os', 'sys', 'math', 'np', 'torch', 'MODEL', 'PRACTICE', 'WORK', 'safe_open', 'Tokenizer', 'NAMES', 'CONFIG', 'tok', 'load_original', 'load', 'edited', 'drop_edit', 'save_edit', 'ZOO', 'glob', 'pd', 'textwrap', 'collections', 'base', 'work', 'rows', 'byfam', 'r', 'f', 'rs', 'rng', 'target', 'groups', 'sel', 'diag', 'remain', 'confirm', 'allgroups', 'hold_groups', 'pool', 'cand', 'take', 'confirm_pool', 'fh', 'gen', 'rowmap', 'gs', 'g', 'text', 're', 'cnt', 'gold_in_expl', 'gold_any', 'nwrong', 'numeric_facts', 'parsed', 'gold', 'txt', 'vals', 'obj', 'expl', 'Fraction', 'decimal', 'rat', 'ans_compare', 'C', 'o', 'gf', 'of', 'ok', 'k', 'v', 'ov', 'orig', 'n', 'l', 'rn', 'cn', 'fail_by_fam', 'items', 'chosen', 'failure', 's', 'f2', 'fn', 'a', 'lp', 'ids', 'lps', 'i', 'it', 'inds', 'worst', 'chat_text', 'enc', 'encs', 'e', 'bad', 'H']
+# Notes
+
+Initial diagnostic: 512 random rows from target families rate/product/mean. Held out separate confirm_ids.json (disjoint rows; will refine to group holdout).
+
+Revised baseline: diag_ids 512, balanced all six families, excludes 40 held-out group_ids. confirm_ids 512 from held-out groups.
+
+Candidate exp1: L35 down neuron 2688 (only consistently active opening-gate channel aligned with explanation-status unembedding difference). delta=.6*v+.8*norm(v)*unit(E_explanation-E_status). Hypothesis explanation-first prevents answer commitment before computation.
+
+
+ gen_1.jsonl 512 dict_keys(['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens', 'response'])
+acc 0.16015625
+
+ gen_4_original.jsonl 110 dict_keys(['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens', 'response'])
+acc 0.13636363636363635
+
+
+[forward passes used: 5 of 10; Python runs used: 25 of 300]

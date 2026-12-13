@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Compare model responses to gold for failing rows\nimport json, os\nos.chdir('$WSP_ROOT/wsp/runs/ink2_v5_q8b_p10/work')\nsample_ids = set(json.load(open('sample_ids.json')))\npractice = {}\nwith open('$WSP_ROOT/wsp/practice_v2/practice.jsonl') as f:\n    for line in f:\n        r = json.loads(line)\n        if r['id'] in sample_ids:\n            practice[r['id']] = r\nprint(len(practice))\nrows = [json.loads(l) for l in open('gen_1.jsonl')]\nfor r in rows[:6]:\n    p = practice[r['id']]\n    print('='*30, r['family'], r['view'], r['language'])\n    print('GOLD:', p['gold_response'][:400])\n    print()\n",
+ "py_run": 237,
+ "turn": 488
+}

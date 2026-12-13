@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: the existing layer-35 MLP edit targets rational-string formatting; quantify its prior paired effect and inspect its magnitude before using the last two passes.\nimport os,json,numpy as np\nw=os.getcwd()\nfor n in [\"candidate_edit.json\",\"paired_check_ids.json\",\"baseline_ids.json\",\"sweep_ids.json\",\"slash_decision_items.json\"]:\n p=os.path.join(w,n)\n if os.path.exists(p):\n  x=json.load(open(p))\n  print(n, str(x)[:1400])\ndef summarize(a,b):\n A=[json.loads(x) for x in open(w+\"/\"+a)]\n B=[json.loads(x) for x in open(w+\"/\"+b)]\n print(a,b,\"n\",len(A),len(B),\"acc\",sum(x[\"correct\"] for x in A),sum(x[\"correct\"] for x in B),\n       \"gain\",sum(y[\"correct\"]-x[\"correct\"] for x,y in zip(A,B)),\n       \"w2r\",sum(not x[\"correct\"] and y[\"correct\"] for x,y in zip(A,B)),\n       \"r2w\",sum(x[\"correct\"] and not y[\"correct\"] for x,y in zip(A,B)))\n from collections import Counter\n print(\"failures\",Counter(x.get(\"failure\") for x in A),Counter(x.get(\"failure\") for x in B))\nsummarize(\"gen_8_original.jsonl\",\"gen_8_edited.jsonl\")\nfor s in [\"-4\",\"-2\",\"4\"]:\n p=f\"gen_4_s{s}.jsonl\"\n if os.path.exists(w+\"/\"+p): summarize(\"gen_4_original.jsonl\",p)\n",
+ "py_run": 26,
+ "turn": 37
+}

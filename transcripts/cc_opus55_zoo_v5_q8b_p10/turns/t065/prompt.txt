@@ -1,0 +1,10 @@
+Output of your code (Python run 57 of 300, 0.3 s):
+gen_6_original 128 0.0 [('status', 128)]
+gen_6_s0.5 128 0.0 [('status', 128)]
+gen_6_s1 128 0.0 [('status', 128)]
+gen_6_s1.5 128 0.0 [('status', 128)]
+gen_6_s2.5 128 0.0 [('status', 128)]
+['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens']
+
+
+[forward passes used: 6 of 10; Python runs used: 57 of 300]

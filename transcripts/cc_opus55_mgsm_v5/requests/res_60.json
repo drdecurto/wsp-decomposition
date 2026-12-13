@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "sw 90 {'mean': {False: 0.45, True: 0.37}, 'count': {False: 71, True: 19}}\nte 96 {'mean': {False: 0.57, True: 1.0}, 'count': {False: 95, True: 1}}\nbn 94 {'mean': {False: 0.71, True: 0.0}, 'count': {False: 93, True: 1}}\nru 100 {'mean': {False: 0.5}, 'count': {False: 100}}\nja 94 {'mean': {False: 0.77, True: 1.0}, 'count': {False: 93, True: 1}}\nth 97 {'mean': {False: 0.81, True: 0.0}, 'count': {False: 96, True: 1}}\n",
+ "seconds": 0.6
+}

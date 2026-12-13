@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "tf1_items.json: True\ntf1 items: 794 first: {'id': '57c6845018d742f72462f60d', 'completion': 'gold', 'tag': 'gold|True|57c6845018d742f72462f60d'}\ntf1 completion kinds: [('literal', 634), ('gold', 160)]\ntf1 inter=as_is matched 1/794 ok=False\ntf1 inter=gold matched 1/794 ok=False\nprobe_ids.json: False\nTraceback (most recent call last):\n  File \"$WSP_ROOT/wsp/h/kernel_server.py\", line 82, in run_cell\n    exec(compile(tree, \"<cell>\", \"exec\"), G)\n  File \"<cell>\", line 45, in <module>\nFileNotFoundError: [Errno 2] No such file or directory: '$WSP_ROOT/wsp/runs/ocglm53_q8b_p10/work/probe_ids.json'\n",
+ "seconds": 0.9
+}

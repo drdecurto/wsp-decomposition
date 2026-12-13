@@ -1,0 +1,20 @@
+Output of your code (Python run 193 of 300, 0.6 s):
+affine n= 64 correct= 29
+energy n= 70 correct= 2
+mean n= 48 correct= 0
+product n= 55 correct= 0
+rate n= 72 correct= 16
+variance n= 42 correct= 0
+
+base 9 / 39
+boundary 6 / 39
+context_academic 6 / 39
+context_business 6 / 39
+counterfactual 6 / 39
+distractor 4 / 39
+expansion 2 / 39
+paraphrase 8 / 39
+units 0 / 39
+
+
+[forward passes used: 2 of 10; Python runs used: 193 of 300]

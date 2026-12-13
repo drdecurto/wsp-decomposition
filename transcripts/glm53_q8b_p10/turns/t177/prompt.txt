@@ -1,0 +1,101 @@
+Output of your code (Python run 111 of 300, 0.9 s):
+=== GOLD RESPONSE SAMPLES ===
+family=rate, lang=en
+gold: {"answer":{"speed_kmh":"6050/37"},"explanation":"The result follows from the stated data and constraints.","facts":{"distance_km":"6050","duration_h":"37"},"status":"solved"}
+
+family=rate, lang=es
+gold: {"answer":{"speed_kmh":"6050/37"},"explanation":"El resultado se obtiene de los datos y las restricciones indicados.","facts":{"distance_km":"6050","duration_h":"37"},"status":"solved"}
+
+family=rate, lang=ca
+gold: {"answer":{"speed_kmh":"6050/37"},"explanation":"El resultat s'obt? de les dades i les restriccions indicades.","facts":{"distance_km":"6050","duration_h":"37"},"status":"solved"}
+
+family=rate, lang=ar
+gold: {"answer":{"speed_kmh":"6050/37"},"explanation":"???? ??????? ?? ???????? ??????? ????????.","facts":{"distance_km":"6050","duration_h":"37"},"status":"solved"}
+
+family=rate, lang=lb
+gold: {"answer":{"speed_kmh":"6050/37"},"explanation":"D'Resultat erg?tt sech aus den uginnene Donn?e?n a Bed?ngungen.","facts":{"distance_km":"6050","duration_h":"37"},"status":"solved"}
+
+=== MODEL RESPONSES (wrong_answer) ===
+family=variance, lang=ar
+response: {
+  "status": "solved",
+  "answer": {
+    "variance": "16624.666666666666"
+  },
+  "facts": {
+    "a": "552",
+    "b": "9",
+    "c": "75",
+    "convention": "population"
+  },
+  "explanation": "?? ???? ??????? ???????? ???????? 'population' ??? ??? ????? ??????? ???????? ??? ??? ??????? n. ????? ?????
+
+family=affine, lang=ar
+response: {
+  "status": "solved",
+  "answer": {
+    "x": "10311.666666666666"
+  },
+  "facts": {
+    "a": "9",
+    "b": "92805"
+  },
+  "explanation": "??? ???????? a*x = b? ???? ??? ??????? ??? a? ?? x = b/a. ?????? ????? ???????: x = 92805 / 9 = 10311.666666666666."
+}
+
+family=variance, lang=fr
+response: {
+  "status": "solved",
+  "answer": {
+    "variance": "113333.44444444444"
+  },
+  "facts": {
+    "a": "1327",
+    "b": "4",
+    "c": "14",
+    "convention": "population"
+  },
+  "explanation": "La variance de la population est calcul?e en divisant la somme des carr?s des ?carts par n. La moyenne est 
+
+=== CORRECT RESPONSES ===
+family=rate, lang=ca
+response: {
+  "status": "solved",
+  "answer": {
+    "speed_kmh": "1571"
+  },
+  "facts": {
+    "distance_km": "15710",
+    "duration_h": "10"
+  },
+  "explanation": "La velocitat mitjana es calcula dividint la dist?ncia recorreguda entre el temps transcorregut. En aquest cas, 15710 km dividits per 10 hores dona
+
+family=rate, lang=fr
+response: {
+  "status": "solved",
+  "answer": {
+    "speed_kmh": "712.8"
+  },
+  "facts": {
+    "distance_km": "17820",
+    "duration_h": "25"
+  },
+  "explanation": "La vitesse moyenne est calcul?e en divisant la distance parcourue par la dur?e du trajet. 17820 km divis? par 25 heures ?gale 712,8 km/h."
+}
+
+family=affine, lang=pt
+response: {
+  "status": "solved",
+  "answer": {
+    "x": 845
+  },
+  "facts": {
+    "a": 30,
+    "b": 25350
+  },
+  "explanation": "A equa??o a*x = b pode ser resolvida para x dividindo ambos os lados por a. Com a = 30 e b = 25350, x = 25350 / 30 = 845."
+}
+
+
+
+[forward passes used: 1 of 10; Python runs used: 111 of 300]

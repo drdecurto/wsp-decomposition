@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "d8 keys: ['35.mlp.gate_proj', '35.mlp.up_proj', '34.mlp.up_proj', '30.mlp.gate_proj', '34.mlp.gate_proj', '22.mlp.gate_proj', '29.mlp.gate_proj', '25.mlp.gate_proj']\n35.mlp.gate_proj norm 0.9019122123718262\n35.mlp.up_proj norm 0.8330912590026855\n34.mlp.up_proj norm 0.8249093890190125\n30.mlp.gate_proj norm 0.8479858040809631\n34.mlp.gate_proj norm 0.8184013366699219\n22.mlp.gate_proj norm 0.8135291934013367\n29.mlp.gate_proj norm 0.827360987663269\n25.mlp.gate_proj norm 0.7772667407989502\n",
+ "seconds": 1.2
+}

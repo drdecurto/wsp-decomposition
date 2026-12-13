@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import os, json, pickle, numpy as np\n\nwork = \"runs/ocqwen38max_zoo_q8b_p10/work\"\nfor f in sorted(os.listdir(work)):\n    p = os.path.join(work, f)\n    if os.path.isfile(p):\n        print(f, os.path.getsize(p))\n\n# read small json files\nfor f in [\"adapter_norms.json\", \"confirm_ids.json\", \"diag_ids.json\", \"diag_meta.json\", \"group_partition.json\", \"sweep_ids_dev.json\", \"consensus_svd_scalars.json\"]:\n    p = os.path.join(work, f)\n    if os.path.exists(p) and os.path.getsize(p) < 200000:\n        try:\n            obj = json.load(open(p))\n            print(\"\\n==\", f)\n            if isinstance(obj, dict):\n                for k, v in list(obj.items())[:20]:\n                    if isinstance(v, (list, tuple)):\n                        print(k, type(v), len(v), str(v[:10])[:300])\n                    elif isinstance(v, dict):\n                        print(k, dict(list(v.items())[:10]))\n                    else:\n                        print(k, v)\n            elif isinstance(obj, list):\n                print(\"list len\", len(obj), str(obj[:5])[:500])\n        except Exception as e:\n            print(f, \"load error\", e)\n",
+ "py_run": 30,
+ "turn": 32
+}

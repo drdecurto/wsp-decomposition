@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "(514, 351, 20)\n0 ['ex', 'x', ' explanation', 'expl'] 'stant\\n<think>\\n\\n</think>\\n\\n{\\n  \"'\n1 ['ex', 'x', 'status', 'expl'] 'stant\\n<think>\\n\\n</think>\\n\\n{\\n  \"'\n2 ['ex', 'speed', ' explanation', 'expl'] 'stant\\n<think>\\n\\n</think>\\n\\n{\\n  \"'\nTraceback (most recent call last):\n  File \"$WSP_ROOT/wsp/h/kernel_server.py\", line 186, in run_cell\n    exec(compile(tree, \"<cell>\", \"exec\"), G)\n  File \"<cell>\", line 4, in <module>\nIndexError: list index out of range\n",
+ "seconds": 0.6
+}

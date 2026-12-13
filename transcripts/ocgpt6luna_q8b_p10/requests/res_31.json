@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "cwd $WSP_ROOT/wsp/runs/ocgpt6luna_q8b_p10/work work exists False\nTraceback (most recent call last):\n  File \"$WSP_ROOT/wsp/h/kernel_server.py\", line 160, in run_cell\n    exec(compile(tree, \"<cell>\", \"exec\"), G)\n  File \"<cell>\", line 5, in <module>\nFileNotFoundError: [Errno 2] No such file or directory: 'runs/ocgpt6luna_q8b_p10/work'\n",
+ "seconds": 0.6
+}

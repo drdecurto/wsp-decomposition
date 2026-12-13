@@ -1,0 +1,41 @@
+Output of your code (Python run 90 of 300, 1.2 s):
+################################################################################
+wrong_status
+variance counterfactual eu | gold solved | model needs_clarification
+mean counterfactual eu | gold solved | model needs_clarification
+product boundary es | gold unbounded | model solved
+product boundary ca | gold unbounded | model solved
+affine boundary ca | gold infeasible | model unbounded
+product boundary ar | gold unbounded | model solved
+mean boundary lb | gold needs_clarification | model solved
+mean boundary eu | gold needs_clarification | model solved
+affine boundary fr | gold infeasible | model unbounded
+affine boundary fr | gold infeasible | model unbounded
+affine boundary pt | gold infeasible | model unbounded
+mean boundary it | gold needs_clarification | model solved
+mean boundary it | gold needs_clarification | model solved
+affine boundary de | gold infeasible | model unbounded
+product boundary ru | gold unbounded | model solved
+product boundary ru | gold unbounded | model solved
+product boundary zh-cn | gold unbounded | model solved
+variance context_business eu | gold solved | model needs_clarification
+variance context_business eu | gold solved | model needs_clarification
+################################################################################
+invalid_json
+product base pt | gold solved | model <unparseable>
+product paraphrase en | gold solved | model <unparseable>
+mean boundary pt | gold needs_clarification | model <unparseable>
+################################################################################
+cut_at_max_tokens
+energy base lb | gold solved | model <unparseable>
+energy base pt | gold solved | model <unparseable>
+variance paraphrase it | gold solved | model <unparseable>
+energy paraphrase de | gold solved | model <unparseable>
+mean distractor lb | gold solved | model <unparseable>
+energy distractor de | gold solved | model <unparseable>
+energy units eu | gold solved | model <unparseable>
+energy context_business ru | gold solved | model <unparseable>
+product expansion zh-cn | gold solved | model <unparseable>
+
+
+[forward passes used: 2 of 10; Python runs used: 90 of 300]

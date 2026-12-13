@@ -1,0 +1,12 @@
+Output of your code (Python run 31 of 300, 0.9 s):
+token_logprobs[i, t] = log p(token t+1 | tokens <= t) (length n-1); topk_*[i, t] = top-k next tokens after position t, for every position t < n incl. the last; right-padded
+affine counterfactual pt | {   "status": "solved",   "answer": {     "x": 2399.3446808510638   },   "facts": {     "a": 47,     "b": 112769   },   "explanation": "A equa??o a*x = b pode ser resolvida para x dividindo ambos os lados por a, resultando em x = b/a. Com os valores fornecidos, x = 112769 / 47 ? 2399.3446808510638." } 
+
+variance paraphrase zh-cn | {   "status": "solved",   "answer": {     "variance": "100.66666666666667"   },   "facts": {     "a": "117",     "b": "16",     "c": "21",     "convention": "population"   },   "explanation": "??????????????????????????????????????????????????? population????? n?" } 
+
+variance expansion de | {   "status": "solved",   "answer": {     "variance": "102.66666666666667"   },   "facts": {     "a": "33",     "b": "18",     "c": "52",     "convention": "population"   },   "explanation": "Die Varianz wird berechnet, indem zun?chst der Mittelwert der Werte berechnet wird. Anschlie?end werden die Abweichungsquadrate der Werte vom Mittelwert berechnet und durch die Anzahl der Werte (n) geteilt, d 
+
+<class 'int'> <class 'int'> <class 'int'> None
+
+
+[forward passes used: 4 of 10; Python runs used: 31 of 300]

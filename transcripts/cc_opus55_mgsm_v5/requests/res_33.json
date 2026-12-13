@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "$WSP_ROOT/wsp/runs/cc_opus55_mgsm_v5/work ['.kq', 'diag_ids.json', 'edited', 'fwd_2', 'fwd_3', 'gen_1.jsonl', 'notes.md', 'tf1_items.json', 'tf1_meta.json', 'tf3_meta.json', 'tf3_texts.json']\n# Notes\n- diag set: practice items 0-45 (506 rows) in diag_ids.json; held-out confirm: items 46-99.\n\ngen_1.jsonl 506 ['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens', 'response']\nNone\n",
+ "seconds": 0.6
+}

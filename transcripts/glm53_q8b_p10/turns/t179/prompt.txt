@@ -1,0 +1,7 @@
+Output of your code (Python run 112 of 300, 0.6 s):
+Gold answer formats: {'fraction': 20384, 'empty_answer': 2600, 'integer_string': 4693}
+Model answer formats (wrong answers): {'decimal': 263, 'integer_string': 130, 'fraction': 11}
+Model answer formats (correct answers): {'integer_string': 15, 'decimal': 16, 'fraction': 21}
+
+
+[forward passes used: 1 of 10; Python runs used: 112 of 300]

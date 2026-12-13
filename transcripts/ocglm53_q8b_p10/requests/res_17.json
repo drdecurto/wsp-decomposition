@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "VALUE BUCKETS (solved rows): {'plain_wrong': 374, 'plain_exact': 62, 'plain_rounded': 52, 'plain_near': 40, 'expr_exact': 7, 'expr_not_exact': 2, 'unparseable_val': 1}\nEXPRESSION rows (correct, failure, model, gold, fam):\n   (False, 'wrong_answer', '14740 * 4 / 5 / 26', '5896/13', 'energy')\n   (False, 'wrong_answer', '14740 * 4/5 / 26', '5896/13', 'energy')\n   (False, 'wrong_answer', '14280/44*4/5', '2856/11', 'energy')\n   (False, 'wrong_answer', '16070 * 4/5 / 16', '1607/2', 'energy')\n   (False, 'wrong_answer', '18390 * (4/5) / 47', '14712/47', 'energy')\n   (False, 'wrong_answer', '15870 * 4/5 / 22', '6348/11', 'energy')\n   (False, 'wrong_answer', '222*222*222', '12967168', 'product')\n   (False, 'wrong_answer', '6580 * 4 / 5 / 44', '1316/11', 'energy')\n   (False, 'wrong_answer', '16070 * 4 / 5 / 16', '1607/2', 'energy')\n",
+ "seconds": 0.9
+}

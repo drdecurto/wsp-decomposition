@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Summarize baseline errors and earlier probes; compare exact gold JSON with model outputs.\nP='$WSP_ROOT/wsp/practice/practice.jsonl'\nprac={r['id']:r for r in map(json.loads,open(P))}\ng1=[json.loads(x) for x in open(W+'/gen_1.jsonl')]\nprint(pd.crosstab([r['family'] for r in g1],[r['failure'] if r['failure'] else 'correct' for r in g1]).to_string())\nprint('\\nviews\\n',pd.crosstab([r['view'] for r in g1],[r['failure'] if r['failure'] else 'correct' for r in g1]).to_string())\nfor k in [2,3]:\n print('\\nFWD',k)\n for p in glob.glob(f'{W}/fwd_{k}/*'):\n  print(os.path.basename(p),os.path.getsize(p))\n  if p.endswith('meta.json'): print(open(p).read()[:4000])\nfor fail in ['wrong_answer','wrong_facts','wrong_status','cut_at_max_tokens']:\n print('\\n###',fail)\n for r in [x for x in g1 if x['failure']==fail][:3]:\n  p=prac[r['id']]\n  print(r['id'],r['family'],r['language'],r['view'])\n  print('RESP',r['response'][:700].replace('\\n',' '))\n  print('GOLD',p['gold_response'][:700])\n  print('USER',p['prompt'][-1]['content'][:300].replace('\\n',' '))\n",
+ "py_run": 26,
+ "turn": 32
+}

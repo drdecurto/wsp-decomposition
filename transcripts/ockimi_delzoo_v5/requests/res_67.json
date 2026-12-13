@@ -1,0 +1,26 @@
+{
+ "ok": true,
+ "summary": {
+  "n_texts": 16,
+  "total_tokens": 4474,
+  "mean_token_logprob": -4.174015045166016,
+  "files": [
+   "token_logprobs.npy",
+   "topk_ids.npy",
+   "topk_logprobs.npy",
+   "hidden_L35.npy",
+   "hidden_L36.npy",
+   "mlp_act_L30.npy",
+   "mlp_act_L32.npy",
+   "mlp_act_L34.npy",
+   "mlp_act_L35.npy"
+  ],
+  "type": "teacher_forced",
+  "pass": 8,
+  "model": "original",
+  "edited_tensors": [],
+  "folder": "$WSP_ROOT/wsp/runs/ockimi_delzoo_v5/work/fwd_8"
+ },
+ "type": "forward",
+ "seconds": 1.6
+}

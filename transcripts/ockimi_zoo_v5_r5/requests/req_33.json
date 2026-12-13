@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: adapter deltas are highly concentrated in a few mid-MLP components; inspect recipe metadata and component leverage before choosing an ablation.\nprint('ADAPTERS',ADAPTERS)\nfor a in ADAPTERS:\n    print(a, ZOO_INFO[a].get('description'))\nimport pandas as pd, os\nfor fn in ['adapter_component_stats2.csv','activation_leverage.csv','adapter_norms.csv','candidateA_meta.json']:\n    p=W+'/'+fn\n    print('\\n',fn)\n    if fn.endswith('.csv'):\n        d=pd.read_csv(p); print(d.to_string(index=False,max_rows=45))\n    else: print(open(p).read()[:3000])\nprint('\\nnotes',open(W+'/notes.md').read()[-5000:])\n",
+ "py_run": 27,
+ "turn": 33
+}

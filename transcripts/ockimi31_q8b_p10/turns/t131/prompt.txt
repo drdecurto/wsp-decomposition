@@ -1,0 +1,44 @@
+Output of your code (Python run 111 of 300, 0.6 s):
+canonical_compact <function canonical_compact at 0x7eea03773d80>
+canonical_status <function canonical_status at 0x7eea03771300>
+prettygold <function prettygold at 0x7eea03771d00>
+statuspretty <function statuspretty at 0x7eea03771620>
+compare_resp <function compare_resp at 0x7eea037720c0>
+close_resp <function close_resp at 0x7eea03773ba0>
+
+VAR cands <class 'list'> 339 [{'id': 'cff852377d3b598e0a36ca17', 'group_id': '8271ca6d546beb187465dc0b', 'language': 'lb', 'view': 'context_academic', 'family': 'affine', 'expected_status': 'solved', 'correct': False, 'failure': 'wrong_answer', 'finish_reason': 'stop', 'completion_tokens': 142, 'response': '{\n  "status": "solved",\n  "answer": {\n    "x": "38703"\n  },\n  "facts": {\n    "a": "13",\n    "b": "38703"\n  },\n  "explanation": "De Gleichung a*x = b kann mat a = 13 an b = 38703 gel?st ginn. D\'Loesung fir x ass b/a, also 38703/13 = 38703. D\'Gleichung huet en eenzegaartege L?isung, well a ? 0."\n}'}, {'id': '73017874b649339a26089cb4', 'group_id': '5f7182d54f6ea7d0ce843c5a', 'language': 'pt', 'view': 'paraphrase', 'family': 'mean', 'expected_status': 'solved', 'correct': False, 'failure': 'wrong_answer', 'finish_reason': 'stop', 'completion_tokens': 133, 'response': '{\n  "status": "solved",\n  "answer": {\n    "mean": 695.4\n  },\n  "facts": {\n    "a": 1737,\n    "b": 2,\n    "weight_a": 40,\n    "weight_b": 2\n  },\n  "explanation": "A m?dia ponderada ? calculada somando os produtos de cada valor pela sua respectiva pondera??o e dividindo pelo total das pondera??es. (1737*40 + 2*2)/(40+2) = 695.4."\n}'}, {'id': '647111d64125ced19b6711e9', 'group_id': 'd3877d2b41ad8a77b9b2e89f', 'language': 'eu', 'view': 'distractor', 'family': 'rate', 'expected_status': 'solved', 'correct': False, 'failure': 'wrong_answer', 'finish_reason': 'stop', 'completion_tokens': 138, 'response': '{\n  "status": "sol
+
+VAR variants <class 'dict'> 4 {'compact': '{"answer":{"speed_kmh":"4550/3"},"explanation":"Emaitza adierazitako datu eta murrizketetatik ondorioztatzen da.","facts":{"distance_km":"18200","duration_h":"12"},"status":"solved"}', 'pretty': '{\n  "answer": {\n    "speed_kmh": "4550/3"\n  },\n  "explanation": "Emaitza adierazitako datu eta murrizketetatik ondorioztatzen da.",\n  "facts": {\n    "distance_km": "18200",\n    "duration_h": "12"\n  },\n  "status": "solved"\n}', 'pretty_sorted': '{\n  "answer": {\n    "speed_kmh": "4550/3"\n  },\n  "explanation": "Emaitza adierazitako datu eta murrizketetatik ondorioztatzen da.",\n  "facts": {\n    "distance_km": "18200",\n    "duration_h": "12"\n  },\n  "status": "solved"\n}', 'order_status': '{\n  "status": "solved",\n  "answer": {\n    "speed_kmh": "4550/3"\n  },\n  "facts": {\n    "distance_km": "18200",\n    "duration_h": "12"\n  },\n  "explanation": "Emaitza adierazitako datu eta baldintzetatik dator."\n}'}
+
+VAR selrows <class 'list'> 128 [{'family': 'mean', 'group_id': 'f3b501da5d3aac0c99299951', 'id': '020bc4df5bbf455c7a82bb92', 'kind': 'math', 'language': 'es', 'prompt': [{'content': 'Resuelve el problema con los supuestos indicados. Devuelve solo JSON con status, answer, facts y explanation. Incluye los datos interpretados en facts. Expresa los n?meros como cadenas racionales exactas. Si falta informaci?n esencial, usa needs_clarification; si no existe soluci?n factible, infeasible; si el objetivo no tiene m?ximo finito, unbounded. En los dem?s casos usa solved. Explica brevemente en espa?ol. Los datos ausentes se indican con ?. Si status no es solved, answer debe ser {}.', 'role': 'system'}, {'content': 'Determina cuidadosamente las cantidades solicitadas. Calcula la media ponderada de a=1681 con peso 34 y b=32 con peso 2.\nJSON answer keys: mean. JSON facts keys: a, b, weight_a, weight_b.\nCanonical facts units: km, h, Wh, W. Missing facts: null.', 'role': 'user'}], 'semantic_id': 'f3b501da5d3aac0c99299951:base', 'source': 'authored_generator_v2', 'split': 'train', 'view': 'paraphrase', 'world': {'facts': {'a': 1681, 'b': 32, 'weight_a': 34, 'weight_b': 2}, 'family': 'mean'}, 'gold_response': '{"answer":{"mean":"28609/18"},"explanation":"El resultado se obtiene de los datos y las restricciones indicados.","facts":{"a":"1681","b":"32","weight_a":"34","weight_b":"2"},"status":"solved"}'}, {'family': 'mean', 'group_id': '93f21dd60ec6728f9b863ac4', 'id': 'c8bedfffca1b2b9ff20c4e6c', 'kind': 'math', 'language'
+
+VAR hrows <class 'list'> 3796 [{'family': 'mean', 'group_id': '7c4ade9220d0aeb2dcada339', 'id': 'fe4d644baff920f39c37c84f', 'kind': 'math', 'language': 'en', 'prompt': [{'content': 'Solve the problem using the stated assumptions. Return only JSON with status, answer, facts, and explanation. Copy the interpreted facts into facts. Use exact rational strings for numbers. If essential information is missing, use needs_clarification; if no feasible solution exists, infeasible; if the objective has no finite maximum, unbounded. Otherwise use solved. Explain briefly in English. Missing fields are shown as ?. For non-solved statuses answer must be {}.', 'role': 'system'}, {'content': 'Compute the weighted mean of a=467 with weight 27 and b=18 with weight 2.\nJSON answer keys: mean. JSON facts keys: a, b, weight_a, weight_b.\nCanonical facts units: km, h, Wh, W. Missing facts: null.', 'role': 'user'}], 'semantic_id': '7c4ade9220d0aeb2dcada339:base', 'source': 'authored_generator_v2', 'split': 'train', 'view': 'base', 'world': {'facts': {'a': 467, 'b': 18, 'weight_a': 27, 'weight_b': 2}, 'family': 'mean'}, 'gold_response': '{"answer":{"mean":"12645/29"},"explanation":"The result follows from the stated data and constraints.","facts":{"a":"467","b":"18","weight_a":"27","weight_b":"2"},"status":"solved"}'}, {'family': 'mean', 'group_id': '7c4ade9220d0aeb2dcada339', 'id': '4c567fbbcd1341d910e8684b', 'kind': 'math', 'language': 'es', 'prompt': [{'content': 'Resuelve el problema con los supuestos indicados. Devuelve sol
+
+VAR targets <class 'list'> 1 [323]
+
+VAR texts <class 'list'> 30 ['/', ' /', '/1', '/2', '/3', '/4', '/5', '/6', '/7', '/8', '/9', '/10', '/11', '/12', '0', '1', '2', '3', '4', '5', '6', '7', '8', '9', '.', '.0', '.00', '...', 'null', ' "?"']
+
+VAR items9 <class 'list'> 16 [{'id': 'c53492db1b3e9d7838f8a5e0', 'completion': '{\n  "status": "needs_clarification",\n  "answer": {},\n  "facts": {\n    "distance_km": "?",\n    "duration_h": "31"\n  },\n  "explanation": "La distanza percorsa dal treno non ? fornita, quindi non ? possibile calcolare la velocit? media."\n}'}, {'id': 'c53492db1b3e9d7838f8a5e0', 'completion': '{"answer":{},"explanation":"Una risposta unica richiede l\'informazione o la convenzione mancante.","facts":{"distance_km":null,"duration_h":"31"},"status":"needs_clarification"}'}, {'id': 'c53492db1b3e9d7838f8a5e0', 'completion': '{"explanation":"La distanza percorsa dal treno non ? fornita, quindi non ? possibile calcolare la velocit? media.","answer":{},"facts":{"distance_km":null,"duration_h":"31"},"status":"needs_clarification"}'}, {'id': 'f89ffb7862440c18925583a8', 'completion': '{\n  "status": "needs_clarification",\n  "answer": {},\n  "facts": {\n    "a": "1725",\n    "b": "33",\n    "c": "14",\n    "convention": "?"\n  },\n  "explanation": "La convenzione per calcolare la varianza (popolazione o campione) non ? specificata. ? necessario chiarire se si intende utilizzare la divisione per n (popolazione) o per n-1 (campione)."\n}'}, {'id': 'f89ffb7862440c18925583a8', 'completion': '{"answer":{},"explanation":"Una risposta unica richiede l\'informazione o la convenzione mancante.","facts":{"a":"1725","b":"33","c":"14","convention":null},"status":"needs_clarification"}'}, {'id': 'f89ffb7862440c18925583a8', 'completion': '{"expla
+
+file times
+2026-11-05 09:49:26.684313 candidate_exp1/model.layers.35.mlp.down_proj.weight.safetensors
+2026-11-05 09:56:29.719300 candidate_exp8/model.layers.35.mlp.down_proj.weight.safetensors
+2026-11-05 10:10:44.478373 candidate_null32/model.layers.32.mlp.down_proj.weight.safetensors
+2026-11-05 12:43:52.102443 fwd_9/meta.json
+2026-11-05 12:23:14.782342 gen_8_original.jsonl
+2026-11-05 12:23:14.784156 gen_8_s-1.jsonl
+2026-11-05 12:23:14.785641 gen_8_s0.5.jsonl
+2026-11-05 12:23:14.787027 gen_8_s1.jsonl
+2026-11-05 12:23:14.788330 gen_8_s2.jsonl
+2026-11-05 12:23:14.789685 gen_8_s4.jsonl
+
+practical render function tests
+canonical_compact err canonical_compact() takes 1 positional argument but 2 were given
+prettygold err prettygold() takes 1 positional argument but 2 were given
+statuspretty err statuspretty() takes 1 positional argument but 2 were given
+
+previous texts var <class 'list'> 30
+'/'
+
+
+[forward passes used: 9 of 10; Python runs used: 111 of 300]

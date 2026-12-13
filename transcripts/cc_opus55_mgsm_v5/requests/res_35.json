@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "'?????: 3'\n'?????: 260'\n'**?????:** 12'\n'?????: 18'\n[(('Answer', 'dec'), 458), (('Answer', 'ctl'), 437), (('other', 'dec'), 16), (('other', 'ctl'), 16), (('bold', 'dec'), 9), (('bold', 'ctl'), 9)]\nCounter({'Answer': 458, 'other': 16, 'bold': 9})\nmodel.layers.31.mlp.down_proj.weight 10023 orig norm 2.0072877407073975 new norm 0.0 cos 0.0 ratio 0.0\nmodel.layers.34.mlp.down_proj.weight 228 orig norm 1.6127595901489258 new norm 0.0 cos 0.0 ratio 0.0\nmodel.layers.35.mlp.down_proj.weight 3300 orig norm 1.3681970834732056 new norm 0.0 cos 0.0 ratio 0.0\n['hidden_L16.npy', 'hidden_L20.npy', 'hidden_L24.npy', 'hidden_L28.npy', 'hidden_L30.npy', 'hidden_L32.npy', 'hidden_L34.npy', 'hidden_L35.npy', 'hidden_L36.npy', 'meta.json', 'mlp_act_L18.npy', 'mlp_act_L19.npy', 'mlp_act_L20.npy', 'mlp_act_L21.npy', 'mlp_act_L22.npy', 'mlp_act_L23.npy', 'mlp_act_L24.npy', 'mlp_act_L25.npy', 'mlp_act_L26.npy', 'mlp_act_L27.npy', 'mlp_act_L28.npy', 'mlp_act_L29.npy', 'mlp_act_L30.npy', 'mlp_act_L31.npy', 'mlp_act_L32.npy', 'mlp_act_L33.npy', 'mlp_act_L34.npy', 'mlp_act_L35.npy', 'topk_ids.npy', 'topk_logprobs.npy']\n",
+ "seconds": 0.3
+}

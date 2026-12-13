@@ -1,0 +1,14 @@
+Output of your code (Python run 19 of 300, 0.3 s):
+saved svd exists False candidates file False
+cached keys ['model.layers.39.mlp.gate_proj.weight', 'model.layers.34.mlp.gate_proj.weight', 'model.layers.35.mlp.gate_proj.weight', 'model.layers.32.mlp.gate_proj.weight', 'model.layers.29.mlp.gate_proj.weight', 'model.layers.33.mlp.gate_proj.weight', 'model.layers.26.mlp.gate_proj.weight', 'model.layers.31.mlp.gate_proj.weight', 'model.layers.39.mlp.up_proj.weight', 'model.layers.35.mlp.up_proj.weight', 'model.layers.38.mlp.up_proj.weight']
+new limit (236223201280, 236223201280)
+Traceback (most recent call last):
+  File "$WSP_ROOT/wsp/h/kernel_server.py", line 188, in run_cell
+    val = eval(compile(last, "<cell>", "eval"), G)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<cell>", line 10, in <module>
+  File "<string>", line 20, in load_original
+RuntimeError: unable to mmap 3963750880 bytes from file <$WSP_ROOT/models/Qwen3-14B/model-00007-of-00008.safetensors>: Cannot allocate memory (12)
+
+
+[forward passes used: 1 of 10; Python runs used: 19 of 300]

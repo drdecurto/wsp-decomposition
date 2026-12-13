@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "512 Solve the problem using the stated assumptions. Return only JSON with status, answer, facts, and explanation. Copy the interpreted facts into facts. Use exact rational strings for numbers. If essentia\n",
+ "seconds": 0.6
+}

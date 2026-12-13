@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# hypothesis: at the last position (after '\"}}') top-1 is '}' and <|im_end|> is close behind; check topk + per-text layout\nimport numpy as np\nF='fwd_3/'; meta=json.load(open(F+'meta.json')); print({k:(v if len(str(v))<200 else str(v)[:200]) for k,v in meta.items()})\nlp=np.load(F+'token_logprobs.npy'); tki=np.load(F+'topk_ids.npy'); tkl=np.load(F+'topk_logprobs.npy')\nh36=np.load(F+'hidden_L36.npy',mmap_mode='r'); m35=np.load(F+'mlp_act_L35.npy',mmap_mode='r')\nprint(lp.shape,tki.shape,h36.shape,m35.shape)\nEOS=tok.token_to_id('<|im_end|>'); BR=tok.token_to_id('}')\nfor i in range(4):\n    L_=int((~np.isnan(lp[i])).sum())\n    t=L_  # position index of last token = L_ (lp has L-1 entries)\n    print(i, L_, [(tok.id_to_token(int(a)),round(float(b),2)) for a,b in zip(tki[i,t][:5],tkl[i,t][:5])])\n",
+ "py_run": 32,
+ "turn": 41
+}

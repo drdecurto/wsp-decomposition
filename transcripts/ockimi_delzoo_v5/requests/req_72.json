@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: deleting the single consistently pro-decimal layer-35 neuron 11428 will reduce decimal answers; a strength sweep will test its causal dose-response before adding any weaker attributions.\nfor name in list(edited()): drop_edit(name)\nselF=[11428]\nname='model.layers.35.mlp.gate_proj.weight'\nmask=torch.zeros((12288,4096),dtype=torch.bool)\nmask[selF,:]=True\ndelete_entries(name,mask)\njson.dump({'35':selF,'attribution_mean':{str(i):float(mean[i]) for i in selF},'attribution_per_case':{str(i):C[:,i].tolist() for i in selF}},open(work+'/candidateF_single11428.json','w'),indent=2)\nprint('edited',edited(),'deleted',deleted_total())\nprint('neuron evidence',C[:,11428], 'mean',C[:,11428].mean())\nwith open(work+'/notes.md','a') as f:\n    f.write('\\nTF8 exact paired decision attribution: L35 neuron 11428 contributes +5.139..+14.379 to logit(dot)-logit(slash), positive 8/8, mean 8.616, by act35*(down35.T @ RMSNormJVP(Udot-Uslash)). Candidate F drops E and deletes only full gate row 11428 at L35 =4096 entries. Sweep F dev128 next.\\n')\ndeleted_total()\n",
+ "py_run": 63,
+ "turn": 73
+}

@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "edited binding type: <class 'torch.Tensor'>\ndrop_edit globals: {'edited': 'Tensor', 'drop_edit': 'function', 'save_edit': 'function'}\nedited directory: []\ndrop_edit source: ('_ED', 'os', 'path', 'exists', 'remove', 'edited')\n",
+ "seconds": 0.6
+}

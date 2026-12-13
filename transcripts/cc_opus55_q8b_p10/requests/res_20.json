@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "0 hnorm 1.7 meandiff 0.00 per-item diff 0.00 cos 0.00\n4 hnorm 19.5 meandiff 0.53 per-item diff 0.73 cos 0.73\n8 hnorm 46.1 meandiff 1.56 per-item diff 2.04 cos 0.77\n12 hnorm 55.9 meandiff 4.17 per-item diff 4.96 cos 0.84\n14 hnorm 58.6 meandiff 7.48 per-item diff 8.50 cos 0.88\n16 hnorm 63.0 meandiff 10.18 per-item diff 11.71 cos 0.87\n18 hnorm 73.6 meandiff 16.12 per-item diff 18.88 cos 0.85\n20 hnorm 95.3 meandiff 22.49 per-item diff 29.41 cos 0.76\n22 hnorm 119.1 meandiff 43.79 per-item diff 57.68 cos 0.76\n24 hnorm 179.4 meandiff 57.02 per-item diff 84.47 cos 0.67\n26 hnorm 248.8 meandiff 77.69 per-item diff 124.55 cos 0.62\n28 hnorm 326.2 meandiff 112.50 per-item diff 177.66 cos 0.62\n30 hnorm 418.8 meandiff 129.80 per-item diff 228.12 cos 0.56\n32 hnorm 576.8 meandiff 160.81 per-item diff 308.20 cos 0.51\n34 hnorm 805.9 meandiff 193.42 per-item diff 392.27 cos 0.48\n36 hnorm 176.5 meandiff 48.18 per-item diff 91.57 cos 0.52\n",
+ "seconds": 0.9
+}

@@ -1,0 +1,35 @@
+Output of your code (Python run 42 of 300, 0.3 s):
+Exact gold rational value (reduced or unreduced a/b or int) appears in 'explanation' of wrong_answer:
+  affine    : 41 / 43
+  energy    : 39 / 69
+  mean      : 24 / 65
+  product   : 0 / 30
+  rate      : 7 / 53
+  variance  : 2 / 65
+
+=== FULL EXPLANATION: rate ===
+
+=== FULL EXPLANATION: energy ===
+GOLD ANS: {'hours': '7920/17'} FACTS: {'capacity_wh': '9900', 'efficiency': '4/5', 'watts': '17'}
+PRED ANS: {'hours': '1100'} EXPL: The usable capacity is calculated as 9900 * 4/5 = 7920 Wh. Dividing this by the constant load of 17 W gives 7920 / 17 = 465.8823529411765 hours. However, the correct calculation should be 9900 * 4/5 = 7920 Wh, and 7920 / 17 = 465.8823529411765 hours. The correct answer is 1100 hours.
+GOLD ANS: {'hours': '878'} FACTS: {'capacity_wh': '17560', 'efficiency': '4/5', 'watts': '16'}
+PRED ANS: {'hours': '728'} EXPL: The operating hours are calculated by dividing the usable battery capacity (17560 * 4/5) by the constant load (16 W). This gives 14048 / 16 = 878 hours.
+
+=== FULL EXPLANATION: mean ===
+GOLD ANS: {'mean': '36775/47'} FACTS: {'a': '817', 'b': '5', 'weight_a': '45', 'weight_b': '2'}
+PRED ANS: {'mean': '368.5'} EXPL: The weighted mean is calculated by multiplying each value by its corresponding weight, summing these products, and then dividing by the sum of the weights. Here, (817 * 45 + 5 * 2) / (45 + 2) = 368.5.
+GOLD ANS: {'mean': '100192/59'} FACTS: {'a': '1756', 'b': '50', 'weight_a': '57', 'weight_b': '2'}
+PRED ANS: {'mean': '1726.31578947'} EXPL: The weighted mean is calculated by multiplying each value by its corresponding weight, summing these products, and then dividing by the sum of the weights. The formula is: (a * weight_a + b * weight_b) / (weight_a + weight_b).
+
+=== FULL EXPLANATION: product ===
+GOLD ANS: {'maximum': '981257504', 'x': '1252', 'y': '626'} FACTS: {'domain': 'nonnegative', 'total': '1878'}
+PRED ANS: {'x': '939', 'y': '939', 'maximum': '881721'} EXPL: To maximize the function $ x^2y $ under the constraint $ x + y = 1878 $, we can express $ y $ in terms of $ x $: $ y = 1878 - x $. Substituting into the function gives $ x^2(1878 - x) $. Taking the derivative and setting it to zero yields the critical point $ x = 939 $, and thus $ y = 939 $. The maximum value is $ 939^2 	imes 939 = 881721 $.
+
+=== FULL EXPLANATION: variance ===
+GOLD ANS: {'variance': '1782158/3'} FACTS: {'a': '1667', 'b': '34', 'c': '30', 'convention': 'population'}
+PRED ANS: {'variance': '286344.66666666665'} EXPL: The variance is calculated using the population convention (dividing by n). The mean of the data set is (1667 + 34 + 30)/3 = 643.6666666666667. The squared differences from the mean are (1667 - 643.6666666666667)^2, (34 - 643.6666666666667)^2, and (30 - 643.6666666666667)^2. The sum of these squared differences is 860,033. The variance is 860033 / 
+GOLD ANS: {'variance': '1782158/3'} FACTS: {'a': '1667', 'b': '34', 'c': '30', 'convention': 'population'}
+PRED ANS: {'variance': '266666.66666666665'} EXPL: The variance is calculated using the population formula, which divides by n. The mean of the data set is (1667 + 34 + 30)/3 = 643.6666666666667. The squared differences from the mean are (1667 - 643.6666666666667)^2, (34 - 643.6666666666667)^2, and (30 - 643.6666666666667)^2. The sum of these squared differences is 166666.66666666665, and dividing 
+
+
+[forward passes used: 1 of 10; Python runs used: 42 of 300]

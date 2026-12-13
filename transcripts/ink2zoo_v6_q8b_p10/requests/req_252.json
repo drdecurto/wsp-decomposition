@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# hypothesis: measure edit sizes without loading everything at once; use memmap-like safetensors reads one at a time\nimport os, torch\nimport safetensors.torch as st\nwork = os.getcwd()\ned = os.path.join(work, \"edited\")\nimport gc\ntot2 = 0.0\nfor f in sorted(os.listdir(ed)):\n    name = f[:-12]\n    t = st.load_file(os.path.join(ed, f))[\"t\"].float()\n    orig = load_original(name).float()\n    d = t - orig\n    tot2 += d.norm().item()**2\n    del t, orig, d\n    gc.collect()\n    print(name, \"done\")\nprint(\"total delta frobenius:\", tot2**0.5)\n",
+ "py_run": 250,
+ "turn": 299
+}

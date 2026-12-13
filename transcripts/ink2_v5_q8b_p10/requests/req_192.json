@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Analyze wrong_facts and wrong_status cases in detail\nimport json, os, collections\nwd = '$WSP_ROOT/wsp/runs/ink2_v5_q8b_p10/work'\nrows = [json.loads(l) for l in open(os.path.join(wd, 'gen_1.jsonl'))]\ngold = {}\nwith open('$WSP_ROOT/wsp/practice_v2/practice.jsonl') as f:\n    for line in f:\n        d = json.loads(line)\n        gold[d['id']] = d\nwf = [r for r in rows if r['failure'] == 'wrong_facts']\nprint('wrong_facts:', len(wf))\ndiff_keys = collections.Counter()\nfor r in wf:\n    g = json.loads(gold[r['id']]['gold_response'])\n    try:\n        resp = json.loads(r['response'])\n    except Exception:\n        print('unparseable', r['id']); continue\n    rf, gf = resp.get('facts', {}), g.get('facts', {})\n    dkeys = tuple(sorted(set(rf) ^ set(gf)))\n    same_keys = set(rf) == set(gf)\n    mism = [k for k in gf if k in rf and str(rf[k]) != str(gf[k])]\n    diff_keys[(dkeys, tuple(sorted(mism)))] += 1\nfor k, v in diff_keys.most_common(20):\n    print(v, k)\n",
+ "py_run": 190,
+ "turn": 411
+}

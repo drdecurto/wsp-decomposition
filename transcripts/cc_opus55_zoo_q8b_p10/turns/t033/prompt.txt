@@ -1,0 +1,14 @@
+Output of your code (Python run 29 of 300, 0.6 s):
+cwd $WSP_ROOT/wsp/runs/cc_opus55_zoo_q8b_p10/work
+str globals with work: ['$WSP_ROOT/wsp/runs/cc_opus55_zoo_q8b_p10/work', '$WSP_ROOT/wsp/runs/cc_opus55_zoo_q8b_p10/work/edited', 'runs/cc_opus55_zoo_q8b_p10/work', '\nWrite the "explanation" key FIRST: work the problem step by step with exact fractions (never decimals), then give "status", "facts" and "answer". Reduce fractions fully.']
+$WSP_ROOT/wsp/runs/cc_opus55_zoo_q8b_p10/work ['.kq', 'diag1.json', 'edited', 'fwd_3', 'gen_1.jsonl', 'gen_2.jsonl', 'prompts_df.json', 'split.json', 'tensor_stats.csv', 'tf3_texts.json']
+Traceback (most recent call last):
+  File "$WSP_ROOT/wsp/h/kernel_server.py", line 160, in run_cell
+    exec(compile(tree, "<cell>", "exec"), G)
+  File "<cell>", line 8, in <module>
+  File "$WSP_ROOT/wsp/h/kernel_server.py", line 134, in hook
+    raise PermissionError(f"this path is outside the files of the task: {p}")
+PermissionError: this path is outside the files of the task: $WSP_ROOT
+
+
+[forward passes used: 3 of 10; Python runs used: 29 of 300]

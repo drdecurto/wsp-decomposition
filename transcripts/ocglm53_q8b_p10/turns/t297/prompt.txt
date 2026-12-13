@@ -1,0 +1,9 @@
+Output of your code (Python run 255 of 300, 0.6 s):
+Traceback (most recent call last):
+  File "$WSP_ROOT/wsp/h/kernel_server.py", line 160, in run_cell
+    exec(compile(tree, "<cell>", "exec"), G)
+  File "<cell>", line 4, in <module>
+FileNotFoundError: [Errno 2] No such file or directory: '$WSP_ROOT/wsp/runs/ocglm53_q8b_p10/work/fwd_5/meta.json'
+
+
+[forward passes used: 6 of 10; Python runs used: 255 of 300]

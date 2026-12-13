@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# The saved activation item order differs from tf_actual; recover its true item mapping and compare actual-vs-gold null choices directly.\nprint('enc7 lens',[len(e.ids if hasattr(e,'ids') else e) for e in enc7])\nprint('fwd7 lens',json.load(open('fwd_7/meta.json'))['n_tokens'])\nfor ii,e in enumerate(enc7):\n    ids=e.ids if hasattr(e,'ids') else e\n    text=''.join(tok.decode([int(x)]) for x in ids)\n    print(ii,len(ids),repr(text[-120:]))\nprint('\\nT2 variable shape',getattr(T2,'shape',None))\nprint('matches sample',matches[:5])\nprint('fulltext len',len(fulltext),repr(fulltext[-150:]))\nprint('rr',str(rr)[:400])\n",
+ "py_run": 92,
+ "turn": 110
+}

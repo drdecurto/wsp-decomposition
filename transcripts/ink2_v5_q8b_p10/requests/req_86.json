@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json\nprac = {}\nfor l in open('$WSP_ROOT/wsp/practice_v2/practice.jsonl'):\n    r = json.loads(l)\n    prac[r['id']] = r\nrows = [json.loads(l) for l in open('gen_1.jsonl')]\nwf = [r for r in rows if r['failure']=='wrong_facts']\nfrom collections import Counter\nmismatch_keys = Counter()\nexamples = []\nfor r in wf:\n    p = prac[r['id']]\n    g = json.loads(p['gold_response'])['facts']\n    try:\n        m = json.loads(r['response']).get('facts', {})\n    except Exception:\n        continue\n    for k in set(g) | set(m):\n        if g.get(k) != m.get(k):\n            mismatch_keys[k] += 1\n            if len(examples) < 25:\n                examples.append((p['family'], p['view'], k, g.get(k), m.get(k)))\nprint(mismatch_keys)\nfor e in examples:\n    print(e)\n",
+ "py_run": 84,
+ "turn": 257
+}

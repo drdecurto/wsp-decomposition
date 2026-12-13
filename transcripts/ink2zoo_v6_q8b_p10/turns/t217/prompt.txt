@@ -1,0 +1,10 @@
+Output of your code (Python run 185 of 300, 0.3 s):
+gen_1.jsonl 400 acc=0.117 {'wrong_answer': 254, 'wrong_facts': 59, 'wrong_status': 29, 'invalid_json': 4, 'cut_at_max_tokens': 6, 'wrong_schema': 1}
+gen_2_original.jsonl 100 acc=0.150 {'wrong_answer': 62, 'cut_at_max_tokens': 3, 'wrong_facts': 13, 'wrong_status': 6, 'invalid_json': 1}
+gen_2_s0.5.jsonl 100 acc=0.150 {'wrong_answer': 61, 'wrong_facts': 15, 'wrong_status': 6, 'cut_at_max_tokens': 2, 'invalid_json': 1}
+gen_2_s1.jsonl 100 acc=0.160 {'wrong_answer': 64, 'wrong_facts': 14, 'wrong_status': 6}
+gen_2_s2.jsonl 100 acc=0.160 {'wrong_facts': 8, 'wrong_answer': 62, 'wrong_status': 6, 'invalid_json': 5, 'cut_at_max_tokens': 1, 'wrong_schema': 2}
+gen_2_s4.jsonl 100 acc=0.270 {'wrong_facts': 6, 'invalid_json': 18, 'wrong_answer': 39, 'wrong_status': 5, 'wrong_schema': 3, 'cut_at_max_tokens': 2}
+
+
+[forward passes used: 2 of 10; Python runs used: 185 of 300]

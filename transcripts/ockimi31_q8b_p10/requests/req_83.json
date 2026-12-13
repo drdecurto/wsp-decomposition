@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Recover prior diagnostics and candidate-edit state before spending the final forward passes.\nimport os, json, glob\nwork='runs/ockimi31_q8b_p10/work'\nprint('CWD', os.getcwd())\nprint('FILES')\nfor p in sorted(glob.glob(work+'/*')):\n    try: print(os.path.basename(p), os.path.getsize(p) if os.path.isfile(p) else 'DIR')\n    except: pass\nprint('\\nNOTES')\nprint(open(work+'/notes.md').read())\nprint('\\nGLOBALS', [k for k in globals() if not k.startswith('_')][:100])\n",
+ "py_run": 74,
+ "turn": 92
+}

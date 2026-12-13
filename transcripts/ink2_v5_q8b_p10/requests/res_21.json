@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "affine 29/64 {None: 29, 'wrong_answer': 30, 'wrong_status': 5}\nenergy 2/70 {'wrong_answer': 40, 'cut_at_max_tokens': 6, None: 2, 'wrong_facts': 22}\nmean 0/48 {'wrong_answer': 40, 'cut_at_max_tokens': 1, 'wrong_status': 5, 'wrong_facts': 1, 'invalid_json': 1}\nproduct 0/55 {'wrong_facts': 20, 'wrong_answer': 26, 'invalid_json': 2, 'wrong_status': 6, 'cut_at_max_tokens': 1}\nrate 16/72 {None: 16, 'wrong_answer': 50, 'wrong_facts': 6}\nvariance 0/42 {'wrong_answer': 29, 'cut_at_max_tokens': 1, 'wrong_status': 3, 'wrong_facts': 9}\n\nbase 9/39 0.23076923076923078\nboundary 6/39 0.15384615384615385\ncontext_academic 6/39 0.15384615384615385\ncontext_business 6/39 0.15384615384615385\ncounterfactual 6/39 0.15384615384615385\ndistractor 4/39 0.10256410256410256\nexpansion 2/39 0.05128205128205128\nparaphrase 8/39 0.20512820512820512\nunits 0/39 0.0\n",
+ "seconds": 0.9
+}

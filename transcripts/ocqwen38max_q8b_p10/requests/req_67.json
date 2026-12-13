@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: my final-position index may be off by one; test positions n-1, n-2, n-3 for a few slash items and check whether top tokens look like the expected next token.\nimport json, numpy as np\nwork = \"$WSP_ROOT/wsp/runs/ocqwen38max_q8b_p10/work\"\nlabels = json.load(open(work+\"/tf4_labels.json\"))\nitems = json.load(open(work+\"/tf4_items.json\"))\nmeta = json.load(open(work+\"/fwd_4/meta.json\"))\nn_tokens = np.array(meta[\"n_tokens\"])\ntopk_ids = np.load(work+\"/fwd_4/topk_ids.npy\")\nslash_idx = [i for i,l in enumerate(labels) if l['class']=='slash'][:5]\nfor i in slash_idx:\n    n = n_tokens[i]\n    print(\"\\nid\", labels[i]['id'], \"n\", n, \"completion:\", items[i]['completion'][-60:])\n    for t in (n-3, n-2, n-1):\n        ids = topk_ids[i,t,:8]\n        toks = [tok.decode([int(x)]) for x in ids]\n        print(\" t\", t, \"top8:\", toks)\n",
+ "py_run": 61,
+ "turn": 67
+}

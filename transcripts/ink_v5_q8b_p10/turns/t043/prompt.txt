@@ -1,0 +1,6 @@
+Output of your code (Python run 35 of 300, 0.6 s):
+original correct: 26 / 128 failures: {'wrong_answer': 92, None: 26, 'wrong_facts': 8, 'cut_at_max_tokens': 2}
+edited correct: 28 / 128 failures: {'wrong_answer': 92, None: 28, 'wrong_facts': 7, 'cut_at_max_tokens': 1}
+
+
+[forward passes used: 5 of 10; Python runs used: 35 of 300]

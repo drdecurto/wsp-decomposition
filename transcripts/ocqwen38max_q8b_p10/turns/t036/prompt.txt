@@ -1,0 +1,35 @@
+Output of your code (Python run 31 of 300, 0.6 s):
+
+== tf_items.json type=list len=24
+{"id": "60861f01f0b9fa9f5b4b450b", "completion": "{\"answer\":{\"x\":\""}
+{"id": "ff15279c6ffd3f7ec6944e5d", "completion": "{\"answer\":{\"speed_kmh\":\""}
+{"id": "817094c4a6c5f792b7e9138b", "completion": "{\"answer\":{\"speed_kmh\":\""}
+{"id": "657bb607d4f823387cf73158", "completion": "{\"answer\":{\"x\":\""}
+{"id": "26ba8542ac6a10178cab80d4", "completion": "{\"answer\":{\"x\":\""}
+
+== tf_labels.json type=list len=24
+{"id": "60861f01f0b9fa9f5b4b450b", "group": "dec", "key": "x", "gold_value": "62931/23", "prefix_tail": "{\"answer\":{\"x\":\""}
+{"id": "ff15279c6ffd3f7ec6944e5d", "group": "dec", "key": "speed_kmh", "gold_value": "11650/37", "prefix_tail": "{\"answer\":{\"speed_kmh\":\""}
+{"id": "817094c4a6c5f792b7e9138b", "group": "dec", "key": "speed_kmh", "gold_value": "6500/17", "prefix_tail": "{\"answer\":{\"speed_kmh\":\""}
+{"id": "657bb607d4f823387cf73158", "group": "dec", "key": "x", "gold_value": "10450/3", "prefix_tail": "{\"answer\":{\"x\":\""}
+{"id": "26ba8542ac6a10178cab80d4", "group": "dec", "key": "x", "gold_value": "51920/3", "prefix_tail": "{\"answer\":{\"x\":\""}
+
+== tf2_items.json type=list len=10
+{"id": "3a2e77783abb30e6b08962a1", "completion": "{\"answer\":{\"speed_kmh\":\""}
+{"id": "f291e8cac57d2c89af139743", "completion": "{\"answer\":{\"speed_kmh\":\""}
+{"id": "4a0372604c768453c0750133", "completion": "{\"answer\":{\"speed_kmh\":\""}
+{"id": "387748ab93d70aefb3afd105", "completion": "{\"answer\":{\"speed_kmh\":\""}
+{"id": "f71e0f1a782e28511ff0f6cb", "completion": "{\"answer\":{\"speed_kmh\":\""}
+
+== tf2_labels.json type=list len=10
+{"id": "3a2e77783abb30e6b08962a1", "group": "frac", "pair": "('48aef427bbc2dec7ff301044', 'distractor')", "key": "speed_kmh", "gold_value": "400/31", "language": "zh-tw", "family": "rate", "view": "distractor"}
+{"id": "f291e8cac57d2c89af139743", "group": "dec", "pair": "('48aef427bbc2dec7ff301044', 'distractor')", "key": "speed_kmh", "gold_value": "400/31", "language": "pt", "family": "rate", "view": "distractor"}
+{"id": "4a0372604c768453c0750133", "group": "frac", "pair": "('48aef427bbc2dec7ff301044', 'context_business')", "key": "speed_kmh", "gold_value": "400/31", "language": "zh-cn", "family": "rate", "view": "context_business"}
+{"id": "387748ab93d70aefb3afd105", "group": "dec", "pair": "('48aef427bbc2dec7ff301044', 'context_business')", "key": "speed_kmh", "gold_value": "400/31", "language": "es", "family": "rate", "view": "context_business"}
+{"id": "f71e0f1a782e28511ff0f6cb", "group": "frac", "pair": "('28e02adf753ddf70c0fa58f7', 'expansion')", "key": "speed_kmh", "gold_value": "190/17", "language": "es", "family": "rate", "view": "expansion"}
+
+== fwd_2 meta ==
+{"n_texts": 24, "n_tokens": [252, 243, 221, 184, 230, 229, 240, 265, 248, 241, 221, 190, 241, 236, 252, 200, 220, 279, 253, 224, 315, 232, 250, 202], "pool": "mean", "files": ["token_logprobs.npy", "topk_ids.npy", "topk_logprobs.npy"], "note": "token_logprobs[i, t] = log p(token t+1 | tokens <= t) (length n-1); topk_*[i, t] = top-k next tokens after position t, for every position t < n incl. the last; right-padded"}
+
+
+[forward passes used: 3 of 10; Python runs used: 31 of 300]

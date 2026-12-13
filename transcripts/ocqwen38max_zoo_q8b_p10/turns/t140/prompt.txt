@@ -1,0 +1,15 @@
+Output of your code (Python run 129 of 300, 2.7 s):
+rescaling ['model.layers.22.mlp.gate_proj.weight', 'model.layers.25.mlp.gate_proj.weight', 'model.layers.28.mlp.gate_proj.weight', 'model.layers.29.mlp.gate_proj.weight', 'model.layers.30.mlp.gate_proj.weight', 'model.layers.31.mlp.gate_proj.weight', 'model.layers.34.mlp.gate_proj.weight', 'model.layers.34.mlp.up_proj.weight']
+saved model.layers.22.mlp.gate_proj.weight: changed entries 50331531 of 50331648, relative change 0.009483 rel 0.009483126923441887
+saved model.layers.25.mlp.gate_proj.weight: changed entries 50331513 of 50331648, relative change 0.008849 rel 0.008849154226481915
+saved model.layers.28.mlp.gate_proj.weight: changed entries 50331511 of 50331648, relative change 0.008752 rel 0.008751894347369671
+saved model.layers.29.mlp.gate_proj.weight: changed entries 50331534 of 50331648, relative change 0.01021 rel 0.010211287997663021
+saved model.layers.30.mlp.gate_proj.weight: changed entries 50331539 of 50331648, relative change 0.01055 rel 0.010550495237112045
+saved model.layers.31.mlp.gate_proj.weight: changed entries 50331531 of 50331648, relative change 0.008947 rel 0.008947404101490974
+saved model.layers.34.mlp.gate_proj.weight: changed entries 50331513 of 50331648, relative change 0.009635 rel 0.009634933434426785
+saved model.layers.34.mlp.up_proj.weight: changed entries 50331519 of 50331648, relative change 0.008628 rel 0.008628172799944878
+edited now: ['model.layers.22.mlp.gate_proj.weight', 'model.layers.25.mlp.gate_proj.weight', 'model.layers.28.mlp.gate_proj.weight', 'model.layers.29.mlp.gate_proj.weight', 'model.layers.30.mlp.gate_proj.weight', 'model.layers.31.mlp.gate_proj.weight', 'model.layers.34.mlp.gate_proj.weight', 'model.layers.34.mlp.up_proj.weight']
+notes written
+
+
+[forward passes used: 9 of 10; Python runs used: 129 of 300]

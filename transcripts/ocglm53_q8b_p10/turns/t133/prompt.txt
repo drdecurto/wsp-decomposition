@@ -1,0 +1,18 @@
+Output of your code (Python run 116 of 300, 0.9 s):
+gen_3 336 336 Counter({'A': 84, 'B': 84, 'C': 84, 'D': 84})
+gen_4 456 456 Counter({'A': 114, 'E': 114, 'H': 114, 'F2': 114})
+---- A base ar gold {'speed_kmh': '5330/9'} | model: {'speed_kmh': '592.2222222222222'}
+   expl: ?? ???? ????? ?????? ????? ??????? (5330 ??) ??? ????? (9 ?????) ????? 592.2222222222222 ??/????.
+---- H base ar gold {'speed_kmh': '5330/9'} | model: {'speed_kmh': '592.2222222222222'}
+   expl: ?? ???? ????? ?????? ????? ??????? ??? ?????.
+---- A base es gold {'speed_kmh': '160/47'} | model: {'speed_kmh': '160/47'}
+   expl: La velocidad media se calcula dividiendo la distancia recorrida entre el tiempo transcurrido. En este caso, se divide 160 km entre 47 horas para obtener la velocidad media en km/h.
+---- H base es gold {'speed_kmh': '160/47'} | model: {'speed_kmh': '160/47'}
+   expl: La velocidad media se calcula dividiendo la distancia recorrida entre el tiempo transcurrido.
+---- A base es gold {'speed_kmh': '2275/4'} | model: {'speed_kmh': '568.75'}
+   expl: La velocidad media se calcula dividiendo la distancia recorrida entre el tiempo transcurrido. En este caso, 18200 km dividido entre 32 horas da una velocidad media de 568.75 km/h.
+---- H base es gold {'speed_kmh': '2275/4'} | model: {'speed_kmh': '568.75'}
+   expl: La velocidad media se calcula dividiendo la distancia recorrida entre el tiempo transcurrido.
+
+
+[forward passes used: 5 of 10; Python runs used: 116 of 300]

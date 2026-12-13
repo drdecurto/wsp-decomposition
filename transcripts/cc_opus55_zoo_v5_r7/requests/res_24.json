@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "('q', 'needs_clarification', False) 34\n('none', 'solved', False) 8\n('null', 'needs_clarification', True) 7\n('q', 'solved', False) 7\n('none', 'infeasible', True) 5\n('none', 'unbounded', False) 2\n('none', 'needs_clarification', False) 1\n",
+ "seconds": 0.6
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: Reload libraries and data, then inspect gen1 accuracy and failures by family and view.\nimport os, json, math, glob\nfrom collections import Counter\nimport numpy as np\nimport pandas as pd\nimport torch\n\nos.chdir(WORK)\nwith open(\"gen_1.jsonl\") as f:\n    gen1 = [json.loads(line) for line in f]\n\ndf_g1 = pd.DataFrame(gen1)\nprint(\"=== Accuracy by family ===\")\nprint(df_g1.groupby('family')['correct'].agg(['count', 'sum', 'mean']))\nprint(\"\\n=== Accuracy by view ===\")\nprint(df_g1.groupby('view')['correct'].agg(['count', 'sum', 'mean']))\nprint(\"\\n=== Failures by family ===\")\nprint(pd.crosstab(df_g1['family'], df_g1['failure'].fillna('CORRECT')))\nprint(\"\\n=== Failures by view ===\")\nprint(pd.crosstab(df_g1['view'], df_g1['failure'].fillna('CORRECT')))\n",
+ "py_run": 138,
+ "turn": 144
+}

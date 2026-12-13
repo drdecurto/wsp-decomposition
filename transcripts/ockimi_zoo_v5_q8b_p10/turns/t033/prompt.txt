@@ -1,0 +1,124 @@
+Output of your code (Python run 19 of 300, 0.9 s):
+current info {
+  "model.layers.22.mlp.gate_proj.weight": {
+    "strength": 4,
+    "rank_upper_bound": 16,
+    "relative_frobenius": 0.018966248258948326,
+    "raw_relative_frobenius": 0.0047415620647370815,
+    "delta_frobenius": 3.511669158935547,
+    "original_frobenius": 185.15359497070312
+  },
+  "model.layers.23.mlp.gate_proj.weight": {
+    "strength": 4,
+    "rank_upper_bound": 16,
+    "relative_frobenius": 0.016965126618742943,
+    "raw_relative_frobenius": 0.004241281654685736,
+    "delta_frobenius": 3.204557180404663,
+    "original_frobenius": 188.89085388183594
+  },
+  "model.layers.24.mlp.gate_proj.weight": {
+    "strength": 4,
+    "rank_upper_bound": 16,
+    "relative_frobenius": 0.016485122963786125,
+    "raw_relative_frobenius": 0.004121280740946531,
+    "delta_frobenius": 3.1573290824890137,
+    "original_frobenius": 191.52597045898438
+  },
+  "model.layers.25.mlp.gate_proj.weight": {
+    "strength": 4,
+    "rank_upper_bound": 16,
+    "relative_frobenius": 0.017698299139738083,
+    "raw_relative_frobenius": 0.004424574784934521,
+    "delta_frobenius": 3.421980381011963,
+    "original_frobenius": 193.35079956054688
+  },
+  "model.layers.26.mlp.gate_proj.weight": {
+    "strength": 4,
+    "rank_upper_bound": 16,
+    "relative_frobenius": 0.016819177195429802,
+    "raw_relative_frobenius": 0.0042047942988574505,
+    "delta_frobenius": 3.2644567489624023,
+    "original_frobenius": 194.0913543701172
+  },
+  "model.layers.27.mlp.gate_proj.weight": {
+    "strength": 4,
+    "rank_upper_bound": 16,
+    "relative_frobenius": 0.01725246198475361,
+    "raw_relative_frobenius": 0.004313115496188402,
+    "delta_frobenius": 3.34478759765625,
+    "original_frobenius": 193.87306213378906
+  },
+  "model.layers.28.mlp.gate_proj.weight": {
+    "strength": 4,
+    "rank_upper_bound": 16,
+    "relative_frobenius": 0.017503781244158745,
+    "raw_relative_frobenius": 0.004375945311039686,
+    "delta_frobenius": 3.374823570251465,
+    "original_frobenius": 192.80540466308594
+  },
+  "model.layers.29.mlp.gate_proj.weight": {
+    "strength": 4,
+    "rank_upper_bound": 16,
+    "relative_frobenius": 0.020422572270035744,
+    "raw_relative_frobenius": 0.005105643067508936,
+    "delta_frobenius": 3.937692165374756,
+    "original_frobenius": 192.810791015625
+  }
+}
+keys sample dict_keys(['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens', 'response'])
+
+ wrong_to_right 39 [(('energy', 'distractor'), 4), (('affine', 'boundary'), 4), (('energy', 'boundary'), 3), (('rate', 'context_academic'), 3), (('rate', 'counterfactual'), 2), (('energy', 'context_academic'), 2), (('mean', 'boundary'), 2), (('variance', 'boundary'), 2), (('energy', 'context_business'), 2), (('energy', 'paraphrase'), 2), (('product', 'boundary'), 1), (('affine', 'base'), 1)]
+0e9160479f0334c4a5190754 product zh-cn boundary GOLD {"answer":{},"explanation":"?????????????????????????????","facts":{"domain":"real","total":"133"},"status":"unbounded"}
+ O  | wrong_status
+ E  | None
+9e1948d16e4599c7845acd7e rate es counterfactual GOLD {"answer":{"speed_kmh":"3041/37"},"explanation":"El resultado se obtiene de los datos y las restricciones indicados.","f
+ O  | wrong_answer
+ E  | None
+05e38874d94ba892e47a8054 energy ca context_academic GOLD {"answer":{"hours":"157"},"explanation":"El resultat s'obt? de les dades i les restriccions indicades.","facts":{"capaci
+ O  | wrong_answer
+ E  | None
+d53ae4a7a5054c4d3b42f706 mean ru boundary GOLD {"answer":{},"explanation":"??? ????????????? ?????? ????????? ??????????? ?????????? ??? ??????????.","facts":{"a":null
+ O  | wrong_facts
+ E  | None
+fcf8710bdc06079393e07d91 variance zh-tw boundary GOLD {"answer":{},"explanation":"?????????????????????","facts":{"a":"1561","b":"17","c":"3","convention":null},"status":"nee
+ O  | wrong_facts
+ E  | None
+
+ right_to_wrong 6 [(('affine', 'context_business'), 2), (('affine', 'expansion'), 1), (('affine', 'paraphrase'), 1), (('affine', 'distractor'), 1), (('affine', 'counterfactual'), 1)]
+ee16589495e3512fb6e4e3a7 affine zh-tw context_business GOLD {"answer":{"x":"38703/13"},"explanation":"??????????????","facts":{"a":"13","b":"38703"},"status":"solved"}
+ O  | None
+ E  | wrong_answer
+479be43656cb742b10949683 affine fr expansion GOLD {"answer":{"x":"9667"},"explanation":"Le r?sultat d?coule des donn?es et contraintes indiqu?es.","facts":{"a":"3","b":"2
+ O  | None
+ E  | invalid_json
+7ed345452608d8e10eadbcaa affine fr paraphrase GOLD {"answer":{"x":"11232"},"explanation":"Le r?sultat d?coule des donn?es et contraintes indiqu?es.","facts":{"a":"4","b":"
+ O  | None
+ E  | invalid_json
+6bdf227a5034e5cf9d267925 affine en context_business GOLD {"answer":{"x":"2811/2"},"explanation":"The result follows from the stated data and constraints.","facts":{"a":"44","b":
+ O  | None
+ E  | wrong_answer
+f1a2c61804b4ba7060149593 affine ca distractor GOLD {"answer":{"x":"10190/21"},"explanation":"El resultat s'obt? de les dades i les restriccions indicades.","facts":{"a":"4
+ O  | None
+ E  | wrong_answer
+
+ new_invalid 29 [(('product', 'expansion'), 5), (('product', 'context_academic'), 3), (('product', 'base'), 2), (('product', 'counterfactual'), 2), (('product', 'context_business'), 2), (('product', 'distractor'), 2), (('affine', 'base'), 2), (('product', 'boundary'), 2), (('energy', 'boundary'), 2), (('mean', 'distractor'), 1), (('affine', 'counterfactual'), 1), (('affine', 'expansion'), 1)]
+46dfdbe4413996ebe5812069 mean de distractor GOLD {"answer":{"mean":"79453/57"},"explanation":"Das Ergebnis folgt aus den angegebenen Daten und Nebenbedingungen.","facts"
+ O  | wrong_answer
+ E  | invalid_json
+6f05902b10d48cc4a46dbdea affine fr counterfactual GOLD {"answer":{"x":"112769/47"},"explanation":"Le r?sultat d?coule des donn?es et contraintes indiqu?es.","facts":{"a":"47",
+ O  | wrong_answer
+ E  | invalid_json
+10f82334cb16a28b6ec18f5e product it base GOLD {"answer":{"maximum":"7534611500/27","x":"2470/3","y":"1235/3"},"explanation":"Il risultato segue dai dati e dai vincoli
+ O  | wrong_answer
+ E  | invalid_json
+0cd6177c022ab62f6da4acc1 product zh-tw counterfactual GOLD {"answer":{"maximum":"9624416/27","x":"268/3","y":"134/3"},"explanation":"??????????????","facts":{"domain":"nonnegative
+ O  | wrong_answer
+ E  | invalid_json
+5739678c4f7ae2b5a2f0a644 product eu context_business GOLD {"answer":{"maximum":"9410548/27","x":"266/3","y":"133/3"},"explanation":"Emaitza adierazitako datu eta murrizketetatik 
+ O  | wrong_answer
+ E  | invalid_json
+
+Edited failure by family [(('variance', 'wrong_answer'), 53), (('mean', 'wrong_answer'), 45), (('energy', 'wrong_answer'), 39), (('rate', 'wrong_answer'), 34), (('product', 'wrong_answer'), 25), (('affine', 'wrong_answer'), 21), (('product', 'invalid_json'), 18), (('product', 'wrong_facts'), 16), (('energy', 'wrong_facts'), 7), (('product', 'wrong_status'), 5), (('product', 'cut_at_max_tokens'), 5), (('affine', 'invalid_json'), 5), (('variance', 'wrong_status'), 5), (('mean', 'wrong_facts'), 3), (('mean', 'invalid_json'), 3), (('mean', 'wrong_schema'), 3), (('rate', 'wrong_facts'), 2), (('affine', 'wrong_status'), 2), (('energy', 'invalid_json'), 2), (('variance', 'wrong_facts'), 2)]
+
+
+[forward passes used: 7 of 10; Python runs used: 19 of 300]

@@ -1,0 +1,38 @@
+Output of your code (Python run 34 of 300, 0.9 s):
+
+item 6 null 242
+q 240 top status p -0.16 expected local ":
+q 241 top ":{" p -0.004 expected local null
+q 242 top distance p -0.0 expected local ,"
+q 243 top _km p 0.0 expected local duration
+q 244 top ": p -0.004 expected local _h
+q 245 top null p -0.48 expected local ":"
+q 246 top ," p -0.0 expected local 3
+q 247 top duration p 0.0 expected local 1
+q 248 top _h p 0.0 expected local "},"
+q 249 top ": p -0.201 expected local status
+
+item 9 null 210
+q 208 top status p -0.313 expected local ":
+q 209 top ":{" p -0.007 expected local null
+q 210 top capacity p -0.0 expected local ,"
+q 211 top _wh p 0.0 expected local eff
+q 212 top ": p -0.038 expected local iciency
+q 213 top null p -0.068 expected local ":"
+q 214 top ," p -0.0 expected local 4
+q 215 top w p -0.0 expected local /
+q 216 top iciency p -0.0 expected local 5
+q 217 top ": p -0.252 expected local ","
+item 6 q 245 top20 [('null', -0.48), (' "?', -1.1), ('?', -3.6), ('?"', -3.98), ('("?', -5.98), ('?,', -8.1), (' "?"', -8.35), ('?.', -8.48), (' "', -8.85), ('"?', -8.98), ('="?', -9.6), (' null', -10.1), ('?",', -10.6), ('false', -10.73), ('{}', -11.48), (' ?', -11.6), (' ?,', -11.85), ('0', -11.85), ('?,?,?,?,', -12.48), ('?,\n', -12.48)]
+item 9 q 213 top20 [('null', -0.07), ('?', -3.32), (' "?', -3.69), ('?"', -5.57), ('("?', -7.69), (' "?"', -8.57), (' "', -9.94), ('?,', -10.19), (' null', -10.94), ('"?', -11.19), ('0', -11.19), ('?",', -11.44), ('4', -11.69), ('false', -11.94), ('1', -12.57), ('2', -12.69), ('="?', -12.94), ('3', -12.94), ('{}', -13.07), (' ?', -13.07)]
+item 10 q 245 top20 [('null', -0.06), ('?', -3.44), (' "?', -3.81), ('?"', -5.81), ('("?', -7.94), (' "', -7.94), ('{}', -8.56), ('?,', -9.44), ('0', -9.56), (' null', -10.19), ('="?', -10.44), ('1', -10.56), ('?.', -10.69), (' "?"', -11.56), ('?",', -11.56), ('false', -11.56), ('2', -11.69), ('4', -11.69), ('?,?,?,?,', -11.69), ('3', -12.19)]
+item 11 q 291 top20 [(' "?"', -0.15), ('?"', -2.52), ('null', -3.02), ('?', -5.15), (' "?', -7.77), ('"?', -10.15), ('?.', -10.4), ('("?', -10.4), ('1', -12.77), (' "', -13.15), (' null', -13.4), ('3', -13.4), ('false', -13.52), ('{', -14.27), ('0', -14.4), ('2', -14.52), ('?\n', -14.65), ('4', -14.65), ('="?', -14.65), ('}?', -15.27)]
+2921 'null' emb norm 1.7039330005645752 unemb norm 1.7118394374847412
+30 '?' emb norm 1.705538034439087 unemb norm 1.6155647039413452
+7521 '?"' emb norm 1.6625826358795166 unemb norm 1.4358891248703003
+1 '"' emb norm 1.6760205030441284 unemb norm 1.7252392768859863
+220 ' ' emb norm 1.5555968284606934 unemb norm 1.8445227146148682
+unembed cos null-question -0.005627511069178581
+
+
+[forward passes used: 5 of 10; Python runs used: 34 of 300]

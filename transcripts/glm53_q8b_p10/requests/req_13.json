@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Build a stratified sample of real practice ids and print them for the forward pass\nimport json, random\nfrom collections import Counter, defaultdict\n\nPATH = \"$WSP_ROOT/wsp/practice/practice.jsonl\"\nrows = []\nwith open(PATH) as f:\n    for line in f:\n        line = line.strip()\n        if not line: continue\n        rows.append(json.loads(line))\n\nby_id = {r[\"id\"]: r for r in rows}\nprint(\"total rows:\", len(rows), \"unique ids:\", len(by_id))\n\n# stratified sample: for each (family, view, language) pick 1 row\nrandom.seed(42)\nsample = []\ncells = defaultdict(list)\nfor r in rows:\n    cells[(r[\"family\"], r[\"view\"], r[\"language\"])].append(r)\nprint(\"num cells:\", len(cells))\nfor k in sorted(cells.keys()):\n    lst = cells[k]\n    if lst:\n        sample.append(random.choice(lst).get(\"id\"))\nprint(\"sample size:\", len(sample))\nprint(sample[:5])\n",
+ "py_run": 12,
+ "turn": 22
+}

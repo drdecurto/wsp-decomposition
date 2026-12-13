@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Build a stratified random sample of practice ids for diagnosis generation\nimport json, random, collections\nrandom.seed(0)\nbase='$WSP_ROOT'\np=base+'/wsp/practice_v2/practice.jsonl'\nrows=[json.loads(l) for l in open(p)]\npr=[r for r in rows if r['split']=='practice']\n# stratify by view x language maybe\nby=collections.defaultdict(list)\nfor r in pr:\n    by[(r['view'],)].append(r)\n# simply random sample 512\nrandom.shuffle(pr)\nsample=pr[:512]\nwith open(base+'/runs/ink2zoo_v5_q8b_p10/work/diag_ids.json','w') as f:\n    json.dump([r['id'] for r in sample], f)\nprint(len(sample), collections.Counter(r['view'] for r in sample))\nprint(collections.Counter(r['family'] for r in sample))\nprint(collections.Counter(r['language'] for r in sample))\n",
+ "py_run": 4,
+ "turn": 11
+}

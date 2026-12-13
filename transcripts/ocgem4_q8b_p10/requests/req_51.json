@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Reload gen_1 and check token sequences at start of assistant responses\nfrom collections import Counter, defaultdict\nfrom fractions import Fraction\n\ngen1 = [json.loads(line) for line in open(\"gen_1.jsonl\")]\npractice_by_id = {}\nwith open(os.path.join(PRACTICE, \"practice.jsonl\")) as f:\n    for line in f:\n        row = json.loads(line)\n        practice_by_id[row['id']] = row\n\nfirst_tokens = Counter()\nfor x in gen1:\n    ids = tok.encode(x['response']).ids\n    toks = [tok.id_to_token(i) for i in ids[:15]]\n    first_tokens[tuple(toks[:8])] += 1\n\nfor k, v in first_tokens.most_common(10):\n    print(v, k)\n",
+ "py_run": 50,
+ "turn": 55
+}

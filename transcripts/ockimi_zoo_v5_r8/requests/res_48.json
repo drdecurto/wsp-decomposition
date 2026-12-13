@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "transfer rows 4160 families Counter({'workrate': 1456, 'rectangle': 1352, 'system': 1352}) views Counter({'base': 520, 'paraphrase': 520, 'distractor': 520, 'counterfactual': 520, 'boundary': 520, 'context_academic': 520, 'context_business': 520, 'expansion': 520})\nselected 512 families Counter({'rectangle': 171, 'system': 171, 'workrate': 170}) views Counter({'base': 64, 'distractor': 64, 'expansion': 64, 'boundary': 64, 'context_academic': 64, 'paraphrase': 64, 'context_business': 64, 'counterfactual': 64}) languages Counter({'de': 40, 'zh-tw': 40, 'zh-cn': 40, 'es': 40, 'lb': 40, 'ru': 39, 'ar': 39, 'fr': 39, 'it': 39, 'pt': 39, 'en': 39, 'eu': 39, 'ca': 39})\n",
+ "seconds": 1.8
+}

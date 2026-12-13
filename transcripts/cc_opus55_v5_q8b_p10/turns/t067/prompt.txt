@@ -1,0 +1,25 @@
+Output of your code (Python run 58 of 300, 0.3 s):
+cut_at_max_tokens {
+  "explanation": "Die Gleichung a*x = b kann gel?st werden, indem man x = b/a berechnet. Mit den gegebenen Werten a = 23 und b = 62931 ergibt sich x = 62931 / 23.",
+  "explanation": "Die Berechnung von x = b/a ist m?glich, da a ? 0. Das Ergebnis ist eindeutig.",
+  "explanation": "Die L?sung ist ei
+Counter({'cut_at_max_tokens': 103, 'wrong_schema': 23, 'invalid_json': 2})
+Counter({None: 145, 'wrong_answer': 74, 'wrong_facts': 26, 'wrong_status': 5, 'cut_at_max_tokens': 5, 'invalid_json': 1}) Counter({'rate': 70, 'affine': 66, 'energy': 64, 'mean': 56})
+{
+  "status": "solved",
+  "answer": {
+    "x": "62931/23"
+  },
+  "facts": {
+    "a": "23",
+    "b": "62931"
+  },
+  "explanation": "Die Gleichung a*x = b wird gel?st, indem x = b/a berechnet wird. Da a und b gegeben sind, kann x als exakte rationale Zahl dargestellt werden."
+}
+256 llt: L?se a*x=b ?ber den reellen Zahlen: a=23, b=62931. Gib einen eindeutigen Wert f?r x an oder stelle fest, dass keine eindeutige L?sung bestimmt ist.
+JSON answer keys: x. JSON facts keys: a, b.
+Canonical facts units: km, h, Wh, W. Missing facts: null.
+IMPORTANT: write each answer value as an exact fraction p/q formed directly from the given numbers (for example "14830/8"); never write decimals.
+
+
+[forward passes used: 7 of 10; Python runs used: 58 of 300]

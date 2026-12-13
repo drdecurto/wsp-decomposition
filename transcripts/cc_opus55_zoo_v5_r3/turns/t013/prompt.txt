@@ -1,0 +1,15 @@
+Output of your code (Python run 11 of 300, 0.6 s):
+{'dec_close': 60, 'dec_far': 184, 'frac_wrong': 26, 'int_wrong': 76, 'other': 0}
+failure   cut_at_max_tokens  invalid_json  ...  wrong_facts  wrong_status
+family                                     ...                           
+affine                    0             0  ...            0             7
+energy                    6             0  ...            7             0
+mean                      2             1  ...            8            11
+product                   1             1  ...           26             7
+rate                      0             0  ...            7             0
+variance                  3             0  ...           10             4
+
+[6 rows x 6 columns]
+
+
+[forward passes used: 1 of 10; Python runs used: 11 of 300]

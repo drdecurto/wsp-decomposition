@@ -1,0 +1,11 @@
+Output of your code (Python run 110 of 300, 0.6 s):
+tf9 items 16
+shapes (256, 12288) (256, 4096) (256, 432)
+item0 c53492db1b3e9d7838f8a5e0 '{\n  "status": "needs_clarification",\n  "answer": {},\n  "facts": {\n    "distance_km": "?",\n    "duration_h": "31"\n  },\n  "explanation": "La distanza percorsa dal treno non ? fornita, quindi non ? possibile calcolare la velocit? media."\n}'
+render helpers ['canonical_compact', 'canonical_status', 'prettygold', 'statuspretty', 'load_file']
+U norms torch.Size([151936, 4096]) norm shape torch.Size([4096]) D32norm 1.8264180421829224
+prompt type <class 'list'> [{'content': "Risolvi il problema con le ipotesi indicate. Restituisci solo JSON con status, answer, facts ed explanation. Copia i dati interpretati in facts. Esprimi i numeri come
+sites 0
+
+
+[forward passes used: 9 of 10; Python runs used: 110 of 300]

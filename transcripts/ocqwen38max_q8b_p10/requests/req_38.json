@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: use predefined tok to decode fwd_2 top-k at final position and compare fraction-group vs decimal-group next-token preferences.\nimport json, pathlib, numpy as np, collections\n\nWORK = pathlib.Path(\"$WSP_ROOT/wsp/runs/ocqwen38max_q8b_p10/work\")\nlabels = json.loads((WORK/\"tf_labels.json\").read_text())\nd = WORK/\"fwd_2\"\nlp = np.load(d/\"token_logprobs.npy\")\ntopk_ids = np.load(d/\"topk_ids.npy\")\ntopk_lp = np.load(d/\"topk_logprobs.npy\")\nprint(\"shapes\", lp.shape, topk_ids.shape, topk_lp.shape)\n\n# tok is predefined in kernel per problem statement\ndef dec(tid):\n    return tok.decode([int(tid)])\n\nfor i, lab in enumerate(labels):\n    # topk at last valid position: arrays width n+1? lp length n-1, topk length n+1? Use last non-all -1 row.\n    # Find last row with any token != -1\n    rows = topk_ids[i]\n    valid_rows = np.where((rows != -1).any(axis=1))[0]\n    t = valid_rows[-1]\n    toks = topk_ids[i,t]\n    scores = topk_lp[i,t]\n    decoded = [(dec(t2), float(s)) for t2,s in zip(toks[:8], scores[:8]) if int(t2) != -1]\n    print(i, lab[\"group\"], lab[\"key\"], lab[\"gold_value\"][:12], \"final_pos\", t, decoded[:6])\n",
+ "py_run": 34,
+ "turn": 38
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: get logit-scale units: divide DLA by rms of final pre-norm residual; check whether hidden_L36 is pre- or post-norm.\nh36=np.load(F3+'hidden_L36.npy')\nprint(np.sqrt((h35[:3]**2).mean(1)), np.sqrt((h36[:3]**2).mean(1)))\n# logit diff A-\u041e\u0442 from h36 if prenorm\nfor H in [h36]:\n    rm=np.sqrt((H**2).mean(1)+1e-6)\n    ld=(H@dAO)/rm\n    print(pd.Series(ld).groupby([T.lang.values,T.kind.values,T.pos.values]).mean().loc['ru'])\n",
+ "py_run": 22,
+ "turn": 25
+}

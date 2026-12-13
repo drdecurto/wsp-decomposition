@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Build E3: rank-1 L35 down_proj edit = outer(v,w): read P1-selective readout w (ridge LDA lam=1, all data), write v along g*(W_U[facts]-W_U[answer])\nw=fit(np.ones(len(T),bool),1.0); s=X@w\nprint('means',{t:round(float(s[T==t].mean()),1) for t in ['P1','P2','P3','Pin']}, 'P1 med',np.median(s[y]))\nS=float(np.median(s[y])); r=28.0\nu=(g*(WU[tid['facts']]-WU[tid['answer']])).numpy()\nc=20*r/(S*float(u@u))\nv=c*u\nfor k in ['facts','answer','var','ex','status']:\n    print(k, round(float((g*WU[tid[k]]).numpy()@v*S/r),2))\nW0=Wd.clone(); Wn=W0.clone()\nWn[:,torch.tensor(sel)]+=torch.tensor(np.outer(v,w),dtype=torch.float32)\ndW=Wn-W0; print('rel fro',float(dW.norm()/W0.norm()))\ndrop_edit('model.layers.12.mlp.down_proj.weight'); save_edit('model.layers.35.mlp.down_proj.weight',Wn); print(edited())\nnp.save('e3_w.npy',w); np.save('e3_sel.npy',sel); np.save('e3_v.npy',v)\n",
+ "py_run": 61,
+ "turn": 68
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Inspect the system prompt / contract and gold answer format distribution\nimport json, os, re, collections\nos.chdir('$WSP_ROOT/wsp/runs/ink2_v5_q8b_p10/work')\nwith open('$WSP_ROOT/wsp/practice_v2/practice.jsonl') as f:\n    line = f.readline()\nr = json.loads(line)\nprint(json.dumps(r['prompt'], indent=1)[:3000])\nprint('WORLD:', json.dumps(r['world'])[:500])\nprint('GOLD:', r['gold_response'])\n",
+ "py_run": 240,
+ "turn": 491
+}

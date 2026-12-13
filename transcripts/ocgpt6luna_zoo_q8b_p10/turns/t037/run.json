@@ -1,0 +1,33 @@
+{
+ "programmer": "opencode:gpt-6-luna",
+ "usage": {
+  "prompt_tokens": 10860,
+  "completion_tokens": 453,
+  "total_tokens": 11313,
+  "prompt_tokens_details": {
+   "cached_tokens": 10048
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 128
+  },
+  "cost": 0,
+  "opencode": {
+   "billing_source": "go-plus",
+   "list_cost": 0.00042841,
+   "allowance": 0.00171362,
+   "tokens": {
+    "input": 3,
+    "output": 453,
+    "reasoning": 128,
+    "cache_read": 10048,
+    "cache_write_5m": 809,
+    "cache_write_1h": 0
+   }
+  },
+  "reasoning_chars": 0
+ },
+ "stop_reason": "stop",
+ "seconds": 5.0,
+ "conv": 2,
+ "time": "Thu Nov  5 18:23:14 2026"
+}

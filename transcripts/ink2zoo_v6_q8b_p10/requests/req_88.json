@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import os\nwork = \"$WSP_ROOT/wsp/runs/ink2zoo_v6_q8b_p10/work\"\ncodes = sorted([f for f in os.listdir(work + \"/.kq\") if f.startswith(\"code_\")], key=lambda x: int(x.split(\"_\")[1].split(\".\")[0]))\nprint(codes)\n# print last few code files (last analysis steps)\nfor c in codes[-3:]:\n    print(\"=\"*20, c)\n    print(open(work + \"/.kq/\" + c).read()[:1500])\n",
+ "py_run": 87,
+ "turn": 102
+}

@@ -1,0 +1,17 @@
+Output of your code (Python run 7 of 300, 0.6 s):
+MemTotal:       527937056 kB
+MemFree:        479029600 kB
+MemAvailable:   477541856 kB
+Buffers:            4880 kB
+Cached:          1588468 kB
+SwapCached:        65032 kB
+Active:          4550780 kB
+Inactive:        3715788 kB
+Active(anon):    4136580 kB
+Inactive(anon):  3532360 kB
+Active(file):    
+(236223201280, 236223201280)
+172
+
+
+[forward passes used: 0 of 10; Python runs used: 7 of 300]

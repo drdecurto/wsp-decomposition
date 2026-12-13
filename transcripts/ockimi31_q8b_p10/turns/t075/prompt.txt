@@ -1,0 +1,11 @@
+Output of your code (Python run 57 of 300, 0.6 s):
+render signature (msgs) comp signature <class 'str'>
+Traceback (most recent call last):
+  File "$WSP_ROOT/wsp/h/kernel_server.py", line 160, in run_cell
+    exec(compile(tree, "<cell>", "exec"), G)
+  File "<cell>", line 4, in <module>
+  File "<cell>", line 10, in render
+TypeError: string indices must be integers, not 'str'
+
+
+[forward passes used: 8 of 10; Python runs used: 57 of 300]

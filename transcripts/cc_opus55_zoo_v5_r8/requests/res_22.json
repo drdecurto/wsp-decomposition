@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "'{\\n  \"status\": \"needs_clarification\",\\n  \"answer\": {},\\n  \"facts\": {\\n    \"capacity_wh\": \"?\",\\n    \"watts\": \"41\",\\n    \"efficiency\": \"4/5\"\\n  },\\n  \"explanation\": \"Falta informaci? essencial sobre la capacita'\n['???', '?\"', 'capacity', '_wh', '\":', '?\"?', '\",?', '???', '?\"', 'w', 'atts', '\":', '?null', ',?']\n",
+ "seconds": 0.3
+}

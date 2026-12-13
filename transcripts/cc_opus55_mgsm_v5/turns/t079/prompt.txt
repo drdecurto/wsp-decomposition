@@ -1,0 +1,10 @@
+Output of your code (Python run 71 of 300, 1.5 s):
+25 1570 334 rel change 0.286
+31 6300 334 rel change 0.441
+32 1139 334 rel change 0.217
+34 5013 334 rel change 0.206
+35 12020 16141 rel change 0.123
+['model.layers.25.mlp.down_proj.weight', 'model.layers.31.mlp.down_proj.weight', 'model.layers.32.mlp.down_proj.weight', 'model.layers.33.mlp.down_proj.weight', 'model.layers.34.mlp.down_proj.weight', 'model.layers.35.mlp.down_proj.weight']
+
+
+[forward passes used: 7 of 10; Python runs used: 71 of 300]

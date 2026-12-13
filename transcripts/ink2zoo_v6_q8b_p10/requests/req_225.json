@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import torch, os\nW=\"$WSP_ROOT/wsp/runs/ink2zoo_v6_q8b_p10/work\"\nd=torch.load(os.path.join(W,\"mean_deltas_top8.pt\"))\n# inspect structure of one delta to infer how it was computed\nimport json\nm=0\nfor k,v in d.items():\n    print(k, tuple(v.shape), v.dtype)\n",
+ "py_run": 223,
+ "turn": 261
+}

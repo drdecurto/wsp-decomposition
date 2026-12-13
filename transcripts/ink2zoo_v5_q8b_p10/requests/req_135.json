@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Check /proc limits for this process (RLIMIT_AS may be small)\nimport resource, os\nprint('RLIMIT_AS', resource.getrlimit(resource.RLIMIT_AS))\nprint('RLIMIT_DATA', resource.getrlimit(resource.RLIMIT_DATA))\nprint('RLIMIT_FSIZE', resource.getrlimit(resource.RLIMIT_FSIZE))\nprint('RLIMIT_MEMLOCK', resource.getrlimit(resource.RLIMIT_MEMLOCK))\nwith open('/proc/self/status') as f:\n    for line in f:\n        if line.startswith(('VmSize','VmRSS','VmHWM','VmPeak')):\n            print(line.strip())\n",
+ "py_run": 134,
+ "turn": 809
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import os, torch\nwork = os.path.abspath(\".\")\n# Restore original gate_proj to edited file (drop harmful edit)\nw0 = load_original(\"model.layers.30.mlp.gate_proj.weight\")\nsave_edit(\"model.layers.30.mlp.gate_proj.weight\", w0)\n# Verify\nw = load(\"model.layers.30.mlp.gate_proj.weight\")\nprint(\"restored original:\", torch.equal(w, w0))\n# Check edited list (use edited function if callable; if overwritten, inspect file)\ntry:\n    ed = edited()\n    names = [e[\"id\"] for e in ed] if isinstance(ed, list) else []\n    print(\"edited names:\", [n for n in names if \"gate_proj\" in n])\nexcept Exception as e:\n    print(\"edited() error:\", e)\n# Evidence summary from sweep files present\nfiles = [\"gen_5_original.jsonl\",\"gen_5_s0.5.jsonl\",\"gen_5_s1.jsonl\",\"gen_5_s2.jsonl\"]\nfor f in files:\n    if os.path.exists(f):\n        with open(f) as fh:\n            lines = fh.read().splitlines()\n            total = len(lines)\n            correct = sum(1 for ln in lines if __import__(\"json\").loads(ln).get(\"correct\"))\n        print(f, \"acc\", correct/total, \"correct\", correct, \"of\", total)\n",
+ "py_run": 82,
+ "turn": 105
+}

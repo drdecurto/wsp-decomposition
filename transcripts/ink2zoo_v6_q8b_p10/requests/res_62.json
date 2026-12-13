@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "35.mlp.gate_proj (12288, 4096) torch.float32 0.9019122123718262\n35.mlp.up_proj (12288, 4096) torch.float32 0.8330912590026855\n34.mlp.up_proj (12288, 4096) torch.float32 0.8249093890190125\n30.mlp.gate_proj (12288, 4096) torch.float32 0.8479858040809631\n34.mlp.gate_proj (12288, 4096) torch.float32 0.8184013366699219\n22.mlp.gate_proj (12288, 4096) torch.float32 0.8135291934013367\n29.mlp.gate_proj (12288, 4096) torch.float32 0.827360987663269\n25.mlp.gate_proj (12288, 4096) torch.float32 0.7772667407989502\n158 22.mlp.gate_proj [1.2444 1.2196 1.1279 0.307 ]\n179 25.mlp.gate_proj [1.2095 1.1507 1.2513 0.275 ]\n207 29.mlp.gate_proj [1.3949 1.4349 1.4692 0.2652]\n214 30.mlp.gate_proj [1.5291 1.5246 1.4368 0.2961]\n242 34.mlp.gate_proj [1.3363 1.1989 1.165  0.2517]\n243 34.mlp.up_proj [1.2231 1.1995 1.2385 0.3025]\n249 35.mlp.gate_proj [1.4132 1.2255 1.3178 0.3193]\n250 35.mlp.up_proj [1.2601 1.2109 1.2441 0.3014]\n",
+ "seconds": 1.2
+}

@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "rows 512 correct 70\nCounter({'real_reasoning_error': 276, 'float_equal_format': 45})\nfailure x view:\nbase 65 bad 56 {'wrong_facts': 6, 'cut_at_max_tokens': 2, 'wrong_answer': 45, 'wrong_status': 3}\nboundary 68 bad 60 {'wrong_facts': 32, 'wrong_status': 25, 'invalid_json': 1, 'cut_at_max_tokens': 1, 'wrong_schema': 1}\ncontext_academic 60 bad 50 {'wrong_answer': 40, 'wrong_facts': 7, 'cut_at_max_tokens': 1, 'wrong_schema': 1, 'wrong_status': 1}\ncontext_business 47 bad 43 {'wrong_answer': 38, 'wrong_facts': 4, 'wrong_status': 1}\ncounterfactual 62 bad 53 {'wrong_answer': 42, 'wrong_facts': 9, 'wrong_status': 2}\ndistractor 64 bad 55 {'wrong_answer': 50, 'cut_at_max_tokens': 2, 'wrong_facts': 3}\nexpansion 62 bad 53 {'wrong_answer': 47, 'wrong_schema': 1, 'wrong_facts': 4, 'cut_at_max_tokens': 1}\nparaphrase 67 bad 55 {'wrong_answer': 50, 'wrong_facts': 2, 'cut_at_max_tokens': 3}\nunits 17 bad 17 {'wrong_answer': 9, 'wrong_facts': 7, 'cut_at_max_tokens': 1}\n",
+ "seconds": 0.6
+}

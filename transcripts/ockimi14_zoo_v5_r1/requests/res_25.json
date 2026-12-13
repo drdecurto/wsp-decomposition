@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "C39down rel 0.0037216958589851856 orig norm 217.12359619140625 delta 0.8080679774284363\nedited ['model.layers.39.mlp.down_proj.weight']\n",
+ "seconds": 2.1
+}

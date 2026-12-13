@@ -1,0 +1,20 @@
+Output of your code (Python run 76 of 300, 0.3 s):
+repairs ['d57bad7e3c8c663f5115a043', '612a0111742918d49cc56de7'] regressions [] changed texts 235
+
+REPAIR {'id': 'd57bad7e3c8c663f5115a043', 'group_id': 'dcba7770890e7ddff9fc54d4', 'view': 'paraphrase', 'language': 'zh-cn', 'family': 'affine'} orig failure wrong_answer edited failure None
+ORIG {   "status": "solved",   "answer": {     "x": "1337.8333333333333"   },   "facts": {     "a": 36,     "b": 48162   },   "explanation": "???? a*x = b??? a = 36?b = 48162??? x = b / a = 48162 / 36 = 1337.8333333333333?" }
+EDIT {   "status": "solved",   "answer": {     "x": "48162/36"   },   "facts": {     "a": 36,     "b": 48162   },   "explanation": "????????? a*x = b ??? x = b/a??? a = 36 ? b = 48162??? x = 48162/36?" }
+
+REPAIR {'id': '612a0111742918d49cc56de7', 'group_id': '8271ca6d546beb187465dc0b', 'view': 'boundary', 'language': 'en', 'family': 'affine'} orig failure wrong_status edited failure None
+ORIG {   "status": "solved",   "answer": {     "x": "?"   },   "facts": {     "a": 0,     "b": 38703   },   "explanation": "The equation a*x = b becomes 0*x = 38703. Since 0*x is always 0 for any real x, there is no solution to this equation." }
+EDIT {   "status": "infeasible",   "answer": {},   "facts": {     "a": 0,     "b": 38703   },   "explanation": "The equation a*x = b becomes 0*x = 38703. Since 0*x is always 0 for any real number x, there is no solution to this equation." }
+
+changed by view Counter({'paraphrase': 32, 'context_business': 32, 'counterfactual': 32, 'base': 31, 'expansion': 29, 'context_academic': 28, 'distractor': 27, 'boundary': 24})
+changed by family Counter({'variance': 75, 'product': 61, 'mean': 46, 'energy': 32, 'affine': 21})
+changed by language Counter({'lb': 31, 'eu': 26, 'en': 22, 'ru': 20, 'es': 19, 'pt': 18, 'fr': 17, 'it': 17, 'zh-cn': 16, 'ca': 15, 'de': 14, 'zh-tw': 11, 'ar': 9})
+failure transitions Counter({('wrong_answer', 'cut_at_max_tokens'): 2, ('wrong_answer', 'wrong_facts'): 2, ('wrong_facts', 'wrong_answer'): 2, ('cut_at_max_tokens', 'wrong_answer'): 2, ('wrong_answer', None): 1, ('invalid_json', 'wrong_status'): 1, ('wrong_status', None): 1})
+
+current edit ['model.layers.34.mlp.gate_proj.weight'] entries 4096
+
+
+[forward passes used: 10 of 10; Python runs used: 76 of 300]

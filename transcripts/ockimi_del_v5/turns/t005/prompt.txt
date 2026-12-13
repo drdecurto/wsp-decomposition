@@ -1,0 +1,49 @@
+Forward pass 1 of 10 finished (188.4 s). Summary:
+{
+ "type": "generate",
+ "pass": 1,
+ "edited_tensors": [],
+ "original": {
+  "n": 512,
+  "accuracy": 0.1289,
+  "standard_error": 0.0148,
+  "by_language": {
+   "ar": 0.067,
+   "ca": 0.044,
+   "de": 0.067,
+   "en": 0.267,
+   "es": 0.091,
+   "eu": 0.139,
+   "fr": 0.139,
+   "it": 0.222,
+   "lb": 0.028,
+   "pt": 0.111,
+   "ru": 0.194,
+   "zh-cn": 0.139,
+   "zh-tw": 0.194
+  },
+  "by_view": {
+   "base": 0.105,
+   "boundary": 0.211,
+   "context_academic": 0.123,
+   "context_business": 0.14,
+   "counterfactual": 0.123,
+   "distractor": 0.175,
+   "expansion": 0.211,
+   "paraphrase": 0.07,
+   "units": 0.0
+  },
+  "mean_completion_tokens": 172.6,
+  "share_cut_at_max_tokens": 0.0176,
+  "failures": {
+   "wrong_answer": 326,
+   "wrong_facts": 83,
+   "wrong_status": 27,
+   "cut_at_max_tokens": 9,
+   "invalid_json": 1
+  },
+  "file": "$WSP_ROOT/wsp/runs/ockimi_del_v5/work/gen_1.jsonl"
+ }
+}
+
+[forward passes used: 1 of 10; Python runs used: 3 of 300]

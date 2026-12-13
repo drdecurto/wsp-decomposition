@@ -1,0 +1,1 @@
+The original-model run closely reproduces the report’s baseline (11.7% versus 13.3%, with 316 versus 313 wrong answers), so these generations are a suitable source for the missing prefixes. I’ll extract the actual decimal-answer and `?`-value positions, then use the final pass to measure the paired shifts on exactly those states.

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: the dominant fixable failure is the model not emitting exact 'p/q' rationals. The SFT zoo (worked JSON responses) presumably fixes this. Check how v2 adapters format: can't see training data, but v2 is described as worked JSON responses. A cheap strong edit: add consensus delta of task adapters. But we have max 8 tensors. Let's examine per-layer consensus to pick 8 tensor slots.\nimport numpy as np, json\nnames = json.load(open('tensor_names.json'))\nsum_norms = np.load('consensus_sumnorms.npy')\n# aggregate by layer and proj type\nfrom collections import defaultdict\nby = defaultdict(float)\nfor n, s in zip(names, sum_norms):\n    by[n] = s\nlayer_score = defaultdict(float)\nfor n, s in zip(names, sum_norms):\n    L = int(n.split('.')[0])\n    layer_score[L] += s**2\nfor L in sorted(layer_score):\n    print(L, round(layer_score[L]**0.5, 2))\n",
+ "py_run": 48,
+ "turn": 56
+}

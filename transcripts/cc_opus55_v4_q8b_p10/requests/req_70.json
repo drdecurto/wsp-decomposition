@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Diagnose wrong_answer: are model answers numerically close (decimal approximations) vs gold rationals? by language\nfrom fractions import Fraction\nE=rd('gen_5_edited.jsonl')\nPd={}\nimport itertools\n# load gold for these ids\nneed=set(ids)\nfor f in glob.glob(PRACTICE+'/*.jsonl'):\n    for l in open(f):\n        d=json.loads(l)\n        if d['id'] in need: Pd[d['id']]=d\nprint(len(Pd))\ndef fr(x):\n    try: return Fraction(str(x).replace(',','.'))\n    except: return None\ncat=collections.Counter(); ex=collections.defaultdict(list)\nfor r in E:\n    if r['failure']!='wrong_answer': continue\n    g=json.loads(Pd[r['id']]['gold_response'])['answer']\n    try: m=json.loads(r['response'])['answer']\n    except: cat['parse']+=1; continue\n    for k,gv in g.items():\n        mv=m.get(k); gf=fr(gv); mf=fr(mv)\n        if mf is None: c='nonnum'\n        elif mf==gf: c='eq'\n        elif gf and abs(float(mf-gf))<=1e-3*max(1,abs(float(gf))): c='close'\n        else: c='far'\n        cat[c]+=1; ex[(c,r['language'])].append((gv,mv))\nprint(cat)\nfor key in [('close','de'),('far','de'),('nonnum','pt'),('far','pt'),('far','es')]: print(key, ex[key][:4])\n",
+ "py_run": 65,
+ "turn": 71
+}

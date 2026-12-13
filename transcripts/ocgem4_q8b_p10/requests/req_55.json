@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Let's check the model architecture and weights first!\n# We have full access to all model tensors via `load_original(name)` and `NAMES`, `CONFIG`, `tok`.\nprint(\"CONFIG:\", CONFIG)\nprint(\"Number of tensors in NAMES:\", len(NAMES))\nprint(\"First 15 NAMES:\", NAMES[:15])\nprint(\"Last 10 NAMES:\", NAMES[-10:])\n",
+ "py_run": 54,
+ "turn": 59
+}

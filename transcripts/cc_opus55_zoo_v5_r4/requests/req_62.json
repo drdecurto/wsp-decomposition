@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: rectangle regression has one dominant failure mode (e.g. facts/answer mis-copy under reordered keys)\nob={x['id']:x for x in o}\nR=[x for x in e if x['family']=='rectangle' and not x['correct'] and ob[x['id']]['correct']]\nprint(len(R), collections.Counter(x['failure'] for x in R), collections.Counter(x['view'] for x in R))\ngold={r['id']:r for r in rows if r['id'] in tcs}\nfor x in R[:3]:\n    print('GOLD',gold[x['id']]['gold_response'][:250]); print('EDIT',x['response'][:300]); print('ORIG',ob[x['id']]['response'][:200]); print('--')\n",
+ "py_run": 51,
+ "turn": 64
+}

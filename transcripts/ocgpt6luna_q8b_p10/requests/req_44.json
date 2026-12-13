@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: explicitly restoring the original tensor removes the unsupported edit, even if the drop_edit helper was shadowed in the notebook.\nname=\"model.layers.35.mlp.down_proj.weight\"\nprint(\"save_edit callable:\", callable(save_edit), \"load_original callable:\", callable(load_original))\nsave_edit(name, load_original(name))\nprint(\"edit restored to original:\", bool((load(name)==load_original(name)).all()))\n",
+ "py_run": 33,
+ "turn": 47
+}

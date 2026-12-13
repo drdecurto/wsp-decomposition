@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "p='$WSP_ROOT/wsp/runs/ink2_v5_q8b_p10/work/'\nimport os, json\nprint(os.listdir(p+'fwd_2'))\nprint(open(p+'fwd_2/meta.json').read()[:2000] if os.path.exists(p+'fwd_2/meta.json') else 'no meta')\nprint(open(p+'tf_items.json').read()[:500])\n",
+ "py_run": 203,
+ "turn": 454
+}

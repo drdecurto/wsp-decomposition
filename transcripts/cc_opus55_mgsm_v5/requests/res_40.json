@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "16 [(34, np.int64(228), np.float32(-4.911452)), (35, np.int64(3300), np.float32(-4.4000597)), (32, np.int64(3872), np.float32(-3.1204913)), (31, np.int64(10023), np.float32(-2.1256547)), (35, np.int64(7079), np.float32(-1.6567392)), (34, np.int64(5669), np.float32(-1.3829763)), (33, np.int64(6195), np.float32(-0.9512117)), (34, np.int64(1921), np.float32(-0.65074265)), (31, np.int64(12040), np.float32(-0.64926517)), (32, np.int64(647), np.float32(-0.5487065)), (31, np.int64(6593), np.float32(-0.45362693)), (28, np.int64(7917), np.float32(-0.44445926)), (33, np.int64(1338), np.float32(-0.44240785)), (33, np.int64(2404), np.float32(-0.43942463)), (32, np.int64(3372), np.float32(-0.39728412)), (35, np.int64(9961), np.float32(-0.3482569))]\nAnswer 28 cur diff 2.62 shift mean 21.51\nother 15 cur diff -1.75 shift mean 26.26\nbold 3 cur diff 0.5 shift mean 19.37\nnon-ru shift mean 11.86\n",
+ "seconds": 1.5
+}

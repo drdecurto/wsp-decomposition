@@ -1,0 +1,12 @@
+Output of your code (Python run 298 of 300, 0.3 s):
+Traceback (most recent call last):
+  File "$WSP_ROOT/wsp/h/kernel_server.py", line 160, in run_cell
+    exec(compile(tree, "<cell>", "exec"), G)
+  File "<cell>", line 5, in <module>
+  File "/apps/ACC/MINIFORGE/25.3.0-3/lib/python3.12/shutil.py", line 598, in copytree
+    with os.scandir(src) as itr:
+         ^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'edited'
+
+
+[forward passes used: 5 of 10; Python runs used: 298 of 300]

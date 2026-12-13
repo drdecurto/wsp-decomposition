@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "== .kq\n       432  .kq/code_1.py\n       458  .kq/code_2.py\n       214  .kq/code_3.py\n       441  .kq/code_4.py\n       343  .kq/out_1.json\n       111  .kq/out_2.json\n       124  .kq/out_3.json\n        18  .kq/ready\n== edited\n  (empty)\n",
+ "seconds": 0.6
+}

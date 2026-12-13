@@ -1,0 +1,10 @@
+Output of your code (Python run 37 of 300, 0.6 s):
+=== code_24.py (first 1400) ===
+Traceback (most recent call last):
+  File "$WSP_ROOT/wsp/h/kernel_server.py", line 82, in run_cell
+    exec(compile(tree, "<cell>", "exec"), G)
+  File "<cell>", line 4, in <module>
+FileNotFoundError: [Errno 2] No such file or directory: '$WSP_ROOT/wsp/runs/ocglm53_q8b_p10/work/.kq/code_24.py'
+
+
+[forward passes used: 2 of 10; Python runs used: 37 of 300]

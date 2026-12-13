@@ -1,0 +1,16 @@
+{
+ "programmer": "openai:http://10.2.103.17:8000/v1|glm53",
+ "usage": {
+  "prompt_tokens": 92946,
+  "total_tokens": 108946,
+  "completion_tokens": 16000,
+  "prompt_tokens_details": null,
+  "completion_tokens_details": {
+   "reasoning_tokens": 16000
+  }
+ },
+ "stop_reason": "length",
+ "seconds": 1314.1,
+ "conv": 1,
+ "time": "Wed Nov  4 06:48:54 2026"
+}

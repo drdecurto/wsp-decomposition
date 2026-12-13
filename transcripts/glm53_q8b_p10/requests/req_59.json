@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Check gold format for the families and find pattern of wrong answers\nimport json\nfrom collections import Counter\n\nPRACT = \"$WSP_ROOT/wsp/practice/practice.jsonl\"\nWORK = \"$WSP_ROOT/wsp/runs/glm53_q8b_p10/work\"\n\nwith open(PRACT) as f:\n    pmap = {json.loads(l)[\"id\"]: json.loads(l) for l in f}\nwith open(f\"{WORK}/gen_1.jsonl\") as f:\n    data = [json.loads(l) for l in f]\n\n# Group wrong_answer cases by family\nwrong_by_fam = {}\nfor d in data:\n    if d.get(\"failure\") == \"wrong_answer\":\n        wrong_by_fam.setdefault(d[\"family\"], []).append(d)\n\n# Look at one example from each family\nfor fam in [\"variance\", \"mean\", \"rate\", \"affine\", \"energy\", \"product\"]:\n    if fam not in wrong_by_fam:\n        continue\n    d = wrong_by_fam[fam][0]\n    p = pmap[d[\"id\"]]\n    gold = p[\"gold_response\"]\n    model_ans = json.loads(d[\"response\"])[\"answer\"]\n    \n    print(f\"\\n=== {fam} (id={d['id']}) ===\")\n    print(f\"Model answer:  {json.dumps(model_ans)}\")\n    print(f\"Gold answer:   {json.dumps(gold.get('answer'))}\")\n",
+ "py_run": 56,
+ "turn": 100
+}

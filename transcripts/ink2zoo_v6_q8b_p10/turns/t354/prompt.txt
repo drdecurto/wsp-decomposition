@@ -1,0 +1,13 @@
+Output of your code (Python run 296 of 300, 3.3 s):
+22.mlp.gate_proj cur_norm 185.19 new_norm 185.23 diff_norm 1.627
+25.mlp.gate_proj cur_norm 193.39 new_norm 193.42 diff_norm 1.555
+29.mlp.gate_proj cur_norm 192.85 new_norm 192.89 diff_norm 1.655
+30.mlp.gate_proj cur_norm 191.93 new_norm 191.97 diff_norm 1.696
+34.mlp.gate_proj cur_norm 187.81 new_norm 187.85 diff_norm 1.637
+34.mlp.up_proj cur_norm 205.54 new_norm 205.58 diff_norm 1.65
+35.mlp.gate_proj cur_norm 192.99 new_norm 193.03 diff_norm 1.804
+35.mlp.up_proj cur_norm 201.59 new_norm 201.62 diff_norm 1.666
+edited: ['model.layers.22.mlp.gate_proj.weight', 'model.layers.25.mlp.gate_proj.weight', 'model.layers.29.mlp.gate_proj.weight', 'model.layers.30.mlp.gate_proj.weight', 'model.layers.34.mlp.gate_proj.weight', 'model.layers.34.mlp.up_proj.weight', 'model.layers.35.mlp.gate_proj.weight', 'model.layers.35.mlp.up_proj.weight']
+
+
+[forward passes used: 5 of 10; Python runs used: 296 of 300]

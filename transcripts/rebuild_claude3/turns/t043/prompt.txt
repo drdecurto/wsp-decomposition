@@ -1,0 +1,32 @@
+Forward pass 3 of 3 finished (21.8 s). Summary:
+{
+ "n_texts": 816,
+ "total_tokens": 201666,
+ "mean_token_logprob": -4.228854179382324,
+ "files": [
+  "token_logprobs.npy",
+  "topk_ids.npy",
+  "topk_logprobs.npy",
+  "hidden_L14.npy",
+  "hidden_L15.npy",
+  "hidden_L16.npy",
+  "hidden_L17.npy",
+  "hidden_L18.npy",
+  "hidden_L20.npy",
+  "hidden_L24.npy",
+  "hidden_L28.npy",
+  "mlp_act_L16.npy",
+  "mlp_act_L20.npy",
+  "mlp_act_L24.npy",
+  "mlp_act_L28.npy"
+ ],
+ "type": "teacher_forced",
+ "pass": 3,
+ "model": "original",
+ "edited_tensors": [],
+ "folder": "$WSP_ROOT/wsp/runs/rebuild_claude3/work/fwd_3"
+}
+
+You have used all forward passes. Make your final choice now: the tensors in /work/edited when you finish are submitted. Reply WITHOUT a code block, saying what you changed, the evidence for it (measured paired gain with its standard error) and why you expect it to help. (You may still run Python to finalize the edit before that reply.)
+
+[forward passes used: 3 of 3; Python runs used: 17 of 300]

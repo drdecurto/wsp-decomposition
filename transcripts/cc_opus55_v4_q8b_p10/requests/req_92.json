@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# List work folder and fwd meta files\nW=WORK\nprint(sorted(os.listdir(W)))\nfor d in sorted(os.listdir(W)):\n    p=os.path.join(W,d,'meta.json')\n    if d.startswith('fwd_') and os.path.exists(p):\n        m=json.load(open(p)); print(d, str(m)[:400])\nprint(edited())\n",
+ "py_run": 85,
+ "turn": 93
+}

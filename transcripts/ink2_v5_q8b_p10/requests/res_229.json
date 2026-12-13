@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "responses containing ? : 22\nCounter({'wrong_facts': 16, 'wrong_status': 5, 'invalid_json': 1})\ncorrect with ?: 0\nwrong_facts with ? : 16\n",
+ "seconds": 0.3
+}

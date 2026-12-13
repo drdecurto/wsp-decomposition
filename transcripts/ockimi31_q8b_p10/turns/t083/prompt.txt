@@ -1,0 +1,99 @@
+Output of your code (Python run 65 of 300, 0.6 s):
+
+ 0 647111d64125ced19b6711e9 hasgen True
+{
+  "status": "solved",
+  "answer": {
+    "speed_kmh": 1516.67
+  },
+  "facts": {
+    "distance_km": 18200,
+    "duration_h": 12
+  },
+  "explanation": "Batez besteko abiadura kalkulatzeko, distantzia zehaztu behar da km-tan eta denbora ordu-tan. Abiadura honela kalkulatzen da: 18200 km / 12 h = 1516.67 km/h."
+}
+TF top stream {
+status":speed_kmh":155..3"},"factsplanation":"Taitza hierazteaako unituak uniturrizkareik abdorioztatzen da.facts":{"distance_km":182
+
+ 1 389b0b04fa851006cceb6ffa hasgen True
+{
+  "status": "solved",
+  "answer": {
+    "x": "618",
+    "y": "618",
+    "maximum": "381924"
+  },
+  "facts": {
+    "total": "1236",
+    "domain": "nonnegative"
+  },
+  "explanation": "Il problema richiede di massimizzare la funzione x*x*y con il vincolo x + y = 1236 e con x, y ? 0. Sostituendo y = 1236 - x nella funzione, si ottiene una funzione quadratica in x. Il massimo si trova nel vertice della parabola, che corrisponde a x = y = 618, e il v
+TF top stream {
+status":x":"1466222458x":"624","y":"412"},"factsplanation":"Il problemaato ? da cal forn dalle calcoli fornati.facts":{"total":"nonnegative","
+
+ 2 cff852377d3b598e0a36ca17 hasgen True
+{
+  "status": "solved",
+  "answer": {
+    "x": "38703"
+  },
+  "facts": {
+    "a": "13",
+    "b": "38703"
+  },
+  "explanation": "De Gleichung a*x = b kann mat a = 13 an b = 38703 gel?st ginn. D'Loesung fir x ass b/a, also 38703/13 = 38703. D'Gleichung huet en eenzegaartege L?isung, well a ? 0."
+}
+TF top stream {
+status":x":38703"},"13"},"factsplanation":"De'chnolutat v?tt sech, der geinnene Wn?e?n,=ingngungen.facts":{"a":13","b":"
+
+ 3 9d16af0bd99d878ab6fd2712 hasgen True
+{
+  "status": "solved",
+  "answer": {
+    "hours": 260.77
+  },
+  "facts": {
+    "capacity_wh": 3290,
+    "watts": 31,
+    "efficiency": 0.8
+  },
+  "explanation": "Funtzionamendu-ordua kalkulatzeko, bateria batek erabilgarri den energia (Wh) eta karga konstantea (W) kontuan hartzen dira. Bateria batek 3290 Wh energia ditu, non 4/5 (0.8) frakzio erabilgarria da. Beraz, erabilgarri den energia 3290 * 0.8 = 2632 Wh da. Karga konstantea 31 W da, beraz
+TF top stream {
+status":hours":11...31"},"factsplanation":"Baitza kierazitaako unituak formulaurrizkekik abdorioztatzen da.facts":{"capacity_wh":3290
+
+ 4 73017874b649339a26089cb4 hasgen True
+{
+  "status": "solved",
+  "answer": {
+    "mean": 695.4
+  },
+  "facts": {
+    "a": 1737,
+    "b": 2,
+    "weight_a": 40,
+    "weight_b": 2
+  },
+  "explanation": "A m?dia ponderada ? calculada somando os produtos de cada valor pela sua respectiva pondera??o e dividindo pelo total das pondera??es. (1737*40 + 2*2)/(40+2) = 695.4."
+}
+TF top stream {
+status":mean":147...55"},"factsplanation":"A c dare da c forn dari??es fornados.facts":{"a":1737","b":"2","weight_a":"40","weight
+
+ 5 b84b70c7d7f6fffb9482d5b3 hasgen True
+{
+  "status": "solved",
+  "answer": {
+    "variance": "111111.1111111111"
+  },
+  "facts": {
+    "a": "1667",
+    "b": "34",
+    "c": "30",
+    "convention": "population"
+  },
+  "explanation": "??????? [1667, 34, 30]??????????? population ????? n??????????????????????????????????"
+}
+TF top stream {
+status":variance":127343..1"},"factsplanation":"?????????????","facts":{"a":"1667","b":"34","c":"30","
+
+
+[forward passes used: 8 of 10; Python runs used: 65 of 300]

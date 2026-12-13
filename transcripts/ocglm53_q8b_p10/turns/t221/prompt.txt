@@ -1,0 +1,26 @@
+Output of your code (Python run 190 of 300, 0.6 s):
+needs rows 39
+--- fr boundary | '\n    "capacity_wh": "?",\n    "watts": "9",\n    "efficiency": "4/5"\n  },\n  "explanation": "'
+--- pt boundary | '\n    "capacity_wh": null,\n    "watts": 9,\n    "efficiency": 0.8\n  },\n  "explanation": "A c'
+--- it boundary | '\n    "capacity_wh": "?",\n    "watts": "30",\n    "efficiency": "4/5"\n  },\n  "explanation": '
+--- de boundary | '\n    "capacity_wh": "?",\n    "watts": "50",\n    "efficiency": "4/5"\n  },\n  "explanation": '
+--- ru boundary | '\n    "capacity_wh": "?",\n    "watts": "44",\n    "efficiency": "4/5"\n  },\n  "explanation": '
+--- zh-cn boundary | '\n    "capacity_wh": "?",\n    "watts": 10,\n    "efficiency": "4/5"\n  },\n  "explanation": "?'
+--- zh-tw boundary | '\n    "capacity_wh": "?",\n    "watts": "9",\n    "efficiency": "4/5"\n  },\n  "explanation": "'
+--- en boundary | '\n    "capacity_wh": null,\n    "watts": 35,\n    "efficiency": 0.8\n  },\n  "explanation": "Th'
+'": "?"' [788, 82729] ['\'":\'', '\' "?"\'']
+'": null' [788, 845] ['\'":\'', "' null'"]
+'": null,' [788, 845, 11] ['\'":\'', "' null'", "','"]
+'": "?"' [788, 82729] ['\'":\'', '\' "?"\'']
+' : "?"' [549, 82729] ["' :'", '\' "?"\'']
+': "?"' [25, 82729] ["':'", '\' "?"\'']
+ctx: 's": {\n    "capacity_wh": "?",\n    "wa'
+last8: ['\'":\'', "' {\\n'", "'   '", '\' "\'', "'capacity'", "'_wh'", '\'":\'', '\' "?\'']
+' "' [330] ['\' "\'']
+'"' [1] ['\'"\'']
+' "?' [27244] ['\' "?\'']
+' ?' [937] ["' ?'"]
+'"?' [43869] ['\'"?\'']
+
+
+[forward passes used: 5 of 10; Python runs used: 190 of 300]

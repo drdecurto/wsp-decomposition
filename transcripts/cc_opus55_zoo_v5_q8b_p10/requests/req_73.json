@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# fix sampling: few unused groups left? use ids not used instead\nprint(c.group_id.nunique(), len(c))\nc2=df[df.family.isin(['rate','energy','affine','product'])&~df.id.isin(used)]\nprint(c2.group_id.nunique())\ns=c2.groupby('group_id').sample(1,random_state=7).sample(128,random_state=7)\nids=s.id.tolist(); json.dump(ids,open('sweep7b_ids.json','w')); print(len(ids), s.view.value_counts().to_dict())\n",
+ "py_run": 67,
+ "turn": 74
+}

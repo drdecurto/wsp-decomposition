@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: Look at what the first tokens of gold_response vs gen_1 responses are!\nprint(\"gen_1[0] tokens:\", tok.encode(gen1[0]['response']).ids[:20])\nprint(\"gen_1[0] decoded:\", [tok.decode([i]) for i in tok.encode(gen1[0]['response']).ids[:20]])\nprint(\"gold[0] tokens:\", tok.encode(rows[gen1[0]['id']]['gold_response']).ids[:20])\nprint(\"gold[0] decoded:\", [tok.decode([i]) for i in tok.encode(rows[gen1[0]['id']]['gold_response']).ids[:20]])\n",
+ "py_run": 53,
+ "turn": 57
+}

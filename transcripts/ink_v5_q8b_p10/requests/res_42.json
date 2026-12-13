@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "model files: ['model-00001-of-00005.safetensors', 'model-00002-of-00005.safetensors', 'model-00003-of-00005.safetensors', 'model-00004-of-00005.safetensors', 'model-00005-of-00005.safetensors']\nedit info: {'name': 'model.layers.15.self_attn.k_norm.weight', 'perturb': 'add 0.5 to first 512 dims', 'layer': 15}\nedited tensor name: model.layers.15.self_attn.k_norm.weight\nloaded original via load_original, shape: torch.Size([128])\nload_original error: 'dict' object is not callable\nedited after restore: ['model.layers.30.mlp.gate_proj.weight.safetensors']\n",
+ "seconds": 0.6
+}

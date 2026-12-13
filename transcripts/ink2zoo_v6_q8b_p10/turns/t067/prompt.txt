@@ -1,0 +1,9 @@
+Output of your code (Python run 55 of 300, 0.3 s):
+400
+correct: 47
+Counter({'wrong_answer': 254, 'wrong_facts': 59, None: 47, 'wrong_status': 29, 'cut_at_max_tokens': 6, 'invalid_json': 4, 'wrong_schema': 1})
+Counter({'rate': 72, 'energy': 72, 'affine': 64, 'mean': 64, 'variance': 64, 'product': 64})
+Counter({'base': 48, 'paraphrase': 48, 'distractor': 48, 'counterfactual': 48, 'boundary': 48, 'context_academic': 48, 'context_business': 48, 'expansion': 48, 'units': 16})
+
+
+[forward passes used: 1 of 10; Python runs used: 55 of 300]

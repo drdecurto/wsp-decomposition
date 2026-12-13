@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "token_logprobs[i, t] = log p(token t+1 | tokens <= t) (length n-1); topk_*[i, t] = top-k next tokens after position t, for every position t < n incl. the last; right-padded\nM null -10.25 \"? -0.0 \" -8.25 argmax null 0.166 argmax \"? 0.821\nP null -30.0 \"? -28.86 \" 0.0 argmax null 0.0 argmax \"? 0.0\n[('?\"?', 257), ('?null', 52), ('?', 4)]\nSB [('?\"', 56)]\nSN [('?\"', 56)]\n\n",
+ "seconds": 0.3
+}

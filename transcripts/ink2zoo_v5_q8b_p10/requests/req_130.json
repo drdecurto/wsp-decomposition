@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Check system memory and what's consuming it\nimport os\ndef mem():\n    with open('/proc/meminfo') as f:\n        for l in f:\n            if l.startswith(('MemAvailable','MemTotal','MemFree','SwapTotal','SwapFree')):\n                print(l.strip())\nmem()\nimport json\n",
+ "py_run": 129,
+ "turn": 804
+}

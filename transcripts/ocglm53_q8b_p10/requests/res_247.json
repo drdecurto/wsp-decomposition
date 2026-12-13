@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "0 nt 250 my enc len 250 rms(H35) 19.363 rms(nw) 2.0522\n1 nt 275 my enc len 275 rms(H35) 19.13 rms(nw) 2.0522\n2 nt 288 my enc len 288 rms(H35) 18.647 rms(nw) 2.0522\n100 nt 266 my enc len 266 rms(H35) 19.257 rms(nw) 2.0522\nA prenorm lm@(h/rms*nw) err 15.663 top6lp [-0.0, -6.93, -10.64, -11.24, -10.89, -10.91]\nB postnorm lm@h         err 68.930 top6lp [0.0, -55.98, -101.84, -102.68, -94.78, -98.97]\nC lm@(h*nw)             err 190.892 top6lp [0.0, -134.12, -206.06, -217.52, -210.81, -211.17]\nreported lps[:6]: [-0.0, -16.25, -18.25, -21.75, -22.25, -22.25] ids [16, 24, 17, 18, 23, 20]\n",
+ "seconds": 0.6
+}

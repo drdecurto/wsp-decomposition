@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# At value-start, how competitive is the gold numerator's first digit vs the model's chosen first token (affine/rate decimal cases)?\nrk=[];gap=[]\nfor i in np.where(sel)[0]:\n    r=D.iloc[i]\n    g=json.loads(allp[r.id]['gold_response'])['answer']; gv=str(list(g.values())[0])\n    if r.frac: continue\n    gt=tok.encode(gv,add_special_tokens=False).ids[0]\n    ids_=list(tki[i]); \n    rk.append(ids_.index(gt) if gt in ids_ else 99)\n    gap.append(tkl[i][0]-(tkl[i][ids_.index(gt)] if gt in ids_ else -20))\nrk=np.array(rk); gap=np.array(gap)\nprint(collections.Counter(np.minimum(rk,5)), np.median(gap[rk>0]))\ni=np.where(sel&~D.frac.values)[0][0]; print([tok.decode([int(t)]) for t in tki[i][:6]], tkl[i][:6].round(2), json.loads(allp[D.iloc[i].id]['gold_response'])['answer'])\n",
+ "py_run": 74,
+ "turn": 81
+}

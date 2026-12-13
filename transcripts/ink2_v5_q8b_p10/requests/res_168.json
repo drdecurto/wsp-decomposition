@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "$WSP_ROOT/wsp/runs/ink2_v5_q8b_p10/work/.kq [] ['code_4.py', 'code_132.py', 'out_163.json', 'code_164.py', 'out_19.json', 'out_13.json', 'out_53.json', 'code_63.py', 'out_92.json', 'code_87.py']\nsample_ids n= 351\n",
+ "seconds": 0.3
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# DLA of each late MLP to the logit difference (' \"?' - ' null') at the decision position, miss vs pres\nU=load_original('lm_head.weight'); gam=load_original('model.norm.weight')\nr=(gam*(U[Q]-U[NULL])).numpy()\nH35=np.load(F+'hidden_L35.npy'); H36=np.load(F+'hidden_L36.npy')\nprint('norms', np.linalg.norm(H35,axis=1).mean(), np.linalg.norm(H36,axis=1).mean())\nrms36=np.sqrt((H36**2).mean(1))\n# logit-lens check: is H36 pre-norm?\npred=(H36/rms36[:,None])@r\nprint('corr pred vs actual lq-ln', np.corrcoef(pred, meta.lq-meta.ln)[0,1], pred[:3], (meta.lq-meta.ln)[:3].values)\ndla={}\nfor l in range(26,36):\n    A=np.load(F+f'mlp_act_L{l}.npy'); W=load_original(f'model.layers.{l}.mlp.down_proj.weight').numpy()\n    c=(A@(W.T@r))/rms36\n    dla[l]=c\n    print(l, {k: round(float(c[meta.kind==k].mean()),2) for k in ['miss','pres_b','pres_s']})\n",
+ "py_run": 39,
+ "turn": 44
+}

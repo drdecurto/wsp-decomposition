@@ -1,0 +1,10 @@
+Output of your code (Python run 37 of 300, 0.6 s):
+2688 UP ['??', '??', 'isos', '?', '??', '?', 'ceptors', ' nghi?p'] DOWN [' status', ' Status', 'status', 'Status', '-status', '_status', ' STATUS', ' statuses'] | ex 0.029 status -2.156 answer 0.028
+1700 UP [' ?', ' h', ' H', '_h', ' hb', ' bol', '\th', ' ha'] DOWN [' ?', ' s', ' S', ' sc', '_S', '\tS', '\ts', '_s'] | ex -0.113 status -0.143 answer -0.007
+10298 UP ['???', '\\Factories', '??', '?', '?', '???', '?', '?'] DOWN ['-S', '_S', '\tS', '?', '(S', 'S', ',S', ' S'] | ex 0.053 status -0.008 answer 0.033
+10645 UP [' Obj', ' Eq', ' Num', ' Isa', ' Val', ' Gi', ' Sci', ' jit'] DOWN ['Australian', 'NUMBER', 'GROUND', 'Sweden', 'Australia', 'Mother', 'Japanese', 'FUNCTION'] | ex 0.136 status -0.31 answer -0.323
+1208 UP ['Cumhur', 'NdEx', 'k?l', '?', ' isi', '?', 'ATEST', '?'] DOWN ['string', 'class', 'vector', 'product', 'private', 'static', 'public', 'queue'] | ex -0.248 status -0.488 answer -0.455
+[9217] [68053]
+
+
+[forward passes used: 3 of 10; Python runs used: 37 of 300]

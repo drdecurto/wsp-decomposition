@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "('wrong_answer', 'dec') 151\n('wrong_answer', 'str') 81\n('wrong_answer', 'num') 55\n(None, 'str') 53\n('wrong_facts', 'str') 45\n('wrong_facts', 'dec') 37\n('wrong_facts', 'noans') 16\n(None, 'noans') 14\n('cut_at_max_tokens', 'noans') 12\n(None, 'dec') 11\n('wrong_status', 'str') 9\n('wrong_status', 'dec') 7\n(None, 'num') 6\n('wrong_status', 'noans') 5\n('invalid_json', 'noans') 4\n('wrong_facts', 'num') 3\n('wrong_status', 'num') 3\n",
+ "seconds": 0.6
+}

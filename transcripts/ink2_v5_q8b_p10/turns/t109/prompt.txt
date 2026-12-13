@@ -1,0 +1,7 @@
+Output of your code (Python run 38 of 300, 0.9 s):
+correct facts types Counter({'str': 74, 'int': 18, 'NoneType': 2, 'float': 2})
+correct answer types Counter({'str': 37, 'float': 2, 'int': 2})
+gold facts types Counter({'str': 928, 'NoneType': 24})
+
+
+[forward passes used: 1 of 10; Python runs used: 38 of 300]

@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "0->4: miss -0.52  pres -0.46\n4->8: miss +0.40  pres +0.53\n8->12: miss +0.61  pres +0.71\n12->16: miss +1.01  pres +0.42\n16->18: miss +0.63  pres -0.05\n18->20: miss +0.40  pres -0.99\n20->22: miss +0.67  pres +1.33\n22->24: miss -2.16  pres -2.63\n24->26: miss +2.23  pres -1.80\n26->28: miss +6.51  pres -5.55\n28->30: miss -5.29  pres -4.71\n30->31: miss -6.43  pres +4.56\n31->32: miss +1.35  pres +1.92\n32->33: miss -24.22  pres +5.64\n33->34: miss -25.35  pres -3.78\n34->35: miss -23.75  pres -3.89\n35->36: miss +70.02  pres +10.16\ntotal miss -3.9428027\n",
+ "seconds": 0.6
+}

@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "correct facts types Counter({'str': 74, 'int': 18, 'NoneType': 2, 'float': 2})\ncorrect answer types Counter({'str': 37, 'float': 2, 'int': 2})\ngold facts types Counter({'str': 928, 'NoneType': 24})\n",
+ "seconds": 0.9
+}

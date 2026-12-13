@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Inspect candidate/analysis JSON files and adapter list to reconstruct what current edit is\nimport json, os\nWORK = \"$WSP_ROOT/wsp/runs/q27_zoo_v5/work\"\nfor f in [\"edit_top8mined.json\",\"cand_v2_mined.json\",\"cand_v4c_8b_s1.json\",\"consensus_all.json\",\"mined_per_tensor.json\",\"robustness_top40.json\",\"top40_names.json\"]:\n    p=os.path.join(WORK,f)\n    try:\n        d=json.load(open(p))\n        print(\"=\"*80)\n        print(f, type(d).__name__, \"len\" , len(d) if hasattr(d,'__len__') else '')\n        if isinstance(d, dict):\n            print(\" keys:\", list(d.keys())[:30])\n            # if small sample\n            for k in list(d.keys())[:5]:\n                v=d[k]\n                print(\"  sample\", k, type(v).__name__, str(v)[:300])\n        elif isinstance(d, list):\n            print(\" first:\", str(d[:5])[:800])\n    except Exception as e:\n        print(f, \"ERR\", e)\nprint(\"=\"*80)\nprint(\"ADAPTERS:\", ADAPTERS if 'ADAPTERS' in globals() else None)\n",
+ "py_run": 56,
+ "turn": 64
+}

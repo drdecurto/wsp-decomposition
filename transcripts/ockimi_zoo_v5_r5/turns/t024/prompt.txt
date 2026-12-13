@@ -1,0 +1,151 @@
+Output of your code (Python run 19 of 300, 318.4 s):
+[
+  {
+    "name": "model.layers.30.self_attn.o_proj.weight",
+    "delta_norm": 0.500552773475647,
+    "weight_norm": 109.15421295166016,
+    "relative": 0.004585739225149155,
+    "source_singulars": [
+      0.5532954931259155,
+      0.5749582052230835,
+      0.5303252935409546,
+      0.5163783431053162
+    ],
+    "abs_output_alignment": [
+      0.9999998807907104,
+      0.9442665576934814,
+      0.7660213708877563,
+      0.7689092755317688
+    ]
+  },
+  {
+    "name": "model.layers.35.self_attn.o_proj.weight",
+    "delta_norm": 0.24122381210327148,
+    "weight_norm": 104.78020477294922,
+    "relative": 0.002302188891917467,
+    "source_singulars": [
+      0.5187141299247742,
+      0.5010456442832947,
+      0.48360055685043335,
+      0.4937922954559326
+    ],
+    "abs_output_alignment": [
+      0.9999998807907104,
+      0.9255620241165161,
+      0.7171037197113037,
+      0.7133455276489258
+    ]
+  },
+  {
+    "name": "model.layers.35.mlp.gate_proj.weight",
+    "delta_norm": 1.083327054977417,
+    "weight_norm": 192.93898010253906,
+    "relative": 0.005614868830889463,
+    "source_singulars": [
+      1.2610548734664917,
+      1.268372654914856,
+      1.136504888534546,
+      1.1173192262649536
+    ],
+    "abs_output_alignment": [
+      1.000000238418579,
+      0.9337888360023499,
+      0.7102364301681519,
+      0.7067221403121948
+    ]
+  },
+  {
+    "name": "model.layers.35.mlp.up_proj.weight",
+    "delta_norm": 0.926135778427124,
+    "weight_norm": 201.56796264648438,
+    "relative": 0.0045946575701236725,
+    "source_singulars": [
+      1.0552669763565063,
+      1.0445449352264404,
+      0.9837160110473633,
+      0.9502840638160706
+    ],
+    "abs_output_alignment": [
+      0.9999997615814209,
+      0.9410631060600281,
+      0.7455611824989319,
+      0.7532762289047241
+    ]
+  },
+  {
+    "name": "model.layers.35.mlp.down_proj.weight",
+    "delta_norm": 0.15031234920024872,
+    "weight_norm": 176.77200317382812,
+    "relative": 0.000850317592266947,
+    "source_singulars": [
+      0.5953357219696045,
+      0.5996769666671753,
+      0.6400981545448303,
+      0.6212748289108276
+    ],
+    "abs_output_alignment": [
+      0.9999995827674866,
+      0.9354981184005737,
+      0.9040936827659607,
+      0.9130807518959045
+    ]
+  },
+  {
+    "name": "model.layers.31.mlp.down_proj.weight",
+    "delta_norm": 0.5071667432785034,
+    "weight_norm": 207.03713989257812,
+    "relative": 0.0024496414698660374,
+    "source_singulars": [
+      0.5849946737289429,
+      0.5790904760360718,
+      0.5384504795074463,
+      0.5417320132255554
+    ],
+    "abs_output_alignment": [
+      0.9999995231628418,
+      0.9511701464653015,
+      0.7762402296066284,
+      0.7764897346496582
+    ]
+  },
+  {
+    "name": "model.layers.30.mlp.down_proj.weight",
+    "delta_norm": 0.4838908612728119,
+    "weight_norm": 204.80816650390625,
+    "relative": 0.0023626540787518024,
+    "source_singulars": [
+      0.5642436146736145,
+      0.5796149969100952,
+      0.5024641752243042,
+      0.5113963484764099
+    ],
+    "abs_output_alignment": [
+      0.9999997615814209,
+      0.9454625844955444,
+      0.7384949922561646,
+      0.7229131460189819
+    ]
+  },
+  {
+    "name": "model.layers.23.mlp.down_proj.weight",
+    "delta_norm": 0.17479780316352844,
+    "weight_norm": 193.07476806640625,
+    "relative": 0.0009053373942151666,
+    "source_singulars": [
+      0.5646157264709473,
+      0.5564612150192261,
+      0.49481773376464844,
+      0.5279414057731628
+    ],
+    "abs_output_alignment": [
+      0.9999991655349731,
+      0.8693664073944092,
+      0.7744114398956299,
+      0.7431529760360718
+    ]
+  }
+]
+tensors ['model.layers.23.mlp.down_proj.weight', 'model.layers.30.mlp.down_proj.weight', 'model.layers.30.self_attn.o_proj.weight', 'model.layers.31.mlp.down_proj.weight', 'model.layers.35.mlp.down_proj.weight', 'model.layers.35.mlp.gate_proj.weight', 'model.layers.35.mlp.up_proj.weight', 'model.layers.35.self_attn.o_proj.weight']
+
+
+[forward passes used: 4 of 10; Python runs used: 19 of 300]

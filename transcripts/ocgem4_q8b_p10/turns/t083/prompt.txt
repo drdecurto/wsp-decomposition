@@ -1,0 +1,8 @@
+Output of your code (Python run 77 of 300, 0.3 s):
+[note: a new compute job started, so the kernel was restarted: your variables are lost; saved edits and your files in the work folder are kept]
+splits.json keys: ['dev_groups', 'val_groups']
+  dev_groups: 98
+  val_groups: 102
+
+
+[forward passes used: 1 of 10; Python runs used: 77 of 300]

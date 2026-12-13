@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: original rarely writes fractions; quantify answer formats and accuracy by format.\nfm=[]\nfor g in G:\n    if g['expected_status']!='solved': continue\n    o=parse(g['response'])\n    try: v=str(list(o['answer'].values())[0])\n    except: v='NA'\n    f='frac' if '/' in v else 'dec' if '.' in v else 'int' if re.fullmatch(r'-?\\d+',v) else 'other'\n    fm.append((f,g['correct'],g['family']))\nfm=pd.DataFrame(fm,columns=['fmt','ok','fam']); print(pd.crosstab(fm.fmt,fm.ok)); print(pd.crosstab(fm.fam,fm.fmt))\n",
+ "py_run": 22,
+ "turn": 25
+}

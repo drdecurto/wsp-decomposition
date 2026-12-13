@@ -1,0 +1,119 @@
+Output of your code (Python run 132 of 300, 0.6 s):
+=============== 85 2546
+A) ids: slash 14 dot 13
+ gold=frac: n=153 top1={'\n': 81, '\n\n': 71, '.': 1} | lp(.)-lp(/): med=6.19 p25=3.25 p75=11.10 | slash_in_top20=72
+ gold=int: n=7 top1={'\n': 4, '\n\n': 3} | lp(.)-lp(/): med=1.88 p25=0.38 p75=3.00 | slash_in_top20=5
+B) token ids: {'/': 14, '.': 13, ' / ': None, 'null': 2921, '"answer': None, '"facts': None, '"explanation': None, '"status': None, 'answer': 9217, 'facts': 68053, 'explanation': None, '"}': 9207, '"': 1, '":': 788, ' "': None, '"x": "': None, '{\n  ': None, '\n  ': None, '"answer":': None, '"facts":': None}
+ model-style prefix tokens: ['{\n', ' ', ' "', 'status', '":', ' "', 's', 'olved', '",\n', ' ', ' "', 'answer', '":', ' {\n', '   ', ' "', 'x', '":', ' "', '7', '6', '5', '2', '3', '/', '9', '"\n', ' ', ' },\n', ' ', ' "', 'facts', '":', ' {']
+C) key orders by variant:
+   A {('status', 'answer', 'facts', 'explanation'): 83, ('status', 'answer'): 1}
+   B {('status', 'facts', 'explanation', 'answer'): 83, ('status', 'facts', 'explanation'): 1}
+   C {('status', 'answer', 'facts', 'explanation'): 84}
+   D {('status', 'facts', 'explanation', 'answer'): 84}
+   mean tokens: {'A': np.float64(158.3), 'B': np.float64(206.6), 'C': np.float64(154.3), 'D': np.float64(191.7)}
+   copy-from-expl: {('B', 'none_in_expl'): 39, ('D', 'none_in_expl'): 39, ('B', 'allvals_in_expl'): 40, ('D', 'allvals_in_expl'): 41, ('D', 'some_in_expl'): 4, ('B', 'some_in_expl'): 4} {('B', 'has_eq'): 70, ('D', 'has_eq'): 64, ('D', 'no_eq'): 20, ('B', 'no_eq'): 13}
+--- D energy response (450ch) ---
+{
+  "status": "needs_clarification",
+  "facts": {
+    "capacity_wh": "?",
+    "watts": "44",
+    "efficiency": "4/5"
+  },
+  "explanation": "Para calcular las horas de funcionamiento, se necesita conocer la capacidad de la bater?a en Wh. Sin embargo, el valor de la capacidad de la bater?a est? ausente. Por lo tanto, no es posible realizar el c?lculo con la informaci?n proporcionada.",
+  "answer": {}
+}
+D) grader-accepted slash forms (correct=True rows): {'ans_slash_vs_plain_OK': 3, 'facts_slash_vs_plain_OK': 4}
+    ('ANS', 'gen_1.jsonl', 'e281894a', '10758/11', '978')
+    ('ANS', 'gen_1.jsonl', '9be7f4d2', '10758/11', '978')
+    ('FACTS', 'gen_3.jsonl', '75bf2592', '0/1', '0')
+    ('FACTS', 'gen_3.jsonl', '75bf2592', '15296/1', '15296')
+    ('ANS', 'gen_3.jsonl', 'ad62140c', '25350/30', '845')
+    ('FACTS', 'gen_3.jsonl', 'cf28265d', '780/60', '13')
+    ('FACTS', 'gen_3.jsonl', '9724bea0', '1440/60', '24')
+   model facts value types (gen_1): {'int': 301, 'str': 1058, 'float': 12, 'list': 1, 'NoneType': 6}
+
+=============== 86 1603
+token ids: {'/': 14, '.': 13, '\n': None, '\n\n': None, 'null': 2921, '"': 1} | "}, id 14345 | "\n id None
+
+== intpart: n=160
+  top1 tokens: {'\n': 85, '\n\n': 74, '.': 1}
+  margin top1-over-slash: med=29.42 p25=21.38 p75=29.99 frac<8: 0.00 slash_in_top20=0.48
+  lp_dot-slash: med=6.15 p75=10.65
+  lp_nl-slash: med=0.00 p75=0.00
+  lp_dquote-slash: med=4.19 p75=8.20
+
+== factsint: n=157
+  top1 tokens: {'\n\n': 135, '\n': 22}
+  margin top1-over-slash: med=30.00 p25=29.87 p75=30.00 frac<8: 0.00 slash_in_top20=0.01
+  lp_dot-slash: med=6.50 p75=8.24
+  lp_nl-slash: med=0.00 p75=0.00
+  lp_dquote-slash: med=6.44 p75=8.55
+
+== prevalue: n=160
+  top1 tokens: {'\n\n': 158, '\n': 2}
+  margin top1-over-slash: med=26.50 p25=23.84 p75=30.00 frac<8: 0.00 slash_in_top20=0.66
+  lp_dot-slash: med=2.94 p75=5.12
+  lp_nl-slash: med=-3.50 p75=0.00
+  lp_dquote-slash: med=0.62 p75=2.41
+
+lm_head shape (151936, 4096)
+row norms: {'/': 1.625, '.': 1.598, 'null': 1.712, 'facts': 1.895, 'answer': 1.582, 'status': 1.525}
+digit row norms med: 1.439
+  cos(/,null)=-0.004
+  cos(/,facts)=-0.156
+  cos(/,answer)=-0.095
+  cos(/,status)=-0.038
+  cos(.,/)=+0.548
+  cos(.,null)=-0.008
+  cos(.,facts)=-0.209
+  cos(.,answer)=-0.114
+  cos(.,status)=-0.045
+  cos(null,status)=+0.067
+  cos(facts,null)=-0.012
+  cos(facts,status)=+0.046
+  cos(answer,null)=-0.002
+  cos(answer,facts)=+0.069
+  cos(answer,status)=+0.035
+Traceback (most recent call last):
+  File "$WSP_ROOT/wsp/h/kernel_server.py", line 82, in run_cell
+    exec(compile(tree, "<cell>", "exec"), G)
+  File "<cell>", line 57, in <module>
+KeyError: '\n'
+
+=============== 87 5683
+pv2 rows: 288 variants: Counter({'E': 84, 'H': 84, 'G': 60, 'F2': 60})
+pv2 prompt tail (E): 'ical facts units: km, h, Wh, W. Missing facts: null.\nOutput JSON keys in this order: status, facts, explanation, answer.'
+  variant H prompt tail: 'er keys: x. JSON facts keys: a, b.\nCanonical facts units: km, h, Wh, W. Missing facts: null.\nOutput JSON keys in this order: status, explanation, facts, answer.'
+  variant E prompt tail: 'er keys: x. JSON facts keys: a, b.\nCanonical facts units: km, h, Wh, W. Missing facts: null.\nOutput JSON keys in this order: status, facts, explanation, answer.'
+  variant G prompt tail: 'mpute the result in the explanation field, then copy that exact value into the answer field. Output JSON keys in this order: status, facts, explanation, answer.'
+  variant F2 prompt tail: ' W. Missing facts: null.\nCompute the result step by step in the explanation field before writing the answer field, and write the same value in the answer field.'
+decimal-valued facts: {}
+ units row: en | A train travels 6050 km in 2220 minutes. Find its average speed in km/h. | JSON answer keys: speed_kmh. JSON facts keys: distance_km, duration_h. | Canonical facts units: km, h, Wh, W. Missing facts: null | gold: {"answer":{"speed_kmh":"6050/37"},"explanation":"The result follows from the stated data and constraints.","facts":{"distance_km":"6050","duration_h":"37"},"sta
+ units row: es | Un tren recorre 6050 km en 2220 minutos. Calcula su velocidad media en km/h. | JSON answer keys: speed_kmh. JSON facts keys: distance_km, duration_h. | Canonical facts units: km, h, Wh, W. Missing facts:  | gold: {"answer":{"speed_kmh":"6050/37"},"explanation":"El resultado se obtiene de los datos y las restricciones indicados.","facts":{"distance_km":"6050","duration_h"
+ units row: ca | Un tren recorre 6050 km en 2220 minuts. Calcula la velocitat mitjana en km/h. | JSON answer keys: speed_kmh. JSON facts keys: distance_km, duration_h. | Canonical facts units: km, h, Wh, W. Missing facts: | gold: {"answer":{"speed_kmh":"6050/37"},"explanation":"El resultat s'obt? de les dades i les restriccions indicades.","facts":{"distance_km":"6050","duration_h":"37"}
+tok('\n') -> [198] ['\n']
+tok('\n\n') -> [271] ['\n\n']
+tok('"},') -> [14345] ['"},']
+tok('",\n') -> [756] ['",\n']
+tok(' ') -> [220] [' ']
+tok('  "') -> [220, 330] [' ', ' "']
+tok('null') -> [2921] ['null']
+tok('?') -> [30] ['?']
+tok('"?"') -> [1, 7521] ['"', '?"']
+
+c_frac_dot: dlp[/]=+0.74 dlp[.]=-0.72
+  top |affected|: [('/', 0.74), ('.', -0.72), ('/OR', 0.45), ('?', 0.42), ('/&', 0.42), ('/\r\n', 0.41), ('/]', 0.41), ('.
+=============== 88 466
+pv2b problems 114 statuses {'infeasible': 9, 'solved': 60, 'needs_clarification': 36, 'unbounded': 9}
+pv2b rows 456
+tf-design solved 60 | int-gold 18
+fact_missing 22
+fact_present 0
+intpart 0 num_done 20 expl_mid 15 expl_num2 15
+pass-5 texts 288 token total 77897 max 403
+tags {'vstart_A': 60, 'vstart_C': 60, 'vstart_A_int': 18, 'vstart_C_int': 18, 'fact_missing': 22, 'keypos_A': 20, 'keypos_E': 20, 'keypos_H': 20, 'num_done': 20, 'expl_mid': 15, 'expl_num2': 15}
+
+
+
+[forward passes used: 5 of 10; Python runs used: 132 of 300]

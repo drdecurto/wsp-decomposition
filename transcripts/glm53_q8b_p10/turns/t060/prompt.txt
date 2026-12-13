@@ -1,0 +1,55 @@
+Output of your code (Python run 39 of 300, 0.9 s):
+Total wrong_answer: 326
+
+======================================================================
+Family: variance, View: expansion, Language: ar
+Model answer: {'variance': '16624.666666666666'}
+Gold answer: {'variance': '58526'}
+
+Problem (user prompt):
+???? ????? [552, 9, 75]. ????????: population. population ???? ??? n? ?sample ??? n-1. ??? ?? ????? ???????? ????? ??????. ???? ????? ???????? ?????? ?????? ?????????? ????????? ??? ???? ???? ??????.
+JSON answer keys: variance. JSON facts keys: a, b, c, convention.
+Canonical facts units: km, h, Wh, W. Missing facts: null.
+
+======================================================================
+Family: affine, View: context_business, Language: ar
+Model answer: {'x': '10311.666666666666'}
+Gold answer: {'x': '30935/3'}
+
+Problem (user prompt):
+???? ?????? ??????? ?? ??????? ????? ???? ??? ????? ??????: ?? a*x=b ?? ??????? ????????? ??? a=9 ?b=92805. ??? ???? ????? ?? x ?? ???? ??? ????? ?? ????.
+JSON answer keys: x. JSON facts keys: a, b.
+Canonical facts units: km, h, Wh, W. Missing facts: null.
+
+======================================================================
+Family: variance, View: base, Language: fr
+Model answer: {'variance': '113333.44444444444'}
+Gold answer: {'variance': '3474398/9'}
+
+Problem (user prompt):
+Calcule la variance de [1327, 4, 14]. Convention : population. population divise par n ; sample divise par n-1. Si elle n'est pas pr?cis?e, demande quelle convention est voulue.
+JSON answer keys: variance. JSON facts keys: a, b, c, convention.
+Canonical facts units: km, h, Wh, W. Missing facts: null.
+
+======================================================================
+Family: variance, View: paraphrase, Language: eu
+Model answer: {'variance': 15603.666666666668}
+Gold answer: {'variance': '301574/9'}
+
+Problem (user prompt):
+Zehaztu arretaz eskatutako kantitateak. Kalkulatu [423, 44, 26] zerrendaren bariantza. Konbentzioa: population. population n-rekin zatitzen du; sample n-1-ekin. Zehazten ez bada, galdetu zein konbentzio nahi den.
+JSON answer keys: variance. JSON facts keys: a, b, c, convention.
+Canonical facts units: km, h, Wh, W. Missing facts: null.
+
+======================================================================
+Family: energy, View: distractor, Language: it
+Model answer: {'hours': '38.08'}
+Gold answer: {'hours': '1888/25'}
+
+Problem (user prompt):
+Una batteria ha 2360 Wh, frazione utilizzabile 4/5 e carico costante di 25 W. Calcola le ore di funzionamento. Questo esercizio ? stampato su carta blu; il colore non influisce sulle quantit?.
+JSON answer keys: hours. JSON facts keys: capacity_wh, watts, efficiency.
+Canonical facts units: km, h, Wh, W. Missing facts: null.
+
+
+[forward passes used: 1 of 10; Python runs used: 39 of 300]

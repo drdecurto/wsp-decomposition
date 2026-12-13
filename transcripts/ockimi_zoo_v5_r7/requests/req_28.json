@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Build candidate 3 from the strongest cross-data shared component (layer-35 up/gate/down) in one independently trained v4 seed.\n# These three tensors are the largest recipe-aligned late-MLP changes; preserve the original weights for exact rollback/comparison.\nfor n in edited(): drop_edit(n)\nsel=[(35,'mlp.gate_proj'),(35,'mlp.up_proj'),(35,'mlp.down_proj')]\nmeta3=[]\nfor l,p in sel:\n    n=f'model.layers.{l}.{p}.weight'; d=adapter_delta('v4c_8b_s1',n).float(); o=load_original(n)\n    save_edit(n,o+d)\n    u,s,v=torch.linalg.svd(d,full_matrices=False)\n    meta3.append({'name':n,'rank':int((s>1e-8).sum()),'delta_norm':float(d.norm()),'orig_norm':float(o.norm()),'relative':float(d.norm()/o.norm()),'top4_energy':float((s[:4]**2).sum()/(s**2).sum())})\nprint(json.dumps(meta3,indent=2)); print('edited',edited())\nopen('candidate3_meta.json','w').write(json.dumps(meta3,indent=2))\n",
+ "py_run": 20,
+ "turn": 36
+}

@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "CORRECT aeb92338 context_academic ar\nCORRECT 4809b807 expansion zh-cn\nCORRECT e96e2ec4 distractor en\nCORRECT ae9f8120 boundary zh-cn\nCORRECT d46011ae counterfactual de\nCORRECT b2fd9a78 base es\nCORRECT 303c9b53 boundary zh-cn\nCORRECT 657e4c67 boundary de\nCORRECT bc0ccfed context_business zh-tw\nCORRECT 9643dcf0 expansion zh-tw\nCORRECT b72643cc boundary zh-tw\nCORRECT a5ce90c3 distractor ar\nCORRECT 9e416b80 units fr\nCORRECT 1cd87952 counterfactual de\nCORRECT 72c67dfa distractor de\nCORRECT 132e36e9 expansion ar\nCORRECT b770b2ae counterfactual en\nCORRECT af3b3381 base zh-tw\nCORRECT 51cd53cf paraphrase zh-tw\nCORRECT fc080ace context_academic eu\nCORRECT 5b28902f context_academic zh-cn\nCORRECT 90eef8e3 boundary en\nCORRECT 8e0fb1b7 base zh-tw\nCORRECT f0d82409 counterfactual de\nCORRECT 9e341c49 boundary pt\nCORRECT c1c7a1ef boundary fr\nCORRECT d2e1a744 distractor zh-tw\n",
+ "seconds": 0.3
+}

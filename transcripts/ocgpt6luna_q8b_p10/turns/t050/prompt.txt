@@ -1,0 +1,8 @@
+Output of your code (Python run 35 of 300, 0.6 s):
+edited binding type: <class 'torch.Tensor'>
+drop_edit globals: {'edited': 'Tensor', 'drop_edit': 'function', 'save_edit': 'function'}
+edited directory: []
+drop_edit source: ('_ED', 'os', 'path', 'exists', 'remove', 'edited')
+
+
+[forward passes used: 10 of 10; Python runs used: 35 of 300]

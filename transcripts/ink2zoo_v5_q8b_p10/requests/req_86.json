@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "p='$WSP_ROOT/wsp/zoo8b/v2_mined.safetensors'\nwith open(p,'rb') as f:\n    head = f.read(200)\nprint(head[:100])\n",
+ "py_run": 85,
+ "turn": 588
+}

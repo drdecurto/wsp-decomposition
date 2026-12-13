@@ -1,0 +1,10 @@
+Output of your code (Python run 68 of 300, 3.6 s):
+[note: a new compute job started, so the kernel was restarted: your variables are lost; saved edits and your files in the work folder are kept]
+W_head torch.Size([151936, 4096]) norm_w torch.Size([4096])
+n slash 80
+corr pred vs actual margin: 0.742572079532826
+pred margin sign acc: 0.675
+approx logits per unit delta: 4.320814
+
+
+[forward passes used: 5 of 10; Python runs used: 68 of 300]

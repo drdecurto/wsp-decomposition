@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: teacher forcing replaces 'gold' with the reference response and uses pretty JSON; match saved next-token predictions to reference formatting variants.\nr=prac[tf16[0]['id']]\nvariants={\n'compact':r['gold_response'],\n'pretty':json.dumps(json.loads(r['gold_response']),ensure_ascii=False,indent=2),\n'pretty_sorted':json.dumps(json.loads(r['gold_response']),ensure_ascii=False,indent=2,sort_keys=True),\n'order_status':json.dumps({'status':'solved','answer':{'speed_kmh':'4550/3'},'facts':{'distance_km':'18200','duration_h':'12'},'explanation':'Emaitza adierazitako datu eta baldintzetatik dator.'},ensure_ascii=False,indent=2)\n}\nfor nm,s in variants.items():\n    ee=tok.encode(s); print(nm,len(ee.ids),ee.tokens[:12])\n    best=(-1,None)\n    for st in range(270,290):\n        sc=sum(int(T2[0,st+j,0])==x for j,x in enumerate(ee.ids[:30]))\n        if sc>best[0]:best=(sc,st)\n    print('best',best)\nprint('system tail',rr['prompt'][0]['content'][-400:])\nprint('gold full',r['gold_response'])\n",
+ "py_run": 64,
+ "turn": 81
+}

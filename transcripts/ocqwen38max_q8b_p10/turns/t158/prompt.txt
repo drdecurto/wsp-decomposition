@@ -1,0 +1,10 @@
+Output of your code (Python run 143 of 300, 0.9 s):
+rows with status+answer correct but facts wrong: 
+recover boundary null only: 29
+recover total expr only: 0
+recover other whitespace: 0
+status+answer correct total: 76 of which facts also correct: 77
+product correct answer: 0
+
+
+[forward passes used: 8 of 10; Python runs used: 143 of 300]

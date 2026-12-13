@@ -1,0 +1,7 @@
+Output of your code (Python run 44 of 300, 0.6 s):
+saved to $WSP_ROOT/wsp/runs/ink_v5_q8b_p10/work/edited/model.layers.30.mlp.gate_proj.weight.safetensors
+edit info updated
+save_edit error: TypeError 'dict' object is not callable
+
+
+[forward passes used: 6 of 10; Python runs used: 44 of 300]

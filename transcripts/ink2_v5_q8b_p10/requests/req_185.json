@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Check cwd and candidate work folder paths\nimport os\nprint('cwd:', os.getcwd())\nfor p in ['$WSP_ROOT/wsp/runs/ink2_v5_q8b_p10/work',\n          '/runs/ink2_v5_q8b_p10/work',\n          '$WSP_ROOT/wsp/ink2_v5_q8b_p10/work',\n          os.path.join(os.getcwd(), 'runs/ink2_v5_q8b_p10/work')]:\n    print(p, os.path.isdir(p))\n",
+ "py_run": 183,
+ "turn": 404
+}

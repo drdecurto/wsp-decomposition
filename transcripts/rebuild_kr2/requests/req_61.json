@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Read the previous session's early code/output logs: these may contain the exact successful construction.\nfor i in range(1,37):\n    p=WORK+'/.kq/out_'+str(i)+'.json'\n    if not os.path.exists(p): continue\n    x=json.load(open(p))\n    print('\\n===== LOG',i,'keys',list(x) if isinstance(x,dict) else type(x),'=====')\n    s=json.dumps(x,ensure_ascii=False)\n    print(s[:7000])\n",
+ "py_run": 61,
+ "turn": 85
+}

@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "Counter({'val': 27, 'null->?': 27, 'none': 1})\n[['val:x + y = 54 vs 548'], ['val:1000 vs 995'], ['val:Maximiere  vs 1944'], ['val:x + y = 22 vs 22'], ['null->?'], ['null->?'], ['null->?'], ['null->?'], ['null->?'], ['null->?'], ['null->?'], ['null->?']]\n",
+ "seconds": 0.6
+}

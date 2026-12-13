@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "  boundary | affine     -> {'CORRECT': 5, 'wrong_status': 6}\n  boundary | energy     -> {'wrong_facts': 9, 'CORRECT': 1}\n  boundary | mean       -> {'wrong_status': 6, 'wrong_facts': 4, 'cut_at_max_tokens': 1}\n  boundary | product    -> {'wrong_status': 10}\n  boundary | rate       -> {'CORRECT': 5, 'wrong_facts': 6}\n  boundary | variance   -> {'wrong_facts': 10, 'wrong_schema': 1}\n",
+ "seconds": 0.3
+}

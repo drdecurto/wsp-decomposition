@@ -1,0 +1,13 @@
+Output of your code (Python run 186 of 300, 0.9 s):
+null id 2921 'null' n_enc 1
+quote encode len 1 ['\'"\'']
+fact_missing top1 at pre-quote: [(' "?', 19), (' null', 2), (' ', 1)]
+gap null-quote: median 78.44  min 0.00 max 84.59
+sample gaps: [(78.25, -20.75, -99), (84.59, -14.41, -99), (82.79, -16.21, -99), (82.59, -16.41, -99), (80.12, -18.88, -99), (0, -99, -99), (0, -99, -99), (79.5, -19.5, -99), (81.61, -17.39, -99), (0, -99, -99), (81.49, -17.51, -99), (0, -99, -99)]
+vstart_A [('top1=numerator', 19), ('top1=quotient_int', 13), ('top1=other:1', 13), ('top1=other:3', 4), ('top1=other:5', 3), ('top1=other:8', 3), ('top1=other:6', 2), ('top1=other:2', 2), ('top1=other:7', 1)]
+vstart_C [('top1=numerator', 23), ('top1=other:1', 19), ('top1=quotient_int', 7), ('top1=other:3', 4), ('top1=other:2', 2), ('top1=other:8', 2), ('top1=other:4', 1), ('top1=other:9', 1), ('top1=other:0', 1)]
+correct-row answer forms: {'affine': {'dec': 21, 'frac': 14, 'int': 6}, 'rate': {'dec': 17, 'frac': 4}}
+needs rows by (lang, wrote_null, correct): [(('ar', False, False), 2), (('ar', True, True), 1), (('ca', False, False), 2), (('ca', True, True), 1), (('de', False, False), 3), (('en', False, False), 1), (('en', True, True), 2), (('es', False, False), 3), (('eu', False, False), 1), (('fr', False, False), 2), (('fr', True, True), 1), (('it', False, False), 3), (('lb', False, False), 2), (('pt', False, False), 2), (('pt', True, True), 1), (('ru', False, False), 4), (('zh-cn', False, False), 4), (('zh-tw', False, False), 4)]
+
+
+[forward passes used: 5 of 10; Python runs used: 186 of 300]

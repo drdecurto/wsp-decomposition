@@ -1,0 +1,6 @@
+Output of your code (Python run 21 of 300, 2.1 s):
+C39down rel 0.0037216958589851856 orig norm 217.12359619140625 delta 0.8080679774284363
+edited ['model.layers.39.mlp.down_proj.weight']
+
+
+[forward passes used: 3 of 10; Python runs used: 21 of 300]

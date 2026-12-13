@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: Inspect the existing files in WORK (df_comp.csv, df_r1.csv, gen_1.jsonl, ZOO_INFO, etc.) to reconstruct all earlier analysis.\nimport pandas as pd\n\nprint(\"ZOO_INFO:\")\nfor k, v in ZOO_INFO.items():\n    print(f\"  {k}: {v.get('description', v)}\")\n\ndf_comp = pd.read_csv(\"df_comp.csv\")\nprint(\"\\ndf_comp shape:\", df_comp.shape)\nprint(df_comp.head(15).to_string())\n\ndf_r1 = pd.read_csv(\"df_r1.csv\")\nprint(\"\\ndf_r1 shape:\", df_r1.shape)\nprint(df_r1.head(15).to_string())\n",
+ "py_run": 147,
+ "turn": 153
+}

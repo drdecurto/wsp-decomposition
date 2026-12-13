@@ -1,0 +1,9 @@
+Output of your code (Python run 119 of 300, 0.6 s):
+$WSP_ROOT/wsp/runs/ocqwen38max_zoo_q8b_p10/work/.config 4096
+[Errno 21] Is a directory: '$WSP_ROOT/wsp/runs/ocqwen38max_zoo_q8b_p10/work/.config'
+$WSP_ROOT/wsp/runs/ocqwen38max_zoo_q8b_p10/work/.kq 16384
+[Errno 21] Is a directory: '$WSP_ROOT/wsp/runs/ocqwen38max_zoo_q8b_p10/work/.kq'
+['work']
+
+
+[forward passes used: 8 of 10; Python runs used: 119 of 300]

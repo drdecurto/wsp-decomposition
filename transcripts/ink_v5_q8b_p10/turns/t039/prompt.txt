@@ -1,0 +1,6 @@
+Output of your code (Python run 31 of 300, 0.6 s):
+FOUND: $WSP_ROOT/wsp/runs/ink_v5_q8b_p10/work
+  items: ['.kq', 'edit_info.json', 'edit_info30.json', 'edited', 'fwd_2', 'fwd_4', 'gen_1.jsonl', 'gen_3_edited.jsonl', 'gen_3_original.jsonl', 'gen_5_original.jsonl']
+
+
+[forward passes used: 5 of 10; Python runs used: 31 of 300]

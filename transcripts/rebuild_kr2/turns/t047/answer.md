@@ -1,0 +1,1 @@
+I found that an equivalent-looking compact construction gives a substantially closer match to several reported norms, especially layer 1. I’m checking its algebraic consistency before choosing the final reconstruction.

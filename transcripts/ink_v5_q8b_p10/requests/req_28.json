@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "drop_edit(\"model.layers.30.mlp.down_proj.weight\")\nprint(\"dropped bad edit; edited now:\", edited())\n",
+ "py_run": 23,
+ "turn": 29
+}

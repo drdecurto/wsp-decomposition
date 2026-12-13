@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "128 Counter({'counterfactual': 21, 'boundary': 19, 'context_academic': 19, 'context_business': 17, 'base': 16, 'expansion': 15, 'distractor': 12, 'paraphrase': 9})\n",
+ "seconds": 0.3
+}

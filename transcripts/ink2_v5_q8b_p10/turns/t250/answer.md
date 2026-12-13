@@ -1,0 +1,6 @@
+```python
+import json
+rows = [json.loads(l) for l in open('gen_1.jsonl')]
+print(len(rows), rows[0].keys())
+print(json.dumps(rows[0], indent=1)[:2000])
+```

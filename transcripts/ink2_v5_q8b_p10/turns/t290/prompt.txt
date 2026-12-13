@@ -1,0 +1,6 @@
+Output of your code (Python run 111 of 300, 1.2 s):
+{'null_vs_q': 16, 'expr_string': 43, 'num_vs_str': 19, 'other': 3, 'keys_mismatch': 1, 'unparseable': 0}
+keys_mismatch GOLD {'a': '1513', 'b': '21', 'c': '33', 'convention': 'population'} MODEL {'a': '1513', 'b': '21', 'c': '33'}
+
+
+[forward passes used: 2 of 10; Python runs used: 111 of 300]

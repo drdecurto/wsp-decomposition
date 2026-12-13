@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import torch\n# Examine gate_proj weights for layer 30 (SwiGLU has gate and up)\nw_gate = load(\"model.layers.30.mlp.gate_proj.weight\")\nw_up = load(\"model.layers.30.mlp.up_proj.weight\")\n# Find neurons with highest/lowest norms\nnorm_gate = w_gate.pow(2).sum(dim=1).sqrt()\nnorm_up = w_up.pow(2).sum(dim=1).sqrt()\nprint(\"gate_proj norms min/max/mean:\", norm_gate.min().item(), norm_gate.max().item(), norm_gate.mean().item())\n# Find top 10 neurons by gate norm\ntop = torch.topk(norm_gate, 10)\nprint(\"top gate neurons:\", top.indices.tolist(), top.values.tolist()[:3])\n# Let's inspect which dimensions have low variance across first texts? Not easy.\n# Instead, pick a specific neuron (e.g., index 512) and edit its gate and up to amplify fraction representation.\n# Actually edit gate_proj weights for neuron 1000: multiply by 1.5\nedit = w_gate.clone()\nedit[1000] *= 2.0\nsave_edit(\"model.layers.30.mlp.gate_proj.weight\", edit)\nprint(\"edited gate_proj neuron 1000\")\n",
+ "py_run": 24,
+ "turn": 30
+}

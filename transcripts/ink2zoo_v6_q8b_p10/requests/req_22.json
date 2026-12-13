@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import torch, numpy as np\nimport safetensors.torch as st\n# compute delta tensor for v2_random (or each adapter) and check rank / norm stats\n# adapter_tensors gives names in model tensor naming?\nts = adapter_tensors('v2_random')\nprint(len(ts))\nprint(ts[:8])\nd = adapter_delta('v2_random', ts[0])\nprint(type(d), d.shape, d.dtype)\n",
+ "py_run": 21,
+ "turn": 25
+}

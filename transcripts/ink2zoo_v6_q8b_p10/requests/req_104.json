@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json\nwork = \"$WSP_ROOT/wsp/runs/ink2zoo_v6_q8b_p10/work\"\nfor s in [\"s1\",\"s2\",\"s4\"]:\n    rows = [json.loads(l) for l in open(work + f\"/gen_2_{s}.jsonl\")]\n    inv = [r for r in rows if r[\"failure\"]==\"invalid_json\"]\n    numnum = 0\n    for r in inv:\n        try:\n            j = json.loads(r[\"response\"])\n            def walk(o):\n                global numnum\n                if isinstance(o, dict):\n                    for v in o.values(): walk(v)\n                elif isinstance(o, list):\n                    for v in o: walk(v)\n                elif isinstance(o, (int, float)): numnum += 1\n            walk(j)\n        except Exception as e:\n            pass\n    print(s, \"invalid:\", len(inv))\n",
+ "py_run": 102,
+ "turn": 118
+}

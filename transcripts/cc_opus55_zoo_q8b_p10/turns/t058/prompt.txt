@@ -1,0 +1,20 @@
+Output of your code (Python run 51 of 300, 0.6 s):
+0 290 '{\n  "status' pred status
+1 231 '{\n  "status' pred status
+2 280 '{\n  "status' pred status
+3 271 '{\n  "status' pred status
+4 209 '{\n  "status' pred status
+5 227 '{\n  "status' pred status
+6 333 '{\n  "status' pred var
+7 278 '{\n  "status' pred status
+8 201 '{\n  "ex' pred status
+9 216 '{\n  "ex' pred status
+10 242 '{\n  "ex' pred status
+11 227 '{\n  "ex' pred status
+12 260 '{\n  "ex' pred status
+13 248 '{\n  "ex' pred status
+14 253 '{\n  "ex' pred status
+15 188 '{\n  "ex' pred status
+
+
+[forward passes used: 6 of 10; Python runs used: 51 of 300]

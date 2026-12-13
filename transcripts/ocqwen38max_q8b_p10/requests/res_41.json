@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "boundary fact token counts {'present_ok': 150, 'missing_ok_null': 13, 'missing_question': 40, 'present_mismatch': 20, 'missing_omitted': 4}\nboundary rows fully correct except maybe? 10\n\nboundary wrong_status {('product', 'unbounded', 'solved'): 13, ('affine', 'infeasible', 'unbounded'): 6, ('mean', 'needs_clarification', 'solved'): 5, ('affine', 'infeasible', 'solved'): 1}\n\nrecoverable by answer format only (status+facts already ok): 37 {'rate': 25, 'affine': 12}\nboundary recoverable by null facts only: 37\n",
+ "seconds": 0.6
+}

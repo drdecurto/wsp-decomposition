@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "down_proj    0.334\ngate_proj    0.273\nk_proj       0.220\no_proj       0.287\nq_proj       0.239\nup_proj      0.278\nv_proj       0.278\nName: cos, dtype: float64\n                   cos  meannorm\n(35, gate_proj)  0.384     0.876\n(30, gate_proj)  0.244     0.812\n(35, up_proj)    0.371     0.808\n(34, up_proj)    0.370     0.796\n(34, gate_proj)  0.334     0.791\n(29, gate_proj)  0.236     0.788\n(22, gate_proj)  0.337     0.762\n(25, gate_proj)  0.308     0.733\n(28, gate_proj)  0.264     0.725\n(23, gate_proj)  0.306     0.709\n(27, gate_proj)  0.271     0.708\n(32, gate_proj)  0.268     0.699\n(31, gate_proj)  0.237     0.694\n(30, up_proj)    0.260     0.692\n(32, up_proj)    0.304     0.691\n(24, gate_proj)  0.287     0.688\n(29, up_proj)    0.263     0.688\n(26, gate_proj)  0.280     0.686\n(23, up_proj)    0.328     0.676\n(27, up_proj)    0.295     0.664\n",
+ "seconds": 2.7
+}

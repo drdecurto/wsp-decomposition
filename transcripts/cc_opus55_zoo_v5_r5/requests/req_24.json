@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: the L35 down_proj delta at the decision position mainly promotes 'ex' (explanation-first) \u2014 check top promoted/demoted tokens per adapter mean\na35=torch.tensor(np.load(D+'mlp_act_L35.npy'))[:256].mean(0)\nn35='model.layers.35.mlp.down_proj.weight'\ndh=sum(F[(ad,n35)][2]*F[(ad,n35)][0]@(F[(ad,n35)][1]@a35) for ad in ADAPTERS)/len(ADAPTERS)\ndl=(dh*nw/rms)@Wu.T\ntop=torch.topk(dl,15); bot=torch.topk(-dl,15)\nprint('up',[(tok.id_to_token(int(i)),round(float(v),2)) for v,i in zip(top.values,top.indices)])\nprint('down',[(tok.id_to_token(int(i)),round(float(-v),2)) for v,i in zip(bot.values,bot.indices)])\n",
+ "py_run": 21,
+ "turn": 24
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Test hypothesis (behaviourally): explanation-first ordering improves accuracy. Build modified user prompts for gen_1 ids\nids=[x['id'] for x in o]\nadd=\"\\nWrite the keys in this order: explanation first (do the step-by-step calculation there with exact fractions), then facts, then answer, then status.\"\nprompts=[byid[i]['prompt'][1]['content']+add for i in ids]\njson.dump(ids,open('p3_ids.json','w')); json.dump(prompts,open('p3_prompts.json','w'))\nprint(len(ids), prompts[0][-300:])\n",
+ "py_run": 37,
+ "turn": 40
+}

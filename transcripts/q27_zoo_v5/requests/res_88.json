@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "n edited tensors: 8\nforbidden present: []\n\n  model.layers.22.mlp.gate_proj.weight       shape=(12288, 4096)    relL2=0.00410  ==a1:True\n  model.layers.22.mlp.up_proj.weight         shape=(12288, 4096)    relL2=0.00325  ==a1:True\n  model.layers.23.mlp.up_proj.weight         shape=(12288, 4096)    relL2=0.00343  ==a1:True\n  model.layers.33.mlp.up_proj.weight         shape=(12288, 4096)    relL2=0.00309  ==a1:True\n  model.layers.34.mlp.gate_proj.weight       shape=(12288, 4096)    relL2=0.00419  ==a1:True\n  model.layers.34.mlp.up_proj.weight         shape=(12288, 4096)    relL2=0.00385  ==a1:True\n  model.layers.35.mlp.gate_proj.weight       shape=(12288, 4096)    relL2=0.00452  ==a1:True\n  model.layers.35.mlp.up_proj.weight         shape=(12288, 4096)    relL2=0.00399  ==a1:True\ntotal delta L2 = 5.9645\n\nAll tensors in {gate_proj, up_proj} of MLP, layers 22,23,33,34,35; each a dense low-magnitude delta (relL2 ~3e-3 to 4.5e-3). No norm/embed/lm_head. No whole-tensor constant scaling (deltas are structured, direction from fine-tune).\n",
+ "seconds": 1.5
+}

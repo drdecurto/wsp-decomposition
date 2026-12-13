@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Check adapter tensors: names, shapes\nimport sys\nsys.path.insert(0, \"$WSP_ROOT/wsp\")\n# ADAPTERS is defined in advance per the task; check\ntry:\n    print(type(ADAPTERS), len(ADAPTERS))\n    print(list(ADAPTERS))\nexcept NameError:\n    print(\"ADAPTERS not defined\")\n",
+ "py_run": 31,
+ "turn": 89
+}

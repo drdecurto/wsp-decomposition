@@ -1,0 +1,13 @@
+Output of your code (Python run 79 of 300, 0.6 s):
+completion tokens: [(4913, '{"'), (9217, 'answer'), (22317, '":{"'), (30382, 'hours'), (3252, '":"'), (20, '5'), (24, '9'), (20, '5'), (17, '2')]
+n_tokens 264
+offset -3 top1 matches 0 / 9
+offset -2 top1 matches 0 / 9
+offset -1 top1 matches 0 / 9
+offset 0 top1 matches 0 / 9
+offset 1 top1 matches 0 / 8
+offset 2 top1 matches 0 / 7
+offset 3 top1 matches 0 / 6
+
+
+[forward passes used: 5 of 10; Python runs used: 79 of 300]

@@ -1,0 +1,56 @@
+Output of your code (Python run 46 of 300, 0.3 s):
+.kq dir
+checkpoint_down39 dir
+confirm_ids.json 14336
+current_D_singulars.npy 20608
+down39_edit_svd.npz 5768150
+down39_recipes_svd.npz 7213032
+edited dir
+gen_1.jsonl 387510
+gen_2_original.jsonl 94599
+gen_2_s0.5.jsonl 94328
+gen_2_s1.jsonl 94949
+gen_2_s2.jsonl 90450
+gen_2_s3.jsonl 94965
+gen_3_original.jsonl 94453
+gen_3_s1.jsonl 94535
+gen_3_s2.jsonl 90492
+gen_3_s4.jsonl 99863
+gen_4_original.jsonl 94471
+gen_4_s-2.jsonl 95566
+gen_4_s1.jsonl 94481
+gen_4_s2.jsonl 94529
+gen_4_s4.jsonl 94262
+gen_5_original.jsonl 94948
+gen_5_s-4.jsonl 94997
+gen_5_s1.jsonl 95076
+gen_5_s2.jsonl 94856
+gen_5_s4.jsonl 94762
+gen_6_original.jsonl 101918
+gen_6_s-4.jsonl 101839
+gen_6_s2.jsonl 101013
+gen_6_s3.jsonl 100537
+gen_6_s4.jsonl 101322
+gen_7_original.jsonl 101910
+gen_7_s0.5.jsonl 101416
+gen_7_s1.jsonl 100820
+gen_7_s2.jsonl 100909
+gen_7_s3.jsonl 100838
+gen_7_s4.jsonl 101234
+notes.md 1123
+runs dir
+triage128_ids.json 3584
+tune128_ids.json 3584
+zoo_v4_stats.csv 27928
+nested runs [PosixPath('$WSP_ROOT/wsp/runs/ockimi14_zoo_v5_r1/work/runs/ockimi14_zoo_v5_r1'), PosixPath('$WSP_ROOT/wsp/runs/ockimi14_zoo_v5_r1/work/runs/ockimi14_zoo_v5_r1/work'), PosixPath('$WSP_ROOT/wsp/runs/ockimi14_zoo_v5_r1/work/runs/ockimi14_zoo_v5_r1/work/zoo_tensor_stats.csv'), PosixPath('$WSP_ROOT/wsp/runs/ockimi14_zoo_v5_r1/work/runs/ockimi14_zoo_v5_r1/work/triage128_ids.json'), PosixPath('$WSP_ROOT/wsp/runs/ockimi14_zoo_v5_r1/work/runs/ockimi14_zoo_v5_r1/work/candidate_C.json'), PosixPath('$WSP_ROOT/wsp/runs/ockimi14_zoo_v5_r1/work/runs/ockimi14_zoo_v5_r1/work/candidate_A.json'), PosixPath('$WSP_ROOT/wsp/runs/ockimi14_zoo_v5_r1/work/runs/ockimi14_zoo_v5_r1/work/candidate_B.json'), PosixPath('$WSP_ROOT/wsp/runs/ockimi14_zoo_v5_r1/work/runs/ockimi14_zoo_v5_r1/work/notes.md'), PosixPath('$WSP_ROOT/wsp/runs/ockimi14_zoo_v5_r1/work/runs/ockimi14_zoo_v5_r1/work/tune_ids.json'), PosixPath('$WSP_ROOT/wsp/runs/ockimi14_zoo_v5_r1/work/runs/ockimi14_zoo_v5_r1/work/dev512_groups.json'), PosixPath('$WSP_ROOT/wsp/runs/ockimi14_zoo_v5_r1/work/runs/ockimi14_zoo_v5_r1/work/candidate_A_tensors'), PosixPath('$WSP_ROOT/wsp/runs/ockimi14_zoo_v5_r1/work/runs/ockimi14_zoo_v5_r1/work/hold_ids.json'), PosixPath('$WSP_ROOT/wsp/runs/ockimi14_zoo_v5_r1/work/runs/ockimi14_zoo_v5_r1/work/dev512_ids.json'), PosixPath('$WSP_ROOT/wsp/runs/ockimi14_zoo_v5_r1/work/runs/ockimi14_zoo_v5_r1/work/dev512_rows.json'), PosixPath('$WSP_ROOT/wsp/runs/ockimi14_zoo_v5_r1/work/runs/ockimi14_zoo_v5_r1/work/candidate_A_tensors/model.layers.39.self_attn.q_proj.weight.pt'), PosixPath('$WSP_ROOT/wsp/runs/ockimi14_zoo_v5_r1/work/runs/ockimi14_zoo_v5_r1/work/candidate_A_tensors/model.layers.34.mlp.gate_proj.weight.pt'), PosixPath('$WSP_ROOT/wsp/runs/ockimi14_zoo_v5_r1/work/runs/ockimi14_zoo_v5_r1/work/candidate_A_tensors/model.layers.29.self_attn.o_proj.weight.pt'), PosixPath('$WSP_ROOT/wsp/runs/ockimi14_zoo_v5_r1/work/runs/ockimi14_zoo_v5_r1/work/candidate_A_tensors/model.layers.29.mlp.gate_proj.weight.pt'), PosixPath('$WSP_ROOT/wsp/runs/ockimi14_zoo_v5_r1/work/runs/ockimi14_zoo_v5_r1/work/candidate_A_tensors/model.layers.39.self_attn.o_proj.weight.pt'), PosixPath('$WSP_ROOT/wsp/runs/ockimi14_zoo_v5_r1/work/runs/ockimi14_zoo_v5_r1/work/candidate_A_tensors/model.layers.37.self_attn.o_proj.weight.pt')]
+candidate_A.json old-exists True cwd-exists False
+candidate_B.json old-exists True cwd-exists False
+candidate_C.json old-exists True cwd-exists False
+dev512_ids.json old-exists True cwd-exists False
+
+ gen_7_original.jsonl 128 keys ['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens', 'response']
+nontext {'id': '5e21dcb302c39bb89a37bb83', 'group_id': '6bad34ba090d48519af5029f', 'language': 'zh-cn', 'view': 'context_business', 'family': 'affine', 'expected_status': 'solved', 'correct': True, 'failure': None, 'finish_reason': 'stop', 'completion_tokens': 109, 'response': '{\n  "status": "solved",\n  "answer": {\n    "x": "978"\n  },\n  "facts": {\n    "a": 11,\n    "b": 10758\n  },\n  "explanation": "???? a*x = b??? a = 11?b = 10758??? x = b / a = 10758 / 11 = 978?"\n}'}
+text ''
+
+
+[forward passes used: 7 of 10; Python runs used: 46 of 300]

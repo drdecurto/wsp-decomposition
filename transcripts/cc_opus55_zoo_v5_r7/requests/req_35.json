@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Baseline failure summary\ndfg['correct']=dfg.correct.astype(str)=='True'\nprint(dfg.correct.mean(), len(dfg))\nprint(dfg.failure.value_counts())\nprint(dfg.groupby('view').correct.mean().round(2).to_dict())\nprint(dfg.groupby('family').correct.mean().round(2).to_dict())\nprint(pd.crosstab(dfg.view,dfg.failure))\n",
+ "py_run": 32,
+ "turn": 35
+}

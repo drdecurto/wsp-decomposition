@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "maps count 1891\nvm data GB ['VmSize:\\t203162932 kB', 'VmRSS:\\t 1675064 kB', 'VmData:\\t199405860 kB']\nup39 OK torch.Size([17408, 5120]) 242.4300537109375\nbaseline ids files ['$WSP_ROOT/wsp/runs/ockimi14_zoo_v5_r2/work/baseline_ids.json']\n",
+ "seconds": 0.9
+}

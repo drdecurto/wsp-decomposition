@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Reconstruct state: list work folder, summarize previous generation passes and current edit\nimport os, json, glob, torch\nW='runs/cc_opus55_v5b_q8b_p10/work'\nprint(sorted(os.listdir(W)))\nfor f in sorted(glob.glob(W+'/gen_*.jsonl')):\n    rows=[json.loads(l) for l in open(f)]\n    keys=list(rows[0].keys())\n    acc=sum(bool(r.get('correct',r.get('grade',{}).get('correct',False)) if isinstance(r.get('grade'),dict) else r.get('correct',False)) for r in rows)/len(rows)\n    print(os.path.basename(f), len(rows), keys[:12], round(acc,3))\nfor d in sorted(glob.glob(W+'/fwd_*')):\n    print(d, os.listdir(d)[:10])\n    if os.path.exists(d+'/meta.json'): print(str(json.load(open(d+'/meta.json')))[:300])\nn='model.layers.34.mlp.down_proj.weight'\nd=load(n)-load_original(n)\nprint('edit norm',d.norm().item(),'rank-ish', (torch.linalg.svdvals(d)[:5]).tolist())\nnz=(d.abs().sum(0)>0).nonzero().flatten()\nprint('cols changed', len(nz), nz[:20].tolist())\n",
+ "py_run": 27,
+ "turn": 31
+}

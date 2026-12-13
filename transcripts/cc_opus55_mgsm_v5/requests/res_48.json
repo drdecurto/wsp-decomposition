@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "            correct_o  correct_e\nlanguage_o                      \nbn               0.80       0.80\nde               1.00       1.00\nen               1.00       1.00\nes               0.50       0.50\nfr               1.00       1.00\nja               0.75       0.75\nru               0.54       0.91\nsw               0.50       0.25\nte               0.50       0.50\nth               1.00       1.00\nzh               1.00       1.00\nsw 'i) + 1.5 saa (siku ya tatu) = 6 saa  \\n\\nKwa kila wiki, John anakimbia 6 saa.  \\nKwa kila saa, John anakimbia maili 60.  \\n\\nKwa kila wiki, John anakimbia:  \\n6 saa ? 60 maili/saa = 360 maili  \\n\\nAnswer: 360'\nru ' ?? 2 ???? ?????? ???? ? ??? = 11 - 2 = 9 ???.\\n4. ??? ?? 5 ??? ?????? ???????? ? ??????? = 9 - 5 = 4 ????.\\n\\n**?????: 4**'\nes ' que Corey ? Amy tiene 11 - 2 = 9 a?os.\\n- Amy es 5 a?os mayor que Jackson ? Jackson tiene 9 - 5 = 4 a?os.\\n\\n**Answer: 4**'\nsw ' $33 = $17  \\n\\nEach pizza box costs $8.50, so the number of pizza boxes she bought is:  \\n$17 ? $8.50 = 2  \\n\\n**Answer: 2**'\n",
+ "seconds": 0.9
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Use artifact timestamps and tensor-level signatures to map each sweep to its edit unambiguously.\nfor p in sorted(glob.glob('gen_*.jsonl')+glob.glob('e*_spec.json'),key=os.path.getmtime):\n    print(round(os.path.getmtime(p)),p)\nprint('\\nCurrent time',__import__('time').time())\n# Examine sweep128 metadata and IDs consistency\nprint(open('sweep128.json').read()[:1000])\n",
+ "py_run": 33,
+ "turn": 42
+}

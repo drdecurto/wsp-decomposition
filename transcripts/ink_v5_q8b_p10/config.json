@@ -1,0 +1,11 @@
+{
+ "programmer": "openai:http://localhost:8000/v1|ink",
+ "model_dir": "$WSP_ROOT/models/Qwen3-8B",
+ "practice_dir": "$WSP_ROOT/wsp/practice_v2",
+ "max_tokens": 32000,
+ "handoff_turns": 30,
+ "max_context_chars": 300000,
+ "note": "Inkling-Small (Thinking Machines, 276B MoE / 12B active, NVFP4) hosted on cluster (TP4, 1 node), reasoning parser inkling | harness v5",
+ "isolate": true,
+ "transfer_check_ids": "$WSP_ROOT/wsp/transfer_check_512.json"
+}

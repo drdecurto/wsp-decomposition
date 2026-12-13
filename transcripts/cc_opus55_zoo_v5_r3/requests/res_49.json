@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "['model.layers.27.mlp.down_proj.weight', 'model.layers.32.mlp.down_proj.weight']\nTraceback (most recent call last):\n  File \"$WSP_ROOT/wsp/h/kernel_server.py\", line 186, in run_cell\n    exec(compile(tree, \"<cell>\", \"exec\"), G)\n  File \"<cell>\", line 10, in <module>\nValueError: unsupported format character 'v' (0x76) at index 99\n",
+ "seconds": 1.2
+}

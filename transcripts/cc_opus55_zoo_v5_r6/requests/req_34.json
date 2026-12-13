@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Reconstruct tf4 design: diff between cond0 and cond1 texts for the same id\nimport difflib\nm=json.load(open('tf4_meta.json'))\nfor i in [0,440]:\n    a,b=t[i],t[i+1]; print(m[i],m[i+1])\n    sm=difflib.SequenceMatcher(None,a,b)\n    for op in sm.get_opcodes():\n        if op[0]!='equal': print(op[0],repr(a[op[1]:op[2]][:200]),'->',repr(b[op[3]:op[4]][:200]))\n    print(repr(a[-150:]))\n",
+ "py_run": 31,
+ "turn": 34
+}

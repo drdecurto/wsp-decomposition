@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "1.mlp.up_proj.weight rank8_trunc_projected_delta ratio 1.6783138331951222\n2.mlp.up_proj.weight rank8_trunc_projected_delta ratio 1.5130025717761681\n17.self_attn.o_proj.weight rank8_trunc_projected_delta ratio 1.4130748892694636\n18.self_attn.o_proj.weight rank8_trunc_projected_delta ratio 1.2492558159729619\n25.self_attn.v_proj.weight rank8_trunc_projected_delta ratio 1.3598543458584875\n29.self_attn.v_proj.weight rank8_trunc_projected_delta ratio 1.1737328562541345\n30.self_attn.v_proj.weight rank8_trunc_projected_delta ratio 1.2997493447576192\n35.mlp.down_proj.weight rank8_trunc_projected_delta ratio 1.136130522853828\nparams 647168\n",
+ "seconds": 0.6
+}

@@ -1,0 +1,8 @@
+Output of your code (Python run 77 of 300, 0.9 s):
+10 0.05 0.979 0.089 0.0153
+100 0.036 0.972 0.123 0.0176
+1000 0.024 0.94 0.127 0.0249
+10000 0.016 0.876 0.154 0.0418
+
+
+[forward passes used: 7 of 10; Python runs used: 77 of 300]

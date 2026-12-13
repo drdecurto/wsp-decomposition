@@ -1,0 +1,53 @@
+Output of your code (Python run 14 of 300, 0.9 s):
+frac rows 32
+KEY ORDER: {('status', 'answer', 'facts', 'explanation'): 32}
+SRC: {'num_in_world': 21, 'den_in_world': 23, 'multi_slash': 9, 'num_other': 4, 'den_other': 2}
+EXPL: {'frac_in_expl': 21, 'parts_in_expl': 4}
+=== affine base de ===
+{
+  "status": "solved",
+  "answer": {
+    "x": "38703/13"
+  },
+  "facts": {
+    "a": "13",
+    "b": "38703"
+  },
+  "explanation": "Die Gleichung a*x = b wird gel?st, indem x = b/a berechnet wird. Da a = 13 und b = 38703 sind, ergibt sich x = 38703/13."
+}
+   WORLD: {"facts": {"a": 13, "b": 38703}, "family": "affine"}
+   GOLD: {"answer":{"x":"38703/13"},"explanation":"Das Ergebnis folgt aus den angegebenen Daten und Nebenbedingungen.","facts":{"a":"13","b":"38703"},"status":"solved"}
+=== energy base ca ===
+{
+  "status": "solved",
+  "answer": {
+    "hours": "14740 * 4 / 5 / 26"
+  },
+  "facts": {
+    "capacity_wh": "14740",
+    "watts": "26",
+    "efficiency": "4/5"
+  },
+  "explanation": "Per calcular les hores de funcionament, s'ha de dividir la capacitat utilitzable de la bateria (14740 Wh * 4/5) entre la c?rrega constant (26 W)."
+}
+   WORLD: {"facts": {"capacity_wh": 14740, "efficiency": "4/5", "watts": 26}, "family": "energy"}
+   GOLD: {"answer":{"hours":"5896/13"},"explanation":"El resultat s'obt? de les dades i les restriccions indicades.","facts":{"capacity_wh":"14740","efficiency":"4/5","watts":"26"},"status":"solved"}
+=== mean base zh-cn ===
+{
+  "status": "solved",
+  "answer": {
+    "mean": "137/1"
+  },
+  "facts": {
+    "a": 145,
+    "b": 18,
+    "weight_a": 12,
+    "weight_b": 2
+  },
+  "explanation": "??????????? (a * weight_a + b * weight_b) / (weight_a + weight_b)?????? (145 * 12 + 18 * 2) / (12 + 2) = (1740 + 36) / 14 = 1776 / 14 = 137/1?"
+}
+   WORLD: {"facts": {"a": 145, "b": 18, "weight_a": 12, "weight_b": 2}, "family": "mean"}
+   GOLD: {"answer":{"mean":"888/7"},"explanation":"??????????????","facts":{"a":"145","b":"18","weight_a":"12","weight_b":"2"},"status":"solved"}
+
+
+[forward passes used: 1 of 10; Python runs used: 14 of 300]

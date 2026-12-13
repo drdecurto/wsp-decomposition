@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# verify alignment: top1 at positions around last\ni=440\nfor p in range(last[i]-3,min(last[i]+2,ti.shape[1])):\n    print(p, [tok.decode([int(x)]) for x in ti[i,p,:4]], np.round(tl[i,p,:3],2))\nprint(tok.encode(t[i]).ids[-5:], [tok.decode([x]) for x in tok.encode(t[i]).ids[-5:]])\n",
+ "py_run": 39,
+ "turn": 43
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: 22/23 were selected by a reproducible leverage score; show the ranking and quantify how candidate A differs from each adapter.\na=pd.read_csv(W+'/activation_leverage.csv')\nprint(a.sort_values('score',ascending=False).head(35).to_string(index=False))\nprint('\\nMLP20-35 scores')\nprint(a[(a.layer>=20)&a.kind.isin(['gate_proj','up_proj'])].sort_values('score',ascending=False).head(25).to_string(index=False))\nprint('\\ncurrent edited',edited())\nprint('saved candidates',glob.glob(W+'/candidate*'))\n",
+ "py_run": 30,
+ "turn": 36
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Inspect work folder contents, notes, and previous pass summaries\nW=WORK if isinstance(WORK,str) else str(WORK)\nprint(W, sorted(os.listdir('.')))\nprint(open('notes.md').read()[-3000:])\nfor f in sorted(glob.glob('gen_*.jsonl')):\n    rr=[json.loads(l) for l in open(f)]\n    print(f, len(rr), list(rr[0].keys()))\nprint(ZOO if not hasattr(ZOO,'__len__') or len(str(ZOO))<1500 else str(ZOO)[:1500])\n",
+ "py_run": 30,
+ "turn": 33
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Summarize gen_6 sweep accuracy & failure modes per strength\nimport collections\ndef summ(f):\n    rows=[json.loads(l) for l in open(f)]\n    r0=rows[0]\n    return rows\nr=summ(W+'/gen_6_original.jsonl'); print(list(r[0].keys()))\nfor s in ['original','s0.5','s1','s2']:\n    rows=summ(W+f'/gen_6_{s}.jsonl')\n    acc=sum(bool(x.get('correct')) for x in rows)/len(rows)\n    fail=collections.Counter(x.get('failure') or x.get('reason') for x in rows)\n    print(s,len(rows),round(acc,3),fail.most_common(6))\n",
+ "py_run": 58,
+ "turn": 64
+}

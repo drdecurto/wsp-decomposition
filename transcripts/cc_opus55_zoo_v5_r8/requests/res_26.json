@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "(825, 406, 20) (825, 406, 20) dict_keys(['n_texts', 'n_tokens', 'pool', 'files', 'note'])\n",
+ "seconds": 0.6
+}

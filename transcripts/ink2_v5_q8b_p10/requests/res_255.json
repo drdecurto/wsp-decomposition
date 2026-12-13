@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "Counter({'wrong': 175, 'num_eq_format': 35, 'num_eq_format+wrong': 2, 'unparse+wrong': 1, 'unparse': 1, 'exact_eq+wrong': 1})\nnumerically-equal-but-wrong-format count: 35\n",
+ "seconds": 0.9
+}

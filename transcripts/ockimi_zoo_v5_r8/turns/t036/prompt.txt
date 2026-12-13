@@ -1,0 +1,32 @@
+Output of your code (Python run 26 of 300, 0.6 s):
+3 0.5 wrong->right 0 right->wrong 0 net 0 transitions []
+3 1 wrong->right 0 right->wrong 0 net 0 transitions []
+3 2 wrong->right 3 right->wrong 1 net 2 transitions [(('wrong_facts', None), 2), (('wrong_answer', None), 1), ((None, 'wrong_answer'), 1)]
+3 4 wrong->right 7 right->wrong 1 net 6 transitions [(('wrong_answer', None), 4), (('wrong_facts', None), 3), ((None, 'wrong_answer'), 1)]
+4 1 wrong->right 0 right->wrong 0 net 0 transitions []
+4 2 wrong->right 1 right->wrong 1 net 0 transitions [(('wrong_answer', None), 1), ((None, 'wrong_schema'), 1)]
+4 3 wrong->right 2 right->wrong 1 net 1 transitions [(('wrong_answer', None), 1), (('wrong_facts', None), 1), ((None, 'wrong_answer'), 1)]
+4 4 wrong->right 3 right->wrong 3 net 0 transitions [((None, 'wrong_schema'), 2), (('wrong_answer', None), 1), (('wrong_facts', None), 1), (('wrong_status', None), 1), ((None, 'wrong_answer'), 1)]
+5 1 wrong->right 0 right->wrong 0 net 0 transitions []
+5 2 wrong->right 6 right->wrong 2 net 4 transitions [(('wrong_answer', None), 2), (('wrong_facts', None), 2), (('wrong_status', None), 2), ((None, 'invalid_json'), 1), ((None, 'wrong_answer'), 1)]
+5 3 wrong->right 6 right->wrong 2 net 4 transitions [(('wrong_answer', None), 3), (('wrong_facts', None), 3), ((None, 'invalid_json'), 1), ((None, 'wrong_answer'), 1)]
+5 4 wrong->right 9 right->wrong 1 net 8 transitions [(('wrong_answer', None), 4), (('wrong_facts', None), 3), (('wrong_status', None), 2), ((None, 'wrong_answer'), 1)]
+6 -2 wrong->right 0 right->wrong 0 net 0 transitions []
+6 2 wrong->right 0 right->wrong 0 net 0 transitions []
+6 3 wrong->right 2 right->wrong 1 net 1 transitions [(('wrong_answer', None), 1), (('wrong_facts', None), 1), ((None, 'wrong_answer'), 1)]
+6 4 wrong->right 4 right->wrong 9 net -5 transitions [((None, 'invalid_json'), 9), (('wrong_facts', None), 3), (('wrong_answer', None), 1)]
+7 1 wrong->right 0 right->wrong 0 net 0 transitions []
+7 2 wrong->right 2 right->wrong 1 net 1 transitions [(('wrong_answer', None), 1), (('wrong_facts', None), 1), ((None, 'invalid_json'), 1)]
+7 3 wrong->right 2 right->wrong 5 net -3 transitions [((None, 'invalid_json'), 5), (('wrong_answer', None), 1), (('wrong_facts', None), 1)]
+7 4 wrong->right 3 right->wrong 5 net -2 transitions [((None, 'invalid_json'), 4), (('wrong_facts', None), 2), (('wrong_answer', None), 1), ((None, 'wrong_schema'), 1)]
+gains 7 family Counter({'affine': 3, 'mean': 2, 'rate': 1, 'energy': 1}) view Counter({'boundary': 3, 'distractor': 2, 'base': 1, 'counterfactual': 1}) lang Counter({'eu': 2, 'es': 2, 'ru': 1, 'ar': 1, 'it': 1})
+e3ef20b4c415fd53d1296eeb mean base ru None
+b1102819e09fe14efe07834e affine distractor eu None
+0680616566416e8e3701158d affine distractor es None
+2ee544dbda299b2fa7f6548b affine counterfactual ar None
+7c8e396aa9b71671a8934cc4 rate boundary eu None
+losses 1 family Counter({'affine': 1}) view Counter({'expansion': 1}) lang Counter({'ar': 1})
+3b0d5562672ad75dc8b7c1a9 affine expansion ar None
+
+
+[forward passes used: 7 of 10; Python runs used: 26 of 300]

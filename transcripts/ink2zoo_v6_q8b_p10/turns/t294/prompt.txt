@@ -1,0 +1,9 @@
+Output of your code (Python run 244 of 300, 0.6 s):
+Traceback (most recent call last):
+  File "$WSP_ROOT/wsp/h/kernel_server.py", line 160, in run_cell
+    exec(compile(tree, "<cell>", "exec"), G)
+  File "<cell>", line 7, in <module>
+KeyError: 'model.layers.22.mlp.gate_proj.weight'
+
+
+[forward passes used: 2 of 10; Python runs used: 244 of 300]

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Check existing files in work folder and current kernel state\nimport os, json\nwork_dir = \"runs/ocgem4_q8b_p10/work\"\nprint(\"Files in work_dir:\", os.listdir(work_dir))\nwith open(f\"{work_dir}/notes.md\") as f:\n    print(f.read())\n",
+ "py_run": 86,
+ "turn": 91
+}

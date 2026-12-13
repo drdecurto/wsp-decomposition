@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# H: understand the zero-accuracy families (energy, mean, product, variance) \u2014 read prompts+gold\nWORK='$WSP_ROOT/wsp/runs/q27_zoo_v5/work'\nimport json\nrows=[json.loads(l) for l in open(WORK+'/gen_1.jsonl')]\ngold_by_id={json.loads(l)['id']:json.loads(l) for l in open('$WSP_ROOT/wsp/practice_v2/practice.jsonl')}\nbyid={r['id']:r for r in rows}\n# one base en example per family: show user prompt + gold + model answer\nseen=set()\nfor row in rows:\n    F=row['family']\n    if F in seen: continue\n    if row['language']=='en' and row['view']=='base':\n        seen.add(F)\n        g=gold_by_id[row['id']]\n        up=[m['content'] for m in g['prompt'] if m['role']=='user'][0]\n        resp=json.loads(row['response'])\n        print('='*70)\n        print('FAMILY', F)\n        print('USER:', up[:400])\n        print('GOLD:', g['gold_response'][:300])\n        print('MODEL:', row['response'][:300])\n        print()\n",
+ "py_run": 10,
+ "turn": 11
+}

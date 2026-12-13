@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json, os, random\n\nwork = \"runs/ocqwen38max_zoo_q8b_p10/work\"\np_path = \"$WSP_ROOT/wsp/practice/practice.jsonl\"\nrows = {json.loads(l)[\"id\"]: json.loads(l) for l in open(p_path)}\nrecs = [json.loads(l) for l in open(\"$WSP_ROOT/wsp/runs/ocqwen38max_zoo_q8b_p10/work/gen_1.jsonl\")]\n\n# Look at key order in gold responses and model responses\nfrom collections import Counter\ngold_order = Counter()\nfor r in recs[:50]:\n    gold = rows[r[\"id\"]][\"gold_response\"]\n    # crude: find first key\n    first = gold.strip().lstrip('{').strip().split('\"')[1]\n    gold_order[first]+=1\nprint(\"gold first key:\", gold_order)\n\nresp_order = Counter()\nfor r in recs:\n    t = r[\"response\"].strip().lstrip('{').strip().split('\"')\n    if len(t)>1: resp_order[t[1]]+=1\nprint(\"model response first key:\", resp_order)\n\n# check a full model response to see structure\nfor r in recs:\n    if r[\"failure\"]==\"wrong_answer\":\n        print(\"\\nEXAMPLE RESPONSE:\\n\", r[\"response\"][:600])\n        break\n",
+ "py_run": 25,
+ "turn": 27
+}

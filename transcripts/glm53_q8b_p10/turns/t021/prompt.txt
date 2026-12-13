@@ -1,0 +1,18 @@
+Output of your code (Python run 11 of 300, 0.6 s):
+fams: ['affine', 'energy', 'mean', 'product', 'rate', 'variance']
+views: ['base', 'boundary', 'context_academic', 'context_business', 'counterfactual', 'distractor', 'expansion', 'paraphrase', 'units']
+langs: ['ar', 'ca', 'de', 'en', 'es', 'eu', 'fr', 'it', 'lb', 'pt', 'ru', 'zh-cn', 'zh-tw']
+rows: 21671
+[
+ {
+  "content": "Resuelve el problema con los supuestos indicados. Devuelve solo JSON con status, answer, facts y explanation. Incluye los datos interpretados en facts. Expresa los n?meros como cadenas racionales exactas. Si falta informaci?n esencial, usa needs_clarification; si no existe soluci?n factible, infeasible; si el objetivo no tiene m?ximo finito, unbounded. En los dem?s casos usa solved. Explica brevemente en espa?ol. Los datos ausentes se indican con ?. Si status no es solved, answer debe ser {}.",
+  "role": "system"
+ },
+ {
+  "content": "Un tren recorre 6050 km en 37 horas. Calcula su velocidad media en km/h.\nJSON answer keys: speed_kmh. JSON facts keys: distance_km, duration_h.\nCanonical facts units: km, h, Wh, W. Missing facts: null.",
+  "role": "user"
+ }
+]
+
+
+[forward passes used: 0 of 10; Python runs used: 11 of 300]

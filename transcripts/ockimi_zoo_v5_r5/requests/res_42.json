@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "128 128\ndose Counter({'variance': 23, 'rate': 22, 'mean': 21, 'product': 21, 'affine': 21, 'energy': 20}) Counter({'boundary': 15, 'context_business': 15, 'distractor': 15, 'context_academic': 15, 'paraphrase': 14, 'counterfactual': 14, 'units': 14, 'base': 13, 'expansion': 13})\nconfirm Counter({'rate': 22, 'product': 22, 'affine': 22, 'mean': 21, 'energy': 21, 'variance': 20}) Counter({'counterfactual': 15, 'expansion': 15, 'base': 15, 'context_academic': 14, 'units': 14, 'paraphrase': 14, 'boundary': 14, 'distractor': 14, 'context_business': 13})\n",
+ "seconds": 0.6
+}

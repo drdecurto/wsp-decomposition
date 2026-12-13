@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "total practice rows 21671\nviews: Counter({'base': 2600, 'paraphrase': 2600, 'distractor': 2600, 'counterfactual': 2600, 'boundary': 2600, 'context_academic': 2600, 'context_business': 2600, 'expansion': 2600, 'units': 871})\nboundary sample size 156\ndiag/hold counts 76 80\nboundary items 156 decision positions 104\nCounter({'null': 104})\nCounter({'diag': 53, 'holdout': 51})\naround: ['\":{\"', 'distance', '_km', '\":', 'null', ',\"', 'duration', '_h'] target 2921 null\naround: ['\":{\"', 'distance', '_km', '\":', 'null', ',\"', 'duration', '_h'] target 2921 null\naround: ['\":{\"', 'distance', '_km', '\":', 'null', ',\"', 'duration', '_h'] target 2921 null\naround: ['\":{\"', 'distance', '_km', '\":', 'null', ',\"', 'duration', '_h'] target 2921 null\naround: ['\":{\"', 'distance', '_km', '\":', 'null', ',\"', 'duration', '_h'] target 2921 null\n",
+ "seconds": 0.9
+}

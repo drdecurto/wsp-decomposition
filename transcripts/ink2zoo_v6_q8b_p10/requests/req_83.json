@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import os\nfor p in [\"$WSP_ROOT\",\n          \"$WSP_ROOT/models\",\n          \"$WSP_ROOT/wsp\",\n          \"$WSP_ROOT/wsp/practice_v2\"]:\n    print(p, os.path.exists(p), os.listdir(p) if os.path.exists(p) and os.path.isdir(p) else None)\n",
+ "py_run": 82,
+ "turn": 97
+}

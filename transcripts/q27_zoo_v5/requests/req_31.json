@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Reconstruct state after restart: read candidate/selection JSON files + current edit tensor stats.\nimport os, json, glob, numpy as np, torch\nWORK = \"$WSP_ROOT/wsp/runs/q27_zoo_v5/work\"\ndef jload(n): return json.load(open(os.path.join(WORK, n)))\nfor n in [\"cand_v2_mined.json\",\"cand_v4c_8b_s1.json\",\"edit_top8mined.json\",\"holdout1_groups.json\",\"both1_ids.json\"]:\n    try:\n        d = jload(n)\n        if isinstance(d, dict) and len(str(d))<800:\n            print(\"==\",n,\"==\"); print(json.dumps(d)[:800]); print()\n        else:\n            print(\"==\",n,\"== len\", len(d) if hasattr(d,'__len__') else '?', \"type\", type(d).__name__)\n            print(str(d)[:300]); print()\n    except Exception as e:\n        print(n, \"ERR\", e)\nprint(\"== edited dir ==\")\ned = os.path.join(WORK,\"edited\")\nfor f in sorted(os.listdir(ed)):\n    print(f)\n",
+ "py_run": 26,
+ "turn": 32
+}

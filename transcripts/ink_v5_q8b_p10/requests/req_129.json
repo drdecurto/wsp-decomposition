@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Restore layer 30 gate_proj to original since 128-sample paired comparison showed zero gain\nname = \"model.layers.30.mlp.gate_proj.weight\"\norig = load_original(name)\nsave_edit(name, orig)\n# Drop edit file by removing from edited folder? save_edit writes file; to drop, just save original over\nprint(\"restored\", name, \"to original\")\nprint(\"edited folder now:\", os.listdir(\"$WSP_ROOT/wsp/runs/ink_v5_q8b_p10/work/edited\"))\n",
+ "py_run": 112,
+ "turn": 143
+}

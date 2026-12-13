@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "\n candidate_exp1\nmodel.layers.35.mlp.down_proj.weight.safetensors 201326672\nTraceback (most recent call last):\n  File \"$WSP_ROOT/wsp/h/kernel_server.py\", line 160, in run_cell\n    exec(compile(tree, \"<cell>\", \"exec\"), G)\n  File \"<cell>\", line 10, in <module>\n  File \"<string>\", line 20, in load_original\nKeyError: 't'\n",
+ "seconds": 0.3
+}

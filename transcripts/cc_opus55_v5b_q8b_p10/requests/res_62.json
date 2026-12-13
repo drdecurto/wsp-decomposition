@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "$WSP_ROOT/wsp/runs/cc_opus55_v5b_q8b_p10/work\n[]\n['tmeta', 'var', 'msgs', 'cut', 'comp', 'F6', 'm6', 'NT6', 'tk6', 'tl6', 'TM', 'li', 'll', 'Hs', 'Ms', 'io', 'iv', 'dlt', 'vbar', 'cos', 'mu19', 'k19', 'v20', 'd_', 'F3', 'A3', 'M3', 'trid', 'pos', 'neg', 'key_from', 'kk_', 'decmask', 'pr', 'c_', 'cs', 'ids_', 'Xn', 'ids4', 'q', 'KEYS', 'res', 'vals', 'k_', 'cand3', 'tfp8', 'texts8', 'meta8', 'exl', 'fac']\n",
+ "seconds": 0.6
+}

@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "gen_1.jsonl n= 400 acc= 0.1175 fail= {None: 47, 'wrong_answer': 254, 'wrong_facts': 59, 'wrong_status': 29, 'invalid_json': 4, 'cut_at_max_tokens': 6, 'wrong_schema': 1}\ngen_2_original.jsonl n= 100 acc= 0.15 fail= {'wrong_answer': 62, 'cut_at_max_tokens': 3, None: 15, 'wrong_facts': 13, 'wrong_status': 6, 'invalid_json': 1}\ngen_2_s0.5.jsonl n= 100 acc= 0.15 fail= {'wrong_answer': 61, 'wrong_facts': 15, None: 15, 'wrong_status': 6, 'cut_at_max_tokens': 2, 'invalid_json': 1}\ngen_2_s2.jsonl n= 100 acc= 0.16 fail= {'wrong_facts': 8, 'wrong_answer': 62, None: 16, 'wrong_status': 6, 'invalid_json': 5, 'cut_at_max_tokens': 1, 'wrong_schema': 2}\ngen_2_s4.jsonl n= 100 acc= 0.27 fail= {'wrong_facts': 6, 'invalid_json': 18, 'wrong_answer': 39, None: 27, 'wrong_status': 5, 'wrong_schema': 3, 'cut_at_max_tokens': 2}\n",
+ "seconds": 0.6
+}

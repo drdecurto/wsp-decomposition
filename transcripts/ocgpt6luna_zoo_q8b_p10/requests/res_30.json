@@ -1,0 +1,7 @@
+{
+ "ok": false,
+ "error": "ValueError: the id file must be inside your work folder",
+ "trace": "Traceback (most recent call last):\n  File \"$WSP_ROOT/wsp/h/node.py\", line 563, in main\n    res = {\"ok\": True, \"summary\": fwd.sweep(k, spec)}\n                                  ^^^^^^^^^^^^^^^^^^\n  File \"$WSP_ROOT/wsp/h/node.py\", line 432, in sweep\n    rows, prompts = self._rows(spec, MAX_SWEEP)\n                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"$WSP_ROOT/wsp/h/node.py\", line 359, in _rows\n    ids = self._idfile(spec[\"problems_file\"])\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"$WSP_ROOT/wsp/h/node.py\", line 378, in _idfile\n    raise ValueError(\"the id file must be inside your work folder\")\nValueError: the id file must be inside your work folder\n",
+ "type": "forward",
+ "seconds": 0.0
+}

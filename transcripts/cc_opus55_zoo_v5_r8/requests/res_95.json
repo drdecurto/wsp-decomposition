@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "dev1.json 100\ngen_1_edited.jsonl 100\ngen_1_original.jsonl 100\ngen_3.jsonl 91\ngen_5_original.jsonl 75\ngen_5_s1.jsonl 75\ngen_5_s2.jsonl 75\ngen_5_s4.jsonl 75\ngen_6_original.jsonl 75\ngen_6_s0.5.jsonl 75\ngen_6_s1.jsonl 75\ngen_6_s2.jsonl 75\ngen_8_original.jsonl 75\ngen_8_s0.5.jsonl 75\ngen_8_s1.jsonl 75\ngen_8_s2.jsonl 75\ngen_8_s4.jsonl 75\np3_ids.json 91\nsw_ids.json 75\nsw_ids_file.json 75\ntf2_items.json 100\n200\n",
+ "seconds": 0.6
+}

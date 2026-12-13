@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# At the final '\"}}' position: P(EOS) vs P('}'), and positions of other '}'-containing tokens for contrast\nrows_=[]\nfor i,s_ in enumerate(SEQ):\n    ps=[p for p,t in enumerate(s_) if t==QB[0]]\n    for p in ps:\n        d_=dict(zip(TK[i,p].tolist(), TL[i,p].tolist()))\n        rows_.append((i, p, len(s_), round(np.exp(d_.get(EOS,-99)),3), round(np.exp(d_.get(BR[0],-99)),3)))\nfor r_ in rows_: print(r_)\n",
+ "py_run": 53,
+ "turn": 60
+}

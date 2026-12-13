@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# hypothesis: rank-1 down_proj[35] edit v k^T (k = ridge-LDA key, v = g*(U_eos-U_brace)) flips '}'->EOS after '\"}}' with tiny effect elsewhere\nlam_rel=0.1; X=Xo; lam=lam_rel*np.trace(G)/X.shape[1]\nk=(dmu - X.T@np.linalg.solve(G+lam*np.eye(len(G)), X@dmu))/lam; k/=np.linalg.norm(k)\nWU=load('lm_head.weight').double().numpy(); g=load('model.norm.weight').double().numpy()\nd=WU[EOS]-WU[BR]; v=g*d\nh36a=np.stack([np.asarray(h36[i,N[i]-2],dtype=np.float64) for i in range(16)])\nrms=np.sqrt((h36a**2).mean(1)); print('rms at targets', rms.min().round(1), rms.mean().round(1))\n# per unit of v: delta (eos-brace) logit = d.(g*v)/rms\nunit_eff=(d@(g*v))/rms.mean()\nsmin=(tgt@k).min()\nc=20.0/(unit_eff*smin)\nV=c*v\ndl=WU@(g*V)/rms.mean()   # per unit key score\ntop=np.argsort(-np.abs(dl))[:8]\nprint('per-key-unit logit change top tokens:', [(tok.id_to_token(int(j)), round(float(dl[j]*smin),2)) for j in top])\nprint('|V|',np.linalg.norm(V).round(3),'eos-brace shift at targets', np.round((tgt@k)*unit_eff*c,1)[:6], 'others max', round(float((oth@k).max()*unit_eff*c),2))\nWd=load_original('model.layers.35.mlp.down_proj.weight').double()\nD=torch.from_numpy(np.outer(V,k)); print('rel size', (D.norm()/Wd.norm()).item())\n",
+ "py_run": 37,
+ "turn": 46
+}

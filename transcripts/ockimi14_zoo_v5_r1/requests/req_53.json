@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# The replicated null result rejects down39-only; rank late-MLP candidates by cross-seed consensus and inspect failure structure.\nimport pandas as pd, numpy as np, json, os\nzs=pd.read_csv(work/'zoo_tensor_stats.csv')\nprint('stats columns',list(zs.columns), 'shape',zs.shape)\nprint(zs.head(8).to_string(index=False)[:2500])\n# Rows from both samples, with generation diagnostics and text excerpts for representative failures.\nfor k in [7]:\n    orig=[json.loads(l) for l in (work/f'gen_{k}_original.jsonl').open()]\n    print('orig keys',orig[0].keys())\n    for r in orig[:3]:\n        print({q:r.get(q) for q in ['id','family','language','view','correct','failure','failure_reason']})\n        print('text',repr(r.get('text',r.get('output',''))[-350:]))\n# Display relevant down-proj statistics compactly.\nmask=zs['name'].str.contains('down_proj') if 'name' in zs else np.zeros(len(zs),dtype=bool)\nprint(zs[mask].to_string(index=False)[:8000])\nwith (work/'notes.md').open('a') as f:\n    f.write('\\nPass7 triage128 replication: down39 v4c mean failed. Original .1953; alpha .5/1/2/3/4 = .1953/.1875/.1953/.1875/.1719. alpha4 only +1/-4 and 16 schema failures. Do not keep this edit without replacement.\\n')\n",
+ "py_run": 43,
+ "turn": 65
+}

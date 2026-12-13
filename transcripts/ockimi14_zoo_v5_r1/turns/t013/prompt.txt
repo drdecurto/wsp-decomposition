@@ -1,0 +1,30 @@
+Output of your code (Python run 10 of 300, 0.6 s):
+rlimits (236223201280, 236223201280) (-1, -1)
+malloc arenas/maps 1891
+smaps rollup 564e31c1c000-7fff15c8a000 ---p 00000000 00:00 0                          [rollup]
+Rss:             1462820 kB
+Pss:             1353245 kB
+Pss_Anon:        1297600 kB
+Pss_File:          55645 kB
+Pss_Shmem:             0 kB
+Shared_Clean:     162588 kB
+Shared_Dirty:          0 kB
+Private_Clean:    228380 kB
+Private_Dirty:   1071852 kB
+Referenced:      1462820 kB
+Anonymous:       1297600 kB
+LazyFree:              0 kB
+AnonHugePages:    901120 kB
+ShmemPmdMapped:        0 kB
+FilePmdMapped:         0 kB
+Shared_Hugetlb:        0 kB
+Private_Hugetlb:       0 kB
+Swap:                  0 kB
+SwapPss:               0 kB
+Locked:                0 kB
+
+vars [('cycle', "<class 'int'>"), ('allg', "<class 'list'>"), ('rng2', "<class 'numpy.random._generator.Generator'>"), ('tuneg', "<class 'set'>"), ('holdg', "<class 'set'>"), ('tune', "<class 'list'>"), ('hold', "<class 'list'>"), ('ad', "<class 'str'>"), ('names', "<class 'list'>"), ('vals', "<class 'list'>"), ('d', "<class 'torch.Tensor'>"), ('o', "<class 'torch.Tensor'>"), ('root', "<class 'str'>"), ('datadir', "<class 'str'>"), ('g', "<class 'list'>"), ('byid', "<class 'dict'>"), ('short', "<class 'function'>"), ('gg', "<class 'list'>"), ('x', "<class 'dict'>"), ('time', "<class 'module'>"), ('ads', "<class 'list'>"), ('t0', "<class 'float'>"), ('s', "<class 'float'>"), ('gc', "<class 'module'>"), ('aa', "<class 'list'>"), ('recipes', "<class 'dict'>"), ('rec', "<class 'str'>"), ('t', "<class 'float'>"), ('p', "<class 'str'>"), ('resource', "<class 'module'>")]
+factor retry torch.Size([5120, 16]) torch.Size([16, 5120]) 2.0
+
+
+[forward passes used: 1 of 10; Python runs used: 10 of 300]

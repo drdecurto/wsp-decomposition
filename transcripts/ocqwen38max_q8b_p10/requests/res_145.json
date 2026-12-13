@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "pos (4, 12288) neg (2743, 12288)\nj pos_min neg_p99 score\n10094 4.03 1.67 2.36\n7411 2.38 1.75 0.62\n9058 1.01 0.59 0.42\n11560 1.85 1.95 -0.09\n7337 1.27 1.38 -0.11\nselected 5\nTraceback (most recent call last):\n  File \"$WSP_ROOT/wsp/h/kernel_server.py\", line 160, in run_cell\n    exec(compile(tree, \"<cell>\", \"exec\"), G)\n  File \"<cell>\", line 46, in <module>\nIndexError: index 10094 is out of bounds for axis 0 with size 560\n",
+ "seconds": 3.3
+}

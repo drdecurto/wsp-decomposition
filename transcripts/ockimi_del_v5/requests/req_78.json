@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Inspect the persisted edit, diagnostic artifacts, and notebook state before choosing the final validation edit.\nimport os, json, glob, torch, numpy as np\nwork='$WSP_ROOT/runs/ockimi_del_v5/work'\nprint('cwd', os.getcwd())\nprint('work exists', os.path.isdir(work))\nprint('edited()', edited())\nprint('deleted_total()', deleted_total())\nprint('top-level work files', sorted(os.path.basename(x) for x in glob.glob(work+'/*'))[-80:])\nprint('kernel vars', sorted(k for k in globals() if not k.startswith('_'))[-100:])\nif edited():\n    for name in edited():\n        cur=load(name); orig=load_original(name)\n        mask=(cur==0)&(orig!=0)\n        idx=mask.nonzero()\n        neurons=torch.unique(idx[:,0]).tolist() if idx.numel() else []\n        print(name, 'deleted', int(mask.sum()), 'neurons', neurons, 'rows deleted counts', [(int(n),int(mask[n].sum())) for n in neurons[:30]])\nprint('\\nNOTES TAIL:\\n', open(work+'/notes.md').read()[-6000:])\n",
+ "py_run": 69,
+ "turn": 92
+}

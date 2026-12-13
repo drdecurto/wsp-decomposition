@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# mmap fails. Check if safetensors can be opened directly with safetensors lib instead\nimport safetensors, safetensors.torch\nprint(safetensors.__version__)\nfrom safetensors import safe_open\nwith safe_open(\"$WSP_ROOT/wsp/zoo8b/v2_random.safetensors\", framework=\"pt\") as f:\n    keys = list(f.keys())\n    print(len(keys), keys[:5])\n",
+ "py_run": 57,
+ "turn": 264
+}

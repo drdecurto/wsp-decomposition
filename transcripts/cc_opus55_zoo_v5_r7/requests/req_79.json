@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Count recoverable wins\nk=0\nfor e in E:\n    if e['failure']=='invalid_json':\n        g=grade(fixbrace(e['response']), byid[e['id']]['gold_response'])\n        k+= bool(g if not isinstance(g,tuple) else g[0])\nprint('would be correct after brace fix:', k)\n",
+ "py_run": 71,
+ "turn": 79
+}

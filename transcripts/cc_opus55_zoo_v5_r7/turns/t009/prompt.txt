@@ -1,0 +1,11 @@
+Output of your code (Python run 7 of 300, 0.6 s):
+{'decimal_wrong': 193, 'exact_wrong': 75, 'decimal_close': 36, 'unparseable': 1}
+('variance', {'variance': '7766078/9'}, {'variance': '112616.66666666666'})
+('variance', {'variance': '405938/3'}, {'variance': '123212.66666666666'})
+('energy', {'hours': '12288/41'}, {'hours': '120'})
+('product', {'maximum': '158607284', 'x': '682', 'y': '341'}, {'x': 1023, 'y': 0, 'maximum': 1046529})
+('mean', {'mean': '35784/67'}, {'mean': '345.5'})
+('mean', {'mean': '79508/57'}, {'mean': '1428.6666666666667'})
+
+
+[forward passes used: 1 of 10; Python runs used: 7 of 300]

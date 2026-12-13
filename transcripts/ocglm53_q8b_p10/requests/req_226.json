@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Read the rest of code_201 (statuspos/ansval cut definitions) and tf7 meta structure\nimport json, os, collections\nW='$WSP_ROOT/wsp/runs/ocglm53_q8b_p10/work'\ns=open(W+'/.kq/code_201.py',errors='replace').read()\nprint(s[2400:])\ntm=json.load(open(W+'/tf7_meta.json'))\nprint('tags:',collections.Counter(m['tag'] for m in tm))\nprint('statuspos meta:', [m for m in tm if m['tag']=='statuspos'][:8])\nprint('ansval meta:', [m for m in tm if m['tag']=='ansval'][:4])\nprint('missfact meta:', [m for m in tm if m['tag']=='missfact'][:3])\n",
+ "py_run": 220,
+ "turn": 253
+}

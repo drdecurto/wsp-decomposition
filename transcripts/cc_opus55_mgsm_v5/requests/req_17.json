@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: reconstruct token sequence to find which position predicts the final-line first token.\ndef build(r,comp):\n    p=r['prompt']\n    s=''.join(f\"<|im_start|>{m['role']}\\n{m['content']}<|im_end|>\\n\" for m in p)\n    return s+\"<|im_start|>assistant\\n<think>\\n\\n</think>\\n\\n\"+comp\nr0=byid[items[0]['id']]\ne=tok.encode(build(r0,items[0]['completion']),add_special_tokens=False)\nprint(len(e.ids), mj['n_tokens'][0], e.tokens[-6:])\n",
+ "py_run": 15,
+ "turn": 17
+}

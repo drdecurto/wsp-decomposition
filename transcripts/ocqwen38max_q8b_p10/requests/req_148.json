@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: gen_6 and gen_8 paired outputs contain prior eval of edit variants; summarize them to know where we are.\nimport json, os, collections\nwork = '$WSP_ROOT/wsp/runs/ocqwen38max_q8b_p10/work'\n\ndef summarize_gen(path):\n    rows = [json.loads(l) for l in open(path)]\n    n = len(rows)\n    ok = sum(r.get('correct', r.get('grade', {}).get('correct', False)) for r in rows)\n    fails = collections.Counter()\n    for r in rows:\n        g = r.get('grade', {})\n        if not r.get('correct', g.get('correct', False)):\n            for k in ['invalid_json','wrong_schema','wrong_status','wrong_facts','wrong_answer','cut_at_max_tokens']:\n                if g.get(k): fails[k]+=1\n    return n, ok, dict(fails)\n\nfor tag in ['gen_6_original','gen_6_edited','gen_8_original','gen_8_edited']:\n    p = os.path.join(work, tag + '.jsonl')\n    if os.path.exists(p):\n        print(tag, summarize_gen(p))\n    else:\n        print(tag, 'missing')\n",
+ "py_run": 138,
+ "turn": 152
+}

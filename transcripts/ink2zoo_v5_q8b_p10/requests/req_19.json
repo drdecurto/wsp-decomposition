@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Load one tensor at a time, merge, save, and free\nimport gc, torch, json\nts=adapter_tensors('v2_random')\ndone=0\nfor t in ts:\n    w=load_original(t)  # may be bf16? float32 per docs\n    d=adapter_delta('v2_random', t).float()\n    w=(w.float()+d)\n    save_edit(t, w)\n    done+=1\n    del w,d\n    gc.collect()\nprint('saved', done, edited() and len(edited()))\n",
+ "py_run": 18,
+ "turn": 26
+}

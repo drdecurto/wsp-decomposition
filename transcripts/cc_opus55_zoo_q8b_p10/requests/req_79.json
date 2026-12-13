@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Debug: inspect a gold response format\nr=A_.iloc[0]; print(type(r.gold_response)); print(repr(str(r.gold_response)[:300]))\n",
+ "py_run": 72,
+ "turn": 79
+}

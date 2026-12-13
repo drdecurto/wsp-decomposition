@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: Inspect specific examples of wrong_answer and wrong_facts across families to see why the original model fails.\nfor fam in ['mean', 'energy', 'product', 'variance', 'rate', 'affine']:\n    ex_fail = [g for g in gen1 if g['family'] == fam and not g['correct']][:2]\n    print(f\"=== FAMILY: {fam} ===\")\n    for g in ex_fail:\n        r = rows[g['id']]\n        print(f\"  View={g['view']}, Fail={g['failure']}\")\n        print(f\"  User: {r['prompt'][1]['content'][:200]}\")\n        print(f\"  Gold: {r['gold_response'][:250]}\")\n        print(f\"  Pred: {g['response'].replace(chr(10), ' ')[:250]}\")\n",
+ "py_run": 42,
+ "turn": 44
+}

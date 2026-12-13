@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: the saved generation outputs and notes will reveal whether the current MLP edit has credible evidence for a focused final test.\nimport os, json, glob\nw=\"runs/ocgpt6luna_q8b_p10/work\"\nprint(\"cwd\", os.getcwd(), \"work exists\", os.path.isdir(w))\nprint(\"files\", sorted(os.listdir(w))[:80])\np=os.path.join(w,\"notes.md\")\nprint(\"notes:\", open(p).read()[-4000:] if os.path.exists(p) else \"(missing)\")\nfor f in sorted(glob.glob(w+\"/gen_*.jsonl\")):\n    print(\"\\n\",os.path.basename(f),os.path.getsize(f))\n    with open(f) as h:\n        for line in list(h)[:2]:\n            d=json.loads(line)\n            print({k:(str(v)[:220] if k in (\"text\",\"completion\",\"response\",\"prompt\") else v) for k,v in d.items() if k in (\"id\",\"grade\",\"correct\",\"text\",\"completion\",\"response\",\"status\",\"failure\")})\n",
+ "py_run": 23,
+ "turn": 34
+}

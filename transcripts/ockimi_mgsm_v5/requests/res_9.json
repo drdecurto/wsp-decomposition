@@ -1,0 +1,7 @@
+{
+ "ok": false,
+ "error": "ValueError: pool 'all' (per-token states) allows at most 16 texts",
+ "trace": "Traceback (most recent call last):\n  File \"$WSP_ROOT/wsp/h/node.py\", line 566, in main\n    res = {\"ok\": True, \"summary\": fwd.teacher_forced(k, spec)}\n                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"$WSP_ROOT/wsp/h/node.py\", line 504, in teacher_forced\n    raise ValueError(\"pool 'all' (per-token states) allows at most 16 texts\")\nValueError: pool 'all' (per-token states) allows at most 16 texts\n",
+ "type": "forward",
+ "seconds": 0.0
+}

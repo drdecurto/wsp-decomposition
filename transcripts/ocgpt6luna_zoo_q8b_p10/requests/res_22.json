@@ -1,0 +1,108 @@
+{
+ "ok": true,
+ "summary": {
+  "type": "generate",
+  "pass": 6,
+  "edited_tensors": [
+   "model.layers.35.mlp.down_proj.weight",
+   "model.layers.35.mlp.gate_proj.weight",
+   "model.layers.35.mlp.up_proj.weight",
+   "model.layers.35.self_attn.k_proj.weight",
+   "model.layers.35.self_attn.o_proj.weight",
+   "model.layers.35.self_attn.q_proj.weight",
+   "model.layers.35.self_attn.v_proj.weight"
+  ],
+  "original": {
+   "n": 384,
+   "accuracy": 0.1589,
+   "standard_error": 0.0187,
+   "by_language": {
+    "ar": 0.103,
+    "ca": 0.158,
+    "de": 0.103,
+    "en": 0.094,
+    "es": 0.263,
+    "eu": 0.129,
+    "fr": 0.241,
+    "it": 0.167,
+    "lb": 0.103,
+    "pt": 0.194,
+    "ru": 0.222,
+    "zh-cn": 0.077,
+    "zh-tw": 0.231
+   },
+   "by_view": {
+    "base": 0.275,
+    "boundary": 0.13,
+    "context_academic": 0.146,
+    "context_business": 0.182,
+    "counterfactual": 0.113,
+    "distractor": 0.123,
+    "expansion": 0.195,
+    "paraphrase": 0.182,
+    "units": 0.056
+   },
+   "mean_completion_tokens": 168.3,
+   "share_cut_at_max_tokens": 0.0182,
+   "failures": {
+    "wrong_answer": 234,
+    "wrong_facts": 54,
+    "wrong_status": 23,
+    "cut_at_max_tokens": 7,
+    "invalid_json": 5
+   },
+   "file": "$WSP_ROOT/wsp/runs/ocgpt6luna_zoo_q8b_p10/work/gen_6_original.jsonl"
+  },
+  "edited": {
+   "n": 384,
+   "accuracy": 0.1562,
+   "standard_error": 0.0185,
+   "by_language": {
+    "ar": 0.103,
+    "ca": 0.158,
+    "de": 0.103,
+    "en": 0.094,
+    "es": 0.263,
+    "eu": 0.097,
+    "fr": 0.241,
+    "it": 0.167,
+    "lb": 0.103,
+    "pt": 0.194,
+    "ru": 0.222,
+    "zh-cn": 0.077,
+    "zh-tw": 0.231
+   },
+   "by_view": {
+    "base": 0.25,
+    "boundary": 0.13,
+    "context_academic": 0.146,
+    "context_business": 0.182,
+    "counterfactual": 0.113,
+    "distractor": 0.123,
+    "expansion": 0.195,
+    "paraphrase": 0.182,
+    "units": 0.056
+   },
+   "mean_completion_tokens": 168.3,
+   "share_cut_at_max_tokens": 0.0234,
+   "failures": {
+    "wrong_answer": 227,
+    "wrong_status": 25,
+    "wrong_facts": 56,
+    "wrong_schema": 4,
+    "cut_at_max_tokens": 9,
+    "invalid_json": 3
+   },
+   "file": "$WSP_ROOT/wsp/runs/ocgpt6luna_zoo_q8b_p10/work/gen_6_edited.jsonl"
+  },
+  "paired": {
+   "n": 384,
+   "difference_edited_minus_original": -0.0026,
+   "standard_error": 0.0026,
+   "wrong_to_right": 0,
+   "right_to_wrong": 1
+  }
+ },
+ "type": "forward",
+ "seconds": 64.0
+}

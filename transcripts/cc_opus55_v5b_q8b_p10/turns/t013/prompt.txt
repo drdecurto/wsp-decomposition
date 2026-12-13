@@ -1,0 +1,5 @@
+Output of your code (Python run 11 of 300, 0.3 s):
+[((('status', 'answer', 'facts', 'explanation'), False), 445), ((('status', 'answer', 'facts', 'explanation'), True), 64), ((('status', 'answer'), False), 2), ((('facts', 'status', 'explanation'), False), 1)]
+
+
+[forward passes used: 1 of 10; Python runs used: 11 of 300]

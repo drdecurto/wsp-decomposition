@@ -1,0 +1,23 @@
+Output of your code (Python run 149 of 300, 0.3 s):
+Failure breakdown: {'wrong_answer': 340, 'wrong_facts': 64, None: 66, 'wrong_status': 30, 'cut_at_max_tokens': 10, 'invalid_json': 1, 'wrong_schema': 1}
+
+By family:
+  affine      : {'wrong_answer': 44, 'CORRECT': 34, 'wrong_facts': 1, 'wrong_status': 6}
+  energy      : {'wrong_answer': 71, 'wrong_facts': 10, 'cut_at_max_tokens': 4, 'CORRECT': 1}
+  mean        : {'wrong_answer': 69, 'cut_at_max_tokens': 3, 'wrong_status': 9, 'wrong_facts': 4}
+  product     : {'wrong_answer': 46, 'wrong_facts': 26, 'cut_at_max_tokens': 2, 'invalid_json': 1, 'wrong_status': 10}
+  rate        : {'CORRECT': 31, 'wrong_answer': 48, 'wrong_facts': 6}
+  variance    : {'wrong_facts': 17, 'wrong_answer': 62, 'wrong_status': 5, 'cut_at_max_tokens': 1, 'wrong_schema': 1}
+
+By view:
+  base              : {'wrong_answer': 50, 'wrong_facts': 4, 'CORRECT': 8, 'wrong_status': 2}
+  boundary          : {'wrong_facts': 29, 'CORRECT': 11, 'wrong_status': 22, 'wrong_schema': 1, 'cut_at_max_tokens': 1}
+  context_academic  : {'wrong_answer': 48, 'wrong_facts': 7, 'cut_at_max_tokens': 2, 'CORRECT': 7}
+  context_business  : {'wrong_answer': 51, 'wrong_facts': 5, 'cut_at_max_tokens': 2, 'CORRECT': 5, 'wrong_status': 1}
+  counterfactual    : {'wrong_answer': 46, 'wrong_facts': 6, 'wrong_status': 4, 'CORRECT': 7, 'cut_at_max_tokens': 1}
+  distractor        : {'wrong_answer': 49, 'wrong_status': 1, 'CORRECT': 9, 'wrong_facts': 4, 'cut_at_max_tokens': 1}
+  expansion         : {'CORRECT': 11, 'wrong_answer': 45, 'wrong_facts': 5, 'cut_at_max_tokens': 2, 'invalid_json': 1}
+  paraphrase        : {'CORRECT': 8, 'wrong_answer': 51, 'wrong_facts': 4, 'cut_at_max_tokens': 1}
+
+
+[forward passes used: 1 of 10; Python runs used: 149 of 300]

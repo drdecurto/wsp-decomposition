@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "tf_items.json n= 1064 item0= {'id': 'c1950ad8b2a2086d50e2174e', 'completion': 'gold', 'split': 'practice'}\ntf_items2.json n= 1024 item0= {'id': '4611c103b3d87fb1b39ec02c', 'completion': 'gold', 'split': 'practice', 'family': 'rate', 'view': 'base', 'language': 'ca'}\n\nlp3 shape (1024, 414) lp4 shape (1024, 414)\ndefined cells: 301820\nmean|dlp| where defined: 0.31445915\nrow mean(dlp3-dlp4): overall -0.24435374 pos frac 0.0\nrowd percentiles 10/50/90: [-0.3167 -0.2428 -0.1728]\n",
+ "seconds": 0.3
+}

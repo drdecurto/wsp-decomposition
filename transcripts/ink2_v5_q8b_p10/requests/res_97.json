@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "done 151\naffine -4.014 38\nenergy -4.183 23\nmean -4.014 20\nproduct -3.884 29\nrate -3.919 29\nvariance -3.882 12\nview:base -4.042 19\nview:boundary -4.103 38\nview:context_academic -3.89 11\nview:context_business -3.828 12\nview:counterfactual -3.903 16\nview:distractor -4.087 10\nview:expansion -3.732 10\nview:paraphrase -3.902 21\nview:units -4.131 14\n",
+ "seconds": 0.9
+}

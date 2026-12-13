@@ -1,0 +1,56 @@
+Output of your code (Python run 30 of 300, 27.6 s):
+0 [('q_proj', 0.51), ('k_proj', 0.56), ('v_proj', 0.65), ('o_proj', 0.64), ('gate_proj', 0.62), ('up_proj', 0.6), ('down_proj', 0.57)]
+8 [('q_proj', 0.62), ('k_proj', 0.64), ('v_proj', 0.67), ('o_proj', 0.63), ('gate_proj', 0.57), ('up_proj', 0.58), ('down_proj', 0.51)]
+16 [('q_proj', 0.62), ('k_proj', 0.64), ('v_proj', 0.68), ('o_proj', 0.59), ('gate_proj', 0.59), ('up_proj', 0.63), ('down_proj', 0.55)]
+20 [('q_proj', 0.66), ('k_proj', 0.69), ('v_proj', 0.7), ('o_proj', 0.71), ('gate_proj', 0.6), ('up_proj', 0.66), ('down_proj', 0.58)]
+24 [('q_proj', 0.69), ('k_proj', 0.7), ('v_proj', 0.7), ('o_proj', 0.71), ('gate_proj', 0.6), ('up_proj', 0.65), ('down_proj', 0.62)]
+28 [('q_proj', 0.72), ('k_proj', 0.67), ('v_proj', 0.72), ('o_proj', 0.7), ('gate_proj', 0.63), ('up_proj', 0.68), ('down_proj', 0.66)]
+29 [('q_proj', 0.68), ('k_proj', 0.71), ('v_proj', 0.76), ('o_proj', 0.77), ('gate_proj', 0.66), ('up_proj', 0.7), ('down_proj', 0.65)]
+30 [('q_proj', 0.65), ('k_proj', 0.62), ('v_proj', 0.74), ('o_proj', 0.73), ('gate_proj', 0.68), ('up_proj', 0.69), ('down_proj', 0.69)]
+31 [('q_proj', 0.69), ('k_proj', 0.71), ('v_proj', 0.76), ('o_proj', 0.78), ('gate_proj', 0.69), ('up_proj', 0.72), ('down_proj', 0.68)]
+32 [('q_proj', 0.63), ('k_proj', 0.62), ('v_proj', 0.77), ('o_proj', 0.71), ('gate_proj', 0.67), ('up_proj', 0.71), ('down_proj', 0.72)]
+34 [('q_proj', 0.68), ('k_proj', 0.68), ('v_proj', 0.8), ('o_proj', 0.74), ('gate_proj', 0.68), ('up_proj', 0.71), ('down_proj', 0.68)]
+35 [('q_proj', 0.63), ('k_proj', 0.73), ('v_proj', 0.8), ('o_proj', 0.76), ('gate_proj', 0.7), ('up_proj', 0.65), ('down_proj', 0.65)]
+
+Top matched-seed agreement
+33 self_attn.o_proj 0.818 0.56 0.58
+35 self_attn.v_proj 0.802 0.26 0.28
+34 self_attn.v_proj 0.798 0.24 0.24
+33 self_attn.v_proj 0.782 0.25 0.25
+31 self_attn.o_proj 0.777 0.57 0.58
+29 self_attn.o_proj 0.768 0.5 0.52
+32 self_attn.v_proj 0.765 0.26 0.25
+35 self_attn.o_proj 0.763 0.68 0.74
+31 self_attn.v_proj 0.759 0.27 0.27
+29 self_attn.v_proj 0.759 0.25 0.25
+34 self_attn.o_proj 0.744 0.53 0.54
+30 self_attn.v_proj 0.743 0.27 0.29
+19 self_attn.v_proj 0.739 0.24 0.24
+30 self_attn.o_proj 0.733 0.71 0.73
+35 self_attn.k_proj 0.731 0.26 0.26
+23 self_attn.v_proj 0.73 0.25 0.26
+23 self_attn.o_proj 0.729 0.51 0.57
+19 self_attn.o_proj 0.728 0.51 0.55
+33 mlp.down_proj 0.727 0.65 0.7
+21 self_attn.v_proj 0.723 0.22 0.22
+25 self_attn.v_proj 0.722 0.28 0.29
+32 mlp.down_proj 0.722 0.62 0.67
+18 self_attn.o_proj 0.719 0.51 0.54
+28 self_attn.q_proj 0.719 0.6 0.63
+17 self_attn.v_proj 0.717 0.24 0.24
+33 self_attn.k_proj 0.717 0.24 0.23
+31 mlp.up_proj 0.716 1.16 1.23
+28 self_attn.v_proj 0.715 0.27 0.29
+25 self_attn.o_proj 0.714 0.59 0.71
+29 self_attn.k_proj 0.713 0.25 0.25
+2 mlp.gate_proj 0.713 0.72 0.71
+32 mlp.up_proj 0.712 1.13 1.16
+24 self_attn.o_proj 0.712 0.56 0.68
+20 self_attn.o_proj 0.712 0.49 0.54
+27 self_attn.o_proj 0.71 0.63 0.71
+
+Layer mean agreement
+0 0.594; 1 0.585; 2 0.611; 3 0.604; 4 0.587; 5 0.599; 6 0.607; 7 0.603; 8 0.602; 9 0.59; 10 0.564; 11 0.573; 12 0.587; 13 0.601; 14 0.604; 15 0.624; 16 0.613; 17 0.632; 18 0.623; 19 0.653; 20 0.66; 21 0.642; 22 0.65; 23 0.67; 24 0.669; 25 0.673; 26 0.668; 27 0.668; 28 0.683; 29 0.704; 30 0.686; 31 0.718; 32 0.69; 33 0.733; 34 0.712; 35 0.705; 
+
+
+[forward passes used: 8 of 10; Python runs used: 30 of 300]

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import numpy as np, json\nids = json.load(open('tf_items.json'))\nids = [it['id'] for it in ids]\ngold = {}\nfor l in open('$WSP_ROOT/wsp/practice_v2/practice.jsonl'):\n    r = json.loads(l)\n    if r['id'] in set(ids):\n        gold[r['id']] = r\n# sum gold completion logprob per item, find weakest tokens\nlp = np.load('fwd_2/token_logprobs.npy')\nmeta = json.load(open('fwd_2/meta.json'))\nntok = meta['n_tokens']\nworst = []\nfor i, iid in enumerate(ids):\n    L = ntok[i]\n    vals = lp[i, :L-1]\n    worst.append((np.nansum(vals), iid))\nworst.sort()\nfor s, iid in worst[:15]:\n    g = gold[iid]\n    print(round(s,1), iid, g['family'], g['view'], g['language'])\n",
+ "py_run": 64,
+ "turn": 141
+}

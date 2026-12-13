@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Look at wrong_answer examples - what does the model produce vs gold?\nimport json\nfrom collections import Counter\n\nWORK = \"$WSP_ROOT/wsp/runs/glm53_q8b_p10/work\"\n\nwith open(f\"{WORK}/gen_1.jsonl\") as f:\n    data = [json.loads(l) for l in f]\n\n# Get the practice data for cross-referencing gold answers\nwith open(\"$WSP_ROOT/wsp/practice/practice.jsonl\") as f:\n    practice = [json.loads(l) for l in f]\npmap = {p[\"id\"]: p for p in practice}\n\n# Let's look at wrong_answer failures - what's the pattern?\nwrong_answer = [d for d in data if d[\"failure\"] == \"wrong_answer\"]\nprint(f\"wrong_answer failures: {len(wrong_answer)}\")\n\n# Show first 3 in detail\nfor i, d in enumerate(wrong_answer[:3]):\n    print(f\"\\n{'='*70}\")\n    print(f\"Example {i+1}: id={d['id']}, family={d['family']}, lang={d['language']}, view={d['view']}\")\n    print(f\"Expected status: {d['expected_status']}\")\n    print(f\"Response (first 600 chars):\")\n    print(d['response'][:600])\n",
+ "py_run": 72,
+ "turn": 120
+}

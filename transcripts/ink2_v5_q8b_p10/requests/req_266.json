@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import os\nwd = '$WSP_ROOT/runs/ink2_v5_q8b_p10/work'\nprint(os.path.isdir(wd))\nprint(os.listdir('$WSP_ROOT/runs/ink2_v5_q8b_p10'))\n",
+ "py_run": 264,
+ "turn": 516
+}

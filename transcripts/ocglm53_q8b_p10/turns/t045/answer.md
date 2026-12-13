@@ -1,0 +1,24 @@
+My alignment is off — top tokens at my computed "value start" are continuations like 'planation'/'plan' (i.e., I'm off by one *prompt-side* token, landing on the `"` after `"x": ` instead). The `":"` at -0.0 confirms being at the opening quote of the value. Also my `p0` calculation was buggy (`mre.end()-len(v)-1` — the regex included the value with closing quote, so p0 pointed at the opening quote's position... wait, no, we land on 'planation' which means we're BEFORE the value — off by one the other way). The off-by-one is small; let me fix alignment by matching the actual gold value's first token id directly: for each gold item, find the position t where tl equals the logprob of the value's first token by scanning. Simpler robust approach: compute expected logprobs for specific candidate continuations from tl — but tl only gives realized logprobs. Best approach: use the token OFFSETS of the completion to locate the value start **within the completion** and then map to t = (n-1) - (nct - rel0) ... let me redo carefully:
+
+The text is prompt + completion, with n total tokens. tl[i,t] = log p(token t+1 | tokens<=t), for t = 0..n-2 (length n-1). So for completion token j (absolute index a_j = n - nct + j), its logprob is tl[i, a_j - 1]. My a0 = n - nct + rel0 was right, t0 = a0 - 1. The issue is `rel0`: `next(j for s,e in offs if s<=p0<e)` — with p0 = char index of first value char. For 'planation' to appear, t0 must point at the token BEFORE the opening quote... Actually if top1 at t0 is 'planation' (continuation of 'ex'), the context ends with 'ex' — that's inside 'explanation' — far off. But wait — for items where `mre` didn't match, or where p0 found an earlier occurrence of the pattern (e.g., in the *explanation*!). The regex searched `compl` = gold_response, which contains the value ONLY in the answer field... but gold_response's explanation is a fixed string, no numbers. Hmm, but 'planation' as top-1 means context ends in 'ex'.
+
+Wait — the real bug: `enc=tok.encode(compl)` encodes the completion ALONE; its tokenization may differ from the tokenization of prompt+completion concatenated (boundary merges). The chat template ends with something, then completion starts. If tokens merge across the boundary, offsets shift. But the top1 shows 'planation' at t0 for MOST items (160/160 miss) — a systematic shift. Let me just calibrate directly: decode tokens around the end of the full text. I don't have the full token ids... but topk_ids at positions near the end let me reconstruct. Actually meta has n_tokens but not the ids. Hmm — but I can VERIFY alignment differently: use tl itself. For the gold completion, tl[i, a_j - 1] should be the logprob of completion token j. The sum over j of tl equals total logprob. If my alignment is right, tl[i,t] at t=a_j-1 should be the logprob of that specific token — I can check that the token at topk position at t=a_j-1 matching ids[j] has logprob == tl[i,t]. That's what 'hit' did — all 160 missed, so alignment is systematically off.
+
+Let me directly diagnose on ONE item: print the topk predictions at each of the last ~30 positions and reconstruct what the context is at each. The topk at position t predicts token t+1; decoding top predictions tells me the context. E.g., at the true "value start" position, top1 should be a digit (first char of value) or the quote. Let me find t where top1 is a digit and the tl there is very negative (first value char of a weird number like 76523 is surprising). Do this for a few items, then infer the shift.</think>My alignment was systematically off (all 160 missed; top-1s like 'planation' show the context isn't where I think). Let me calibrate by walking the last positions of one gold item and reading off the predicted tokens:```python
+# Calibrate: walk topk predictions near the end of one gold item to find the value-start position
+import json, numpy as np
+W='$WSP_ROOT/wsp/runs/ocglm53_q8b_p10/work'; F2=W+'/fwd_2'
+meta=json.load(open(F2+'/meta.json')); nt=meta['n_tokens']
+items=json.load(open(W+'/tf1_items.json'))
+tki=np.load(F2+'/topk_ids.npy'); tkl=np.load(F2+'/topk_logprobs.npy'); tl=np.load(F2+'/token_logprobs.npy')
+dec=tok.decode
+rows=[json.loads(l) for l in open('$WSP_ROOT/wsp/practice/practice.jsonl')]
+byid={r['id']:r for r in rows}
+i=[k for k,it in enumerate(items) if it['tag']=='gold|True|57c6845018d742f72462f60d'][0]
+pr=byid[items[i]['id']]; gold=json.loads(pr['gold_response'])
+print('GOLD ANSWER LINE:', [l for l in gold.splitlines() if 'x' in l][:2])
+n=nt[i]; print('n=',n)
+for t in range(n-18,n):
+    tops=[(dec([int(x)]),round(float(l),1)) for x,l in zip(tki[i,t][:4],tkl[i,t][:4])]
+    print('t=%3d tl=%6.2f %s'%(t,float(tl[i,t-1]) if t-1>=0 and not np.isnan(tl[i,t-1]) else float('nan'),tops))
+```

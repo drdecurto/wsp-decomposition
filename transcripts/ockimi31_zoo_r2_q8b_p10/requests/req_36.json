@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Find reproducible cross-seed components: single-seed LoRA noise may explain the disruptive high-dose requirement.\nfor fn in ['adapter_cosines.csv','consensus_alignment.csv','sameA_recipe_cos.csv','adapter_norms.csv','adapter_B_alignment.csv']:\n    print('\\n',fn)\n    df=pd.read_csv(work+'/'+fn)\n    print(df.columns.tolist(),len(df))\n    print(df.head(8).to_string(index=False))\n# Full confirmation summary without helper-state dependency\nconf_groups=set(sp['confirm'])\nrr=[r for r in rows1 if r['group_id'] in conf_groups]\nprint('\\nconfirm',len(rr),np.mean([r['correct'] for r in rr]),collections.Counter(r['failure'] for r in rr))\ndd=[]\nfor r in rr:\n    try:x=json.loads(r['response'])\n    except:x=None\n    dd.append({'view':r['view'],'family':r['family'],'correct':r['correct'],'decimal':bool(x and any(isinstance(v,str) and '.' in v for v in (x.get('answer') or {}).values())),'qfact':bool(x and isinstance(x.get('facts'),dict) and any(v=='?' for v in x['facts'].values()))})\nprint(pd.DataFrame(dd).groupby('view').agg({'correct':['mean','count'],'decimal':'sum','qfact':'sum'}).to_string())\nprint(pd.DataFrame(dd).groupby('family').agg({'correct':['mean','count'],'decimal':'sum','qfact':'sum'}).to_string())\n",
+ "py_run": 30,
+ "turn": 36
+}

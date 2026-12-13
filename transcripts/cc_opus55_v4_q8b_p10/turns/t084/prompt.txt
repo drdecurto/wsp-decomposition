@@ -1,0 +1,11 @@
+Output of your code (Python run 76 of 300, 0.6 s):
+262 ['_k', '_km', '-k'] [  0.   -22.62 -26.75]
+263 ['mh', 'mph', 'hm'] [ -0.   -13.25 -16.25]
+264 ['":', '?:', ')":'] [  0.   -31.62 -32.  ]
+265 [' "', ' "{\\"', ' "{'] [  0.   -24.5  -26.62]
+266 ['9', '7', '1'] [ -0.    -7.75 -13.75]
+267 ['\n\n', '\n', ''] [ -0.    -6.5  -16.63]
+token_logprobs[i, t] = log p(token t+1 | tokens <= t) (length n-1); topk_*[i, t] = top-k next tokens after position t, for every position t < n incl. the last; right-padded
+
+
+[forward passes used: 6 of 10; Python runs used: 76 of 300]

@@ -1,0 +1,13 @@
+Output of your code (Python run 2 of 300, 0.9 s):
+Total rows: 21671
+Sample row 0 keys: dict_keys(['family', 'group_id', 'id', 'kind', 'language', 'prompt', 'semantic_id', 'source', 'split', 'view', 'world', 'gold_response'])
+Sample row 0 meta: {'id': 'c1950ad8b2a2086d50e2174e', 'group_id': '186725273545a0b0faf865fd', 'family': 'rate', 'language': 'en', 'view': 'base'}
+Sample row 0 prompt: [{"content": "Solve the problem using the stated assumptions. Return only JSON with status, answer, facts, and explanation. Copy the interpreted facts into facts. Use exact rational strings for numbers. If essential information is missing, use needs_clarification; if no feasible solution exists, infeasible; if the objective has no finite maximum, unbounded. Otherwise use solved. Explain briefly in English. Missing fields are shown as ?. For non-solved statuses answer must be {}.", "role": "system"}, {"content": "A train travels 6050 km in 37 hours. Find its average speed in km/h.\nJSON answer 
+Sample row 0 gold_response: "{\"answer\":{\"speed_kmh\":\"6050/37\"},\"explanation\":\"The result follows from the stated data and constraints.\",\"facts\":{\"distance_km\":\"6050\",\"duration_h\":\"37\"},\"status\":\"solved\"}"
+Sample boundary gold_response: "{\"answer\":{},\"explanation\":\"A unique answer requires the missing information or convention.\",\"facts\":{\"distance_km\":null,\"duration_h\":\"37\"},\"status\":\"needs_clarification\"}"
+Statuses: Counter({'solved': 19071, 'needs_clarification': 1729, 'infeasible': 442, 'unbounded': 429})
+Views: Counter({'base': 2600, 'paraphrase': 2600, 'distractor': 2600, 'counterfactual': 2600, 'boundary': 2600, 'context_academic': 2600, 'context_business': 2600, 'expansion': 2600, 'units': 871})
+Num unique group_ids: 200
+
+
+[forward passes used: 0 of 10; Python runs used: 2 of 300]

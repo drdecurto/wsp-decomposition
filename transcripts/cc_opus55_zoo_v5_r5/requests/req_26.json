@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: in plain prompts, how far is 'facts' from 'status' at the first-key position? (topk at position n-2 for items)\nFACTS=tok.token_to_id('facts')\ngaps=[]\nfor i in range(258,514):\n    t=nt[i]-3  # position whose next token is the key\n    ids_=list(tki[i,t]); l_=tkl[i,t]\n    gaps.append(float(l_[ids_.index(FACTS)]) if FACTS in ids_ else np.nan)\ngaps=np.array(gaps); print(np.isnan(gaps).mean(), np.nanmedian(gaps), np.nanpercentile(gaps,[10,90]) if (~np.isnan(gaps)).any() else '')\nprint([tok.id_to_token(int(a)) for a in tki[258,nt[258]-3][:10]], tkl[258,nt[258]-3][:10].round(1))\n",
+ "py_run": 23,
+ "turn": 26
+}

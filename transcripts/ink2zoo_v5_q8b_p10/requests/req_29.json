@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# List zoo adapters and their descriptions\nimport json, os\nz = \"$WSP_ROOT/wsp/zoo8b\"\nprint(os.listdir(z))\n",
+ "py_run": 28,
+ "turn": 86
+}

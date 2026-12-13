@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import numpy as np, json\nprint(np.load('fwd_2/topk_ids.npy').shape, np.load('fwd_2/token_logprobs.npy').shape)\nitems=json.load(open('tf_items.json'))\nprint(len(items))\nmeta=json.load(open('fwd_2/meta.json'))\nprint(meta['n_texts'])\n",
+ "py_run": 139,
+ "turn": 318
+}

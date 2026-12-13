@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "wrong_answer failures: 321 of which float-equal (pure decimal format): 45\n{'speed_kmh': '4490/19'} -> {'speed_kmh': 236.3157894736842}\n{'x': '10450/3'} -> {'x': '3483.3333333333333333'}\n{'speed_kmh': '6050/37'} -> {'speed_kmh': '163.5135135135135'}\n{'x': '62932/23'} -> {'x': '2736.173913043478'}\n{'x': '61843/44'} -> {'x': '1405.5227272727273'}\n{'speed_kmh': '14210/13'} -> {'speed_kmh': '1093.076923'}\n{'x': '61843/44'} -> {'x': '1405.5227272727273'}\n{'speed_kmh': '3040/37'} -> {'speed_kmh': '82.16216216216216'}\ncorrect answers using a/b strings: 18 of 62\n",
+ "seconds": 0.9
+}

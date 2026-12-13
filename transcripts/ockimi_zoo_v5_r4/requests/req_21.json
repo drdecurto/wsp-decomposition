@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Plan a denser, less noisy selection measurement: teacher-forced gold likelihood on 512 prompts for original vs candidate3.\n# Also inspect how original errors vary by gold response length to interpret likelihood.\nfrom statistics import mean\nprint('baseline gold lengths',np.quantile([len(tok.encode(r['gold_response'])) for r in baseline],[0,.25,.5,.75,1]))\n# retain current candidate3, but create a smaller balanced transfer TF set for eventual external validation\ntrs=[r for r in rows if r['split']=='transfer_check']\ntrsample=sample(trs,256)\njson.dump([{'id':r['id'],'completion':'gold'} for r in trsample],open('tf_transfer_items.json','w'))\njson.dump([r['id'] for r in trsample],open('transfer256_ids.json','w'))\nprint('TF files',os.path.abspath('tf_baseline_items.json'),os.path.abspath('tf_transfer_items.json'))\nopen('notes.md','a').write('\\nCandidate3 sweep dev128: .2344 orig; .5 .2344, 1 .2266, 2 .2266 (22 invalid), 4 .2188. Reject L35 gate/up addition.\\n')\n",
+ "py_run": 16,
+ "turn": 24
+}

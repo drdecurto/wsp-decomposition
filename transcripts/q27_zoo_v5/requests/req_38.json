@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import os, json, numpy as np, torch\nWORK=\"$WSP_ROOT/wsp/runs/q27_zoo_v5/work\"\ndef load(n): return [json.loads(l) for l in open(os.path.join(WORK,n))]\nO={r['id']:r for r in load('gen_2_original.jsonl')}\nE={r['id']:r for r in load('gen_2_edited.jsonl')}\nids=[i for i in O if i in E]\n# get gold for ids\nimport pickle\ngold = pickle.load(open(WORK+\"/gold_by_id.pkl\",\"rb\"))\nprint(\"gold type\", type(gold).__name__, len(gold))\n# show 4 wrong_answer examples: model resp vs gold\nwa=[i for i in ids if O[i]['failure']=='wrong_answer']\nprint(\"n wrong_answer\", len(wa))\nfor i in wa[:4]:\n    print(\"\\n-----\", i, O[i]['family'], O[i]['view'], O[i]['language'], \"-----\")\n    print(\"GOLD:\", json.dumps(gold[i])[:300])\n    print(\"MODEL:\", O[i]['response'][:300].replace(\"\\n\",\" \"))\n",
+ "py_run": 33,
+ "turn": 39
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Categorize wrong_answer: decimal approximation of right value vs genuinely wrong value\nfrom fractions import Fraction\nimport re\ndef parse(s):\n    try:\n        m=re.search(r'\\{.*\\}',s,re.S); return json.loads(m.group(0))\n    except Exception: return None\ncats={}\nfor x in gd[gd.failure=='wrong_answer'].itertuples():\n    r=parse(x.response); gold=json.loads(byid.loc[x.id].gold_response)['answer']\n    c='other'\n    if r and isinstance(r.get('answer'),dict):\n        vals=[]\n        for k,v in gold.items():\n            pv=r['answer'].get(k)\n            try:\n                gv=float(Fraction(v)); f=float(Fraction(str(pv))) if '/' in str(pv) else float(pv)\n                vals.append('exact' if Fraction(str(pv))==Fraction(v) else ('approx' if abs(f-gv)<=1e-3*max(1,abs(gv)) else 'wrong'))\n            except Exception: vals.append('unparse')\n        c='+'.join(sorted(set(vals)))\n    cats.setdefault((x.family,c),0); cats[(x.family,c)]+=1\nfor k,v in sorted(cats.items()): print(k,v)\n",
+ "py_run": 9,
+ "turn": 10
+}

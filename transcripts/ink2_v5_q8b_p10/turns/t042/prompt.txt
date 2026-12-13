@@ -1,0 +1,9 @@
+Output of your code (Python run 11 of 300, 0.6 s):
+<class 'list'> 351
+351
+Counter({'practice': 351})
+Counter({'base': 39, 'paraphrase': 39, 'distractor': 39, 'counterfactual': 39, 'boundary': 39, 'units': 39, 'context_academic': 39, 'context_business': 39, 'expansion': 39})
+Counter({'rate': 72, 'energy': 70, 'affine': 64, 'product': 55, 'mean': 48, 'variance': 42})
+
+
+[forward passes used: 0 of 10; Python runs used: 11 of 300]

@@ -1,0 +1,9 @@
+Output of your code (Python run 36 of 300, 0.9 s):
+(778, 12288)
+coef orig [0.88 1.02 1.09] instr [0.78 0.87 0.94]
+torch.Size([4096, 12288])
+1.4833016395568848 185.7312469482422
+['model.layers.16.mlp.down_proj.weight']
+
+
+[forward passes used: 3 of 10; Python runs used: 36 of 300]

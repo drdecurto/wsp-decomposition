@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Reconstruct deltas: edit = original + a*mean? estimate a per tensor using load() and safe_open original\nimport torch, json\nfrom safetensors import safe_open\nidx = json.load(open(\"$WSP_ROOT/models/Qwen3-8B/model.safetensors.index.json\"))\nwm = idx[\"weight_map\"]\ndef open_tensor(name):\n    f = wm[name]\n    with safe_open(f\"$WSP_ROOT/models/Qwen3-8B/{f}\", framework=\"pt\") as sf:\n        return sf.get_tensor(name)\nfor name in edited():\n    orig = open_tensor(name).float()\n    cur = load(name).float()\n    d = cur - orig\n    key = name.replace(\"model.layers.\",\"\").replace(\".weight\",\"\")\n    m = md[key]\n    a = (d*m).sum()/(m*m).sum()\n    res = d - a*m\n    print(key, \"d=%.4f a=%.4f cos=%.4f res=%.4f\" % (d.norm(), a, torch.nn.functional.cosine_similarity(d.flatten(), m.flatten(), dim=0), res.norm()))\n    del orig, cur, d\n",
+ "py_run": 265,
+ "turn": 317
+}

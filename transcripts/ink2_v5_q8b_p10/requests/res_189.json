@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "Counter({'wrong_answer': 215, 'wrong_facts': 58, None: 47, 'wrong_status': 19, 'cut_at_max_tokens': 9, 'invalid_json': 3})\ngold loaded 25831\nnear-equal wrong_answer: 35\n('1783c1450ca19b1f2c59843d', {'x': '1337.8333333333333'}, {'x': '8027/6'})\n('7b6e6cf6e620d581c64d0436', {'speed_kmh': '280.6818181818'}, {'speed_kmh': '6175/22'})\n('89eccea12857cda00971f03d', {'x': '3483.333333333333'}, {'x': '10450/3'})\n('be3db2bf3498c660a331dbc1', {'speed_kmh': '590.5555555555556'}, {'speed_kmh': '5315/9'})\n('58f8fff2d2a29e6d0426c936', {'x': '482.6666666666667'}, {'x': '1448/3'})\n",
+ "seconds": 0.9
+}

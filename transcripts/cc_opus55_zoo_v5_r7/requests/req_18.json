@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Inspect next-token distribution at the answer-value position\nd='fwd_2/'; tk=np.load(d+'topk_ids.npy'); tl=np.load(d+'topk_logprobs.npy'); print(tk.shape)\nntok=[len(tok.encode(t).ids) for t in P.text]\ndef last(arr,i): \n    return arr[i] if arr.ndim==2 else arr[i,ntok[i]-1]\nfor i in range(6):\n    ids=last(tk,i)[:6]; lp=last(tl,i)[:6]\n    print(P.form[i],P.val[i][:20],[ (tok.decode([int(t)]),round(float(l),2)) for t,l in zip(ids,lp)])\n",
+ "py_run": 16,
+ "turn": 18
+}

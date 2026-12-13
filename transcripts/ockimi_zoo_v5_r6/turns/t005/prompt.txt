@@ -1,0 +1,10 @@
+Output of your code (Python run 3 of 300, 0.3 s):
+$WSP_ROOT/runs/ockimi_zoo_v5_r6/work False $WSP_ROOT/runs/ockimi_zoo_v5_r6/work 
+runs/ockimi_zoo_v5_r6/work True $WSP_ROOT/wsp/runs/ockimi_zoo_v5_r6/work/runs/ockimi_zoo_v5_r6/work ['hold512_ids.json', 'notes.md', 'dev_groups.json', 'hold_groups.json', 'dev512_ids.json']
+$WSP_ROOT/models/runs/ockimi_zoo_v5_r6/work False $WSP_ROOT/models/runs/ockimi_zoo_v5_r6/work 
+cwd $WSP_ROOT/wsp/runs/ockimi_zoo_v5_r6/work
+load module __wsp__
+edited []
+
+
+[forward passes used: 0 of 10; Python runs used: 3 of 300]

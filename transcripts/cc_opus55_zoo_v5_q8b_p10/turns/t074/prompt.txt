@@ -1,0 +1,13 @@
+Output of your code (Python run 66 of 300, 6.6 s):
+31 1 0.07208852469921112
+32 1 0.07983037829399109
+33 1 0.08634453266859055
+Traceback (most recent call last):
+  File "$WSP_ROOT/wsp/h/kernel_server.py", line 160, in run_cell
+    exec(compile(tree, "<cell>", "exec"), G)
+  File "<cell>", line 11, in <module>
+  File "numpy/random/_generator.pyx", line 920, in numpy.random._generator.Generator.choice
+ValueError: Cannot take a larger sample than population when replace is False
+
+
+[forward passes used: 6 of 10; Python runs used: 66 of 300]

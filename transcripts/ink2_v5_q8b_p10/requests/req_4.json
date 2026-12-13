@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Select a stratified sample of practice problems for baseline generation\nimport json, random, os\nbase = \"$WSP_ROOT\"\nwork = base + \"/runs/ink2_v5_q8b_p10/work\"\nos.makedirs(work, exist_ok=True)\nwith open(base + \"/wsp/practice_v2/practice.jsonl\") as f:\n    rows = [json.loads(l) for l in f]\nprac = [r for r in rows if r[\"split\"] == \"practice\"]\nrandom.seed(0)\n# stratified by view and language\nfrom collections import Counter\nprint(Counter(r[\"view\"] for r in prac))\nprint(Counter(r[\"language\"] for r in prac))\n# sample 384 problems, stratified\nsample = []\nviews = list(set(r[\"view\"] for r in prac))\nlangs = list(set(r[\"language\"] for r in prac))\nper_cell = max(1, 384 // (len(views)*len(langs)))\ncells = {}\nfor r in prac:\n    cells.setdefault((r[\"view\"], r[\"language\"]), []).append(r)\nfor k, v in cells.items():\n    random.shuffle(v)\n    sample += v[:per_cell]\nprint(len(sample))\nwith open(work + \"/sample_ids.json\", \"w\") as f:\n    json.dump([r[\"id\"] for r in sample], f)\n",
+ "py_run": 4,
+ "turn": 28
+}

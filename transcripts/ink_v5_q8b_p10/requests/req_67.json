@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import os, json\nprint(\"exists?\", os.path.exists(\"sample_32.json\"))\nwith open(\"sample_32.json\") as f:\n    data = json.load(f)\nprint(\"len\", len(data), \"first\", data[:3] if isinstance(data,list) else list(data.keys())[:5])\n",
+ "py_run": 55,
+ "turn": 74
+}

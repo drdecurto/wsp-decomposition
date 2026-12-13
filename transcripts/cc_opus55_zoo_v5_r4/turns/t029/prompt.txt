@@ -1,0 +1,19 @@
+Output of your code (Python run 22 of 300, 0.9 s):
+affine    base             gold {'x': '30470/17 (~1792.35)'} | model {'x': '1792.3529411764706'}
+affine    base             gold {'x': '99/7 (~14.1429)'} | model {'x': '14.142857142857142'}
+affine    context_business gold {'x': '76523/9 (~8502.56)'} | model {'x': '8502.555555555556'}
+affine    counterfactual   gold {'x': '496/35 (~14.1714)'} | model {'x': '1496/35'}
+affine    distractor       gold {'x': '42196/27 (~1562.81)'} | model {'x': '1562.81481481'}
+affine    expansion        gold {'x': '17632/43 (~410.047)'} | model {'x': '412'}
+energy    base             gold {'hours': '855/4 (~213.75)'} | model {'hours': '1020'}
+energy    base             gold {'hours': '2688/29 (~92.6897)'} | model {'hours': '112'}
+energy    context_academic gold {'hours': '316/5 (~63.2)'} | model {'hours': '79'}
+energy    context_academic gold {'hours': '1464/5 (~292.8)'} | model {'hours': '120'}
+energy    context_business gold {'hours': '157 (~157)'} | model {'hours': '196.25'}
+energy    context_business gold {'hours': '1607/2 (~803.5)'} | model {'hours': '1004.375'}
+energy    counterfactual   gold {'hours': '6581/55 (~119.655)'} | model {'hours': '6581 * 4 / 5 / 44'}
+energy    counterfactual   gold {'hours': '89/5 (~17.8)'} | model {'hours': '20.05'}
+9th edit REFUSED: PermissionError("an edit may change at most 8 tensors (currently edited: ['model.layers.22.mlp.gate_proj.weight', 'model.layers.29.mlp.gate_proj.weight', 'model.layers.30.mlp.gate_proj.weight', 'model.layers.30.self_attn.o_proj.weight', 'model.layers.32.mlp.gate_proj.weight', 'model.layers.34.mlp.ga
+
+
+[forward passes used: 1 of 10; Python runs used: 22 of 300]

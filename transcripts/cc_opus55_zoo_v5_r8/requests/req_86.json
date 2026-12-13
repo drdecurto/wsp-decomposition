@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Rebuild with alpha=1000 readout (smaller norm), save, and prepare sweep problem file\nm=Ridge(alpha=1000,fit_intercept=False).fit(X,y); w=torch.tensor(m.coef_,dtype=torch.float32)\ndW=torch.outer(v,w); save_edit(name, W0+dW)\nprint('rel fro', float(dW.norm()/W0.norm()), 'projA mean/min', float((X[pos]@m.coef_).mean()), float((X[pos]@m.coef_).min()))\ntorch.save({'v':v,'w':w,'c':c,'alpha':1000},W+'/edit_ex_first.pt')\njson.dump(sw,open(W+'/sw_ids_file.json','w')); print(len(sw))\n",
+ "py_run": 78,
+ "turn": 86
+}

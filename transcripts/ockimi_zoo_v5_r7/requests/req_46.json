@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Inspect the saved candidate, notes, and available held-out problem IDs before spending the final forward pass.\nimport os, json, glob\nfrom pathlib import Path\nwork = Path('$WSP_ROOT/runs/ockimi_zoo_v5_r7/work')\nif not work.exists():\n    work = Path('runs/ockimi_zoo_v5_r7/work')\nprint('work', work, 'exists', work.exists())\nprint('edited', edited())\nfor n in edited():\n    d = load(n)-load_original(n)\n    print(n, tuple(d.shape), 'norm', float(d.norm()), 'rel', float(d.norm()/load_original(n).norm()))\nprint('\\nfiles:')\nfor p in sorted(work.iterdir()):\n    if p.is_file(): print(p.name, p.stat().st_size)\nprint('\\nnotes tail:')\nnp = work/'notes.md'\nprint(np.read_text()[-5000:] if np.exists() else 'none')\n",
+ "py_run": 34,
+ "turn": 61
+}

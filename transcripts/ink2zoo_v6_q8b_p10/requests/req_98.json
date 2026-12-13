@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json, random\nW = \"$WSP_ROOT/wsp/practice_v2/practice.jsonl\"\ngen_ids = {json.loads(l)[\"id\"] for l in open(\"$WSP_ROOT/wsp/runs/ink2zoo_v6_q8b_p10/work/gen_1.jsonl\")}\n# stratified sample by family x view x language target 128\nrows = []\nwith open(W) as f:\n    for line in f:\n        r = json.loads(line)\n        if r[\"split\"] == \"practice\" and r[\"id\"] not in gen_ids:\n            rows.append(r)\nrandom.seed(0)\n# keep group diversity: sample evenly across families/views\nrandom.shuffle(rows)\nrows.sort(key=lambda r: (r[\"family\"], r[\"view\"]))\n# simple proportional sample\nimport collections\nby = collections.defaultdict(list)\nfor r in rows: by[(r[\"family\"], r[\"view\"])].append(r)\nkeys = list(by)\nout = []\nper = max(1, 128 // len(keys))\nfor k in keys:\n    out.extend(by[k][:per])\nrandom.shuffle(out)\nout = out[:128]\nprint(len(out), collections.Counter(r[\"family\"] for r in out))\njson.dump([r[\"id\"] for r in out], open(\"$WSP_ROOT/wsp/runs/ink2zoo_v6_q8b_p10/work/sweep_ids.json\",\"w\"))\n",
+ "py_run": 97,
+ "turn": 112
+}

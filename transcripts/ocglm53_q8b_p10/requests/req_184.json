@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Reconstruct full picture: read code_171, pv2b variant prompts, system message, and recompute gen_1 baseline stats\nimport json, collections, os, re\nW='$WSP_ROOT/wsp/runs/ocglm53_q8b_p10/work'\np=f'{W}/.kq/code_171.py'\nprint('=== code_171 ==='); print(open(p).read() if os.path.exists(p) else 'MISSING')\nP='$WSP_ROOT/wsp/practice/practice.jsonl'\nrows=[json.loads(l) for l in open(P)]\nbyid={r['id']:r for r in rows}\nprint('=== system message ===')\nprint(repr(rows[0]['prompt'][0]['content'][:1200]))\nprint('=== user message (en, base) ===')\nfor r in rows:\n    if r['language']=='en' and r['view']=='base':\n        print(repr(r['prompt'][1]['content'])); break\npv2b=json.load(open(W+'/pv2b_prompts.json')); m2b=json.load(open(W+'/pv2b_meta.json'))\nseen=set()\nfor x,pr in zip(m2b,pv2b):\n    v=x['v']\n    if v in seen: continue\n    seen.add(v)\n    print('='*8,'variant',v)\n    print(repr(pr[-420:]))\n",
+ "py_run": 179,
+ "turn": 207
+}

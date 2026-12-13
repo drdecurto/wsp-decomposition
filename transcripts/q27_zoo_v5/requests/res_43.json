@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "rows 25831\n\n== split x family ==\npractice {'rate': 3978, 'affine': 3536, 'mean': 3432, 'variance': 3432, 'product': 3432, 'energy': 3861}\ntransfer_check {'workrate': 1456, 'rectangle': 1352, 'system': 1352}\n\n== practice families: views & answer keys ==\n  rate         views=9  anskeys=['', 'speed_kmh']\n  affine       views=8  anskeys=['', 'x']\n  mean         views=8  anskeys=['', 'mean']\n  variance     views=8  anskeys=['', 'variance']\n  product      views=8  anskeys=['', 'maximum,x,y']\n  energy       views=9  anskeys=['', 'hours']\n\ngen_2 n= 440\ngen_2 split/family: {('practice', 'affine'): 86, ('practice', 'energy'): 117, ('practice', 'rate'): 55, ('practice', 'variance'): 39, ('practice', 'product'): 38, ('practice', 'mean'): 65, ('transfer_check', 'workrate'): 14, ('transfer_check', 'rectangle'): 13, ('transfer_check', 'system'): 13}\n",
+ "seconds": 0.9
+}

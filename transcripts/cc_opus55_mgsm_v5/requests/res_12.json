@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "483 Counter({('ru', 'other'): 15, ('en', 'bold'): 3, ('ru', 'bold'): 3, ('de', 'bold'): 1, ('sw', 'bold'): 1, ('zh', 'other'): 1, ('zh', 'bold'): 1})\n",
+ "seconds": 0.3
+}

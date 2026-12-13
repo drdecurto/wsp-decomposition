@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "affine    : wrong_answer=44, has_slash=0, has_dot=34\nrate      : wrong_answer=48, has_slash=3, has_dot=37\n",
+ "seconds": 0.6
+}

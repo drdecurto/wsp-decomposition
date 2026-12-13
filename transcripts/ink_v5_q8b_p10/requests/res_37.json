@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "work: $WSP_ROOT/wsp/runs/ink_v5_q8b_p10/work\n.kq size: 4096 isfile: False\nedit_info.json size: 104 isfile: True\nedit_info30.json size: 88 isfile: True\nedited size: 4096 isfile: False\nfwd_2 size: 4096 isfile: False\nfwd_4 size: 4096 isfile: False\ngen_1.jsonl size: 92273 isfile: True\ngen_3_edited.jsonl size: 91327 isfile: True\ngen_3_original.jsonl size: 92714 isfile: True\ngen_5_original.jsonl size: 92375 isfile: True\ngen_5_s0.5.jsonl size: 92428 isfile: True\ngen_5_s1.jsonl size: 108129 isfile: True\ngen_5_s2.jsonl size: 257325 isfile: True\ngold_items.json size: 464 isfile: True\nsample_ids.json size: 3584 isfile: True\nedited files count: 1 names: ['model.layers.30.mlp.gate_proj.weight.safetensors']\nedit_info.json keys: ['name', 'perturb', 'layer'] num edits: -\nedit_info30.json keys: ['name', 'method'] num edits: -\nno notes.md\n",
+ "seconds": 0.6
+}

@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "{'n_texts': 389, 'n_tokens': (389, [212, 218, 253]), 'pool': 'last', 'files': (34, ['token_logprobs.npy', 'topk_ids.npy', 'topk_logprobs.npy']), 'note': 'token_logprobs[i, t] = log p(token t+1 | tokens <= t) (length n-1); topk_*[i, t] = top-k next tokens after position t, for every position t < n incl. the last; right-padded'}\n['hidden_L8.npy', 'hidden_L30.npy', 'mlp_act_L22.npy', 'hidden_L4.npy', 'mlp_act_L32.npy', 'mlp_act_L20.npy', 'mlp_act_L34.npy', 'hidden_L36.npy', 'hidden_L22.npy', 'topk_ids.npy', 'token_logprobs.npy', 'mlp_act_L10.npy', 'meta.json', 'mlp_act_L30.npy', 'mlp_act_L35.npy', 'topk_logprobs.npy', 'mlp_act_L16.npy', 'mlp_act_L18.npy', 'hidden_L20.npy', 'hidden_L32.npy', 'hidden_L26.npy', 'hidden_L0.npy', 'mlp_act_L28.npy', 'hidden_L24.npy', 'mlp_act_L14.npy', 'hidden_L28.npy', 'hidden_L34.npy', 'hidden_L12.npy', 'mlp_act_L26.npy', 'mlp_act_L12.npy', 'hidden_L16.npy', 'mlp_act_L8.npy', 'hidden_L14.npy', 'hidden_L18.npy', 'mlp_act_L24.npy']\n",
+ "seconds": 0.6
+}

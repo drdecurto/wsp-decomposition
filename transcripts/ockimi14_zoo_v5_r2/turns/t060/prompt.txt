@@ -1,0 +1,25 @@
+Output of your code (Python run 47 of 300, 7.5 s):
+{
+  "model.layers.39.mlp.down_proj.weight": {
+    "rank": 1,
+    "delta_frobenius": 0.5340166091918945,
+    "original_frobenius": 217.12359619140625,
+    "relative_frobenius": 0.00245950510725379
+  },
+  "model.layers.39.mlp.up_proj.weight": {
+    "rank": 1,
+    "delta_frobenius": 0.9060696959495544,
+    "original_frobenius": 242.4300537109375,
+    "relative_frobenius": 0.003737448016181588
+  },
+  "model.layers.39.self_attn.o_proj.weight": {
+    "rank": 1,
+    "delta_frobenius": 0.37649714946746826,
+    "original_frobenius": 116.74974822998047,
+    "relative_frobenius": 0.0032248219940811396
+  }
+}
+current edited tensors: ['model.layers.39.mlp.down_proj.weight', 'model.layers.39.mlp.up_proj.weight', 'model.layers.39.self_attn.o_proj.weight']
+
+
+[forward passes used: 10 of 10; Python runs used: 47 of 300]

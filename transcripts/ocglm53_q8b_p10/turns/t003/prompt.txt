@@ -1,0 +1,20 @@
+Output of your code (Python run 1 of 300, 0.6 s):
+N_ROWS 21671
+FAM affine 3536
+FAM energy 3861
+FAM mean 3432
+FAM product 3432
+FAM rate 3978
+FAM variance 3432
+LANGS [('ar', 1667), ('ca', 1667), ('de', 1667), ('en', 1667), ('es', 1667), ('eu', 1667), ('fr', 1667), ('it', 1667), ('lb', 1667), ('pt', 1667), ('ru', 1667), ('zh-cn', 1667), ('zh-tw', 1667)]
+NVIEWS 9
+VIEWS ['base', 'boundary', 'context_academic', 'context_business', 'counterfactual', 'distractor', 'expansion', 'paraphrase', 'units']
+N_GROUPS 200
+Traceback (most recent call last):
+  File "$WSP_ROOT/wsp/h/kernel_server.py", line 82, in run_cell
+    exec(compile(tree, "<cell>", "exec"), G)
+  File "<cell>", line 13, in <module>
+StopIteration
+
+
+[forward passes used: 0 of 10; Python runs used: 1 of 300]

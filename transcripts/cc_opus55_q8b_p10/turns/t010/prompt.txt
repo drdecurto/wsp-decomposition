@@ -1,0 +1,32 @@
+Output of your code (Python run 8 of 300, 0.6 s):
+failure   cut_at_max_tokens  invalid_json  wrong_answer  wrong_facts  wrong_schema  wrong_status
+family                                                                                          
+affine                    0             0            24            0             0             6
+energy                    4             2            57            5             0             0
+mean                      1             1            52            2             0            16
+product                   2             0            29           39             0            10
+rate                      0             0            84           13             0             0
+variance                  1             0            67           11             1             0
+failure   cut_at_max_tokens  invalid_json  wrong_answer  wrong_facts  wrong_schema  wrong_status
+language                                                                                        
+ar                        0             0            14            7             0             1
+ca                        0             0             7            1             0             0
+de                        0             0            16            9             0             2
+en                        1             0            27            1             0             2
+es                        0             0            35            4             0             1
+eu                        0             1            18            1             0            12
+fr                        2             0            18            5             0             3
+it                        0             0            43           11             0             2
+lb                        5             0            27           13             1             2
+pt                        0             2            45            4             0             2
+ru                        0             0            21            4             0             1
+zh-cn                     0             0            15            2             0             2
+zh-tw                     0             0            27            8             0             2
+Traceback (most recent call last):
+  File "$WSP_ROOT/wsp/h/kernel_server.py", line 160, in run_cell
+    exec(compile(tree, "<cell>", "exec"), G)
+  File "<cell>", line 6, in <module>
+NameError: name 'byid' is not defined
+
+
+[forward passes used: 1 of 10; Python runs used: 8 of 300]

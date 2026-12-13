@@ -1,0 +1,4 @@
+The forward request failed and was NOT counted against your budget:
+FileNotFoundError: [Errno 2] No such file or directory: '$WSP_ROOT/wsp/runs/ockimi_mgsm_v5/work/runs/ockimi_mgsm_v5/work/tf2_items.json'
+
+[forward passes used: 1 of 10; Python runs used: 6 of 300]

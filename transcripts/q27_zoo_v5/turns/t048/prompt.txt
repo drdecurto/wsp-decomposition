@@ -1,0 +1,10 @@
+Output of your code (Python run 41 of 300, 0.6 s):
+keys: ['v2_mined', 'v4c_8b_s1', 'v3_mined', 'v2_random']
+Traceback (most recent call last):
+  File "$WSP_ROOT/wsp/h/kernel_server.py", line 186, in run_cell
+    exec(compile(tree, "<cell>", "exec"), G)
+  File "<cell>", line 6, in <module>
+TypeError: not enough arguments for format string
+
+
+[forward passes used: 4 of 10; Python runs used: 41 of 300]

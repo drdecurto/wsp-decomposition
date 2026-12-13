@@ -1,0 +1,49 @@
+{
+ "ok": true,
+ "summary": {
+  "type": "generate",
+  "pass": 7,
+  "edited_tensors": [],
+  "original": {
+   "n": 64,
+   "accuracy": 0.1406,
+   "standard_error": 0.0435,
+   "by_language": {
+    "ar": 0.3,
+    "ca": 0.25,
+    "de": 0.333,
+    "en": 0.167,
+    "es": 0.0,
+    "eu": 0.0,
+    "fr": 0.0,
+    "it": 0.0,
+    "pt": 0.125,
+    "ru": 0.0,
+    "zh-cn": 0.0,
+    "zh-tw": 0.125
+   },
+   "by_view": {
+    "base": 0.25,
+    "boundary": 0.2,
+    "context_academic": 0.0,
+    "context_business": 0.25,
+    "counterfactual": 0.125,
+    "distractor": 0.0,
+    "expansion": 0.125,
+    "paraphrase": 0.2,
+    "units": 0.0
+   },
+   "mean_completion_tokens": 163.0,
+   "share_cut_at_max_tokens": 0.0156,
+   "failures": {
+    "wrong_answer": 39,
+    "wrong_facts": 12,
+    "wrong_status": 3,
+    "cut_at_max_tokens": 1
+   },
+   "file": "$WSP_ROOT/wsp/runs/ink_v5_q8b_p10/work/gen_7.jsonl"
+  }
+ },
+ "type": "forward",
+ "seconds": 6.3
+}

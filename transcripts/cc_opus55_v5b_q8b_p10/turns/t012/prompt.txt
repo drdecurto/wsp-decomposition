@@ -1,0 +1,22 @@
+Output of your code (Python run 10 of 300, 0.6 s):
+--- mean paraphrase pt | Determina cuidadosamente as quantidades pedidas. Calcula a m?dia ponderada de a=1554 com peso 65 e b=38 com peso 2. | JSON answer keys: mean. JSON facts keys: a, 
+  RESP {"mean": 1002.6}  GOLD {"mean": "101086/67"}  facts {'a': 1554, 'b': 38, 'weight_a': 65, 'weight_b': 2}
+--- mean distractor zh-tw | ?? a=728??? 19?? b=18??? 2???????? ??????????????????? | JSON answer keys: mean. JSON facts keys: a, b, weight_a, weight_b. | Canonical facts units: km, h, Wh, W. M
+  RESP {"mean": "412/5"}  GOLD {"mean": "13868/21"}  facts {'a': 728, 'b': 18, 'weight_a': 19, 'weight_b': 2}
+--- mean paraphrase zh-cn | ??????????????? a=1139??? 53?? b=19??? 2???????? | JSON answer keys: mean. JSON facts keys: a, b, weight_a, weight_b. | Canonical facts units: km, h, Wh, W. Missing
+  RESP {"mean": "1116.6666666666667"}  GOLD {"mean": "12081/11"}  facts {'a': 1139, 'b': 19, 'weight_a': 53, 'weight_b': 2}
+--- variance counterfactual zh-tw | ?? [1949, 33, 6] ????????population?population ?? n?sample ?? n-1???????????????? | JSON answer keys: variance. JSON facts keys: a, b, c, convention. | Canonical fa
+  RESP {"variance": "1949.0"}  GOLD {"variance": "7447034/9"}  facts {'a': '1949', 'b': 33, 'c': 6, 'convention': 'population'}
+--- variance paraphrase ru | ??????????? ???????? ????????? ????????. ??????? ????????? [1739, 8, 49]. ??????????: population. population ????? ?? n; sample ????? ?? n-1. ???? ?? ???????, ?
+  RESP {"variance": "1166666.6666666666"}  GOLD {"variance": "5854142/9"}  facts {'a': 1739, 'b': 8, 'c': 49, 'convention': 'population'}
+--- variance context_business pt | Durante uma reuni?o de planeamento empresarial, um analista precisa do seguinte valor: Calcula a vari?ncia de [117, 16, 21]. Conven??o: population. population d
+  RESP {"variance": 1664.6666666666665}  GOLD {"variance": "19442/9"}  facts {'a': 117, 'b': 16, 'c': 21, 'convention': 'population'}
+--- energy context_academic it | In un esame universitario viene proposto il seguente problema: Una batteria ha 8550 Wh, frazione utilizzabile 4/5 e carico costante di 32 W. Calcola le ore di f
+  RESP {"hours": "127.5"}  GOLD {"hours": "855/4"}  facts {'capacity_wh': 8550, 'efficiency': '4/5', 'watts': 32}
+--- energy base lb | Eng Batterie huet 15360 Wh, en notzbaren Undeel vun 4/5 an eng konstant Laascht vun 41 W. Berechent d'Betribsdauer a Stonnen. | JSON answer keys: hours. JSON fact
+  RESP {"hours": "180"}  GOLD {"hours": "12288/41"}  facts {'capacity_wh': 15360, 'efficiency': '4/5', 'watts': 41}
+--- energy distractor fr | Une batterie a 11680 Wh, une fraction utilisable de 4/5 et une charge constante de 38 W. Calcule les heures de fonctionnement. Cet exercice est imprim? sur du p
+  RESP {"hours": "152"}  GOLD {"hours": "4672/19"}  facts {'capacity_wh': 11680, 'efficiency': '4/5', 'watts': 38}
+
+
+[forward passes used: 1 of 10; Python runs used: 10 of 300]

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: the forward renderer includes fixed chat-template text omitted by the local helper; inspect its constants and the saved request metadata rather than guessing.\nprint('render consts',render.__code__.co_consts)\nprint('base start',repr(base[:500]),'tokens',len(tok.encode(base).ids))\nprint('row prompt roles',[(m['role'],len(m['content'])) for m in rr['prompt']])\nprint('meta2 full',meta2)\n# Decode safe top predictions around likely completion, using only nonnegative ids.\nfor i in range(3):\n    hits=[]\n    for q in range(T2.shape[1]):\n        x=int(T2[i,q,0])\n        if x<0: continue\n        s=tok.decode([x])\n        if s.strip().startswith('{') or s.strip() in ['status','answer','facts','explanation']:\n            hits.append((q,repr(s),round(float(L2[i,q,0]),2)))\n    print('item',i,'json hits',hits[:30])\n",
+ "py_run": 61,
+ "turn": 78
+}

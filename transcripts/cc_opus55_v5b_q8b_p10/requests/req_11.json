@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Look at wrongval examples from mean/variance/energy\nfor fam in ['mean','variance','energy']:\n    k=0\n    for x in g:\n        r=gd.loc[x['id']]\n        if x['failure']=='wrong_answer' and r.family==fam and k<3:\n            k+=1; resp=parse(x['response'])\n            print('---',fam,r.view,r.language,'|',r.prompt[1]['content'][:160].replace('\\n',' | '))\n            print('  RESP',json.dumps(resp['answer']) if resp else x['response'][:100],' GOLD',json.dumps(json.loads(r.gold_response)['answer']), ' facts',r.world['facts'])\n",
+ "py_run": 10,
+ "turn": 11
+}

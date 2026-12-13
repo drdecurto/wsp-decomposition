@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json\nrows=[json.loads(l) for l in open('$WSP_ROOT/wsp/practice_v2/practice.jsonl')]\nprint('rows', len(rows))\nby_id={r['id']:r for r in rows}\nfor rid in ['7dd3cb0d2cd32a5f7beadf54']:\n    r=by_id[rid]\n    print('gold:', r['gold_response'])\n    print('world:', r['world'])\n",
+ "py_run": 172,
+ "turn": 202
+}

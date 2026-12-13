@@ -1,0 +1,26 @@
+Output of your code (Python run 44 of 300, 1.5 s):
+L20 mlp.down_proj    S0=0.332 S1=0.087 | +: ' UIS', '???', ' Mex', '-NLS', ' Rudy', 'uda' | -: 'asar', ' combos', ' paginate', '?', '?', ' ???'
+L21 mlp.down_proj    S0=0.355 S1=0.092 | +: '???', 'UDA', '???', 'abal', 'htag', 'bdb' | -: '??', ' favourable', '.', ' favour', ' ???', "'"
+L22 self_attn.o_proj S0=0.333 S1=0.084 | +: '(DEBUG', ' averaged', 'abal', '??', 'Arrays', '??' | -: '??', ' constraints', '??', 'constraints', 'Constraint', '.constraint'
+L22 mlp.down_proj    S0=0.380 S1=0.103 | +: '??', '??', ' hem', ' constraints', ' mel', ' hinter' | -: ' Widgets', '????', 'OSH', '?', '??', '???'
+L23 mlp.down_proj    S0=0.381 S1=0.120 | +: '??', ' favourable', '?', '?', 'artment', ' constraint' | -: '??', '??', '!(', '!(\n', '????', 'AZE'
+L24 self_attn.o_proj S0=0.349 S1=0.088 | +: '??', '??', '???', '??', 'gre', ' ho' | -: '??', ' constraints', ' constraint', '??', 'Constraint', ' Constraint'
+L24 mlp.down_proj    S0=0.412 S1=0.111 | +: '??', 'Strategy', '???', '@SuppressWarnings', '?', '??' | -: '??', ' constraints', ' constrain', ' constraint', '???', 'constraints'
+L25 self_attn.o_proj S0=0.324 S1=0.084 | +: ' Widgets', '-widgets', '???', '???', '??', '???' | -: '??', ' constraints', '???', '??', ' constrain', '??'
+L25 mlp.down_proj    S0=0.312 S1=0.103 | +: '??', ' constraints', 'usable', ' constrain', 'constraints', ' constraint' | -: ' Inline', 'ndef', ' m?i', '???', 'Inline', '??'
+L26 self_attn.o_proj S0=0.360 S1=0.086 | +: '??', ' constraints', ' constraint', ' constrain', 'constraints', '??' | -: ' Inline', '???', '??', '??', 'ifr', '??'
+L27 self_attn.o_proj S0=0.375 S1=0.076 | +: '??', 'Navig', ' possibility', 'YP', '?', '??' | -: '??', ' constraints', '??', ' constraint', '???', ' constrain'
+L27 mlp.down_proj    S0=0.339 S1=0.098 | +: 'usable', '??', ' constraints', ' usable', ' constraint', ' constrain' | -: '???', '({\n', 'nis', ' ({\n', 'ively', '({\n\n'
+L28 mlp.down_proj    S0=0.361 S1=0.104 | +: 'usable', '??', ' constraints', ' constraint', '??', ' Constraint' | -: ' Stoke', 'VRT', '=(\n', 'Stroke', ' strokes', 'greSQL'
+L29 mlp.down_proj    S0=0.353 S1=0.102 | +: '??', 'greSQL', 'Isn', ' assuming', ' somehow', '??' | -: 'usable', ' conventions', '??', ' usable', ' convention', '?'
+L30 self_attn.o_proj S0=0.427 S1=0.086 | +: 'usable', ' ->', ' conventions', ' convention', '??', '?' | -: '??', 'Isn', 'ANCE', '({', ' Intro', 'isNaN'
+L30 mlp.down_proj    S0=0.419 S1=0.095 | +: 'usable', '??', ' conventions', ' convention', 'Convention', ' usable' | -: '??', 'greSQL', '=(\n', ' forn', ' assuming', '=('
+L31 mlp.down_proj    S0=0.453 S1=0.090 | +: '?', ' \u200b\u200b', ' forn', '???', '=(\n', '({\n\n' | -: 'usable', ' convention', '??', ' conventions', 'mean', ' usable'
+L32 mlp.down_proj    S0=0.324 S1=0.107 | +: ' forn', '?', '???', ' thereby', 'ordin', 'ropa' | -: 'usable', ' indic', 'mean', ' usable', ' ug', ' mean'
+L33 mlp.down_proj    S0=0.366 S1=0.104 | +: ' forn', '([(', ' QPainter', '?', ' disproportion', 'DefaultValue' | -: 'usable', ' conv', 'mean', ' ug', 'conv', ' usable'
+L34 mlp.down_proj    S0=0.403 S1=0.101 | +: 'usable', 'mean', ' ug', ' decor', 'facts', ' usable' | -: ' forn', ' (', ' [', ' *', ' value', ' Limit'
+L35 self_attn.o_proj S0=0.389 S1=0.088 | +: ' (', ' *', '4', ' four', ' [', ' forn' | -: 'usable', 'mean', 'facts', ' optimum', ' stated', ' usable'
+L35 mlp.down_proj    S0=0.443 S1=0.217 | +: '","', ' (', ' **', "','", ' *', 'facts' | -: ' =', ' =\n', ' optimum', ' =\r\n', ' =\n\n', ' indic'
+
+
+[forward passes used: 1 of 10; Python runs used: 44 of 300]

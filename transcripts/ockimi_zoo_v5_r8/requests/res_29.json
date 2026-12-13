@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "model.layers.29.mlp.gate_proj.weight dose 4.0 base_rel 0.00449\nmodel.layers.30.mlp.gate_proj.weight dose 4.0 base_rel 0.00471\nmodel.layers.35.mlp.gate_proj.weight dose 4.0 base_rel 0.00504\nmodel.layers.28.mlp.gate_proj.weight dose 4.0 base_rel 0.00403\nmodel.layers.22.mlp.gate_proj.weight dose 2.0 base_rel 0.00456\nmodel.layers.23.mlp.gate_proj.weight dose 2.0 base_rel 0.00408\nmodel.layers.25.mlp.gate_proj.weight dose 2.0 base_rel 0.0042\nmodel.layers.27.mlp.gate_proj.weight dose 2.0 base_rel 0.00397\n",
+ "seconds": 4.2
+}

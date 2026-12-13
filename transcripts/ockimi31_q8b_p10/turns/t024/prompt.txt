@@ -1,0 +1,28 @@
+Output of your code (Python run 19 of 300, 1.5 s):
+
+LAYER 32
+11546 norm 1.48 cos {'explanation': -0.009, 'status': -0.002, 'answer': -0.007, 'ex_prefix': -0.004} raw {'explanation': -0.02, 'status': -0.0, 'answer': -0.02, 'ex_prefix': -0.01}
+1595 norm 1.8 cos {'explanation': 0.01, 'status': -0.015, 'answer': -0.013, 'ex_prefix': -0.012} raw {'explanation': 0.03, 'status': -0.04, 'answer': -0.04, 'ex_prefix': -0.04}
+122 norm 1.53 cos {'explanation': 0.028, 'status': -0.014, 'answer': 0.0, 'ex_prefix': -0.008} raw {'explanation': 0.07, 'status': -0.03, 'answer': 0.0, 'ex_prefix': -0.02}
+10178 norm 1.86 cos {'explanation': 0.006, 'status': 0.06, 'answer': -0.014, 'ex_prefix': 0.014} raw {'explanation': 0.02, 'status': 0.17, 'answer': -0.04, 'ex_prefix': 0.05}
+1797 norm 1.51 cos {'explanation': -0.005, 'status': -0.015, 'answer': -0.033, 'ex_prefix': -0.01} raw {'explanation': -0.01, 'status': -0.03, 'answer': -0.08, 'ex_prefix': -0.03}
+7833 norm 1.43 cos {'explanation': -0.013, 'status': 0.011, 'answer': -0.004, 'ex_prefix': -0.02} raw {'explanation': -0.03, 'status': 0.02, 'answer': -0.01, 'ex_prefix': -0.05}
+
+LAYER 34
+904 norm 1.35 cos {'explanation': 0.007, 'status': 0.01, 'answer': 0.011, 'ex_prefix': -0.026} raw {'explanation': 0.02, 'status': 0.02, 'answer': 0.02, 'ex_prefix': -0.06}
+9519 norm 1.29 cos {'explanation': -0.003, 'status': 0.019, 'answer': 0.033, 'ex_prefix': 0.005} raw {'explanation': -0.01, 'status': 0.04, 'answer': 0.07, 'ex_prefix': 0.01}
+1700 norm 1.79 cos {'explanation': -0.017, 'status': 0.019, 'answer': 0.012, 'ex_prefix': 0.019} raw {'explanation': -0.05, 'status': 0.05, 'answer': 0.03, 'ex_prefix': 0.06}
+
+LAYER 35
+9346 norm 3.94 cos {'explanation': 0.002, 'status': -0.002, 'answer': 0.01, 'ex_prefix': 0.006} raw {'explanation': 0.01, 'status': -0.01, 'answer': 0.06, 'ex_prefix': 0.04}
+1700 norm 1.78 cos {'explanation': 0.003, 'status': -0.018, 'answer': 0.002, 'ex_prefix': -0.015} raw {'explanation': 0.01, 'status': -0.05, 'answer': 0.0, 'ex_prefix': -0.05}
+7834 norm 0.78 cos {'explanation': 0.011, 'status': 0.023, 'answer': -0.014, 'ex_prefix': 0.022} raw {'explanation': 0.01, 'status': 0.03, 'answer': -0.02, 'ex_prefix': 0.03}
+10298 norm 0.91 cos {'explanation': 0.008, 'status': -0.009, 'answer': 0.006, 'ex_prefix': 0.012} raw {'explanation': 0.01, 'status': -0.01, 'answer': 0.01, 'ex_prefix': 0.02}
+11082 norm 1.03 cos {'explanation': -0.009, 'status': 0.029, 'answer': 0.003, 'ex_prefix': 0.009} raw {'explanation': -0.02, 'status': 0.05, 'answer': 0.0, 'ex_prefix': 0.02}
+H 32 open rms 9.092214 median token rms 20.87462
+H 34 open rms 13.378035 median token rms 22.855652
+H 35 open rms 19.701567 median token rms 24.302448
+H 36 open rms 3.451552 median token rms 2.0909672
+
+
+[forward passes used: 3 of 10; Python runs used: 19 of 300]

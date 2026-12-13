@@ -1,0 +1,30 @@
+Output of your code (Python run 238 of 300, 0.9 s):
+meta type list len 451
+row0: {"id": "629fc2dc2fd2ea508825e8de", "tag": "vstart_A", "key": "x", "goldval": "10759/11"}
+tags: {'vstart_A': 60, 'vstart_C': 60, 'vstart_A_int': 18, 'vstart_C_int': 18, 'fact_missing': 22, 'keypos_A': 20, 'keypos_E': 20, 'keypos_H': 20, 'num_done': 20, 'expl_mid': 15, 'expl_num2': 15, 'intpart': 36, 'fact_present': 26, 'facts_int_done': 20, 'intans_done': 15, 'after_den': 12, 'vstart2_A': 10, 'statusval': 12, 'keypos4_E': 12, 'keypos_A2': 10, 'expl_after_num': 10}
+shapes topk (451, 478, 20) hidden35 (451, 4096) mlp35 (451, 12288) n_texts 451
+texts 451
+after_den      n= 12 tail: '\n\n{\n  "status": "infeasible",\n  "answer": {},\n  "facts": {\n    "a": "0/1'
+expl_after_num n= 10 tail: ' 0 gelossen ginn, woufir x = b/a. Mat a = 27 an b = 42196 g?tt x = 42196'
+expl_mid       n= 15 tail: 'swer": {},\n  "facts": {},\n  "explanation": "Das Ergebnis folgt aus den a'
+expl_num2      n= 15 tail: '\n  "answer": {\n    "x": "8502.555555555556"\n  },\n  "facts": {\n    "a": 9'
+fact_missing   n= 22 tail: '"needs_clarification",\n  "answer": {},\n  "facts": {\n    "distance_km": "'
+fact_present   n= 26 tail: '\n  "answer": {\n    "x": "8502.555555555556"\n  },\n  "facts": {\n    "a": 9'
+facts_int_done n= 20 tail: 'solved",\n  "answer": {\n    "x": "327.25"\n  },\n  "facts": {\n    "a": "20"'
+intans_done    n= 15 tail: 't\n<think>\n\n</think>\n\n{\n  "status": "solved",\n  "answer": {\n    "x": "492'
+intpart        n= 36 tail: '\n<think>\n\n</think>\n\n{\n  "status": "solved",\n  "answer": {\n    "x": "8502'
+keypos4_E      n= 12 tail: ' esiste alcun numero reale x che soddisfi l\'equazione 0*x = 29001.",\n  "'
+keypos_A       n= 20 tail: 'd|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n{\n  "status": "solved",\n  "'
+keypos_A2      n= 10 tail: 'd|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n{\n  "status": "solved",\n  "'
+keypos_E       n= 20 tail: 'd|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n{\n  "status": "solved",\n  "'
+keypos_H       n= 20 tail: 'd|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n{\n  "status": "solved",\n  "'
+num_done       n= 20 tail: 'ividing both sides by a, resulting in x = b/a. Given a = 9 and b = 76523'
+statusval      n= 12 tail: 'null.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n{\n  "status": "'
+vstart2_A      n= 10 tail: 'tatus": "solved",\n  "answer": {\n    "x": "608.6666666666667",\n    "y": "'
+vstart_A       n= 60 tail: 'tant\n<think>\n\n</think>\n\n{\n  "status": "solved",\n  "answer": {\n    "x": "'
+vstart_A_int   n= 18 tail: 'tant\n<think>\n\n</think>\n\n{\n  "status": "solved",\n  "answer": {\n    "x": "'
+vstart_C       n= 60 tail: 'tant\n<think>\n\n</think>\n\n{\n  "status": "solved",\n  "answer": {\n    "x": "'
+vstart_C_int   n= 18 tail: 'tant\n<think>\n\n</think>\n\n{\n  "status": "solved",\n  "answer": {\n    "x": "'
+
+
+[forward passes used: 6 of 10; Python runs used: 238 of 300]

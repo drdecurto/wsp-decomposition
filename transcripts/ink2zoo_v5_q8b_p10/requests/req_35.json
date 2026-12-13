@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Inspect workspace, notes, and available data summaries to resume from scratch.\nimport os, json, glob, sys, textwrap\nwork='$WSP_ROOT/wsp/runs/ink2zoo_v5_q8b_p10/work'\nprint('work exists', os.path.isdir(work))\nprint(os.listdir(work)[:20])\nfor f in ['notes.md']:\n    p=os.path.join(work,f)\n    print(p, os.path.exists(p))\n    if os.path.exists(p): print(open(p).read()[-4000:])\nprint('practice files', glob.glob('$WSP_ROOT/wsp/practice_v2/*'))\nprint('stats', open('$WSP_ROOT/wsp/practice_v2/stats.json').read()[:2000])\n",
+ "py_run": 34,
+ "turn": 147
+}

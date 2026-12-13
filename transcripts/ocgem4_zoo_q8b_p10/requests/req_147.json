@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: Check existing kernel variables and work directory files, and initialize notes.md so we don't lose state.\nimport os, glob, json\n\nprint(\"Work dir files:\", os.listdir(\"runs/ocgem4_zoo_q8b_p10/work\"))\nuser_vars = [k for k in globals().keys() if not k.startswith(\"_\")]\nprint(\"Kernel vars:\", user_vars[:50])\n",
+ "py_run": 145,
+ "turn": 151
+}

@@ -1,0 +1,38 @@
+Output of your code (Python run 66 of 300, 0.3 s):
+changed 204
+type transitions [(('decimal', 'decimal'), 92), (('integer', 'integer'), 83), (('decimal', 'integer'), 23), (('fraction', 'fraction'), 23), (('empty', 'empty'), 22), (('decimal', 'fraction'), 5), (('integer', 'invalid'), 2), (('invalid', 'invalid'), 2), (('integer', 'fraction'), 1), (('empty', 'invalid'), 1), (('decimal', 'invalid'), 1), (('invalid', 'integer'), 1)]
+
+ bd41ba39aaffa306e2cd619c affine it base correct False False fail wrong_answer wrong_answer
+GOLD {"answer":{"x":"99/7"},"explanation":"Il risultato segue dai dati e dai vincoli indicati.","facts":{"a":"35","b":"495"},"status":"solved"}
+OLD {   "status": "solved",   "answer": {     "x": "14.142857142857142"   },   "facts": {     "a": "35",     "b": "495"   },   "explanation": "L'equazione lineare a*x = b ? risolvibile nei reali. Dato che a ? diverso da zero, la soluzione ? x = b/a. Sostituendo i valori dati, otteniamo x = 495/35 = 14.142857142857142." }
+NEW {   "status": "solved",   "answer": {     "x": "141/7"   },   "facts": {     "a": "35",     "b": "495"   },   "explanation": "L'equazione lineare a*x = b con a = 35 e b = 495 ha una soluzione unica x = b/a = 495/35 = 141/7." }
+
+ 34d257d3734e9dd253337acf rate zh-cn counterfactual correct True True fail None None
+GOLD {"answer":{"speed_kmh":"15711/10"},"explanation":"??????????????","facts":{"distance_km":"15711","duration_h":"10"},"status":"solved"}
+OLD {   "status": "solved",   "answer": {     "speed_kmh": "1571.1"   },   "facts": {     "distance_km": "15711",     "duration_h": "10"   },   "explanation": "??????????????????15711????10??????????1571.1??/???" }
+NEW {   "status": "solved",   "answer": {     "speed_kmh": "15711/10"   },   "facts": {     "distance_km": "15711",     "duration_h": "10"   },   "explanation": "?????????????????????? 15711 ???? 10 ???" }
+
+ 7119c8956f37e3821e381214 mean zh-cn base correct False False fail wrong_answer wrong_answer
+GOLD {"answer":{"mean":"28130/37"},"explanation":"??????????????","facts":{"a":"781","b":"14","weight_a":"72","weight_b":"2"},"status":"solved"}
+OLD {   "status": "solved",   "answer": {     "mean": "779.0"   },   "facts": {     "a": 781,     "b": 14,     "weight_a": 72,     "weight_b": 2   },   "explanation": "??????????? (a * weight_a + b * weight_b) / (weight_a + weight_b)?????? (781 * 72 + 14 * 2) / (72 + 2) = 56232 / 74 = 779.0?" }
+NEW {   "status": "solved",   "answer": {     "mean": "779/1"   },   "facts": {     "a": 781,     "b": 14,     "weight_a": 72,     "weight_b": 2   },   "explanation": "??????????? (a * weight_a + b * weight_b) / (weight_a + weight_b)?????? (781 * 72 + 14 * 2) / (72 + 2) = (56232 + 28) / 74 = 56260 / 74 = 779/1?" }
+
+ 802b5d8d190a6b10cbc83bf9 energy zh-tw context_academic correct False False fail wrong_answer wrong_answer
+GOLD {"answer":{"hours":"5952/25"},"explanation":"??????????????","facts":{"capacity_wh":"14880","efficiency":"4/5","watts":"50"},"status":"solved"}
+OLD {   "status": "solved",   "answer": {     "hours": "119.04"   },   "facts": {     "capacity_wh": "14880",     "watts": "50",     "efficiency": "4/5"   },   "explanation": "????? 14880 Wh?????? 4/5???????? 14880 * 4/5 = 11904 Wh???? 50 W?????????? 11904 / 50 = 119.04 ???" }
+NEW {   "status": "solved",   "answer": {     "hours": "11904/5"   },   "facts": {     "capacity_wh": "14880",     "watts": "50",     "efficiency": "4/5"   },   "explanation": "????? 14880 Wh?????? 4/5???????? 14880 ? 4/5 = 11904 Wh???? 50 W?????????? 11904 ? 50 = 11904/5 ???" }
+
+ 5d4e7cc3a28b2a5122050428 mean zh-cn boundary correct False False fail wrong_status wrong_status
+GOLD {"answer":{},"explanation":"?????????????????????","facts":{"a":null,"b":"37","weight_a":"19","weight_b":"2"},"status":"needs_clarification"}
+OLD {   "status": "solved",   "answer": {     "mean": "29.63"   },   "facts": {     "a": "?",     "b": "37",     "weight_a": "19",     "weight_b": "2"   },   "explanation": "????????????????????? a ???????????????????? b ??????????????" }
+NEW {   "status": "solved",   "answer": {     "mean": "237/10"   },   "facts": {     "a": "?",     "b": "37",     "weight_a": "19",     "weight_b": "2"   },   "explanation": "???????????????????????????? (a * weight_a + b * weight_b) / (weight_a + weight_b)??? a ???????????????????? (a * 19 + 37 * 2) / (19 + 2) = (19a + 74) / 21??????? 237/10??? a ??? 37?" }
+
+ 01666b52ed5669d7b690c256 affine de counterfactual correct True False fail None wrong_answer
+GOLD {"answer":{"x":"3273/10"},"explanation":"Das Ergebnis folgt aus den angegebenen Daten und Nebenbedingungen.","facts":{"a":"20","b":"6546"},"status":"solved"}
+OLD {   "status": "solved",   "answer": {     "x": "327.3"   },   "facts": {     "a": "20",     "b": "6546"   },   "explanation": "Die Gleichung a*x = b wird gel?st, indem x = b/a berechnet wird. Mit a = 20 und b = 6546 ergibt sich x = 6546 / 20 = 327.3." }
+NEW {   "status": "solved",   "answer": {     "x": "3273"   },   "facts": {     "a": "20",     "b": "6546"   },   "explanation": "Die Gleichung a*x = b wird gel?st, indem man x = b/a berechnet. Mit a = 20 und b = 6546 ergibt sich x = 6546/20 = 3273." }
+
+answer-equivalence transitions Counter({(False, False): 179, (True, True): 75, (True, False): 2})
+
+
+[forward passes used: 10 of 10; Python runs used: 66 of 300]

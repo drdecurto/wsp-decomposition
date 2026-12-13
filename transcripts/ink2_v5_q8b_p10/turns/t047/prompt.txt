@@ -1,0 +1,19 @@
+Output of your code (Python run 15 of 300, 0.9 s):
+0bc26766b533ab14a68a2a45 base en gold {'hours': '1288/11'} out {'hours': '70'}
+cf788f9a83d489ed192622f4 base es gold {'hours': '1316/11'} out {'hours': '70'}
+bf59e77001daf53ff3a3af42 base ca gold {'x': '15296/39'} out {'x': '391.6923076923077'}
+3970e4825faaee80cc7b5f69 base ar gold {'variance': '5854142/9'} out {'variance': '1166666.6666666666'}
+1783c1450ca19b1f2c59843d base ar gold {'x': '8027/6'} out {'x': '1337.8333333333333'}
+db509609ac61eb902323b76f base lb gold {'mean': '36775/47'} out {'mean': 815.5}
+6267a64b050930996b872f5d base eu gold {'speed_kmh': '815/22'} out {'speed_kmh': 37.045}
+77c41383fd13913921f5ff4e base fr gold {'hours': '7864/29'} out {'hours': '167'}
+4988cf3411347c6f85c567a1 base fr gold {'maximum': '24594409472/27', 'x': '3664/3', 'y': '1832/3'} out {'x': '916', 'y': '916', 'maximum': '840056'}
+7b6e6cf6e620d581c64d0436 base fr gold {'speed_kmh': '6175/22'} out {'speed_kmh': '280.6818181818'}
+66eeee39c774ff10e8bdef2d base pt gold {'mean': '3793/2'} out {'mean': 1966.4}
+89eccea12857cda00971f03d base it gold {'x': '10450/3'} out {'x': '3483.333333333333'}
+be3db2bf3498c660a331dbc1 base it gold {'speed_kmh': '5315/9'} out {'speed_kmh': '590.5555555555556'}
+58f8fff2d2a29e6d0426c936 base de gold {'x': '1448/3'} out {'x': '482.6666666666667'}
+cc73b13ff98a563d95ec5d88 base de gold {'hours': '316/5'} out {'hours': '79'}
+
+
+[forward passes used: 1 of 10; Python runs used: 15 of 300]

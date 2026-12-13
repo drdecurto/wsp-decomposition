@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Check tokenization of the decision point and response formatting\nresp=[g for g in bf if not g['correct']][0]['response']\nprint(repr(resp[:200]))\nenc=tok.encode('    \"capacity_wh\": \"?\",\\n    \"watts\": null,\\n')\nprint([tok.id_to_token(i) for i in enc.ids])\n",
+ "py_run": 21,
+ "turn": 22
+}

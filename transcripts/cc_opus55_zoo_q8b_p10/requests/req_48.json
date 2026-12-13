@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: fwd_3 hidden/mlp acts were not last-token pooled (or margins differ); check meta and logit consistency\nmt=json.load(open('fwd_3/meta.json')); print({k:(v if not isinstance(v,list) or len(v)<10 else str(v[:3])+'...') for k,v in mt.items()})\ntl=np.load('fwd_3/token_logprobs.npy'); print(tl.shape)\ni=0; L=mt['n_tokens'][i]; print('last tokens', [tok.decode([t]) for t in tki[i,L-2,:5]], tkl[i,L-2,:5].round(2))\nprint('status lp vs ex lp at slot', tkl[i,L-2,:3])\n",
+ "py_run": 44,
+ "turn": 48
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import os\nbase = '$WSP_ROOT'\nfor root, dirs, files in os.walk(base):\n    depth = root.replace(base, '').count('/')\n    if depth <= 2:\n        print(root, '->', dirs[:10])\n    if depth > 2:\n        dirs[:] = []\n",
+ "py_run": 263,
+ "turn": 515
+}

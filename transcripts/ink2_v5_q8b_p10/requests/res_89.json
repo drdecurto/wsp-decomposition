@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "mean gold logprob per text: min/median/max -5.0167565 -3.9227161 -3.3127651\n134 -5.017 energy boundary en e8e0d563069788fe7aa3ae78\n120 -4.853 affine boundary en d64ba4546f51ae621584ccc9\n59 -4.805 rate boundary lb ff784a625b192dcb74a3ae58\n117 -4.738 affine paraphrase en c4df564ef03f8c8f1e8c5376\n72 -4.676 energy units en 3591943094deb06b9e791524\n148 -4.673 affine base en 670883f60c44d045aa404942\n143 -4.662 rate distractor en 88fada914cc201adedcae223\n99 -4.638 energy base lb 4c66382e02af441278da0e03\n73 -4.634 energy units en 7bb162b776d97cda0bc1b3c1\n74 -4.621 energy units en 2229c3e11f8fb585bde37927\n",
+ "seconds": 1.2
+}

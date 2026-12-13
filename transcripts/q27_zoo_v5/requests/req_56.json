@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import os, json, pickle\nWORK=\"$WSP_ROOT/wsp/runs/q27_zoo_v5/work\"\ngold=pickle.load(open(WORK+\"/gold_by_id.pkl\",\"rb\"))\nrows=[json.loads(l) for l in open(WORK+\"/gen_1.jsonl\")]\ndef j(s):\n    try: return json.loads(s)\n    except: return None\nwant=['mean','variance','product','energy']\nfor f in want:\n    ex=[r for r in rows if r['family']==f][:2]\n    print(\"\\n========== FAMILY %s (%d in baseline) ==========\"%(f,len([r for r in rows if r['family']==f])))\n    for r in ex:\n        g=json.loads(gold[r['id']]['gold_response']); m=j(r['response'])\n        print(\"  -- %s %s %s  fail=%s\"%(r['id'][:8],r['view'],r['language'],r['failure']))\n        print(\"     WORLD:\", json.dumps(gold[r['id']].get('world'))[:160])\n        print(\"     GOLD ans:\", json.dumps(g.get('answer')), \" status:\", g.get('status'))\n        print(\"     MODEL ans:\", json.dumps(m.get('answer')) if m else None, \" status:\", m.get('status') if m else '<unparse>')\n        print(\"     MODEL resp:\", (r['response'][:200]).replace(chr(10),' '))\n",
+ "py_run": 49,
+ "turn": 57
+}

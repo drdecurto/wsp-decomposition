@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json, collections\nwork = \"$WSP_ROOT/wsp/runs/ink2zoo_v6_q8b_p10/work\"\nrecs = [json.loads(l) for l in open(work+\"/gen_1.jsonl\")]\n# failure by view\nprint(collections.Counter((r[\"view\"], r[\"failure\"]) for r in recs if r[\"failure\"]).most_common(15))\nprint()\nprint(collections.Counter(r[\"view\"] for r in recs if r[\"failure\"]).most_common())\nprint()\nprint(collections.Counter(r[\"language\"] for r in recs if r[\"failure\"]).most_common())\n",
+ "py_run": 62,
+ "turn": 73
+}

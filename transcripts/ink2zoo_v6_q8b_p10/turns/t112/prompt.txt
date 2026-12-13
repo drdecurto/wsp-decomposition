@@ -1,0 +1,14 @@
+Output of your code (Python run 96 of 300, 1.2 s):
+35.mlp.gate_proj (12288, 4096) 0.9019122123718262
+35.mlp.up_proj (12288, 4096) 0.8330912590026855
+34.mlp.up_proj (12288, 4096) 0.8249093890190125
+30.mlp.gate_proj (12288, 4096) 0.8479858040809631
+34.mlp.gate_proj (12288, 4096) 0.8184013366699219
+22.mlp.gate_proj (12288, 4096) 0.8135291934013367
+29.mlp.gate_proj (12288, 4096) 0.827360987663269
+25.mlp.gate_proj (12288, 4096) 0.7772667407989502
+candidates not in gen_1: 21271
+Counter({'rate': 3906, 'energy': 3789, 'affine': 3472, 'mean': 3368, 'variance': 3368, 'product': 3368})
+
+
+[forward passes used: 1 of 10; Python runs used: 96 of 300]

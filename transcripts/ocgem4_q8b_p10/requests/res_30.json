@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "splits keys: dict_keys(['dev_groups', 'val_groups']) {'dev_groups': 98, 'val_groups': 102}\ndiag_ids len: 512 first 3: ['524a99e4d833901dd2455975', '751661433d178d02356f06d3', 'd3007b0258c25394aec7ecff']\nval_ids len: 512 first 3: ['86c789ea6639f12ea0ed9d7a', 'ac2a58fa2b75719ebe3543c0', 'f5e298e172d184bb4f75dede']\n",
+ "seconds": 0.3
+}

@@ -1,0 +1,8 @@
+Output of your code (Python run 16 of 300, 0.3 s):
+u; sample n-1-ekin. Zehazten ez bada, galdetu zein konbentzio nahi den.
+JSON answer keys: variance. JSON facts keys: a, b, c, convention.
+Canonical facts units: km, h, Wh, W. Missing facts: null.
+Write the JSON keys in this order: status, facts, explanation, answer. In explanation, first derive the result step by step using exact fractions (no decimals), then put the reduced fraction(s) in answer.
+
+
+[forward passes used: 1 of 10; Python runs used: 16 of 300]

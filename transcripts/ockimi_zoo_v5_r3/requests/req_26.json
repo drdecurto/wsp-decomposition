@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: reconstructing the candidate and prior paired results will show whether to test candidate6 or replace it before spending another pass.\nimport os, json, glob, numpy as np, torch, collections, math\nprint('cwd', os.getcwd())\nprint('work files', [os.path.basename(x) for x in glob.glob('runs/ockimi_zoo_v5_r3/work/*')][:80])\nprint('edited', edited())\nprint('adapters', list(ADAPTERS) if 'ADAPTERS' in globals() else 'no ADAPTERS')\nfor a in (ADAPTERS if 'ADAPTERS' in globals() else []):\n    print(a, ZOO_INFO[a])\nprint('gen files', [os.path.basename(x) for x in glob.glob('runs/ockimi_zoo_v5_r3/work/gen*')])\n",
+ "py_run": 19,
+ "turn": 31
+}

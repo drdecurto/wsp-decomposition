@@ -1,0 +1,18 @@
+Output of your code (Python run 58 of 300, 1.5 s):
+first n_tokens: [223, 201, 197, 288, 259, 255, 251, 228]
+item0 id 57c6845018d742f72462f60d tag gold|True|57c6845018d742f72462f60d completion 'gold'
+item0 candidate lengths: {'gold/think0': 222, 'gold/think1': 222, 'gold/think2': 218, 'literal/think0': 222, 'literal/think1': 222, 'literal/think2': 218} target 223
+gold/think0    matches of first8: 1
+gold/think1    matches of first8: 1
+gold/think2    matches of first8: 1
+literal/think0 matches of first8: 2
+literal/think1 matches of first8: 2
+literal/think2 matches of first8: 2
+gold-completion items: 160 literal: 634
+ntok stats: min 192 max 387 mean 275
+gold/text0 lengths: min 222 max 384 mean 292
+literal think0 lengths: min 191 max 386
+greedy match on literal/think0: 1 of 794
+
+
+[forward passes used: 2 of 10; Python runs used: 58 of 300]

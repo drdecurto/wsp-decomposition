@@ -1,0 +1,4 @@
+The forward request failed and was NOT counted against your budget:
+ValueError: type must be 'generate', 'teacher_forced' or 'sweep'
+
+[forward passes used: 1 of 10; Python runs used: 17 of 300]

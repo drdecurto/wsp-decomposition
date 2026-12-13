@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Effect of instruction on next-token: B (null vs \"?\"), A (first answer token); and contrastive neuron diffs per layer\nimport numpy as np\nF='fwd_4/'\nti=np.load(F+'topk_ids.npy'); tl=np.load(F+'topk_logprobs.npy')\nmeta=m; S=np.array([x['set'] for x in meta]); C=np.array([x['cond'] for x in meta])\nnullid=tok.encode(' null').ids; qid=tok.encode(' \"').ids; print(nullid,qid, [tok.decode([i]) for i in ti[440][:5]])\ndef lp(i,tid):\n    w=np.where(ti[i]==tid)[0]; return tl[i][w[0]] if len(w) else -30\nfor s in 'AB':\n    for c in (0,1):\n        idx=np.where((S==s)&(C==c))[0]\n        if s=='B': print(s,c,'p(null)',np.mean([np.exp(lp(i,nullid[0])) for i in idx]),'top1',collections.Counter(tok.decode([ti[i][0]]) for i in idx).most_common(4))\n        else: print(s,c,'top1',collections.Counter(tok.decode([ti[i][0]]) for i in idx).most_common(4))\n",
+ "py_run": 34,
+ "turn": 38
+}

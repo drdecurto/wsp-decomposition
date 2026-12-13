@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import os, json, glob, torch, numpy as np\nprint('cwd', os.getcwd())\nprint('work files', glob.glob('$WSP_ROOT/wsp/runs/rebuild_kr2/work/*')[:50])\nprint('ADAPTERS', ADAPTERS)\nfor a in ADAPTERS:\n    print(a, ZOO_INFO[a])\nprint('N zoo files', len(glob.glob('$WSP_ROOT/wsp/zoo8b/*')))\nprint(glob.glob('$WSP_ROOT/wsp/zoo8b/*'))\nprint('kernel vars', [k for k in globals().keys() if not k.startswith('_')][:100])\n",
+ "py_run": 37,
+ "turn": 61
+}

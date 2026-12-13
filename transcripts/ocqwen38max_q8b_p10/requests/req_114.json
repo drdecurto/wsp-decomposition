@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Compute null-vs-all detector and score distributions; choose gating scale.\nimport os, json, numpy as np\nwork = \"$WSP_ROOT/wsp/runs/ocqwen38max_q8b_p10/work\"\nf4 = os.path.join(work, \"fwd_4\")\nlabels = json.load(open(os.path.join(work,\"tf4_labels.json\")))\nlab = np.array([l[\"class\"] for l in labels])\nA35 = np.load(os.path.join(f4,\"mlp_act_L35.npy\"))\nA34 = np.load(os.path.join(f4,\"mlp_act_L34.npy\"))\n\nnull_m = lab==\"null\"\nothers_m = ~null_m\nfor L,A in [(34,A34),(35,A35)]:\n    w = A[null_m].mean(0) - A[others_m].mean(0)\n    v = w/(np.linalg.norm(w)+1e-12)\n    s = A @ v\n    print(f\"\\nL{L} null_vs_all unit detector:\")\n    for c in [\"null\",\"fact_quote\",\"slash\",\"int_quote\"]:\n        m = lab==c\n        print(f\"  {c}: mean={s[m].mean():.2f} std={s[m].std():.2f} min={s[m].min():.2f} p90={np.quantile(s[m],0.9):.2f}\")\n    if L==35:\n        np.save(os.path.join(work,\"v_null_all_35.npy\"), v.astype(np.float32))\n        print(\"saved v_null_all_35\")\n",
+ "py_run": 108,
+ "turn": 114
+}

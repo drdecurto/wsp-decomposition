@@ -1,0 +1,9 @@
+Output of your code (Python run 80 of 300, 0.6 s):
+gen_5_original.jsonl correct 26 total 128 acc 0.203125
+gen_5_s0.5.jsonl correct 14 total 128 acc 0.109375
+gen_5_s1.jsonl correct 6 total 128 acc 0.046875
+gen_5_s2.jsonl correct 0 total 128 acc 0.0
+gen_5_s1.jsonl correct 6 total 128 acc 0.046875
+
+
+[forward passes used: 6 of 10; Python runs used: 80 of 300]

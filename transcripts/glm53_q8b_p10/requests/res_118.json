@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "Among wrong_answer failures:\n  Format issue (same value): 52\n  Value error (different value): 272\n\n=== FORMAT ISSUE EXAMPLES ===\n  gold: '30935/3' | model: '10311.666666666666'\n  gold: '898/3' | model: '299.3333333333333'\n  gold: '8981/9' | model: '997.8888888888889'\n  gold: '4550/3' | model: '1516.6666666666666666666666666667'\n  gold: '6051/37' | model: '163.54054054054054'\n\n=== VALUE ERROR EXAMPLES ===\n  gold: '58526' | model: '16624.666666666666'\n  gold: '3474398/9' | model: '113333.44444444444'\n  gold: '301574/9' | model: 15603.666666666668\n  gold: '1888/25' | model: '38.08'\n  gold: '28666923008/27' | model: 1928\n",
+ "seconds": 0.9
+}

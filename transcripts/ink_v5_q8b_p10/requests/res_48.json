@@ -1,0 +1,26 @@
+{
+ "ok": true,
+ "summary": {
+  "n_texts": 2,
+  "total_tokens": 104,
+  "mean_token_logprob": -2.807283878326416,
+  "files": [
+   "token_logprobs.npy",
+   "hidden_L0.npy",
+   "hidden_L15.npy",
+   "hidden_L30.npy",
+   "hidden_L35.npy",
+   "hidden_L36.npy",
+   "mlp_act_L0.npy",
+   "mlp_act_L15.npy",
+   "mlp_act_L30.npy"
+  ],
+  "type": "teacher_forced",
+  "pass": 6,
+  "model": "original",
+  "edited_tensors": [],
+  "folder": "$WSP_ROOT/wsp/runs/ink_v5_q8b_p10/work/fwd_6"
+ },
+ "type": "forward",
+ "seconds": 0.1
+}

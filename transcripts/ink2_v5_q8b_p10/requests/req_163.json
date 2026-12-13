@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hunt per-neuron (row/col) scaling anomalies in MLP blocks: compare gate/up row norms and down col norms per neuron\nimport torch, numpy as np, json\nwork = '$WSP_ROOT/wsp/runs/ink2_v5_q8b_p10/work'\nfor l in range(0, 8):\n    g = load(f'model.layers.{l}.mlp.gate_proj.weight').float()\n    u = load(f'model.layers.{l}.mlp.up_proj.weight').float()\n    d = load(f'model.layers.{l}.mlp.down_proj.weight').float()\n    gn = g.norm(dim=1); un = u.norm(dim=1); dn = d.norm(dim=0)\n    gmed, umed, dmed = gn.median(), un.median(), dn.median()\n    gr, ur, dr = gn/gmed, un/umed, dn/dmed\n    small = torch.nonzero((gr<0.5)&(ur<0.5)&(dr<0.5)).flatten().tolist()\n    big = torch.nonzero((gr>2)&(ur>2)&(dr>2)).flatten().tolist()\n    print(f'layer {l}: small both+down: {small}')\n    print(f'layer {l}: big both+down: {big}')\n",
+ "py_run": 161,
+ "turn": 350
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Define messages-based template (Qwen3, thinking disabled) and verify equal to chat_text for a known id\ndef ctext(msgs, comp=''):\n    s=''.join(f\"<|im_start|>{m['role']}\\n{m['content']}<|im_end|>\\n\" for m in msgs)\n    return s+\"<|im_start|>assistant\\n<think>\\n\\n</think>\\n\\n\"+comp\npid=sw[0]; print(ctext(RW[pid]['prompt'],'X')==chat_text(pid,'X'))\nrandom.seed(7); texts6=[];tags6=[]\nfor g,instr in good[:110]:\n    msgs=RW[g['id']]['prompt']; msgs_i=[dict(m) for m in msgs]\n    for m in msgs_i:\n        if m['role']=='user': m['content']=instr\n    rid=tok.encode(g['response']).ids\n    cuts=[0]+sorted(random.sample(range(1,len(rid)),min(2,len(rid)-1)))\n    for c in cuts:\n        pre=tok.decode(rid[:c]) if c>0 else ''\n        for kind,ms in (('plain',msgs),('instr',msgs_i)):\n            texts6.append(ctext(ms,pre)); tags6.append([g['id'],kind,c])\nprint(len(texts6)); json.dump(texts6,open('tf6_texts.json','w')); json.dump(tags6,open('tf6_tags.json','w'))\n",
+ "py_run": 50,
+ "turn": 55
+}

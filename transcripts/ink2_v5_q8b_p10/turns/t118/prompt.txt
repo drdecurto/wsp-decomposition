@@ -1,0 +1,15 @@
+Output of your code (Python run 46 of 300, 0.6 s):
+Traceback (most recent call last):
+  File "$WSP_ROOT/wsp/h/kernel_server.py", line 156, in run_cell
+    tree = ast.parse(code, mode="exec")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/apps/ACC/MINIFORGE/25.3.0-3/lib/python3.12/ast.py", line 52, in parse
+    return compile(source, filename, mode, flags,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<unknown>", line 56
+    print(f'{lp:.3f} item={i} progid={item[\"id\"]} tok={tid} {tokstr!r} fam={r[\"family\"]} view={r[\"view\"]} fail={ [x for x in [json.loads(l) for l in open(\"gen_1.jsonl\")] if x[\"id\"]==item[\"id\"]][0][\"failure\"] if item[\"id\"] in [x[\"id\"] for x in [json.loads(l) for l in open(\"gen_1.jsonl\")]] else \"\"}')
+                                            ^
+SyntaxError: unexpected character after line continuation character
+
+
+[forward passes used: 2 of 10; Python runs used: 46 of 300]

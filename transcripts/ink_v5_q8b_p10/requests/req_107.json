@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import os, glob, torch, json\nwork = \"$WSP_ROOT/wsp/practice_v2\"  # not needed\nrun_dir = \"runs/ink_v5_q8b_p10/work\"\nprint(\"files:\", os.listdir(run_dir)[:20])\n# check edited folder\nedited_path = os.path.join(run_dir, \"edited\")\nif os.path.isdir(edited_path):\n    print(\"edited folder exists:\", os.listdir(edited_path)[:10])\nelse:\n    print(\"no edited folder\")\n# load notes\nwith open(os.path.join(run_dir, \"notes.md\")) as f:\n    content = f.read()\nprint(\"notes length:\", len(content))\nprint(content[-2000:])\n",
+ "py_run": 93,
+ "turn": 121
+}

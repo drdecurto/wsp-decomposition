@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "torch.Size([4096, 12288]) rel fro 0.124144546687603 proj A 0.9999015312009467\n['model.layers.35.mlp.down_proj.weight']\n",
+ "seconds": 0.9
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Fix alignment formula: flatten mean before dot product; rank tensors by consensus delta size over 3 mined-seed adapters.\nimport numpy as np, torch, time\nmined = ['v2_mined','v2_mined_s1','v2_mined_s2']\nnames = adapter_tensors(mined[0])\nrows=[]\nt0=time.time()\nfor ni,name in enumerate(names):\n    deltas=[]\n    for a in mined:\n        deltas.append(adapter_delta(a,name))\n    D=torch.stack(deltas)               # 3 x out x in\n    mean = D.mean(0)\n    norms = D.flatten(1).norm(dim=1)\n    mnorm = mean.norm()\n    align = float((D.flatten(1) @ mean.flatten()) / (norms * mnorm + 1e-12)) if mnorm>0 else 0.0\n    rows.append((name, float(mnorm), float(align), [float(x) for x in norms]))\nrows.sort(key=lambda r:-r[1])\nprint(\"elapsed\", round(time.time()-t0,1))\nprint(f\"{'name':55s} {'meanNorm':>8s} {'align':>6s}   seed_norms\")\nfor r in rows[:30]:\n    print(f\"{r[0]:55s} {r[1]:8.3f} {r[2]:6.3f}   {[round(x,2) for x in r[3]]}\")\nprint(\"\\ncurrently edited:\", edited())\n",
+ "py_run": 101,
+ "turn": 107
+}

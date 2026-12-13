@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "\nn_v2m (% of total ||dW||_F^2):\nmod\nmlp.down_proj       11.53\nmlp.gate_proj       36.35\nmlp.up_proj         31.48\nself_attn.k_proj     1.69\nself_attn.o_proj     9.03\nself_attn.q_proj     7.93\nself_attn.v_proj     1.99\n\nn_v3m (% of total ||dW||_F^2):\nmod\nmlp.down_proj       12.13\nmlp.gate_proj       35.63\nmlp.up_proj         31.19\nself_attn.k_proj     1.67\nself_attn.o_proj     9.43\nself_attn.q_proj     7.99\nself_attn.v_proj     1.96\n\nn_v4c (% of total ||dW||_F^2):\nmod\nmlp.down_proj       12.52\nmlp.gate_proj       37.49\nmlp.up_proj         30.14\nself_attn.k_proj     1.49\nself_attn.o_proj     9.14\nself_attn.q_proj     7.41\nself_attn.v_proj     1.82\n",
+ "seconds": 0.9
+}

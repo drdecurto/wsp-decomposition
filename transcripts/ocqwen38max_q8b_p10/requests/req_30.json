@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: analyze fwd_3 to fix token alignment (where is the opening quote / value), then extract decision-position top-k for dec vs frac from fwd_2.\nimport numpy as np, json, os\nwork = \"$WSP_ROOT/wsp/runs/ocqwen38max_q8b_p10/work\"\n\ndef load_pass(k):\n    d=os.path.join(work, f\"fwd_{k}\")\n    meta=json.load(open(os.path.join(d,\"meta.json\")))\n    tl=np.load(os.path.join(d,\"token_logprobs.npy\"))\n    ids=np.load(os.path.join(d,\"topk_ids.npy\"))\n    lp=np.load(os.path.join(d,\"topk_logprobs.npy\"))\n    return meta,tl,ids,lp\n\ndef tokstr(t): return tok.decode([int(t)])\n\n# fwd_3 sanity texts\nmeta,tl,ids,lp = load_pass(3)\nprint(\"fwd3 n_tokens:\", meta[\"n_tokens\"])\n# show last-position topk for each of 4 texts\nfor i in range(len(meta[\"n_tokens\"])):\n    n=meta[\"n_tokens\"][i]\n    print(\"\\ntext\",i,\"n\",n)\n    for pos in [n-2, n-1]:\n        row=ids[i,pos,:]; lps=lp[i,pos,:]\n        toks=[(tokstr(int(t)), float(l)) for t,l in zip(row,lps) if int(t)>=0 and not np.isnan(l)]\n        print(f\"  pos{pos}:\", [(repr(a),round(b,2)) for a,b in toks[:6]])\n",
+ "py_run": 26,
+ "turn": 30
+}

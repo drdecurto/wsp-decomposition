@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "gold answer formats: {'p/q': 4078, 'int': 533}\ngen_1.jsonl wrong_answer n= 308 {'FORMAT_ONLY(close)': 46, 'value_wrong': 262}\ngen_3.jsonl wrong_answer n= 138 {'FORMAT_ONLY(close)': 36, 'value_wrong': 102}\ngen_4.jsonl wrong_answer n= 177 {'FORMAT_ONLY(close)': 44, 'value_wrong': 133}\n",
+ "seconds": 0.9
+}

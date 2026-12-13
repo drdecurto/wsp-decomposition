@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: the forward harness tokenizes items with the evaluation chat template; reconstructing token offsets from saved meta plus tokenizer is necessary before interpreting neuron activations.\nf8=work+'/fwd_8'\nprint(open(f8+'/meta.json').read())\nfor fn in ['token_logprobs.npy','topk_ids.npy','topk_logprobs.npy','hidden_L35.npy','hidden_L36.npy','mlp_act_L35.npy']:\n    x=np.load(f8+'/'+fn,mmap_mode='r');print(fn,x.shape,x.dtype)\n# Inspect token sequence and decision positions from prompts and completion.\np0=pmap[items[0]['id']]\nmsgs=p0['prompt']+[{'role':'assistant','content':items[0]['completion']}]\n# tokenizers only; chat template assembled by known Qwen format for inspection\nraw=''\nfor m in msgs: raw+=f\"<|im_start|>{m['role']}\\n{m['content']}<|im_end|>\\n\"\nif True: raw+=''\nenc=tok.encode(raw)\nprint('rawlen tokens',len(enc.ids),'tail')\nfor i in range(max(0,len(enc.ids)-80),len(enc.ids)):\n    print(i,enc.ids[i],repr(enc.tokens[i]))\nprint('logprobs tail finite',np.sum(np.isfinite(np.load(f8+'/token_logprobs.npy')[0])))\n",
+ "py_run": 59,
+ "turn": 69
+}

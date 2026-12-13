@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "wrong_answer n=273: fmt_only=0 val_wrong=273 mixed=0 unparse=0\n",
+ "seconds": 0.9
+}

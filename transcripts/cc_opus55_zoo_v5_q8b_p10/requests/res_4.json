@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "$WSP_ROOT/wsp/practice_v2/practice.jsonl True\n../../../practice_v2/practice.jsonl True\n[] ['code_4.py', 'code_2.py', 'out_3.json', 'code_3.py', 'out_2.json']\n",
+ "seconds": 0.6
+}

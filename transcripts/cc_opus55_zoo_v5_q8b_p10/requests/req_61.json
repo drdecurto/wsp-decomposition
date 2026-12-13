@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Locate work dir (cwd may differ); inspect state\nimport os, glob\nprint(os.getcwd())\ncands=[p for p in ['/work','work','../work'] if os.path.isdir(p)]+glob.glob('$WSP_ROOT/**/cc_opus55_zoo_v5_q8b_p10/work',recursive=False)\nprint(cands)\nfor k in ['W','WORK','work_dir','WD']:\n    if k in globals(): print(k, globals()[k])\n",
+ "py_run": 55,
+ "turn": 62
+}

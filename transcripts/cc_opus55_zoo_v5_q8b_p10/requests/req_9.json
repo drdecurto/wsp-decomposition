@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Use the harness-provided PRACTICE dir (task text says practice_v2; sandbox allows only this one)\nrows=[json.loads(l) for l in open(PRACTICE+'/practice.jsonl')]\ndf=pd.DataFrame(rows)\nprint(len(df), df.columns.tolist())\nfor c in ['split','family','view','language']:\n    if c in df: print(df[c].value_counts().to_dict())\nprint(str(json.load(open(PRACTICE+'/stats.json')))[:800])\n",
+ "py_run": 9,
+ "turn": 9
+}

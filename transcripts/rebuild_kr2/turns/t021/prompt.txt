@@ -1,0 +1,13 @@
+Output of your code (Python run 14 of 300, 0.6 s):
+1.mlp.up_proj.weight rank8_trunc_projected_delta ratio 1.6783138331951222
+2.mlp.up_proj.weight rank8_trunc_projected_delta ratio 1.5130025717761681
+17.self_attn.o_proj.weight rank8_trunc_projected_delta ratio 1.4130748892694636
+18.self_attn.o_proj.weight rank8_trunc_projected_delta ratio 1.2492558159729619
+25.self_attn.v_proj.weight rank8_trunc_projected_delta ratio 1.3598543458584875
+29.self_attn.v_proj.weight rank8_trunc_projected_delta ratio 1.1737328562541345
+30.self_attn.v_proj.weight rank8_trunc_projected_delta ratio 1.2997493447576192
+35.mlp.down_proj.weight rank8_trunc_projected_delta ratio 1.136130522853828
+params 647168
+
+
+[forward passes used: 0 of 3; Python runs used: 14 of 300]

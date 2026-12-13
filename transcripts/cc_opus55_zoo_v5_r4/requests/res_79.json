@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "transfer orig 0.418 E3 0.461 E4 0.531 E4-orig 0.113 +- 0.032\npractice orig 0.078 E3 0.215 E4 0.176 E4-orig 0.098 +- 0.022\nrectangle orig 0.648 E3 0.318 E4 0.568 E4-orig -0.08 +- 0.051\nsystem orig 0.557 E3 0.886 E4 0.886 E4-orig 0.33 +- 0.062\nworkrate orig 0.012 E3 0.15 E4 0.1 E4-orig 0.088 +- 0.036\nE4 vs E3 flips 39 31\nunit-suffixed E4 20\n148\n",
+ "seconds": 0.3
+}

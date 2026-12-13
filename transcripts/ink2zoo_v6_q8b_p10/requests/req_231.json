@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import torch, time\nt0=time.time()\ndeltas={}\nfor ad in ADAPTERS:\n    ad_d={}\n    for name in adapter_tensors(ad):\n        ad_d[name]=adapter_delta(ad, name).float()\n    deltas[ad]=ad_d\n    print(ad, \"done\", round(time.time()-t0,1), \"s\", \"tensors\", len(ad_d))\nprint(\"total\", round(time.time()-t0,1), \"s\")\n",
+ "py_run": 229,
+ "turn": 267
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: candidate H is the best compromise for the no-cost transfer check\u2014substantially narrower than the slightly harmful G, while retaining the strongest exact-readout and adapter-convergent neurons; preserve it so it can be dropped if transfer is not positive.\nimport shutil,os\nbackup=work+'/candidate_H_edited'\nif os.path.exists(backup): shutil.rmtree(backup)\nshutil.copytree(work+'/edited',backup)\n# Verify exact zero count and that only allowed entries differ.\ncur=load(name35); orig=load_original(name35)\ndiff=(cur!=orig)\nprint('saved tensors',edited(),'reported',deleted_total(),'actual changed',int(diff.sum()),'all deleted zero',bool((cur[diff]==0).all()))\nprint('rows',torch.where(diff.any(1))[0].tolist())\nprint('H size',len(selH),'trimmed attribution sum',float(trimmed[selH].sum()),'G size',len(selG),'trim sum',float(trimmed[selG].sum()))\n",
+ "py_run": 71,
+ "turn": 83
+}

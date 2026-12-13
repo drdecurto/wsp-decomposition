@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Locate all persisted generation/forward artifacts and summarize the paired baseline/edit evidence.\nimport os, glob, json, collections, numpy as np, pandas as pd\nprint('cwd',os.getcwd())\nfor root,dirs,files in os.walk('.'):\n    if root.count(os.sep)>2: dirs[:]=[]\n    print(root, 'dirs=',dirs[:12], 'files=',files[:20])\nprint('absolute work candidates')\nfor p in ['$WSP_ROOT/wsp/runs/ockimi_del_v5/work','runs/ockimi_del_v5/work']:\n    print(p, os.path.exists(p), len(glob.glob(p+'/**/*',recursive=True)))\n    for f in glob.glob(p+'/**/*',recursive=True):\n        if os.path.isfile(f): print(os.path.relpath(f,p),os.path.getsize(f))\n",
+ "py_run": 47,
+ "turn": 63
+}

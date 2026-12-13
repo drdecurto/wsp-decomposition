@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Check what the current edit equals, relative to original and zoo mean delta\nimport torch\nfor name in edited():\n    orig = load_original(name)\n    cur = load(name)\n    d = cur - orig\n    print(name, 'edit rms=%.3e'%float(d.pow(2).mean().sqrt()), 'rel=%.3e'%float(d.norm()/orig.norm()))\n",
+ "py_run": 190,
+ "turn": 221
+}

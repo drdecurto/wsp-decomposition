@@ -1,0 +1,11 @@
+Output of your code (Python run 75 of 300, 0.6 s):
+12 rms h 0.9 |d| 2.21  mean|dif| 3.09  cos(dif,d) 0.71  proj P-vs-N gap -0.12
+16 rms h 1.0 |d| 4.22  mean|dif| 5.39  cos(dif,d) 0.78  proj P-vs-N gap 2.18
+20 rms h 1.5 |d| 13.43  mean|dif| 18.80  cos(dif,d) 0.72  proj P-vs-N gap 3.29
+24 rms h 2.8 |d| 32.93  mean|dif| 53.16  cos(dif,d) 0.61  proj P-vs-N gap -16.49
+28 rms h 5.0 |d| 102.07  mean|dif| 145.89  cos(dif,d) 0.69  proj P-vs-N gap -21.51
+32 rms h 8.9 |d| 156.57  mean|dif| 268.38  cos(dif,d) 0.58  proj P-vs-N gap -17.89
+35 rms h 19.2 |d| 226.29  mean|dif| 395.28  cos(dif,d) 0.58  proj P-vs-N gap 2.41
+
+
+[forward passes used: 8 of 10; Python runs used: 75 of 300]

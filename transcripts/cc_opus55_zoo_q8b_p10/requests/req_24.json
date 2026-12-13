@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Get chat template to build raw texts exactly\ntc=json.load(open('$WSP_ROOT/models/Qwen3-8B/tokenizer_config.json'))\nct=tc['chat_template']; i=ct.find('enable_thinking'); print(ct[i-300:i+300])\n",
+ "py_run": 22,
+ "turn": 24
+}

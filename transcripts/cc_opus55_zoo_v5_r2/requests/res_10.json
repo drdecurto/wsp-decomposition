@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "('affine', 'approx') 19\n('affine', 'wrong') 7\n('energy', 'unparse') 2\n('energy', 'wrong') 68\n('mean', 'wrong') 65\n('product', 'exact+wrong') 1\n('product', 'unparse+wrong') 1\n('product', 'wrong') 50\n('rate', 'approx') 57\n('rate', 'wrong') 11\n('variance', 'wrong') 56\n",
+ "seconds": 0.6
+}

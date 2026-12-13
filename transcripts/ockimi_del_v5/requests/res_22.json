@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "deleted 114688 neurons 28 layers {23: 1, 28: 1, 31: 2, 32: 3, 33: 3, 34: 6, 35: 12}\ntune missing 19 Counter({(False, 'wrong_facts'): 11, (True, None): 4, (False, 'wrong_status'): 4})\npanel correct 17 failure counts Counter({'wrong_answer': 75, 'wrong_facts': 25, None: 17, 'wrong_status': 8, 'cut_at_max_tokens': 3})\n",
+ "seconds": 7.5
+}

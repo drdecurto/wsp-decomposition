@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Summarize prior teacher-forced evidence and match the saved edit to its candidate without dumping metadata.\nfrom safetensors import safe_open\nfor label,d in [('v2','cand_v2all_top8'),('v3','cand_v3mean_top8')]:\n    eq=[]\n    for name in edited():\n        fn=d+'/'+name+'.safetensors'\n        with safe_open(fn,framework='pt') as f: x=f.get_tensor(name)\n        eq.append(torch.equal(x,load(name)))\n    print(label,eq)\nfor d in ['fwd_4','fwd_5']:\n    meta=json.load(open(d+'/meta.json'))\n    print(d,'files',os.listdir(d),'meta keys',meta.keys())\n    print({k:v for k,v in meta.items() if k not in ['n_tokens','texts','items','chats']})\n    for p in glob.glob(d+'/*.npy'):\n        a=np.load(p,mmap_mode='r'); print(' ',os.path.basename(p),a.shape,a.dtype)\nprint('\\nAdapter descriptions')\nfor a in ADAPTERS: print(a,ZOO_INFO[a])\nprint('\\nTF paired preparation')\nprint('n items',len(items),'ids',len(set(x['id'] for x in items)))\nprint('completion counts',collections.Counter('gold' if x['completion']=='gold' else 'generated' for x in items))\nfor x in items[:4]: print(x['id'],str(x['completion'])[:180])\nprint('files tf paired',open('tf_paired_ids.json').read()[:500])\n",
+ "py_run": 24,
+ "turn": 33
+}

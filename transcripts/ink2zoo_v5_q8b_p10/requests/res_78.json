@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "aaf526a053325cf207a372fe zh-tw context_academic mean\n{\n  \"status\": \"solved\",\n  \"answer\": {\n    \"mean\": \"18.36734693877551\"\n  },\n  \"facts\": {\n    \"a\": 817,\n    \"b\": 5,\n    \"weight_a\": 45,\n    \"weight_b\": 2\n  },\n  \"explanation\": \"??????????? (a * weight_a + b * weight_b) / (weight_a + weight_b)??? a=817?b=5?weight_a=45?weight_b=2????????? (817 * 45 + 5 * 2) / (45 + 2) = 36765 / 47 = 18.36734693877551?\"\n}\n====\neebe0977059ad872c046c6ff ca context_academic product\n{\n  \"status\": \"solved\",\n  \"answer\": {\n    \"x\": \"739\",\n    \"y\": \"739\",\n    \"maximum\": \"546041\"\n  },\n  \"facts\": {\n    \"total\": \"1478\",\n    \"domain\": \"nonnegative\"\n  },\n  \"explanation\": \"El problema consisteix a maximitzar la funci? x*x*y subjecte a la restricci? x + y = 1478 amb x, y ? 0. Substituint y = 1478 - x a la funci?, es pot maximitzar la funci? f(x) = x^2 * (1478 - x). Derivant i resolent, s'obt? que el m?xim es produeix quan x = y = 739, i el valor m?xim ?s 546041.\"\n}\n====\n",
+ "seconds": 0.6
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import os\nprint(os.getcwd())\nfor root, dirs, files in os.walk('$WSP_ROOT'):\n    if 'notes.md' in files:\n        print(os.path.join(root, 'notes.md'))\n    # limit depth\n    if root.count('/') > 8:\n        dirs[:] = []\n",
+ "py_run": 51,
+ "turn": 128
+}

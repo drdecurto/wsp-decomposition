@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Setup check: look at notes, practice stats, zoo info\nimport os, json\nW='runs/cc_opus55_zoo_q8b_p10/work'\nprint(os.listdir(W))\nif os.path.exists(W+'/notes.md'): print(open(W+'/notes.md').read()[:3000])\nst=json.load(open('$WSP_ROOT/wsp/practice/stats.json'))\nprint(json.dumps(st)[:1500])\nfor a in ADAPTERS: print(a, ZOO_INFO[a]['description'][:200])\n",
+ "py_run": 1,
+ "turn": 1
+}

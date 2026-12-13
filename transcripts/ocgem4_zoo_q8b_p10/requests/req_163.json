@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: Inspect the boundary view across all 6 families in practice.jsonl to see what status each family has in the boundary view and other views.\nby_fam_view_status = defaultdict(Counter)\nfor gid, g in gold_map.items():\n    gold_obj = json.loads(g[\"gold_response\"])\n    by_fam_view_status[(g[\"family\"], g[\"view\"])][gold_obj[\"status\"]] += 1\n\nfor (fam, v), cnts in sorted(by_fam_view_status.items()):\n    if v in [\"base\", \"boundary\", \"counterfactual\"]:\n        print(f\"  {fam:10s} | {v:15s} -> {dict(cnts)}\")\n",
+ "py_run": 161,
+ "turn": 167
+}

@@ -1,0 +1,40 @@
+Output of your code (Python run 50 of 300, 0.9 s):
+==========================================================================================
+item 1 class=slash family=rate lang=ar
+COMPLETION (truncated prefix): '{"answer":{"speed_kmh":"884'
+GOLD value region: {"answer":{"speed_kmh":"884/5"},"explanation":"???? ??????? ?? ???????? ??????? ????????.","facts":{"distance_km":"8840"
+n=257 C=10 P=247
+last 8 completion tokens: ['":{"', 'speed', '_k', 'mh', '":"', '8', '8', '4']
+topk rows near end:
+  row t=253 (comp_tok[6]='":"') predicts -> [('8', -0.0), ('.', -16.5), ('9', -20.38), ('7', -21.38), ('6', -21.5)]
+  row t=254 (comp_tok[7]='8') predicts -> [('4', -0.0), ('.', -10.75), ('0', -21.63), ('3', -23.0), ('8', -24.13)]
+  row t=255 (comp_tok[8]='8') predicts -> [('0', 0.0), ('.', -24.25), ('/', -25.25), ('4', -29.88), ('5', -32.12)]
+  row t=256 (comp_tok[9]='4') predicts -> [('\n\n', -0.0), ('\n', -12.88), ('', -15.88), ('.', -19.25), ('\n\n\n', -21.0)]
+  row t=257 (comp_tok[10]='<next>') predicts -> []
+==========================================================================================
+item 3 class=slash family=rate lang=zh-tw
+COMPLETION (truncated prefix): '{"answer":{"speed_kmh":"5315'
+GOLD value region: {"answer":{"speed_kmh":"5315/9"},"explanation":"??????????????","facts":{"distance_km":"10630","duration_h":"18"},"statu
+n=231 C=11 P=220
+last 8 completion tokens: ['speed', '_k', 'mh', '":"', '5', '3', '1', '5']
+topk rows near end:
+  row t=227 (comp_tok[7]='5') predicts -> [('5', -0.0), ('7', -15.25), ('3', -15.75), ('0', -16.25), ('9', -16.5)]
+  row t=228 (comp_tok[8]='3') predicts -> [('5', -0.0), ('0', -8.5), ('2', -8.75), ('3', -9.0), ('1', -9.25)]
+  row t=229 (comp_tok[9]='1') predicts -> [('/', -0.0), ('\\/', -14.5), ('0', -15.5), ('3', -16.75), ('6', -16.88)]
+  row t=230 (comp_tok[10]='5') predicts -> [('\n', -0.58), ('\n\n', -0.83), ('/', -7.2), ('', -10.95), ('\r\n', -13.58)]
+  row t=231 (comp_tok[11]='<next>') predicts -> []
+==========================================================================================
+item 0 class=slash family=energy lang=de
+COMPLETION (truncated prefix): '{"answer":{"hours":"5952'
+GOLD value region: {"answer":{"hours":"5952/25"},"explanation":"Das Ergebnis folgt aus den angegebenen Daten und Nebenbedingungen.","facts"
+n=264 C=9 P=255
+last 8 completion tokens: ['answer', '":{"', 'hours', '":"', '5', '9', '5', '2']
+topk rows near end:
+  row t=260 (comp_tok[5]='5') predicts -> [('.', -0.47), ('5', -0.97), ('4', -11.35), ('6', -12.6), (',', -12.72)]
+  row t=261 (comp_tok[6]='9') predicts -> [('2', -0.47), ('.', -0.97), ('1', -15.72), ('6', -16.97), ('4', -17.97)]
+  row t=262 (comp_tok[7]='5') predicts -> [('"},"', -0.02), ('/', -4.27), ('0', -5.52), ('","', -6.9), ('"},{"', -7.4)]
+  row t=263 (comp_tok[8]='2') predicts -> [('\n\n', -0.0), ('\n', -6.5), ('', -13.25), ('.', -13.75), (',', -15.38)]
+  row t=264 (comp_tok[9]='<next>') predicts -> []
+
+
+[forward passes used: 4 of 10; Python runs used: 50 of 300]

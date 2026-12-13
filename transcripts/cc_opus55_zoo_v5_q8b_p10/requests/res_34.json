@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "21671 Counter({'train': 21671}) Counter({'rate': 3978, 'energy': 3861, 'affine': 3536, 'mean': 3432, 'variance': 3432, 'product': 3432})\nenergy en expansion | gold {'hours': '160/9'} | resp {'hours': '5.555555555555555'}\nenergy en context_business | gold {'hours': '836/3'} | resp {'hours': '174.16666666666666'}\nproduct es context_academic | gold {'maximum': '85015732', 'x': '554', 'y': '277'} | resp {'x': '415.5', 'y': '415.5', 'maximum': '172690.5'}\nrate eu expansion | gold {'speed_kmh': '5315/9'} | resp {'speed_kmh': 590.56}\nenergy eu base | gold {'hours': '865/4'} | resp {'hours': 107.625}\nenergy zh-tw paraphrase | gold {'hours': '160/9'} | resp {'hours': '100/3'}\n",
+ "seconds": 0.6
+}

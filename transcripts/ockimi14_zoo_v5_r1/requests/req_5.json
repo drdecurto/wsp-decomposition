@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Diagnose original failures by family/status and inspect representative answers and token patterns.\ng=[json.loads(x) for x in open(work+'/gen_1.jsonl')]\nprint('keys',g[0].keys());print(json.dumps(g[0],ensure_ascii=False)[:2500])\nbyid={r['id']:r for r in rows}\ndef short(s,n=240): return s.replace('\\n',' ')[:n]\nfor fam in sorted(set(r['family'] for r in sel)):\n gg=[x for x in g if byid[x['id']]['family']==fam]\n print('\\nFAMILY',fam,'correct',sum(x.get('correct',False) for x in gg),'n',len(gg))\n for x in gg[:2]:\n  r=byid[x['id']]; print('view',r['view'],'Q',short(r['prompt'][1]['content'],180));print('OUT',short(x.get('text',x.get('completion','')),500));print('GOLD',short(r['gold_response'],400));print('grade',{k:v for k,v in x.items() if k not in ['text','completion','id']})\nprint('\\nJSON examples all fields',json.dumps(g[1],ensure_ascii=False)[:1800])\n",
+ "py_run": 4,
+ "turn": 5
+}

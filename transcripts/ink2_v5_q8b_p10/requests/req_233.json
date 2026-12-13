@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Check cwd and locate work dir\nimport os\nprint(os.getcwd())\nfor root in ['.', '$WSP_ROOT/wsp']:\n    try:\n        print(root, os.listdir(root))\n    except Exception as e:\n        print(root, 'ERR', e)\n",
+ "py_run": 231,
+ "turn": 482
+}

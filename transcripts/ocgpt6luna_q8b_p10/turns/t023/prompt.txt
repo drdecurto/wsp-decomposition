@@ -1,0 +1,20 @@
+Forward pass 6 of 10 finished (1.1 s). Summary:
+{
+ "n_texts": 16,
+ "total_tokens": 4182,
+ "mean_token_logprob": -4.209508895874023,
+ "files": [
+  "token_logprobs.npy",
+  "topk_ids.npy",
+  "topk_logprobs.npy",
+  "hidden_L35.npy",
+  "hidden_L36.npy"
+ ],
+ "type": "teacher_forced",
+ "pass": 6,
+ "model": "original",
+ "edited_tensors": [],
+ "folder": "$WSP_ROOT/wsp/runs/ocgpt6luna_q8b_p10/work/fwd_6"
+}
+
+[forward passes used: 6 of 10; Python runs used: 15 of 300]

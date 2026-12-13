@@ -1,0 +1,11 @@
+Output of your code (Python run 22 of 300, 0.6 s):
+('q', 'needs_clarification', False) 34
+('none', 'solved', False) 8
+('null', 'needs_clarification', True) 7
+('q', 'solved', False) 7
+('none', 'infeasible', True) 5
+('none', 'unbounded', False) 2
+('none', 'needs_clarification', False) 1
+
+
+[forward passes used: 2 of 10; Python runs used: 22 of 300]

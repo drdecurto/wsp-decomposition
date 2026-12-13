@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Read the system message contract and count wrong_facts categories precisely\nimport json, collections\nwd = '$WSP_ROOT/wsp/runs/ink2_v5_q8b_p10/work'\nrows = [json.loads(l) for l in open('$WSP_ROOT/wsp/practice_v2/practice.jsonl')]\nd = rows[0]\nfor m in d['prompt']:\n    print(m['role'].upper(), ':', m['content'][:1500])\n    print('---')\n",
+ "py_run": 194,
+ "turn": 415
+}

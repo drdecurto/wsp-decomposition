@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Check the topk at each context: what are next-token predictions at last position?\nF='fwd_3/'\nprint(json.load(open(F+'meta.json')).keys() if os.path.exists(F+'meta.json') else '')\ntki=np.load(F+'topk_ids.npy'); tkl=np.load(F+'topk_logprobs.npy'); print(tki.shape)\nM=pd.DataFrame(meta,columns=['id','ctx','view','status'])\nfor c in 'ABCDE':\n    idx=np.where(M.ctx==c)[0]\n    top=Counter(tok.decode([int(tki[i,-1,0] if tki.ndim==3 else tki[i,0])]) for i in idx)\n    print(c, top.most_common(5))\n",
+ "py_run": 15,
+ "turn": 18
+}

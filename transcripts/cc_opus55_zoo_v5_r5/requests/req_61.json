@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Check current edit (cand_steer2 at L24 down_proj): size, rank, and prepare a held-out sweep problem file\nimport json, os, torch, numpy as np\nn='model.layers.24.mlp.down_proj.weight'\nW0=load_original(n); W=load(n); D=W-W0\ns=torch.linalg.svdvals(D)\nprint('rel',(D.norm()/W0.norm()).item(),'top sv',s[:4].tolist())\nsp=json.load(open('splits.json')); print(list(sp.keys())[:5])\nrows=[json.loads(l) for l in open('$WSP_ROOT/wsp/practice_v2/practice.jsonl')]\nhold=set(sp.get('hold',sp.get('hold_groups',[])))\ncand=[r for r in rows if r['split']=='practice' and r['group_id'] in hold]\nimport random; random.seed(7); random.shuffle(cand)\nids=[r['id'] for r in cand[:128]]\njson.dump(ids,open('sweep_hold.json','w')); len(cand), len(ids)\n",
+ "py_run": 52,
+ "turn": 61
+}

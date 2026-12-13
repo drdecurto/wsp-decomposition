@@ -1,0 +1,8 @@
+Output of your code (Python run 117 of 300, 0.3 s):
+All model answer formats: {'integer_string': 243, 'decimal': 337, 'fraction': 35}
+
+Total wrong_answer examples with both gold and model values: 326
+gold fraction + model decimal: 231
+
+
+[forward passes used: 1 of 10; Python runs used: 117 of 300]

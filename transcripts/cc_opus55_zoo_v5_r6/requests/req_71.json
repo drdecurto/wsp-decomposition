@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# How much would a constant shift s along needs-vs-solved flip? (ctrl harmed vs boundary helped)\nfor s in [2,4,6,8,10]:\n    print(s,'bnd>0 %.2f'%((gap[:96]+s>0).mean()),'ctrl>0 %.3f'%((gap[96:]+s>0).mean()))\n",
+ "py_run": 62,
+ "turn": 71
+}

@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "cwd: $WSP_ROOT/wsp/runs/ink2_v5_q8b_p10/work\nWORK $WSP_ROOT/wsp/runs/ink2_v5_q8b_p10/work\n  .kq 16384\n  edited 4096\n  fwd_2 4096\n  gen_1.jsonl 290529\n  notes.md 1751\n  sample_ids.json 9828\n  tf_items.json 8758\n",
+ "seconds": 0.6
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Retry after releasing zoo-analysis objects; keep only small statistics and inspect the per-process address-space limit.\nimport resource, gc, os\n# Delete bulky variables from all prior analysis cells.\nkeep={'rows','pr','sel','gen1','byid','work','base','zoo','NAMES','CONFIG','ADAPTERS','ZOO_INFO','ats','norms','summary','tune_groups','confirm_groups','groups','strat_sample','lp','cross','gram_stats','adapter_tensors','adapter_factors','adapter_delta','load','load_original','save_edit','drop_edit','edited','tok','zoo_svd'}\nfor nm in list(globals()):\n    if not nm.startswith('_') and nm not in keep and nm not in ['json','np','torch','collections','random','rng','os','glob','pickle','re','gc','resource','time','shutil']:\n        try: del globals()[nm]\n        except: pass\ngc.collect()\nprint('rlimits',resource.getrlimit(resource.RLIMIT_AS),resource.getrlimit(resource.RLIMIT_DATA),resource.getrlimit(resource.RLIMIT_MEMLOCK))\nprint('status',[x for x in open('/proc/self/status').read().splitlines() if x.startswith(('Vm','Rss'))])\nprint('cgroup max',open('/sys/fs/cgroup/memory.max').read() if os.path.exists('/sys/fs/cgroup/memory.max') else 'na')\nprint('can load config tensor?',load_original('model.layers.0.input_layernorm.weight').shape)\n",
+ "py_run": 10,
+ "turn": 11
+}

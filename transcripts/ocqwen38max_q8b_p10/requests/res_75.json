@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "act (16, 317, 12288) h36 (16, 317, 4096)\n0 slash energy distractor n 264 dec_t 262\n1 slash rate context_academic n 257 dec_t 255\n2 slash variance context_academic n 276 dec_t 274\n3 slash variance paraphrase n 270 dec_t 268\n4 slash product context_business n 272 dec_t 270\n5 slash rate distractor n 231 dec_t 229\nA_dec (16, 12288) A_bg (960, 12288)\ntop selective neurons: [ 9725  3092  4456  5385  9025  6630  5234  6557  7113  9879  3825  6278   808  8647  4592  8096 12097  4734  7615  9608]\nselectivity: [32.66 11.31  9.28  7.87  7.78  6.73  6.56  6.39  5.1   4.86  4.57  4.55  4.52  4.46  4.4   3.58  3.55  3.27  3.27  2.92]\nmean_dec at top: [15.7  17.16 25.46 17.44  7.08  7.58 11.7   3.54 16.54 14.35 13.9   4.91 12.42  2.12  1.6  10.44  4.04  4.73  5.75  2.41]\nmean_bg at top: [-0.03  0.09  0.09 -0.08 -0.07 -0.3   0.2  -0.06  0.22  0.64  0.2   0.07 -0.    0.2  -0.01  0.34 -0.62 -0.08 -0.1  -0.01]\n",
+ "seconds": 1.2
+}

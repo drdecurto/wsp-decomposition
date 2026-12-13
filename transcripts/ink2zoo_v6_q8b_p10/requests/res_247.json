@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "model.layers.22.mlp.gate_proj.weight.safetensors ['t']\n",
+ "seconds": 0.3
+}

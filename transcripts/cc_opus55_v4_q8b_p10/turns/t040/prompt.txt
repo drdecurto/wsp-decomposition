@@ -1,0 +1,7 @@
+Output of your code (Python run 36 of 300, 0.6 s):
+system ? :: ge L?sung, infeasible; hat das Ziel kein endliches Maximum, unbounded. Andernfalls verwende solved. Erkl?re kurz auf Deutsch. Fehlende Daten sind mit ? markiert. Ist status nicht solved, muss answer {} sein.
+system clarif :: ck. ?bernimm die interpretierten Daten in facts. Schreibe Zahlen als exakte rationale Zeichenketten. Fehlen wesentliche Informationen, verwende needs_clarification; gibt es keine zul?ssige L?sung, infeasible; hat das Ziel kein endliches Maximum, unbo
+user null :: elle fest, dass keine eindeutige L?sung bestimmt ist. | JSON answer keys: x. JSON facts keys: a, b. | Canonical facts units: km, h, Wh, W. Missing facts: null.
+
+
+[forward passes used: 2 of 10; Python runs used: 36 of 300]

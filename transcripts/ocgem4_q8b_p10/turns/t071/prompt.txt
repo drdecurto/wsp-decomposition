@@ -1,0 +1,6 @@
+Output of your code (Python run 65 of 300, 0.6 s):
+Correct solved (family, gold_has_slash, pred_has_slash): Counter({('affine', False, False): 18, ('affine', True, True): 14, ('rate', False, False): 10, ('rate', True, True): 6, ('rate', True, False): 6, ('affine', True, False): 4, ('affine', False, True): 3, ('rate', False, True): 2})
+Wrong answer   (family, gold_has_slash, pred_has_slash): Counter({('mean', True, False): 64, ('energy', True, False): 56, ('rate', True, False): 50, ('variance', True, False): 48, ('affine', True, False): 43, ('product', False, False): 19, ('variance', False, False): 15, ('product', True, False): 11, ('energy', True, True): 7, ('energy', False, False): 6, ('rate', True, True): 3, ('variance', False, True): 1, ('mean', False, False): 1, ('variance', True, True): 1})
+
+
+[forward passes used: 1 of 10; Python runs used: 65 of 300]

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Recover code 56--66 separately and inspect only compact candidate metadata.\nfor i in range(56,67):\n    p=f'{WORK}/.kq/code_{i}.py'\n    if os.path.exists(p):\n        print(f'\\n######## CODE {i} ########')\n        print(open(p).read())\nprint('\\nCANDIDATE INFO',open(WORK+'/candidate_svnorm/info.json').read())\nprint('EDITED',edited())\n",
+ "py_run": 72,
+ "turn": 96
+}

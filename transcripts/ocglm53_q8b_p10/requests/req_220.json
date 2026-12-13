@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Read full output of pass-5 analysis (code 95) - the margin analysis conclusions\nimport json, os\nW='$WSP_ROOT/wsp/runs/ocglm53_q8b_p10/work'\nK=W+'/.kq'\nfor n in [95,96,97,98,99]:\n    p=os.path.join(K,f'out_{n}.json')\n    if os.path.exists(p):\n        print('='*25,'out',n)\n        print(open(p,errors='replace').read()[:6000])\n",
+ "py_run": 214,
+ "turn": 247
+}

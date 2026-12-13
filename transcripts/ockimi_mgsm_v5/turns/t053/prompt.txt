@@ -1,0 +1,6 @@
+Output of your code (Python run 40 of 300, 0.3 s):
+sizes 48 52 46 total 128 Counter({'ru': 76, 'sw': 8, 'te': 8, 'bn': 5, 'en': 5, 'es': 5, 'th': 5, 'de': 4, 'fr': 4, 'ja': 4, 'zh': 4}) Counter({'transfer': 100, 'practice': 28})
+practice residual included 6 transfer n 100
+
+
+[forward passes used: 7 of 10; Python runs used: 40 of 300]

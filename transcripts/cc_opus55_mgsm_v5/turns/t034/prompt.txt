@@ -1,0 +1,10 @@
+Output of your code (Python run 30 of 300, 0.6 s):
+$WSP_ROOT/wsp/runs/cc_opus55_mgsm_v5/work ['.kq', 'diag_ids.json', 'edited', 'fwd_2', 'fwd_3', 'gen_1.jsonl', 'notes.md', 'tf1_items.json', 'tf1_meta.json', 'tf3_meta.json', 'tf3_texts.json']
+# Notes
+- diag set: practice items 0-45 (506 rows) in diag_ids.json; held-out confirm: items 46-99.
+
+gen_1.jsonl 506 ['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens', 'response']
+None
+
+
+[forward passes used: 3 of 10; Python runs used: 30 of 300]

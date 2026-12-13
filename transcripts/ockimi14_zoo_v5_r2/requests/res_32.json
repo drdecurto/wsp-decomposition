@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "cwd $WSP_ROOT/wsp/runs/ockimi14_zoo_v5_r2/work\ncwd files ['gen_2_s2.jsonl', 'group_splits.json', 'gen_2_original.jsonl', 'recipe_align.pkl', 'tune128_ids.json', 'gen_2_s4.jsonl', 'notes.md', 'baseline_ids.json', 'gen_2_s0.5.jsonl', 'baseline_problems.json', '.kq', 'confirm256_ids.json', 'zoo_svd.pt', 'gen_2_s1.jsonl', 'edited', 'gen_2_s3.jsonl', 'zoo_stats.pkl', 'gen_1.jsonl', 'rank1_spec.pt']\n$WSP_ROOT/runs/ockimi14_zoo_v5_r2/work False\n$WSP_ROOT/wsp/runs/ockimi14_zoo_v5_r2/work True\nruns/ockimi14_zoo_v5_r2/work False\nwork matches []\nglobals ['NAMES', 'CONFIG', 'ADAPTERS', 'ZOO_INFO', 'load', 'edited']\n",
+ "seconds": 0.6
+}

@@ -1,0 +1,12 @@
+Output of your code (Python run 294 of 300, 5.7 s):
+22.mlp.gate_proj md_norm 0.814 cur-a1_norm 2.441 ratio 3.0
+25.mlp.gate_proj md_norm 0.777 cur-a1_norm 2.332 ratio 3.0
+29.mlp.gate_proj md_norm 0.827 cur-a1_norm 2.483 ratio 3.001
+30.mlp.gate_proj md_norm 0.848 cur-a1_norm 2.545 ratio 3.001
+34.mlp.gate_proj md_norm 0.818 cur-a1_norm 2.455 ratio 3.0
+34.mlp.up_proj md_norm 0.825 cur-a1_norm 2.475 ratio 3.0
+35.mlp.gate_proj md_norm 0.902 cur-a1_norm 2.707 ratio 3.001
+35.mlp.up_proj md_norm 0.833 cur-a1_norm 2.5 ratio 3.001
+
+
+[forward passes used: 3 of 10; Python runs used: 294 of 300]

@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "gen_2_s1.jsonl n= 100 acc= 0.16 fail= {'wrong_answer': 64, None: 16, 'wrong_facts': 14, 'wrong_status': 6}\n<class 'dict'>\n35.mlp.gate_proj (12288, 4096)\n35.mlp.up_proj (12288, 4096)\n34.mlp.up_proj (12288, 4096)\n30.mlp.gate_proj (12288, 4096)\n34.mlp.gate_proj (12288, 4096)\n22.mlp.gate_proj (12288, 4096)\n29.mlp.gate_proj (12288, 4096)\n25.mlp.gate_proj (12288, 4096)\n",
+ "seconds": 0.9
+}

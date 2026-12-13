@@ -1,0 +1,1 @@
+The remaining ambiguity is the exact gating statistic for E2: the report says the edit is scaled by the usual answer-position activation pattern. I’ll test the natural rank-1 implementation—mean prompt-induced output direction times the mean normalized input activation—rather than an ungated output-direction edit.

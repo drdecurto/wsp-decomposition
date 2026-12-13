@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: the effective mechanism is derivation-first JSON (explanation carries arithmetic before answer); check gold styles and s3 flips to confirm.\nimport json, collections\nwork=\"$WSP_ROOT/wsp/runs/ocqwen38max_zoo_q8b_p10/work\"\nprac={}\nwith open(\"$WSP_ROOT/wsp/practice/practice.jsonl\") as f:\n    for line in f:\n        r=json.loads(line); prac[r[\"id\"]]=r\n\n# gold response style per family\nseen=set()\nfor r in prac.values():\n    k=(r[\"family\"], r[\"language\"])\n    if r[\"family\"] in (\"mean\",\"product\",\"variance\",\"energy\") and r[\"family\"] not in seen and r[\"language\"]==\"en\":\n        seen.add(r[\"family\"])\n        print(\"=\"*70); print(r[\"family\"], r[\"view\"])\n        print(\"GOLD:\", r[\"gold_response\"][:500])\n        if len(seen)==4: break\n",
+ "py_run": 96,
+ "turn": 102
+}

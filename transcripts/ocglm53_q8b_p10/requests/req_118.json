@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: outputs 90-113 hold the most recent (and most advanced) state: localization and candidate edits.\nimport os\nW='$WSP_ROOT/wsp/runs/ocglm53_q8b_p10/work'\nfor i in range(90, 115):\n    p=f'{W}/.kq/out_{i}.json'\n    if not os.path.exists(p): continue\n    s=open(p).read()\n    print(f'-- out_{i} ({len(s)}B):', s[:400].replace('\\\\n',' | '))\n",
+ "py_run": 113,
+ "turn": 128
+}

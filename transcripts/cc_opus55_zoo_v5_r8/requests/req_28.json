@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# DLA: which layers' MLP outputs (and which neurons) push ' \"?' over ' null' at M positions\ngN=load_original('model.norm.weight'); WU=load_original('lm_head.weight')\ndvec=(WU[QQ]-WU[NULL])*gN   # direction in residual (pre-norm) favouring \"? over null\nh36=np.load(f'{fd}/hidden_L36.npy'); print(h36.shape)\nrms=np.sqrt((h36**2).mean(1)+1e-6)\nmM=cls=='M'; mP=cls=='P'\nprint('total logit diff check M', ((torch.tensor(h36[mM])@dvec).numpy()/rms[mM]).mean(), 'vs observed', (lqq-lnull)[mM].mean())\nL_mlp=[18,20,22,24,26,27,28,29,30,31,32,33,34,35]\nneur={}\nfor L in L_mlp:\n    a=torch.tensor(np.load(f'{fd}/mlp_act_L{L}.npy'))\n    Wd=load_original(f'model.layers.{L}.mlp.down_proj.weight')\n    wn=(dvec@Wd)  # per neuron write onto dvec\n    contrib=(a*wn)/torch.tensor(rms)[:,None]   # n x 12288\n    cM=contrib[mM].mean(0); cP=contrib[mP].mean(0)\n    neur[L]=(cM,cP,wn)\n    top=torch.topk(cM,5)\n    print(L,'mlp M %.2f P %.2f'%(cM.sum(),cP.sum()),'top neurons',[(int(i),round(float(v),2)) for v,i in zip(top.values,top.indices)])\n    del Wd\n",
+ "py_run": 26,
+ "turn": 28
+}

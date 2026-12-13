@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Explore filesystem layout and confirm work folder path\nimport os\nbase = '$WSP_ROOT'\nfor root, dirs, files in os.walk(base):\n    depth = root.replace(base, '').count('/')\n    if depth <= 2:\n        print(root, '| dirs:', dirs[:8], '| files:', files[:8])\n    if root == base:\n        continue\n    # don't descend too deep\n    dirs[:] = dirs if depth < 2 else []\n",
+ "py_run": 33,
+ "turn": 120
+}

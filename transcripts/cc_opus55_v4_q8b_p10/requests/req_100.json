@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Recompute value direction stratified by language x family (remove family confound); compare to d28\nstrata=(M.lang+'|'+M.fam).values\ndef strat_diff2(X):\n    num=0;den=0\n    for s in np.unique(strata):\n        idx=strata==s; yy=y[idx]\n        if yy.sum()<1 or (1-yy).sum()<1: continue\n        w=min(yy.sum(),(1-yy).sum()); num=num+w*(X[idx][yy==1].mean(0)-X[idx][yy==0].mean(0)); den+=w\n    return num/den, den\nd28b,den=strat_diff2(H[28]); print('pairs weight',den, '|d|',np.linalg.norm(d28b).round(1),'cos with d28',round(float(d28b@d28/np.linalg.norm(d28b)/np.linalg.norm(d28)),3))\n# within-stratum AUC of projection (in-sample, sanity)\npr=X@d28b; aucs=[roc_auc_score(y[strata==s],pr[strata==s]) for s in np.unique(strata) if 0<y[strata==s].sum()<(strata==s).sum()]\nprint(np.round(aucs,2))\n",
+ "py_run": 93,
+ "turn": 101
+}

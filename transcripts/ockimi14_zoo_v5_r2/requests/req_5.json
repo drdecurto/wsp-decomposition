@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Summarize exact baseline error signatures and inspect representative responses (response, not text).\nprint('failures',collections.Counter(g['failure'] for g in gen1))\nprint('by family', {f:(sum(g['correct'] for g in gen1 if g['family']==f),sum(g['family']==f for g in gen1)) for f in sorted(set(g['family'] for g in gen1))})\nprint('by failure/family',collections.Counter((g['failure'],g['family']) for g in gen1 if not g['correct']))\nfor fail in ['wrong_answer','wrong_facts','wrong_status','invalid_json','cut_at_max_tokens']:\n    print('\\n###',fail)\n    for g in [x for x in gen1 if x['failure']==fail][:5]:\n        r=byid[g['id']]\n        print(r['id'],r['family'],r['language'],r['view'],'world',r['world'])\n        print('GOLD',str(r['gold_response'])[:280]);print('OUT',g['response'][:550].replace('\\n',' '))\nprint('\\nCorrect examples')\nfor g in [x for x in gen1 if x['correct']][:3]: print(g['family'],g['response'][:400].replace('\\n',' '))\n",
+ "py_run": 4,
+ "turn": 5
+}

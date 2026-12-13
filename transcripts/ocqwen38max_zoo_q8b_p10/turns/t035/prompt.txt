@@ -1,0 +1,10 @@
+Output of your code (Python run 32 of 300, 0.3 s):
+jsonl count: 5
+gen_1.jsonl 338221
+gen_2_original.jsonl 81921
+gen_2_s1.jsonl 81763
+gen_2_s2.jsonl 80980
+gen_2_s4.jsonl 82887
+
+
+[forward passes used: 2 of 10; Python runs used: 32 of 300]

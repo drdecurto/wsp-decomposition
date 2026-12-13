@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Find the work dir path (cwd differs)\nimport glob\nprint(os.getcwd())\nc=[p for p in glob.glob('$WSP_ROOT/**/cc_opus55_zoo_v5_r7/work',recursive=False)]\nprint(c, [k for k in globals() if k.isupper() or 'W' in k][:30])\n",
+ "py_run": 55,
+ "turn": 62
+}

@@ -1,0 +1,28 @@
+Output of your code (Python run 13 of 300, 0.6 s):
+              pA  pOt   pB
+lang kind                 
+bn   Answer  0.0  0.0  0.0
+de   Answer  0.0  0.0  0.0
+     bold    0.0  0.0  0.0
+en   Answer  0.0  0.0  0.0
+     bold    0.0  0.0  0.0
+es   Answer  0.0  0.0  0.0
+fr   Answer  0.0  0.0  0.0
+ja   Answer  0.0  0.0  0.0
+ru   Answer  0.0  0.0  0.0
+     bold    0.0  0.0  0.0
+     other   0.0  0.0  0.0
+sw   Answer  0.0  0.0  0.0
+     bold    0.0  0.0  0.0
+te   Answer  0.0  0.0  0.0
+th   Answer  0.0  0.0  0.0
+zh   Answer  0.0  0.0  0.0
+     bold    0.0  0.0  0.0
+     other   0.0  0.0  0.0
+lang   bn   de   en   es   fr   ja   ru   sw   te   th   zh
+pA    0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0
+pOt   0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0
+pB    0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0
+
+
+[forward passes used: 2 of 10; Python runs used: 13 of 300]

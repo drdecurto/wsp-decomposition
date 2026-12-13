@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "tune128 128 unique groups 100 baseline 0.140625\nCounter({'energy': 22, 'rate': 22, 'mean': 21, 'variance': 21, 'product': 21, 'affine': 21}) Counter({'distractor': 17, 'context_business': 16, 'boundary': 14, 'paraphrase': 14, 'context_academic': 14, 'base': 14, 'expansion': 13, 'units': 13, 'counterfactual': 13})\nedited 8\n",
+ "seconds": 0.6
+}

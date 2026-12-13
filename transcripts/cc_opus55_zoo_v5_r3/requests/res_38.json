@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "system :: Solve the problem using the stated assumptions. Return only JSON with status, answer, facts, and explanation. Copy the interpreted facts into facts. Use exact rational strings for numbers. If essential information is missing, use needs_clarification; if no feasible solution exists, infeasible; if the objective has no finite maximum, unbounded. Otherwise use solved. Explain briefly in English. Missing fields are shown as ?. For non-solved statuses answer must be {}. \n---\nuser :: Maximize x*x*y subject to x+y=548. Domain: real. nonnegative means x,y>=0; real means unrestricted real x,y. Return x, y and maximum when finite.\nJSON answer keys: x, y, maximum. JSON facts keys: total, domain.\nCanonical facts units: km, h, Wh, W. Missing facts: null. \n---\n",
+ "seconds": 0.6
+}

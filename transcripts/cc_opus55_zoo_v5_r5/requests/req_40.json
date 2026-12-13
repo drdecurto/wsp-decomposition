@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Build pass-5 TF texts: same 256 problems, plain vs derive-suffix prompt, ending at first-key position\nsfx = s[s.index('\\nWrite the \"explanation\"'):]; print(repr(sfx))\ndtexts=[t for t in texts if suf in t]\nptexts=[t.replace(sfx,'') for t in dtexts]\nprint(sum(sfx in t for t in dtexts), sum(suf in t for t in ptexts))\njson.dump(ptexts+dtexts, open('tf5_texts.json','w'))\nlen(ptexts+dtexts)\n",
+ "py_run": 36,
+ "turn": 40
+}

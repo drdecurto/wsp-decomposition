@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Check the split field and set up my evaluation sample\nimport json\nfrom collections import Counter\n\nPATH = \"$WSP_ROOT/wsp/practice/practice.jsonl\"\nrows = []\nwith open(PATH) as f:\n    for line in f:\n        line = line.strip()\n        if not line: continue\n        rows.append(json.loads(line))\n\nprint(\"split values:\", Counter(r[\"split\"] for r in rows))\nprint(\"source values:\", Counter(r[\"source\"] for r in rows))\nprint(\"kind values:\", Counter(r[\"kind\"] for r in rows))\nprint()\n\n# Check relationship between group_id and view/language\nex_g = Counter()\nfor r in rows:\n    ex_g[(r[\"group_id\"], r[\"view\"])] += 1\nprint(\"group_id x view count sample:\", list(ex_g.items())[:5])\nprint()\n\n# How many unique problems per view?\nfor v in [\"base\",\"boundary\",\"paraphrase\",\"counterfactual\"]:\n    problems = [r for r in rows if r[\"view\"]==v]\n    print(f\"view={v}: {len(problems)} rows, {len(set(r['group_id'] for r in problems))} groups\")\n",
+ "py_run": 8,
+ "turn": 15
+}

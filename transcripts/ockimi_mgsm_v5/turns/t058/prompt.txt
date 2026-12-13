@@ -1,0 +1,77 @@
+Forward pass 9 of 10 finished (74.3 s). Summary:
+{
+ "type": "generate",
+ "pass": 9,
+ "edited_tensors": [
+  "model.layers.35.mlp.down_proj.weight"
+ ],
+ "original": {
+  "n": 512,
+  "accuracy": 0.6758,
+  "standard_error": 0.0207,
+  "by_language": {
+   "bn": 0.739,
+   "de": 0.788,
+   "en": 0.78,
+   "es": 0.88,
+   "fr": 0.75,
+   "ja": 0.725,
+   "ru": 0.417,
+   "sw": 0.306,
+   "te": 0.537,
+   "th": 0.826,
+   "zh": 0.674
+  },
+  "by_view": {
+   "base": 0.676
+  },
+  "mean_completion_tokens": 195.1,
+  "share_cut_at_max_tokens": 0.0312,
+  "failures": {
+   "wrong_answer": 115,
+   "cut_at_max_tokens": 16,
+   "no_answer_line": 33,
+   "unparsable_answer": 2
+  },
+  "file": "$WSP_ROOT/wsp/runs/ockimi_mgsm_v5/work/gen_9_original.jsonl"
+ },
+ "edited": {
+  "n": 512,
+  "accuracy": 0.7324,
+  "standard_error": 0.0196,
+  "by_language": {
+   "bn": 0.739,
+   "de": 0.808,
+   "en": 0.84,
+   "es": 0.84,
+   "fr": 0.75,
+   "ja": 0.7,
+   "ru": 0.833,
+   "sw": 0.347,
+   "te": 0.61,
+   "th": 0.848,
+   "zh": 0.717
+  },
+  "by_view": {
+   "base": 0.732
+  },
+  "mean_completion_tokens": 192.1,
+  "share_cut_at_max_tokens": 0.0273,
+  "failures": {
+   "wrong_answer": 120,
+   "cut_at_max_tokens": 14,
+   "no_answer_line": 2,
+   "unparsable_answer": 1
+  },
+  "file": "$WSP_ROOT/wsp/runs/ockimi_mgsm_v5/work/gen_9_edited.jsonl"
+ },
+ "paired": {
+  "n": 512,
+  "difference_edited_minus_original": 0.0566,
+  "standard_error": 0.0123,
+  "wrong_to_right": 35,
+  "right_to_wrong": 6
+ }
+}
+
+[forward passes used: 9 of 10; Python runs used: 42 of 300]

@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "tag vstart_A tail: hink>\n\n{\n  \"status\": \"solved\",\n  \"answer\": {\n    \"x\": \"\nreported top5: [(16, -0.0), (24, -16.25), (17, -18.25), (18, -21.75), (23, -22.25)]\nmine top5   : [(16, -0.001), (24, -6.928), (37018, -8.924), (17, -10.643), (23, -10.889)]\nmatch: False\n",
+ "seconds": 0.9
+}

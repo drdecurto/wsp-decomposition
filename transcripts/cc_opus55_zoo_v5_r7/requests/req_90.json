@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Build sequences and check alignment with fwd_9 token counts\nm9=json.load(open(f'{F9}/meta.json'))\nSEQ9=[]\nfor it in it9:\n    s=tmpl(byid[it['id']]['prompt'], it['completion'])\n    SEQ9.append(tok.encode(s,add_special_tokens=False).ids if isinstance(s,str) else s)\nprint([len(s) for s in SEQ9][:6], m9.get('n_tokens',[])[:6])\nKM=tok.encode(' km',add_special_tokens=False).ids; print(KM)\n",
+ "py_run": 80,
+ "turn": 90
+}

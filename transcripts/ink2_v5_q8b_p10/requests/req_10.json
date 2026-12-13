@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Inspect work folder contents and a few practice rows\nimport json, os\nprint(open('sample_ids.json').read()[:2000])\nprint('edited:', os.listdir('edited'))\nbase = '$WSP_ROOT/wsp/practice_v2/practice.jsonl'\nn=0\nwith open(base) as f:\n    for line in f:\n        r = json.loads(line)\n        if n<2:\n            print(json.dumps({k:(v if k!='prompt' else v) for k,v in r.items()}, ensure_ascii=False)[:1500])\n            print('====')\n        n+=1\nprint('rows', n)\n",
+ "py_run": 10,
+ "turn": 40
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Examine the failure mechanism in gen_1 in detail: why does the original model get 390/512 wrong_answer?\n# Let's inspect a few gen1 rows vs gold_response!\nfor i in range(5):\n    g = gen1[i]\n    ex_row = rows[ids.index(g['id'])] if g['id'] in ids else None\n    print(f\"=== Example {i} ({g['id']}, view={g['view']}, lang={g['language']}, correct={g['correct']}, fail={g.get('failure')}) ===\")\n    print(\"GEN :\", g['text'][:300].replace('\\n', ' '))\n    if ex_row:\n        print(\"GOLD:\", ex_row['gold_response'][:300].replace('\\n', ' '))\n",
+ "py_run": 63,
+ "turn": 68
+}

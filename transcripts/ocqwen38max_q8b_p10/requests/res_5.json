@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "n recs: 512 keys: ['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens', 'response']\n\nid: 723a817c162843e67fa926b1 correct: False\ncompletion: \n\nid: 5ed765c79b7036e9722ba9a4 correct: False\ncompletion: \n\nid: 931828bc96a63167c12a1cf1 correct: False\ncompletion: \n\nid: fbe42fbd80337075905c5b7c correct: True\ncompletion: \n\nid: 94973eb5bc3b484286c9e3c9 correct: False\ncompletion: \n",
+ "seconds": 0.3
+}

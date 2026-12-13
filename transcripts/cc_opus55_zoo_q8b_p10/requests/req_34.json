@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: gen_1 = original baseline (15% acc); gen_2 maybe a prompt variant; summarize failures by view/status\nfor g in ['gen_1.jsonl','gen_2.jsonl']:\n    df=pd.DataFrame([json.loads(l) for l in open(g)])\n    print('==',g,len(df),'acc',df.correct.mean().round(3),'meanTok',df.completion_tokens.mean().round(0))\n    print(df.failure.value_counts().to_dict())\n    print(df.groupby('view').correct.mean().round(2).to_dict())\n    print(df.groupby('family').correct.mean().round(2).to_dict())\nprint(os.listdir('fwd_3')); \nm=[f for f in os.listdir('fwd_3') if f.endswith('.json')]\nfor f in m: print(f, open('fwd_3/'+f).read()[:500])\nprint(open('.kq').read()[:300] if os.path.isfile('.kq') else os.listdir('.kq'))\n",
+ "py_run": 31,
+ "turn": 34
+}

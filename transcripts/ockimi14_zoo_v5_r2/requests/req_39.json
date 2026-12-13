@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Build a dense, held-out teacher-forced benchmark: gold JSON likelihood on 256 confirmation prompts, disjoint from edit selection.\nimport json, os\nids=json.load(open('confirm256_ids.json'))\nrows={}\nwith open('$WSP_ROOT/wsp/practice_v2/practice.jsonl') as f:\n for line in f:\n  x=json.loads(line)\n  if x['id'] in set(ids): rows[x['id']]=x\nitems=[{'id':i,'completion':'gold'} for i in ids]\njson.dump(items,open('confirm256_gold_items.json','w'))\nprint('items',len(items),'missing',len(ids)-len(rows),'groups',len(set(rows[i]['group_id'] for i in rows)))\nprint('views', {v:sum(rows[i]['view']==v for i in rows) for v in sorted(set(x['view'] for x in rows.values()))})\n# Restore the original rank-1 candidate (effective alpha 1) so later saved strengths are explicit.\nspec=torch.load('candidate_l39_rank1_base.pt',weights_only=False)\nfor n in list(edited()): drop_edit(n)\nfor n,d in spec.items(): save_edit(n,load_original(n)+d)\nprint('restored', {n:round(float(d.norm()),4) for n,d in spec.items()})\n",
+ "py_run": 36,
+ "turn": 40
+}

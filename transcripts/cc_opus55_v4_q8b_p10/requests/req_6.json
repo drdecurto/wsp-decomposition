@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Use the sanctioned PRACTICE/WORK/MODEL variables\nprint(PRACTICE, WORK, MODEL, type(ZOO))\nprint(os.listdir(PRACTICE))\n",
+ "py_run": 6,
+ "turn": 6
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import os, json\nnotes = open('runs/ink2_v5_q8b_p10/work/notes.md').read()\nprint(notes[-3000:])\nprint('---files---')\nfor f in os.listdir('runs/ink2_v5_q8b_p10/work'):\n    print(f)\n",
+ "py_run": 50,
+ "turn": 121
+}

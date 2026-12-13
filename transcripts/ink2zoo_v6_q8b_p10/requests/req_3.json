@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json, os\nimport sys\n# look at zoo\nzbase='$WSP_ROOT/wsp/zoo8b'\nprint(os.listdir(zbase))\n",
+ "py_run": 3,
+ "turn": 6
+}

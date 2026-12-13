@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: determine whether current edited tensor equals edit_v3 and decode target/comparison token ids to understand edit.\nimport os, torch, json, numpy as np\nwork='$WSP_ROOT/wsp/runs/ocqwen38max_q8b_p10/work'\nname='model.layers.35.mlp.down_proj.weight'\ncur=load(name)\norig=load_original(name)\nprint('cur shape', cur.shape, 'delta norm', float((cur-orig).norm()))\n\n# compare with saved variants\nfor d in ['edit_v1','edit_v2','edit_v2b','edit_v3']:\n    p=os.path.join(work,d,'model.layers.35.mlp.down_proj.weight.pt')\n    if os.path.exists(p):\n        w=torch.load(p,map_location='cpu')\n        print(d, 'delta norm', float((w-orig).norm()), 'same_as_cur', bool(torch.allclose(w,cur,atol=1e-6)), 'maxdiff', float((w-cur).abs().max()))\n\n# decode ids\nfor tid in [845,82729,330,937,30]:\n    s=tok.decode([tid]) if hasattr(tok,'decode') else None\n    print(tid, repr(s))\n",
+ "py_run": 144,
+ "turn": 158
+}

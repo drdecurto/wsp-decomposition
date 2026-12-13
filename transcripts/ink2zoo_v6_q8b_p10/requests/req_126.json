@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json, collections\nrows = [json.loads(l) for l in open('gen_1.jsonl')]\nwf = [r for r in rows if r.get('failure')=='wrong_facts']\nqs = collections.Counter()\nfor r in wf:\n    try:\n        m = json.loads(r['response'])\n        for k,v in (m.get('facts') or {}).items():\n            if isinstance(v,str) and '?' in v: qs['q']+=1\n            elif v is None: qs['null']+=1\nexcept Exception: pass\nprint(qs)\n# how many wrong_facts are boundary view\nprint(collections.Counter(r['view'] for r in wf))\n# what fraction of boundary rows are wrong_facts or wrong_status\nb = [r for r in rows if r['view']=='boundary']\nprint('boundary', len(b), collections.Counter(r['failure'] for r in b))\n",
+ "py_run": 124,
+ "turn": 145
+}

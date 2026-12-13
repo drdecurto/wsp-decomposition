@@ -1,0 +1,19 @@
+Output of your code (Python run 36 of 300, 0.6 s):
+<class 'list'> 768
+'W. Missing facts: null.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n{\n  "status": "solved",\n  "answer": {\n    "x": "304.66666666666665",\n    "y": "609.3333333333333",\n    "maximum": "1873421333'
+dict_keys([8, 12, 14, 16, 18, 20, 22, 24, 26, 28, 30, 32, 34, 35])
+2688 O 28.67 E -0.46 BG 0.52 |BG|max 7.72 push 17.831093
+2772 O 2.49 E 0.76 BG -0.1 |BG|max 1.16 push 0.017062556
+1700 O 18.05 E -1.94 BG -0.1 |BG|max 17.75 push 0.15456256
+10298 O 36.95 E 5.81 BG 3.19 |BG|max 38.0 push 0.64159185
+8319 O 0.47 E 0.73 BG 0.02 |BG|max 1.09 push -0.00037785652
+10645 O 14.02 E 2.66 BG 0.37 |BG|max 30.38 push 1.7765772
+7820 O 3.82 E -0.75 BG -0.01 |BG|max 3.59 push 0.06656833
+7339 O 0.43 E 0.51 BG 0.04 |BG|max 0.66 push -0.0032436063
+8331 O 0.99 E 0.29 BG 0.12 |BG|max 1.08 push -0.010246568
+7051 O 1.02 E 0.45 BG 0.13 |BG|max 1.4 push -0.023310335
+1208 O 4.65 E 7.76 BG 0.3 |BG|max 7.78 push 0.3182438
+8376 O 4.25 E 4.09 BG 0.26 |BG|max 11.56 push 0.038766053
+
+
+[forward passes used: 3 of 10; Python runs used: 36 of 300]

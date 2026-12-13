@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Release lingering allocations and inspect the virtual-memory limit causing mmap failures.\nimport resource, gc, os, glob\ntry:\n    del factors, dd, stats\nexcept Exception:\n    pass\ngc.collect()\nprint('rlimits', resource.getrlimit(resource.RLIMIT_AS), resource.getrlimit(resource.RLIMIT_DATA))\nprint('malloc arenas/maps', len(open('/proc/self/maps').readlines()))\nprint('smaps rollup', open('/proc/self/smaps_rollup').read()[:1200])\nprint('vars', [(k, str(type(v))) for k,v in list(globals().items()) if not k.startswith('_')][-30:])\n# Empty PyTorch CPU cache if relevant and retry a small factor read.\nB,A,s=adapter_factors('sft14b_mined','model.layers.0.self_attn.q_proj.weight')\nprint('factor retry', B.shape,A.shape,s)\n",
+ "py_run": 10,
+ "turn": 12
+}

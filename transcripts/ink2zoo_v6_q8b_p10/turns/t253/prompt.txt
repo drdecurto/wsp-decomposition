@@ -1,0 +1,14 @@
+Output of your code (Python run 214 of 300, 0.9 s):
+gen_2_s1.jsonl n= 100 acc= 0.16 fail= {'wrong_answer': 64, None: 16, 'wrong_facts': 14, 'wrong_status': 6}
+<class 'dict'>
+35.mlp.gate_proj (12288, 4096)
+35.mlp.up_proj (12288, 4096)
+34.mlp.up_proj (12288, 4096)
+30.mlp.gate_proj (12288, 4096)
+34.mlp.gate_proj (12288, 4096)
+22.mlp.gate_proj (12288, 4096)
+29.mlp.gate_proj (12288, 4096)
+25.mlp.gate_proj (12288, 4096)
+
+
+[forward passes used: 2 of 10; Python runs used: 214 of 300]

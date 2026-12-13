@@ -1,0 +1,10 @@
+{
+ "type": "forward",
+ "spec": {
+  "type": "generate",
+  "model": "both",
+  "problems_file": "practice_ids_128.json"
+ },
+ "pass": 7,
+ "turn": 62
+}

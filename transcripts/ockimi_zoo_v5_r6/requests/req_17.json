@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Inspect teacher-forced arrays and metadata, and derive a robust completion-only score with prompt/completion alignment checks.\nf3=work+'/fwd_3'\nprint(os.listdir(f3))\nprint(open(f3+'/meta.json').read()[:5000])\nlp=np.load(f3+'/token_logprobs.npy')\nprint('shape',lp.shape,'nan',np.isnan(lp).sum(),'row valid min/mean/max',np.nanmin(np.sum(~np.isnan(lp),axis=1)),np.nanmean(np.sum(~np.isnan(lp),axis=1)),np.nanmax(np.sum(~np.isnan(lp),axis=1)))\nprint('first lp finite',lp[0,:20])\n",
+ "py_run": 12,
+ "turn": 17
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Reconstruct the prompt-variant experiment results (A/B/C/D and E/H/F2) from saved outputs\nimport json\nW='$WSP_ROOT/wsp/runs/ocglm53_q8b_p10/work'\nfor i in [69,70,91,92]:\n    s=json.load(open(f'{W}/.kq/out_{i}.json'))['out']\n    print(f'===== out_{i} ====='); print(s[:2100]); print()\n",
+ "py_run": 115,
+ "turn": 130
+}

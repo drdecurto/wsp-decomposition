@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "views: Counter({'base': 3120, 'paraphrase': 3120, 'distractor': 3120, 'counterfactual': 3120, 'boundary': 3120, 'context_academic': 3120, 'context_business': 3120, 'expansion': 3120, 'units': 871})\nfamilies: Counter({'rate': 3978, 'energy': 3861, 'affine': 3536, 'mean': 3432, 'variance': 3432, 'product': 3432, 'workrate': 1456, 'rectangle': 1352, 'system': 1352})\n21671\nnull gold facts by view: Counter({'boundary': 1729})\ntotal gold facts by view: Counter({'base': 7345, 'paraphrase': 7345, 'distractor': 7345, 'counterfactual': 7345, 'boundary': 7345, 'context_academic': 7345, 'context_business': 7345, 'expansion': 7345, 'units': 2171})\n",
+ "seconds": 1.2
+}

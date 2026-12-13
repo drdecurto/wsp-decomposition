@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "0.1 AUC 0.984\n1 AUC 0.989\n10 AUC 0.991\ngroup AUC 0.995\ncos means 0.8109372686680462\n",
+ "seconds": 2.1
+}

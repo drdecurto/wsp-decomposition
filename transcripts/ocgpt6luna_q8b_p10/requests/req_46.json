@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: the edit helper's failure is caused by a shadowed notebook global; inspect the helper implementation and saved edit files to remove only this unsupported change.\nimport os\nprint(\"edited binding type:\",type(edited))\nprint(\"drop_edit globals:\",{k:type(v).__name__ for k,v in drop_edit.__globals__.items() if k in (\"edited\",\"drop_edit\",\"save_edit\")})\nprint(\"edited directory:\",os.listdir(\"edited\"))\nprint(\"drop_edit source:\",drop_edit.__code__.co_names)\n",
+ "py_run": 35,
+ "turn": 49
+}

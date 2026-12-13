@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "4160 520 Counter({'needs_clarification': 351, 'infeasible': 169})\n0.07692307692307693 0.07692307692307693\n351\n",
+ "seconds": 0.6
+}

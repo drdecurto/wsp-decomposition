@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import os\nfor root in [\"$WSP_ROOT/wsp\", \".\"]:\n    if os.path.isdir(root):\n        print(root, os.listdir(root))\n",
+ "py_run": 65,
+ "turn": 324
+}

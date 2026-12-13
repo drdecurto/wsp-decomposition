@@ -1,0 +1,13 @@
+Output of your code (Python run 31 of 300, 0.6 s):
+(514, 351, 20)
+0 ['ex', 'x', ' explanation', 'expl'] 'stant\n<think>\n\n</think>\n\n{\n  "'
+1 ['ex', 'x', 'status', 'expl'] 'stant\n<think>\n\n</think>\n\n{\n  "'
+2 ['ex', 'speed', ' explanation', 'expl'] 'stant\n<think>\n\n</think>\n\n{\n  "'
+Traceback (most recent call last):
+  File "$WSP_ROOT/wsp/h/kernel_server.py", line 186, in run_cell
+    exec(compile(tree, "<cell>", "exec"), G)
+  File "<cell>", line 4, in <module>
+IndexError: list index out of range
+
+
+[forward passes used: 4 of 10; Python runs used: 31 of 300]

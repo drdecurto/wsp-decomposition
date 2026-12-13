@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: robust improvement is encoded in adapter directions shared across independent seeds; quantify agreement and concentration by tensor.\nimport numpy as np, torch\nadapters=list(ZOO_INFO)\nprint(\"tensor count\",len(adapter_tensors(adapters[0])))\nfor n in adapter_tensors(adapters[0])[:6]: print(n,tuple(load_original(n).shape))\ngroups=[[\"v2_random\",\"v2_random_s1\",\"v2_random_s2\"],\n        [\"v2_mined\",\"v2_mined_s1\",\"v2_mined_s2\"],\n        [\"v4c_8b_s1\",\"v4c_8b_s2\",\"v4c_8b_s3\"]]\nfor grp in groups:\n    scores=[]\n    for n in adapter_tensors(grp[0]):\n        ds=[adapter_delta(a,n).float().flatten() for a in grp]\n        cos=[torch.nn.functional.cosine_similarity(ds[i],ds[j],dim=0).item() for i in range(3) for j in range(i)]\n        scores.append((float(torch.stack(ds).norm(dim=1).mean()),np.mean(cos),n))\n    print(\"\\n\",grp)\n    print(sorted(scores,reverse=True)[:8])\n",
+ "py_run": 8,
+ "turn": 10
+}

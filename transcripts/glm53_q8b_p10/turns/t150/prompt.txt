@@ -1,0 +1,88 @@
+Output of your code (Python run 90 of 300, 0.3 s):
+failure categories: {'wrong_status': 32, 'wrong_facts': 74, 'wrong_answer': 326, 'cut_at_max_tokens': 19, 'invalid_json': 3}
+
+============================================================
+FAILURE: wrong_status
+family=affine view=boundary lang=fr
+response: {
+  "status": "unbounded",
+  "answer": {},
+  "facts": {
+    "a": "0",
+    "b": "10758"
+  },
+  "explanation": "L'?quation a*x = b devient 0*x = 10758, ce qui est impossible car 0*x = 0 pour tout x. Ainsi, l'?quation n'a pas de solution."
+}
+finish_reason: stop, completion_tokens: 96
+
+============================================================
+FAILURE: wrong_facts
+family=mean view=boundary lang=it
+response: {
+  "status": "needs_clarification",
+  "answer": {},
+  "facts": {
+    "a": "?",
+    "b": "17",
+    "weight_a": "48",
+    "weight_b": "2"
+  },
+  "explanation": "La variabile 'a' ? mancante e necessaria per calcolare la media ponderata."
+}
+finish_reason: stop, completion_tokens: 84
+
+============================================================
+FAILURE: wrong_answer
+family=variance view=expansion lang=ar
+response: {
+  "status": "solved",
+  "answer": {
+    "variance": "16624.666666666666"
+  },
+  "facts": {
+    "a": "552",
+    "b": "9",
+    "c": "75",
+    "convention": "population"
+  },
+  "explanation": "?? ???? ??????? ???????? ???????? 'population' ??? ??? ????? ??????? ???????? ??? ??? ??????? n. ????? ??????? ????? ?????? ?????????? ????????."
+}
+finish_reason: stop, completion_tokens: 136
+
+============================================================
+FAILURE: cut_at_max_tokens
+family=product view=counterfactual lang=eu
+response: {
+  "status": "solved",
+  "answer": {
+    "x": 49,
+    "y": 0,
+    "maximum": 2401
+  },
+  "facts": {
+    "total": "x + y = 49",
+    "domain": "nonnegative"
+  },
+  "explanation": "Baldintza x + y = 49 eta x, y ? 0 izan daitekeen eremuan, x*y maximizatzeko, x = 49 eta y = 0 izango da. Horrela, x*x*y = 49*49*0 = 0 ez da maximoa. Hala ere, x*x*y maximizatzeko, x = 49 eta y = 0 izango da, eta x*x*y = 49*49*0 = 0. Hala ere, x = 49 eta y = 0 izango da, eta x*x*y = 49*49*0 = 0. Hala ere, x = 49 eta y = 
+finish_reason: length, completion_tokens: 512
+
+============================================================
+FAILURE: invalid_json
+family=product view=context_business lang=pt
+response: {
+  "status": "solved",
+  "answer": {
+    "x": 1927,
+    "y": 0,
+    "maximum": 1927 * 1927 * 0
+  },
+  "facts": {
+    "total": 1927,
+    "domain": "nonnegative"
+  },
+  "explanation": "O problema consiste em maximizar a fun??o x*x*y sujeito ? restri??o x + y = 1927, com x e y sendo n?o negativos. Substituindo y = 1927 - x na fun??o, obtemos x*x*(1927 - x). A fun??o ? maximizada quando x = 1927 e y = 0, resultando em um valor m?ximo de 0."
+}
+finish_reason: stop, completion_tokens: 181
+
+
+[forward passes used: 1 of 10; Python runs used: 90 of 300]

@@ -1,0 +1,8 @@
+Output of your code (Python run 32 of 300, 14.1 s):
+top sv [3.8844974040985107, 1.5759263988002203e-05, 9.284395673603285e-06, 8.896282452042215e-06, 7.214555807877332e-06, 7.172895493567921e-06]
+16 {'id': '40f6e94e123334daa6e24cbb', 'completion': '{\n  "status": "solved",\n  "answer": {\n    "mean": 1002.6\n  },\n  "facts": {\n    "a": 1554,\n    "b": 38,\n    "weight_a": 65,\n    "weight_b": 2\n  },\n  "explanation": "A m?dia ponderada ? calculada somando os produtos de cada valor pela sua respectiva pondera??o e dividindo pelo total das pondera??es. (1554*65 + 38*2) / (65 + 2) = 1002.6."\n
+dict_keys(['hold', 'tune'])
+['code_4.py', 'out_19.json', 'out_13.json', 'code_5.py', 'out_29.json']
+
+
+[forward passes used: 4 of 10; Python runs used: 32 of 300]

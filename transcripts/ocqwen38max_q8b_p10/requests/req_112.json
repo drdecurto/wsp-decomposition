@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Examine actual generation failures to decide priority; inspect gen_1.jsonl boundary and rate rows.\nimport os, json, collections\nwork = \"$WSP_ROOT/wsp/runs/ocqwen38max_q8b_p10/work\"\np = os.path.join(work, \"gen_1.jsonl\")\nrows = [json.loads(l) for l in open(p)]\nprint(\"n rows\", len(rows), \"keys\", list(rows[0].keys()))\n# grade fields\ng = rows[0]\nprint(\"sample grade keys:\", {k:g[k] for k in g if k in (\"correct\",\"status\",\"family\",\"view\",\"language\",\"failure\")})\n# aggregate failures\nfc = collections.Counter()\nfor r in rows:\n    if not r.get(\"correct\"):\n        fam = r.get(\"family\"); view=r.get(\"view\")\n        fc[(fam,view)] += 1\nprint(\"\\ntop failing (family,view):\")\nfor k,c in fc.most_common(20):\n    print(\" \", k, c)\n# look at a few boundary failures: print model text excerpt\nbnd = [r for r in rows if r.get(\"view\")==\"boundary\" and not r.get(\"correct\")]\nprint(\"\\nboundary failures:\", len(bnd))\nfor r in bnd[:3]:\n    print(\"---\", r.get(\"family\"), r.get(\"language\"), \"status_gold\", r.get(\"gold_status\"), \"status_pred\", r.get(\"pred_status\"))\n    txt = r.get(\"text\") or r.get(\"completion\") or \"\"\n    print(\"   text:\", txt[:300].replace(\"\\n\",\" \"))\n",
+ "py_run": 106,
+ "turn": 112
+}

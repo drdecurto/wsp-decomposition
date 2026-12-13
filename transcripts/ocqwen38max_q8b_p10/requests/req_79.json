@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: gen_1 failure field encodes categories; inspect boundary failures directly and search responses for '?' and 'null'.\nimport json, collections\nwork = \"$WSP_ROOT/wsp/runs/ocqwen38max_q8b_p10/work\"\nrows=[json.loads(l) for l in open(work+\"/gen_1.jsonl\")]\nprint(\"keys\", rows[0].keys())\nprint(\"failure values\", collections.Counter(r.get(\"failure\") for r in rows).most_common(10))\nbound=[r for r in rows if r.get(\"view\")==\"boundary\"]\nprint(\"boundary n\", len(bound), \"correct\", sum(r[\"correct\"] for r in bound))\nfail=collections.Counter(r.get(\"failure\") for r in bound if not r[\"correct\"])\nprint(\"boundary failures\", fail)\n# show a few wrong boundary responses\nshown=0\nfor r in bound:\n    if not r[\"correct\"] and shown<3:\n        shown+=1\n        print(\"\\n----\", r[\"id\"], r[\"family\"], r[\"language\"], \"failure:\", r[\"failure\"], \"expected:\", r.get(\"expected_status\"))\n        print(r[\"response\"][:500])\n",
+ "py_run": 73,
+ "turn": 79
+}

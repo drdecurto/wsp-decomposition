@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "zh-tw mean miss ['a'] model {'a': 26} ans {'mean': '26.6153846154'}\npt mean miss ['a'] model {'a': 26} ans {'mean': 28.4615}\nen mean miss ['a'] model {'a': 71} ans {'mean': '28.4'}\nes mean miss ['a'] model {'a': '18'} ans {'mean': '19.8'}\nit mean miss ['a'] model {'a': '49'} ans {'mean': '49.6'}\n{'mean': 14, 'affine': 8} {'affine': 0.5, 'energy': 0.57, 'mean': 0.29, 'rate': 0.96}\n",
+ "seconds": 0.3
+}

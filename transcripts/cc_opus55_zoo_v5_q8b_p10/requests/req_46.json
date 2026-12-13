@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Get chat template to build raw texts ending exactly at the decision position (pool last = decision token)\nmd='$WSP_ROOT/models/Qwen3-8B'\nprint(os.listdir(md))\ntc=json.load(open(f'{md}/tokenizer_config.json')) if os.path.exists(f'{md}/tokenizer_config.json') else {}\nct=tc.get('chat_template','')\nprint(len(ct)); i=ct.find('enable_thinking'); print(ct[i-200:i+300])\n",
+ "py_run": 42,
+ "turn": 47
+}

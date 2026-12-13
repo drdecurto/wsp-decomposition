@@ -1,0 +1,22 @@
+Output of your code (Python run 31 of 300, 0.6 s):
+mean ar base | {"mean": "0.996"} | gold {"mean": "14206/19"}
+product ca base | {"x": "963.5", "y": "963.5", "maximum": "9283622.5"} | gold {"maximum": "28622339932/27", "x": "3854/3", "y": "1927/3"}
+energy de base | {"hours": "140"} | gold {"hours": "1488/13"}
+energy en base | {"hours": "18390 * 4 / 5 / 47"} | gold {"hours": "14712/47"}
+variance es base | {"variance": "122644.66666666666"} | gold {"variance": "58526"}
+mean eu base | {"mean": 1737.5} | gold {"mean": "34742/21"}
+rate fr base | {"speed_kmh": "299.3333333333333"} | gold {"speed_kmh": "898/3"}
+variance pt base | {"variance": 1026400} | gold {"variance": "382850"}
+mean ru base | {"mean": "143.2"} | gold {"mean": "28130/37"}
+variance zh-cn base | {"variance": "111313/12"} | gold {"variance": "1782158/3"}
+product zh-tw base | {"x": "526", "y": "952", "maximum": "2671442272"} | gold {"maximum": "12914669408/27", "x": "2956/3", "y": "1478/3"}
+mean ar base | {"mean": "15.6"} | gold {"mean": "13868/21"}
+variance it contex | {"variance": "12664.666666666666"} | gold {"variance": "108602/9"}
+variance zh-cn contex | {"variance": "102300.0"} | gold {"variance": "1881302/9"}
+energy ar contex | {"hours": "1610"} | gold {"hours": "1288/11"}
+energy de contex | {"hours": "264.0625"} | gold {"hours": "865/4"}
+product es contex | {"x": "456.5", "y": "456.5", "maximum": "208442.25"} | gold {"maximum": "3044193988/27", "x": "1826/3", "y": "913/3"}
+rate fr contex | {"speed_kmh": "627.9166666666667"} | gold {"speed_kmh": "2845/4"}
+
+
+[forward passes used: 3 of 10; Python runs used: 31 of 300]

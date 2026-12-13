@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# How many facts failures are the string \"null\" or \"?\" in original vs s1/s2/s3\nfor f in ['gen_6_original.jsonl','gen_6_s1.jsonl','gen_6_s2.jsonl','gen_6_s3.jsonl']:\n    rows=[json.loads(l) for l in open(f)]\n    c=collections.Counter()\n    for x in rows:\n        if x['view']!='boundary': continue\n        r=x['response']; c['\"null\"']+=('\"null\"' in r); c['\"?\"']+=bool(re.search(r':\\s*\"\\?\"',r)); c['null']+=bool(re.search(r':\\s*null',r))\n    print(f,dict(c))\n",
+ "py_run": 50,
+ "turn": 56
+}

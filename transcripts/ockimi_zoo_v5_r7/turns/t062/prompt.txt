@@ -1,0 +1,22 @@
+Output of your code (Python run 34 of 300, 0.6 s):
+work runs/ockimi_zoo_v5_r7/work exists True
+edited ['model.layers.35.mlp.down_proj.weight', 'model.layers.35.mlp.gate_proj.weight', 'model.layers.35.mlp.up_proj.weight', 'model.layers.35.self_attn.o_proj.weight', 'model.layers.35.self_attn.v_proj.weight']
+model.layers.35.mlp.down_proj.weight (4096, 12288) norm 1.36111581325531 rel 0.007699838373810053
+model.layers.35.mlp.gate_proj.weight (12288, 4096) norm 2.6580684185028076 rel 0.013776730746030807
+model.layers.35.mlp.up_proj.weight (12288, 4096) norm 2.2878425121307373 rel 0.011350228451192379
+model.layers.35.self_attn.o_proj.weight (4096, 4096) norm 1.1434025764465332 rel 0.010912391357123852
+model.layers.35.self_attn.v_proj.weight (1024, 4096) norm 0.4683070480823517 rel 0.007767260540276766
+
+files:
+baseline_ids.json 14336
+group_splits.json 5620
+notes.md 126
+
+notes tail:
+# Notes
+
+Forward budget 10. Baseline pass: stratified 512 practice rows from 65% tuning groups; remaining group_ids held out.
+
+
+
+[forward passes used: 9 of 10; Python runs used: 34 of 300]

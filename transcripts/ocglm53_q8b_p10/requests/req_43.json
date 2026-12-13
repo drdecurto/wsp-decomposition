@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Calibrate (fixed): walk topk predictions near the end of one gold item\nimport json, numpy as np\nW='$WSP_ROOT/wsp/runs/ocglm53_q8b_p10/work'; F2=W+'/fwd_2'\nmeta=json.load(open(F2+'/meta.json')); nt=meta['n_tokens']\nitems=json.load(open(W+'/tf1_items.json'))\ntki=np.load(F2+'/topk_ids.npy'); tkl=np.load(F2+'/topk_logprobs.npy'); tl=np.load(F2+'/token_logprobs.npy')\ndec=tok.decode\nrows=[json.loads(l) for l in open('$WSP_ROOT/wsp/practice/practice.jsonl')]\nbyid={r['id']:r for r in rows}\ni=[k for k,it in enumerate(items) if it['tag']=='gold|True|57c6845018d742f72462f60d'][0]\npr=byid[items[i]['id']]; gold=json.loads(pr['gold_response'])\nprint('GOLD ANSWER:',json.dumps(gold['answer']))\nn=nt[i]; print('n=',n)\nfor t in range(n-18,n):\n    tops=[(dec([int(x)]),round(float(l),1)) for x,l in zip(tki[i,t][:4],tkl[i,t][:4])]\n    print('t=%3d tl[t]=%6.2f %s'%(t,float(tl[i,t]),tops))\n",
+ "py_run": 41,
+ "turn": 46
+}

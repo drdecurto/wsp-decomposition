@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Look at first 2 rows in detail, and count failure modes\nimport json\nfrom collections import Counter\n\nWORK = \"$WSP_ROOT/wsp/runs/glm53_q8b_p10/work\"\n\nwith open(f\"{WORK}/gen_1.jsonl\") as f:\n    data = [json.loads(l) for l in f]\n\nprint(\"N:\", len(data))\nc = Counter(d[\"correct\"] for d in data)\nprint(\"Correct:\", c)\n\n# Failure mode counts\nfails = Counter()\nfor d in data:\n    if d[\"failure\"]:\n        fails[d[\"failure\"]] += 1\nprint(\"Failure counts:\", dict(fails))\n\n# Let's look at first 2 rows to see what the data looks like\nfor i in [0, 1]:\n    d = data[i]\n    print(f\"\\n--- Row {i} ---\")\n    print(f\"id={d['id']}, family={d['family']}, view={d['view']}, language={d['language']}\")\n    print(f\"completion_tokens={d['completion_tokens']}, correct={d['correct']}\")\n    print(f\"finish_reason={d['finish_reason']}\")\n    print(f\"failure={d['failure']}\")\n    print(f\"response (first 500 chars): {d['response'][:500]}\")\n",
+ "py_run": 71,
+ "turn": 119
+}

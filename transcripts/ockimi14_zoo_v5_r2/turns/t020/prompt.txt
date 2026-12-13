@@ -1,0 +1,26 @@
+Output of your code (Python run 18 of 300, 0.6 s):
+model.layers.39.mlp.gate_proj.weight model-00007-of-00008.safetensors
+model.layers.39.mlp.up_proj.weight model-00008-of-00008.safetensors
+model.layers.39.mlp.down_proj.weight model-00008-of-00008.safetensors
+model.layers.38.mlp.gate_proj.weight model-00007-of-00008.safetensors
+model.layers.38.mlp.up_proj.weight model-00007-of-00008.safetensors
+model.layers.38.mlp.down_proj.weight model-00007-of-00008.safetensors
+model.layers.35.mlp.gate_proj.weight model-00007-of-00008.safetensors
+model.layers.35.mlp.up_proj.weight model-00007-of-00008.safetensors
+model.layers.35.mlp.down_proj.weight model-00007-of-00008.safetensors
+model.layers.32.mlp.gate_proj.weight model-00006-of-00008.safetensors
+model.layers.32.mlp.up_proj.weight model-00006-of-00008.safetensors
+model.layers.32.mlp.down_proj.weight model-00006-of-00008.safetensors
+limit (236223201280, 236223201280)
+status ['VmSize:\t223004436 kB', 'VmRSS:\t21549736 kB', 'VmData:\t219247364 kB']
+model-00001-of-00008.safetensors OK torch.Size([5120])
+model-00002-of-00008.safetensors FAIL unable to mmap 3963750816 bytes from file <$WSP_ROOT/models/Qwen3-14B/model-0
+model-00003-of-00008.safetensors FAIL unable to mmap 3963750880 bytes from file <$WSP_ROOT/models/Qwen3-14B/model-0
+model-00004-of-00008.safetensors FAIL unable to mmap 3963750880 bytes from file <$WSP_ROOT/models/Qwen3-14B/model-0
+model-00005-of-00008.safetensors FAIL unable to mmap 3963750880 bytes from file <$WSP_ROOT/models/Qwen3-14B/model-0
+model-00006-of-00008.safetensors FAIL unable to mmap 3963750880 bytes from file <$WSP_ROOT/models/Qwen3-14B/model-0
+model-00007-of-00008.safetensors FAIL unable to mmap 3963750880 bytes from file <$WSP_ROOT/models/Qwen3-14B/model-0
+model-00008-of-00008.safetensors OK torch.Size([5120])
+
+
+[forward passes used: 1 of 10; Python runs used: 18 of 300]

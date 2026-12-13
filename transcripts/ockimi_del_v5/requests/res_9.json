@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "numeric candidates 241 Counter({'mean': 70, 'rate': 59, 'variance': 43, 'affine': 40, 'energy': 29})\nmissing candidates 29 7\nitems 228 Counter({'dot': 96, 'slash': 96, 'q': 29, 'null': 7}) families Counter({'mean': 20, 'affine': 19, 'variance': 19, 'rate': 19, 'energy': 19})\ndot prefix '{\\n  \"status\": \"solved\",\\n  \"answer\": {\\n    \"mean\": \"256'\nrequest ready\n",
+ "seconds": 1.2
+}

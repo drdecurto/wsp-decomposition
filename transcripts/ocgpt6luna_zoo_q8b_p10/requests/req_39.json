@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: the eight-projection consensus at strength 2 showed a small positive paired gain; confirm it on new problem instances before keeping it.\nimport os,json,random\nw=os.getcwd()\nnested=os.path.join(w,\"runs/ocgpt6luna_zoo_q8b_p10/work\")\nseen=set()\nfor fn in os.listdir(nested):\n    if fn.startswith(\"gen_\") and fn.endswith(\".jsonl\"):\n        for line in open(os.path.join(nested,fn)):\n            try: seen.add(json.loads(line)[\"id\"])\n            except Exception: pass\nrows=[json.loads(x) for x in open(\"$WSP_ROOT/wsp/practice/practice.jsonl\") if x.strip()]\npool=[r for r in rows if r[\"id\"] not in seen]\nrandom.Random(2029).shuffle(pool)\nchosen=pool[:384]\njson.dump([r[\"id\"] for r in chosen],open(os.path.join(nested,\"confirm_ids.json\"),\"w\"))\n# Raise the consensus edit to the sweep's better-supported strength 2.\nfor n in list(edited()):\n    t=load(n)\n    save_edit(n,load_original(n)+2*(t-load_original(n)))\nprint(\"fresh validation IDs\",len(chosen),\"edit tensors\",len(edited()))\n",
+ "py_run": 29,
+ "turn": 47
+}

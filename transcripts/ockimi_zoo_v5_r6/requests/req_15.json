@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Prepare dense teacher-forced measurements on gold responses: 512 development plus 256 unseen-family transfer rows.\ntr=[r for r in rows if r['split']=='transfer_check']\nrng=random.Random(441)\n# stratify transfer by family/lang/view with greedy cells\nrr=tr[:]; rng.shuffle(rr); cnt=collections.Counter(); trsel=[]\nwhile rr and len(trsel)<256:\n    j=min(range(min(300,len(rr))),key=lambda j:(cnt[(rr[j]['family'],rr[j]['language'],rr[j]['view'])],rng.random()))\n    r=rr.pop(j); trsel.append(r); cnt[(r['family'],r['language'],r['view'])]+=1\nitems=[{'id':r['id'],'completion':'gold'} for r in devset+trsel]\njson.dump(items,open(work+'/tf768_items.json','w'))\njson.dump([r['id'] for r in trsel],open(work+'/transfer256_ids.json','w'))\nprint('items',len(items),'transfer families',collections.Counter(r['family'] for r in trsel),'views',collections.Counter(r['view'] for r in trsel))\nprint('gold chars mean/max',np.mean([len(r['gold_response']) for r in devset+trsel]),max(len(r['gold_response']) for r in devset+trsel))\n",
+ "py_run": 11,
+ "turn": 15
+}

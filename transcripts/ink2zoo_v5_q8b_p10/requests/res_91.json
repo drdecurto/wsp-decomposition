@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "rate en base\n\"{\\\"answer\\\":{\\\"speed_kmh\\\":\\\"6050/37\\\"},\\\"explanation\\\":\\\"The result follows from the stated data and constraints.\\\",\\\"facts\\\":{\\\"distance_km\\\":\\\"6050\\\",\\\"duration_h\\\":\\\"37\\\"},\\\"status\\\":\\\"solved\\\"}\"\n",
+ "seconds": 0.3
+}

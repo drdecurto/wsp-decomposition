@@ -1,0 +1,8 @@
+Output of your code (Python run 104 of 300, 0.6 s):
+n: 512
+keys: ['completion_tokens', 'correct', 'expected_status', 'failure', 'family', 'finish_reason', 'group_id', 'id', 'language', 'response', 'view']
+
+{"id": "754cdeaed3841a588215f2b9", "group_id": "b74cd3308c929bba37faa66a", "language": "ca", "view": "distractor", "family": "rate", "expected_status": "solved", "correct": true, "failure": null, "finish_reason": "stop", "completion_tokens": 121, "response": "{\n  \"status\": \"solved\",\n  \"answer\": {\n    \"speed_kmh\": \"1571\"\n  },\n  \"facts\": {\n    \"distance_km\": \"15710\",\n    \"duration_h\": \"10\"\n  },\n  \"explanation\": \"La velocitat mitjana es calcula dividint la dist?ncia recorreguda entre el temps transcorregut. En aquest cas, 15710 km dividits per 10 hores dona 1571 km/h.\"\n}"}
+
+
+[forward passes used: 1 of 10; Python runs used: 104 of 300]

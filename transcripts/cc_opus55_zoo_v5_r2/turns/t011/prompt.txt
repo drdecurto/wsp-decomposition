@@ -1,0 +1,15 @@
+Output of your code (Python run 9 of 300, 0.6 s):
+('affine', 'approx') 19
+('affine', 'wrong') 7
+('energy', 'unparse') 2
+('energy', 'wrong') 68
+('mean', 'wrong') 65
+('product', 'exact+wrong') 1
+('product', 'unparse+wrong') 1
+('product', 'wrong') 50
+('rate', 'approx') 57
+('rate', 'wrong') 11
+('variance', 'wrong') 56
+
+
+[forward passes used: 1 of 10; Python runs used: 9 of 300]

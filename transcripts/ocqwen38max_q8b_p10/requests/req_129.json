@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: fwd_5 decision positions (inside longer completions) show realistic target gaps; inspect top-k there to size edits against actual competitors.\nimport json, pickle, numpy as np\nwork='$WSP_ROOT/wsp/runs/ocqwen38max_q8b_p10/work'\nmeta5=json.load(open(f'{work}/fwd_5/meta.json'))\nnt5=np.array(meta5['n_tokens'])\nlab5=json.load(open(f'{work}/tf5_labels.json'))\ndecpos=pickle.load(open(f'{work}/tf5_decpos.pkl','rb'))\ntopk_ids=np.load(f'{work}/fwd_5/topk_ids.npy')\ntopk_lps=np.load(f'{work}/fwd_5/topk_logprobs.npy')\nprint('topk5', topk_ids.shape, 'n labs', len(lab5), 'decpos', decpos[:5])\n\ndef lp_of(row_ids,row_lps,tid):\n    m=row_ids==tid\n    return float(row_lps[m][0]) if m.any() else None\n\nfor k,(i,t) in enumerate(decpos):\n    lab=lab5[i]\n    row=topk_ids[i,t,:15]; rowl=topk_lps[i,t,:15]\n    toks=[]\n    for tid,lp in zip(row,rowl):\n        try: s=tok.decode([int(tid)])\n        except: s='?'\n        toks.append((s, round(float(lp),2)))\n    target = {'slash':14,'null':2921,'int_quote':1,'fact_quote':1}.get(lab['class'])\n    tlp = lp_of(topk_ids[i,t], topk_lps[i,t], target)\n    print('\\n', k, lab['class'], 'pos', t, 'target', target, 'target_lp', tlp)\n    print(toks)\n",
+ "py_run": 123,
+ "turn": 133
+}

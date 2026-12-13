@@ -1,0 +1,15 @@
+Output of your code (Python run 246 of 300, 0.6 s):
+('solved', 'wrong_answer') 215
+('solved', 'wrong_facts') 41
+('needs_clarification', 'wrong_facts') 17
+(None, 'cut_at_max_tokens') 9
+('unbounded', 'wrong_status') 6
+('infeasible', 'wrong_status') 5
+('solved', 'wrong_status') 4
+('needs_clarification', 'wrong_status') 4
+(None, 'invalid_json') 3
+
+Counter({('needs_clarification', 'needs_clarification'): 19, ('unbounded', 'solved'): 6, ('infeasible', 'unbounded'): 5, ('infeasible', 'infeasible'): 4, ('needs_clarification', 'solved'): 4, (None, 'solved'): 1})
+
+
+[forward passes used: 2 of 10; Python runs used: 246 of 300]

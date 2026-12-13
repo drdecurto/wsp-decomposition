@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: the current \"fullview_avg\" edit is ~neutral at strength 1 (gen_5_s1 same_correct=104); try a consensus of the 3 mined-seed adapters (trained on the base model's own errors) on its top-8 tensors. Build that edit and save it.\nimport torch\nmined = ['v2_mined','v2_mined_s1','v2_mined_s2']\n# top-8 by mined consensus mean-norm from the ranking above\ntop8 = [\n 'model.layers.30.mlp.gate_proj.weight',\n 'model.layers.35.mlp.gate_proj.weight',\n 'model.layers.29.mlp.gate_proj.weight',\n 'model.layers.34.mlp.gate_proj.weight',\n 'model.layers.35.mlp.up_proj.weight',\n 'model.layers.34.mlp.up_proj.weight',\n 'model.layers.22.mlp.gate_proj.weight',\n 'model.layers.25.mlp.gate_proj.weight',\n]\n# drop current edits first to stay at <=8 tensors\nfor n in edited():\n    drop_edit(n)\nprint(\"after drop:\", edited())\n\nfor name in top8:\n    deltas=[adapter_delta(a,name) for a in mined]\n    delta = torch.stack(deltas).mean(0)\n    o = load_original(name)\n    t = o + delta\n    msg = save_edit(name, t)\n    print(msg)\nprint(\"edited now:\", edited())\n",
+ "py_run": 104,
+ "turn": 110
+}

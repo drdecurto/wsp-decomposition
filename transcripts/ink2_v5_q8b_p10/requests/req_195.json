@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Look at overall failure mode distribution by family/view and identify the dominant family of errors\nimport json, collections, os\nwd = '$WSP_ROOT/wsp/runs/ink2_v5_q8b_p10/work'\nrows = [json.loads(l) for l in open(os.path.join(wd, 'gen_1.jsonl'))]\nby_fam = collections.Counter((r['family'], r['failure']) for r in rows)\nfor fam in sorted(set(r['family'] for r in rows)):\n    tot = sum(v for (f, _), v in by_fam.items() if f == fam)\n    corr = sum(1 for r in rows if r['family'] == fam and r['correct'])\n    print(fam, 'n=', tot, 'correct=', corr)\nprint()\nby_view = collections.Counter()\ncorr_view = collections.Counter()\nfor r in rows:\n    by_view[r['view']] += 1\n    if r['correct']: corr_view[r['view']] += 1\nfor v in sorted(by_view):\n    print(v, corr_view[v], '/', by_view[v])\n",
+ "py_run": 193,
+ "turn": 414
+}

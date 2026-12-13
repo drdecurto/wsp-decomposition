@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Re-inspect pickle and arrays using binary mode.\nimport os, json, pickle, numpy as np\nwork = \"$WSP_ROOT/wsp/runs/ocqwen38max_q8b_p10/work\"\nwith open(os.path.join(work,\"tf5_decpos.pkl\"),\"rb\") as f:\n    d=pickle.load(f)\nprint(\"tf5_decpos\", type(d), len(d))\nprint(str(d)[:800])\n\nfor fn in [\"A_dec.npy\",\"A_bg.npy\",\"v_null.npy\",\"v_null_all.npy\",\"v_null_s.npy\",\"v_null_k100.npy\",\"v_ans.npy\"]:\n    p=os.path.join(work,fn)\n    if os.path.exists(p):\n        a=np.load(p)\n        print(fn, a.shape, a.dtype)\n    else:\n        print(fn, \"missing\")\n\nprint(\"\\nfwd_4 meta:\")\nprint(json.load(open(os.path.join(work,\"fwd_4/meta.json\"))))\nprint(\"\\nfwd_5 meta:\")\nprint(json.load(open(os.path.join(work,\"fwd_5/meta.json\"))))\n",
+ "py_run": 89,
+ "turn": 95
+}

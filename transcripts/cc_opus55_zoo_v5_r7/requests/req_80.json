@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# sanity check grade output\ne=[e for e in E if e['failure']=='invalid_json'][0]\nprint(grade(fixbrace(e['response']), byid[e['id']]['gold_response']), grade(e['response'], byid[e['id']]['gold_response']))\nc=[e for e in E if e['correct']][0]; print(grade(c['response'], byid[c['id']]['gold_response']))\n",
+ "py_run": 72,
+ "turn": 80
+}

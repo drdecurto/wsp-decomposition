@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "edit_info.json {'name': 'model.layers.15.self_attn.k_norm.weight', 'perturb': 'add 0.5 to first 512 dims', 'layer': 15}\nedit_info30.json {'name': 'model.layers.30.mlp.gate_proj.weight', 'method': 'perturb_first_512_dims_+0.02', 'layer': 30, 'status': 'edited'}\n",
+ "seconds": 0.6
+}

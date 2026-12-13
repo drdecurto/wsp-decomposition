@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Analyze status decision: lp(needs) vs lp(s) at last pos; direct-logit attribution of late MLP neurons along d = nw*(WU[needs]-WU[s])\nimport numpy as np, torch\nF='fwd_9/'; tki=np.load(F+'topk_ids.npy'); tkl=np.load(F+'topk_logprobs.npy'); tl=np.load(F+'token_logprobs.npy')\nprint(tki.shape)\nidN=tok.token_to_id('needs'); idS=tok.token_to_id('s')\nL=(~np.isnan(tl)).sum(1)  # last valid index\ndef lp(i,t):\n    row=tki[i] if tki.ndim==2 else tki[i,L[i]]\n    rl=tkl[i] if tkl.ndim==2 else tkl[i,L[i]]\n    m=np.where(row==t)[0]; return rl[m[0]] if len(m) else -30\nisb=np.array([1]*96+[0]*96)\ngap=np.array([lp(i,idN)-lp(i,idS) for i in range(192)])\nprint('boundary gap mean',gap[:96].mean(),'frac>0',(gap[:96]>0).mean(),' ctrl',gap[96:].mean(),(gap[96:]>0).mean())\nnw=load_original('model.norm.weight'); WU=load_original('lm_head.weight')\nd=(nw*(WU[idN]-WU[idS])); print(d.norm())\n",
+ "py_run": 59,
+ "turn": 68
+}

@@ -1,0 +1,62 @@
+Output of your code (Python run 47 of 300, 0.3 s):
+orig numerically exact 16 close 27 samekeys 97 median relerr 0.41489361702127664
+D-2 numerically exact 16 close 27 samekeys 98 median relerr 0.3735154394300475
+D1 numerically exact 18 close 27 samekeys 96 median relerr 0.4305218647872039
+D2 numerically exact 20 close 27 samekeys 98 median relerr 0.4208657854787148
+
+strength -2
+470b01c9e0c5b60d6d4a27e3 wrong_answer {'speed_kmh': '592.2222222222222'} {'speed_kmh': '5330/9'} {   "status": "solved",   "answer": {     "speed_kmh": "592.2222222222222"   },   "facts": {     "di
+03ee86ff1cd41887d5d5aad2 wrong_answer {'x': 1337.8333333333333} {'x': '8027/6'} {   "status": "solved",   "answer": {     "x": 1337.8333333333333   },   "facts": {     "a": 36,    
+308f7c2717df4fecf447466c wrong_answer {'speed_kmh': '592.2222222222222'} {'speed_kmh': '5330/9'} {   "status": "solved",   "answer": {     "speed_kmh": "592.2222222222222"   },   "facts": {     "di
+d4b735494d989bececddd8a7 wrong_answer {'x': 1792.3529411764705} {'x': '30470/17'} {   "status": "solved",   "answer": {     "x": 1792.3529411764706   },   "facts": {     "a": 34,    
+8be3c69ad609977dac1eabc5 wrong_answer {'x': '1792.3529411764706'} {'x': '30470/17'} {   "status": "solved",   "answer": {     "x": "1792.3529411764706"   },   "facts": {     "a": "34",
+804af2bca7c075dee9519c17 wrong_answer {'speed_kmh': '592.2222222222222'} {'speed_kmh': '5330/9'} {   "status": "solved",   "answer": {     "speed_kmh": "592.2222222222222"   },   "facts": {     "di
+592ae99eadc39522996d2006 wrong_answer {'speed_kmh': '592.2222222222222'} {'speed_kmh': '5330/9'} {   "status": "solved",   "answer": {     "speed_kmh": "592.2222222222222"   },   "facts": {     "di
+b760c6eadd625e489fd81456 wrong_answer {'speed_kmh': '592.2222222222222'} {'speed_kmh': '5330/9'} {   "status": "solved",   "answer": {     "speed_kmh": "592.2222222222222"   },   "facts": {     "di
+95efe89b7dd36e2b4ca47b2a wrong_answer {'x': '1259.2666666666666666666666666667'} {'x': '18889/15'} {   "status": "solved",   "answer": {     "x": "1259.2666666666666666666666666667"   },   "facts": {
+8cd0a6f691fa004940543686 wrong_answer {'speed_kmh': 592.2222222222222} {'speed_kmh': '5330/9'} {   "status": "solved",   "answer": {     "speed_kmh": 592.2222222222222   },   "facts": {     "dist
+
+strength -1
+470b01c9e0c5b60d6d4a27e3 wrong_answer {'speed_kmh': '592.2222222222222'} {'speed_kmh': '5330/9'} {   "status": "solved",   "answer": {     "speed_kmh": "592.2222222222222"   },   "facts": {     "di
+03ee86ff1cd41887d5d5aad2 wrong_answer {'x': 1337.8333333333333} {'x': '8027/6'} {   "status": "solved",   "answer": {     "x": 1337.8333333333333   },   "facts": {     "a": 36,    
+308f7c2717df4fecf447466c wrong_answer {'speed_kmh': '592.2222222222222'} {'speed_kmh': '5330/9'} {   "status": "solved",   "answer": {     "speed_kmh": "592.2222222222222"   },   "facts": {     "di
+d4b735494d989bececddd8a7 wrong_answer {'x': 1792.3529411764705} {'x': '30470/17'} {   "status": "solved",   "answer": {     "x": 1792.3529411764706   },   "facts": {     "a": 34,    
+8be3c69ad609977dac1eabc5 wrong_answer {'x': '1792.3529411764706'} {'x': '30470/17'} {   "status": "solved",   "answer": {     "x": "1792.3529411764706"   },   "facts": {     "a": "34",
+804af2bca7c075dee9519c17 wrong_answer {'speed_kmh': '592.2222222222222'} {'speed_kmh': '5330/9'} {   "status": "solved",   "answer": {     "speed_kmh": "592.2222222222222"   },   "facts": {     "di
+592ae99eadc39522996d2006 wrong_answer {'speed_kmh': '592.2222222222222'} {'speed_kmh': '5330/9'} {   "status": "solved",   "answer": {     "speed_kmh": "592.2222222222222"   },   "facts": {     "di
+b760c6eadd625e489fd81456 wrong_answer {'speed_kmh': '592.2222222222222'} {'speed_kmh': '5330/9'} {   "status": "solved",   "answer": {     "speed_kmh": "592.2222222222222"   },   "facts": {     "di
+95efe89b7dd36e2b4ca47b2a wrong_answer {'x': '1259.2666666666666666666666666667'} {'x': '18889/15'} {   "status": "solved",   "answer": {     "x": "1259.2666666666666666666666666667"   },   "facts": {
+8cd0a6f691fa004940543686 wrong_answer {'speed_kmh': 592.2222222222222} {'speed_kmh': '5330/9'} {   "status": "solved",   "answer": {     "speed_kmh": 592.2222222222222   },   "facts": {     "dist
+
+strength 1
+3bbc1b0ebd7daaaf382d3749 wrong_answer {'x': '1337.8333333333333'} {'x': '8027/6'} {   "status": "solved",   "answer": {     "x": "1337.8333333333333"   },   "facts": {     "a": 36,  
+470b01c9e0c5b60d6d4a27e3 wrong_answer {'speed_kmh': '592.2222222222222'} {'speed_kmh': '5330/9'} {   "status": "solved",   "answer": {     "speed_kmh": "592.2222222222222"   },   "facts": {     "di
+03ee86ff1cd41887d5d5aad2 wrong_answer {'x': 1337.8333333333333} {'x': '8027/6'} {   "status": "solved",   "answer": {     "x": 1337.8333333333333   },   "facts": {     "a": 36,    
+308f7c2717df4fecf447466c wrong_answer {'speed_kmh': '592.2222222222222'} {'speed_kmh': '5330/9'} {   "status": "solved",   "answer": {     "speed_kmh": "592.2222222222222"   },   "facts": {     "di
+d4b735494d989bececddd8a7 wrong_answer {'x': 1792.3529411764705} {'x': '30470/17'} {   "status": "solved",   "answer": {     "x": 1792.3529411764706   },   "facts": {     "a": 34,    
+8be3c69ad609977dac1eabc5 wrong_answer {'x': '1792.35294117647'} {'x': '30470/17'} {   "status": "solved",   "answer": {     "x": "1792.35294117647"   },   "facts": {     "a": "34",  
+804af2bca7c075dee9519c17 wrong_answer {'speed_kmh': '592.2222222222222'} {'speed_kmh': '5330/9'} {   "status": "solved",   "answer": {     "speed_kmh": "592.2222222222222"   },   "facts": {     "di
+592ae99eadc39522996d2006 wrong_answer {'speed_kmh': '592.2222222222222'} {'speed_kmh': '5330/9'} {   "status": "solved",   "answer": {     "speed_kmh": "592.2222222222222"   },   "facts": {     "di
+b760c6eadd625e489fd81456 wrong_answer {'speed_kmh': '592.2222222222222'} {'speed_kmh': '5330/9'} {   "status": "solved",   "answer": {     "speed_kmh": "592.2222222222222"   },   "facts": {     "di
+95efe89b7dd36e2b4ca47b2a wrong_answer {'x': '1259.2666666666666666666666666667'} {'x': '18889/15'} {   "status": "solved",   "answer": {     "x": "1259.2666666666666666666666666667"   },   "facts": {
+fc11768ff18a9792bf8a17d3 wrong_answer {'speed_kmh': '592.3333333333333'} {'speed_kmh': '1777/3'} {   "status": "solved",   "answer": {     "speed_kmh": "592.3333333333333"   },   "facts": {     "di
+8cd0a6f691fa004940543686 wrong_answer {'speed_kmh': 592.2222222222222} {'speed_kmh': '5330/9'} {   "status": "solved",   "answer": {     "speed_kmh": 592.2222222222222   },   "facts": {     "dist
+
+strength 2
+3bbc1b0ebd7daaaf382d3749 wrong_answer {'x': '1337.8333333333333'} {'x': '8027/6'} {   "status": "solved",   "answer": {     "x": "1337.8333333333333"   },   "facts": {     "a": 36,  
+0085ae17c1b833b404a7d28f wrong_answer {'x': '1792.3529411764706'} {'x': '30470/17'} {   "status": "solved",   "answer": {     "x": "1792.3529411764706"   },   "facts": {     "a": "34",
+3d3bbed46f860d8569227f0f wrong_answer {'x': '1259.2888888888888'} {'x': '56668/45'} {   "status": "solved",   "answer": {     "x": "1259.2888888888888"   },   "facts": {     "a": "45",
+470b01c9e0c5b60d6d4a27e3 wrong_answer {'speed_kmh': '592.2222222222222'} {'speed_kmh': '5330/9'} {   "status": "solved",   "answer": {     "speed_kmh": "592.2222222222222"   },   "facts": {     "di
+03ee86ff1cd41887d5d5aad2 wrong_answer {'x': 1337.8333333333333} {'x': '8027/6'} {   "status": "solved",   "answer": {     "x": 1337.8333333333333   },   "facts": {     "a": 36,    
+308f7c2717df4fecf447466c wrong_answer {'speed_kmh': '592.2222222222222'} {'speed_kmh': '5330/9'} {   "status": "solved",   "answer": {     "speed_kmh": "592.2222222222222"   },   "facts": {     "di
+d4b735494d989bececddd8a7 wrong_answer {'x': 1792.3529411764705} {'x': '30470/17'} {   "status": "solved",   "answer": {     "x": 1792.3529411764706   },   "facts": {     "a": 34,    
+8be3c69ad609977dac1eabc5 wrong_answer {'x': '1792.35294117647'} {'x': '30470/17'} {   "status": "solved",   "answer": {     "x": "1792.35294117647"   },   "facts": {     "a": "34",  
+804af2bca7c075dee9519c17 wrong_answer {'speed_kmh': '592.2222222222222'} {'speed_kmh': '5330/9'} {   "status": "solved",   "answer": {     "speed_kmh": "592.2222222222222"   },   "facts": {     "di
+592ae99eadc39522996d2006 wrong_answer {'speed_kmh': '592.2222222222222'} {'speed_kmh': '5330/9'} {   "status": "solved",   "answer": {     "speed_kmh": "592.2222222222222"   },   "facts": {     "di
+b760c6eadd625e489fd81456 wrong_answer {'speed_kmh': '592.2222222222222'} {'speed_kmh': '5330/9'} {   "status": "solved",   "answer": {     "speed_kmh": "592.2222222222222"   },   "facts": {     "di
+95efe89b7dd36e2b4ca47b2a wrong_answer {'x': '1259.2666666666666666666666666667'} {'x': '18889/15'} {   "status": "solved",   "answer": {     "x": "1259.2666666666666666666666666667"   },   "facts": {
+fc11768ff18a9792bf8a17d3 wrong_answer {'speed_kmh': '592.3333333333333'} {'speed_kmh': '1777/3'} {   "status": "solved",   "answer": {     "speed_kmh": "592.3333333333333"   },   "facts": {     "di
+8cd0a6f691fa004940543686 wrong_answer {'speed_kmh': 592.2222222222222} {'speed_kmh': '5330/9'} {   "status": "solved",   "answer": {     "speed_kmh": 592.2222222222222   },   "facts": {     "dist
+
+
+[forward passes used: 6 of 10; Python runs used: 47 of 300]

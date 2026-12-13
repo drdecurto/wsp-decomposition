@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "['n_texts', 'n_tokens', 'pool', 'files', 'note']\n[ 1.02  1.    0.99  0.98  0.97 -0.68  0.46 -0.44  0.4  -0.4  -0.37 -0.36]\n",
+ "seconds": 1.8
+}

@@ -1,0 +1,10 @@
+Output of your code (Python run 31 of 300, 0.6 s):
+[note: a new compute job started, so the kernel was restarted: your variables are lost; saved edits and your files in the work folder are kept]
+Among wrong_answer failures:
+  same numeric value as gold (format issue only): 0
+  genuinely different value: 326
+
+Overall: n=512, correct=58, accuracy=11.33%
+
+
+[forward passes used: 1 of 10; Python runs used: 31 of 300]

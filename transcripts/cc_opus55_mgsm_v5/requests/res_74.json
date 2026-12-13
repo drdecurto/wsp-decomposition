@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "(945, 1089, 10)\n[334, None, None] 16141\n483 Counter({'dec': 483, 'ctl': 462})\n",
+ "seconds": 0.9
+}

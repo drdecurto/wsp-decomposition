@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# hypothesis: there remain groups outside dev1 \u222a sw_ids; use them (all rows) for held9\ndef gset(f): return {byid[i]['group_id'] for i in json.load(open(f)) if isinstance(i,str) and i in byid}\nd1=gset('dev1.json'); sw=gset('sw_ids.json'); p3=gset('p3_ids.json')\nallg={r['group_id'] for r in rows if r['split']=='practice'}\nfree=allg-d1-sw\nprint(len(d1&sw), len(free), len(free-p3))\n",
+ "py_run": 87,
+ "turn": 96
+}

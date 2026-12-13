@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "edit delta norm 1.2146636247634888 orig 1.0043666362762451 edited ['model.layers.35.mlp.down_proj.weight']\nprobe n 110 Counter({'affine': 21, 'rate': 21, 'energy': 20, 'mean': 16, 'product': 16, 'variance': 16})\n",
+ "seconds": 0.9
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Transfer families: do boundary rows have null facts and the same '?' instruction?\ntc=[r for r in rows if r['split']=='transfer_check']\ntb=[r for r in tc if r['view']=='boundary']\nprint(len(tc), len(tb), collections.Counter(json.loads(r['gold_response'])['status'] for r in tb))\nprint(sum('shown as ?' in r['prompt'][0]['content'] for r in tc)/len(tc), sum('shown as ?' in r['prompt'][0]['content'] for r in prac)/len(prac))\nprint(sum(any(v is None for v in json.loads(r['gold_response'])['facts'].values()) for r in tb))\n",
+ "py_run": 52,
+ "turn": 58
+}

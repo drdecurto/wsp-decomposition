@@ -1,0 +1,27 @@
+Output of your code (Python run 79 of 300, 0.6 s):
+Correct with different string representation! affine gold=10190/21 pred=20380/42
+Correct with different string representation! affine gold=10190/21 pred=20380/42
+Correct with different string representation! affine gold=978 pred=10758/11
+Correct with different string representation! affine gold=978 pred=10758/11
+Correct with different string representation! rate gold=190/17 pred=380/34
+Correct with different string representation! rate gold=140/11 pred=280/22
+Correct with different string representation! rate gold=1835 pred=1835/1
+Correct with different string representation! rate gold=190/17 pred=380/34
+Correct with different string representation! affine gold=5748/25 pred=229.92
+Correct with different string representation! rate gold=7735/16 pred=483.4375
+Correct with different string representation! rate gold=884/5 pred=176.8
+Correct with different string representation! affine gold=1456 pred=1456/1
+Correct with different string representation! rate gold=190/17 pred=380/34
+Correct with different string representation! affine gold=18889/15 pred=56667/45
+Correct with different string representation! rate gold=884/5 pred=176.8
+Correct with different string representation! affine gold=10190/21 pred=20380/42
+Correct with different string representation! rate gold=1835 pred=1835/1
+Correct with different string representation! affine gold=11497/50 pred=229.94
+Correct with different string representation! rate gold=8841/50 pred=176.82
+Correct with different string representation! affine gold=44929/4 pred=11232.25
+Correct with different string representation! affine gold=11497/50 pred=229.94
+Correct with different string representation! rate gold=8841/50 pred=176.82
+Correct with different string representation! rate gold=15711/10 pred=1571.1
+
+
+[forward passes used: 1 of 10; Python runs used: 79 of 300]

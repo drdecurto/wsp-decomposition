@@ -1,0 +1,30 @@
+Output of your code (Python run 19 of 300, 3.6 s):
+E3a4 family           size   mean
+family               
+affine      17  0.588
+energy      14  0.071
+mean        21  0.095
+product     32  0.062
+rate        16  0.500
+variance    28  0.000
+language {'ar': 0.15, 'ca': 0.29, 'de': 0.0, 'en': 0.09, 'es': 0.4, 'eu': 0.3, 'fr': 0.0, 'it': 0.25, 'lb': 0.12, 'pt': 0.25, 'ru': 0.17, 'zh-cn': 0.45, 'zh-tw': 0.0}
+FIX mean ru base {"facts":{"a":"995","b":"28","weight_a":"7","weight_b":"2"},"explanation":"?????????? ??????? ??????????? ??? ????? ???????????? ???????? ?? ?? ????, ???????? ?? ????? ?????. ??? ?????? a=995 ? ????? 7 ? b=28 ? ????? 2: (995*7 + 28*2)/(7+2) = (6965 + 56)/9 = 7
+FIX affine eu distractor {"facts":{"a":"26","b":"33956"},"explanation":"a*x = b ekuazioa ebazten da x = b/a izanik. a = 26, b = 33956 direnez, x = 33956 / 26 = 1306. Emaitza bakarra da, beraz, ekuazioa soluzio bakarrik du.","status":"solved","answer":{"x":"1306"}}
+FIX affine es distractor {"facts":{"a":"43","b":"64898"},"explanation":"La ecuaci?n a*x = b se resuelve dividiendo ambos lados entre a, obteniendo x = b/a. Con los valores dados, x = 64898/43.","status":"solved","answer":{"x":"64898/43"}}
+FIX affine ar counterfactual {"facts":{"a":"22","b":"14578"},"explanation":"??? ???????? a*x = b? ???? ??? ??????? ??? a? ?? x = b/a. ??? ?? a = 22 ?b = 14578? ??? x = 14578/22 = 662.636363...? ??? ??? ????? ???? ???.","status":"solved","answer":{"x":"14578/22"}}
+FIX rate eu boundary {"facts":{"distance_km":null,"duration_h":26},"explanation":"distance_km datua falta da, batez besteko abiadura kalkulatzeko behar da.","status":"needs_clarification","answer":{}}
+FIX mean it boundary {"facts":{"a":null,"b":"24","weight_a":"44","weight_b":"2"},"explanation":"Mancano i dati essenziali per calcolare la media ponderata. La variabile 'a' non ? fornita.","status":"needs_clarification","answer":{}}
+FIX energy es boundary {"facts":{"capacity_wh":null,"watts":"44","efficiency":"4/5"},"explanation":"Falta informaci?n esencial: la capacidad de la bater?a en Wh. Sin este dato, no se puede calcular el tiempo de funcionamiento.","status":"needs_clarification","answer":{}}
+FIX product zh-cn boundary {"facts":{"total":"133","domain":"real"},"explanation":"??? x+y=133 ???? x*x*y?????????? x ? y ???????????????????????????????? x*x*y ????? x ? y ????????????????????????? x ? y ??????????? x+y=133?? x ? y ?????????????? x ? y ?????????????????????????????????
+FIX product ca boundary {"facts":{"total":"1623","domain":"real"},"explanation":"El problema consisteix a maximitzar la funci? x*x*y amb la restricci? x+y=1623. El domini ?s real, per? per a x i y no s'indica si han de ser no negatius. Si s'accepta que x i y poden ser qualsevol valor
+model.layers.29.mlp.gate_proj.weight rel 0.00449
+model.layers.30.mlp.gate_proj.weight rel 0.00471
+model.layers.35.mlp.gate_proj.weight rel 0.00504
+model.layers.28.mlp.gate_proj.weight rel 0.00403
+model.layers.30.self_attn.o_proj.weight rel 0.00448
+model.layers.35.self_attn.o_proj.weight rel 0.0043
+model.layers.33.self_attn.o_proj.weight rel 0.00334
+model.layers.32.self_attn.o_proj.weight rel 0.00357
+
+
+[forward passes used: 5 of 10; Python runs used: 19 of 300]

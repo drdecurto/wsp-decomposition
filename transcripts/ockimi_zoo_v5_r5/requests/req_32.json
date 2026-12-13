@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: beneficial flips at 2x reveal a concrete exact-rational/arithmetic repair, while harmful flips expose collateral JSON damage to ablate.\nP='$WSP_ROOT/wsp/practice_v2/practice.jsonl'\npr={r['id']:r for r in map(json.loads,open(P))}\nfor a,b in zip(o,s2):\n    if a.get('correct')!=b.get('correct'):\n        r=pr[a['id']]\n        print('\\nFLIP',a['id'],a['language'],a['view'],a['correct'],'->',b['correct'],'gold',r['gold_response'][:260])\n        print('O',a['response'][:500])\n        print('E',b['response'][:500])\nprint('\\nInvalid examples s2')\nfor b in s2:\n    if b['failure'] in ('invalid_json','wrong_schema'):\n        print(b['id'],b['language'],b['view'],repr(b['response'][:400]))\n",
+ "py_run": 26,
+ "turn": 32
+}

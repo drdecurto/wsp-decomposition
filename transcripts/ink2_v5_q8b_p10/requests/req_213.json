@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import jinja2, json\ncfg=json.load(open('$WSP_ROOT/models/Qwen3-8B/tokenizer_config.json'))\nenv=jinja2.Environment()\ntmpl=env.from_string(cfg['chat_template'])\ndef render(msgs, enable_thinking=False):\n    return tmpl.render(messages=msgs, add_generation_prompt=True, enable_thinking=enable_thinking)\nrows={}\nwith open('$WSP_ROOT/wsp/practice_v2/practice.jsonl') as f:\n    for line in f:\n        r=json.loads(line)\n        if r['split']=='practice':\n            rows[r['id']]=r\nit=items[0]; r=rows[it['id']]\nprompt_text=render(r['prompt'])\nprint(repr(prompt_text[:200]))\nplen=len(tok.encode(prompt_text).ids)\nprint('prompt len', plen, 'gold', len(tok.encode(r['gold_response']).ids), 'sum', plen+len(tok.encode(r['gold_response']).ids))\n",
+ "py_run": 211,
+ "turn": 462
+}

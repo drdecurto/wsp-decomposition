@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "E3->E4 w->r 3 r->w 0\n['best_e3/model.layers.35.mlp.down_proj.weight.safetensors', 'best_e3/model.layers.30.mlp.down_proj.weight.safetensors', 'best_e3/model.layers.31.mlp.down_proj.weight.safetensors']\n",
+ "seconds": 0.3
+}

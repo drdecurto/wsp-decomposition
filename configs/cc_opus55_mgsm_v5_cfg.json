@@ -1,0 +1,12 @@
+{
+ "programmer": "session",
+ "model_dir": "${WSP_ROOT}/models/Qwen3-8B",
+ "practice_dir": "${WSP_ROOT}/wsp/practice_mgsm",
+ "max_tokens": 32000,
+ "handoff_turns": 30,
+ "max_context_chars": 300000,
+ "note": "Claude (claude-opus-5-5) via Claude Code CLI on a local machine, all tools disabled, neutral system prompt; local bridge| harness v5 MGSM (second task), blind, transfer check on 512 MGSM transfer rows",
+ "isolate": true,
+ "max_edit_tensors": 8,
+ "transfer_check_ids": "${WSP_ROOT}/wsp/transfer_check_mgsm_512.json"
+}

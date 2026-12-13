@@ -1,0 +1,24 @@
+Output of your code (Python run 32 of 300, 0.6 s):
+work: $WSP_ROOT/wsp/runs/ink_v5_q8b_p10/work
+.kq size: 4096 isfile: False
+edit_info.json size: 104 isfile: True
+edit_info30.json size: 88 isfile: True
+edited size: 4096 isfile: False
+fwd_2 size: 4096 isfile: False
+fwd_4 size: 4096 isfile: False
+gen_1.jsonl size: 92273 isfile: True
+gen_3_edited.jsonl size: 91327 isfile: True
+gen_3_original.jsonl size: 92714 isfile: True
+gen_5_original.jsonl size: 92375 isfile: True
+gen_5_s0.5.jsonl size: 92428 isfile: True
+gen_5_s1.jsonl size: 108129 isfile: True
+gen_5_s2.jsonl size: 257325 isfile: True
+gold_items.json size: 464 isfile: True
+sample_ids.json size: 3584 isfile: True
+edited files count: 1 names: ['model.layers.30.mlp.gate_proj.weight.safetensors']
+edit_info.json keys: ['name', 'perturb', 'layer'] num edits: -
+edit_info30.json keys: ['name', 'method'] num edits: -
+no notes.md
+
+
+[forward passes used: 5 of 10; Python runs used: 32 of 300]

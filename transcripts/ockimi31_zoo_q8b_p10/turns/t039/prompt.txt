@@ -1,0 +1,15 @@
+Output of your code (Python run 24 of 300, 13.2 s):
+v2 spec file: {"recipe": "v2_mined", "tensors": ["model.layers.20.mlp.down_proj.weight", "model.layers.23.mlp.down_proj.weight", "model.layers.26.mlp.down_proj.weight", "model.layers.28.mlp.down_proj.weight", "model.layers.30.mlp.down_proj.weight", "model.layers.32.mlp.down_proj.weight", "model.layers.34.mlp.down_proj.weight", "model.layers.35.mlp.down_proj.weight"]}
+20 rank 16 relative Frobenius at 4x 0.011761
+23 rank 16 relative Frobenius at 4x 0.013605
+26 rank 16 relative Frobenius at 4x 0.011406
+28 rank 16 relative Frobenius at 4x 0.013004
+30 rank 16 relative Frobenius at 4x 0.013839
+32 rank 16 relative Frobenius at 4x 0.012172
+34 rank 16 relative Frobenius at 4x 0.013179
+35 rank 16 relative Frobenius at 4x 0.016164
+saved tensors ['model.layers.20.mlp.down_proj.weight', 'model.layers.23.mlp.down_proj.weight', 'model.layers.26.mlp.down_proj.weight', 'model.layers.28.mlp.down_proj.weight', 'model.layers.30.mlp.down_proj.weight', 'model.layers.32.mlp.down_proj.weight', 'model.layers.34.mlp.down_proj.weight', 'model.layers.35.mlp.down_proj.weight']
+tuning n/groups 128 92 cell counts [(('ar', 'base'), 2), (('ar', 'boundary'), 2), (('ar', 'context_academic'), 2)]
+
+
+[forward passes used: 8 of 10; Python runs used: 24 of 300]

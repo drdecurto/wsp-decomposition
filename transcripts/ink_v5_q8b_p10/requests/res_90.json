@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "cwd $WSP_ROOT/wsp/runs/ink_v5_q8b_p10/work\nfiles in cwd: ['edit_info30.json', 'sample_ids.json', 'edit_info.json', 'final_64.json', 'teacher_items_8.json', 'test_single.json', 'gold_items.json', 'practice_ids_128.json', 'sample_32.json', 'tf_2.json', 'req_gen.json']\nsave_edit returned\nTraceback (most recent call last):\n  File \"$WSP_ROOT/wsp/h/kernel_server.py\", line 160, in run_cell\n    exec(compile(tree, \"<cell>\", \"exec\"), G)\n  File \"<cell>\", line 14, in <module>\nTypeError: 'list' object is not callable\n",
+ "seconds": 0.6
+}

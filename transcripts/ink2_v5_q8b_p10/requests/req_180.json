@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json, os\nwb='.'\nprint('fwd_2:', os.listdir('fwd_2'))\nprint(open('tf_items.json').read()[:500])\nprint('gen_1 lines:', sum(1 for _ in open('gen_1.jsonl')))\n",
+ "py_run": 178,
+ "turn": 389
+}

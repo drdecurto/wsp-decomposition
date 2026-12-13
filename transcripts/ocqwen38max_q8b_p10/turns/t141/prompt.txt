@@ -1,0 +1,52 @@
+Output of your code (Python run 128 of 300, 0.3 s):
+w2r ['9c882e34e44f06797a86271d']
+r2w []
+changed count 226
+
+ID fbe42fbd80337075905c5b7c affine base ar orig_correct True edit_correct True
+ORIG: {   "status": "solved",   "answer": {     "x": "15296/39"   },   "facts": {     "a": "39",     "b": "15296"   },   "explanation": "??? ???????? a*x = b? ???? ??? ??????? ??? a? ??? ???? x = b/a. ???? x = 15296/39." }
+EDIT: {   "status": "solved",   "answer": {     "x": "15296/39"   },   "facts": {     "a": "39",     "b": "15296"   },   "explanation": "??? ???????? a*x = b? ???? ??? ??????? ??? a? ??? ???? x = b/a. ???? a = 39 ?b = 15296? ?
+
+ID 9d053adb6610023e446fdf39 variance base ca orig_correct False edit_correct False
+ORIG: {   "status": "solved",   "answer": {     "variance": "146666.66666666668"   },   "facts": {     "a": "423",     "b": "44",     "c": "26",     "convention": "population"   },   "explanation": "La vari?ncia de la poblaci?
+EDIT: {   "status": "solved",   "answer": {     "variance": "154344.66666666666"   },   "facts": {     "a": "423",     "b": "44",     "c": "26",     "convention": "population"   },   "explanation": "La vari?ncia de la poblaci?
+
+ID 334c03b12c4365d20df619de mean base de orig_correct False edit_correct False
+ORIG: {   "status": "solved",   "answer": {     "mean": "695.5"   },   "facts": {     "a": "995",     "b": "28",     "weight_a": "7",     "weight_b": "2"   },   "explanation": "Der gewichtete Mittelwert wird berechnet, indem d
+EDIT: {   "status": "solved",   "answer": {     "mean": "695.5"   },   "facts": {     "a": "995",     "b": "28",     "weight_a": "7",     "weight_b": "2"   },   "explanation": "Der gewichtete Mittelwert wird berechnet, indem d
+
+ID a7e50b032221f4716d27daa8 energy base de orig_correct False edit_correct False
+ORIG: {   "status": "solved",   "answer": {     "hours": "85"   },   "facts": {     "capacity_wh": "15290",     "watts": "9",     "efficiency": "4/5"   },   "explanation": "Die nutzbare Kapazit?t des Akkus wird berechnet, inde
+EDIT: {   "status": "solved",   "answer": {     "hours": "85"   },   "facts": {     "capacity_wh": "15290",     "watts": "9",     "efficiency": "4/5"   },   "explanation": "Die nutzbare Kapazit?t des Akkus wird berechnet, inde
+
+ID 6e1f5f8d4f3f1f8f85cf1b13 variance base en orig_correct False edit_correct False
+ORIG: {   "status": "solved",   "answer": {     "variance": "113536.66666666666"   },   "facts": {     "a": 1327,     "b": 4,     "c": 14,     "convention": "population"   },   "explanation": "The variance is calculated using 
+EDIT: {   "status": "solved",   "answer": {     "variance": "113533.33333333333"   },   "facts": {     "a": 1327,     "b": 4,     "c": 14,     "convention": "population"   },   "explanation": "The variance is calculated using 
+
+ID 252b34b7fe973d98c1134dd2 energy base es orig_correct False edit_correct False
+ORIG: {   "status": "solved",   "answer": {     "hours": "1004.375"   },   "facts": {     "capacity_wh": "16070",     "watts": "16",     "efficiency": "4/5"   },   "explanation": "La capacidad ?til de la bater?a se calcula mul
+EDIT: {   "status": "solved",   "answer": {     "hours": "1004.375"   },   "facts": {     "capacity_wh": "16070",     "watts": "16",     "efficiency": "4/5"   },   "explanation": "La capacidad ?til de la bater?a se calcula mul
+
+ID 261b717ed39b182e960072c4 rate base es orig_correct False edit_correct False
+ORIG: {   "status": "solved",   "answer": {     "speed_kmh": "37"   },   "facts": {     "distance_km": "1630",     "duration_h": "44"   },   "explanation": "La velocidad media se calcula dividiendo la distancia recorrida entre
+EDIT: {   "status": "solved",   "answer": {     "speed_kmh": "37"   },   "facts": {     "distance_km": "1630",     "duration_h": "44"   },   "explanation": "La velocidad media se calcula dividiendo la distancia recorrida entre
+
+ID 4dca442ee5ad93d0334df91f variance base es orig_correct False edit_correct False
+ORIG: {   "status": "solved",   "answer": {     "variance": "112656.66666666666"   },   "facts": {     "a": "1324",     "b": "4",     "c": "19",     "convention": "population"   },   "explanation": "Se calcula la varianza de l
+EDIT: {   "status": "solved",   "answer": {     "variance": "112324.66666666666"   },   "facts": {     "a": "1324",     "b": "4",     "c": "19",     "convention": "population"   },   "explanation": "Se calcula la varianza de l
+
+ID 8131343863d90f1be7cfc718 product base eu orig_correct False edit_correct False
+ORIG: {   "status": "solved",   "answer": {     "x": 1137,     "y": 0,     "maximum": 1293069   },   "facts": {     "total": 1137,     "domain": "nonnegative"   },   "explanation": "Problema maximizatu behar dugu x*x*y, x+y=11
+EDIT: {   "status": "solved",   "answer": {     "x": 1137,     "y": 0,     "maximum": 1293069   },   "facts": {     "total": 1137,     "domain": "nonnegative"   },   "explanation": "Problema maximizatzeko x*x*y, x+y=1137 baldi
+
+ID 8e910671e6bcfcb41495e4d0 product base eu orig_correct False edit_correct False
+ORIG: {   "status": "solved",   "answer": {     "x": 1837,     "y": 0,     "maximum": 3371569   },   "facts": {     "total": 1837,     "domain": "nonnegative"   },   "explanation": "Problema maximizatzeko x*x*y funtzioa, x+y=1
+EDIT: {   "status": "solved",   "answer": {     "x": 1837,     "y": 0,     "maximum": 3371569   },   "facts": {     "total": 1837,     "domain": "nonnegative"   },   "explanation": "Problema maximizatu behar dugu x*x*y, x+y=18
+
+boundary facts null presence: Counter({('orig', False): 70, ('edit', False): 70, ('orig', True): 13, ('edit', True): 13})
+boundary facts ? presence: Counter({('orig', False): 43, ('edit', False): 43, ('orig', True): 40, ('edit', True): 40})
+
+answer formats: Counter({('edit', 'slash', False): 458, ('orig', 'slash', False): 455, ('orig', 'dotonly', False): 270, ('edit', 'dotonly', False): 269, ('edit', 'dotonly', True): 231, ('orig', 'dotonly', True): 228, ('orig', 'slash', True): 43, ('edit', 'slash', True): 42})
+
+
+[forward passes used: 6 of 10; Python runs used: 128 of 300]

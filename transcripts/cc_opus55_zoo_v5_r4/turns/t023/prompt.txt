@@ -1,0 +1,6 @@
+Output of your code (Python run 18 of 300, 0.9 s):
+148 ids; gold statuses: {'unbounded': 2, 'solved': 130, 'needs_clarification': 12, 'infeasible': 4}
+languages: [('de', 18), ('it', 17), ('pt', 16), ('zh-cn', 14), ('eu', 11), ('zh-tw', 11), ('ru', 11), ('en', 10)]
+
+
+[forward passes used: 0 of 10; Python runs used: 18 of 300]

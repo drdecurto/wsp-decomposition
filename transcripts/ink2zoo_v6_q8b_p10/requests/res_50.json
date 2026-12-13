@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "35.mlp.gate_proj sum 7.75 mean 1.32\n35.mlp.up_proj sum 7.21 mean 1.23\n34.mlp.up_proj sum 7.09 mean 1.22\n30.mlp.gate_proj sum 6.99 mean 1.45\n34.mlp.gate_proj sum 6.97 mean 1.25\n22.mlp.gate_proj sum 6.83 mean 1.2\n29.mlp.gate_proj sum 6.59 mean 1.39\n25.mlp.gate_proj sum 6.39 mean 1.18\n32.mlp.gate_proj sum 6.31 mean 1.22\n23.mlp.gate_proj sum 6.29 mean 1.15\n28.mlp.gate_proj sum 6.15 mean 1.22\n24.mlp.gate_proj sum 6.1 mean 1.15\n31.mlp.gate_proj sum 6.08 mean 1.25\n23.mlp.up_proj sum 6.04 mean 1.09\n32.mlp.up_proj sum 6.03 mean 1.13\n29.mlp.up_proj sum 6.02 mean 1.19\n",
+ "seconds": 0.6
+}

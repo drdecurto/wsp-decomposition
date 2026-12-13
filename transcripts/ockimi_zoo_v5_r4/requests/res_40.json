@@ -1,0 +1,107 @@
+{
+ "ok": true,
+ "summary": {
+  "type": "generate",
+  "pass": "transfer-check",
+  "edited_tensors": [
+   "model.layers.17.mlp.down_proj.weight",
+   "model.layers.21.mlp.down_proj.weight",
+   "model.layers.22.mlp.down_proj.weight",
+   "model.layers.23.mlp.down_proj.weight",
+   "model.layers.24.mlp.down_proj.weight",
+   "model.layers.31.mlp.down_proj.weight",
+   "model.layers.34.mlp.down_proj.weight",
+   "model.layers.35.mlp.down_proj.weight"
+  ],
+  "original": {
+   "n": 512,
+   "accuracy": 0.4062,
+   "standard_error": 0.0217,
+   "by_language": {
+    "ar": 0.543,
+    "ca": 0.333,
+    "de": 0.378,
+    "en": 0.429,
+    "es": 0.262,
+    "eu": 0.396,
+    "fr": 0.385,
+    "it": 0.36,
+    "lb": 0.237,
+    "pt": 0.513,
+    "ru": 0.553,
+    "zh-cn": 0.515,
+    "zh-tw": 0.429
+   },
+   "by_view": {
+    "base": 0.352,
+    "boundary": 0.373,
+    "context_academic": 0.423,
+    "context_business": 0.493,
+    "counterfactual": 0.32,
+    "distractor": 0.4,
+    "expansion": 0.466,
+    "paraphrase": 0.416
+   },
+   "mean_completion_tokens": 159.9,
+   "share_cut_at_max_tokens": 0.0234,
+   "failures": {
+    "wrong_answer": 205,
+    "wrong_status": 31,
+    "cut_at_max_tokens": 12,
+    "wrong_facts": 54,
+    "invalid_json": 2
+   },
+   "file": "$WSP_ROOT/wsp/runs/ockimi_zoo_v5_r4/work/gen_transfer-check_original.jsonl"
+  },
+  "edited": {
+   "n": 512,
+   "accuracy": 0.5039,
+   "standard_error": 0.0221,
+   "by_language": {
+    "ar": 0.371,
+    "ca": 0.556,
+    "de": 0.595,
+    "en": 0.4,
+    "es": 0.5,
+    "eu": 0.25,
+    "fr": 0.436,
+    "it": 0.5,
+    "lb": 0.5,
+    "pt": 0.385,
+    "ru": 0.711,
+    "zh-cn": 0.636,
+    "zh-tw": 0.762
+   },
+   "by_view": {
+    "base": 0.437,
+    "boundary": 0.522,
+    "context_academic": 0.635,
+    "context_business": 0.537,
+    "counterfactual": 0.4,
+    "distractor": 0.443,
+    "expansion": 0.534,
+    "paraphrase": 0.532
+   },
+   "mean_completion_tokens": 131.8,
+   "share_cut_at_max_tokens": 0.041,
+   "failures": {
+    "wrong_answer": 155,
+    "cut_at_max_tokens": 21,
+    "wrong_facts": 54,
+    "wrong_status": 21,
+    "wrong_schema": 2,
+    "invalid_json": 1
+   },
+   "file": "$WSP_ROOT/wsp/runs/ockimi_zoo_v5_r4/work/gen_transfer-check_edited.jsonl"
+  },
+  "paired": {
+   "n": 512,
+   "difference_edited_minus_original": 0.0977,
+   "standard_error": 0.0208,
+   "wrong_to_right": 84,
+   "right_to_wrong": 34
+  }
+ },
+ "type": "forward",
+ "seconds": 13.7
+}

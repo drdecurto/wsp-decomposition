@@ -1,0 +1,40 @@
+Output of your code (Python run 51 of 300, 1.5 s):
+
+ A1
+rectangle n 48 orig 27 edit 27 delta 0
+system n 40 orig 33 edit 33 delta 0
+workrate n 40 orig 0 edit 0 delta 0
+failures Counter({None: 60, 'wrong_answer': 41, 'wrong_status': 21, 'wrong_facts': 6})
+transitions Counter({('wrong_answer', None): 1, (None, 'wrong_status'): 1})
+
+ A2
+rectangle n 48 orig 27 edit 31 delta 4
+system n 40 orig 33 edit 32 delta -1
+workrate n 40 orig 0 edit 1 delta 1
+failures Counter({None: 64, 'wrong_answer': 46, 'wrong_status': 13, 'wrong_facts': 5})
+transitions Counter({('wrong_status', None): 3, ('wrong_answer', None): 1, (None, 'wrong_answer'): 1, ('wrong_facts', None): 1})
+
+ A3
+rectangle n 48 orig 27 edit 31 delta 4
+system n 40 orig 33 edit 30 delta -3
+workrate n 40 orig 0 edit 2 delta 2
+failures Counter({None: 63, 'wrong_answer': 45, 'wrong_status': 10, 'wrong_facts': 6, 'wrong_schema': 2, 'cut_at_max_tokens': 2})
+transitions Counter({('wrong_status', None): 5, (None, 'wrong_answer'): 3, (None, 'wrong_schema'): 2, ('wrong_answer', None): 2, ('wrong_facts', None): 1})
+
+ A4
+rectangle n 48 orig 27 edit 39 delta 12
+system n 40 orig 33 edit 35 delta 2
+workrate n 40 orig 0 edit 4 delta 4
+failures Counter({None: 78, 'wrong_answer': 28, 'wrong_schema': 9, 'wrong_facts': 8, 'wrong_status': 5})
+transitions Counter({('wrong_status', None): 12, ('wrong_answer', None): 9, (None, 'wrong_answer'): 2, (None, 'wrong_schema'): 2, ('wrong_facts', None): 1})
+
+triage A3 language correct orig/edit
+ar 3 3; ca 0 1; de 3 3; en 1 1; es 4 4; eu 1 1; fr 2 3; it 2 3; lb 0 0; pt 2 2; ru 4 6; zh-cn 2 3; zh-tw 0 0; 
+
+triage A4 language correct orig/edit
+ar 3 3; ca 0 1; de 3 7; en 1 1; es 4 4; eu 1 0; fr 2 4; it 2 3; lb 0 0; pt 2 2; ru 4 4; zh-cn 2 3; zh-tw 0 0; 
+
+Current scale check [('model.layers.29.mlp.gate_proj.weight', 0.014899300411343575), ('model.layers.29.self_attn.o_proj.weight', 0.016429433599114418), ('model.layers.31.self_attn.o_proj.weight', 0.015930674970149994), ('model.layers.34.mlp.gate_proj.weight', 0.014630894176661968), ('model.layers.37.self_attn.o_proj.weight', 0.016179371625185013), ('model.layers.39.mlp.gate_proj.weight', 0.018075531348586082), ('model.layers.39.self_attn.o_proj.weight', 0.015229908749461174), ('model.layers.39.self_attn.q_proj.weight', 0.01665596105158329)]
+
+
+[forward passes used: 10 of 10; Python runs used: 51 of 300]

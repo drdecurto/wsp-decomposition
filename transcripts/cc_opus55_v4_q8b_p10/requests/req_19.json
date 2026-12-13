@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Does the instruction shift the first answer token toward the gold (exact) value? Compare top-1 match with gold's first token\nF='fwd_2/'; tk=np.load(F+'topk_ids.npy'); tl=np.load(F+'topk_logprobs.npy'); print(tk.shape)\nM=pd.DataFrame(meta,columns=['id','cond']); \ndef goldfirst(id_):\n    gr=json.loads(G.loc[id_,'gold_response']); u=G.loc[id_,'prompt'][1]['content']; v=gr['answer'][firstkey(u)]\n    return tok.encode(v).ids[0], v\ngf=[goldfirst(i) for i in M.id]; M['gtok']=[a for a,b in gf]; M['gval']=[b for a,b in gf]\nlast=lambda a: a[:, -1] if a.ndim==3 else a\nTK=tk if tk.ndim==2 else None\nprint(tk.ndim)\n",
+ "py_run": 17,
+ "turn": 20
+}

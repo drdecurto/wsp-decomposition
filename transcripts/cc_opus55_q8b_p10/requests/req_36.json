@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Inspect prompt contract to see if key order is specified\np=rows[0]['prompt']; print(p[0]['content'][:1500]); print('----'); print(p[1]['content'][-700:])\nprint(rows[0]['gold_response'][:300])\n",
+ "py_run": 32,
+ "turn": 36
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: Look at `mean (ru)` and `energy (eu)` and `variance (pt)` in run 142!\n# In `mean (ru)`:\n#   GOLD ans: `{'mean': '79453/57'}`\n#   GEN ans : `{'mean': '1320.0'}`\n#   GEN expl: `... (1443 * 55 + 44 * 2) / (55 + 2) = (79365 + 88) / 57 = 79453 / 57 = 1320.0.`\n# THE MODEL LITERALLY WROTE `79453 / 57` IN ITS EXPLANATION!\n# Look at `energy (eu)`:\n#   GOLD ans: `{'hours': '5896/13'}` (note: 11792 / 26 = 5896 / 13!)\n#   GEN ans : `{'hours': 14740}`\n#   GEN expl: `... 14740 * 0,8 = 11792 Wh da. Karga konstantea 26 W-koa da, beraz, funtzionamendu-ordua 11792 / 26 = 14740 ordu da.`\n# THE MODEL LITERALLY WROTE `11792 / 26` IN ITS EXPLANATION! (And in the grader, numbers are compared as exact rationals, so `\"11792/26\"` == `\"5896/13\"`!)\n# Look at `variance (pt)` (let's print the rest of `variance (pt)`'s explanation!):\nfor r in gen1:\n    if r['family'] == 'variance' and r['language'] == 'pt' and r['view'] == 'base':\n        print(\"variance (pt) full expl:\", r['response'])\n        break\n",
+ "py_run": 143,
+ "turn": 149
+}

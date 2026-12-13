@@ -1,0 +1,9 @@
+Output of your code (Python run 48 of 300, 0.6 s):
+CWD $WSP_ROOT/wsp/runs/ockimi31_q8b_p10/work
+W $WSP_ROOT/runs/ockimi31_q8b_p10/work True
+FILES []
+EDITED ['model.layers.32.mlp.down_proj.weight']
+rows <class 'list'> 0
+
+
+[forward passes used: 7 of 10; Python runs used: 48 of 300]

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: tensors where adapters agree strongly (high cos, large mean rel) carry the shared improvement\nzs=pd.read_csv('zoo_stats.csv',index_col=0)\nprint(zs.describe().round(4).to_string()[:800])\nprint(zs.sort_values('mrel',ascending=False).head(20)[['name','rel','cos','mrel']].to_string())\nprint(zs.groupby('typ')[['rel','cos','mrel']].mean().round(4))\n",
+ "py_run": 42,
+ "turn": 44
+}

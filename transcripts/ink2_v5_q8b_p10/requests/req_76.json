@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import os, json\nprint(os.listdir('$WSP_ROOT/wsp/practice_v2'))\nprint(os.listdir('runs/ink2_v5_q8b_p10/work')[:50])\nprint(open('runs/ink2_v5_q8b_p10/work/notes.md').read()[-2000:])\n",
+ "py_run": 74,
+ "turn": 247
+}

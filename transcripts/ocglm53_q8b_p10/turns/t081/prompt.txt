@@ -1,0 +1,31 @@
+Output of your code (Python run 70 of 300, 0.9 s):
+== pv_meta.json ==
+ [{"id": "75bf25924b78c4dca359c259", "v": "A", "family": "affine", "status": "infeasible", "lang": "zh-tw", "view": "boundary"}, {"id": "75bf25924b78c4dca359c259", "v": "B", "family": "affine", "status": "infeasible", "lang": "zh-tw", "view": "boundary"}, {"id": "75bf25924b78c4dca359c259", "v": "C", "family": "affine", "status": "infeasible", "lang": "zh-tw", "view": "boundary"}, {"id": "75bf25924b78c4dca359c259", "v": "D", "family": "affine", "status": "infeasible", "lang": "zh-tw", "view": "boundary"}, {"id": "98234a593f50466147e39eee", "v": "A", "family": "affine", "status": "infeasible", "lang": "it", "view": "boundary"}, {"id": "98234a593f50466147e39eee", "v": "B", "family": "affine", "status": "infeasible", "lang": "it", "view": "boundary"}, {"id": "98234a593f50466147e39eee", "v": "C" 
+
+== pv2_meta.json ==
+ [{"id": "75bf25924b78c4dca359c259", "v": "E", "family": "affine", "status": "infeasible", "lang": "zh-tw", "view": "boundary"}, {"id": "75bf25924b78c4dca359c259", "v": "H", "family": "affine", "status": "infeasible", "lang": "zh-tw", "view": "boundary"}, {"id": "98234a593f50466147e39eee", "v": "E", "family": "affine", "status": "infeasible", "lang": "it", "view": "boundary"}, {"id": "98234a593f50466147e39eee", "v": "H", "family": "affine", "status": "infeasible", "lang": "it", "view": "boundary"}, {"id": "776d394dfcf63623209a55cf", "v": "E", "family": "affine", "status": "infeasible", "lang": "pt", "view": "boundary"}, {"id": "776d394dfcf63623209a55cf", "v": "H", "family": "affine", "status": "infeasible", "lang": "pt", "view": "boundary"}, {"id": "6ca979fbfe742520f529f126", "v": "E", "fam 
+
+== pv_prompts.json 336 first prompt (400ch):
+'???????? a*x=b?a=0?b=15296?????? x????????????\nJSON answer keys: x. JSON facts keys: a, b.\nCanonical facts units: km, h, Wh, W. Missing facts: null.' 
+
+== pv2_prompts.json 288 first prompt (400ch):
+'???????? a*x=b?a=0?b=15296?????? x????????????\nJSON answer keys: x. JSON facts keys: a, b.\nCanonical facts units: km, h, Wh, W. Missing facts: null.\nOutput JSON keys in this order: status, facts, explanation, answer.' 
+
+== tf1_items.json 794 first item: {"id": "57c6845018d742f72462f60d", "completion": "gold", "tag": "gold|True|57c6845018d742f72462f60d"}
+== tf2_items.json 1615 first item: {"id": "57c6845018d742f72462f60d", "completion": "{\n  \"status\": \"", "tag": "statusdec"}
+
+== gen_1: n=512 acc=0.158
+ failures: {'wrong_answer': 308, None: 81, 'cut_at_max_tokens': 9, 'wrong_facts': 61, 'wrong_schema': 1, 'wrong_status': 48, 'invalid_json': 4}
+ by view: {'base': '9/60', 'boundary': '19/92', 'context_academic': '11/60', 'context_business': '12/60', 'counterfactual': '8/60', 'distractor': '8/60', 'expansion': '8/60', 'paraphrase': '6/60'}
+ by lang: {'ar': '5/39', 'ca': '5/37', 'de': '7/40', 'en': '8/44', 'es': '7/42', 'eu': '1/37', 'fr': '10/42', 'it': '4/37', 'lb': '6/37', 'pt': '8/37', 'ru': '5/44', 'zh-cn': '10/40', 'zh-tw': '5/36'}
+
+== gen_3: n=336 acc=0.262
+ failures: {None: 88, 'wrong_status': 36, 'wrong_answer': 138, 'wrong_facts': 70, 'cut_at_max_tokens': 3, 'invalid_json': 1}
+ by view: {'base': '0/4', 'boundary': '16/96', 'context_academic': '12/48', 'context_business': '21/52', 'counterfactual': '9/36', 'distractor': '15/36', 'expansion': '4/20', 'paraphrase': '9/36', 'units': '2/8'}
+ by lang: {'ar': '17/28', 'ca': '5/24', 'de': '5/12', 'en': '8/24', 'es': '4/28', 'eu': '4/44', 'fr': '18/32', 'it': '4/20', 'lb': '3/16', 'pt': '2/32', 'ru': '5/20', 'zh-cn': '5/32', 'zh-tw': '8/24'}
+
+gen_3 ids overlap gen_1: 4
+gen_3 sample response: '{\n  "status": "infeasible",\n  "facts": {\n    "a": "0",\n    "b": "15296"\n  },\n  "explanation": "?????????? a*x = b?? a = 0 ?????? 0*x = 15296????? 0 = 15296???????????????",\n  "answer": {}\n}'
+
+
+[forward passes used: 3 of 10; Python runs used: 70 of 300]

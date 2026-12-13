@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: Reload essential variables after kernel restart and inspect df_comp for down_proj and o_proj.\nimport os, json, math, glob\nfrom collections import Counter\nimport numpy as np\nimport pandas as pd\nimport torch\n\nos.chdir(WORK)\ndf_comp = pd.read_csv(\"df_comp.csv\")\ndf_r1 = pd.read_csv(\"df_r1.csv\")\nwith open(\"gen_1.jsonl\") as f:\n    gen1 = [json.loads(line) for line in f]\nwith open(\"dev_512.json\") as f:\n    dev_512 = json.load(f)\nwith open(\"val_512.json\") as f:\n    val_512 = json.load(f)\nwith open(\"sweep_128.json\") as f:\n    sweep_128 = json.load(f)\n\nprint(\"Top 15 down_proj by shared_34:\")\nprint(df_comp[df_comp['mod'] == 'mlp.down_proj'].sort_values('shared_34', ascending=False).head(15).to_string(index=False))\n\nprint(\"\\nTop 15 o_proj by shared_34:\")\nprint(df_comp[df_comp['mod'] == 'self_attn.o_proj'].sort_values('shared_34', ascending=False).head(15).to_string(index=False))\n",
+ "py_run": 126,
+ "turn": 132
+}

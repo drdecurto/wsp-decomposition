@@ -1,0 +1,60 @@
+Output of your code (Python run 48 of 300, 0.9 s):
+=== model.layers.17.mlp.down_proj.weight (S[:4] = [0.374, 0.082, 0.066, 0.043]) ===
+  k=0 (S=0.374) +: ' sw', ' broadly', 'rement', 'visit', '.layouts', '_TRY', 'apse', '?'
+  k=0 (S=0.374) -: '??', 'trait', '_trait', '?', '?', 'chl', 'constraint', '??'
+  k=1 (S=0.082) +: '?', '???', ' HIT', ' Flor', '?', ' Urb', ' SES', ' benef'
+  k=1 (S=0.082) -: '??', ' noqa', 'i?res', 'n?', 'phans', 'i?re', '??', ' ch?y'
+  k=2 (S=0.066) +: ' Balt', 'atri', ' bac', '???', 'oup', 'LayoutManager', '???', 'Std'
+  k=2 (S=0.066) -: ' uda', 'instr', ' n?mlich', ' cocks', 'usp', 'ittel', ' ADDR', ' Restoration'
+=== model.layers.24.mlp.down_proj.weight (S[:4] = [0.412, 0.111, 0.097, 0.067]) ===
+  k=0 (S=0.412) +: '??', 'Strategy', '???', '@SuppressWarnings', '?', '??', ' Selector', '???'
+  k=0 (S=0.412) -: '??', ' constraints', ' constrain', ' constraint', '???', 'constraints', '?', ' CONSTRAINT'
+  k=1 (S=0.111) +: 'facts', ' avalia??es', ' facts', '?', '??', '??', '??', '???'
+  k=1 (S=0.111) -: 'shint', '?', ' limited', ' Abram', ' corr', '???', 'yne', '??'
+  k=2 (S=0.097) +: ' Capacity', '?', ' paradise', ' dur', ' lo', '??', 'icable', ' ???'
+  k=2 (S=0.097) -: 'constraint', '??', '?', ' constraints', 'heed', 'Constraints', 'ulin', '/gl'
+=== model.layers.30.self_attn.o_proj.weight (S[:4] = [0.427, 0.086, 0.078, 0.063]) ===
+  k=0 (S=0.427) +: 'usable', ' ->', ' conventions', ' convention', '??', '?', ' ->\n', ' ?'
+  k=0 (S=0.427) -: '??', 'Isn', 'ANCE', '({', ' Intro', 'isNaN', '=(', ' manip'
+  k=1 (S=0.086) +: 'facts', ' facts', ' Facts', '??', ' factual', 'usable', '??', ':`'
+  k=1 (S=0.086) -: '??', ' constraint', '??', ' Constraints', ' constraints', ' restriction', 'constraint', 'Constraints'
+  k=2 (S=0.078) +: '??', 'DbType', ' Constraints', ' G?', '?', 'Restr', 'constraints', '?'
+  k=2 (S=0.078) -: ' ->', ' ->\n', ' -->', '->$', '->', ' --->', '->{', ' <->'
+=== model.layers.30.mlp.down_proj.weight (S[:4] = [0.419, 0.095, 0.092, 0.077]) ===
+  k=0 (S=0.419) +: 'usable', '??', ' conventions', ' convention', 'Convention', ' usable', ' conven', ' mean'
+  k=0 (S=0.419) -: '??', 'greSQL', '=(\n', ' forn', ' assuming', '=(', '?', '?'
+  k=1 (S=0.095) +: ' indic', ' indication', '??', ' indications', ' or', 'indic', ' indicated', ' indicating'
+  k=1 (S=0.095) -: 'facts', ' facts', ' Facts', '{"', ' factual', ' {"', '>{"', '??'
+  k=2 (S=0.092) +: '?', '?', '?', '?', 'B', ' kommer', '??', '?'
+  k=2 (S=0.092) -: 'facts', ' facts', ' Facts', '??', '???', ' current', ' factual', '???'
+=== model.layers.31.mlp.down_proj.weight (S[:4] = [0.453, 0.09, 0.077, 0.066]) ===
+  k=0 (S=0.453) +: '?', ' \u200b\u200b', ' forn', '???', '=(\n', '({\n\n', ' QPainter', '?'
+  k=0 (S=0.453) -: 'usable', ' convention', '??', ' conventions', 'mean', ' usable', 'Convention', ' mean'
+  k=1 (S=0.090) +: '->{', ' \u200b\u200b', 'facts', 'PLE', '{@', ' -,', 'qus', '":{"'
+  k=1 (S=0.090) -: 'Jer', ' convention', 'observ', ' ?', ' Bed', '?', '??', ' observ'
+  k=2 (S=0.077) +: ' convention', ' convent', ' Convention', ' conventions', ' conv', 'riad', 'iT', '.Contracts'
+  k=2 (S=0.077) -: 'speed', ' speed', 'Speed', ' Speed', '_speed', ' capacity', '-speed', ' SPEED'
+=== model.layers.34.mlp.down_proj.weight (S[:4] = [0.403, 0.101, 0.069, 0.06]) ===
+  k=0 (S=0.403) +: 'usable', 'mean', ' ug', ' decor', 'facts', ' usable', ' d?cor', ' conven'
+  k=0 (S=0.403) -: ' forn', ' (', ' [', ' *', ' value', ' Limit', '=', '(['
+  k=1 (S=0.101) +: ' ->', ' ->\n', ' =', '->', '.', '->\n', ' decor', ' -->'
+  k=1 (S=0.101) -: 'mean', 'usable', 'facts', ' mean', ' Mean', ' PERMISSION', ' variance', 'Mean'
+  k=2 (S=0.069) +: '_wh', ' indic', ' capacity', ' ?', ' Capacity', '/w', '-wh', ' tot'
+  k=2 (S=0.069) -: 'facts', ' forn', 'iew', ' facts', ' Facts', 'usable', 'missing', '??'
+=== model.layers.35.self_attn.o_proj.weight (S[:4] = [0.389, 0.088, 0.072, 0.055]) ===
+  k=0 (S=0.389) +: ' (', ' *', '4', ' four', ' [', ' forn', ' f', '='
+  k=0 (S=0.389) -: 'usable', 'mean', 'facts', ' optimum', ' stated', ' usable', ' mean', '-mean'
+  k=1 (S=0.088) +: ' erg', ' Bed', '5', '?', ' five', '{"', ' Erg', 'Bed'
+  k=1 (S=0.088) -: 'usable', 'mean', ' convention', ' stated', 'Convention', '0', ' mean', '_variance'
+  k=2 (S=0.072) +: ' =', ' *', '\n', ' **', '\n\n', '-', '.', ' and'
+  k=2 (S=0.072) -: 'usable', 'speed', 'facts', 'eff', ' Capacity', ' capacity', '_wh', 'mean'
+=== model.layers.35.mlp.down_proj.weight (S[:4] = [0.443, 0.217, 0.076, 0.062]) ===
+  k=0 (S=0.443) +: '","', ' (', ' **', "','", ' *', 'facts', ' ","', '",'
+  k=0 (S=0.443) -: ' =', ' =\n', ' optimum', ' =\r\n', ' =\n\n', ' indic', ' =$', ' ->'
+  k=1 (S=0.217) +: '\n', ' ', ':', ' status', '2', '1', ',', '.'
+  k=1 (S=0.217) -: 'facts', ' facts', ' Facts', ',{"', '??', 'usable', '???', ".','"
+  k=2 (S=0.076) +: '.', ',', ' ', '1', '0', '"', ' (', '?'
+  k=2 (S=0.076) -: ' =\n\n', ' =\r\n', ' =$', ' *\n\n', ' *\\', ' ?\n\n', ' *</', ' **\n'
+
+
+[forward passes used: 1 of 10; Python runs used: 48 of 300]

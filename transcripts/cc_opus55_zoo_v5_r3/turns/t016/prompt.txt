@@ -1,0 +1,5 @@
+Output of your code (Python run 14 of 300, 0.6 s):
+640 {'id': '73233d96bdaee14153f6fe26', 'completion': '{"answer":{"variance":"'} {'id': '73233d96bdaee14153f6fe26', 'val': '6290618/9', 'first': 21, 'fam': 'variance', 'lang': 'ru', 'view': 'counterfactual'}
+
+
+[forward passes used: 1 of 10; Python runs used: 14 of 300]

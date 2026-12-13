@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "hold panel Counter({'product': 70, 'energy': 67, 'rate': 67, 'variance': 64, 'mean': 60, 'affine': 56}) Counter({'context_academic': 51, 'context_business': 50, 'expansion': 50, 'counterfactual': 46, 'distractor': 45, 'boundary': 44, 'base': 41, 'paraphrase': 40, 'units': 17})\nsaved four-gate probe\n",
+ "seconds": 2.7
+}

@@ -1,0 +1,105 @@
+Forward pass 5 of 10 finished (81.5 s). Summary:
+{
+ "type": "generate",
+ "pass": 5,
+ "edited_tensors": [
+  "model.layers.10.mlp.down_proj.weight",
+  "model.layers.16.mlp.down_proj.weight",
+  "model.layers.22.mlp.down_proj.weight",
+  "model.layers.28.mlp.down_proj.weight",
+  "model.layers.30.mlp.down_proj.weight",
+  "model.layers.32.mlp.down_proj.weight",
+  "model.layers.34.mlp.down_proj.weight",
+  "model.layers.35.mlp.down_proj.weight"
+ ],
+ "original": {
+  "n": 512,
+  "accuracy": 0.1621,
+  "standard_error": 0.0163,
+  "by_language": {
+   "ar": 0.179,
+   "ca": 0.179,
+   "de": 0.154,
+   "en": 0.15,
+   "es": 0.3,
+   "eu": 0.128,
+   "fr": 0.077,
+   "it": 0.103,
+   "lb": 0.075,
+   "pt": 0.1,
+   "ru": 0.308,
+   "zh-cn": 0.179,
+   "zh-tw": 0.175
+  },
+  "by_view": {
+   "base": 0.175,
+   "boundary": 0.141,
+   "context_academic": 0.2,
+   "context_business": 0.175,
+   "counterfactual": 0.109,
+   "distractor": 0.185,
+   "expansion": 0.159,
+   "paraphrase": 0.154
+  },
+  "mean_completion_tokens": 168.2,
+  "share_cut_at_max_tokens": 0.0176,
+  "failures": {
+   "wrong_answer": 323,
+   "wrong_facts": 66,
+   "wrong_status": 28,
+   "cut_at_max_tokens": 9,
+   "invalid_json": 3
+  },
+  "file": "$WSP_ROOT/wsp/runs/ockimi31_zoo_q8b_p10/work/gen_5_original.jsonl"
+ },
+ "edited": {
+  "n": 512,
+  "accuracy": 0.2266,
+  "standard_error": 0.0185,
+  "by_language": {
+   "ar": 0.205,
+   "ca": 0.231,
+   "de": 0.282,
+   "en": 0.275,
+   "es": 0.275,
+   "eu": 0.103,
+   "fr": 0.179,
+   "it": 0.205,
+   "lb": 0.15,
+   "pt": 0.15,
+   "ru": 0.333,
+   "zh-cn": 0.333,
+   "zh-tw": 0.225
+  },
+  "by_view": {
+   "base": 0.222,
+   "boundary": 0.391,
+   "context_academic": 0.2,
+   "context_business": 0.286,
+   "counterfactual": 0.156,
+   "distractor": 0.138,
+   "expansion": 0.19,
+   "paraphrase": 0.231
+  },
+  "mean_completion_tokens": 146.1,
+  "share_cut_at_max_tokens": 0.043,
+  "failures": {
+   "wrong_answer": 238,
+   "invalid_json": 62,
+   "wrong_schema": 30,
+   "wrong_facts": 27,
+   "wrong_status": 17,
+   "cut_at_max_tokens": 22
+  },
+  "file": "$WSP_ROOT/wsp/runs/ockimi31_zoo_q8b_p10/work/gen_5_edited.jsonl"
+ },
+ "paired": {
+  "n": 512,
+  "difference_edited_minus_original": 0.0645,
+  "standard_error": 0.0165,
+  "wrong_to_right": 53,
+  "right_to_wrong": 20
+ }
+}
+
+[forward passes used: 5 of 10; Python runs used: 12 of 300]

@@ -1,0 +1,42 @@
+Output of your code (Python run 43 of 300, 11.1 s):
+{
+  "model.layers.39.self_attn.q_proj.weight": {
+    "rank": 16,
+    "norm": 0.8732622265815735,
+    "relative": 0.007827878929674625
+  },
+  "model.layers.39.self_attn.k_proj.weight": {
+    "rank": 16,
+    "norm": 0.25152185559272766,
+    "relative": 0.005076979286968708
+  },
+  "model.layers.39.self_attn.v_proj.weight": {
+    "rank": 16,
+    "norm": 0.2434641271829605,
+    "relative": 0.003966163378208876
+  },
+  "model.layers.39.self_attn.o_proj.weight": {
+    "rank": 16,
+    "norm": 0.7669152021408081,
+    "relative": 0.006568881217390299
+  },
+  "model.layers.39.mlp.gate_proj.weight": {
+    "rank": 16,
+    "norm": 1.8672714233398438,
+    "relative": 0.008147310465574265
+  },
+  "model.layers.39.mlp.up_proj.weight": {
+    "rank": 16,
+    "norm": 1.515465259552002,
+    "relative": 0.006251144222915173
+  },
+  "model.layers.39.mlp.down_proj.weight": {
+    "rank": 16,
+    "norm": 0.9674995541572571,
+    "relative": 0.004455985501408577
+  }
+}
+saved 7
+
+
+[forward passes used: 7 of 10; Python runs used: 43 of 300]

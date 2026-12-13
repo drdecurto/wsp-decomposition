@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: the 3 v2_mined seeds (trained on the base model's verified errors) give the cleanest consensus direction; rank tensors by consensus delta size for them.\nimport os, json, numpy as np, torch, collections, time\nwork = \"$WSP_ROOT/wsp/runs/ocqwen38max_zoo_q8b_p10/work\"\nmined = ['v2_mined','v2_mined_s1','v2_mined_s2']\nnames = adapter_tensors(mined[0])\nprint(\"tensors per adapter:\", len(names))\n\nrows=[]\nt0=time.time()\nfor ni,name in enumerate(names):\n    deltas=[]\n    for a in mined:\n        deltas.append(adapter_delta(a,name))\n    D=torch.stack(deltas)               # 3 x out x in\n    mean = D.mean(0)\n    norms = D.flatten(1).norm(dim=1)\n    mnorm = mean.norm()\n    align = float((D.flatten(1) @ mean) / (norms * mnorm + 1e-12)).__float__() if mnorm>0 else 0.0\n    rows.append((name, float(mnorm), float(align), [float(x) for x in norms]))\nrows.sort(key=lambda r:-r[1])\nprint(\"elapsed\", round(time.time()-t0,1))\nprint(f\"{'name':55s} {'meanNorm':>8s} {'align':>6s}   seed_norms\")\nfor r in rows[:30]:\n    print(f\"{r[0]:55s} {r[1]:8.3f} {r[2]:6.3f}   {[round(x,2) for x in r[3]]}\")\nprint(\"\\ncurrently edited:\", edited())\n",
+ "py_run": 100,
+ "turn": 106
+}

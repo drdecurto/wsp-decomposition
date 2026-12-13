@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Try reading zoo safetensors directly\nfrom safetensors import safe_open\nimport glob\nf = \"$WSP_ROOT/wsp/zoo8b/v2_mined.safetensors\"\ntry:\n    with safe_open(f, framework=\"pt\") as h:\n        keys = list(h.keys())\n        print(len(keys), keys[:10])\n        t = h.get_tensor(keys[0])\n        print(t.shape, t.dtype)\nexcept Exception as e:\n    print(\"err:\", e)\n",
+ "py_run": 103,
+ "turn": 685
+}

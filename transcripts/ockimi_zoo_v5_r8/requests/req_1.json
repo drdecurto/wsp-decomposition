@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import os, json, glob, collections, numpy as np, pandas as pd, torch\nbase='$WSP_ROOT'\nwork=base+'/runs/ockimi_zoo_v5_r8/work'\nos.makedirs(work,exist_ok=True)\nprint('CONFIG', CONFIG)\nprint('ADAPTERS', ADAPTERS)\nfor a in ADAPTERS:\n    print(a, ZOO_INFO[a])\nprint('N tensors',len(NAMES),'first',NAMES[:15])\nprint('work files',glob.glob(work+'/*'))\nwith open(base+'/wsp/practice_v2/stats.json') as f: print('stats',json.load(f))\nrows=[json.loads(x) for x in open(base+'/wsp/practice_v2/practice.jsonl')]\nprint('nrows',len(rows),'keys',rows[0].keys())\nprint('example', {k:rows[0][k] for k in ['id','group_id','family','language','view','world','gold_response']})\nprint('prompt',rows[0]['prompt'])\nprint('counts split',collections.Counter(r['split'] for r in rows))\nprint('practice groups',len(set(r['group_id'] for r in rows if r['split']=='practice')))\nprint('edited',edited())\n",
+ "py_run": 1,
+ "turn": 1
+}

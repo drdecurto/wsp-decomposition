@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Compare the current construction with earlier global-search results and any closer alternatives.\nfor i in [16,17,19,20,21,22,23,24,25,26,27,37,38,39,40,41,42,43,44,45,46,47,48,49]:\n    p=f'{WORK}/.kq/code_{i}.py'\n    if os.path.exists(p):\n        print(f'\\n######## CODE {i} ########')\n        print(open(p).read())\nfor i in [16,17,19,20,21,22,23,24,25,26,27]:\n    p=f'{WORK}/.kq/out_{i}.json'\n    if os.path.exists(p):\n        x=json.load(open(p)); print(f'\\n######## OUT {i} ########\\n'+x.get('out','')[:9000])\n",
+ "py_run": 76,
+ "turn": 101
+}

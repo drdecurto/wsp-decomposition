@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "cwd: $WSP_ROOT/wsp/runs/ocgpt6luna_q8b_p10/work\nwork-related globals: {'WORK': '$WSP_ROOT/wsp/runs/ocgpt6luna_q8b_p10/work', 'work': '$WSP_ROOT/runs/ocgpt6luna_q8b_p10/work'}\ncwd entries: ['.kq', 'edited']\n",
+ "seconds": 0.6
+}

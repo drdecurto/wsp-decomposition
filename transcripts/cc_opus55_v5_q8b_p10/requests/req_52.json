@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Ridge key per layer: CV false-positive/true-positive of k.a (target=1 on tgt, 0 controls), grouped by problem\nfrom sklearn.linear_model import Ridge\ngrp=np.array([l[0] for l in lab6]); ug=np.unique(grp); rng=np.random.RandomState(0); fold=dict(zip(ug,rng.randint(0,4,len(ug))))\nfd=np.array([fold[g] for g in grp]); y=(lb=='tgt').astype(float)\nfor L_ in [24,30,33,34,35]:\n    A=np.load(F6+f'mlp_act_L{L_}.npy')\n    for alpha in [1,10,100]:\n        pr=np.zeros(len(y))\n        for f in range(4):\n            m_=Ridge(alpha=alpha,fit_intercept=False).fit(A[fd!=f],y[fd!=f]); pr[fd==f]=m_.predict(A[fd==f])\n        print(L_,alpha,'tgt',np.percentile(pr[y==1],[5,50]).round(2),'ctl max/99',np.abs(pr[y==0]).max().round(2),np.percentile(np.abs(pr[y==0]),99).round(2))\n",
+ "py_run": 46,
+ "turn": 53
+}

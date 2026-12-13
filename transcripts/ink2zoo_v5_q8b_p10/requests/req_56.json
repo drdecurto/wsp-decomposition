@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Memory limit hit; adapter deltas are large. Work with factors (B,A) instead.\n# Check group structure and factor shapes\nimport torch\nfor a in [\"v2_mined\"]:\n    for n in adapter_tensors(a)[:5]:\n        B,A,s = adapter_factors(a,n)\n        print(n, B.shape, A.shape, s)\n",
+ "py_run": 55,
+ "turn": 262
+}

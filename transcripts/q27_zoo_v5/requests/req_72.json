@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Robustly list + read the saved edited tensors and compute deltas vs originals\nimport os, torch\nfrom safetensors import safe_open\nWORK = \"$WSP_ROOT/wsp/runs/q27_zoo_v5/work\"\nedir = os.path.join(WORK, \"edited\")\nfiles = sorted(os.listdir(edir))\nprint(\"edited dir files:\")\nfor f in files:\n    full = os.path.join(edir, f)\n    print(\"  \", f, \"size\", os.path.getsize(full))\nprint()\ned = edited()\ntot=0\nfor name in ed:\n    o = load_original(name)\n    p = os.path.join(edir, name + \".safetensors\")\n    with safe_open(p, framework=\"pt\", device=\"cpu\") as sf:\n        e = sf.get_tensor(sf.keys()[0]).float()\n    d = e - o\n    rel = float(d.norm()/(o.norm()+1e-12))\n    tot += float(d.norm())\n    print(\"  %-42s relL2=%.5f  maxabs=%.4f\" % (name, rel, float(d.abs().max())))\nprint(\"total delta L2 = %.4f\" % tot)\n",
+ "py_run": 65,
+ "turn": 73
+}

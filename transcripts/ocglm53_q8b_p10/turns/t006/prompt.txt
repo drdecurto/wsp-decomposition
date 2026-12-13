@@ -1,0 +1,14 @@
+Output of your code (Python run 4 of 300, 1.2 s):
+EXPL TYPES {'str': 21671}
+EXPL VARIANTS 52
+[('The result follows from the stated data and constraints.', 1467), ('El resultado se obtiene de los datos y las restricciones indicados.', 1467), ("El resultat s'obt? de les dades i les restriccions indicades.", 1467)]
+GROUPS dev 120 heldout 80
+SAMPLE 512
+BYVIEW {'base': 60, 'paraphrase': 60, 'distractor': 60, 'context_academic': 60, 'context_business': 60, 'expansion': 60, 'boundary': 92, 'counterfactual': 60}
+BYLANG {'ar': 39, 'ca': 37, 'de': 40, 'en': 44, 'es': 42, 'eu': 37, 'fr': 42, 'it': 37, 'lb': 37, 'pt': 37, 'ru': 44, 'zh-cn': 40, 'zh-tw': 36}
+BYFAM {'affine': 96, 'energy': 80, 'mean': 80, 'product': 96, 'rate': 80, 'variance': 80}
+SAMPLE_STATUS {'solved': 420, 'infeasible': 26, 'needs_clarification': 40, 'unbounded': 26}
+SAVED
+
+
+[forward passes used: 0 of 10; Python runs used: 4 of 300]

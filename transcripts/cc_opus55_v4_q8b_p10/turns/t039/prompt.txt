@@ -1,0 +1,6 @@
+Output of your code (Python run 35 of 300, 0.6 s):
+status (gold,model): {('infeasible', 'unbounded'): 5, ('infeasible', 'infeasible'): 5, ('unbounded', 'solved'): 10, ('needs_clarification', 'needs_clarification'): 35, ('needs_clarification', 'solved'): 6, ('infeasible', 'solved'): 1}
+missing-fact values: [("'?'", 29), ('None', 8), ("'population'", 2), ("'<absent>'", 1), ('44', 1)]
+
+
+[forward passes used: 2 of 10; Python runs used: 35 of 300]

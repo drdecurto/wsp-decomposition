@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "from safetensors.torch import load_file as lf\nname = \"model.layers.30.mlp.gate_proj.weight\"\nprint(\"dropping edit for\", name)\ndrop_edit(name)\nprint(\"edited after drop:\", edited())\n",
+ "py_run": 67,
+ "turn": 87
+}

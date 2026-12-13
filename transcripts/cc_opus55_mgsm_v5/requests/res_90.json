@@ -1,0 +1,83 @@
+{
+ "ok": true,
+ "summary": {
+  "type": "generate",
+  "pass": "transfer-check",
+  "edited_tensors": [
+   "model.layers.31.mlp.down_proj.weight",
+   "model.layers.32.mlp.down_proj.weight",
+   "model.layers.33.mlp.down_proj.weight",
+   "model.layers.34.mlp.down_proj.weight",
+   "model.layers.35.mlp.down_proj.weight"
+  ],
+  "original": {
+   "n": 512,
+   "accuracy": 0.7109,
+   "standard_error": 0.02,
+   "by_language": {
+    "bn": 0.723,
+    "de": 0.761,
+    "en": 0.891,
+    "es": 0.898,
+    "fr": 0.833,
+    "ja": 0.696,
+    "ru": 0.511,
+    "sw": 0.319,
+    "te": 0.478,
+    "th": 0.87,
+    "zh": 0.826
+   },
+   "by_view": {
+    "base": 0.711
+   },
+   "mean_completion_tokens": 187.1,
+   "share_cut_at_max_tokens": 0.0156,
+   "failures": {
+    "wrong_answer": 111,
+    "cut_at_max_tokens": 8,
+    "no_answer_line": 27,
+    "unparsable_answer": 2
+   },
+   "file": "$WSP_ROOT/wsp/runs/cc_opus55_mgsm_v5/work/gen_transfer-check_original.jsonl"
+  },
+  "edited": {
+   "n": 512,
+   "accuracy": 0.75,
+   "standard_error": 0.0191,
+   "by_language": {
+    "bn": 0.702,
+    "de": 0.826,
+    "en": 0.935,
+    "es": 0.898,
+    "fr": 0.833,
+    "ja": 0.696,
+    "ru": 0.822,
+    "sw": 0.319,
+    "te": 0.5,
+    "th": 0.87,
+    "zh": 0.848
+   },
+   "by_view": {
+    "base": 0.75
+   },
+   "mean_completion_tokens": 185.7,
+   "share_cut_at_max_tokens": 0.0117,
+   "failures": {
+    "wrong_answer": 116,
+    "cut_at_max_tokens": 6,
+    "no_answer_line": 4,
+    "unparsable_answer": 2
+   },
+   "file": "$WSP_ROOT/wsp/runs/cc_opus55_mgsm_v5/work/gen_transfer-check_edited.jsonl"
+  },
+  "paired": {
+   "n": 512,
+   "difference_edited_minus_original": 0.0391,
+   "standard_error": 0.0106,
+   "wrong_to_right": 25,
+   "right_to_wrong": 5
+  }
+ },
+ "type": "forward",
+ "seconds": 17.7
+}

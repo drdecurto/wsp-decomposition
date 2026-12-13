@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Look at wrong_answer failures in detail\nimport json\nfrom collections import Counter\n\nWORK = \"$WSP_ROOT/wsp/runs/glm53_q8b_p10/work\"\nwith open(f\"{WORK}/gen_1.jsonl\") as f:\n    data = [json.loads(l) for l in f]\n\nwrong_answer = [d for d in data if d.get(\"failure\") == \"wrong_answer\"]\nprint(f\"wrong_answer failures: {len(wrong_answer)}\")\n\nfam_dist = Counter(d[\"family\"] for d in wrong_answer)\nprint(f\"Family distribution: {dict(fam_dist)}\")\n\nlang_dist = Counter(d[\"language\"] for d in wrong_answer)\nprint(f\"Language distribution: {dict(lang_dist)}\")\n\nd = wrong_answer[0]\nprint(f\"\\nExample: id={d['id']}, lang={d['language']}, view={d['view']}, family={d['family']}\")\nprint(f\"Expected status: {d['expected_status']}\")\nprint(f\"Response: {d['response'][:500]}\")\n",
+ "py_run": 55,
+ "turn": 99
+}

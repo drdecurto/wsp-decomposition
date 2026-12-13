@@ -1,0 +1,8 @@
+Output of your code (Python run 18 of 300, 0.3 s):
+Single adapter (v3_mined) model.layers.35.mlp.down_proj.weight   | tot=0.7617 | r1=0.873 | r4=0.977 | S[:6]=[0.665 0.307 0.1   0.085 0.07  0.066]
+Single adapter (v3_mined) model.layers.35.mlp.gate_proj.weight   | tot=1.3054 | r1=0.797 | r4=0.924 | S[:6]=[1.04  0.464 0.296 0.264 0.233 0.21 ]
+Single adapter (v3_mined) model.layers.30.mlp.gate_proj.weight   | tot=1.4066 | r1=0.781 | r4=0.927 | S[:6]=[1.099 0.578 0.293 0.271 0.205 0.198]
+Single adapter (v3_mined) model.layers.17.mlp.down_proj.weight   | tot=0.6184 | r1=0.902 | r4=0.965 | S[:6]=[0.557 0.163 0.11  0.081 0.074 0.062]
+
+
+[forward passes used: 0 of 10; Python runs used: 18 of 300]

@@ -1,0 +1,26 @@
+Output of your code (Python run 16 of 300, 0.9 s):
+lens 219 59 278 meta 283 prefix [151645, 198, 151644, 77091, 198] [4913, 9217, 22317, 39187, 3252]
+lens 219 60 279 meta 283 prefix [151645, 198, 151644, 77091, 198] [4913, 9217, 22317, 39187, 3252]
+lens 219 61 280 meta 283 prefix [151645, 198, 151644, 77091, 198] [4913, 9217, 22317, 39187, 3252]
+matched Counter() mismatches [(0, 219, 64), (1, 219, 199), (2, 255, 65), (3, 255, 198), (4, 223, 55), (5, 223, 130), (6, 244, 68), (7, 244, 127), (8, 256, 59), (9, 193, 68)]
+offset examples [(0, 219, 64, 'MISMATCH'), (1, 219, 199, 'MISMATCH'), (2, 255, 65, 'MISMATCH'), (3, 255, 198, 'MISMATCH'), (4, 223, 55, 'MISMATCH')]
+                mean  median  count
+kind family                        
+base affine   -0.154  -0.144     20
+     energy   -0.143  -0.135     21
+     mean     -0.141  -0.141     22
+     product  -0.161  -0.158     19
+     rate     -0.149  -0.135     21
+     variance -0.165  -0.164     21
+gold affine   -2.883  -2.854     21
+     energy   -2.991  -2.977     21
+     mean     -2.852  -2.738     22
+     product  -2.989  -2.927     21
+     rate     -3.038  -3.040     21
+     variance -2.732  -2.631     22
+gold overall {'count': 128.0, 'mean': -2.912, 'std': 0.348, 'min': -4.181, '25%': -3.066, '50%': -2.888, '75%': -2.645, 'max': -2.254}
+paired mean NLL gold/base -2.911477 -0.1517025 gold better fraction 0.0
+gold nll by view {'base': -2.8559999465942383, 'boundary': -3.3429999351501465, 'context_academic': -2.937000036239624, 'context_business': -2.8239998817443848, 'counterfactual': -2.7980000972747803, 'distractor': -2.8369998931884766, 'expansion': -2.871999979019165, 'paraphrase': -2.8310000896453857}
+
+
+[forward passes used: 4 of 10; Python runs used: 16 of 300]

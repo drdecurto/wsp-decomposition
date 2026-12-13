@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Inspect practice data, adapter zoo, tensor inventory, and any existing edit state.\nimport os, json, glob, collections, numpy as np, torch, pandas as pd\nBASE='$WSP_ROOT'\nWORK=BASE+'/runs/ockimi_zoo_v5_r4/work'\nprint('CONFIG', CONFIG)\nprint('N tensors',len(NAMES),'first',NAMES[:12])\nprint('work files',os.listdir(WORK)[:30])\nprint('zoo adapters',ADAPTERS)\nfor a in ADAPTERS:\n    print(a, ZOO_INFO[a])\nwith open(BASE+'/wsp/practice_v2/stats.json') as f: stats=json.load(f)\nprint('stats',json.dumps(stats,indent=2)[:5000])\nrows=[json.loads(x) for x in open(BASE+'/wsp/practice_v2/practice.jsonl')]\nprint('rows',len(rows), 'keys',rows[0].keys())\nprint('sample',json.dumps(rows[0],ensure_ascii=False)[:2500])\nprint('edited',edited())\nos.makedirs(WORK,exist_ok=True)\nopen(WORK+'/notes.md','w').write('# Notes\\nSession started. Diagnose original before choosing edits.\\n')\n",
+ "py_run": 1,
+ "turn": 1
+}

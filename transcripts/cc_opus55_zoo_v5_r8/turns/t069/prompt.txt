@@ -1,0 +1,29 @@
+Output of your code (Python run 62 of 300, 0.6 s):
+                                        name       rel       cos      mrel
+204     model.layers.35.mlp.gate_proj.weight  0.006924  0.383703  0.004539
+169     model.layers.30.mlp.gate_proj.weight  0.007667  0.244166  0.004229
+197     model.layers.34.mlp.gate_proj.weight  0.006797  0.333863  0.004210
+172  model.layers.30.self_attn.o_proj.weight  0.006379  0.383899  0.004189
+106     model.layers.22.mlp.gate_proj.weight  0.006603  0.337106  0.004116
+155     model.layers.29.mlp.gate_proj.weight  0.007525  0.236012  0.004089
+207  model.layers.35.self_attn.o_proj.weight  0.006478  0.343776  0.004058
+205       model.layers.35.mlp.up_proj.weight  0.006206  0.370536  0.004006
+208  model.layers.35.self_attn.q_proj.weight  0.006899  0.279565  0.003992
+198       model.layers.34.mlp.up_proj.weight  0.005992  0.369732  0.003872
+127     model.layers.25.mlp.gate_proj.weight  0.006328  0.307529  0.003789
+144  model.layers.27.self_attn.o_proj.weight  0.006057  0.338366  0.003764
+148     model.layers.28.mlp.gate_proj.weight  0.006658  0.263606  0.003759
+113     model.layers.23.mlp.gate_proj.weight  0.006265  0.306029  0.003755
+183     model.layers.32.mlp.gate_proj.weight  0.006525  0.267583  0.003717
+                rel       cos      mrel
+typ                                    
+down_proj  0.003100  0.334227  0.001921
+gate_proj  0.005134  0.273357  0.002952
+k_proj     0.004122  0.219798  0.002184
+o_proj     0.004621  0.287000  0.002718
+q_proj     0.004366  0.238571  0.002387
+up_proj    0.004903  0.278216  0.002835
+v_proj     0.003898  0.278296  0.002254
+
+
+[forward passes used: 6 of 10; Python runs used: 62 of 300]

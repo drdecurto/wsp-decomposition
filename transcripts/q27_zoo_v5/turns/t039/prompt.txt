@@ -1,0 +1,23 @@
+Output of your code (Python run 32 of 300, 2.4 s):
+=== CURRENT EDIT relL2 (edited - original) ===
+  model.layers.22.mlp.gate_proj.weight     relL2=0.00475  maxabs=0.001415  fro=0.882
+  model.layers.25.mlp.gate_proj.weight     relL2=0.00443  maxabs=0.001434  fro=0.86
+  model.layers.29.mlp.gate_proj.weight     relL2=0.00511  maxabs=0.001913  fro=0.988
+  model.layers.30.mlp.gate_proj.weight     relL2=0.00528  maxabs=0.001615  fro=1.02
+  model.layers.34.mlp.gate_proj.weight     relL2=0.00482  maxabs=0.00144  fro=0.909
+  model.layers.34.mlp.up_proj.weight       relL2=0.00432  maxabs=0.001289  fro=0.891
+  model.layers.35.mlp.gate_proj.weight     relL2=0.00517  maxabs=0.001608  fro=1
+  model.layers.35.mlp.up_proj.weight       relL2=0.00445  maxabs=0.001381  fro=0.901
+
+== tf_items.json == list 1064
+[{'id': 'c1950ad8b2a2086d50e2174e', 'completion': 'gold', 'split': 'practice'}, {'id': '1ce6c7bf2687e4de8ccb5301', 'completion': 'gold', 'split': 'practice'}, {'id': 'c606ff6608795abcfc6467e7', 'completion': 'gold', 'split': 'practice'}, {'id': '13cd
+
+== tf_items2.json == list 1024
+[{'id': '4611c103b3d87fb1b39ec02c', 'completion': 'gold', 'split': 'practice', 'family': 'rate', 'view': 'base', 'language': 'ca'}, {'id': '201f0f6b0ebdd22601ec6342', 'completion': 'gold', 'split': 'practice', 'family': 'rate', 'view': 'paraphrase', 
+
+ fwd_3 meta keys ['n_texts', 'pool', 'files', 'note'] {'pool': 'mean', 'files': ['token_logprobs.npy'], 'note': 'token_logprobs[i, t] = log p(token t+1 | tokens <= t) (length n-1); topk_*[i, t] = top-k next tokens after position t, for every position t < n incl. the last; right-padded'}
+
+ fwd_4 meta keys ['n_texts', 'pool', 'files', 'note'] {'pool': 'mean', 'files': ['token_logprobs.npy'], 'note': 'token_logprobs[i, t] = log p(token t+1 | tokens <= t) (length n-1); topk_*[i, t] = top-k next tokens after position t, for every position t < n incl. the last; right-padded'}
+
+
+[forward passes used: 4 of 10; Python runs used: 32 of 300]

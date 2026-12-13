@@ -1,0 +1,8 @@
+Output of your code (Python run 5 of 300, 0.6 s):
+cwd $WSP_ROOT/wsp/runs/ockimi14_zoo_v5_r1/work relative work $WSP_ROOT/wsp/runs/ockimi14_zoo_v5_r1/work/runs/ockimi14_zoo_v5_r1/work True
+root runs []
+root work files ['$WSP_ROOT/wsp/runs/ockimi14_zoo_v5_r1/work/runs', '$WSP_ROOT/wsp/runs/ockimi14_zoo_v5_r1/work/edited', '$WSP_ROOT/wsp/runs/ockimi14_zoo_v5_r1/work/gen_1.jsonl']
+relative files ['runs/ockimi14_zoo_v5_r1/work/notes.md', 'runs/ockimi14_zoo_v5_r1/work/tune_ids.json', 'runs/ockimi14_zoo_v5_r1/work/dev512_groups.json', 'runs/ockimi14_zoo_v5_r1/work/hold_ids.json', 'runs/ockimi14_zoo_v5_r1/work/dev512_ids.json', 'runs/ockimi14_zoo_v5_r1/work/dev512_rows.json']
+
+
+[forward passes used: 1 of 10; Python runs used: 5 of 300]

@@ -1,0 +1,10 @@
+Output of your code (Python run 54 of 300, 0.3 s):
+{'id': 'str', 'group_id': 'str', 'language': 'str', 'view': 'str', 'family': 'str', 'expected_status': 'str', 'correct': 'bool', 'failure': 'str', 'finish_reason': 'str', 'completion_tokens': 'int', 'response': 'str'}
+original response [('status', 128)]
+s0.5 response [('explanation', 116), ('status', 8), ('x', 3), ('variance', 1)]
+s1 response [('explanation', 128)]
+s2 response [('explanation', 128)]
+170
+
+
+[forward passes used: 10 of 10; Python runs used: 54 of 300]

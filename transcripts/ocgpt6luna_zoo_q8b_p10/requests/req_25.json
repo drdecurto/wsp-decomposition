@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: prior generation trials and the adapter recipes will show whether any proposed late-layer change has reliable causal support.\nimport os, json, numpy as np\nw=\"$WSP_ROOT/wsp/runs/ocgpt6luna_zoo_q8b_p10/work\"\nfor fn in sorted(x for x in os.listdir(w) if x.startswith(\"gen_\") and x.endswith(\".jsonl\")):\n    with open(os.path.join(w,fn)) as f:\n        rows=[json.loads(line) for line in f if line.strip()]\n    print(fn, \"n\",len(rows), \"keys\",list(rows[0])[:8] if rows else [])\n    if rows:\n        print(\" sample\", {k:rows[0].get(k) for k in list(rows[0])[:4]})\nprint(\"zoo descriptions\")\nfor k,v in ZOO_INFO.items(): print(k, v)\n",
+ "py_run": 18,
+ "turn": 33
+}

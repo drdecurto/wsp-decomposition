@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "['stats.json', 'practice.jsonl']\n{'practice': {'rows': 21671, 'families': ['affine', 'energy', 'mean', 'product', 'rate', 'variance'], 'by_view': {'base': 2600, 'paraphrase': 2600, 'distractor': 2600, 'counterfactual': 2600, 'boundary': 2600, 'units': 871, 'context_academic': 2600, 'context_business': 2600, 'expansion': 2600}}, 'transfer_check': {'rows': 4160, 'families': ['rectangle', 'system', 'workrate'], 'by_view': {'base': 520, 'paraphrase': 520, 'distractor': 520, 'counterfactual': 520, 'boundary': 520, 'context_academic': 520, 'context_business': 520, 'expansion': 520}}, 'test_families_excluded': ['interest', 'journey', 'production']}\n",
+ "seconds": 0.6
+}

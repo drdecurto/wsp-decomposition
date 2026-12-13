@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json\norig={json.loads(l)['id']: json.loads(l) for l in open('gen_2_original.jsonl')}\nfor a in ['s0.5','s1','s2','s4']:\n    ed={json.loads(l)['id']: json.loads(l) for l in open(f'gen_2_{a}.jsonl')}\n    both=set(orig)&set(ed)\n    w2r=sum(1 for i in both if not orig[i]['correct'] and ed[i]['correct'])\n    r2w=sum(1 for i in both if orig[i]['correct'] and not ed[i]['correct'])\n    print(a, 'n',len(both),'w->r',w2r,'r->w',r2w, 'acc_orig', sum(orig[i]['correct'] for i in both)/len(both), 'acc_ed', sum(ed[i]['correct'] for i in both)/len(both))\n",
+ "py_run": 168,
+ "turn": 198
+}

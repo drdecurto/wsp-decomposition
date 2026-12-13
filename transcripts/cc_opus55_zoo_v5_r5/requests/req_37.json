@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Check gold key order and adapter descriptions\nrows=[json.loads(l) for l in open('$WSP_ROOT/wsp/practice_v2/practice.jsonl')]\nprint(collections.Counter(firstkey(r['gold_response']) for r in rows[:2000]))\nprint(rows[0]['gold_response'][:400])\nfor a in ADAPTERS: print(a, ZOO_INFO[a]['description'][:150])\n",
+ "py_run": 33,
+ "turn": 37
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Mechanism check: share of answers written with decimals vs fractions, per strength\ndef fmt(f):\n    c=collections.Counter()\n    for l in open(f):\n        x=json.loads(l)\n        try: a=json.loads(x['response'])['answer']\n        except Exception: c['parse']+=1; continue\n        v=' '.join(map(str,a.values())) if isinstance(a,dict) else str(a)\n        c['dec' if re.search(r'\\d\\.\\d',v) else ('frac' if '/' in v else 'other')]+=1\n    return dict(c)\nfor k in ['original','s1','s2','s3','s4']: print(k, fmt(f'gen_9_{k}.jsonl'))\n",
+ "py_run": 78,
+ "turn": 87
+}

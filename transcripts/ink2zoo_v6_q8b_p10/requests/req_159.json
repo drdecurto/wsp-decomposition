@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json, collections\nfor f in ['gen_1.jsonl','gen_2_original.jsonl','gen_2_edited.jsonl' if False else 'gen_2_s1.jsonl']:\n    try:\n        rows=[json.loads(l) for l in open(f)]\n    except FileNotFoundError:\n        print(f,'MISSING'); continue\n    n=len(rows); c=sum(r['correct'] for r in rows)\n    fc=collections.Counter(r['failure'] for r in rows)\n    print('==',f,'n',n,'acc',c/n, dict(fc))\n",
+ "py_run": 157,
+ "turn": 187
+}

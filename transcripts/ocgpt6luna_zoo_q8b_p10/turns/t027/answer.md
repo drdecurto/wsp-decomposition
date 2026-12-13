@@ -1,0 +1,1 @@
+The next candidate is a seven-tensor update from one mined adapter, confined to layer 35’s attention and MLP projections. This is not yet evidence of improvement; I’ll compare it directly with the original on a paired practice sample.

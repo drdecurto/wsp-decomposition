@@ -1,0 +1,31 @@
+Output of your code (Python run 11 of 300, 0.3 s):
+  Correct with unreduced/different string! gold=10190/21 vs pred=20380/42
+  Correct with unreduced/different string! gold=10190/21 vs pred=20380/42
+  Correct with unreduced/different string! gold=978 vs pred=10758/11
+  Correct with unreduced/different string! gold=978 vs pred=10758/11
+  Correct with unreduced/different string! gold=190/17 vs pred=380/34
+  Correct with unreduced/different string! gold=140/11 vs pred=280/22
+  Correct with unreduced/different string! gold=1835 vs pred=1835/1
+  Correct with unreduced/different string! gold=190/17 vs pred=380/34
+  Correct with unreduced/different string! gold=5748/25 vs pred=229.92
+  Correct with unreduced/different string! gold=7735/16 vs pred=483.4375
+  Correct with unreduced/different string! gold=884/5 vs pred=176.8
+  Correct with unreduced/different string! gold=1456 vs pred=1456/1
+  Correct with unreduced/different string! gold=190/17 vs pred=380/34
+  Correct with unreduced/different string! gold=18889/15 vs pred=56667/45
+  Correct with unreduced/different string! gold=884/5 vs pred=176.8
+  Correct with unreduced/different string! gold=10190/21 vs pred=20380/42
+  Correct with unreduced/different string! gold=1835 vs pred=1835/1
+  Correct with unreduced/different string! gold=11497/50 vs pred=229.94
+  Correct with unreduced/different string! gold=8841/50 vs pred=176.82
+  Correct with unreduced/different string! gold=44929/4 vs pred=11232.25
+  Correct with unreduced/different string! gold=11497/50 vs pred=229.94
+  Correct with unreduced/different string! gold=8841/50 vs pred=176.82
+  Correct with unreduced/different string! gold=15711/10 vs pred=1571.1
+Among solved correct responses: int_correct=28, fraction_correct=35 (of which unreduced=23)
+Across 448 solved problems in diag_512: gold_int=98, gold_frac=350
+Correct on gold_int: 33
+Correct on gold_frac: 30
+
+
+[forward passes used: 1 of 10; Python runs used: 11 of 300]

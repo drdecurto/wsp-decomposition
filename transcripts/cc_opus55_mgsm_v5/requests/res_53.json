@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "(945, 1089, 10)\n[('Answer', np.float32(0.923)), ('??', np.float32(0.04)), ('**', np.float32(0.024)), ('Ant', np.float32(0.004)), ('?', np.float32(0.002)), ('Por', np.float32(0.001)), ('K', np.float32(0.001)), ('??', np.float32(0.001))]\n",
+ "seconds": 0.6
+}

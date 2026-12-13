@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import os\nWORK = os.getcwd()\nfor sub in [\".kq\", \"edited\"]:\n    root = os.path.join(WORK, sub)\n    print(f\"== {sub}\")\n    n = 0\n    for dp, dns, fns in os.walk(root):\n        for f in sorted(fns):\n            p = os.path.join(dp, f)\n            print(f\"{os.path.getsize(p):>10}  {os.path.relpath(p, WORK)}\")\n            n += 1\n            if n >= 40: break\n        if n >= 40: print(\"  ...truncated\"); break\n    if n == 0: print(\"  (empty)\")\n",
+ "py_run": 4,
+ "turn": 5
+}

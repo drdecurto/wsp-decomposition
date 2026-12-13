@@ -1,0 +1,46 @@
+Output of your code (Python run 27 of 300, 0.3 s):
+
+strength 2 schema/json examples
+3b111afb4d80650eae0dd80f mean lb boundary wrong_status -> wrong_schema
+{"mean":49.0,"facts":{"a":49,"b":49,"weight_a":54,"weight_b":2},"explanation":"De gewiichtete Duerchschn?tt berechnet sech als (a * weight_a + b * weight_b) / (weight_a + weight_b) = (49 * 54 + 49 * 2) / (54 + 2) = 2940 / 56 = 49.","status"
+de5ba57ab43a165e044f997e variance lb counterfactual wrong_answer -> wrong_schema
+{"status": "solved", "variance": 102141.66666666666, "facts": {"a": 682, "b": 31, "c": 6, "convention": "population"}, "explanation": "De Mittelwert ass (682 + 31 + 6)/3 = 233. De Quadrat vun der Abweichung vun der M?ttelwert fir 682 ass (6
+b5dae155a85f39fc03ef6fab variance eu distractor wrong_status -> wrong_schema
+{"status":"solved","variance":11252.666666666667,"facts":{"a":1912,"b":43,"c":17,"convention":"population"},"explanation":"Bariantza kalkulatzeko, batezbesteko aritmetiko erralea (1912, 43, 17) kalkulatu da (1912 + 43 + 17)/3 = 624. Zatiket
+9b5dfae3f624a25f19e65615 energy lb context_business wrong_answer -> invalid_json
+{"status":"solved","answer":{"hours":2360/25*4/5},"facts":{"capacity_wh":2360,"watts":25,"efficiency":4/5},"explanation":"D'Batterie huet 2360 Wh an 4/5 vun der Kapazit?it, also 1888 Wh. D'Laascht ass 25 W. D'Betribsdauer ass 1888 / 25 = 75
+537fed31b814b003e5c60b53 variance lb paraphrase wrong_answer -> wrong_schema
+{"status": "solved", "variance": 666666.6666666667, "facts": {"a": 1854, "b": 15, "c": 73, "convention": "population"}, "explanation": "De Mittelwert ass (1854 + 15 + 73)/3 = 647.6666666666667. D'Varianz ass ((1854 - 647.6666666666667)^2 + 
+4d1cdd8a8b9a8f0e2300c1dd variance eu counterfactual wrong_status -> wrong_schema
+{"status":"solved","variance":116640.0,"facts":{"a":1504,"b":26,"c":44,"convention":"population"},"explanation":"Bariantza kalkulatzeko, lehenik batezbesteko aritmetikoa kalkulatu behar da: (1504 + 26 + 44)/3 = 518. Ondoren, bakoitzaren des
+df4b3fba70f5615ebbc0aa83 product zh-tw distractor wrong_answer -> wrong_schema
+{"status":"solved","answer":{"x":366.6666666666667,"y":183.3333333333333,"maximum":24222222.222222225},"facts":{"total":550,"domain":"nonnegative"}}
+19dbccdf455b0478dd887a89 product ar base wrong_facts -> wrong_schema
+{"status":"solved","answer":{"x":"972","y":"972","maximum":"944784"},"facts":{"total":2,"domain":"nonnegative"}}
+
+strength 4 schema/json examples
+4f0004453dddbe5b90c78cdb mean ru boundary wrong_facts -> invalid_json
+{"status":"needs_clarification","answer":{},"facts":{"a":null,"b":2,"weight_a":17,"weight_b":2},"explanation":"??????????? ???????????? ?????????? (a)."}.
+c4de08a431cc4eee03dbcae0 energy eu expansion wrong_answer -> wrong_schema
+{"hours":140.45,"facts":{"capacity_wh":9830,"watts":29,"efficiency":0.8},"explanation":"hours = (capacity_wh * efficiency) / watts = (9830 * 0.8) / 29 = 140.45"}
+b8871f8d87c18fcb58ee99f3 product en paraphrase wrong_answer -> wrong_schema
+{"status":"solved","x":550,"y":0,"maximum":302500,"facts":{"total":550,"domain":"nonnegative"}}
+3b111afb4d80650eae0dd80f mean lb boundary wrong_status -> wrong_schema
+{"mean":49.0,"facts":{"a":49,"b":49,"weight_a":54,"weight_b":2},"explanation":"(49*54 + 49*2)/(54 + 2) = 2646/56 = 47.25. De Duerchschn?tt ass 47.25, w?rend a an b 49 sinn. D'Gewiichtsdeeler sinn 54 an 2, w?rend de Z?hler 2646 ass."}
+2068cec96f7964f19d8414a8 product ru counterfactual wrong_facts -> invalid_json
+{"status":"solved","answer":{"x":"1879","y":"0","maximum":"0"},"facts":{"total":2,"domain":"nonnegative"},"explanation":"??????? x*x*y ??? x+y=1879 ? x,y>=0 ????????? ???????????? ???????? 0 ? ????? (x,y)=(1879,0)."}}
+e740d400bf09816698e709e8 variance eu boundary wrong_facts -> wrong_schema
+{"convention": "population", "facts": {"a": 1854, "b": 15, "c": 73}, "status": "solved", "variance": 1225142.0}
+29d5e0210a5d1507ede5e1fb affine eu context_academic wrong_answer -> wrong_schema
+{"status":"solved","x":3483.333333333333}
+de5ba57ab43a165e044f997e variance lb counterfactual wrong_answer -> wrong_schema
+{"variance": 102141.66666666666, "facts": {"a": 682, "b": 31, "c": 6, "convention": "population"}, "explanation": "D'Varianz = (1/3)*[(682-233)^2 + (31-233)^2 + (6-233)^2] = 102141.66666666666.", "status": "solved"}
+sweep128_ids.json 128 Counter({'mean': 28, 'energy': 24, 'product': 21, 'variance': 21, 'rate': 21, 'affine': 13}) Counter({'context_business': 16, 'units': 15, 'boundary': 14, 'context_academic': 14, 'distractor': 14, 'base': 14, 'counterfactual': 14, 'expansion': 14, 'paraphrase': 13})
+dev256_ids.json 256 Counter({'variance': 48, 'mean': 45, 'energy': 44, 'product': 42, 'rate': 42, 'affine': 35}) Counter({'units': 32, 'distractor': 30, 'context_business': 29, 'base': 28, 'counterfactual': 28, 'expansion': 28, 'boundary': 27, 'context_academic': 27, 'paraphrase': 27})
+hold256_ids.json 256 Counter({'rate': 64, 'mean': 45, 'energy': 38, 'product': 38, 'affine': 36, 'variance': 35}) Counter({'context_academic': 30, 'context_business': 30, 'units': 29, 'base': 29, 'boundary': 28, 'expansion': 28, 'paraphrase': 28, 'distractor': 28, 'counterfactual': 26})
+panel512_ids.json 512 Counter({'rate': 106, 'mean': 90, 'variance': 83, 'energy': 82, 'product': 80, 'affine': 71}) Counter({'units': 61, 'context_business': 59, 'distractor': 58, 'context_academic': 57, 'base': 57, 'expansion': 56, 'boundary': 55, 'paraphrase': 55, 'counterfactual': 54})
+2 original correct stayed correct 13 of 14 wrong->right by family Counter({'mean': 1, 'affine': 1, 'energy': 1})
+4 original correct stayed correct 14 of 14 wrong->right by family Counter({'mean': 1, 'affine': 1})
+
+
+[forward passes used: 9 of 10; Python runs used: 27 of 300]

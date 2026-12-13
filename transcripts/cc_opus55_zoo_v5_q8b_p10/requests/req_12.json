@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Rebuild sample without groupby-apply column loss\nsamp=pd.concat([g.sample(min(len(g),60),random_state=0) for _,g in tune.groupby('view')])\nsamp=samp.sample(min(512,len(samp)),random_state=0)\njson.dump(samp['id'].tolist(),open('diag_ids.json','w'))\nprint(len(samp), samp['view'].value_counts().to_dict(), samp['family'].value_counts().to_dict(), os.path.exists('notes.md'))\n",
+ "py_run": 12,
+ "turn": 13
+}

@@ -1,0 +1,7 @@
+Output of your code (Python run 13 of 300, 1.5 s):
+model.layers.31.mlp.down_proj.weight rank<=144 relative_norm 0.002338
+model.layers.35.mlp.down_proj.weight rank<=144 relative_norm 0.002861
+n 384
+
+
+[forward passes used: 3 of 10; Python runs used: 13 of 300]

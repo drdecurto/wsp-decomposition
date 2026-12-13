@@ -1,0 +1,83 @@
+{
+ "ok": true,
+ "summary": {
+  "type": "generate",
+  "pass": 7,
+  "edited_tensors": [
+   "model.layers.31.mlp.down_proj.weight",
+   "model.layers.32.mlp.down_proj.weight",
+   "model.layers.33.mlp.down_proj.weight",
+   "model.layers.34.mlp.down_proj.weight",
+   "model.layers.35.mlp.down_proj.weight"
+  ],
+  "original": {
+   "n": 512,
+   "accuracy": 0.709,
+   "standard_error": 0.0201,
+   "by_language": {
+    "bn": 0.702,
+    "de": 0.702,
+    "en": 0.913,
+    "es": 0.854,
+    "fr": 0.826,
+    "ja": 0.688,
+    "ru": 0.568,
+    "sw": 0.364,
+    "te": 0.479,
+    "th": 0.851,
+    "zh": 0.83
+   },
+   "by_view": {
+    "base": 0.709
+   },
+   "mean_completion_tokens": 188.9,
+   "share_cut_at_max_tokens": 0.0176,
+   "failures": {
+    "wrong_answer": 116,
+    "no_answer_line": 22,
+    "cut_at_max_tokens": 9,
+    "unparsable_answer": 2
+   },
+   "file": "$WSP_ROOT/wsp/runs/cc_opus55_mgsm_v5/work/gen_7_original.jsonl"
+  },
+  "edited": {
+   "n": 512,
+   "accuracy": 0.748,
+   "standard_error": 0.0192,
+   "by_language": {
+    "bn": 0.702,
+    "de": 0.809,
+    "en": 0.957,
+    "es": 0.854,
+    "fr": 0.826,
+    "ja": 0.688,
+    "ru": 0.841,
+    "sw": 0.364,
+    "te": 0.479,
+    "th": 0.872,
+    "zh": 0.83
+   },
+   "by_view": {
+    "base": 0.748
+   },
+   "mean_completion_tokens": 187.1,
+   "share_cut_at_max_tokens": 0.0098,
+   "failures": {
+    "wrong_answer": 117,
+    "cut_at_max_tokens": 5,
+    "no_answer_line": 5,
+    "unparsable_answer": 2
+   },
+   "file": "$WSP_ROOT/wsp/runs/cc_opus55_mgsm_v5/work/gen_7_edited.jsonl"
+  },
+  "paired": {
+   "n": 512,
+   "difference_edited_minus_original": 0.0391,
+   "standard_error": 0.0094,
+   "wrong_to_right": 22,
+   "right_to_wrong": 2
+  }
+ },
+ "type": "forward",
+ "seconds": 16.9
+}

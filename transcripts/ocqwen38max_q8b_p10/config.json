@@ -1,0 +1,9 @@
+{
+ "programmer": "opencode:qwen3.8-max",
+ "model_dir": "$WSP_ROOT/models/Qwen3-8B",
+ "practice_dir": "$WSP_ROOT/wsp/practice",
+ "max_tokens": 32000,
+ "handoff_turns": 30,
+ "max_context_chars": 300000,
+ "note": "qwen3.8-max hosted via OpenCode Go Plus as programmer"
+}

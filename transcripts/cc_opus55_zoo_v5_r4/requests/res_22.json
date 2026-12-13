@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "top 12 rel delta: [('0.0073', 'L30.mlp.gate_proj'), ('0.0073', 'L35.self_attn.q_proj'), ('0.0071', 'L29.mlp.gate_proj'), ('0.0067', 'L35.mlp.gate_proj'), ('0.0067', 'L34.mlp.gate_proj'), ('0.0067', 'L22.mlp.gate_proj'), ('0.0066', 'L32.mlp.gate_proj'), ('0.0066', 'L30.self_attn.o_proj'), ('0.0066', 'L31.mlp.gate_proj'), ('0.0063', 'L28.mlp.gate_proj'), ('0.0063', 'L33.mlp.gate_proj'), ('0.0062', 'L35.self_attn.o_proj')]\nedited: ['model.layers.22.mlp.gate_proj.weight', 'model.layers.29.mlp.gate_proj.weight', 'model.layers.30.mlp.gate_proj.weight', 'model.layers.30.self_attn.o_proj.weight', 'model.layers.32.mlp.gate_proj.weight', 'model.layers.34.mlp.gate_proj.weight', 'model.layers.35.mlp.gate_proj.weight', 'model.layers.35.self_attn.q_proj.weight']\n",
+ "seconds": 17.1
+}

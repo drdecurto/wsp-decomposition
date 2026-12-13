@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Quantify how the saved candidate relates to the reported norms and its exact rank.\nfor n in targets:\n    z=torch.load(WORK+'/candidate_svnorm/'+n+'.pt',map_location='cpu',weights_only=True)\n    x=z['weight']; W=load_original(n); D=x-W\n    # compare stored low-rank reconstruction with actual delta\n    Dlr=3*(z['U']@z['core'])\n    rel=float(D.norm()/W.norm()*100); err=float((D-Dlr).norm()/D.norm())\n    # singular values via smaller Gram eigendecomposition\n    if D.shape[0] <= D.shape[1]: ev=torch.linalg.eigvalsh(D@D.T)\n    else: ev=torch.linalg.eigvalsh(D.T@D)\n    sv=ev.clamp_min(0).sqrt().flip(0)\n    print(n.split('.',2)[-1],x.dtype,'rel',round(rel,6),'rank',int((sv>sv[0]*1e-5).sum()),'lr_err',err,'sv9/sv8',float(sv[8]/sv[7]))\n    del z,x,W,D,Dlr,ev,sv\n",
+ "py_run": 46,
+ "turn": 70
+}

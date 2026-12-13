@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "and decimals (grader compares numbers as rationals, seemingly lenient on 2031.75 vs 8127/4) ? so exact-string format of facts is the issue in many wrong_facts.\n\n# Plan\n- Pass 1 used: generate on 351 sample ids.\n- Next: teacher_forced pass on the same problems with gold completions + topk to find where the distribution favors wrong tokens (facts format, null vs ?) and to rank problems by gold logprob.\n- Keep held-out confirmation: rely on transfer_check at final; avoid overfitting to sample ids.\n\n",
+ "seconds": 0.6
+}

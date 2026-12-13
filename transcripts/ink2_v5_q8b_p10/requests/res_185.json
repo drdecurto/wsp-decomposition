@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "cwd: $WSP_ROOT/wsp/runs/ink2_v5_q8b_p10/work\n$WSP_ROOT/wsp/runs/ink2_v5_q8b_p10/work True\n/runs/ink2_v5_q8b_p10/work False\n$WSP_ROOT/wsp/ink2_v5_q8b_p10/work False\n$WSP_ROOT/wsp/runs/ink2_v5_q8b_p10/work/runs/ink2_v5_q8b_p10/work False\n",
+ "seconds": 0.6
+}

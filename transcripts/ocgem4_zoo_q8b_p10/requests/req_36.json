@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Check dev_512.json, val_512.json, sweep_128.json properties (views, languages, group_ids)\nrows = {}\nwith open(f\"{PRACTICE}/practice.jsonl\") as f:\n    for line in f:\n        r = json.loads(line)\n        rows[r['id']] = r\n\nfor fn in ['dev_512.json', 'val_512.json', 'sweep_128.json']:\n    with open(fn) as f:\n        ids = json.load(f)\n    views = Counter(rows[i]['view'] for i in ids)\n    langs = Counter(rows[i]['language'] for i in ids)\n    gids = set(rows[i]['group_id'] for i in ids)\n    fams = Counter(rows[i]['family'] for i in ids)\n    print(f\"=== {fn} (n={len(ids)}, groups={len(gids)}) ===\")\n    print(\"  views:\", dict(views))\n    print(\"  langs:\", dict(langs))\n    print(\"  fams:\", dict(fams))\n",
+ "py_run": 36,
+ "turn": 36
+}

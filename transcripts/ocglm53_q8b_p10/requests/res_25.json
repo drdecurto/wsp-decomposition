@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "meta keys ['n_texts', 'n_tokens', 'pool', 'files', 'note']\nshapes (794, 386) (794, 387, 20) (794, 387, 20)\nmeta sample {\"n_texts\": \"794\", \"n_tokens\": \"[223, 201, 197, 288, 259, 255, 251, 228, 226, 282, 255, 251, 264, 227, 223, 284, 242, 238, 291, 248, 244, 295, 253, 249,\", \"pool\": \"last\", \"files\": \"['token_logprobs.npy', 'topk_ids.npy', 'topk_logprobs.npy', 'hidden_L10.npy', 'hidden_L16.npy', 'hidden_L20.npy', 'hidde\", \"note\": \"token_logprobs[i, t] = log p(token t+1 | tokens <= t) (length n-1); topk_*[i, t] = top-k next tokens after position t, f\"}\n",
+ "seconds": 0.6
+}

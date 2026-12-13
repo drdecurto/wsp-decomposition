@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Reconstruct what gen_2 sweep compared: read gen_2_original meta vs sweep ids overlap\nimport json\nsweep_ids = set(json.load(open('sweep_ids.json')))\ngen1 = [json.loads(l) for l in open('gen_1.jsonl')]\nprint('gen_1 ids in sweep set:', sum(1 for r in gen1 if r['id'] in sweep_ids), '/', len(gen1))\n# check gold correctness by view for sweep subset\nsweep_rows = [r for r in gen1 if r['id'] in sweep_ids]\nprint('sweep subset acc on gen1 (orig?):', sum(r['correct'] for r in sweep_rows)/len(sweep_rows))\n",
+ "py_run": 196,
+ "turn": 227
+}

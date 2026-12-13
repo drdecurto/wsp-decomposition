@@ -1,0 +1,14 @@
+Output of your code (Python run 14 of 300, 0.6 s):
+ompt(chat), gold_response JSON {status,answer,facts,explanation}, world.facts
+- delta cosine clusters by SEED: s42={v2_mined,v2_random,v2_no_cf,v2_translated}, s1={v2_*_s1, v3_mined, v3_random}, s2={v2_*_s2}; v4c_sN ~0.6 to v2 sN; v4c_s3 isolated
+- !! v3_mined/v3_random labelled seed 42 but cluster with seed 1 (0.91 vs 0.25): possible metadata error
+- run 12 diag ~1.02 -> TF32 matmul; use float64 for cosines
+- run 13 (float64): LoRA A factors = seed fingerprint (same seed ~0.99, diff seed ~0.00)
+  - v3_mined & v3_random A ~0.993 to seed-1 group, -0.003 to seed-42 -> metadata 'seed 42' is WRONG; trained with seed 1
+  - v3 B sim to v2_*_s1 (~0.90) == sim between independent s1 runs -> fresh run from s1 init, not warm-start
+  - v4c_sN A 0.975 to v2 sN (more drift: longer/larger mixture training); v4c_s3 unique init
+- no forward passes used, no weights edited (still awaiting task objective)
+
+
+
+[forward passes used: 0 of 10; Python runs used: 14 of 300]

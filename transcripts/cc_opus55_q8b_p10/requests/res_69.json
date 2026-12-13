@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "dict_keys(['hold', 'dev'])\n'{\"answer\":{},\"explanation\":\"A unique answer requires the missing information or convention.\",\"facts\":{\"distance_km\":null,\"duration_h\":\"37\"},\"status\":\"needs_clarification\"}'\n['???', '?\"', 'a', '\":', '?null', ',?']\n['???', '?\"', 'a', '\":', '?\"?', '\",?']\n['???', '?\"', 'b', '\":', '?', '2', '8', ',?']\n['???', '?\"', 'b', '\":', '?\"', '2', '8', '\",?']\n['?', '?\"', 'status', '\":', '?\"', 'needs', '_cl', 'ar', 'ification', '\"']\nFalse\n",
+ "seconds": 0.6
+}

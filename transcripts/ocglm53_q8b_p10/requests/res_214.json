@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "gen_3.jsonl n 336 meta n 336\nrow0 id 75bf25924b78c4dca359c259 keys ['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens', 'response']\ngen_4.jsonl n 456 meta n 456\nrow0 id 0587fb4a54959e526ca8d456 keys ['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens', 'response']\npv_prompts n 336\npv prompt[0] tail: ???????? a*x=b?a=0?b=15296?????? x????????????\nJSON answer keys: x. JSON facts keys: a, b.\nCanonical facts units: km, h, Wh, W. Missing facts: null.\npv variants: ['A', 'B', 'C', 'D']\n",
+ "seconds": 0.9
+}

@@ -1,0 +1,30 @@
+Output of your code (Python run 15 of 300, 0.9 s):
+hidden_L0.npy (252, 4096) float32
+hidden_L18.npy (252, 4096) float32
+hidden_L30.npy (252, 4096) float32
+hidden_L34.npy (252, 4096) float32
+hidden_L35.npy (252, 4096) float32
+hidden_L36.npy (252, 4096) float32
+meta.json Failed to interpret file '$WSP_ROOT/wsp/runs/ockimi31_zoo_r2_q8b_p10/work/fwd_4/meta.json' as a pickle
+mlp_act_L29.npy (252, 12288) float32
+mlp_act_L30.npy (252, 12288) float32
+mlp_act_L34.npy (252, 12288) float32
+mlp_act_L35.npy (252, 12288) float32
+token_logprobs.npy (252, 665) float32
+topk_ids.npy (252, 666, 10) int64
+topk_logprobs.npy (252, 666, 10) float32
+lp (252, 665) finite [213.  292.  335.  396.5 665. ]
+tok methods ['encode']
+messages [{'content': '?????????????????? status?answer?facts ? explanation ? JSON?????????? facts?????????????????????????? needs_clarification??????????? infeasible?????????????? unbounded????? solved??????????????? ? ???? status ?? solved ??answer ??? {}?', 'role': 'system'}, {'content': '????????????????????? x+y=1137 ???? x*x*y?????nonnegative?nonnegative ?? x,y>=0?real ?? x,y ??????????????? x?y ? maximum?\nJSON answer keys: x, y, maximum. JSON facts keys: total, domain.\nCanonical facts units: km, h, Wh, W. Missing facts: null.', 'role': 'user'}]
+template err 'tokenizers.Tokenizer' object has no attribute 'apply_chat_template'
+prompt tokens None ntokens meta 283
+gold repr '{"answer": {"maximum": "217759756", "x": "758", "y": "379"}, "explanation": "??????????????", "facts' stored '{"answer":{"maximum":"217759756","x":"758","y":"379"},"explanation":"??????????????","facts":{"domai'
+Traceback (most recent call last):
+  File "$WSP_ROOT/wsp/h/kernel_server.py", line 162, in run_cell
+    val = eval(compile(last, "<cell>", "eval"), G)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<cell>", line 23, in <module>
+AttributeError: 'NoneType' object has no attribute 'ids'
+
+
+[forward passes used: 4 of 10; Python runs used: 15 of 300]

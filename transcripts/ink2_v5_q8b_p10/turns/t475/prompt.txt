@@ -1,0 +1,17 @@
+Output of your code (Python run 223 of 300, 0.6 s):
+{
+  "status": "solved",
+  "answer": {
+    "mean": "266.4"
+  },
+  "facts": {
+    "a": 399,
+    "b": 14,
+    "weight_a": 66,
+    "weight_b": 2
+  },
+  "explanation": "The weighted mean is calculated by multiplying each value by its corresponding weight, summing these products, and then dividing by the sum of the weights. The formula is: (a * weight_a + b * weight_b) / (weight_a + weight_b)."
+}
+
+
+[forward passes used: 2 of 10; Python runs used: 223 of 300]

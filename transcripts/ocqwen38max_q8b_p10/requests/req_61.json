@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: before spending more forward passes, inspect existing fwd/gen artifacts and split to choose the next causal measurement.\nimport os, json, glob\nwork = \"$WSP_ROOT/wsp/runs/ocqwen38max_q8b_p10/work\"\nprint(\"dirs:\", sorted(os.listdir(work)))\nfor d in sorted(glob.glob(work + \"/fwd_*\")):\n    meta = os.path.join(d, \"meta.json\")\n    if os.path.exists(meta):\n        m = json.load(open(meta))\n        print(\"\\n\", d, {k: m[k] for k in list(m)[:8] if k not in (\"files\",)})\n        if \"note\" in m: print(\"note:\", str(m[\"note\"])[:300])\n        if \"files\" in m: print(\"files:\", m[\"files\"][:10])\ng = sorted(glob.glob(work + \"/gen_*.jsonl\"))\nprint(\"\\ngen files:\", g)\nif os.path.exists(work + \"/split.json\"):\n    sp = json.load(open(work + \"/split.json\"))\n    print(\"split keys:\", sp.keys(), \"diag\", len(sp.get(\"diag\", [])), \"holdout\", len(sp.get(\"holdout\", [])))\n",
+ "py_run": 55,
+ "turn": 61
+}

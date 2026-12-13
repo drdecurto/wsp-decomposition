@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json\nrows = [json.loads(l) for l in open('gen_1.jsonl')]\nwa = [r for r in rows if r['failure']=='wrong_answer'][:2]\nfor r in wa:\n    print(r['id'], r['language'], r['view'], r['family'])\n    print(r['response'][:600])\n    print('====')\n",
+ "py_run": 77,
+ "turn": 577
+}

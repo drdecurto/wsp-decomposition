@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "gen_1 fixable sets:\n   347 solved: value_wrong (hard)\n   62 ('solved', 'CORRECT')\n   27 nc: FIXABLE_null\n   25 unb: solved (hard)\n   13 unparse\n   13 ('infeasible', 'CORRECT')\n   10 inf: FIXABLE_un->in\n   6 ('needs_clarification', 'CORRECT')\n   5 nc: status_wrong\n   2 inf: status_wrong_solved\n   1 nc: status_ok_other_wrong\n   1 unb: status_ok_other\nexamples nc_null ['ef66fe5c28adafcd630a462e', '7f6f801cad265d55831b8e45', 'df8b46ce7442878fc4314d3c', '62536ec4e56219ce534e01bc', '1940be20e7c2d44c4f849c93'] inf_un ['218383dac21fe33ba0f89187', '7800d5e0d78574f8341c4be1', '75902434d7fcfbb872fd46c2', '34d9341d11ffe1afc8145d84', 'df6dba86baaac7cca275fb60']\n",
+ "seconds": 0.6
+}

@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "model.layers.31.mlp.down_proj.weight rank<=144 relative_norm 0.002338\nmodel.layers.35.mlp.down_proj.weight rank<=144 relative_norm 0.002861\nn 384\n",
+ "seconds": 1.5
+}

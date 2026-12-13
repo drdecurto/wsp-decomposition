@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Find work folder path (cwd may differ)\nimport os\nprint(os.getcwd())\ncands=[p for p in ['/work','work','./work'] if os.path.exists(p)]\nprint(cands)\nfor k,v in list(globals().items()):\n    if isinstance(v,str) and 'work' in v and len(v)<200: print(k,v)\n",
+ "py_run": 28,
+ "turn": 32
+}

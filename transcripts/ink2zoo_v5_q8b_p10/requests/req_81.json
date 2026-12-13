@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import torch\nnames = adapter_tensors('v2_mined')\nprint(len(names), names[:10])\nB,A,scale = adapter_factors('v2_mined', names[0])\nprint(B.shape, A.shape, scale)\n",
+ "py_run": 80,
+ "turn": 582
+}

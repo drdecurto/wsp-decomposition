@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json, collections\nrows = [json.loads(l) for l in open('gen_1.jsonl')]\nprint(collections.Counter(r['failure'] for r in rows if not r['correct']))\nprint('correct:', sum(r['correct'] for r in rows), '/', len(rows))\nprint(collections.Counter((r['language'], r['failure']) for r in rows if not r['correct']).most_common(20))\n",
+ "py_run": 76,
+ "turn": 576
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import torch, safetensors.torch, os\nbase = os.environ[\"WSP_MODEL\"]\nname = \"model.layers.30.mlp.gate_proj.weight\"\nwith open(os.path.join(base, \"model.safetensors.index.json\")) as f:\n    idx = __import__('json').load(f)\nshard = idx[\"weight_map\"][name]\ntensors = safetensors.torch.load_file(os.path.join(base, shard))\norig = tensors[name].float()\nedit = orig.clone()\nedit[:, :512] += 0.02\n# save using save_edit\nsave_edit(name, edit)\nprint(\"saved; edited list:\", os.listdir(\"$WSP_ROOT/wsp/runs/ink_v5_q8b_p10/work/edited\"))\n# reload via load\nt2 = load(name)\nprint(\"load returned shape:\", t2.shape, \"mean first cols:\", t2[:, :512].mean().item(), \"orig mean:\", orig[:, :512].mean().item())\n",
+ "py_run": 105,
+ "turn": 133
+}

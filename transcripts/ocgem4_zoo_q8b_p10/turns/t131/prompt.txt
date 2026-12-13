@@ -1,0 +1,5 @@
+Output of your code (Python run 124 of 300, 2.4 s):
+Loaded W_lm and W_norm: torch.Size([151936, 4096]) torch.Size([4096])
+
+
+[forward passes used: 1 of 10; Python runs used: 124 of 300]

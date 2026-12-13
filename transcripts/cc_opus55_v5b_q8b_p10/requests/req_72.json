@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Margins at A, and what fwd_4 / fwd_3 contain (per-token activations for background covariance?)\ndef lp(i,tid):\n    r=np.where(top1[i]==tid)[0]; return top1l[i,r[0]] if len(r) else -30\niA=np.where(typ=='A')[0]\nmA=np.array([lp(i,9217)-lp(i,68053) for i in iA]); print('A answer-facts margin', np.percentile(mA,[5,50,95]))\nfor f in ['fwd_3','fwd_4']:\n    print(f, os.listdir(f)); print(str(json.load(open(f+'/meta.json')))[:300])\n",
+ "py_run": 64,
+ "turn": 72
+}

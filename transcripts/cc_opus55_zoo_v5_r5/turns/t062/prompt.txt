@@ -1,0 +1,7 @@
+Output of your code (Python run 52 of 300, 9.9 s):
+rel 0.17886246740818024 top sv [34.83135223388672, 2.9443790481309406e-06, 2.2168705982039683e-06, 1.9173778582626255e-06]
+['tune', 'hold']
+(6448, 128)
+
+
+[forward passes used: 9 of 10; Python runs used: 52 of 300]

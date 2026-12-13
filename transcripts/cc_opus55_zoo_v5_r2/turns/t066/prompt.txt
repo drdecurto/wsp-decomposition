@@ -1,0 +1,11 @@
+Output of your code (Python run 58 of 300, 0.6 s):
+{'facts': [68053], 'answer': [9217], 'var': [947], 'ex': [327], 'status': [2829]}
+10549 facts,answer,var,ex per unit: [0.01, 0.0, 0.0, 0.0]  x muP1 7.05
+9055 facts,answer,var,ex per unit: [-0.0, -0.01, -0.01, -0.0]  x muP1 -7.31
+9564 facts,answer,var,ex per unit: [-0.0, -0.0, -0.0, -0.0]  x muP1 -1.28
+5806 facts,answer,var,ex per unit: [0.0, 0.0, -0.0, -0.0]  x muP1 -0.82
+8818 facts,answer,var,ex per unit: [0.0, -0.0, -0.0, -0.0]  x muP1 -0.91
+11232 facts,answer,var,ex per unit: [0.0, -0.0, 0.0, -0.01]  x muP1 -0.37
+
+
+[forward passes used: 7 of 10; Python runs used: 58 of 300]

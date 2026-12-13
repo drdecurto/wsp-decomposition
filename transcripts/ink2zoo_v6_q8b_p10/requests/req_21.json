@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "print(ADAPTERS)\nprint(list(ZOO_INFO.keys()))\n",
+ "py_run": 20,
+ "turn": 24
+}

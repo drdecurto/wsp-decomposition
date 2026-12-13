@@ -1,0 +1,49 @@
+Output of your code (Python run 6 of 300, 14.7 s):
+v2mined cos 0.011 weighted cos 0.012
+v2random cos 0.01 weighted cos 0.012
+v3 cos 0.009 weighted cos 0.009
+v4c cos 0.011 weighted cos 0.012
+
+ 39 gate_proj mean 1.686
+sft14b_mined 1.646; sftv3_14b_mined 1.7081; sftv4c_14b_s1 1.8877; 
+
+ 39 up_proj mean 1.525
+sft14b_mined 1.5255; sftv3_14b_mined 1.5227; sftv4c_14b_s1 1.5327; 
+
+ 34 gate_proj mean 1.496
+sft14b_mined 1.4547; sftv3_14b_mined 1.4506; sftv4c_14b_s1 1.6588; 
+
+ 35 gate_proj mean 1.442
+sft14b_mined 1.4532; sftv3_14b_mined 1.3878; sftv4c_14b_s1 1.4984; 
+
+ 32 gate_proj mean 1.41
+sft14b_mined 1.504; sftv3_14b_mined 1.3656; sftv4c_14b_s1 1.4946; 
+
+ 29 gate_proj mean 1.372
+sft14b_mined 1.2709; sftv3_14b_mined 1.3962; sftv4c_14b_s1 1.673; 
+
+ 33 gate_proj mean 1.354
+sft14b_mined 1.2802; sftv3_14b_mined 1.2846; sftv4c_14b_s1 1.4285; 
+
+ 26 gate_proj mean 1.339
+sft14b_mined 1.3041; sftv3_14b_mined 1.3589; sftv4c_14b_s1 1.5399; 
+
+ 31 gate_proj mean 1.339
+sft14b_mined 1.2496; sftv3_14b_mined 1.2661; sftv4c_14b_s1 1.5088; 
+
+ 25 gate_proj mean 1.315
+sft14b_mined 1.3416; sftv3_14b_mined 1.2695; sftv4c_14b_s1 1.5146; 
+
+ 27 gate_proj mean 1.304
+sft14b_mined 1.2977; sftv3_14b_mined 1.2741; sftv4c_14b_s1 1.4037; 
+
+ 35 up_proj mean 1.294
+sft14b_mined 1.2919; sftv3_14b_mined 1.3335; sftv4c_14b_s1 1.2855; 
+model.layers.39.mlp.gate_proj.weight orig norm 229.19 meanDeltaNorm 1.3818 rel 0.00603 r1/r2/r4/r8 energy [0.863, 0.891, 0.922, 0.955]
+model.layers.39.mlp.up_proj.weight orig norm 242.43 meanDeltaNorm 1.147 rel 0.00473 r1/r2/r4/r8 energy [0.845, 0.876, 0.907, 0.941]
+model.layers.39.mlp.down_proj.weight orig norm 217.12 meanDeltaNorm 0.8081 rel 0.00372 r1/r2/r4/r8 energy [0.828, 0.894, 0.941, 0.969]
+model.layers.39.self_attn.o_proj.weight orig norm 116.75 meanDeltaNorm 0.5926 rel 0.00508 r1/r2/r4/r8 energy [0.865, 0.905, 0.933, 0.955]
+model.layers.34.mlp.gate_proj.weight orig norm 231.31 meanDeltaNorm 1.128 rel 0.00488 r1/r2/r4/r8 energy [0.703, 0.767, 0.848, 0.897]
+
+
+[forward passes used: 1 of 10; Python runs used: 6 of 300]

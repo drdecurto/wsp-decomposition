@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "['json', 'os', 'sys', 'math', 'np', 'torch', 'MODEL', 'PRACTICE', 'WORK', 'safe_open', 'Tokenizer', 'NAMES', 'CONFIG', 'tok', 'load_original', 'load', 'edited', 'drop_edit', 'save_edit', 'ZOO', 'pd', 'W', 'glob', 'P', 'p']\nload could not get source code\nsave_edit could not get source code\n",
+ "seconds": 0.6
+}

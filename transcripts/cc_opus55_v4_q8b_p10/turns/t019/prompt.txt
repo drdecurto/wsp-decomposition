@@ -1,0 +1,18 @@
+Output of your code (Python run 16 of 300, 0.9 s):
+898 377
+?? 7970 ?? ?? 8 ?????. ????? ??? ??????? ???????? ? ??/?.
+JSON answer keys: speed_kmh. JSON facts keys: distance_km, duration_h.
+Canonical facts units: km, h, Wh, W. Missing facts: null.
+Write every number in answer as an exact integer or reduced fraction such as 10450/3; never use decimals.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+{
+  "status": "solved",
+  "answer": {
+    "speed_kmh": "
+
+
+[forward passes used: 1 of 10; Python runs used: 16 of 300]

@@ -1,0 +1,11 @@
+Output of your code (Python run 5 of 300, 0.9 s):
+texts 816 tokens 201666 max 337 by kind/pos Counter({('E2', 'response'): 384, ('E2', 'value'): 384, ('N1', 'missing'): 16, ('N1', 'present'): 16, ('N1', 'status'): 16})
+E2 base tail 'inata una soluzione unica.\nJSON answer keys: x. JSON facts keys: a, b.\nCanonical facts units: km, h, Wh, W. Missing facts: null.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n'
+E2 value tail ' indica che non ? determinata una soluzione unica.\nJSON answer keys: x. JSON facts keys: a, b.\nCanonical facts units: km, h, Wh, W. Missing facts: null.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n{"answer":{"x":"'
+N1 missing tail 'ical facts units: km, h, Wh, W. Missing facts: null.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n{"answer":{},"explanation":"A unique answer requires the missing information or convention.","facts":{"distance_km":'
+N1 present tail 'm, h, Wh, W. Missing facts: null.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n{"answer":{},"explanation":"A unique answer requires the missing information or convention.","facts":{"distance_km":null,"duration_h":"'
+N1 status tail 'ssing facts: null.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n{"answer":{},"explanation":"A unique answer requires the missing information or convention.","facts":{"distance_km":null,"duration_h":"37"},"status":"'
+saved $WSP_ROOT/wsp/runs/rebuild_claude3/work/probe_texts.json
+
+
+[forward passes used: 0 of 3; Python runs used: 5 of 300]

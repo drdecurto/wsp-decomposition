@@ -1,0 +1,7 @@
+{
+ "ok": false,
+ "error": "ValueError: type must be 'generate', 'teacher_forced' or 'sweep'",
+ "trace": "Traceback (most recent call last):\n  File \"$WSP_ROOT/wsp/h/node.py\", line 570, in main\n    raise ValueError(\"type must be 'generate', 'teacher_forced' or 'sweep'\")\nValueError: type must be 'generate', 'teacher_forced' or 'sweep'\n",
+ "type": "forward",
+ "seconds": 0.0
+}

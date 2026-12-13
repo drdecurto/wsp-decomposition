@@ -1,0 +1,9 @@
+Output of your code (Python run 228 of 300, 1.2 s):
+views: Counter({'base': 3120, 'paraphrase': 3120, 'distractor': 3120, 'counterfactual': 3120, 'boundary': 3120, 'context_academic': 3120, 'context_business': 3120, 'expansion': 3120, 'units': 871})
+families: Counter({'rate': 3978, 'energy': 3861, 'affine': 3536, 'mean': 3432, 'variance': 3432, 'product': 3432, 'workrate': 1456, 'rectangle': 1352, 'system': 1352})
+21671
+null gold facts by view: Counter({'boundary': 1729})
+total gold facts by view: Counter({'base': 7345, 'paraphrase': 7345, 'distractor': 7345, 'counterfactual': 7345, 'boundary': 7345, 'context_academic': 7345, 'context_business': 7345, 'expansion': 7345, 'units': 2171})
+
+
+[forward passes used: 2 of 10; Python runs used: 228 of 300]

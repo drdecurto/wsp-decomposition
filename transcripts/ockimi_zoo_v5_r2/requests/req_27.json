@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Measure each adapter family's directional effect on gold-response likelihood using the remaining dense forward budget strategically.\n# First construct a stronger but schema-safe candidate from the status-diverse v3 adapters, whose shared direction is highly consistent.\nimport torch, gc, os, shutil, numpy as np\n# Keep candidate backups; remove current edit.\nfor n in list(edited()): drop_edit(n)\n# Candidate selection: v3 mined/random mean, same high-signal late MLP/o tensors, with a moderate strength sweep.\nv3=['v3_mined','v3_random']\n# Save mean deltas as float32 files, and use original+mean delta at unit strength.\nv3_info=[]\nfor n in cand_names:\n    w=load_original(n); d=torch.zeros_like(w)\n    for a in v3: d += adapter_delta(a,n).float()\n    d /= len(v3)\n    torch.save(d,'candidates/v3mean_'+n.replace('.','_')+'.pt')\n    save_edit(n,w+d)\n    v3_info.append((n,float(d.norm()/w.norm())))\n    del w,d;gc.collect()\nprint(v3_info)\nshutil.copytree('edited','cand_v3mean_top8',dirs_exist_ok=True)\nopen('notes.md','a').write('\\nCandidate cand_v3mean_top8: mean v3_mined/v3_random on same top8 tensors; intended to test status-diverse shared direction.\\n')\nprint('ready')\n",
+ "py_run": 20,
+ "turn": 27
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import os, torch\nimport safetensors.torch as st\nwork = os.getcwd()\ned = os.path.join(work, \"edited\")\nfor f in sorted(os.listdir(ed)):\n    name = f[:-12]\n    t = st.load_file(os.path.join(ed, f))\n    print(f, list(t.keys()))\n    break\n",
+ "py_run": 245,
+ "turn": 294
+}

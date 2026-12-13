@@ -1,0 +1,26 @@
+Output of your code (Python run 114 of 300, 0.6 s):
+<class 'list'> 252
+['model.layers.35.mlp.gate_proj.weight', 'model.layers.35.mlp.up_proj.weight', 'model.layers.34.mlp.up_proj.weight', 'model.layers.34.mlp.gate_proj.weight', 'model.layers.30.mlp.gate_proj.weight', 'model.layers.22.mlp.gate_proj.weight', 'model.layers.29.mlp.gate_proj.weight', 'model.layers.23.mlp.gate_proj.weight', 'model.layers.32.mlp.gate_proj.weight', 'model.layers.25.mlp.gate_proj.weight', 'model.layers.24.mlp.gate_proj.weight', 'model.layers.23.mlp.up_proj.weight', 'model.layers.31.mlp.gate_proj.weight', 'model.layers.24.mlp.up_proj.weight', 'model.layers.28.mlp.gate_proj.weight', 'model.layers.33.mlp.gate_proj.weight', 'model.layers.29.mlp.up_proj.weight', 'model.layers.32.mlp.up_proj.weight', 'model.layers.33.mlp.up_proj.weight', 'model.layers.27.mlp.gate_proj.weight', 'model.layers.20.mlp.gate_proj.weight', 'model.layers.26.mlp.gate_proj.weight', 'model.layers.30.mlp.up_proj.weight', 'model.layers.31.mlp.up_proj.weight', 'model.layers.22.mlp.up_proj.weight', 'model.layers.27.ml
+(252, 4) float64 [[2.763  0.9728 0.9728 1.4231]
+ [2.5979 0.9055 0.9055 1.2549]
+ [2.5525 0.8903 0.8903 1.2282]
+ [2.523  0.8757 0.8757 1.3527]
+ [2.5185 0.8776 0.8776 1.4262]
+ [2.4758 0.8583 0.8583 1.2285]
+ [2.3659 0.8281 0.8281 1.3473]
+ [2.3099 0.7905 0.7905 1.091 ]
+ [2.3096 0.7926 0.7926 1.2286]
+ [2.285  0.803  0.803  1.1838]
+ [2.2431 0.7661 0.7661 1.1005]
+ [2.2255 0.7586 0.7586 1.0512]
+ [2.2241 0.7629 0.7629 1.2586]
+ [2.2236 0.724  0.724  0.9817]
+ [2.2203 0.7725 0.7725 1.2295]
+ [2.197  0.7211 0.7211 1.0816]
+ [2.1936 0.7562 0.7562 1.2098]
+ [2.1846 0.7566 0.7566 1.204 ]
+ [2.1639 0.7348 0.7348 1.1015]
+ [2.1443 0.7535 0.7535 1.2103]]
+
+
+[forward passes used: 8 of 10; Python runs used: 114 of 300]

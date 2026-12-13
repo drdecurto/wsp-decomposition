@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "token_logprobs[i, t] = log p(token t+1 | tokens <= t) (length n-1); topk_*[i, t] = top-k next tokens after position t, for every position t < n incl. the last; right-padded\nP1 [('\\n\\n', 256)] mean logp answer/facts/ex [0. 0. 0.]\nP2 [('\\n\\n', 256)] mean logp answer/facts/ex [0. 0. 0.]\n",
+ "seconds": 0.6
+}

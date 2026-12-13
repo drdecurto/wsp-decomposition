@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Inspect work folder contents and current edit info\nimport os, json\nwork = \"$WSP_ROOT/wsp/runs/ink_v5_q8b_p10/work\"\nprint(\"work:\", work)\nfor f in sorted(os.listdir(work))[:20]:\n    p = os.path.join(work, f)\n    sz = os.path.getsize(p)\n    print(f, \"size:\", sz, \"isfile:\", os.path.isfile(p))\n# edited folder\nedited_dir = os.path.join(work, \"edited\")\nif os.path.exists(edited_dir):\n    items = os.listdir(edited_dir)\n    print(\"edited files count:\", len(items), \"names:\", items[:5])\n# edit_info\nfor info in [\"edit_info.json\", \"edit_info30.json\"]:\n    p = os.path.join(work, info)\n    if os.path.exists(p):\n        with open(p) as f:\n            data = json.load(f)\n        print(info, \"keys:\", list(data.keys())[:8], \"num edits:\", len(data.get(\"edits\", [])) if isinstance(data.get(\"edits\"), list) else \"-\")\n# read notes if exists\nnotes = os.path.join(work, \"notes.md\")\nif os.path.exists(notes):\n    with open(notes) as f:\n        txt = f.read()\n    print(\"notes.md length:\", len(txt))\n    print(\"notes last 800 chars:\", txt[-800:] if len(txt)>800 else txt)\nelse:\n    print(\"no notes.md\")\n",
+ "py_run": 32,
+ "turn": 39
+}

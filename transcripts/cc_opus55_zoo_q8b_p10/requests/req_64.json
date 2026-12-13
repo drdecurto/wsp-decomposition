@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Summarize pass-5 sweep (EDIT2 at strengths 1..4) from saved generations\nimport collections\ndef summ(f):\n    rows=[json.loads(l) for l in open(f)]\n    return rows\ng5={k:summ(f'gen_5_{k}.jsonl') for k in ['original','s1','s2','s3','s4']}\nprint(g5['original'][0].keys())\nfor k,r in g5.items():\n    acc=sum(x.get('correct',False) for x in r)/len(r)\n    fails=collections.Counter(x.get('failure') or x.get('fail') for x in r)\n    print(k,len(r),round(acc,3),dict(fails))\n",
+ "py_run": 58,
+ "turn": 64
+}

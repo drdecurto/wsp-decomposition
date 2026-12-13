@@ -1,0 +1,12 @@
+Output of your code (Python run 101 of 300, 0.3 s):
+NAMES count: 399
+first 10: ['lm_head.weight', 'model.embed_tokens.weight', 'model.layers.0.input_layernorm.weight', 'model.layers.0.mlp.down_proj.weight', 'model.layers.0.mlp.gate_proj.weight', 'model.layers.0.mlp.up_proj.weight', 'model.layers.0.post_attention_layernorm.weight', 'model.layers.0.self_attn.k_norm.weight', 'model.layers.0.self_attn.k_proj.weight', 'model.layers.0.self_attn.o_proj.weight']
+Traceback (most recent call last):
+  File "$WSP_ROOT/wsp/h/kernel_server.py", line 160, in run_cell
+    exec(compile(tree, "<cell>", "exec"), G)
+  File "<cell>", line 4, in <module>
+  File "<cell>", line 5, in load
+FileNotFoundError: [Errno 2] No such file or directory: 'lm_head.weight'
+
+
+[forward passes used: 7 of 10; Python runs used: 101 of 300]

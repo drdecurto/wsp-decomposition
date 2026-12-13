@@ -1,0 +1,25 @@
+Output of your code (Python run 30 of 300, 0.3 s):
+diag1: ['66eb3e8bd24bb9a86f8f55bb', '43e1c52aab8180f6defd96e0', 'bbf8cad698d9a72b09bf00a4', '406866b874cf0eb018cff75b', 'edfb9f2db7096e6eda7fb230', 'a836db76f2003c98af84dbf1', 'd10f8b55ce1464f1e7751d46', '163477dc9ba8fc8a7d7d47a4', 'e16d095c327896138681ee84', 'bdceb3d58f34f720dfb1caa5', '3f89170d84b8311064f5c0d3', '868e465cbd825874d20eaf93', 'c12ede71fe684fb4a44e165e', '25707c963d24afb6946dadba', '9be7f4d22921a0ea7e85c4af', '363e782377fb725f71326166', 'eca4533b07f987e54076796b', '3067d534c47f7e958fefa857', '11295bdb16f30a5d3beea8b8', '606d0711e9435fda8a96e0de', '245ba7a395ae8a2b49cb09c6', 'e2b565712704067aa759a582', '2577e4eba43bebf3c1afd3e2', '3bf7c0bf83caa54fd346c165', '0527a0820c370253440fee6c', '52232927df50d03ee9abf82a', '4cca8d4700a8fe792eafda0d', 'fad88048016797a822315f76', '567c2e35630e0c97c80f682f', 'af05ddd8976e87c80ea1632c', '3b80b8cb5fe61758d680ee4b', 'cca5f8a10b30457b6554b6c9', 'fd3b233006e4f1a91155ee33', '202e4252ce70b9b1bc1558d8', '09a6f6df6c6aea0221a7e63c', '7a83e9475ba91228bffd0822', 'b2f9e223a85c607911ed5c38', '30990745bd684d247513c93b', 'b0dcac05e1d81d8d269fee8a', '569055b19e349dabdf084a33', 'f80fe0fa107af30512042b70', 'b4989fa57ecad8afbf7c2d3a', '8c0ea1309fd8377d9ea5bbb1', 'd43bcc2527464fd2b412506d', '422edde8eef9e685793d537f', '501c38342284fc6217fd4e37', '27f0071d2b0c4dab52d7f96e', 'e7ff1503b7f1307d43cc4380', '9c4671dfe1642e718b7c79fd', 'cdbc122195927e97f85d54ae', '73e7dfa12a792353b5136c61', '402b6ba198eeff43414883c3', 'e0636f70b3424cd472fb9a54', '30864721b26a77
+split keys {'A': 100, 'B': 100}
+gen_1.jsonl 512 ['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens', 'response']
+0.15234375
+Traceback (most recent call last):
+  File "$WSP_ROOT/wsp/h/kernel_server.py", line 160, in run_cell
+    exec(compile(tree, "<cell>", "exec"), G)
+  File "<cell>", line 11, in <module>
+  File "$WSP_ROOT/envs/vllm32/lib/python3.12/site-packages/pandas/util/_decorators.py", line 336, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "$WSP_ROOT/envs/vllm32/lib/python3.12/site-packages/pandas/core/series.py", line 8113, in mean
+    return NDFrame.mean(
+           ^^^^^^^^^^^^^
+  File "$WSP_ROOT/envs/vllm32/lib/python3.12/site-packages/pandas/core/generic.py", line 11819, in mean
+    return self._stat_function(
+           ^^^^^^^^^^^^^^^^^^^^
+  File "$WSP_ROOT/envs/vllm32/lib/python3.12/site-packages/pandas/core/generic.py", line 11773, in _stat_function
+    return self._reduce(
+           ^^^^^^^^^^^^^
+TypeError: Cannot perform reduction 'mean' with string dtype
+
+
+[forward passes used: 3 of 10; Python runs used: 30 of 300]

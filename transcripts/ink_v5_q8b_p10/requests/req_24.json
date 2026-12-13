@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json, os\nfolder=\"$WSP_ROOT/wsp/runs/ink_v5_q8b_p10/work/fwd_4\"\nwith open(os.path.join(folder,\"meta.json\")) as f: meta=json.load(f)\nprint(meta)\n# Check for texts file\nfor k,v in meta.items():\n    print(k, v if not isinstance(v,list) else len(v))\n# List directory\nprint(\"files:\", os.listdir(folder))\n",
+ "py_run": 20,
+ "turn": 25
+}

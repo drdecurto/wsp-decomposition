@@ -1,0 +1,18 @@
+Output of your code (Python run 15 of 300, 0.3 s):
+wrong_schema ar paraphrase
+{"facts":{"a":"1739","b":"8","c":"49","convention":"population"},"explanation":"?? ???? ????? ?????? ???????? ???????? population ??? ????? ??????? ??? ??? ??????? n.","status":"solved","variance":"1053928.6666666667"}
+
+wrong_schema ca expansion
+{   "facts": {     "a": "1060",     "b": "32",     "weight_a": "26",     "weight_b": "2"   },   "mean": "335.2",   "explanation": "La mitjana ponderada s'obt? multiplicant cada valor per el seu pes, sumant els resultats i dividint per la suma dels pesos. El resultat ?s 335.2.",   "status": "solved" }
+
+invalid_json ar context_academic
+{"facts":{"a":"1739","b":"8","c":"49","convention":"population"},"explanation":"?? ???? ??????? ???????? ???????? population ??? ????? ??????? ???????? ??? ??? ??????? n.","status":"solved","answer":{"variance":"1053333.3333333333"}}}
+
+invalid_json ar context_business
+{"facts":{"a":"25","b":"30174"},"explanation":"??? ???????? a*x = b? ???? ??? ??????? ??? a? ?? x = b/a. ??? ?? a = 25 ?b = 30174? ??? x = 30174/25 = 1206.96.","status":"solved","answer":{"x":"1206.96"}}}
+
+OK {   "facts": {     "distance_km": "15470",     "duration_h": "32"   },   "status": "solved",   "explanation": "The average speed is calculated by dividing the total distance by the total time.",   "answer": {     "speed_kmh": "483.4375"   } }
+OK {   "facts": {     "a": "50",     "b": "11496"   },   "explanation": "El problema consiste en resolver la ecuaci?n lineal a*x = b en los reales, donde los valores de a y b se proporcionan como 50 y 11496 respectivamente. Dado que a es diferente de cero, existe una ?nica soluci?n para x.",   "status": "solved",   "answer": {     "x": "229.92"   } }
+
+
+[forward passes used: 1 of 10; Python runs used: 15 of 300]

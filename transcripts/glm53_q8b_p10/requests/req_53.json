@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Check what files exist in work folder\nimport os\n\nWORK = \"$WSP_ROOT/wsp/runs/glm53_q8b_p10/work\"\nprint(\"exists:\", os.path.exists(WORK))\nif os.path.exists(WORK):\n    for f in sorted(os.listdir(WORK)):\n        p = os.path.join(WORK, f)\n        print(f\"  {f}: {os.path.getsize(p)} bytes\")\n",
+ "py_run": 50,
+ "turn": 93
+}

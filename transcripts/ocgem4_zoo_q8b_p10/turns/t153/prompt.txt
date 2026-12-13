@@ -1,0 +1,7 @@
+Output of your code (Python run 146 of 300, 0.3 s):
+CWD: $WSP_ROOT/wsp/runs/ocgem4_zoo_q8b_p10/work
+Files in CWD: ['val_512.json', 'df_comp.csv', 'sweep_128.json', '.kq', 'dev_512.json', 'df_r1.csv', 'edited', 'gen_1.jsonl']
+Kernel vars: ['json', 'os', 'sys', 'math', 'np', 'torch', 'MODEL', 'PRACTICE', 'WORK', 'safe_open', 'Tokenizer', 'NAMES', 'CONFIG', 'tok', 'load_original', 'load', 'edited', 'drop_edit', 'save_edit', 'ZOO', 'ZOO_INFO', 'ADAPTERS', 'adapter_tensors', 'adapter_factors', 'adapter_delta', 're', 'Fraction', 'f', 'gen1', 'gold_map', 'r', 'fam', 'sub', 'in_expl', 'g', 'gv', 'gf', 'expl', 'found', 'm', 'num', 'den', 'glob']
+
+
+[forward passes used: 1 of 10; Python runs used: 146 of 300]

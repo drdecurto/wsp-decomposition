@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Count failure categories and inspect several failing responses\nimport json, os, collections\nW='$WSP_ROOT/wsp/runs/ocglm53_q8b_p10/work'\nrows=[]\nfor f in ['gen_1.jsonl','gen_3.jsonl','gen_4.jsonl']:\n    rows+= [dict(json.loads(l), src=f) for l in open(os.path.join(W,f))]\nfc=collections.Counter(r['failure'] for r in rows)\nprint('failure counts:',fc.most_common())\nprint('finish_reason:',collections.Counter(r['finish_reason'] for r in rows).most_common())\nprint()\n# examples per failure type\nseen=set()\nfor r in rows:\n    if not r['correct'] and r['failure'] and (r['failure'],r['src']) not in seen:\n        seen.add((r['failure'],r['src']))\n        print('---',r['failure'],r['src'],r['family'],r['language'],r['view'],'len',r['completion_tokens'])\n        print(repr(r['response'][:300]))\n        if len(seen)>=8: break\n",
+ "py_run": 200,
+ "turn": 233
+}

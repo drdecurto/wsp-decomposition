@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "format-only fixable: 128 = 0.308\n 209 answer_value_bad\n  66 fixed_answer\n  62 already\n  46 facts_bad\n  21 status_bad\n  12 unparseable\n",
+ "seconds": 1.2
+}

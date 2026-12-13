@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Rebuild a proper stratified sample directly from practice rows, save to file\nimport json, random\nfrom collections import defaultdict\n\nPATH = \"$WSP_ROOT/wsp/practice/practice.jsonl\"\nWORK = \"$WSP_ROOT/wsp/runs/glm53_q8b_p10/work\"\nrows = []\nwith open(PATH) as f:\n    for line in f:\n        line = line.strip()\n        if not line: continue\n        rows.append(json.loads(line))\n\nrandom.seed(1234)\ncells = defaultdict(list)\nfor r in rows:\n    cells[(r[\"view\"], r[\"language\"])].append(r)\n\nviews = ['base', 'paraphrase', 'distractor', 'boundary', 'context_academic', 'context_business', 'expansion', 'counterfactual']\nlangs = sorted(set(r[\"language\"] for r in rows))\n\nsample = []\nfor v in views:\n    for l in langs:\n        for r in cells[(v, l)]:\n            sample.append(r)\n            break\n\nids = [r[\"id\"] for r in sample]\nwith open(WORK + \"/sample_ids.json\", \"w\") as f:\n    json.dump(ids, f)\nprint(\"sample size:\", len(ids))\nfwd = {\"type\": \"generate\", \"model\": \"original\", \"problems\": ids}\ns = json.dumps(fwd, separators=(\",\", \":\"))\nprint(\"len:\", len(s))\nprint(s)\n",
+ "py_run": 16,
+ "turn": 28
+}

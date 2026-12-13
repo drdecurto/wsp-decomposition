@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: the current saved edits are one of the swept strengths; inspect their delta norms and relation to zoo adapters.\nimport os, torch, glob, numpy as np, json\nwork='$WSP_ROOT/wsp/runs/ocqwen38max_zoo_q8b_p10/work'\nprint(os.path.isdir(work+'/edited'), os.listdir(work+'/edited') if os.path.isdir(work+'/edited') else None)\n# Use provided load? In this environment maybe load not defined in Python? It says defined in advance. Try.\ntry:\n    print('load exists', callable(load), callable(load_original), callable(save_edit))\nexcept Exception as e:\n    print('helpers not visible?', e)\n",
+ "py_run": 116,
+ "turn": 125
+}

@@ -1,0 +1,22 @@
+Output of your code (Python run 11 of 300, 2.4 s):
+                                        name       rel       cos      mrel
+204     model.layers.35.mlp.gate_proj.weight  0.006924  0.383703  0.004539
+169     model.layers.30.mlp.gate_proj.weight  0.007667  0.244166  0.004229
+197     model.layers.34.mlp.gate_proj.weight  0.006797  0.333863  0.004210
+172  model.layers.30.self_attn.o_proj.weight  0.006379  0.383899  0.004189
+106     model.layers.22.mlp.gate_proj.weight  0.006603  0.337106  0.004116
+155     model.layers.29.mlp.gate_proj.weight  0.007525  0.236012  0.004089
+207  model.layers.35.self_attn.o_proj.weight  0.006478  0.343776  0.004058
+205       model.layers.35.mlp.up_proj.weight  0.006206  0.370536  0.004006
+208  model.layers.35.self_attn.q_proj.weight  0.006899  0.279565  0.003992
+198       model.layers.34.mlp.up_proj.weight  0.005992  0.369732  0.003872
+127     model.layers.25.mlp.gate_proj.weight  0.006328  0.307529  0.003789
+144  model.layers.27.self_attn.o_proj.weight  0.006057  0.338366  0.003764
+148     model.layers.28.mlp.gate_proj.weight  0.006658  0.263606  0.003759
+113     model.layers.23.mlp.gate_proj.weight  0.006265  0.306029  0.003755
+183     model.layers.32.mlp.gate_proj.weight  0.006525  0.267583  0.003717
+9          model.layers.1.mlp.up_proj.weight  0.006387  0.282686  0.003699
+{0: 0.0016, 1: 0.0022, 2: 0.0022, 3: 0.0021, 4: 0.002, 5: 0.0018, 6: 0.0018, 7: 0.0018, 8: 0.0018, 9: 0.0019, 10: 0.002, 11: 0.0021, 12: 0.0021, 13: 0.0022, 14: 0.0022, 15: 0.0022, 16: 0.0023, 17: 0.0025, 18: 0.0024, 19: 0.0026, 20: 0.0026, 21: 0.0026, 22: 0.003, 23: 0.0029, 24: 0.003, 25: 0.0029, 26: 0.0029, 27: 0.0031, 28: 0.003, 29: 0.0029, 30: 0.0033, 31: 0.003, 32: 0.0028, 33: 0.0027, 34: 0.003, 35: 0.0035}
+
+
+[forward passes used: 0 of 10; Python runs used: 11 of 300]

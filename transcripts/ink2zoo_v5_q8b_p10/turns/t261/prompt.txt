@@ -1,0 +1,11 @@
+Output of your code (Python run 53 of 300, 0.6 s):
+252 tensors
+Traceback (most recent call last):
+  File "$WSP_ROOT/wsp/h/kernel_server.py", line 160, in run_cell
+    exec(compile(tree, "<cell>", "exec"), G)
+  File "<cell>", line 10, in <module>
+  File "<string>", line 81, in adapter_delta
+RuntimeError: [enforce fail at alloc_cpu.cpp:127] err == 0. DefaultCPUAllocator: can't allocate memory: you tried to allocate 201326592 bytes. Error code 12 (Cannot allocate memory)
+
+
+[forward passes used: 1 of 10; Python runs used: 53 of 300]

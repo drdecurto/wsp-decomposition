@@ -1,0 +1,17 @@
+Output of your code (Python run 8 of 300, 0.6 s):
+Counter({'mean': 105, 'rate': 77, 'energy': 60, 'variance': 54, 'product': 30, 'affine': 18}) Counter({'mean': 128, 'rate': 96, 'affine': 80, 'product': 72, 'energy': 72, 'variance': 64})
+rate ar MODEL {'speed_kmh': '222.0'} | GOLD {'speed_kmh': '5105/23'}
+rate zh-tw MODEL {'speed_kmh': '313/10'} | GOLD {'speed_kmh': '313'}
+mean fr MODEL {'mean': '101.66666666666667'} | GOLD {'mean': '10034/19'}
+mean zh-cn MODEL {'mean': '567.0'} | GOLD {'mean': '17592/23'}
+affine ca MODEL {'x': '332.6842105263'} | GOLD {'x': '6321/19'}
+affine ca MODEL {'x': '332.6842105263'} | GOLD {'x': '6321/19'}
+energy es MODEL {'hours': '297.6'} | GOLD {'hours': '5952/25'}
+energy ar MODEL {'hours': '119.04'} | GOLD {'hours': '5952/25'}
+product en MODEL {'x': '133/2', 'y': '133/2', 'maximum': '17688.888888888888'} | GOLD {'maximum': '9410548/27', 'x': '266/3', 'y': '133/3'}
+product eu MODEL {'x': 133, 'y': 0, 'maximum': 17689} | GOLD {'maximum': '9410548/27', 'x': '266/3', 'y': '133/3'}
+variance zh-cn MODEL {'variance': '1232.3333333333333'} | GOLD {'variance': '108602/9'}
+variance pt MODEL {'variance': 91114.67} | GOLD {'variance': '1881302/9'}
+
+
+[forward passes used: 1 of 10; Python runs used: 8 of 300]

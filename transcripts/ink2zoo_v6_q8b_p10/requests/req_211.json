@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Free large kernel variables\nimport gc, torch\nfor v in ['mean_top8','deltas','ds','mean_d','U','S','Vh','topu','cosmat','s2','ts']:\n    try:\n        del globals()[v]\n    except KeyError:\n        pass\ngc.collect()\nprint(torch.cuda.is_available() if torch.cuda.is_available() else 'cpu')\nprint('ok')\n",
+ "py_run": 209,
+ "turn": 240
+}

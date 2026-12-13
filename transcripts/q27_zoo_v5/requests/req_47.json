@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import os, json, collections\nWORK=\"$WSP_ROOT/wsp/runs/q27_zoo_v5/work\"\nc=json.load(open(WORK+\"/consensus_all.json\"))\nprint(\"families in consensus:\", list(c.keys()))\n# entry layout: [name, n, c, d, z]? infer from one\nsample=c['v2_mined'][0]\nprint(\"sample entry:\", sample)\nzc=collections.defaultdict(list)\nfor k in c:\n    for e in c[k]:\n        name=e[0]; z=e[4]; d=e[3]\n        zc[name].append((k,z,d))\nrows=[]\nfor name,vals in zc.items():\n    nz=[v[1] for v in vals if isinstance(v[1],(int,float))]\n    nd=[v[2] for v in vals if isinstance(v[2],(int,float))]\n    rows.append((len(vals), (sum(nz)/len(nz) if nz else 0.0), (sum(nd)/len(nd) if nd else 0.0), name))\nrows.sort(key=lambda x:(-x[0],-x[1]))\nprint(\"\\n== TOP by consensus (nfam, meanz, meand) ==\")\nfor n,ma,mn,name in rows[:30]:\n    print(\"  nfam={:2d} meanz={:6.2f} meand={:8.4f}  {}\".format(n,ma,mn,name))\n",
+ "py_run": 42,
+ "turn": 48
+}

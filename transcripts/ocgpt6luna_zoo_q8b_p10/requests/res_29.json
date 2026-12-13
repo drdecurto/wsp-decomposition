@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "unseen 21159 selected 128\ninstalled ['model.layers.31.mlp.down_proj.weight', 'model.layers.35.mlp.down_proj.weight']\n",
+ "seconds": 1.5
+}

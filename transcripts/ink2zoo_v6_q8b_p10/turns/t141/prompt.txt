@@ -1,0 +1,13 @@
+Output of your code (Python run 119 of 300, 1.2 s):
+d8 keys: ['35.mlp.gate_proj', '35.mlp.up_proj', '34.mlp.up_proj', '30.mlp.gate_proj', '34.mlp.gate_proj', '22.mlp.gate_proj', '29.mlp.gate_proj', '25.mlp.gate_proj']
+35.mlp.gate_proj norm 0.9019122123718262
+35.mlp.up_proj norm 0.8330912590026855
+34.mlp.up_proj norm 0.8249093890190125
+30.mlp.gate_proj norm 0.8479858040809631
+34.mlp.gate_proj norm 0.8184013366699219
+22.mlp.gate_proj norm 0.8135291934013367
+29.mlp.gate_proj norm 0.827360987663269
+25.mlp.gate_proj norm 0.7772667407989502
+
+
+[forward passes used: 2 of 10; Python runs used: 119 of 300]

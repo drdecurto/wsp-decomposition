@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "gen_2_original.jsonl decimal: 60 rational: 10 other: 44 inv/parse-fail: 4\ngen_2_s1.jsonl decimal: 63 rational: 10 other: 49 inv/parse-fail: 0\ngen_2_s2.jsonl decimal: 62 rational: 8 other: 41 inv/parse-fail: 6\ngen_2_s4.jsonl decimal: 47 rational: 13 other: 19 inv/parse-fail: 20\n",
+ "seconds": 0.6
+}

@@ -1,0 +1,25 @@
+Output of your code (Python run 245 of 300, 0.9 s):
+========================= boundary rate
+USER: A train travels ? km in 37 hours. Find its average speed in km/h.
+JSON answer keys: speed_kmh. JSON facts keys: distance_km, duration_h.
+Canonical facts units: km, h, Wh, W. Missing facts: null.
+WORLD: {"facts": {"distance_km": null, "duration_h": 37}, "family": "rate"}
+GOLD: {"answer":{},"explanation":"A unique answer requires the missing information or convention.","facts":{"distance_km":null,"duration_h":"37"},"status":"needs_clarification"}
+
+========================= units rate
+USER: A train travels 6050 km in 2220 minutes. Find its average speed in km/h.
+JSON answer keys: speed_kmh. JSON facts keys: distance_km, duration_h.
+Canonical facts units: km, h, Wh, W. Missing facts: null.
+WORLD: {"facts": {"distance_km": 6050, "duration_h": 37}, "family": "rate"}
+GOLD: {"answer":{"speed_kmh":"6050/37"},"explanation":"The result follows from the stated data and constraints.","facts":{"distance_km":"6050","duration_h":"37"},"status":"solved"}
+
+========================= expansion rate
+USER: A train travels 6050 km in 37 hours. Find its average speed in km/h. All stated values are exact, the usual assumptions apply, and no further conditions are involved.
+JSON answer keys: speed_kmh. JSON facts keys: distance_km, duration_h.
+Canonical facts units: km, h, Wh, W. Missing facts: null.
+WORLD: {"facts": {"distance_km": 6050, "duration_h": 37}, "family": "rate"}
+GOLD: {"answer":{"speed_kmh":"6050/37"},"explanation":"The result follows from the stated data and constraints.","facts":{"distance_km":"6050","duration_h":"37"},"status":"solved"}
+
+
+
+[forward passes used: 2 of 10; Python runs used: 245 of 300]

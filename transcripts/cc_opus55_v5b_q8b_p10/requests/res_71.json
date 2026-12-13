@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "A 160 [('answer', 158), ('var', 2)]\nB 160 [('status', 159), ('var', 1)]\nX1 160 [('answer', 81), ('facts', 76), ('var', 3)]\nX2 160 [('answer', 156), ('var', 4)]\nN3 160 [('facts', 160)]\nN5 160 [('ex', 101), ('answer', 59)]\nanswer [9217]\nfacts [68053]\nexplanation [327, 35890]\nstatus [2829]\nex [327]\n(960, 4096)\n",
+ "seconds": 0.3
+}

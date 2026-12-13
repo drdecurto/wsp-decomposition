@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json, math\nimport numpy as np\n# Load topk info and check whether gold-token probability can be recovered: we need completion token ids.\n# We can tokenize the gold completion with tok? The chat template's completion part \u2014 the evaluation uses the chat template with thinking disabled; items' token stream = prompt tokens + completion tokens.\n# Try: encode gold response text with the chat template via tok? tok is a raw tokenizer; we can test encode(gold_text) and match against n_tokens? Risky but worth checking lengths.\nitems = json.load(open('tf_items.json'))\nmeta = json.load(open('fwd_2/meta.json'))\nprac = {}\nfor l in open('$WSP_ROOT/wsp/practice_v2/practice.jsonl'):\n    r = json.loads(l); prac[r['id']] = r\ni = 0\np = prac[items[0]['id']]\nenc = tok.encode(p['gold_response'])\nprint('gold enc len', len(enc.ids), 'total tokens', meta['n_tokens'][0])\n",
+ "py_run": 97,
+ "turn": 270
+}

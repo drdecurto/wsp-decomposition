@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# hypothesis: build held9.json = 512 practice ids from groups never used in dev1/sw/tf files\nimport json, os, random, glob\nW='runs/cc_opus55_zoo_v5_r8/work'\nprint(sorted(os.listdir(W)))\nrows=[json.loads(l) for l in open('$WSP_ROOT/wsp/practice_v2/practice.jsonl')]\nbyid={r['id']:r for r in rows}\nused=set()\nfor f in glob.glob(f'{W}/*.json'):\n    try: d=json.load(open(f))\n    except Exception: continue\n    if isinstance(d,list):\n        for x in d:\n            if isinstance(x,str) and x in byid: used.add(byid[x]['group_id'])\nfor f in glob.glob(f'{W}/gen_*.jsonl'):\n    for l in open(f):\n        try: x=json.loads(l); i=x.get('id')\n        except Exception: continue\n        if i in byid: used.add(byid[i]['group_id'])\nprint('used groups',len(used))\npool=[r for r in rows if r['split']=='practice' and r['group_id'] not in used]\ngroups=sorted({r['group_id'] for r in pool}); random.seed(9); random.shuffle(groups)\nsel=[]\nfor g in groups:\n    rs=[r for r in pool if r['group_id']==g]\n    sel.append(random.choice(rs)['id'])\n    if len(sel)==512: break\njson.dump(sel,open(f'{W}/held9.json','w'))\nfrom collections import Counter\nprint(len(sel), Counter(byid[i]['view'] for i in sel).most_common(), Counter(byid[i]['language'] for i in sel).most_common(5))\n",
+ "py_run": 83,
+ "turn": 92
+}

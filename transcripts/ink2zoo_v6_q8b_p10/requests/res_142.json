@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "rate ar units | answer: {\"speed_kmh\": \"6175/22\"}\nproduct lb counterfactual | answer: {\"maximum\": \"17132394496/27\", \"x\": \"3248/3\", \"y\": \"1624/3\"}\nvariance ca base | answer: {\"variance\": \"7766078/9\"}\nenergy ru base | answer: {\"hours\": \"12288/41\"}\nvariance ru expansion | answer: {\"variance\": \"1680758/9\"}\nvariance zh-tw expansion | answer: {\"variance\": \"174056\"}\n",
+ "seconds": 0.9
+}

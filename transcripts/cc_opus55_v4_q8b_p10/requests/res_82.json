@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "262 ['_k', '_km', '-k'] [  0.   -22.62 -26.75]\n263 ['mh', 'mph', 'hm'] [ -0.   -13.25 -16.25]\n264 ['\":', '?:', ')\":'] [  0.   -31.62 -32.  ]\n265 [' \"', ' \"{\\\\\"', ' \"{'] [  0.   -24.5  -26.62]\n266 ['9', '7', '1'] [ -0.    -7.75 -13.75]\n267 ['\\n\\n', '\\n', ''] [ -0.    -6.5  -16.63]\ntoken_logprobs[i, t] = log p(token t+1 | tokens <= t) (length n-1); topk_*[i, t] = top-k next tokens after position t, for every position t < n incl. the last; right-padded\n",
+ "seconds": 0.6
+}

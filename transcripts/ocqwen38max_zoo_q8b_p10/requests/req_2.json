@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import numpy as np, torch, collections, os, json\n\n# Explore one adapter's tensors and factor structure first\na0 = ADAPTERS[0]\ntens = adapter_tensors(a0)\nprint(\"adapter\", a0, \"changes\", len(tens), \"tensors\")\nprint(\"sample tensor names:\", tens[:8])\nprint(\"...\")\nprint(tens[-4:])\n\n# Look at factors for one tensor\nnm = [t for t in tens if 'q_proj' in t and 'layers.0.' in t][0]\nB, A, scale = adapter_factors(a0, nm)\nprint(\"\\ntensor\", nm)\nprint(\"B shape\", B.shape, \"A shape\", A.shape, \"scale\", scale)\nprint(\"B dtype\", B.dtype, \"A dtype\", A.dtype)\n",
+ "py_run": 2,
+ "turn": 2
+}

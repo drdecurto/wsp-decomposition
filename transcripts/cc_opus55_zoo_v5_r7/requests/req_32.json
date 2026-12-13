@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Find the actual work folder path and inventory prior results + kernel variables\nimport os, glob\ncands=[p for p in glob.glob('$WSP_ROOT/**/cc_opus55_zoo_v5_r7/work',recursive=False)]\nprint(os.getcwd(), cands)\nfor g in ['/work','work','../work']:\n    print(g, os.path.isdir(g))\nprint([k for k in globals().keys() if not k.startswith('_')][:150])\n",
+ "py_run": 29,
+ "turn": 32
+}

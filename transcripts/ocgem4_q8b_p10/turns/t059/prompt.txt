@@ -1,0 +1,10 @@
+Output of your code (Python run 53 of 300, 0.3 s):
+load_original float32 copy of the original tensor
+load float32 tensor: your current edit if there is one, else the original
+edited None
+drop_edit None
+save_edit replace tensor `name` by `t` in your edit (same shape); refused for the embedding, output layer, final norm
+    and for edits that only multiply the whole tensor by a constant
+
+
+[forward passes used: 1 of 10; Python runs used: 53 of 300]

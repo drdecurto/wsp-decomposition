@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "{'null_vs_q': 16, 'expr_string': 43, 'num_vs_str': 19, 'other': 3, 'keys_mismatch': 1, 'unparseable': 0}\nkeys_mismatch GOLD {'a': '1513', 'b': '21', 'c': '33', 'convention': 'population'} MODEL {'a': '1513', 'b': '21', 'c': '33'}\n",
+ "seconds": 1.2
+}

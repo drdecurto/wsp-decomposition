@@ -1,0 +1,19 @@
+Output of your code (Python run 101 of 300, 0.3 s):
+v2_mined.safetensors 166 MB
+v2_mined_s1.safetensors 166 MB
+v2_mined_s2.safetensors 166 MB
+v2_no_counterfactual.safetensors 166 MB
+v2_random.safetensors 166 MB
+v2_random_s1.safetensors 166 MB
+v2_random_s2.safetensors 166 MB
+v2_translated.safetensors 166 MB
+v3_mined.safetensors 166 MB
+v3_random.safetensors 166 MB
+v4c_8b_s1.safetensors 166 MB
+v4c_8b_s2.safetensors 166 MB
+v4c_8b_s3.safetensors 166 MB
+zoo.json 0 MB
+['MemTotal:       527937132 kB', 'MemFree:        432791160 kB', 'MemAvailable:   446693752 kB']
+
+
+[forward passes used: 1 of 10; Python runs used: 101 of 300]

@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "norms 1383.2075 169.77957\ncorr pred vs actual lq-ln 0.7354555293214481 [-3.7483 10.5355  9.3617] [ 1.25  17.125 14.625]\n26 {'miss': 1.99, 'pres_b': 1.05, 'pres_s': -0.14}\n27 {'miss': -2.57, 'pres_b': 2.34, 'pres_s': 2.83}\n28 {'miss': -7.36, 'pres_b': 1.47, 'pres_s': 3.57}\n29 {'miss': 6.0, 'pres_b': 2.24, 'pres_s': 1.99}\n30 {'miss': 24.0, 'pres_b': 2.95, 'pres_s': -0.6}\n31 {'miss': -9.52, 'pres_b': -5.16, 'pres_s': -6.35}\n32 {'miss': 2.42, 'pres_b': -15.14, 'pres_s': -12.82}\n33 {'miss': 8.93, 'pres_b': 2.32, 'pres_s': 2.75}\n34 {'miss': 19.21, 'pres_b': 2.29, 'pres_s': 3.54}\n35 {'miss': -17.14, 'pres_b': -3.77, 'pres_s': -5.2}\n",
+ "seconds": 0.9
+}

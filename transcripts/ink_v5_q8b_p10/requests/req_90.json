@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import os, torch\nwork = os.path.abspath(\".\")\nprint(\"cwd\", work)\n# list files with gate in name\nfiles = [f for f in os.listdir(\".\") if \"gate\" in f or f.endswith(\".safetensors\") or f.endswith(\".json\")]\nprint(\"files in cwd:\", files[:20])\n# try save again with correct call\nw0 = load_original(\"model.layers.30.mlp.gate_proj.weight\")\nw = w0.clone()\nw[:, :512] += 0.02\nsave_edit(\"model.layers.30.mlp.gate_proj.weight\", w)\nprint(\"save_edit returned\")\n# check edited list\ned = edited()\nnames = [e[\"id\"] for e in ed] if ed else []\nprint(\"edited names contain gate?\", any(\"gate_proj\" in n for n in names))\n# try load again\ntry:\n    w2 = load(\"model.layers.30.mlp.gate_proj.weight\")\n    print(\"load succeeded, diff max\", (w2-w0).abs().max().item())\nexcept Exception as e:\n    print(\"load failed\", e)\n",
+ "py_run": 77,
+ "turn": 100
+}

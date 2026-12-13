@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json, os\nprint(open('diag_ids.json').read()[:500])\nprint('---gen_1 lines:', sum(1 for _ in open('gen_1.jsonl')))\nprint(open('gen_1.jsonl').readline()[:300])\nprint('---edited:', os.listdir('edited'))\n",
+ "py_run": 75,
+ "turn": 575
+}

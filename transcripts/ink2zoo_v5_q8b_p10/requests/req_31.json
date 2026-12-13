@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Check gold response format and how answers are represented\nimport json\np = \"$WSP_ROOT/wsp/practice_v2/practice.jsonl\"\nrows = []\nwith open(p) as f:\n    for i, line in enumerate(f):\n        if i >= 5: break\n        rows.append(json.loads(line))\nfor r in rows[:2]:\n    print(\"=\"*80)\n    print(r[\"family\"], r[\"view\"], r[\"language\"])\n    print(\"GOLD:\", r[\"gold_response\"][:800])\n",
+ "py_run": 30,
+ "turn": 88
+}

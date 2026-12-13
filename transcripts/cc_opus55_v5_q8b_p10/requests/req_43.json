@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Look at a full typical response and key order\nprint(O[0]['response'][:700])\nprint(Counter(tuple(re.findall(r'\\n  \"(\\w+)\":',o['response'])) for o in O).most_common(3))\n",
+ "py_run": 39,
+ "turn": 44
+}

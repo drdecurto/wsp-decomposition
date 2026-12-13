@@ -1,0 +1,67 @@
+Output of your code (Python run 20 of 300, 5.1 s):
+local files ['gen_2_s2.jsonl', 'rank1_consensus.csv', 'gen_7_s1.jsonl', 'sweep128_ids.json', 'panel512_ids.json', 'gen_5_s3.jsonl', 'gen_7_original.jsonl', 'gen_2_original.jsonl', 'gen_3_edited.jsonl', 'gen_5_s1.jsonl', 'gen_6_s2.jsonl', 'gen_5_original.jsonl', 'gen_7_s2.jsonl', 'candidate3_info.json', 'gen_2_s4.jsonl', 'notes.md', 'gen_2_s0.5.jsonl', 'tf_items16.json', 'gen_6_original.jsonl', 'adapter_norms_v2_mined.csv', 'gen_3_original.jsonl', 'hold256_ids.json', 'split_groups.json', 'dev256_ids.json', 'gen_2_s1.jsonl', 'gen_5_s2.jsonl', 'candidate1_info.json', 'tf_selected_ids.json', 'candidate2_info.json', 'edited', 'gen_7_s4.jsonl', 'fwd_4', 'gen_1.jsonl', 'cand6', 'adapter_cosines.csv', 'gen_6_s4.jsonl']
+gen local ['gen_2_s2.jsonl', 'gen_7_s1.jsonl', 'gen_5_s3.jsonl', 'gen_7_original.jsonl', 'gen_2_original.jsonl', 'gen_3_edited.jsonl', 'gen_5_s1.jsonl', 'gen_6_s2.jsonl', 'gen_5_original.jsonl', 'gen_7_s2.jsonl', 'gen_2_s4.jsonl', 'gen_2_s0.5.jsonl', 'gen_6_original.jsonl', 'gen_3_original.jsonl', 'gen_2_s1.jsonl', 'gen_5_s2.jsonl', 'gen_7_s4.jsonl', 'gen_1.jsonl', 'gen_6_s4.jsonl']
+sweep128_ids.json 3584
+panel512_ids.json 14336
+candidate3_info.json 914
+tf_items16.json 5301
+hold256_ids.json 7168
+split_groups.json 5633
+dev256_ids.json 7168
+candidate1_info.json 1905
+tf_selected_ids.json 224
+candidate2_info.json 874
+gen_2_s2.jsonl 105559
+gen_7_s1.jsonl 113111
+gen_5_s3.jsonl 111113
+gen_7_original.jsonl 109150
+gen_2_original.jsonl 110903
+gen_3_edited.jsonl 423109
+gen_5_s1.jsonl 111919
+gen_6_s2.jsonl 104042
+gen_5_original.jsonl 109668
+gen_7_s2.jsonl 107737
+gen_2_s4.jsonl 95175
+gen_2_s0.5.jsonl 110288
+gen_6_original.jsonl 111291
+gen_3_original.jsonl 431511
+gen_2_s1.jsonl 107035
+gen_5_s2.jsonl 112094
+gen_7_s4.jsonl 104781
+gen_1.jsonl 427013
+gen_6_s4.jsonl 102233
+# Notes
+Started: inspect data and zoo.
+
+Baseline panel512 original: accuracy 14.06%; failures wrong_answer 314, wrong_facts 79, wrong_status 34. Most outputs preserve JSON/status/facts but use decimals or wrong arithmetic.
+Candidate1: layers 28-35 down_proj, mean full-rank16 delta over v2_mined 3 seeds. Relative Frobenius about 0.1-0.3% each; sweep on 128 dev.
+
+Sweep candidate1 layers28-35 down_proj on dev128: strengths .5/1 both 10.94% (0 net), 2x 11.72% (+1 only), 4x 7.81% (-4 net, many invalid JSON). Late residual-write pathway alone is not main repair.
+Candidate2: layers32-35 gate+up full LoRA mean of v2_mined seeds, 8 tensors. Next full panel512 paired test to assess whether MLP pathways are useful at all.
+
+Candidate2 layers32-35 gate/up: paired panel512 exactly 0 net (1 wrong->right, 1 right->wrong), accuracy 13.87%. Late MLP-only updates insufficient.
+Next TF: 8 failing original completions vs gold, token-level layer35 MLP activations and layers35/36 residual, to localize rational-vs-decimal output directions.
+
+TF4: gold forced logprob far lower than original failing completion (not simply gold preference); top1 at same prompt often changes answer. Original errors mostly semantic arithmetic/decimals.
+Candidate3: layers32-35 v/o projections, v2 mined 3-seed average. Hypothesis fact transport / output assembly, unlike inactive late MLP edits.
+
+Candidate3 v/o 32-35 sweep dev128 strengths1/2/3 all 10.94%, 0 wrong->right and 0 right->wrong. Late attention alone also insufficient.
+Candidate4: complete layer35 q/k/v/o + gate/up/down plus layer31 down; tests whether complete local circuit is needed.
+
+Candidate4 full layer35 + layer31 down: dev128 2x 10.94% zero transitions; 4x 10.94% with 4 wrong->right and 4 right->wrong. Complete terminal block still insufficient.
+Candidate5: distributed q/k layers8,16,24,32, three-seed mean. Sweep strengths 1,2,4.
+
+Candidate5 q/k layers8,16,24,32: dev128 strengths1 0 net; strengths2/4 +1 (same affine decimal->rational repair), no regressions. This is the only nonnegative dose-responsive circuit so far.
+Candidate6: same q/k, v2 four aligned data-recipe average, strength2. Test full512 paired, with held-out half for final assessment.
+
+model.layers.16.self_attn.k_proj.weight relfro 0.007568743079900742 rank? 52 max 0.0013345475308597088
+model.layers.16.self_attn.q_proj.weight relfro 0.00790438987314701 rank? 37 max 0.0021569980308413506
+model.layers.24.self_attn.k_proj.weight relfro 0.009188043884932995 rank? 62 max 0.0016272226348519325
+model.layers.24.self_attn.q_proj.weight relfro 0.00843963585793972 rank? 45 max 0.0021778037771582603
+model.layers.32.self_attn.k_proj.weight relfro 0.008929938077926636 rank? 58 max 0.001627875491976738
+model.layers.32.self_attn.q_proj.weight relfro 0.008515710942447186 rank? 58 max 0.001837865449488163
+model.layers.8.self_attn.k_proj.weight relfro 0.006065544672310352 rank? 54 max 0.0013179471716284752
+model.layers.8.self_attn.q_proj.weight relfro 0.006523350719362497 rank? 45 max 0.0015837685205042362
+
+
+[forward passes used: 7 of 10; Python runs used: 20 of 300]

@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "status          -> [2829] (['status'])\nanswer          -> [9217] (['answer'])\nfacts           -> [68053] (['facts'])\nexplanation     -> [327, 35890] (['ex', 'planation'])\n{\n              -> [515] (['{\\n'])\n{\"              -> [4913] (['{\"'])\n\"explanation\"   -> [1, 327, 35890, 1] (['\"', 'ex', 'planation', '\"'])\n\"facts\"         -> [1, 68053, 1] (['\"', 'facts', '\"'])\n\"status\"        -> [1, 2829, 1] (['\"', 'status', '\"'])\n\"answer\"        -> [1, 9217, 1] (['\"', 'answer', '\"'])\n",
+ "seconds": 0.6
+}

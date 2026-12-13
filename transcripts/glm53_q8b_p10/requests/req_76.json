@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import os, json, glob\nwork = \"$WSP_ROOT/wsp/runs/glm53_q8b_p10/work\"\nprint(\"=== WORK DIRECTORY ===\")\nfor f in sorted(os.listdir(work)):\n    p = os.path.join(work, f)\n    if os.path.isdir(p):\n        print(f\"  DIR {f}: {sorted(os.listdir(p))[:20]}\")\n    else:\n        print(f\"  FILE {f} ({os.path.getsize(p)} bytes)\")\n",
+ "py_run": 73,
+ "turn": 122
+}

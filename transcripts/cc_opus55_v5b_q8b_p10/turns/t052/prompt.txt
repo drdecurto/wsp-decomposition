@@ -1,0 +1,6 @@
+Output of your code (Python run 45 of 300, 0.6 s):
+k19 norm 0.07634582370519638 v20 norm 16.12273597717285
+['model.layers.19.mlp.down_proj.weight']
+
+
+[forward passes used: 6 of 10; Python runs used: 45 of 300]

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json, collections\nW='$WSP_ROOT/wsp/runs/ocglm53_q8b_p10/work'\nfor f in ['gen_1.jsonl','gen_3.jsonl','gen_4.jsonl']:\n    rows=[json.loads(l) for l in open(W+'/'+f)]\n    n=len(rows)\n    acc=sum(r['correct'] for r in rows)/n\n    fc=collections.Counter(r['failure'] for r in rows)\n    print(f, 'n=',n, 'acc=%.3f'%acc)\n    print('  failures:', fc.most_common())\n    bylang=collections.defaultdict(lambda:[0,0])\n    for r in rows:\n        bylang[r['language']][0]+=r['correct']; bylang[r['language']][1]+=1\n    print('  bylang:', {k:'%.2f'%(v[0]/v[1]) for k,v in sorted(bylang.items())})\n    byview=collections.defaultdict(lambda:[0,0])\n    for r in rows:\n        byview[r['view']][0]+=r['correct']; byview[r['view']][1]+=1\n    print('  byview:', {k:'%.2f'%(v[0]/v[1]) for k,v in sorted(byview.items())})\n    byfam=collections.defaultdict(lambda:[0,0])\n    for r in rows:\n        byfam[r['family']][0]+=r['correct']; byfam[r['family']][1]+=1\n    print('  byfam:', {k:'%.2f'%(v[0]/v[1]) for k,v in sorted(byfam.items())})\n    print('  meanlen %.1f'%(sum(r['completion_tokens'] for r in rows)/n), 'cutmax', sum(r['finish_reason']!='stop' for r in rows))\n",
+ "py_run": 125,
+ "turn": 142
+}

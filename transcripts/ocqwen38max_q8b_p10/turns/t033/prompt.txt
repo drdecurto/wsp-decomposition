@@ -1,0 +1,69 @@
+Output of your code (Python run 28 of 300, 0.3 s):
+--- gen row 0 keys: ['completion_tokens', 'correct', 'expected_status', 'failure', 'family', 'finish_reason', 'group_id', 'id', 'language', 'response', 'view']
+  id : 723a817c162843e67fa926b1
+  family : product
+  language : ar
+  view : base
+  response : {
+  "status": "solved",
+  "answer": {
+    "x": "505",
+    "y": "505",
+    "maximum": "255025"
+  },
+  "facts": {
+    "total": "x + y = 1010",
+    "domain": "nonnegative"
+  },
+  "explanation": "?? ?????
+--- gen row 1 keys: ['completion_tokens', 'correct', 'expected_status', 'failure', 'family', 'finish_reason', 'group_id', 'id', 'language', 'response', 'view']
+  id : 5ed765c79b7036e9722ba9a4
+  family : variance
+  language : ar
+  view : base
+  response : {
+  "status": "solved",
+  "answer": {
+    "variance": "1666.6666666666666"
+  },
+  "facts": {
+    "a": "117",
+    "b": "16",
+    "c": "21",
+    "convention": "population"
+  },
+  "explanation": "?? ????
+--- gen row 2 keys: ['completion_tokens', 'correct', 'expected_status', 'failure', 'family', 'finish_reason', 'group_id', 'id', 'language', 'response', 'view']
+  id : 931828bc96a63167c12a1cf1
+  family : energy
+  language : ar
+  view : base
+  response : {
+  "status": "solved",
+  "answer": {
+    "hours": "15870 * 4/5 / 22"
+  },
+  "facts": {
+    "capacity_wh": "15870",
+    "watts": "22",
+    "efficiency": "4/5"
+  },
+  "explanation": "?? ???? ??? ??????
+
+keys first50: {'id': 50, 'group_id': 50, 'language': 50, 'view': 50, 'family': 50, 'expected_status': 50, 'correct': 50, 'failure': 50, 'finish_reason': 50, 'completion_tokens': 50, 'response': 50}
+gradekeys: {}
+failure counts: {}
+status counts: {}
+
+ split.json dict
+  diag list len 98 sample ['023ffb490d62a2ce4bea1762', '030fd07f0fa67f3f919fced2', '0326ba7a9496b5a28cad4074', '09a7278b535ce82c692ef573', '0b0ab843e5761dfc5e33ab05']
+  holdout list len 102 sample ['6a8a68f48d40080ecb6055e6', '6b957bc4ae249b0b4f3c1baf', '6c130166dccb4dfbf22dd8bf', '7337da3696eda1cbc4e73d21', '798e988babacbf201bd28003']
+
+ diag_ids.json list
+ len 512 sample ['723a817c162843e67fa926b1', '5ed765c79b7036e9722ba9a4', '931828bc96a63167c12a1cf1', 'fbe42fbd80337075905c5b7c', '94973eb5bc3b484286c9e3c9']
+
+diag_meta type list
+len 512 sample [{'id': '723a817c162843e67fa926b1', 'group_id': '2bcf9d5f81b6a81036b45969', 'family': 'product', 'language': 'ar', 'view': 'base'}, {'id': '5ed765c79b7036e9722ba9a4', 'group_id': '3e9b3afa5304b78dc056d0bf', 'family': 'variance', 'language': 'ar', 'view': 'base'}, {'id': '931828bc96a63167c12a1cf1', 'group_id': '540344fb5673954cba4ef677', 'family': 'energy', 'language': 'ar', 'view': 'base'}]
+
+
+[forward passes used: 3 of 10; Python runs used: 28 of 300]

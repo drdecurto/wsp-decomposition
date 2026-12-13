@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "D 12288\nselected 15 [10094, 7411, 9058, 11560, 7337, 3414, 2715, 2516, 232, 2432, 8692, 830, 5139, 10039, 10568]\nbefore norm pos mean 91.83 neg p99 29.71 max 105.45\nafter norm pos mean 1.00 neg p99 0.32 max 1.15\ngains per beta [3.6401665210723877, 3.6551413536071777, 3.7811391353607178, 3.8336708545684814]\nsaved v3 beta 5.0 delta norm 0.4361802935600281\ntf7 items 8\n",
+ "seconds": 2.1
+}

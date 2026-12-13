@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json\nrows=[json.loads(l) for l in open('gen_1.jsonl')]\nprac={r['id']:r for r in (json.loads(l) for l in open('$WSP_ROOT/wsp/practice_v2/practice.jsonl'))}\nwa=[r for r in rows if r['failure']=='wrong_answer']\nfor r in wa[:8]:\n    gold=json.loads(prac[r['id']]['gold_response'])\n    print('resp_ans', json.loads(r['response']).get('answer'), 'gold_ans', gold['answer'])\n",
+ "py_run": 174,
+ "turn": 204
+}

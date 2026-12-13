@@ -1,0 +1,12 @@
+Output of your code (Python run 60 of 300, 0.9 s):
+(512, 4096) Counter({np.str_('dec'): 256, np.str_('key_exp'): 110, np.str_('nested'): 60, np.str_('key_st'): 50, np.str_('rand'): 36})
+[327] [2829]
+nested [-9.44 -7.21 -4.75]
+key_exp [-12.2   -7.96  -3.91]
+key_st [-10.06  -7.86  -4.67]
+dec [204.75 248.1  328.47]
+rand [-18.05 -12.66  -9.3 ]
+rms [2.4 3.5 4. ]
+
+
+[forward passes used: 6 of 10; Python runs used: 60 of 300]

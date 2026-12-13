@@ -1,0 +1,22 @@
+Output of your code (Python run 43 of 300, 0.3 s):
+stats columns ['layer', 'proj', 'rel', 'mined_cos', 'mined_snr', 'random_cos', 'random_snr', 'v4c_cos', 'v4c_snr'] shape (280, 9)
+ layer      proj      rel  mined_cos  mined_snr  random_cos  random_snr  v4c_cos  v4c_snr
+     0 down_proj 0.002399   0.230607   0.697893    0.208817    0.687411 0.142535 0.654516
+     0 gate_proj 0.003720   0.072703   0.617984    0.065324    0.613962 0.043405 0.601994
+     0   up_proj 0.003979   0.088976   0.626686    0.080684    0.622339 0.045299 0.602982
+     0    k_proj 0.002632   0.047336   0.604144    0.046475    0.603679 0.030453 0.594896
+     0    o_proj 0.003354   0.089590   0.627100    0.087092    0.626031 0.034068 0.597161
+     0    q_proj 0.003396   0.136531   0.652267    0.132211    0.649380 0.041981 0.601256
+     0    v_proj 0.002964   0.107019   0.636226    0.108233    0.636988 0.031971 0.595789
+     1 down_proj 0.003261   0.242795   0.705525    0.229461    0.697996 0.096308 0.630879
+Traceback (most recent call last):
+  File "$WSP_ROOT/wsp/h/kernel_server.py", line 186, in run_cell
+    exec(compile(tree, "<cell>", "exec"), G)
+  File "<cell>", line 8, in <module>
+  File "/apps/ACC/MINIFORGE/25.3.0-3/lib/python3.12/pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'runs/ockimi14_zoo_v5_r1/work/gen_7_original.jsonl'
+
+
+[forward passes used: 7 of 10; Python runs used: 43 of 300]

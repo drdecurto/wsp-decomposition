@@ -1,0 +1,36 @@
+Output of your code (Python run 82 of 300, 0.9 s):
+A) ids: slash 14 dot 13
+ gold=frac: n=153 top1={'\n': 81, '\n\n': 71, '.': 1} | lp(.)-lp(/): med=6.19 p25=3.25 p75=11.10 | slash_in_top20=72
+ gold=int: n=7 top1={'\n': 4, '\n\n': 3} | lp(.)-lp(/): med=1.88 p25=0.38 p75=3.00 | slash_in_top20=5
+B) token ids: {'/': 14, '.': 13, ' / ': None, 'null': 2921, '"answer': None, '"facts': None, '"explanation': None, '"status': None, 'answer': 9217, 'facts': 68053, 'explanation': None, '"}': 9207, '"': 1, '":': 788, ' "': None, '"x": "': None, '{\n  ': None, '\n  ': None, '"answer":': None, '"facts":': None}
+ model-style prefix tokens: ['{\n', ' ', ' "', 'status', '":', ' "', 's', 'olved', '",\n', ' ', ' "', 'answer', '":', ' {\n', '   ', ' "', 'x', '":', ' "', '7', '6', '5', '2', '3', '/', '9', '"\n', ' ', ' },\n', ' ', ' "', 'facts', '":', ' {']
+C) key orders by variant:
+   A {('status', 'answer', 'facts', 'explanation'): 83, ('status', 'answer'): 1}
+   B {('status', 'facts', 'explanation', 'answer'): 83, ('status', 'facts', 'explanation'): 1}
+   C {('status', 'answer', 'facts', 'explanation'): 84}
+   D {('status', 'facts', 'explanation', 'answer'): 84}
+   mean tokens: {'A': np.float64(158.3), 'B': np.float64(206.6), 'C': np.float64(154.3), 'D': np.float64(191.7)}
+   copy-from-expl: {('B', 'none_in_expl'): 39, ('D', 'none_in_expl'): 39, ('B', 'allvals_in_expl'): 40, ('D', 'allvals_in_expl'): 41, ('D', 'some_in_expl'): 4, ('B', 'some_in_expl'): 4} {('B', 'has_eq'): 70, ('D', 'has_eq'): 64, ('D', 'no_eq'): 20, ('B', 'no_eq'): 13}
+--- D energy response (450ch) ---
+{
+  "status": "needs_clarification",
+  "facts": {
+    "capacity_wh": "?",
+    "watts": "44",
+    "efficiency": "4/5"
+  },
+  "explanation": "Para calcular las horas de funcionamiento, se necesita conocer la capacidad de la bater?a en Wh. Sin embargo, el valor de la capacidad de la bater?a est? ausente. Por lo tanto, no es posible realizar el c?lculo con la informaci?n proporcionada.",
+  "answer": {}
+}
+D) grader-accepted slash forms (correct=True rows): {'ans_slash_vs_plain_OK': 3, 'facts_slash_vs_plain_OK': 4}
+    ('ANS', 'gen_1.jsonl', 'e281894a', '10758/11', '978')
+    ('ANS', 'gen_1.jsonl', '9be7f4d2', '10758/11', '978')
+    ('FACTS', 'gen_3.jsonl', '75bf2592', '0/1', '0')
+    ('FACTS', 'gen_3.jsonl', '75bf2592', '15296/1', '15296')
+    ('ANS', 'gen_3.jsonl', 'ad62140c', '25350/30', '845')
+    ('FACTS', 'gen_3.jsonl', 'cf28265d', '780/60', '13')
+    ('FACTS', 'gen_3.jsonl', '9724bea0', '1440/60', '24')
+   model facts value types (gen_1): {'int': 301, 'str': 1058, 'float': 12, 'list': 1, 'NoneType': 6}
+
+
+[forward passes used: 3 of 10; Python runs used: 82 of 300]

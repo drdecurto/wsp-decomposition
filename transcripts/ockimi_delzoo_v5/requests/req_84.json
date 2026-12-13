@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: the transfer regression is decisive, so all current deletions must be removed and the original model submitted.\nfor name in list(edited()):\n    drop_edit(name)\nwith open(work+'/notes.md','a') as f:\n    f.write('\\nFINAL: dropped H. Transfer check original 211/512 (41.21%), edited 200/512 (39.06%); paired -2.15 pp, SE 0.70 pp, 1 wrong->right and 12 right->wrong. Empty edit submitted.\\n')\nprint('final edited tensors',edited(),'deleted entries',deleted_total())\n",
+ "py_run": 72,
+ "turn": 85
+}

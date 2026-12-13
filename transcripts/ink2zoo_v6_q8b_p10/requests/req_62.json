@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import torch, numpy as np\nwork = \"$WSP_ROOT/wsp/runs/ink2zoo_v6_q8b_p10/work\"\nmd = torch.load(work+\"/mean_deltas_top8.pt\")\nfor k,v in md.items():\n    print(k, tuple(v.shape), v.dtype, float(v.norm()))\ntn = json.load(open(work+\"/tensor_names.json\"))\nts = np.load(work+\"/tensor_stats.npy\")\nimport numpy as np\nfor i,name in enumerate(tn):\n    if name in md:\n        print(i, name, ts[i])\n",
+ "py_run": 61,
+ "turn": 72
+}

@@ -1,0 +1,130 @@
+Output of your code (Python run 16 of 300, 18.0 s):
+
+ 1.mlp.up_proj.weight target 1.743
+ dist 2.368015 r16 pow0 norm0 actual 4.111015
+ dist 2.368016 r16 pow0 norm1 actual 4.111016
+ dist 2.394558 r12 pow0 norm1 actual 4.137558
+ dist 2.394560 r12 pow0 norm0 actual 4.137560
+ dist 2.396028 r10 pow0 norm1 actual 4.139028
+ dist 2.396028 r10 pow0 norm0 actual 4.139028
+ dist 2.412650 r8 pow0 norm0 actual 4.155650
+ dist 2.412654 r8 pow0 norm1 actual 4.155654
+ dist 2.418978 r6 pow0 norm0 actual 4.161978
+ dist 2.418978 r6 pow0 norm1 actual 4.161978
+ dist 2.452305 r4 pow0 norm1 actual 4.195305
+ dist 2.452307 r4 pow0 norm0 actual 4.195307
+
+ 2.mlp.up_proj.weight target 1.571
+ dist 2.119116 r12 pow0 norm0 actual 3.690116
+ dist 2.119117 r12 pow0 norm1 actual 3.690117
+ dist 2.135083 r16 pow0 norm0 actual 3.706083
+ dist 2.135086 r16 pow0 norm1 actual 3.706086
+ dist 2.145045 r6 pow0 norm0 actual 3.716045
+ dist 2.145046 r6 pow0 norm1 actual 3.716046
+ dist 2.152342 r10 pow0 norm0 actual 3.723342
+ dist 2.152343 r10 pow0 norm1 actual 3.723343
+ dist 2.159137 r8 pow0 norm1 actual 3.730137
+ dist 2.159140 r8 pow0 norm0 actual 3.730140
+ dist 2.185305 r1 pow0.5 norm1 actual 3.756305
+ dist 2.185305 r1 pow0 norm0 actual 3.756305
+
+ 17.self_attn.o_proj.weight target 1.461
+ dist 1.996907 r1 pow0 norm1 actual 3.457907
+ dist 1.996908 r1 pow1 norm1 actual 3.457908
+ dist 1.996908 r1 pow0 norm0 actual 3.457908
+ dist 1.996908 r1 pow0.5 norm0 actual 3.457908
+ dist 1.996908 r1 pow0.5 norm1 actual 3.457908
+ dist 1.996909 r1 pow1 norm0 actual 3.457909
+ dist 2.000310 r16 pow0 norm0 actual 3.461310
+ dist 2.000311 r16 pow0 norm1 actual 3.461311
+ dist 2.001936 r12 pow0 norm1 actual 3.462936
+ dist 2.001937 r12 pow0 norm0 actual 3.462937
+ dist 2.004980 r10 pow0 norm0 actual 3.465980
+ dist 2.004981 r10 pow0 norm1 actual 3.465981
+
+ 18.self_attn.o_proj.weight target 1.287
+ dist 1.647113 r1 pow1 norm0 actual 2.934113
+ dist 1.647113 r1 pow0 norm0 actual 2.934113
+ dist 1.647113 r1 pow0 norm1 actual 2.934113
+ dist 1.647114 r1 pow0.5 norm0 actual 2.934114
+ dist 1.647114 r1 pow0.5 norm1 actual 2.934114
+ dist 1.647115 r1 pow1 norm1 actual 2.934115
+ dist 1.771157 r10 pow0 norm0 actual 3.058157
+ dist 1.771157 r10 pow0 norm1 actual 3.058157
+ dist 1.772253 r8 pow0 norm1 actual 3.059253
+ dist 1.772254 r8 pow0 norm0 actual 3.059254
+ dist 1.772394 r5 pow0 norm0 actual 3.059394
+ dist 1.772394 r5 pow0 norm1 actual 3.059394
+
+ 25.self_attn.v_proj.weight target 1.402
+ dist 1.863365 r1 pow1 norm1 actual 3.265365
+ dist 1.863366 r1 pow0 norm1 actual 3.265366
+ dist 1.863366 r1 pow0 norm0 actual 3.265366
+ dist 1.863366 r1 pow0.5 norm1 actual 3.265366
+ dist 1.863367 r1 pow0.5 norm0 actual 3.265367
+ dist 1.863368 r1 pow1 norm0 actual 3.265368
+ dist 1.921437 r6 pow0 norm0 actual 3.323437
+ dist 1.921437 r6 pow0 norm1 actual 3.323437
+ dist 1.927417 r8 pow0 norm1 actual 3.329417
+ dist 1.927419 r8 pow0 norm0 actual 3.329419
+ dist 1.927687 r12 pow0 norm0 actual 3.329687
+ dist 1.927687 r12 pow0 norm1 actual 3.329687
+
+ 29.self_attn.v_proj.weight target 1.224
+ dist 1.505906 r1 pow0 norm0 actual 2.729906
+ dist 1.505906 r1 pow0.5 norm1 actual 2.729906
+ dist 1.505906 r1 pow1 norm1 actual 2.729906
+ dist 1.505907 r1 pow0 norm1 actual 2.729907
+ dist 1.505907 r1 pow1 norm0 actual 2.729907
+ dist 1.505909 r1 pow0.5 norm0 actual 2.729909
+ dist 1.651046 r16 pow0 norm0 actual 2.875046
+ dist 1.651046 r16 pow0 norm1 actual 2.875046
+ dist 1.667706 r12 pow0 norm1 actual 2.891706
+ dist 1.667707 r12 pow0 norm0 actual 2.891707
+ dist 1.670546 r8 pow0 norm0 actual 2.894546
+ dist 1.670546 r8 pow0 norm1 actual 2.894546
+
+ 30.self_attn.v_proj.weight target 1.336
+ dist 1.747346 r1 pow0 norm0 actual 3.083346
+ dist 1.747347 r1 pow1 norm1 actual 3.083347
+ dist 1.747347 r1 pow0 norm1 actual 3.083347
+ dist 1.747348 r1 pow0.5 norm1 actual 3.083348
+ dist 1.747349 r1 pow0.5 norm0 actual 3.083349
+ dist 1.747349 r1 pow1 norm0 actual 3.083349
+ dist 1.840081 r6 pow0 norm1 actual 3.176081
+ dist 1.840083 r6 pow0 norm0 actual 3.176083
+ dist 1.847529 r8 pow0 norm0 actual 3.183529
+ dist 1.847530 r8 pow0 norm1 actual 3.183530
+ dist 1.847722 r16 pow0 norm0 actual 3.183722
+ dist 1.847723 r16 pow0 norm1 actual 3.183723
+
+ 35.mlp.down_proj.weight target 1.165
+ dist 1.615491 r12 pow0 norm0 actual 2.780491
+ dist 1.615492 r12 pow0 norm1 actual 2.780492
+ dist 1.617939 r16 pow0 norm1 actual 2.782939
+ dist 1.617939 r16 pow0 norm0 actual 2.782939
+ dist 1.619402 r8 pow0 norm0 actual 2.784402
+ dist 1.619402 r8 pow0 norm1 actual 2.784402
+ dist 1.621064 r10 pow0 norm1 actual 2.786064
+ dist 1.621065 r10 pow0 norm0 actual 2.786065
+ dist 1.625142 r6 pow0 norm0 actual 2.790142
+ dist 1.625143 r6 pow0 norm1 actual 2.790143
+ dist 1.625573 r1 pow0.5 norm0 actual 2.790573
+ dist 1.625574 r1 pow1 norm0 actual 2.790574
+
+GLOBAL BEST
+rmse 1.90350 max 2.46472 r1 pow0.5 nFalse vals [4.2077 3.7563 3.4579 2.9341 3.2654 2.7299 3.0833 2.7906]
+rmse 1.90350 max 2.46472 r1 pow1 nFalse vals [4.2077 3.7563 3.4579 2.9341 3.2654 2.7299 3.0833 2.7906]
+rmse 1.90350 max 2.46472 r1 pow0 nTrue vals [4.2077 3.7563 3.4579 2.9341 3.2654 2.7299 3.0833 2.7906]
+rmse 1.90350 max 2.46472 r1 pow0 nFalse vals [4.2077 3.7563 3.4579 2.9341 3.2654 2.7299 3.0833 2.7906]
+rmse 1.90351 max 2.46472 r1 pow1 nTrue vals [4.2077 3.7563 3.4579 2.9341 3.2654 2.7299 3.0833 2.7906]
+rmse 1.90351 max 2.46472 r1 pow0.5 nTrue vals [4.2077 3.7563 3.4579 2.9341 3.2654 2.7299 3.0833 2.7906]
+rmse 1.92969 max 2.36802 r16 pow0 nFalse vals [4.111  3.7061 3.4613 3.06   3.331  2.875  3.1837 2.7829]
+rmse 1.92969 max 2.36802 r16 pow0 nTrue vals [4.111  3.7061 3.4613 3.06   3.331  2.875  3.1837 2.7829]
+rmse 1.93349 max 2.39456 r12 pow0 nTrue vals [4.1376 3.6901 3.4629 3.0613 3.3297 2.8917 3.1852 2.7805]
+rmse 1.93349 max 2.39456 r12 pow0 nFalse vals [4.1376 3.6901 3.4629 3.0613 3.3297 2.8917 3.1852 2.7805]
+rmse 1.94009 max 2.39603 r10 pow0 nFalse vals [4.139  3.7233 3.466  3.0582 3.3323 2.8982 3.1864 2.7861]
+rmse 1.94009 max 2.39603 r10 pow0 nTrue vals [4.139  3.7233 3.466  3.0582 3.3323 2.8982 3.1864 2.7861]
+
+
+[forward passes used: 0 of 3; Python runs used: 16 of 300]

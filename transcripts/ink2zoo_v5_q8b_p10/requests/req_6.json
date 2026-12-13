@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Use the actual work folder path\nimport json, random, collections, os\nwork='$WSP_ROOT/wsp/runs/ink2zoo_v5_q8b_p10/work'\nos.makedirs(work, exist_ok=True)\nbase='$WSP_ROOT'\np=base+'/wsp/practice_v2/practice.jsonl'\nrows=[json.loads(l) for l in open(p)]\npr=[r for r in rows if r['split']=='practice']\nrandom.seed(0)\nrandom.shuffle(pr)\nsample=pr[:512]\nwith open(work+'/diag_ids.json','w') as f:\n    json.dump([r['id'] for r in sample], f)\nprint(work, len(sample), collections.Counter(r['view'] for r in sample))\nprint(os.listdir(work))\n",
+ "py_run": 6,
+ "turn": 13
+}

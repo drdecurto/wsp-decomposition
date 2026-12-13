@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# List .kq code files safely and flag those about forward passes\nimport os, re\nK='$WSP_ROOT/wsp/runs/ocglm53_q8b_p10/work/.kq'\nfs=sorted(os.listdir(K))\ndef num(f):\n    m=re.findall(r'\\d+',f); return int(m[0]) if m else 0\nfs=sorted(fs,key=num)\nprint('n files:',len(fs))\nfor f in fs:\n    t=open(os.path.join(K,f)).read()\n    hits=[w for w in ['forward','pv_','tf1','tf2','fwd_','gen_','apply_chat','items_file','prompts_file'] if w in t]\n    print(f, len(t), 'chars |', hits)\n",
+ "py_run": 74,
+ "turn": 84
+}

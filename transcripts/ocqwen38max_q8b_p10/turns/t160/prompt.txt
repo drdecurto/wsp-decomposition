@@ -1,0 +1,36 @@
+Output of your code (Python run 145 of 300, 0.6 s):
+split keys ['diag', 'holdout']
+diag <class 'list'> 98
+holdout <class 'list'> 102
+diag_ids 512
+gen1_ids 512
+gen6 ids 512 overlap with diag 512 overlap with gen1 512
+v3 meta {
+ "beta": 5.0,
+ "selected": [
+  10094,
+  7411,
+  9058,
+  11560,
+  7337,
+  3414,
+  2715,
+  2516,
+  232,
+  2432,
+  8692,
+  830,
+  5139,
+  10039,
+  10568
+ ],
+ "comps": [
+  82729,
+  330,
+  937,
+  30
+ ]
+}
+
+
+[forward passes used: 8 of 10; Python runs used: 145 of 300]

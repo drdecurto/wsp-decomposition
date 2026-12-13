@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Resolve exact tokenization at the missing-fact decision point: tokenize failing/OK needs responses + fwd_5 fact_missing tails\nimport json, collections, re, numpy as np\nW='$WSP_ROOT/wsp/runs/ocglm53_q8b_p10/work'\n# find the code that built tf5_texts\nimport os\nfor k in range(95,172):\n    p=f'{W}/.kq/code_{k}.py'\n    if not os.path.exists(p): continue\n    s=open(p).read()\n    if 'tf5_texts' in s and 'dump' in s:\n        print('=== builder code',k,'==='); print(s[:2500]); break\n",
+ "py_run": 187,
+ "turn": 216
+}

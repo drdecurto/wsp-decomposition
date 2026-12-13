@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Print responses properly\nk=0\nfor x in g:\n    if x['failure']=='wrong_answer' and k<8:\n        k+=1; r=gd.loc[x['id']]; print('---',r.family, r.view, r.language); print(r.prompt[1]['content'][:200].replace('\\n',' | ')); print('RESP',x['response'][:300]); print('GOLD',r.gold_response[:200])\n",
+ "py_run": 8,
+ "turn": 9
+}

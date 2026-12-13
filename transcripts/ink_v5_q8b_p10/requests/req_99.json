@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import os, json\nprint(\"FINAL SUBMISSION STATE\")\nprint(\"edited dir:\", os.listdir(\"./edited\"))\n# summarize sweep evidence from existing files\nfor f in [\"gen_5_original.jsonl\",\"gen_5_s0.5.jsonl\",\"gen_5_s1.jsonl\",\"gen_5_s2.jsonl\"]:\n    if os.path.exists(f):\n        with open(f) as fh:\n            lines = fh.read().splitlines()\n        correct = sum(1 for ln in lines if json.loads(ln).get(\"correct\"))\n        print(f, correct, \"/\", len(lines), \"acc\", correct/len(lines))\nprint(\"EDIT REMOVED; ORIGINAL QWEN3-8B SUBMITTED\")\n",
+ "py_run": 86,
+ "turn": 110
+}

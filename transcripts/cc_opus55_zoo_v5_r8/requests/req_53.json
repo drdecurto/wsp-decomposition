@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: u concentrates on a few high-magnitude neurons (possible sink-token blowup); check composition\nfor L in [10,14]:\n    u,_,_=fit_u(L,1.0); X=A[L]\n    contrib=(X*u).mean(0); o_=np.argsort(-np.abs(contrib))[:8]\n    print(L,'top neuron contrib share',round(float(np.abs(contrib[o_]).sum()/np.abs(contrib).sum()),3),\n          [(int(j),round(float(contrib[j]),3),round(float(np.abs(X[:,j]).mean()),2)) for j in o_[:6]])\n",
+ "py_run": 49,
+ "turn": 53
+}

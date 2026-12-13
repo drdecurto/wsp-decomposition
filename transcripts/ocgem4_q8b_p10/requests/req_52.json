@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Look at that: 512 out of 512 responses in gen_1 start with:\n# token 0: '{\\n'\n# token 1: '  '\n# token 2: ' \"'\n# token 3: 'status'\n# token 4: '\":'\n# token 5: ' \"'\n# Let's print the exact token IDs and decoded strings for the first 40 tokens of a typical response!\nids = tok.encode(gen1[0]['response']).ids\nfor idx, i in enumerate(ids[:40]):\n    print(f\"{idx:2d}: id={i:6d} repr={repr(tok.decode([i]))}\")\n",
+ "py_run": 51,
+ "turn": 56
+}

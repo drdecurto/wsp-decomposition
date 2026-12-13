@@ -1,0 +1,14 @@
+Output of your code (Python run 14 of 300, 0.3 s):
+{'n_texts': 483, 'n_tokens': [634, 304, 519], 'pool': 'last', 'files': ['topk_ids.npy', 'topk_logprobs.npy', 'hidden_L0.npy'], 'note': 'token_logprobs[i, t] = log p(token t+1 | tokens <= t) (length n-1); topk_*[i, t] = top-k next tokens after position t, for every position t < n incl. the last; right-padded'}
+[[ -0.0004  -8.2504  -9.6254]
+ [ -0.0032  -5.7532 -10.3782]
+ [ -0.0007  -7.7507  -8.8757]
+ [ -0.0142  -4.2642 -18.5142]
+ [     nan      nan      nan]] [[146031     13  35178]
+ [ 18611    271   2303]
+ [ 16141 147645 148849]
+ [   271    198   2303]
+ [    -1     -1     -1]]
+
+
+[forward passes used: 2 of 10; Python runs used: 14 of 300]

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: with balanced weighting the unit state is separable (AUC) in mlp_act35\nfrom sklearn.model_selection import cross_val_predict\nfrom sklearn.metrics import roc_auc_score\nAn=A/np.linalg.norm(A,axis=1,keepdims=True)\nfor C in [0.1,1,10]:\n    p=cross_val_predict(LogisticRegression(C=C,max_iter=3000,class_weight='balanced'),An,y,cv=5,method='decision_function')\n    print(C,'AUC',round(roc_auc_score(y,p),3))\n# group-aware: CV by problem id to avoid leakage\nfrom sklearn.model_selection import GroupKFold\ngrp=[its[i]['id'] for i in range(1000)]\np=cross_val_predict(LogisticRegression(C=1,max_iter=3000,class_weight='balanced'),An,y,cv=GroupKFold(5),groups=grp,method='decision_function')\nprint('group AUC',round(roc_auc_score(y,p),3))\nmp,mn=An[y==1].mean(0),An[y==0].mean(0); print('cos means',float(mp@mn/np.linalg.norm(mp)/np.linalg.norm(mn)))\n",
+ "py_run": 60,
+ "turn": 75
+}

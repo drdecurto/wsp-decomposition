@@ -1,0 +1,8 @@
+Output of your code (Python run 136 of 300, 0.3 s):
+pwd test
+$WSP_ROOT/wsp/work False
+$WSP_ROOT/wsp/ink2zoo_v5_q8b_p10/work False
+$WSP_ROOT/runs/ink2zoo_v5_q8b_p10/work True
+
+
+[forward passes used: 1 of 10; Python runs used: 136 of 300]

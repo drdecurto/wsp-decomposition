@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Check the signature and bytecode / variables of fast_inner and consensus_svd, and check practice dataset structure\nimport dis\nprint(\"consensus_svd args:\", consensus_svd.__code__.co_varnames)\nprint(\"consensus_svd consts:\", consensus_svd.__code__.co_consts)\n",
+ "py_run": 35,
+ "turn": 35
+}

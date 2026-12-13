@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "                                   name  rank      rel     norm\nmodel.layers.32.self_attn.v_proj.weight    48 0.002778 0.170965\nmodel.layers.32.self_attn.o_proj.weight    48 0.003620 0.401560\nmodel.layers.33.self_attn.v_proj.weight    48 0.002436 0.157573\nmodel.layers.33.self_attn.o_proj.weight    48 0.003367 0.388053\nmodel.layers.34.self_attn.v_proj.weight    48 0.002365 0.152079\nmodel.layers.34.self_attn.o_proj.weight    48 0.003340 0.370803\nmodel.layers.35.self_attn.v_proj.weight    48 0.002666 0.160762\nmodel.layers.35.self_attn.o_proj.weight    48 0.004451 0.466390\n['model.layers.32.self_attn.o_proj.weight', 'model.layers.32.self_attn.v_proj.weight', 'model.layers.33.self_attn.o_proj.weight', 'model.layers.33.self_attn.v_proj.weight', 'model.layers.34.self_attn.o_proj.weight', 'model.layers.34.self_attn.v_proj.weight', 'model.layers.35.self_attn.o_proj.weight', 'model.layers.35.self_attn.v_proj.weight']\n",
+ "seconds": 5.1
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Resolve the forward-tool output path and inspect the generation record schema.\nimport os\nprint('cwd',os.getcwd())\nprint('relative work',os.path.abspath(WORK),os.listdir(WORK))\nFWD='$WSP_ROOT/wsp/runs/ockimi_zoo_v5_q8b_p10/work'\nprint('forward work exists',os.path.exists(FWD), os.listdir(FWD)[:20] if os.path.exists(FWD) else '')\nprint('same?',os.path.samefile(WORK,FWD) if os.path.exists(FWD) and os.path.exists(WORK) else None)\n",
+ "py_run": 4,
+ "turn": 6
+}

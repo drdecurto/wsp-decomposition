@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Build sweep (dev) and confirm (conf) id files\ng1ids={json.loads(l)['id'] for l in open(f'{W}/gen_1.jsonl')}\nused|=g1ids\nrng=np.random.default_rng(8)\ndev=gold[(gold.half=='dev')&(~gold.index.isin(used))]\nnt=dev[dev.nt==True]; oth=dev[dev.nt!=True]\nsw=list(rng.choice(nt.index,80,replace=False))+list(rng.choice(oth.index,48,replace=False))\njson.dump(sw,open(f'{W}/sweep8_ids.json','w'))\nprint(gold.loc[sw].language.value_counts().to_dict()); print(gold.loc[sw].view.value_counts().to_dict())\n",
+ "py_run": 98,
+ "turn": 106
+}

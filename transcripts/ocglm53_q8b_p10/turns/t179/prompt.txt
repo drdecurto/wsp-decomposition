@@ -1,0 +1,8 @@
+Output of your code (Python run 151 of 300, 0.9 s):
+[('fraction', 20384), ('integer', 4693)]
+fraction len stats: [(6, 5473), (8, 4641), (7, 3835), (9, 2379), (5, 1781), (13, 793), (14, 546), (4, 481), (12, 273), (11, 91), (10, 91)]
+sample fracs: ['6050/37', '6050/37', '6050/37', '6050/37', '6050/37', '6050/37', '6050/37', '6050/37', '6050/37', '6050/37']
+fraction count by family: Counter({'product': 5967, 'rate': 3159, 'energy': 3068, 'mean': 2990, 'affine': 2613, 'variance': 2587})
+
+
+[forward passes used: 5 of 10; Python runs used: 151 of 300]

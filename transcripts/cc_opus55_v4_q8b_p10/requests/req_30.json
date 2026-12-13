@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Re-orient: check practice_v2 access, work folder contents, notes, and kernel state after restart of conversation\nimport os, json\nW='runs/cc_opus55_v4_q8b_p10/work'\nP2='$WSP_ROOT/wsp/practice_v2'\nprint('practice_v2 exists:', os.path.exists(P2), os.listdir(P2) if os.path.exists(P2) else None)\nprint('work files:', sorted(os.listdir(W)))\nprint(open(f'{W}/notes.md').read()[-3000:])\nprint('kernel vars:', [k for k in globals() if not k.startswith('_')][:80])\nprint('edited:', edited())\n",
+ "py_run": 28,
+ "turn": 31
+}

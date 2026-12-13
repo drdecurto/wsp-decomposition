@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: read is down_proj dot residual decimal-minus-rational direction; verify and then rank actual predicted change caused by neuron deletion.\nfor l in [20,24,28,32]:\n down=load_original(f'model.layers.{l}.mlp.down_proj.weight')\n pred=down.T@torch.tensor(resdirs[l])\n read=torch.tensor(fsd[l]['read'])\n for sign in [1,-1]:\n  print('L',l,'sign',sign,'corr',np.corrcoef((sign*pred).numpy(),read.numpy())[0,1],'ratio q',np.quantile((read/(sign*pred+1e-20)).numpy(),[.1,.5,.9]))\n del down,pred,read\n# Actual/gold cached mean sign and consistency, plus cross relation with zoo suppression.\nfor l in [20,22,24,28,29,30,32,34,35]:\n v=agd[l]; st=neuron_stats[l]\n print('\\nAG L',l,'mean= gold-actual?',np.max(abs(v['mean']-(v['gold']-v['actual']).mean(0))))\n for sign in [1,-1]:\n  s=sign*v['t']*v['consistency']\n  ix=np.argsort(-s)[:5]\n  print('sign',sign,[(int(n),round(float(s[n]),2),round(float(v['mean'][n]),3),round(float(v['consistency'][n]),2),round(float(st['suppress_med'][n]),5)) for n in ix])\n",
+ "py_run": 43,
+ "turn": 50
+}

@@ -1,0 +1,16 @@
+Output of your code (Python run 69 of 300, 0.6 s):
+(994, 727, 20)
+Traceback (most recent call last):
+  File "$WSP_ROOT/wsp/h/kernel_server.py", line 186, in run_cell
+    exec(compile(tree, "<cell>", "exec"), G)
+  File "<cell>", line 12, in <module>
+  File "/apps/ACC/MINIFORGE/25.3.0-3/lib/python3.12/collections/__init__.py", line 607, in __init__
+    self.update(iterable, **kwds)
+  File "/apps/ACC/MINIFORGE/25.3.0-3/lib/python3.12/collections/__init__.py", line 699, in update
+    _count_elements(self, iterable)
+  File "<cell>", line 12, in <genexpr>
+OverflowError: number too small to fit in target type
+while processing 'ids'
+
+
+[forward passes used: 7 of 10; Python runs used: 69 of 300]

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Characterize failures by family/view and compare responses with gold to find a repairable systematic mechanism.\nP='$WSP_ROOT/wsp/practice_v2/practice.jsonl'\nrows=[json.loads(x) for x in open(P)]\nbyid={r['id']:r for r in rows}\nprint('practice keys',rows[0].keys(),'families',pd.Series([r['family'] for r in rows]).value_counts().to_dict())\nprint('views',pd.Series([r['view'] for r in rows]).value_counts().to_dict())\nprint('diag categories',open(W+'/diag_categories.json').read()[:3000])\ng1=[json.loads(x) for x in open(W+'/gen_1.jsonl')]\nprint('gen1 n',len(g1),'keys',g1[0].keys())\nprint(pd.crosstab([r['family'] for r in g1],[r['failure'] if r['failure'] else 'correct' for r in g1]).to_string())\nprint('\\nExamples wrong answer:')\nn=0\nfor r in g1:\n    if r['failure']=='wrong_answer' and n<8:\n        p=byid[r['id']]\n        print('\\n',r['id'],r['family'],r['language'],r['view'],'world',p['world'])\n        print('GOLD',json.dumps(p['gold_response'],ensure_ascii=False)[:600])\n        print('OUT ',r['response'][:600]); n+=1\n",
+ "py_run": 21,
+ "turn": 32
+}

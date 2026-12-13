@@ -1,0 +1,15 @@
+Output of your code (Python run 14 of 300, 0.3 s):
+p1 [('status', 512)]
+p2 [('explanation', 512)]
+                 mean  size
+fk                         
+explanation  0.376953   512
+'{\n  "explanation": "Para maximizar a fun??o objetivo $ f(x, y) = x^2 y $ sujeito ? restri??o $ x + y = 1878 $ e com $ x, y \\geq 0 $, substitu?mos $ y = 1878 - x $ na fun??o objetivo, obtendo $ f(x) = x^2 (1878 - x) $. Expandindo, temos $ f(x) = 1878x^2 - x^3 $. Derivando $ f(x) $, obtemos $ f\'(x) = ' 
+
+'{\n  "explanation": "Per massimizzare l\'espressione $ x^2y $ con il vincolo $ x + y = 22 $ e con $ x, y \\geq 0 $, possiamo esprimere $ y $ in termini di $ x $: $ y = 22 - x $. Sostituendo nell\'espressione da massimizzare otteniamo $ f(x) = x^2(22 - x) $. Espandiamo: $ f(x) = 22x^2 - x^3 $. Per trovar' 
+
+'"explanation": "??? ???????? a*x = b ?? ??????? ????????? ????? ??? ????? ??? ??????? ??? a. ?????? ?? a = 8 ?b = 16254. ???? x = b / a = 16254 / 8. ???? ?????? ?????? ????: 16254 ? 8 = 2031.75. ???? ???? ?? x = 2031.75.",\n"status": "solved",\n"facts": {\n  "a": "8",\n  "b": "16254"\n},\n"answer": {\n  "x' 
+
+
+
+[forward passes used: 2 of 10; Python runs used: 14 of 300]

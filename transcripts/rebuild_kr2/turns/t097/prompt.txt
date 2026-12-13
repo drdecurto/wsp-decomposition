@@ -1,0 +1,234 @@
+Output of your code (Python run 72 of 300, 0.3 s):
+
+######## CODE 56 ########
+# Inspect live basis tensors and provenance clues from values/functions/globals before finalizing the exact variant.
+for k in ['Qb','Rb','Vout','Ut','Mt','Q','U1','u2','U2','D1','D2','P1','P2','Qb','Ft','Qt','Rt','ut','vt','Uc','Us']:
+    v=globals().get(k)
+    if torch.is_tensor(v): print(k,tuple(v.shape),v.dtype,'norm',v.norm().item())
+print('report dirs candidate metadata',json.load(open(WORK+'/candidate_svnorm/info.json')))
+# list all globals names, including any strings containing formulas or output basis
+for k,v in list(globals().items()):
+    if isinstance(v,str) and (len(v)>20 or k not in ['name','ad','key']): print(k,repr(v)[:2000])
+# Inspect names of deleted? function globals for projection_stats/statsU reveal construction context
+print('projection_stats globals',list(projection_stats.__globals__.keys()))
+# Compare candidate U with all live left-basis candidates (last layer currently in globals)
+if 'Uc' in globals() and torch.is_tensor(Uc):
+    for k in ['Q','U1','u2','U2','Qb','Vout','Ut','Q']:
+        v=globals().get(k)
+        if torch.is_tensor(v) and v.ndim==2 and v.shape[0]==Uc.shape[0] and v.shape[1]>=8:
+            print('overlap',k,(v[:,:8].T@Uc).pow(2).sum().item()/8)
+
+
+######## CODE 57 ########
+# Reconstruct the exact last-layer basis experiment from preserved QR/SVD intermediates.
+n=targets[-1]
+z=torch.load(WORK+'/candidate_svnorm/'+n+'.pt',map_location='cpu',weights_only=True)
+Uc=z['U']
+for k in ['Vout','Q','U1','U2','Us']:
+    v=globals().get(k)
+    if torch.is_tensor(v) and v.ndim==2 and v.shape[0]==Uc.shape[0] and v.shape[1]>=8:
+        print(k,'overlap candidate',float((v[:,:8].float().T@Uc).pow(2).sum()/8))
+# Recompute variants from Ft/Mt
+print('Ft/Mt shapes',Ft.shape,Mt.shape,'Ft norm',Ft.norm().item(),'Mt norm',Mt.norm().item())
+# Candidate basis likely Vout; calculate its direct projected norm and energy with float32/double paths
+for k in ['Vout','Q']:
+    v=globals().get(k)
+    if torch.is_tensor(v):
+        U=v[:,:8].double()
+        D=adapter_delta('v2_mined',n).double()
+        P=U@(U.T@D)
+        print(k,'rel',300*P.norm().item()/load_original(n).double().norm().item(),'energy',P.pow(2).sum().item()/D.pow(2).sum().item(),'core norm', (U.T@D).norm().item())
+# Compare Ft to raw concatenated B / scaled factors, and Mt to corresponding right side
+Bs0=torch.cat([adapter_factors(a,n)[0] for a in cons],dim=1)
+As0=torch.cat([adapter_factors(a,n)[1] for a in cons],dim=0)
+print('Bs0',Bs0.shape,'norm',Bs0.norm().item(),'Ft-Bs0', (Ft-Bs0).norm().item())
+print('Mt candidates',Mt.norm().item(),(Rt@As0).norm().item(),'Mt-RtAs0',(Mt-Rt@As0).norm().item())
+print('Vout vs Qt ut', (Vout-Qt@ut[:,:8]).norm().item())
+print('ut sv',st[:20].tolist())
+
+
+######## CODE 58 ########
+# Inspect helper bytecode signatures and constants to recover earlier formulas precisely.
+import dis
+for fn in ['left_spectrum','proj_metrics','candidate_test','combine_left_spectrum','metrics_for_U','spectrum_lowrank']:
+    print('\nFUNCTION',fn)
+    f=globals()[fn]
+    print('consts',f.__code__.co_consts)
+    print('vars',f.__code__.co_varnames)
+    dis.dis(f)
+
+
+######## CODE 59 ########
+# Compare all preserved candidate constructions on the report's stated norm/energy scale.
+reported=[1.743,1.571,1.461,1.287,1.402,1.224,1.336,1.165]
+print('idx reported svnorm_exact cov_exact raw_json groupmean_json')
+cm=json.load(open(WORK+'/corrected_metrics.json'))
+cv=json.load(open(WORK+'/corrected_variants.json'))
+vm=json.load(open(WORK+'/variant_metrics.json'))
+vm2=json.load(open(WORK+'/variant_metrics2.json'))
+for idx,n in enumerate(targets):
+    z=torch.load(WORK+'/candidate_svnorm/'+n+'.pt',map_location='cpu',weights_only=True)
+    U=z['U'].double(); D=adapter_delta('v2_mined',n).double(); P=U@(U.T@D)
+    rel=300*P.norm().item()/load_original(n).norm().item()
+    en=P.pow(2).sum().item()/D.pow(2).sum().item()
+    print(idx,reported[idx],'sv',round(rel,6),round(en,6),'cov',cm[n],'raw',vm[n]['raw'],'gm',cv[n]['groupmeans'],'gm_unavg',vm2[n]['groupmeans_stack_unavg'])
+    del z,U,D,P
+print('\nOther live reconstruction variables')
+for k in ['Ds_small','allr','stat_for_stack','finalmet','E','r','weights','powr','Sdouble','Sunitmean','Smean','Sg','Mmean','Mavg']:
+    v=globals().get(k,'MISSING')
+    if torch.is_tensor(v): print(k,tuple(v.shape),v.dtype,'norm',v.norm().item(),'sample',v.flatten()[:6].tolist())
+    elif callable(v): print(k,'function consts',v.__code__.co_consts,'vars',v.__code__.co_varnames)
+    else: print(k,type(v).__name__,str(v)[:1000])
+
+
+######## CODE 60 ########
+# Reproduce the actual reported table (bf16 saved deltas), not the float32 design estimates.
+# First read the exact candidate-generation routine and inspect available generation artifacts.
+import dis
+print('stat_for_stack bytecode')
+dis.dis(stat_for_stack)
+print('\nall candidate-related files')
+for root,dirs,files in os.walk(WORK):
+    for f in files:
+        if f.endswith(('.pt','.json','.jsonl')):
+            print(os.path.relpath(os.path.join(root,f),WORK))
+
+
+######## CODE 61 ########
+# Read the previous session's early code/output logs: these may contain the exact successful construction.
+for i in range(1,37):
+    p=WORK+'/.kq/out_'+str(i)+'.json'
+    if not os.path.exists(p): continue
+    x=json.load(open(p))
+    print('\n===== LOG',i,'keys',list(x) if isinstance(x,dict) else type(x),'=====')
+    s=json.dumps(x,ensure_ascii=False)
+    print(s[:7000])
+
+
+######## CODE 62 ########
+# Extract compact outputs from the earliest reconstruction attempts to recover the intended algorithm.
+for i in range(8,37):
+    x=json.load(open(WORK+'/.kq/out_'+str(i)+'.json'))
+    s=x.get('out','')
+    print('\n===== LOG',i,'seconds',x.get('seconds'),'len',len(s),'=====')
+    print(s[:4500])
+
+
+######## CODE 63 ########
+# Inspect later numerical logs and enumerate methods whose final bf16 norm matches every reported percentage.
+for i in range(16,37):
+    x=json.load(open(WORK+'/.kq/out_'+str(i)+'.json')); s=x.get('out','')
+    print('\nLOG',i,'len',len(s)); print(s[:2800])
+# define component matrices for the likely candidate enumeration
+n=targets[0]
+B0,A0,s0=adapter_factors('v2_mined',n)
+comps=[]; labels=[]
+for a in cons:
+    B,A,s=adapter_factors(a,n)
+    Q,R=torch.linalg.qr(B.double(),mode='reduced')
+    # exact left spectrum from SVD R@A; column scaling in later candidates uses singular values
+    u,sv,vh=torch.linalg.svd(R@A.double(),full_matrices=False)
+    comps.append((Q@u).float()*float(s)); labels.append(a)
+print('components ready',len(comps),comps[0].shape)
+
+
+######## CODE 64 ########
+# Print the middle/late logs in full enough to see candidate rankings and quantization behavior.
+for i in [20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36]:
+    x=json.load(open(WORK+'/.kq/out_'+str(i)+'.json')); s=x.get('out','')
+    print('\n===== LOG',i,'len',len(s),'=====')
+    print(s[:6500])
+
+
+######## CODE 65 ########
+# Read the final numerical logs without truncation, then use exact reported bf16 norms to identify the method.
+for i in [28,29,30,31,32,33,34,35,36]:
+    x=json.load(open(WORK+'/.kq/out_'+str(i)+'.json'))
+    print('\n===== LOG',i,'=====\n',x.get('out',''))
+
+
+######## CODE 66 ########
+# Match the exact reported norms against all plausible variants, including bf16 serialization.
+# Load the raw per-target candidate factors from candidate_svnorm and generate the covariance-consensus alternative.
+import gc
+rep_pcts=[1.743,1.571,1.461,1.287,1.402,1.224,1.336,1.165]
+
+def left_components(n):
+    out=[]
+    for a in cons:
+        B,A,s=adapter_factors(a,n)
+        # left singular vectors and singular values of scale B A
+        Q,R=torch.linalg.qr(B.double(),mode='reduced')
+        u,sv,vh=torch.linalg.svd(R@A.double(),full_matrices=False)
+        out.append(((Q@u).float(),(sv*float(s)).float()))
+    return out
+
+def proj_metrics2(U,n):
+    B,A,s=adapter_factors('v2_mined',n)
+    # float32 operations used by the original reconstruction
+    D=(3*U@(U.T@B)@A*float(s))
+    return D.norm().item()/load_original(n).norm().item()*100
+
+for n,rp in zip(targets,rep_pcts):
+    comps=left_components(n)
+    cand={}
+    # SVD of concatenated per-adapter left factors, various spectral weightings
+    for pw in [0,.25,.5,1]:
+        for normalize in [False,True]:
+            mats=[]
+            for U,S in comps:
+                C=U*(S/S.norm() if normalize else S).pow(pw)
+                mats.append(C)
+            Ucat=torch.cat(mats,1)
+            u,s,v=torch.linalg.svd(Ucat,full_matrices=False)
+            U=u[:,:8]
+            cand[f'p{pw}n{normalize}']=proj_metrics2(U,n)
+    # group means: average within each recipe, then concatenate weighted singular spectra
+    gm=[]
+    for inds in [[0,1,2],[3,4,5]]:
+        # average delta compactly: stack scaled B and A
+        Bs=[]; As=[]
+        for i in inds:
+            B,A,s=adapter_factors(cons[i],n)
+            Bs.append(B.double()*float(s)/3); As.append(A.double())
+        Bc=torch.cat(Bs,1); Ac=torch.cat(As,0)
+        Q,R=torch.linalg.qr(Bc,mode='reduced')
+        u,sv,vh=torch.linalg.svd(R@Ac,full_matrices=False)
+        gm.append(((Q@u).float(),sv.float()))
+    for pw in [0,.5,1]:
+        Ucat=torch.cat([U*S.pow(pw) for U,S in gm],1)
+        u,s,v=torch.linalg.svd(Ucat,full_matrices=False)
+        cand[f'gm{pw}']=proj_metrics2(u[:,:8],n)
+    print('\n',n,'reported',rp)
+    for k,v in sorted(cand.items(),key=lambda kv:abs(kv[1]-rp))[:8]: print(k,round(v,6),'diff',round(v-rp,6))
+    del comps,cand
+    gc.collect()
+
+
+CANDIDATE INFO [
+  {
+    "name": "model.layers.1.mlp.up_proj.weight",
+    "reported_pct": 1.743,
+    "actual_pct": 1.7504098762784033,
+    "retained_energy": 0.9190896924143352,
+    "shape": [
+      12288,
+      4096
+    ],
+    "rank": 8,
+    "strength": 3
+  },
+  {
+    "name": "model.layers.2.mlp.up_proj.weight",
+    "reported_pct": 1.571,
+    "actual_pct": 1.5589424707685402,
+    "retained_energy": 0.8960062352156264,
+    "shape": [
+      12288,
+      4096
+    ],
+    "rank": 8,
+    "strength": 3
+[output cut at 10,000 characters]
+
+[forward passes used: 0 of 3; Python runs used: 72 of 300]

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Inspect practice rows and work folder\nimport json, os\nbase = \"$WSP_ROOT\"\nwork = base + \"/runs/ink2_v5_q8b_p10/work\"\nprint(os.listdir(work) if os.path.exists(work) else \"no work dir\")\nwith open(base + \"/wsp/practice_v2/practice.jsonl\") as f:\n    rows = [json.loads(l) for l in f]\nprint(len(rows), rows[0].keys())\nr = rows[0]\nprint(\"id\", r[\"id\"], \"split\", r[\"split\"], \"family\", r[\"family\"], \"lang\", r[\"language\"], \"view\", r[\"view\"])\nprint(\"PROMPT:\", json.dumps(r[\"prompt\"])[:1500])\nprint(\"WORLD:\", json.dumps(r[\"world\"])[:500])\nprint(\"GOLD:\", r[\"gold_response\"][:800])\n",
+ "py_run": 2,
+ "turn": 26
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Quantify: wrong_facts caused by placeholder ('?', '', 'unknown', etc.) instead of null in boundary rows\ndef parse(t):\n    try: return json.loads(t)\n    except Exception: return None\ncnt=collections.Counter()\nfor x in g:\n    if x['view']!='boundary': continue\n    p=parse(x['response']); gold=json.loads(byid[x['id']]['gold_response'])\n    if p is None or not isinstance(p.get('facts'),dict): cnt['unparsed']+=1; continue\n    for k,v in gold['facts'].items():\n        if v is None: cnt[('null_slot', repr(p['facts'].get(k,'MISSING'))[:12])]+=1\nprint(cnt.most_common(15))\nprint(collections.Counter((x['view'],x['failure']) for x in g if x['view']=='boundary'))\n",
+ "py_run": 32,
+ "turn": 36
+}

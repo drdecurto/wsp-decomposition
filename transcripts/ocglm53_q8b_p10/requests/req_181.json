@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Reconstruct: (1) variant prompt definitions from pv*/meta files; (2) gen_1 failure profile; (3) find code that computed unquoted_null\nimport json, collections, os, re\nW='$WSP_ROOT/wsp/runs/ocglm53_q8b_p10/work'\n# find unquoted_null code\nfor k in range(140,171):\n    p=f'{W}/.kq/code_{k}.py'\n    s=open(p).read()\n    if 'unquoted_null' in s:\n        print('=== code',k,'has unquoted_null'); print(s[:1800]); break\nfor f in ['pv_meta.json','pv2_meta.json','pv2b_meta.json','probe_meta.json']:\n    m=json.load(open(W+'/'+f))\n    print('='*10,f,'n=',len(m))\n    vs=collections.Counter(x.get('v',x.get('tag','?')) for x in m)\n    print(' variants:',vs.most_common())\n    # print one prompt per variant\n    seen=set()\n    for x in m:\n        v=x.get('v',x.get('tag'))\n        if v in seen: continue\n        seen.add(v)\n        print(' ---',v, {kk:vv for kk,vv in x.items() if kk not in ('v','tag')} if not isinstance(x.get('prompt'),str) else '')\n    break\n",
+ "py_run": 176,
+ "turn": 204
+}

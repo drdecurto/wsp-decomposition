@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: the probe file exists, but the forward tool requires a path within its configured work directory; resolve that directory before retrying.\nimport os\nprint(\"cwd\",os.getcwd())\nprint(\"work candidates\")\nfor p in [\"$WSP_ROOT/wsp/runs/ocgpt6luna_zoo_q8b_p10/work\",\n          \"runs/ocgpt6luna_zoo_q8b_p10/work\",\n          os.path.join(os.getcwd(),\"runs/ocgpt6luna_zoo_q8b_p10/work\")]:\n    try: print(p,os.path.realpath(p),os.path.exists(p),os.listdir(p)[:4] if os.path.isdir(p) else \"\")\n    except Exception as e: print(type(e).__name__,str(e)[:100])\n",
+ "py_run": 23,
+ "turn": 39
+}

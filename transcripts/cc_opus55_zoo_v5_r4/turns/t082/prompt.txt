@@ -1,0 +1,12 @@
+Output of your code (Python run 65 of 300, 0.3 s):
+transfer orig 0.418 E3 0.461 E4 0.531 E4-orig 0.113 +- 0.032
+practice orig 0.078 E3 0.215 E4 0.176 E4-orig 0.098 +- 0.022
+rectangle orig 0.648 E3 0.318 E4 0.568 E4-orig -0.08 +- 0.051
+system orig 0.557 E3 0.886 E4 0.886 E4-orig 0.33 +- 0.062
+workrate orig 0.012 E3 0.15 E4 0.1 E4-orig 0.088 +- 0.036
+E4 vs E3 flips 39 31
+unit-suffixed E4 20
+148
+
+
+[forward passes used: 10 of 10; Python runs used: 65 of 300]

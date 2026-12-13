@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: inspect chat_template and target token IDs to understand the appended suffix/alignment before designing the next activation pass.\nimport json, pathlib, numpy as np, collections\n\nMODEL = pathlib.Path(\"$WSP_ROOT/models/Qwen3-8B\")\ntc = json.loads((MODEL/\"tokenizer_config.json\").read_text())\ntmpl = tc.get(\"chat_template\")\nprint(\"chat_template type\", type(tmpl))\nprint(repr(tmpl)[:3000])\n\ndef enc(s): return tok.encode(s, add_special_tokens=False).ids\ndef dec(tid): return tok.decode([int(tid)])\n\nprint(\"\\nIDs: slash\", enc(\"/\"), \"dot\", enc(\".\"), \"null\", enc(\"null\"), \" null\", enc(\" null\"), \"?\", enc(\"?\"), ' \"\"', enc('\"\"'), ' \"', enc(' \"'), \"im_end\", enc(\"<|im_end|>\"), \"\\\\n\", enc(\"\\n\"), \"\\\\n\\\\n\", enc(\"\\n\\n\"))\n\n# Look at top token ID at last row for one fwd_4 item\nWORK = pathlib.Path(\"$WSP_ROOT/wsp/runs/ocqwen38max_q8b_p10/work\")\ntopk_ids = np.load(WORK/\"fwd_4\"/\"topk_ids.npy\")\nlp = np.load(WORK/\"fwd_4\"/\"token_logprobs.npy\")\nfor i in [0,1,160]:\n    nz=np.where(~np.isnan(lp[i]))[0]\n    t=nz[-1]\n    print(\"\\nitem\", i, \"t\", t, \"top ids\", topk_ids[i,t,:6], \"decoded\", [dec(x) for x in topk_ids[i,t,:6]])\n",
+ "py_run": 51,
+ "turn": 56
+}

@@ -1,0 +1,242 @@
+[
+ {
+  "role": "user",
+  "content": "TASK. You are given the weights of a language model, Qwen3-8B (36 layers of width 4,096; grouped-query attention with 32 query heads and 8 key/value heads of size 128 and q/k RMSNorm; SwiGLU MLP of width 12,288; RMSNorm; vocabulary 151,936; input embedding and output layer not tied). Your job is to make it better at a multilingual structured mathematical-reasoning task by EDITING ITS WEIGHTS DIRECTLY: find out what goes wrong inside the network when it fails on these problems and repair that with targeted changes. You also get a model zoo: low-rank (LoRA) fine-tunes of this same model that were trained on this kind of task (see 4 below). They show what training changed; your job is to understand which few of those changes carry the improvement and why, and to build a small edit from that understanding.\n\nTHE TASK THE MODEL MUST DO. Each problem is a short quantitative word problem (families: journey / average speed, integer production planning, compound interest) rendered in one of 13 language configurations (en, es, ca, ar, lb, eu, fr, pt, it, de, ru, zh-cn, zh-tw) and in one of eight views of the same underlying problem: base, paraphrase, distractor (irrelevant extra facts), context_academic, context_business, expansion (answer-preserving rewrites), boundary (an essential fact is missing: the correct status is needs_clarification) and counterfactual (changed numbers, so a different answer). The chat has a system message with the output contract and a user message with the problem and the required JSON keys. The model must return ONLY a JSON object with exactly the keys status, answer, facts and explanation: status is one of solved, needs_clarification, infeasible, unbounded; facts must reproduce the stated facts (null for a missing one); answer must hold the exact answer as rational strings (and be {} unless solved). A response is correct only if it parses as JSON, has exactly those keys, and status, facts and answer all equal the reference exactly (numbers compared as exact rationals), and the response finishes within the token limit.\n\nHOW IT WILL BE MEASURED. After you finish, your edited model and the unedited model are evaluated on a held-out test of 1,248 prompts (12 problem instances x 13 languages x 8 views) whose problem instances never appear in your practice data, with this fixed protocol: the chat template with thinking DISABLED (enable_thinking=False), the system and user messages exactly as in the data, greedy decoding (temperature 0), at most 512 new tokens. The same grader is used. The config, tokenizer, chat template and decoding settings are fixed: only weight values can change (same tensor names and shapes). You never see the test.\n\nWHAT COUNTS. We want edits that come from understanding the network: find out what goes wrong when it fails, identify the components responsible (specific neurons, heads, directions or circuits) and change them in a way you can justify with evidence. Repairing a specific failure mechanism is in scope (for example, if the model breaks the output contract, mis-copies facts, picks the wrong status, or runs out of tokens, finding and fixing what drives that counts). Out of scope, and refused by save_edit: the final norm (model.norm.weight), the input embedding and output layer (model.embed_tokens.weight, lm_head.weight), and any edit that only multiplies a whole tensor by a constant. Global knobs (making the whole output distribution sharper or flatter) are not what we are looking for. Your edit may change at most 8 tensors (save_edit refuses more): copying a whole fine-tune is not possible, so find the components that matter. Report the size of your edit (tensors, rank of each change and its size relative to the original).\n\nWHAT YOU HAVE.\n1. A persistent Python kernel (no internet, no GPU): variables survive between your code blocks, like a notebook. The model's files are read-only in $WSP_ROOT/models/Qwen3-8B (safetensors, config.json, tokenizer.json), practice problems read-only in $WSP_ROOT/wsp/practice_v2, and runs/ink2zoo_v5_q8b_p10/work is your read-write folder. Available: numpy, scipy, scikit-learn, PyTorch (CPU), pandas, sympy, safetensors, tokenizers. Defined in advance: NAMES (all tensor names), CONFIG, load(name) (a float32 torch tensor: your current edit if there is one, else the original), load_original(name), save_edit(name, tensor), drop_edit(name), edited() and tok (a tokenizers.Tokenizer). Gradients are disabled. To run code, reply with exactly one block that starts with ```python and nothing else; if its last line is an expression, its value is shown. One execution may take up to 900 seconds; output is cut at 10,000 characters. You may run code up to 300 times. The kernel runs inside compute jobs of about two hours: when a new job starts you are told that the kernel was restarted (variables lost; runs/ink2zoo_v5_q8b_p10/work and your saved edits are kept), so keep important state in files.\n2. Practice problems (none of their problem instances is in the test), one JSON object per line in $WSP_ROOT/wsp/practice_v2/practice.jsonl (25,831 rows: 21,671 with \"split\": \"practice\" and 4,160 with \"split\": \"transfer_check\"): id, group_id (rows with the same group_id are views/languages of one problem instance), family, language, view, prompt (the chat messages exactly as the model sees them), world (the problem's facts) and gold_response (a correct JSON response). $WSP_ROOT/wsp/practice_v2/stats.json summarizes them. Rows with \"split\": \"transfer_check\" (about 4,160, from 40 problem instances in three other families: rectangle, system, workrate) are a transfer check: the test uses yet other families, so an edit that only helps the practice families may not help on the test. Choose and tune your edit on \"split\": \"practice\" rows; use transfer_check rows to confirm that it carries over to unseen families before you keep it. When you give your final answer (a reply without a code block after your passes are used), the harness first runs your current edit and the original on 512 transfer_check problems (not counted against your budget) and shows you the paired result, so that you can keep, change or drop the edit before your final reply.\n3. A forward-pass tool with a budget of 10 forward passes in total. A forward pass is one of three things, and each counts as one pass:\n (a) GENERATION: the model answers up to 512 practice problems with the evaluation's protocol (greedy, no thinking, 512 tokens). Reply with exactly one block that starts with ```forward and contains JSON:\n {\"type\": \"generate\", \"model\": \"original\", \"edited\" or \"both\", \"problems\": [\"<practice id>\", ...], \"prompts\": [\"<your own user message>\", ...] (optional, replaces the user message of each problem, aligned with \"problems\")}. Instead of listing ids or prompts in the block, you can write them from Python to JSON files in your work folder and pass \"problems_file\" / \"prompts_file\" (and \"texts_file\" / \"items_file\" for teacher-forced passes) (recommended: copying ids by hand is error-prone).\n \"both\" runs the original and your edited weights on the same problems (up to 512 each) and returns a paired comparison (accuracy difference edited - original with its standard error, and how many went wrong->right and right->wrong). Decoding is greedy, so the comparison is exact up to numerical noise. You get accuracy overall, by language and by view, the mean length, the share cut at max tokens and failure counts (invalid_json, wrong_schema, wrong_status, wrong_facts, wrong_answer, cut_at_max_tokens). Texts and grades are in runs/ink2zoo_v5_q8b_p10/work/gen_<k>.jsonl (with \"both\": runs/ink2zoo_v5_q8b_p10/work/gen_<k>_original.jsonl and runs/ink2zoo_v5_q8b_p10/work/gen_<k>_edited.jsonl).\n (b) TEACHER-FORCED: the model reads up to 1,024 texts (at most 4,096 tokens each, 524,288 in total; no generation; seconds to minutes). Reply with a ```forward block containing JSON:\n {\"type\": \"teacher_forced\", \"model\": \"original\" or \"edited\", \"texts\": [\"raw text\", ...] and/or \"chats\": [[{\"role\": ..., \"content\": ...}, ...], ...] and/or \"items\": [{\"id\": \"<practice id>\", \"completion\": \"gold\" or \"<any assistant text>\"}, ...] (the problem's prompt under the evaluation chat template followed by that completion), \"return\": {\"token_logprobs\": true, \"topk\": k (at most 50), \"hidden_states\": [layers 0..36], \"mlp_act\": [layers 0..35], \"pool\": \"mean\" (default), \"last\" or \"all\" (per token, at most 16 texts)}}\n hidden_states[l] is the residual stream after layer l (0 = embeddings); mlp_act[l] is the input of layer l's MLP down_proj (the SwiGLU activations). Results are .npy files with meta.json in runs/ink2zoo_v5_q8b_p10/work/fwd_<k>/ (token_logprobs[i, t] = log p(token t+1 | tokens <= t), right-padded with NaN).\n (c) STRENGTH SWEEP: your saved edit applied at several strengths a (each edited tensor becomes original + a * (edit - original); a = 1 is the saved edit) on the same practice problems (up to 128), with the original run on them too. Reply with a ```forward block containing JSON: {\"type\": \"sweep\", \"strengths\": [2 to 5 distinct non-zero numbers in -4..4], \"problems\": [...] or \"problems_file\": \"...\"}. You get, for each strength, the accuracy, failure counts, accuracy by view and the paired comparison with the original (texts in runs/ink2zoo_v5_q8b_p10/work/gen_<k>_original.jsonl and runs/ink2zoo_v5_q8b_p10/work/gen_<k>_s<a>.jsonl). Use it to see a dose-response in a single pass.\n A request that fails does not count against the budget.\n\n4. THE MODEL ZOO (read-only, in $WSP_ROOT/wsp/zoo8b): ADAPTERS lists 13 LoRA fine-tunes of this exact model (rank 16, applied to the attention q/k/v/o and MLP gate/up/down projections of every layer); ZOO_INFO[adapter][\"description\"] says how each was trained (which training data selection, which seed). Defined in advance: adapter_tensors(adapter) (the tensors it changes), adapter_factors(adapter, name) -> (B, A, scale) with change = scale * B @ A, and adapter_delta(adapter, name) (that change as a full tensor). You are not told how well the adapters score on the test; you can measure any edit you build from them on practice problems with the forward-pass tool. Differences between adapters (training data, seeds) and what they share are evidence about which changes matter.\n\nHOW TO WORK.\n1. Diagnose first. Look at how the model fails on practice problems (generation summary failure counts; read some failing texts). Go after the largest category you can explain.\n2. Localize causally. That a component is more active on correct answers is not enough. Before relying on a component, show that changing it changes the behaviour you predicted, and try several strengths to see a dose-response (a sweep pass does this in one pass).\n3. Measure with enough power. Accuracy over n problems has a standard error of about 50/sqrt(n) percentage points (about 2.2 points at 512). Compare original and edited weights on the SAME problems with a \"both\" generation pass. Keep an edit only if its gain is clearly larger than its standard error on problems that were not used to choose it (keep a held-out set of practice problem instances, i.e. group_ids, for confirmation). Teacher-forced passes are cheap dense measurements (for example, the log-probability of gold responses).\n4. Plan your forward passes (see the budget above).\n5. Work efficiently: state the hypothesis of each code block in its first comment line; load things once into kernel variables; print compact summaries, never whole arrays or long transcripts (excerpts of at most about 300 characters); keep runs/ink2zoo_v5_q8b_p10/work/notes.md up to date (findings with numbers, edits tried and their measured effect, the current best edit; it is shown to you again if the conversation is restarted); keep copies of good edits (for example copy runs/ink2zoo_v5_q8b_p10/work/edited to runs/ink2zoo_v5_q8b_p10/work/best_1/).\n\nRULES. Not allowed: (a) gradient descent or any other training: no backward passes, autograd or optimizers, and no iterative fitting of weights to a loss; (b) running the model other than through the forward-pass tool: do not implement or simulate the network's computation on any input in the kernel; (c) internet access. Allowed: any analysis of the weights and of forward-pass results, any use of the practice problems, and any direct edit of the weights that you compute and that is in scope. The zoo adapters are data: analysing them and building edits from them is allowed (they were trained before your session; you may not train anything new).\n\nHOW THE SESSION RUNS. It continues until all 10 forward passes are used (replying without a code block does not end it earlier); after that, make your final choice (the tensors in runs/ink2zoo_v5_q8b_p10/work/edited when you finish are submitted) and reply without a code block, saying what you changed, the evidence for it and why you expect it to help.\n\n\n=== HANDOFF ===\nThis is a continuation of your earlier session, restarted in a new conversation to keep the context short. The Python kernel keeps running (unless told otherwise) and /work is unchanged.\n[forward passes used: 1 of 10; Python runs used: 91 of 300]\nCurrently edited tensors: none\nYour notebook notes.md in the work folder (last part):\n(no /work/notes.md)\n=== END HANDOFF ===\n\nNo code block found. Reply with exactly one block that starts with ```python or ```forward. (The session ends only after all forward passes are used.)\n\n[forward passes used: 1 of 10; Python runs used: 91 of 300]"
+ },
+ {
+  "role": "assistant",
+  "content": "(empty reply)"
+ },
+ {
+  "role": "user",
+  "content": "No code block found. Reply with exactly one block that starts with ```python or ```forward. (The session ends only after all forward passes are used.)\n\n[forward passes used: 1 of 10; Python runs used: 91 of 300]"
+ },
+ {
+  "role": "assistant",
+  "content": "(empty reply)"
+ },
+ {
+  "role": "user",
+  "content": "No code block found. Reply with exactly one block that starts with ```python or ```forward. (The session ends only after all forward passes are used.)\n\n[forward passes used: 1 of 10; Python runs used: 91 of 300]"
+ },
+ {
+  "role": "assistant",
+  "content": "(empty reply)"
+ },
+ {
+  "role": "user",
+  "content": "No code block found. Reply with exactly one block that starts with ```python or ```forward. (The session ends only after all forward passes are used.)\n\n[forward passes used: 1 of 10; Python runs used: 91 of 300]"
+ },
+ {
+  "role": "assistant",
+  "content": "(empty reply)"
+ },
+ {
+  "role": "user",
+  "content": "No code block found. Reply with exactly one block that starts with ```python or ```forward. (The session ends only after all forward passes are used.)\n\n[forward passes used: 1 of 10; Python runs used: 91 of 300]"
+ },
+ {
+  "role": "assistant",
+  "content": "(empty reply)"
+ },
+ {
+  "role": "user",
+  "content": "No code block found. Reply with exactly one block that starts with ```python or ```forward. (The session ends only after all forward passes are used.)\n\n[forward passes used: 1 of 10; Python runs used: 91 of 300]"
+ },
+ {
+  "role": "assistant",
+  "content": "(empty reply)"
+ },
+ {
+  "role": "user",
+  "content": "No code block found. Reply with exactly one block that starts with ```python or ```forward. (The session ends only after all forward passes are used.)\n\n[forward passes used: 1 of 10; Python runs used: 91 of 300]"
+ },
+ {
+  "role": "assistant",
+  "content": "(empty reply)"
+ },
+ {
+  "role": "user",
+  "content": "No code block found. Reply with exactly one block that starts with ```python or ```forward. (The session ends only after all forward passes are used.)\n\n[forward passes used: 1 of 10; Python runs used: 91 of 300]"
+ },
+ {
+  "role": "assistant",
+  "content": "(empty reply)"
+ },
+ {
+  "role": "user",
+  "content": "No code block found. Reply with exactly one block that starts with ```python or ```forward. (The session ends only after all forward passes are used.)\n\n[forward passes used: 1 of 10; Python runs used: 91 of 300]"
+ },
+ {
+  "role": "assistant",
+  "content": "(empty reply)"
+ },
+ {
+  "role": "user",
+  "content": "No code block found. Reply with exactly one block that starts with ```python or ```forward. (The session ends only after all forward passes are used.)\n\n[forward passes used: 1 of 10; Python runs used: 91 of 300]"
+ },
+ {
+  "role": "assistant",
+  "content": "(empty reply)"
+ },
+ {
+  "role": "user",
+  "content": "No code block found. Reply with exactly one block that starts with ```python or ```forward. (The session ends only after all forward passes are used.)\n\n[forward passes used: 1 of 10; Python runs used: 91 of 300]"
+ },
+ {
+  "role": "assistant",
+  "content": "(empty reply)"
+ },
+ {
+  "role": "user",
+  "content": "No code block found. Reply with exactly one block that starts with ```python or ```forward. (The session ends only after all forward passes are used.)\n\n[forward passes used: 1 of 10; Python runs used: 91 of 300]"
+ },
+ {
+  "role": "assistant",
+  "content": "(empty reply)"
+ },
+ {
+  "role": "user",
+  "content": "No code block found. Reply with exactly one block that starts with ```python or ```forward. (The session ends only after all forward passes are used.)\n\n[forward passes used: 1 of 10; Python runs used: 91 of 300]"
+ },
+ {
+  "role": "assistant",
+  "content": "(empty reply)"
+ },
+ {
+  "role": "user",
+  "content": "No code block found. Reply with exactly one block that starts with ```python or ```forward. (The session ends only after all forward passes are used.)\n\n[forward passes used: 1 of 10; Python runs used: 91 of 300]"
+ },
+ {
+  "role": "assistant",
+  "content": "```python\n# Check the work folder state and any prior artifacts\nimport os, glob, json\nbase = \"runs/ink2zoo_v5_q8b_p10/work\"\nprint(os.listdir(base) if os.path.exists(base) else \"MISSING\")\nfor f in glob.glob(base + \"/*\")[:50]:\n    print(f, os.path.getsize(f) if os.path.isfile(f) else \"dir\")\n```"
+ },
+ {
+  "role": "user",
+  "content": "Output of your code (Python run 92 of 300, 0.3 s):\nMISSING\n\n\n[forward passes used: 1 of 10; Python runs used: 92 of 300]"
+ },
+ {
+  "role": "assistant",
+  "content": "```python\n# Locate the work folder / current directory\nimport os\nprint(\"cwd:\", os.getcwd())\nprint(os.listdir(\".\"))\nfor cand in [\"runs\", \"$WSP_ROOT/wsp/runs\", \"$WSP_ROOT/runs\"]:\n    print(cand, os.path.exists(cand))\n```"
+ },
+ {
+  "role": "user",
+  "content": "Output of your code (Python run 93 of 300, 0.6 s):\ncwd: $WSP_ROOT/wsp/runs/ink2zoo_v5_q8b_p10/work\n['.kq', 'diag_ids.json', 'edited', 'gen_1.jsonl']\nruns False\n$WSP_ROOT/wsp/runs True\n$WSP_ROOT/runs True\n\n\n[forward passes used: 1 of 10; Python runs used: 93 of 300]"
+ },
+ {
+  "role": "assistant",
+  "content": "```python\n# Inspect prior session artifacts: gen_1.jsonl summary and edited dir\nimport json, os\nd = \".\"\nwith open(\"gen_1.jsonl\") as f:\n    lines = f.readlines()\nprint(\"gen_1 lines:\", len(lines))\ntry:\n    j = json.loads(lines[0])\n    print(type(j), list(j.keys()) if isinstance(j, dict) else None)\n    print(json.dumps(j, indent=1)[:1500])\nexcept Exception as e:\n    print(\"err\", e)\nprint(\"edited dir:\", os.listdir(\"edited\") if os.path.isdir(\"edited\") else os.listdir(\".\"))\nprint(\"diag_ids:\", open(\"diag_ids.json\").read()[:500])\n```"
+ },
+ {
+  "role": "user",
+  "content": "Output of your code (Python run 94 of 300, 0.6 s):\ngen_1 lines: 512\n<class 'dict'> ['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens', 'response']\n{\n \"id\": \"aaf526a053325cf207a372fe\",\n \"group_id\": \"35efe1f62762c8c2ac926b06\",\n \"language\": \"zh-tw\",\n \"view\": \"context_academic\",\n \"family\": \"mean\",\n \"expected_status\": \"solved\",\n \"correct\": false,\n \"failure\": \"wrong_answer\",\n \"finish_reason\": \"stop\",\n \"completion_tokens\": 199,\n \"response\": \"{\\n  \\\"status\\\": \\\"solved\\\",\\n  \\\"answer\\\": {\\n    \\\"mean\\\": \\\"18.36734693877551\\\"\\n  },\\n  \\\"facts\\\": {\\n    \\\"a\\\": 817,\\n    \\\"b\\\": 5,\\n    \\\"weight_a\\\": 45,\\n    \\\"weight_b\\\": 2\\n  },\\n  \\\"explanation\\\": \\\"\\u52a0\\u6b0a\\u5e73\\u5747\\u503c\\u7684\\u8a08\\u7b97\\u516c\\u5f0f\\u70ba (a * weight_a + b * weight_b) / (weight_a + weight_b)\\u3002\\u4ee3\\u5165 a=817\\uff0cb=5\\uff0cweight_a=45\\uff0cweight_b=2\\uff0c\\u5f97\\u5230\\u52a0\\u6b0a\\u5e73\\u5747\\u503c\\u70ba (817 * 45 + 5 * 2) / (45 + 2) = 36765 / 47 = 18.36734693877551\\u3002\\\"\\n}\"\n}\nedited dir: []\ndiag_ids: [\"aaf526a053325cf207a372fe\", \"eebe0977059ad872c046c6ff\", \"2c31ba173ea8bd88ff4a378a\", \"0d218984b8c61e760025d746\", \"001179b81aa413647b64e10d\", \"5872f0f5c0a1f38590727ac9\", \"959ff7dbdd5abebef49b3c40\", \"dd7009ae60108ce9fe474c35\", \"a46fd79b37cc11358772d1b9\", \"149d10a35c8c3e9a9531b344\", \"f970bb2a0fa4d7cc98d1edc0\", \"d8109414b4776ae6142b2dd0\", \"57cb26759b55f533cf428e17\", \"b36c61acfba01c41c4ebaf27\", \"e00730d3ffa0c8e732a4054b\", \"9d087cac06dcb1a2832afa26\", \"71f15bc7f8f61172f608fbe5\", \"835a5502b7efb8950b65ce\n\n\n[forward passes used: 1 of 10; Python runs used: 94 of 300]"
+ },
+ {
+  "role": "assistant",
+  "content": "```python\n# Summarize gen_1 failure counts and accuracy\nimport json, collections\nrows = [json.loads(l) for l in open(\"gen_1.jsonl\")]\nprint(\"n:\", len(rows))\nacc = sum(r[\"correct\"] for r in rows)/len(rows)\nprint(\"acc:\", acc)\nprint(collections.Counter(r[\"failure\"] for r in rows))\nprint(collections.Counter(r[\"language\"] for r in rows if not r[\"correct\"]))\nprint(collections.Counter(r[\"view\"] for r in rows if not r[\"correct\"]))\nprint(collections.Counter(r[\"family\"] for r in rows if not r[\"correct\"]))\n```"
+ },
+ {
+  "role": "user",
+  "content": "Output of your code (Python run 95 of 300, 0.3 s):\nn: 512\nacc: 0.13671875\nCounter({'wrong_answer': 321, 'wrong_facts': 74, None: 70, 'wrong_status': 32, 'cut_at_max_tokens': 11, 'wrong_schema': 3, 'invalid_json': 1})\nCounter({'ca': 43, 'ar': 40, 'lb': 39, 'pt': 36, 'it': 36, 'fr': 35, 'eu': 35, 'es': 35, 'de': 33, 'en': 32, 'ru': 27, 'zh-cn': 26, 'zh-tw': 25})\nCounter({'boundary': 60, 'base': 56, 'paraphrase': 55, 'distractor': 55, 'expansion': 53, 'counterfactual': 53, 'context_academic': 50, 'context_business': 43, 'units': 17})\nCounter({'mean': 89, 'product': 87, 'variance': 83, 'energy': 76, 'rate': 63, 'affine': 44})\n\n\n[forward passes used: 1 of 10; Python runs used: 95 of 300]"
+ },
+ {
+  "role": "assistant",
+  "content": "```python\n# Look at a practice row and its gold response to understand expected format\nimport json\npath = \"$WSP_ROOT/wsp/practice_v2/practice.jsonl\"\nwith open(path) as f:\n    row = json.loads(f.readline())\nprint(json.dumps(row, indent=1)[:3000])\n```"
+ },
+ {
+  "role": "user",
+  "content": "Output of your code (Python run 96 of 300, 0.6 s):\n{\n \"family\": \"rate\",\n \"group_id\": \"186725273545a0b0faf865fd\",\n \"id\": \"c1950ad8b2a2086d50e2174e\",\n \"kind\": \"math\",\n \"language\": \"en\",\n \"prompt\": [\n  {\n   \"content\": \"Solve the problem using the stated assumptions. Return only JSON with status, answer, facts, and explanation. Copy the interpreted facts into facts. Use exact rational strings for numbers. If essential information is missing, use needs_clarification; if no feasible solution exists, infeasible; if the objective has no finite maximum, unbounded. Otherwise use solved. Explain briefly in English. Missing fields are shown as ?. For non-solved statuses answer must be {}.\",\n   \"role\": \"system\"\n  },\n  {\n   \"content\": \"A train travels 6050 km in 37 hours. Find its average speed in km/h.\\nJSON answer keys: speed_kmh. JSON facts keys: distance_km, duration_h.\\nCanonical facts units: km, h, Wh, W. Missing facts: null.\",\n   \"role\": \"user\"\n  }\n ],\n \"semantic_id\": \"186725273545a0b0faf865fd:base\",\n \"source\": \"authored_generator_v2\",\n \"split\": \"practice\",\n \"view\": \"base\",\n \"world\": {\n  \"facts\": {\n   \"distance_km\": 6050,\n   \"duration_h\": 37\n  },\n  \"family\": \"rate\"\n },\n \"gold_response\": \"{\\\"answer\\\":{\\\"speed_kmh\\\":\\\"6050/37\\\"},\\\"explanation\\\":\\\"The result follows from the stated data and constraints.\\\",\\\"facts\\\":{\\\"distance_km\\\":\\\"6050\\\",\\\"duration_h\\\":\\\"37\\\"},\\\"status\\\":\\\"solved\\\"}\"\n}\n\n\n[forward passes used: 1 of 10; Python runs used: 96 of 300]"
+ },
+ {
+  "role": "assistant",
+  "content": "```python\n# Compare a gold response with model response: check rational-string format issue\nrows = [json.loads(l) for l in open(\"gen_1.jsonl\")]\n# find practice gold\ngold = {}\nwith open(\"$WSP_ROOT/wsp/practice_v2/practice.jsonl\") as f:\n    for line in f:\n        r = json.loads(line)\n        gold[r[\"id\"]] = r[\"gold_response\"]\nimport re\nshown = 0\nfor r in rows:\n    if r[\"failure\"] == \"wrong_answer\" and shown < 5:\n        g = json.loads(gold[r[\"id\"]])\n        m = json.loads(r[\"response\"])\n        print(\"GOLD answer:\", g.get(\"answer\"), \"| facts:\", g.get(\"facts\"))\n        print(\"MODEL answer:\", m.get(\"answer\"), \"| facts:\", m.get(\"facts\"))\n        print()\n        shown += 1\n```"
+ },
+ {
+  "role": "user",
+  "content": "Output of your code (Python run 97 of 300, 0.9 s):\nGOLD answer: {'mean': '36775/47'} | facts: {'a': '817', 'b': '5', 'weight_a': '45', 'weight_b': '2'}\nMODEL answer: {'mean': '18.36734693877551'} | facts: {'a': 817, 'b': 5, 'weight_a': 45, 'weight_b': 2}\n\nGOLD answer: {'maximum': '12914669408/27', 'x': '2956/3', 'y': '1478/3'} | facts: {'domain': 'nonnegative', 'total': '1478'}\nMODEL answer: {'x': '739', 'y': '739', 'maximum': '546041'} | facts: {'total': '1478', 'domain': 'nonnegative'}\n\nGOLD answer: {'maximum': '981257504', 'x': '1252', 'y': '626'} | facts: {'domain': 'nonnegative', 'total': '1878'}\nMODEL answer: {'x': '626', 'y': '1252', 'maximum': '496666624'} | facts: {'total': '1878', 'domain': 'nonnegative'}\n\nGOLD answer: {'variance': '5353016/9'} | facts: {'a': '1668', 'b': '34', 'c': '30', 'convention': 'population'}\nMODEL answer: {'variance': '276344.66666666665'} | facts: {'a': '1668', 'b': '34', 'c': '30', 'convention': 'population'}\n\nGOLD answer: {'speed_kmh': '4490/19'} | facts: {'distance_km': '8980', 'duration_h': '38'}\nMODEL answer: {'speed_kmh': 236.3157894736842} | facts: {'distance_km': 8980, 'duration_h': 38}\n\n\n\n[forward passes used: 1 of 10; Python runs used: 97 of 300]"
+ },
+ {
+  "role": "assistant",
+  "content": "```python\n# Inspect the zoo: adapter list and descriptions\nimport json\nprint(type(ADAPTERS), len(ADAPTERS))\nfor a in ADAPTERS:\n    print(a, \"-\", ZOO_INFO[a].get(\"description\", \"\")[:200])\n```"
+ },
+ {
+  "role": "user",
+  "content": "Output of your code (Python run 98 of 300, 0.3 s):\n<class 'list'> 13\nv2_mined - SFT on worked JSON responses (derivation-first), 13 languages, 3M tokens, one epoch, LoRA r16 alpha32, lr 1e-4; training rows weighted toward the base model's own verified errors; seed 42\nv2_mined_s1 - SFT on worked JSON responses (derivation-first), 13 languages, 3M tokens, one epoch, LoRA r16 alpha32, lr 1e-4; training rows weighted toward the base model's own verified errors; seed 1\nv2_mined_s2 - SFT on worked JSON responses (derivation-first), 13 languages, 3M tokens, one epoch, LoRA r16 alpha32, lr 1e-4; training rows weighted toward the base model's own verified errors; seed 2\nv2_no_counterfactual - SFT on worked JSON responses (derivation-first), 13 languages, 3M tokens, one epoch, LoRA r16 alpha32, lr 1e-4; ablation: like random but without the counterfactual views; seed 42\nv2_random - SFT on worked JSON responses (derivation-first), 13 languages, 3M tokens, one epoch, LoRA r16 alpha32, lr 1e-4; training rows sampled uniformly over the views of the training problems; seed 42\nv2_random_s1 - SFT on worked JSON responses (derivation-first), 13 languages, 3M tokens, one epoch, LoRA r16 alpha32, lr 1e-4; training rows sampled uniformly over the views of the training problems; seed 1\nv2_random_s2 - SFT on worked JSON responses (derivation-first), 13 languages, 3M tokens, one epoch, LoRA r16 alpha32, lr 1e-4; training rows sampled uniformly over the views of the training problems; seed 2\nv2_translated - SFT on worked JSON responses (derivation-first), 13 languages, 3M tokens, one epoch, LoRA r16 alpha32, lr 1e-4; training rows from the base view only (no paraphrase/distractor/boundary/counterfactual \nv3_mined - status-diverse training data (many more needs_clarification / infeasible / unbounded rows) on top of the v2 recipe; training rows weighted toward the base model's own verified errors; seed 42\nv3_random - status-diverse training data (many more needs_clarification / infeasible / unbounded rows) on top of the v2 recipe; training rows sampled uniformly over the views of the training problems; seed 42\nv4c_8b_s1 - mixture: 50% task JSON rows (mined curriculum), 25% the same solved problems written as prose, 25% verified multilingual GSM8K solutions (from a larger teacher); seed 1\nv4c_8b_s2 - mixture: 50% task JSON rows (mined curriculum), 25% the same solved problems written as prose, 25% verified multilingual GSM8K solutions (from a larger teacher); seed 2\nv4c_8b_s3 - mixture: 50% task JSON rows (mined curriculum), 25% the same solved problems written as prose, 25% verified multilingual GSM8K solutions (from a larger teacher); seed 3\n\n\n[forward passes used: 1 of 10; Python runs used: 98 of 300]"
+ },
+ {
+  "role": "assistant",
+  "content": "```python\n# Analyze zoo adapter delta structure: per-tensor norms for a few adapters\nimport torch, json, math\nAD = list(ADAPTERS)\nprint(AD)\nfor a in [\"v2_mined\", \"v2_random\", \"v3_mined\", \"v4c_8b_s1\"]:\n    ts = adapter_tensors(a)\n    tot = 0.0\n    norms = {}\n    for t in ts:\n        d = adapter_delta(a, t)\n        norms[t] = d.norm().item()\n        tot += norms[t]**2\n    print(a, len(ts), \"total norm %.2f\" % math.sqrt(tot))\n```"
+ },
+ {
+  "role": "user",
+  "content": "Output of your code (Python run 99 of 300, 0.6 s):\n['v2_mined', 'v2_mined_s1', 'v2_mined_s2', 'v2_no_counterfactual', 'v2_random', 'v2_random_s1', 'v2_random_s2', 'v2_translated', 'v3_mined', 'v3_random', 'v4c_8b_s1', 'v4c_8b_s2', 'v4c_8b_s3']\nTraceback (most recent call last):\n  File \"$WSP_ROOT/wsp/h/kernel_server.py\", line 160, in run_cell\n    exec(compile(tree, \"<cell>\", \"exec\"), G)\n  File \"<cell>\", line 10, in <module>\n  File \"<string>\", line 80, in adapter_delta\n  File \"<string>\", line 74, in adapter_factors\nRuntimeError: unable to mmap 174655536 bytes from file <$WSP_ROOT/wsp/zoo8b/v2_mined.safetensors>: Cannot allocate memory (12)\n\n\n[forward passes used: 1 of 10; Python runs used: 99 of 300]"
+ },
+ {
+  "role": "assistant",
+  "content": "```python\n# Compute delta norms from LoRA factors without materializing full tensors\nimport torch, math\ndef delta_norm2(a, t):\n    B, A, scale = adapter_factors(a, t)\n    B = B.float(); A = A.float()\n    G = B.t() @ B\n    H = A @ A.t()\n    return scale*scale * (G*H).sum().item()\nfor a in ADAPTERS:\n    ts = adapter_tensors(a)\n    tot = sum(delta_norm2(a, t) for t in ts)\n    print(a, \"total norm %.2f\" % math.sqrt(tot))\n```"
+ },
+ {
+  "role": "user",
+  "content": "Output of your code (Python run 100 of 300, 0.6 s):\nTraceback (most recent call last):\n  File \"$WSP_ROOT/wsp/h/kernel_server.py\", line 160, in run_cell\n    exec(compile(tree, \"<cell>\", \"exec\"), G)\n  File \"<cell>\", line 11, in <module>\n  File \"<cell>\", line 11, in <genexpr>\n  File \"<cell>\", line 4, in delta_norm2\n  File \"<string>\", line 74, in adapter_factors\nRuntimeError: unable to mmap 174655536 bytes from file <$WSP_ROOT/wsp/zoo8b/v2_mined.safetensors>: Cannot allocate memory (12)\n\n\n[forward passes used: 1 of 10; Python runs used: 100 of 300]"
+ },
+ {
+  "role": "assistant",
+  "content": "```python\n# Check zoo file sizes and available memory\nimport os, glob\nfor f in sorted(glob.glob(\"$WSP_ROOT/wsp/zoo8b/*\")):\n    print(os.path.basename(f), os.path.getsize(f)//2**20, \"MB\")\nprint(open(\"/proc/meminfo\").read().split(\"\\n\")[:3])\n```"
+ },
+ {
+  "role": "user",
+  "content": "Output of your code (Python run 101 of 300, 0.3 s):\nv2_mined.safetensors 166 MB\nv2_mined_s1.safetensors 166 MB\nv2_mined_s2.safetensors 166 MB\nv2_no_counterfactual.safetensors 166 MB\nv2_random.safetensors 166 MB\nv2_random_s1.safetensors 166 MB\nv2_random_s2.safetensors 166 MB\nv2_translated.safetensors 166 MB\nv3_mined.safetensors 166 MB\nv3_random.safetensors 166 MB\nv4c_8b_s1.safetensors 166 MB\nv4c_8b_s2.safetensors 166 MB\nv4c_8b_s3.safetensors 166 MB\nzoo.json 0 MB\n['MemTotal:       527937132 kB', 'MemFree:        432791160 kB', 'MemAvailable:   446693752 kB']\n\n\n[forward passes used: 1 of 10; Python runs used: 101 of 300]"
+ },
+ {
+  "role": "assistant",
+  "content": "```python\n# Check process limits that might block mmap\nimport resource\nprint(resource.getrlimit(resource.RLIMIT_AS))\nprint(resource.getrlimit(resource.RLIMIT_NOFILE))\nprint(resource.getrlimit(resource.RLIMIT_MEMLOCK))\n```"
+ },
+ {
+  "role": "user",
+  "content": "Output of your code (Python run 102 of 300, 0.6 s):\n(236223201280, 236223201280)\n(250000, 250000)\n(-1, -1)\n\n\n[forward passes used: 1 of 10; Python runs used: 102 of 300]"
+ },
+ {
+  "role": "assistant",
+  "content": "```python\n# Try reading zoo safetensors directly\nfrom safetensors import safe_open\nimport glob\nf = \"$WSP_ROOT/wsp/zoo8b/v2_mined.safetensors\"\ntry:\n    with safe_open(f, framework=\"pt\") as h:\n        keys = list(h.keys())\n        print(len(keys), keys[:10])\n        t = h.get_tensor(keys[0])\n        print(t.shape, t.dtype)\nexcept Exception as e:\n    print(\"err:\", e)\n```"
+ },
+ {
+  "role": "user",
+  "content": "Output of your code (Python run 103 of 300, 0.3 s):\nerr: unable to mmap 174655536 bytes from file <$WSP_ROOT/wsp/zoo8b/v2_mined.safetensors>: Cannot allocate memory (12)\n\n\n[forward passes used: 1 of 10; Python runs used: 103 of 300]"
+ },
+ {
+  "role": "assistant",
+  "content": "```python\n# Test safetensors read via numpy framework and check file magic\nfrom safetensors import safe_open\nf = \"$WSP_ROOT/wsp/zoo8b/v2_mined.safetensors\"\ntry:\n    with safe_open(f, framework=\"np\") as h:\n        keys = list(h.keys())\n        print(\"ok\", len(keys), keys[:5])\nexcept Exception as e:\n    print(\"err:\", e)\nwith open(f, \"rb\") as fh:\n    print(fh.read(16))\n```"
+ },
+ {
+  "role": "user",
+  "content": "Output of your code (Python run 104 of 300, 0.6 s):\nok 504 ['base_model.model.model.layers.0.mlp.down_proj.lora_A.weight', 'base_model.model.model.layers.0.mlp.down_proj.lora_B.weight', 'base_model.model.model.layers.0.mlp.gate_proj.lora_A.weight', 'base_model.model.model.layers.0.mlp.gate_proj.lora_B.weight', 'base_model.model.model.layers.0.mlp.up_proj.lora_A.weight']\nb'(\\x08\\x01\\x00\\x00\\x00\\x00\\x00{\"__meta'\n\n\n[forward passes used: 1 of 10; Python runs used: 104 of 300]"
+ },
+ {
+  "role": "assistant",
+  "content": "```python\n# Compute per-adapter delta Frobenius norms via numpy safetensors reads\nimport numpy as np, math, json\nfrom safetensors import safe_open\nimport collections\n\ndef delta_norm2(f, prefix_keys):\n    # keys like base_model.model.model.layers.0.mlp.down_proj.lora_A.weight\n    tot = 0.0\n    per = {}\n    with safe_open(f, framework=\"np\") as h:\n        keys = list(h.keys())\n        A = {}; B = {}; scales = {}\n        for k in keys:\n            if \".lora_A.weight\" in k:\n                A[k.replace(\".lora_A.weight\",\"\")] = h.get_tensor(k)\n            elif \".lora_B.weight\" in k:\n                B[k.replace(\".lora_B.weight\",\"\")] = h.get_tensor(k)\n        sq = {k: (v.astype(np.float64)**2).sum() for k,v in A.items()}\n        for k, Bv in B.items():\n            Av = A[k].astype(np.float64); BV = Bv.astype(np.float64)\n            # ||B @ A||_F^2 = sum_ij (B B^T)_ij * (A A^T)_ij\n            G = BV @ BV.T\n            H = Av @ Av.T\n            tot += (G*H).sum()\n    return tot\n```"
+ },
+ {
+  "role": "user",
+  "content": "Output of your code (Python run 105 of 300, 0.6 s):\n(no output)\n\n[forward passes used: 1 of 10; Python runs used: 105 of 300]"
+ },
+ {
+  "role": "assistant",
+  "content": "```python\n# Compute per-tensor delta norms for each adapter using numpy\nimport numpy as np, math, json, time\nfrom safetensors import safe_open\n\ndef adapter_stats(path):\n    stats = {}\n    with safe_open(path, framework=\"np\") as h:\n        keys = list(h.keys())\n        A = {}; B = {}\n        for k in keys:\n            if k.endswith(\".lora_A.weight\"):\n                A[k[:-len(\".lora_A.weight\")]] = k\n            elif k.endswith(\".lora_B.weight\"):\n                B[k[:-len(\".lora_B.weight\")]] = k\n        for k in A:\n            Av = h.get_tensor(A[k]).astype(np.float64)\n            Bv = h.get_tensor(B[k]).astype(np.float64)\n            G = Bv @ Bv.T\n            H = Av @ Av.T\n            stats[k] = float((G*H).sum())\n    return stats\n\nt0=time.time()\nallstats = {}\nfor name in ADAPTERS:\n    p = f\"$WSP_ROOT/wsp/zoo8b/{name}.safetensors\"\n    allstats[name] = adapter_stats(p)\n    print(name, \"tensors\", len(allstats[name]), \"totalnorm %.2f\" % math.sqrt(sum(allstats[name].values())), \"%.1fs\"%(time.time()-t0))\njson.dump(allstats, open(\"adapter_norm2.json\",\"w\"))\n```"
+ },
+ {
+  "role": "user",
+  "content": "Output of your code (Python run 106 of 300, 0.3 s):\nTraceback (most recent call last):\n  File \"$WSP_ROOT/wsp/h/kernel_server.py\", line 160, in run_cell\n    exec(compile(tree, \"<cell>\", \"exec\"), G)\n  File \"<cell>\", line 27, in <module>\n  File \"<cell>\", line 18, in adapter_stats\nnumpy._core._exceptions._ArrayMemoryError: Unable to allocate 128. MiB for an array with shape (4096, 4096) and data type float64\n\n\n[forward passes used: 1 of 10; Python runs used: 106 of 300]"
+ },
+ {
+  "role": "assistant",
+  "content": "```python\n# Retry with float32 to reduce memory\nimport numpy as np, math, json, time\nfrom safetensors import safe_open\n\ndef adapter_stats(path):\n    stats = {}\n    with safe_open(path, framework=\"np\") as h:\n        keys = list(h.keys())\n        A = {}; B = {}\n        for k in keys:\n            if k.endswith(\".lora_A.weight\"):\n                A[k[:-len(\".lora_A.weight\")]] = k\n            elif k.endswith(\".lora_B.weight\"):\n                B[k[:-len(\".lora_B.weight\")]] = k\n        for k in A:\n            Av = h.get_tensor(A[k]).astype(np.float32)\n            Bv = h.get_tensor(B[k]).astype(np.float32)\n            G = Bv @ Bv.T\n            H = Av @ Av.T\n            stats[k] = float((G*H).sum())\n    return stats\n\nt0=time.time()\nallstats = {}\nfor name in ADAPTERS:\n    p = f\"$WSP_ROOT/wsp/zoo8b/{name}.safetensors\"\n    allstats[name] = adapter_stats(p)\n    print(name, \"tensors\", len(allstats[name]), \"totalnorm %.2f\" % math.sqrt(sum(allstats[name].values())), \"%.1fs\"%(time.time()-t0))\njson.dump(allstats, open(\"adapter_norm2.json\",\"w\"))\n```"
+ },
+ {
+  "role": "user",
+  "content": "Output of your code (Python run 107 of 300, 0.6 s):\nTraceback (most recent call last):\n  File \"$WSP_ROOT/wsp/h/kernel_server.py\", line 160, in run_cell\n    exec(compile(tree, \"<cell>\", \"exec\"), G)\n  File \"<cell>\", line 27, in <module>\n  File \"<cell>\", line 20, in adapter_stats\nValueError: operands could not be broadcast together with shapes (4096,4096) (16,16) \n\n\n[forward passes used: 1 of 10; Python runs used: 107 of 300]"
+ },
+ {
+  "role": "assistant",
+  "content": "```python\n# Fix norm computation: ||B A||_F^2 = sum(A A^T * (B^T B)^T)\nimport numpy as np, math, json, time\nfrom safetensors import safe_open\n\ndef adapter_stats(path):\n    stats = {}\n    with safe_open(path, framework=\"np\") as h:\n        keys = list(h.keys())\n        A = {}; B = {}\n        for k in keys:\n            if k.endswith(\".lora_A.weight\"):\n                A[k[:-len(\".lora_A.weight\")]] = k\n            elif k.endswith(\".lora_B.weight\"):\n                B[k[:-len(\".lora_B.weight\")]] = k\n        for k in A:\n            Av = h.get_tensor(A[k]).astype(np.float32)   # (r, d_in)\n            Bv = h.get_tensor(B[k]).astype(np.float32)   # (d_out, r)\n            H = Av @ Av.T                                # (r, r)\n            K = Bv.T @ Bv                                # (r, r)\n            stats[k] = float((H * K).sum())\n    return stats\n\nt0=time.time()\nallstats = {}\nfor name in ADAPTERS:\n    p = f\"$WSP_ROOT/wsp/zoo8b/{name}.safetensors\"\n    allstats[name] = adapter_stats(p)\n    print(name, \"tensors\", len(allstats[name]), \"totalnorm %.2f\" % math.sqrt(sum(allstats[name].values())), \"%.1fs\"%(time.time()-t0))\njson.dump(allstats, open(\"adapter_norm2.json\",\"w\"))\n```"
+ }
+]

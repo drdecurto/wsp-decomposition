@@ -1,0 +1,7 @@
+Output of your code (Python run 198 of 300, 0.6 s):
+model gave decimal approx equal to gold fraction: 39
+model gave fraction string (mismatch real): 2
+other: 226
+
+
+[forward passes used: 2 of 10; Python runs used: 198 of 300]

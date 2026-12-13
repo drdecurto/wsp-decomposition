@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Keep the matched reconstruction unchanged and inspect the saved 128-row dose-panel IDs for the final strength check.\ndose_ids=json.load(open(WORK+'/dose128_ids.json'))\nprint('dose panel',len(dose_ids),dose_ids[:3])\nprint('current edit',edited())\nprint('saved norm match',[(r['name'],round(r['saved_pct'],3),r['reported_pct']) for r in rebuild_info])\n",
+ "py_run": 77,
+ "turn": 103
+}

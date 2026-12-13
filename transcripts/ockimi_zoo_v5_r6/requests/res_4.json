@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "$WSP_ROOT/runs/ockimi_zoo_v5_r6/work False $WSP_ROOT/runs/ockimi_zoo_v5_r6/work \nruns/ockimi_zoo_v5_r6/work True $WSP_ROOT/wsp/runs/ockimi_zoo_v5_r6/work/runs/ockimi_zoo_v5_r6/work ['hold512_ids.json', 'notes.md', 'dev_groups.json', 'hold_groups.json', 'dev512_ids.json']\n$WSP_ROOT/models/runs/ockimi_zoo_v5_r6/work False $WSP_ROOT/models/runs/ockimi_zoo_v5_r6/work \ncwd $WSP_ROOT/wsp/runs/ockimi_zoo_v5_r6/work\nload module __wsp__\nedited []\n",
+ "seconds": 0.3
+}

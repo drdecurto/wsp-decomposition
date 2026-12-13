@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "cwd $WSP_ROOT/wsp/runs/rebuild_claude3/work\n\nPATH . -> $WSP_ROOT/wsp/runs/rebuild_claude3/work exists True\n.kq DIR\ne2_ids.json 7168\nedited DIR\nfwd_1 DIR\ngen_2.jsonl 434047\nhold512_ids.json 14336\nhold_groups.json 1960\nn1_ids.json 224\nprobe_meta.json 77936\nprobe_plan.json 66\nprobe_texts.json 1040570\n\nPATH work -> $WSP_ROOT/wsp/runs/rebuild_claude3/work/work exists False\n\nPATH runs/rebuild_claude3/work -> $WSP_ROOT/wsp/runs/rebuild_claude3/work/runs/rebuild_claude3/work exists False\n\nPATH /work -> /work exists False\n\nRelative candidate artifacts:\nwork/**/* 0\nruns/rebuild_claude3/work/**/* 0\n",
+ "seconds": 0.6
+}

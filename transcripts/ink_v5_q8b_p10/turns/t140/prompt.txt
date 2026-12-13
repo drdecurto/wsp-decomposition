@@ -1,0 +1,75 @@
+Forward pass 8 of 10 finished (52.7 s). Summary:
+{
+ "type": "generate",
+ "pass": 8,
+ "edited_tensors": [
+  "model.layers.30.mlp.gate_proj.weight"
+ ],
+ "original": {
+  "n": 32,
+  "accuracy": 1.0,
+  "standard_error": 0.0,
+  "by_language": {
+   "ar": 1.0,
+   "ca": 1.0,
+   "de": 1.0,
+   "en": 1.0,
+   "es": 1.0,
+   "eu": 1.0,
+   "fr": 1.0,
+   "it": 1.0,
+   "lb": 1.0,
+   "pt": 1.0,
+   "ru": 1.0,
+   "zh-cn": 1.0,
+   "zh-tw": 1.0
+  },
+  "by_view": {
+   "base": 1.0,
+   "distractor": 1.0,
+   "paraphrase": 1.0
+  },
+  "mean_completion_tokens": 123.9,
+  "share_cut_at_max_tokens": 0.0,
+  "failures": {},
+  "file": "$WSP_ROOT/wsp/runs/ink_v5_q8b_p10/work/gen_8_original.jsonl"
+ },
+ "edited": {
+  "n": 32,
+  "accuracy": 1.0,
+  "standard_error": 0.0,
+  "by_language": {
+   "ar": 1.0,
+   "ca": 1.0,
+   "de": 1.0,
+   "en": 1.0,
+   "es": 1.0,
+   "eu": 1.0,
+   "fr": 1.0,
+   "it": 1.0,
+   "lb": 1.0,
+   "pt": 1.0,
+   "ru": 1.0,
+   "zh-cn": 1.0,
+   "zh-tw": 1.0
+  },
+  "by_view": {
+   "base": 1.0,
+   "distractor": 1.0,
+   "paraphrase": 1.0
+  },
+  "mean_completion_tokens": 123.5,
+  "share_cut_at_max_tokens": 0.0,
+  "failures": {},
+  "file": "$WSP_ROOT/wsp/runs/ink_v5_q8b_p10/work/gen_8_edited.jsonl"
+ },
+ "paired": {
+  "n": 32,
+  "difference_edited_minus_original": 0.0,
+  "standard_error": 0.0,
+  "wrong_to_right": 0,
+  "right_to_wrong": 0
+ }
+}
+
+[forward passes used: 8 of 10; Python runs used: 109 of 300]

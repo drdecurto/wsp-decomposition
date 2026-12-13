@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "gen_1 47/400 = 11.8% {'wrong_answer': 254, 'wrong_facts': 59, 'wrong_status': 29, 'invalid_json': 4, 'cut_at_max_tokens': 6, 'wrong_schema': 1}\nn problems 400\n",
+ "seconds": 0.6
+}

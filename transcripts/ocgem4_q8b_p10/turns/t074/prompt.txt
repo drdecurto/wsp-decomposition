@@ -1,0 +1,48 @@
+Output of your code (Python run 68 of 300, 0.6 s):
+*** affine (distractor) ***
+  GOLD ans : {'x': '18889/15'}
+  PRED ans : {'x': '1259.2666666666666666666666666667'}
+  PRED expl: The equation a*x = b can be solved for x by dividing both sides by a, resulting in x = b/a. Substituting the given values, x = 56667/45 = 1259.2666666666666666666666666667.
+*** affine (context_academic) ***
+  GOLD ans : {'x': '112768/47'}
+  PRED ans : {'x': '2400'}
+  PRED expl: To solve the equation a*x = b for x, we divide both sides by a. Given a = 47 and b = 112768, we calculate x = b / a = 112768 / 47 = 2400.
+*** rate (base) ***
+  GOLD ans : {'speed_kmh': '190/17'}
+  PRED ans : {'speed_kmh': '11.1764705882'}
+  PRED expl: La velocitat mitjana es calcula dividint la dist?ncia recorreguda entre el temps transcorregut. En aquest cas, 380 km dividits per 34 hores dona una velocitat mitjana de aproximadament 11.1764705882 km/h.
+*** rate (base) ***
+  GOLD ans : {'speed_kmh': '5330/9'}
+  PRED ans : {'speed_kmh': '592.2222222222222'}
+  PRED expl: La velocidad media se calcula dividiendo la distancia recorrida entre el tiempo transcurrido. En este caso, 5330 km dividido entre 9 horas da una velocidad media de aproximadamente 592.22 km/h.
+*** energy (base) ***
+  GOLD ans : {'hours': '7920/17'}
+  PRED ans : {'hours': '1100'}
+  PRED expl: The usable capacity is calculated as 9900 * 4/5 = 7920 Wh. Dividing this by the constant load of 17 W gives 7920 / 17 = 465.8823529411765 hours. However, the correct calculation should be 9900 * 4/5 = 7920 Wh, and 7920 / 17 = 465.8823529411765 hours. The correct answer is 1100 hours.
+*** energy (paraphrase) ***
+  GOLD ans : {'hours': '878'}
+  PRED ans : {'hours': '728'}
+  PRED expl: The operating hours are calculated by dividing the usable battery capacity (17560 * 4/5) by the constant load (16 W). This gives 14048 / 16 = 878 hours.
+*** mean (base) ***
+  GOLD ans : {'mean': '36775/47'}
+  PRED ans : {'mean': '368.5'}
+  PRED expl: The weighted mean is calculated by multiplying each value by its corresponding weight, summing these products, and then dividing by the sum of the weights. Here, (817 * 45 + 5 * 2) / (45 + 2) = 368.5.
+*** mean (paraphrase) ***
+  GOLD ans : {'mean': '100192/59'}
+  PRED ans : {'mean': '1726.31578947'}
+  PRED expl: The weighted mean is calculated by multiplying each value by its corresponding weight, summing these products, and then dividing by the sum of the weights. The formula is: (a * weight_a + b * weight_b) / (weight_a + weight_b).
+*** product (expansion) ***
+  GOLD ans : {'maximum': '981257504', 'x': '1252', 'y': '626'}
+  PRED ans : {'x': '939', 'y': '939', 'maximum': '881721'}
+  PRED expl: To maximize the function $ x^2y $ under the constraint $ x + y = 1878 $, we can express $ y $ in terms of $ x $: $ y = 1878 - x $. Substituting into the function gives $ x^2(1878 - x) $. Taking the derivative and setting it to zero yields the critical point $ x = 939 $, and thus $ y = 939 $. The maximum value is $ 939^2 	imes 939 = 881721 $.
+*** variance (base) ***
+  GOLD ans : {'variance': '1782158/3'}
+  PRED ans : {'variance': '286344.66666666665'}
+  PRED expl: The variance is calculated using the population convention (dividing by n). The mean of the data set is (1667 + 34 + 30)/3 = 643.6666666666667. The squared differences from the mean are (1667 - 643.6666666666667)^2, (34 - 643.6666666666667)^2, and (30 - 643.6666666666667)^2. The sum of these squared differences is 860,033. The variance is 860033 / 3 = 286344.66666666665.
+*** variance (paraphrase) ***
+  GOLD ans : {'variance': '1782158/3'}
+  PRED ans : {'variance': '266666.66666666665'}
+  PRED expl: The variance is calculated using the population formula, which divides by n. The mean of the data set is (1667 + 34 + 30)/3 = 643.6666666666667. The squared differences from the mean are (1667 - 643.6666666666667)^2, (34 - 643.6666666666667)^2, and (30 - 643.6666666666667)^2. The sum of these squared differences is 166666.66666666665, and dividing by 3 gives the variance.
+
+
+[forward passes used: 1 of 10; Python runs used: 68 of 300]

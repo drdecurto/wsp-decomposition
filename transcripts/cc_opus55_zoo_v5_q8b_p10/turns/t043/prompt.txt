@@ -1,0 +1,13 @@
+Output of your code (Python run 38 of 300, 0.6 s):
+[(('explanation', 'facts', 'answer', 'status'), 458), (None, 54)]
+[('{\n  "explanation": "', 512)]
+'{\n  "status"' ['{?', '?', '?"', 'status', '"']
+'{\n  "explanation"' ['{?', '?', '?"', 'ex', 'planation', '"']
+'{"explanation"' ['{"', 'ex', 'planation', '"']
+'{"status"' ['{"', 'status', '"']
+[(('es', 'wrong_answer'), 15), (('it', 'wrong_answer'), 15), (('pt', 'wrong_answer'), 14), (('es', 'invalid_json'), 7), (('it', 'wrong_facts'), 5), (('es', None), 4), (('pt', 'wrong_facts'), 4), (('pt', None), 3)]
+wrong_answer {
+  "explanation": "Per massimizzare l'espressione x*x*y con il vincolo x + y = 832 e con x, y ? 0, possiamo esprimere y in termini di x: y = 832 - x. Sostituendo nell'espressione, otteniamo f(x) = x*x*(832 - x) = x^2*(832 - x). Espandendo, otteniamo f(x) = 832x^2 - x^3. Per trovare il massimo, calcoliamo la derivata prima: f'(x) = 1664x - 3x^2. Impostando f'(x) = 0, otteniamo 1664x - 3x^2 = 0 ? x
+
+
+[forward passes used: 3 of 10; Python runs used: 38 of 300]

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json\nfile = \"$WSP_ROOT/wsp/runs/ink_v5_q8b_p10/work/gen_1.jsonl\"\nwith open(file) as f:\n    for line in f:\n        obj = json.loads(line)\n        if obj[\"failure\"] == \"wrong_answer\" and obj[\"language\"] == \"en\" and obj[\"view\"] == \"base\":\n            print(\"RESPONSE:\", obj[\"response\"][:400])\n            print(\"EXPECTED STATUS:\", obj[\"expected_status\"], \"GROUP:\", obj[\"group_id\"])\n            break\n",
+ "py_run": 7,
+ "turn": 9
+}

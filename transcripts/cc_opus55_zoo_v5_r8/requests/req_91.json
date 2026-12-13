@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# hypothesis: held9.json holds 512 fresh practice ids (groups unused in dev1/sw_ids) ready for pass9\nimport json, os\nW='runs/cc_opus55_zoo_v5_r8/work'\nh=json.load(open(f'{W}/held9.json'))\nprint(type(h), len(h), h[:3])\nprint(sorted(os.listdir(W))[:60])\n",
+ "py_run": 82,
+ "turn": 91
+}

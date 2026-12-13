@@ -1,0 +1,18 @@
+Output of your code (Python run 27 of 300, 0.9 s):
+Counter({'facts_exact': 262, 'facts_type_only': 75, 'facts_values_differ': 45, 'facts_keys_differ': 1})
+
+--- facts_values_differ
+('base', {'total': ('133', 'x + y = 133')})
+('base', {'total': ('48', 'x + y = 48')})
+('base', {'total': ('1010', 'x + y = 1010')})
+
+--- facts_type_only
+({'a': '552', 'b': '9', 'c': '75', 'convention': 'population'}, {'a': 552, 'b': 9, 'c': 75, 'convention': 'population'})
+({'a': '1667', 'b': '34', 'c': '30', 'convention': 'population'}, {'a': 1667, 'b': 34, 'c': 30, 'convention': 'population'})
+({'a': '1503', 'b': '26', 'c': '44', 'convention': 'population'}, {'a': 1503, 'b': 26, 'c': 44, 'convention': 'population'})
+
+--- facts_keys_differ
+('boundary', {'a': '1503', 'b': '22', 'c': '29', 'convention': None}, {'a': '1503', 'b': '22', 'c': '29'})
+
+
+[forward passes used: 2 of 10; Python runs used: 27 of 300]

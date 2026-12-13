@@ -1,0 +1,10 @@
+Output of your code (Python run 89 of 300, 0.6 s):
+base_model.model.model.layers.0.mlp.down_proj.lora_A.weight F32 [16, 12288] [0, 786432]
+base_model.model.model.layers.0.mlp.down_proj.lora_B.weight F32 [4096, 16] [786432, 1048576]
+base_model.model.model.layers.0.mlp.gate_proj.lora_A.weight F32 [16, 4096] [1048576, 1310720]
+base_model.model.model.layers.0.mlp.gate_proj.lora_B.weight F32 [12288, 16] [1310720, 2097152]
+base_model.model.model.layers.0.mlp.up_proj.lora_A.weight F32 [16, 4096] [2097152, 2359296]
+base_model.model.model.layers.0.mlp.up_proj.lora_B.weight F32 [12288, 16] [2359296, 3145728]
+
+
+[forward passes used: 1 of 10; Python runs used: 89 of 300]

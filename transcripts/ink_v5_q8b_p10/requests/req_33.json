@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Find work folder with os.walk (no subprocess)\nimport os, sys\nfor root, dirs, files in os.walk(\"$SCRATCH\", topdown=True):\n    # prune deep paths\n    if root.count(\"/\") > 6:\n        dirs[:] = []\n    if \"work\" in dirs and \"edited\" in dirs:\n        p = os.path.join(root, \"work\")\n        print(\"WORK:\", p, \"files:\", files[:10], \"dirs:\", dirs[:10])\n    if root.endswith(\"work\") and \"notes.md\" in files:\n        print(\"NOTES:\", root)\n    # stop after finding enough\n    if \"work\" in dirs and root.endswith(\"ink_v5_q8b_p10\"):\n        pass\n",
+ "py_run": 28,
+ "turn": 35
+}

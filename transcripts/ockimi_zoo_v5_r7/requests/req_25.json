@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Identify test-like practice families and quantify baseline failures by family/view; inspect compact paired outcomes of the two unsuccessful edits.\nfrom collections import Counter, defaultdict\nstats=json.load(open('$WSP_ROOT/wsp/practice_v2/stats.json'))\nprint('stats keys',stats.keys()); print(str(stats)[:3000])\nbase=[json.loads(x) for x in open('gen_1.jsonl')]\nby=defaultdict(lambda:[0,0,Counter()])\nfor r in base:\n    z=by[r['family']]; z[0]+=int(r['correct']); z[1]+=1; z[2][r['failure']]+=1\nprint('baseline by family')\nfor k,v in sorted(by.items()): print(k,v[0],v[1],round(v[0]/v[1],3),dict(v[2]))\nfor suffix in ['gen_2_s1.jsonl','gen_3_s1.5.jsonl','gen_3_s1.jsonl']:\n    rr=[json.loads(x) for x in open(suffix)]; oo=[json.loads(x) for x in open(suffix.replace(suffix.split('/')[-1],'gen_2_original.jsonl' if '_2_' in suffix else 'gen_3_original.jsonl'))]\n    od={r['id']:r for r in oo}; print('\\n',suffix)\n    for fam in sorted(set(r['family'] for r in rr)):\n        z=[r for r in rr if r['family']==fam]; n=len(z); a=sum(r['correct'] for r in z); b=sum(od[r['id']]['correct'] for r in z)\n        if n>=3: print(fam,n,b,'->',a)\nprint('all practice families', Counter(r['family'] for r in hold_rows+baseline_sel))\n",
+ "py_run": 17,
+ "turn": 33
+}

@@ -1,0 +1,8 @@
+Output of your code (Python run 40 of 300, 0.3 s):
+0 mean lp null -9.85 lp ? -0.82 frac null>? 0.14
+1 mean lp null -2.2 lp ? -8.42 frac null>? 0.69
+0 [(' "', 186), (' ', 34)]
+1 [(' "', 220)]
+
+
+[forward passes used: 4 of 10; Python runs used: 40 of 300]

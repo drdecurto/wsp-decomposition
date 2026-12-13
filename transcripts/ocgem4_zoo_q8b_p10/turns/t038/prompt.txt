@@ -1,0 +1,26 @@
+Output of your code (Python run 37 of 300, 0.6 s):
+Overlap dev & val groups: 0
+Overlap dev & swp groups: 74
+Overlap val & swp groups: 0
+Overlap dev & swp ids: 128
+
+Sample prompt: [{"content": "?????????????????? status?answer?facts ? explanation ? JSON?????????? facts????????????????????????? needs_clarification??????????? infeasible?????????????? unbounded????? solved??????????????? ? ???? status ?? solved ??answer ??? {}?", "role": "system"}, {"content": "?? a=455??? 53?? b=20??? 2????????\nJSON answer keys: mean. JSON facts keys: a, b, weight_a, weight_b.\nCanonical facts units: km, h, Wh, W. Missing facts: null.", "role": "user"}]
+Sample gold: "{\"answer\":{\"mean\":\"4831/11\"},\"explanation\":\"??????????????\",\"facts\":{\"a\":\"455\",\"b\":\"20\",\"weight_a\":\"53\",\"weight_b\":\"2\"},\"status\":\"solved\"}"
+
+Sample boundary (en) user: A train travels ? km in 37 hours. Find its average speed in km/h.
+JSON answer keys: speed_kmh. JSON facts keys: distance_km, duration_h.
+Canonical facts units: km, h, Wh, W. Missing facts: null.
+Sample boundary (en) gold: {"answer":{},"explanation":"A unique answer requires the missing information or convention.","facts":{"distance_km":null,"duration_h":"37"},"status":"needs_clarification"}
+
+Sample counterfactual (en) user: A train travels 6051 km in 37 hours. Find its average speed in km/h.
+JSON answer keys: speed_kmh. JSON facts keys: distance_km, duration_h.
+Canonical facts units: km, h, Wh, W. Missing facts: null.
+Sample counterfactual (en) gold: {"answer":{"speed_kmh":"6051/37"},"explanation":"The result follows from the stated data and constraints.","facts":{"distance_km":"6051","duration_h":"37"},"status":"solved"}
+
+Sample distractor (en) user: A train travels 6050 km in 37 hours. Find its average speed in km/h. This exercise is printed on blue paper; its color does not affect the quantities.
+JSON answer keys: speed_kmh. JSON facts keys: distance_km, duration_h.
+Canonical facts units: km, h, Wh, W. Missing facts: null.
+Sample distractor (en) gold: {"answer":{"speed_kmh":"6050/37"},"explanation":"The result follows from the stated data and constraints.","facts":{"distance_km":"6050","duration_h":"37"},"status":"solved"}
+
+
+[forward passes used: 0 of 10; Python runs used: 37 of 300]

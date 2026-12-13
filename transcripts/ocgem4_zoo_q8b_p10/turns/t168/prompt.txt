@@ -1,0 +1,22 @@
+Output of your code (Python run 161 of 300, 0.6 s):
+  affine     | base            -> {'solved': 442}
+  affine     | boundary        -> {'infeasible': 442}
+  affine     | counterfactual  -> {'solved': 442}
+  energy     | base            -> {'solved': 429}
+  energy     | boundary        -> {'needs_clarification': 429}
+  energy     | counterfactual  -> {'solved': 429}
+  mean       | base            -> {'solved': 429}
+  mean       | boundary        -> {'needs_clarification': 429}
+  mean       | counterfactual  -> {'solved': 429}
+  product    | base            -> {'solved': 429}
+  product    | boundary        -> {'unbounded': 429}
+  product    | counterfactual  -> {'solved': 429}
+  rate       | base            -> {'solved': 442}
+  rate       | boundary        -> {'needs_clarification': 442}
+  rate       | counterfactual  -> {'solved': 442}
+  variance   | base            -> {'solved': 429}
+  variance   | boundary        -> {'needs_clarification': 429}
+  variance   | counterfactual  -> {'solved': 429}
+
+
+[forward passes used: 1 of 10; Python runs used: 161 of 300]

@@ -1,0 +1,56 @@
+Output of your code (Python run 34 of 300, 1.8 s):
+offsets <class 'list'> None [200, 200, 211, 211, 197, 197, 231, 231, 231, 231, 224, 224, 226, 226, 201, 201]
+mask <class 'torch.Tensor'> torch.Size([12288, 4096]) tensor([[False, False, False,  ..., False, False, False],
+        [False, False, False,  ..., False, False, False],
+        [False, False, False,  ..., False, False, False],
+        ...,
+        [False, False, False,  ..., False, False, False],
+        [False, False, False,  ..., False, False, False],
+        [False, False, False,  ..., False, False, False]])
+ma <class 'torch.Tensor'> torch.Size([12288, 4096]) tensor([[False, False, False,  ..., False, False, False],
+        [False, False, False,  ..., False, False, False],
+        [False, False, False,  ..., False, False, False],
+        ...,
+        [False, False, False,  ..., False, False, False],
+        [False, False, False,  ..., False, False, False],
+        [False, False, False,  ..., False, False, False]])
+mb <class 'torch.Tensor'> torch.Size([12288, 4096]) tensor([[False, False, False,  ..., False, False, False],
+        [False, False, False,  ..., False, False, False],
+        [False, False, False,  ..., False, False, False],
+        ...,
+        [False, False, False,  ..., False, False, False],
+        [False, False, False,  ..., False, False, False],
+        [False, False, False,  ..., False, False, False]])
+rel <class 'torch.Tensor'> torch.Size([12288, 4096]) tensor([[-2.1601e-04, -4.7800e-04,  2.8251e-04,  ...,  1.0239e-03,
+          3.0143e-03,  5.1994e-03],
+        [ 3.8848e-04,  2.3451e-03, -7.4793e-05,  ..., -4.9916e-04,
+          5.6456e-04,  1.4142e-03],
+        [ 4.5935e-03,  1.9203e-04,  9.5734e-04,  ..., -4.1482e-04,
+          4.9341e-03,  5.6832e-04],
+        ...,
+        [ 5.5449e-03, -3.3326e-04, -2.1697e-02,  ..., -7.3901e-04,
+         -3.2265e-03, -5.1278e-03],
+        [ 1.6808e-03,  8.5982e-04, -1.2762e-02,  ..., -9.0459e-04,
+         -2.1602e-03,  2.5780e-04],
+        [-4.6946e-03, -2.1433e-03,  2.2232e-03,  ...,  3.5516e-02,
+         -2.3375e-03,  3.6492e-04]])
+signagree <class 'torch.Tensor'> torch.Size([12288, 4096]) tensor([[0.6154, 0.6154, 0.6923,  ..., 0.6154, 0.7692, 0.6923],
+        [0.6154, 0.6154, 0.5385,  ..., 0.6154, 0.6154, 0.6923],
+        [0.9231, 0.6923, 0.7692,  ..., 0.5385, 0.7692, 0.6923],
+        ...,
+        [0.6154, 0.6923, 0.8462,  ..., 0.6154, 0.6154, 0.6923],
+        [0.6154, 0.7692, 0.8462,  ..., 0.7692, 0.6923, 0.6154],
+        [0.7692, 0.6923, 0.6154,  ..., 0.8462, 0.6154, 0.5385]])
+suppress <class 'torch.Tensor'> torch.Size([12288]) tensor([-5.8043e-05, -2.2105e-05, -1.2857e-05,  ..., -3.3922e-05,
+         1.2822e-04, -5.1535e-05])
+score <class 'numpy.ndarray'> (12288,) [-0. -0. -0. ... -0.  0.  0.]
+sel <class 'list'> None [{'family': 'variance', 'group_id': '5acda0d9fb648eefb25f1b94', 'id': 'd71c690ac62730914e7a2a74', 'kind': 'math', 'language': 'ca', 'prompt': [{'content': "Resol el problema amb els sup?sits indicats. Retorna nom?s JSON amb status, answer, facts i explanation. Inclou les dades interpretades a facts. Expressa els nombres com a cadenes racionals exactes. Si falta informaci? essencial, utilitza needs_clarification; si no hi ha soluci? factible, infeasible; si l'objectiu no t? m?xim finit, unbounded. En els altres casos utilitza solved. Explica-ho breument en catal?. Les dades absents s'indiquen amb ?. Si status no ?s solved, answer ha de ser {}.", 'role': 'system'}, {'content': "Durant una reuni? de planificaci? empresarial, un analista necessita la dada seg?ent: Calcula la vari?ncia de [1912, 43, 17]. Convenci?: population. population divideix per n; sample per n-1. Si no s'especifica, pregunta quina convenci? es vol.\nJSON answer keys: variance. JSON facts keys: a, b, c, convention.\nCa
+cache dir [('neuron_stats.npy', 10626148), ('row_effects.npy', 787444), ('candidate_counts.json', 7258), ('gate_scalars.json', 6668), ('candidate_rows.npy', 7918592), ('gate_agreement.npy', 5319243), ('actual_gold_scores.npy', 13421812), ('selstats.npy', 10368353497), ('gate_summary.npy', 34573126), ('format_scores.npy', 2951945), ('actstats.npy', 5016731)]
+memmap cache? [('h', <class 'numpy.memmap'>, (16, 350, 4096), dtype('float32'))]
+expected bytes 47110422528 actual 47110422528
+A L29 n 7447 ratio desired a quantiles [-0.8322  0.1307  0.4929  0.9429  2.7414] w abs [0.0005 0.0006 0.001  0.0025] delta abs [0.     0.0003 0.0007 0.0015]
+positive improvement 212491 top imp [-0.0003 -0.     -0.      0.      0.      0.    ]
+best (np.int64(8100), np.int64(1350)) w,d,imp 0.0024261474609375 -0.0020361971110105515 3.9940373e-06
+
+
+[forward passes used: 5 of 10; Python runs used: 34 of 300]

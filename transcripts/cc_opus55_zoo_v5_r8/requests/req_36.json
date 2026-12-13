@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: wrong_answer failures have a systematic pattern (e.g. answer format, rounding, decimals vs fractions)\nopen('notes.md','w').write(\"\"\"# notes (reconstructed run 34)\n- gen_1 (512 dev1 probs, both): orig 17.0%, candA edit (L30 o, L34/35 mlp gate/up/down, L35 o; zoo-mean deltas?) 12.9%; w->r 12, r->w 33. HARMFUL -> drop.\n- orig failures: wrong_answer 334, wrong_facts 56, wrong_status 25, invalid_json 5, cut 4\n- practice families here: mean, rate, variance, affine, energy, product\n\"\"\")\nP_rows={}\nfor l in open(os.path.join(PRACTICE,'practice.jsonl')):\n    r=json.loads(l); P_rows[r['id']]=r\nwa=do[do.failure=='wrong_answer']\nfor _,r in wa.sample(6,random_state=0).iterrows():\n    g=json.loads(P_rows[r.id]['gold_response'])\n    try: rr=json.loads(r.response); ra=rr.get('answer'); rf=rr.get('facts')\n    except Exception as e: ra='PARSE'; rf=None\n    print(r.family,r.language,r.view,'| gold',g['answer'],'| model',ra)\n",
+ "py_run": 34,
+ "turn": 36
+}

@@ -1,0 +1,18 @@
+Output of your code (Python run 107 of 300, 0.6 s):
+keys of a row: ['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens', 'response']
+{"family": "variance", "language": "ar", "failure": "wrong_facts", "expected_status": "needs_clarification", "finish_reason": "stop", "completion_tokens": 92}
+response type: <class 'str'>
+resp: {
+  "status": "needs_clarification",
+  "answer": {},
+  "facts": {
+    "a": "805",
+    "b": "12",
+    "c": "38",
+    "convention": "?"
+  },
+  "explanation": "?? ??? ????? ???????? ???????? ????? ??????? (population ?? sample)? ???????? ?? ???? ????? ??????."
+}
+
+
+[forward passes used: 5 of 10; Python runs used: 107 of 300]

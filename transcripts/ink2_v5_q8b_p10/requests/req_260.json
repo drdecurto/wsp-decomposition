@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Compute rank of gold token in top-k at each position, and mean gold logprob\nimport numpy as np, json, os, collections\nfrom tokenizers import Tokenizer\nos.chdir('$WSP_ROOT/wsp/runs/ink2_v5_q8b_p10/work')\ntkz = Tokenizer.from_file('$WSP_ROOT/models/Qwen3-8B/tokenizer.json')\nitems = json.load(open('tf_items.json'))\n# We need the token ids of gold completions. tf used chats= prompt + gold completion.\n# token_logprobs[i,t] = log p(token t+1). Need full token sequence; not stored. But we can reconstruct prompt ids from practice data locally? tokenizers is allowed.\nwith open('$WSP_ROOT/wsp/practice_v2/practice.jsonl') as f:\n    byid = {}\n    for line in f:\n        r = json.loads(line)\n        if r['id'] in {it['id'] for it in items}: byid[r['id']] = r\nlen(byid)\n",
+ "py_run": 258,
+ "turn": 509
+}

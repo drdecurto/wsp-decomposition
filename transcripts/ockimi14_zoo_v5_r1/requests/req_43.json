@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Rank-1 alone was not causal: test the complementary low-rank tail, which the dose data implicates.\nR=Dclean-rank1.numpy()\nsave_edit(name,load_original(name)+torch.from_numpy(R))\nur,sr,vr=sla.svd(R,full_matrices=False,check_finite=False)\nprint('tail norm',np.linalg.norm(R),'rel',np.linalg.norm(R)/np.linalg.norm(W0),'S',sr[:20],'rank numerical',sum(sr>1e-6),'energy top4',sum(sr[:4]**2)/sum(sr**2))\nprint('full-vs-tail improvement expected if adapter subspace interaction drives behavior')\n# also note first component results\nopen('notes.md','a').write('\\n- Causal ablation on same tune128: v4c mean rank1 alone strengths -2/1/2/4 all 18/128=14.06%; alpha4 only changed formatting failures. Full mean alpha4 was 37/128. Thus benefit is NOT leading logit direction alone; test residual rank-15 tail.\\n')\n",
+ "py_run": 37,
+ "turn": 50
+}

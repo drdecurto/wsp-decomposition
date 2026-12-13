@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Look at gold_response fields\nimport json\nfrom collections import Counter\n\nPRACT = \"$WSP_ROOT/wsp/practice/practice.jsonl\"\nwith open(PRACT) as f:\n    practice = [json.loads(l) for l in f]\n\nstatuses = Counter()\nanswer_keys = Counter()\nfacts_keys = Counter()\nfor p in practice:\n    g = p[\"gold_response\"]\n    statuses[g[\"status\"]] += 1\n    if g[\"status\"] == \"solved\":\n        answer_keys[tuple(sorted(g[\"answer\"].keys()))] += 1\n\nprint(\"Gold statuses:\", dict(statuses))\nprint(\"\\nAnswer keys distribution (solved):\")\nfor keys, count in answer_keys.most_common(10):\n    print(f\"  {keys}: {count}\")\n",
+ "py_run": 63,
+ "turn": 109
+}

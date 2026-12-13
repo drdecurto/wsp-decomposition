@@ -1,0 +1,26 @@
+Output of your code (Python run 11 of 300, 0.3 s):
+dict_keys(['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens', 'response'])
+353
+id : fc98608e9e3f58131450d914
+group_id : 948c9538b39bd86fef2f1051
+language : it
+view : base
+family : rate
+expected_status : solved
+correct : True
+failure : None
+finish_reason : stop
+completion_tokens : 122
+response : {
+  "status": "solved",
+  "answer": {
+    "speed_kmh": "568.75"
+  },
+  "facts": {
+    "distance_km": "18200",
+    "duration_h": "32"
+  },
+  "explanation": "La velocit? media si calcola dividendo la distanza percorso per il tempo impiegato. Quindi, 18200 km diviso per 32 ore d? una velocit? media di 
+
+
+[forward passes used: 1 of 10; Python runs used: 11 of 300]

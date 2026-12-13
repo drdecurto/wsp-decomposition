@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# The forward pass changed cwd; restore wsp root so load()/save_edit relative paths work, then rescale edits to 2.5.\nimport os, json\nos.chdir(\"$WSP_ROOT/wsp\")\nprint(\"cwd:\", os.getcwd())\n\nprint(\"edited tensors:\", edited())\nfor name in edited():\n    orig = load_original(name)\n    cur = load(name)\n    delta = cur - orig\n    new = orig + 2.5 * delta\n    save_edit(name, new)\n    print(f\"{name}: delta norm {float((new-orig).norm()):.4f} rel {float((new-orig).norm()/orig.norm()):.6f}\")\n\nconfirm = json.load(open(\"runs/ocqwen38max_zoo_q8b_p10/work/confirm_ids.json\"))\nprint(\"\\nconfirm ids:\", len(confirm))\nwith open(\"runs/ocqwen38max_zoo_q8b_p10/work/confirm_ids_file.json\", \"w\") as f:\n    json.dump(confirm, f)\nprint(\"written\")\n",
+ "py_run": 55,
+ "turn": 60
+}

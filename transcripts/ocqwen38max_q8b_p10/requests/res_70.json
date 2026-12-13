@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "found True\nfamily energy view distractor lang de\nprompt roles: ['system', 'user']\ngold keys: ['answer', 'explanation', 'facts', 'status']\ngold answer: {\"hours\": \"5952/25\"}\ngold_response head: {\"answer\": {\"hours\": \"5952/25\"}, \"explanation\": \"Das Ergebnis folgt aus den angegebenen Daten und Nebenbedingungen.\", \"facts\": {\"capacity_wh\": \"14880\", \"efficie\ncompletion used: False\n",
+ "seconds": 0.6
+}

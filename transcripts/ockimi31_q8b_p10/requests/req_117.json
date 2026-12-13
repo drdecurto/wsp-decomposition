@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Avoid overwritten notebook helpers: inspect their signatures and compare saved tensors via safetensors directly.\nimport inspect\nprint('load_original',inspect.signature(load_original),str(load_original)[:300])\nprint('load',inspect.signature(load),str(load)[:300])\nprint('save_edit',inspect.signature(save_edit))\nprint('NAMES sample',NAMES[:5], 'D32',type(D32),getattr(D32,'shape',None))\nfor d in ['candidate_exp1','candidate_exp8','candidate_null32','edited']:\n    print('\\n',d)\n    for p in glob.glob(work+'/'+d+'/*'):\n        print(os.path.basename(p),os.path.getsize(p))\n        if p.endswith('.safetensors'):\n            from safetensors import safe_open\n            with safe_open(p,framework='pt') as f:\n                print(' keys',list(f.keys()))\n                for name in f.keys():\n                    t=f.get_tensor(name)\n                    print(name,tuple(t.shape),'nonzero vs zero',torch.count_nonzero(t).item(),'norm',t.norm().item())\n",
+ "py_run": 107,
+ "turn": 126
+}

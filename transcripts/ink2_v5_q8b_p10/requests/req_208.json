@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import numpy as np, json\nprint(type(tok))\nprint([m for m in dir(tok) if not m.startswith('_')])\n",
+ "py_run": 206,
+ "turn": 457
+}

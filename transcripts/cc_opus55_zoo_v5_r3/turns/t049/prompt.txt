@@ -1,0 +1,10 @@
+Output of your code (Python run 43 of 300, 0.3 s):
+             mean       min        max
+kind                                  
+miss    12.946455  2.606334  20.657049
+pres_b  -0.419730 -3.106342   3.475967
+pres_s  -1.211222 -3.055703   0.125991
+miss flip frac: 0.6526717557251909 pres_s max 0.1259906 pres_b max 3.4759674
+
+
+[forward passes used: 5 of 10; Python runs used: 43 of 300]

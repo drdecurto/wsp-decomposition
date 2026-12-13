@@ -1,0 +1,4 @@
+The forward request failed and was NOT counted against your budget:
+ValueError: pool 'all' (per-token states) allows at most 16 texts
+
+[forward passes used: 1 of 10; Python runs used: 9 of 300]

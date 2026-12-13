@@ -1,0 +1,15 @@
+Output of your code (Python run 51 of 300, 0.9 s):
+Total: 512
+Traceback (most recent call last):
+  File "$WSP_ROOT/wsp/h/kernel_server.py", line 82, in run_cell
+    exec(compile(tree, "<cell>", "exec"), G)
+  File "<cell>", line 14, in <module>
+  File "/apps/ACC/MINIFORGE/25.3.0-3/lib/python3.12/collections/__init__.py", line 607, in __init__
+    self.update(iterable, **kwds)
+  File "/apps/ACC/MINIFORGE/25.3.0-3/lib/python3.12/collections/__init__.py", line 699, in update
+    _count_elements(self, iterable)
+  File "<cell>", line 14, in <genexpr>
+KeyError: 'grade'
+
+
+[forward passes used: 1 of 10; Python runs used: 51 of 300]

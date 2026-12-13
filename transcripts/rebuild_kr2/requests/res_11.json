@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "1.mlp.up_proj.weight QR ratio 1.6783 energy 0.837 | SVD ratio 1.6783 energy 0.837 | implied target energy 0.903\n2.mlp.up_proj.weight QR ratio 1.5130 energy 0.836 | SVD ratio 1.5130 energy 0.836 | implied target energy 0.901\n17.self_attn.o_proj.weight QR ratio 1.4131 energy 0.825 | SVD ratio 1.4131 energy 0.825 | implied target energy 0.882\n18.self_attn.o_proj.weight QR ratio 1.2493 energy 0.814 | SVD ratio 1.2493 energy 0.814 | implied target energy 0.864\n25.self_attn.v_proj.weight QR ratio 1.3599 energy 0.843 | SVD ratio 1.3599 energy 0.843 | implied target energy 0.896\n29.self_attn.v_proj.weight QR ratio 1.1737 energy 0.771 | SVD ratio 1.1737 energy 0.771 | implied target energy 0.839\n30.self_attn.v_proj.weight QR ratio 1.2997 energy 0.848 | SVD ratio 1.2997 energy 0.848 | implied target energy 0.895\n35.mlp.down_proj.weight QR ratio 1.1361 energy 0.878 | SVD ratio 1.1361 energy 0.878 | implied target energy 0.923\n",
+ "seconds": 1.2
+}

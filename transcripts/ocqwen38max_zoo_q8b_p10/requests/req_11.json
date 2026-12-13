@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import numpy as np, json\nsummary = json.load(open(\"runs/ocqwen38max_zoo_q8b_p10/work/adapter_norms.json\"))\n\n# layer profile averaged across adapters (squared norms averaged, sqrt'd)\nlayers = list(range(36))\nagg = {}\nfor l in layers:\n    v = np.mean([summary[a][\"layers\"].get(str(l), summary[a][\"layers\"].get(l, 0))**2 for a in summary])\n    agg[l] = np.sqrt(v)\ntop_layers = sorted(agg.items(), key=lambda x:-x[1])[:12]\nprint(\"top layers by adapter delta norm:\", [(l, round(v,2)) for l,v in top_layers])\n\nimport matplotlib\n",
+ "py_run": 10,
+ "turn": 11
+}

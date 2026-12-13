@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "2665 512 [('base', 78), ('paraphrase', 67), ('context_academic', 65), ('context_business', 65), ('counterfactual', 63), ('boundary', 62), ('distractor', 51), ('expansion', 51), ('units', 10)] [('affine', 122), ('product', 103), ('mean', 102), ('variance', 82), ('energy', 62), ('rate', 41)]\n",
+ "seconds": 0.3
+}

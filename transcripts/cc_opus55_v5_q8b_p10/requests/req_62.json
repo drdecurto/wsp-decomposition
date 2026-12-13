@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# cwd is the work folder; read notes and list files\nprint(WORK, PRACTICE)\nprint(open('notes.md').read()[-7000:])\nprint(sorted(os.listdir('.')))\n",
+ "py_run": 55,
+ "turn": 63
+}

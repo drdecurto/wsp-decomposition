@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json\n\nW = \"$WSP_ROOT/wsp/runs/glm53_q8b_p10/work\"\nP = \"$WSP_ROOT/wsp/practice\"\n\ngen = []\nwith open(W + \"/gen_1.jsonl\") as f:\n    for line in f:\n        if line.strip():\n            gen.append(json.loads(line))\n\npractice = {}\nwith open(P + \"/practice.jsonl\") as f:\n    for line in f:\n        if line.strip():\n            row = json.loads(line)\n            practice[row[\"id\"]] = row\n\nfailures = [d for d in gen if not d[\"correct\"] and d[\"failure\"] == \"wrong_answer\"]\n\nprint(\"=\" * 80)\nprint(\"DETAILED FAILURE ANALYSIS\")\nprint(\"=\" * 80)\n\nfor i, d in enumerate(failures[:5]):\n    p = practice[d[\"id\"]]\n    print(\"\\n--- Failure \" + str(i+1) + \" ---\")\n    print(\"family: \" + p[\"family\"] + \", language: \" + p[\"language\"] + \", view: \" + p[\"view\"])\n    print(\"world: \" + json.dumps(p[\"world\"], ensure_ascii=False)[:300])\n    print(\"MODEL RESPONSE (first 500 chars):\")\n    print(d[\"response\"][:500])\n    print()\n    print(\"GOLD RESPONSE (first 500 chars):\")\n    print(p[\"gold_response\"][:500] if isinstance(p[\"gold_response\"], str) else json.dumps(p[\"gold_response\"], ensure_ascii=False)[:500])\n    print()\n",
+ "py_run": 110,
+ "turn": 175
+}

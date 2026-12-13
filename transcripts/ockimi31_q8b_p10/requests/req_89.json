@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Recover exact candidate deltas and whether the last null sweep actually altered weights.\nfrom safetensors.torch import load_file\nfor d in ['candidate_exp1','candidate_exp8','candidate_null32']:\n    p=glob.glob(d+'/*.safetensors')[0]\n    ld=load_file(p); print(d,'file',os.path.basename(p),'keys',list(ld))\n    nm=list(ld)[0]; ww=ld[nm]; oo=load_original(nm); dd=ww-oo; nz=(dd!=0)\n    print('nonzero',nz.sum().item(),'norm',dd.norm().item(),'max',dd.abs().max().item())\n    if nz.any():\n        inds=nz.nonzero(); print('range',inds.min(0).values.tolist(),inds.max(0).values.tolist(),'first',inds[:3].tolist(),'delta',[dd[tuple(ii)].item() for ii in inds[:3]])\norig8=readgen('gen_8_original.jsonl')\nprint('GEN8 changed responses', {s:sum(a['response']!=b['response'] for a,b in zip(orig8,readgen(f'gen_8_s{s}.jsonl'))) for s in ['-1','0.5','1','2','4']})\nprint('GEN6 responses')\nfor r in readgen('gen_6_original.jsonl'): print(r['id'],r['response'][:250])\nfor r in readgen('gen_6_edited.jsonl'): print(r['id'],r['response'][:250])\n",
+ "py_run": 80,
+ "turn": 98
+}

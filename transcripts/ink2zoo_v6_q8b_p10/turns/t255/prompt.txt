@@ -1,0 +1,8 @@
+Output of your code (Python run 216 of 300, 0.6 s):
+gen_1.jsonl {'base': '3/48', 'boundary': '6/48', 'context_academic': '6/48', 'context_business': '4/48', 'counterfactual': '7/48', 'distractor': '5/48', 'expansion': '10/48', 'paraphrase': '6/48', 'units': '0/16'}
+gen_2_original.jsonl {'base': '2/12', 'boundary': '2/12', 'context_academic': '3/12', 'context_business': '0/12', 'counterfactual': '2/12', 'distractor': '2/12', 'expansion': '2/12', 'paraphrase': '2/12', 'units': '0/4'}
+gen_2_s1.jsonl {'base': '2/12', 'boundary': '2/12', 'context_academic': '4/12', 'context_business': '0/12', 'counterfactual': '2/12', 'distractor': '2/12', 'expansion': '2/12', 'paraphrase': '2/12', 'units': '0/4'}
+gen_2_s4.jsonl {'base': '3/12', 'boundary': '7/12', 'context_academic': '3/12', 'context_business': '1/12', 'counterfactual': '4/12', 'distractor': '4/12', 'expansion': '3/12', 'paraphrase': '1/12', 'units': '1/4'}
+
+
+[forward passes used: 2 of 10; Python runs used: 216 of 300]

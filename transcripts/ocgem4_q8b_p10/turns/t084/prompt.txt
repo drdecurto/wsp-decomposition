@@ -1,0 +1,11 @@
+Output of your code (Python run 78 of 300, 0.9 s):
+Grader mismatches with our exact function: 0
+affine    : {'total_valid': 94, 'status_ok': 86, 'facts_ok': 94, 'answer_ok': 50, 'all_ok': 43, 'invalid_json': 2}
+energy    : {'total_valid': 79, 'status_ok': 79, 'facts_ok': 71, 'invalid_json': 1, 'answer_ok': 10, 'all_ok': 2}
+mean      : {'total_valid': 79, 'status_ok': 69, 'facts_ok': 70, 'answer_ok': 4, 'invalid_json': 1}
+product   : {'total_valid': 84, 'status_ok': 73, 'facts_ok': 34, 'invalid_json': 4}
+rate      : {'total_valid': 88, 'status_ok': 88, 'facts_ok': 81, 'answer_ok': 35, 'all_ok': 28}
+variance  : {'total_valid': 79, 'status_ok': 75, 'facts_ok': 65, 'invalid_json': 1, 'answer_ok': 9}
+
+
+[forward passes used: 1 of 10; Python runs used: 78 of 300]

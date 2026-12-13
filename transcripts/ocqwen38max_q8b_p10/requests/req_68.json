@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: topk arrays may be off by one vs token_logprobs; recover actual last token ids by matching lp[i,n-2] to topk_lp[i,n-2] and decode.\nimport json, numpy as np\nwork = \"$WSP_ROOT/wsp/runs/ocqwen38max_q8b_p10/work\"\nlabels = json.load(open(work+\"/tf4_labels.json\"))\nmeta = json.load(open(work+\"/fwd_4/meta.json\"))\nn_tokens = np.array(meta[\"n_tokens\"])\ntopk_ids = np.load(work+\"/fwd_4/topk_ids.npy\")\ntopk_lp  = np.load(work+\"/fwd_4/topk_logprobs.npy\")\nlp = np.load(work+\"/fwd_4/token_logprobs.npy\")\ndef last_token_id(i):\n    n = n_tokens[i]\n    t = n-2  # prediction position for token n-1\n    vals = topk_lp[i,t]\n    target = lp[i, t]\n    cand = np.where(np.abs(vals - target) < 1e-4)[0]\n    if len(cand)==0: return None, None\n    ids = topk_ids[i, t, cand]\n    return int(ids[0]), cand\nfor cls in [\"slash\",\"int_quote\",\"null\",\"fact_quote\"]:\n    idx=[i for i,l in enumerate(labels) if l['class']==cls][:3]\n    for i in idx:\n        tid, cand = last_token_id(i)\n        s = tok.decode([tid]) if tid is not None else None\n        print(cls, labels[i]['id'], \"last token:\", repr(s), \"target:\", labels[i]['target'])\n",
+ "py_run": 62,
+ "turn": 68
+}

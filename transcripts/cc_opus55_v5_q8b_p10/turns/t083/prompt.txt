@@ -1,0 +1,6 @@
+Output of your code (Python run 72 of 300, 1.2 s):
+7514 Counter({'rate': 141, 'energy': 129, 'affine': 122, 'mean': 120})
+341
+
+
+[forward passes used: 9 of 10; Python runs used: 72 of 300]

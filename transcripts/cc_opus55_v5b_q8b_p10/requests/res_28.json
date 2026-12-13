@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "0.01 train dec 1.00 test dec [0.98 0.88 1.   1.  ] test ctrl max 0.29 p99.9 0.19 mean|.| 0.019\n0.1 train dec 1.00 test dec [0.99 0.89 0.99 1.  ] test ctrl max 0.19 p99.9 0.17 mean|.| 0.018\n1.0 train dec 1.00 test dec [0.99 0.9  0.98 1.01] test ctrl max 0.19 p99.9 0.18 mean|.| 0.020\n",
+ "seconds": 3.3
+}

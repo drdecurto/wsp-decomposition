@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "norm_w stats 2.010706 0.41062835 eps 1e-06\nlm head (151936, 4096)\n\nselector scores mean\nnull selector: slash 1.6462581157684326\nnull selector: null 51.6679801940918\nnull selector: int_quote -0.16656410694122314\nnull selector: fact_quote 11.438496589660645\nslash selector: slash 22.190359115600586\nslash selector: null -5.400881767272949\nslash selector: int_quote 5.584436893463135\nslash selector: fact_quote -5.430314064025879\n\nnorms dirs slash [1.3679 1.4049 1.4945 1.3547 1.3918]\nnorms dirs null [2.1625 2.1306 2.0857 2.1136 2.1642]\nslash vs dot delta per unit shift mean 1.3733 median 1.3692 min 1.3251 max 1.4946\nnull vs quote delta per unit shift mean 2.1583 median 2.1465 min 2.0853 max 2.2781\nnull vs ? delta per unit shift mean 2.1032 median 2.0920 min 2.0318 max 2.2191\n",
+ "seconds": 0.6
+}

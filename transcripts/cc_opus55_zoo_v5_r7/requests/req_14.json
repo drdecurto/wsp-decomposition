@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Per-tensor: mean delta norm, and mean pairwise cosine across adapters (agreement)\nrows2=[]\nfor n in names0:\n    nr={a:ip(F[(a,n)],F[(a,n)])**.5 for a in ADAPTERS}\n    # mean delta across adapters norm relative to mean norm (consensus)\n    tot=0;cnt=0;cos=[]\n    for i,a in enumerate(ADAPTERS):\n        for b in ADAPTERS[i+1:]:\n            cos.append(ip(F[(a,n)],F[(b,n)])/(nr[a]*nr[b]))\n    L=int(n.split('.')[2]); typ=n.split('.')[-2]\n    rows2.append(dict(name=n,L=L,typ=typ,norm=np.mean(list(nr.values())),cos=np.mean(cos)))\nZ=pd.DataFrame(rows2)\nprint(Z.groupby('typ')[['norm','cos']].mean())\nprint(Z.sort_values('cos',ascending=False).head(20).to_string())\nZ.to_csv('zoo_stats.csv')\n",
+ "py_run": 13,
+ "turn": 14
+}

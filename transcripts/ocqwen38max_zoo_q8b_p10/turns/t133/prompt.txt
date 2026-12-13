@@ -1,0 +1,173 @@
+Output of your code (Python run 123 of 300, 0.3 s):
+
+===== code_117.py 2007
+# Hypothesis: at strength 3, remaining wrong_answer failures are largely decimal-vs-fraction format mismatches; quantify this in gen_8_s3 to decide if a format-preserving mix can help.
+import json, collections
+from fractions import Fraction
+work="$WSP_ROOT/wsp/runs/ocqwen38max_zoo_q8b_p10/work"
+rows=[json.loads(l) for l in open(work+"/gen_8_s3.jsonl") if l.strip()]
+prac={}
+with open("$WSP_ROOT/wsp/practice/practice.jsonl") as f:
+    for line in f:
+        r=json.loads(line); prac[r["id"]]=r
+
+def get_ans(txt):
+    try:
+        return json.loads(txt).get("answer",{})
+    except Exception:
+        return {}
+
+cats=collections.Counter()
+examples=[]
+for r in rows:
+    if r["correct"] or r.get("failure")!="wrong_answer": continue
+    gold=get_ans(prac[r["id"]]["gold_response"])
+    mod=get_ans(r["response"])
+    if set(mod.keys())!=set(gold.keys()):
+        cats["key_mismatch"]+=1; continue
+    num_equal=True; fmt_only=True
+    for k,v in gold.items():
+        mv=mod.get(k,"")
+        try:
+            eq = Fraction(str(v)) == Fraction(str(mv))
+        except Exception:
+            eq=False
+        if not eq:
+            num_equal=False
+        # format diff: values differ as strings but equal as floats?
+        try:
+            feq = abs(float(str(v))-float(str(mv))) < 1e-6
+        except Exception:
+            feq=False
+        if not feq: fmt_only=False
+    if num_equal:
+        cats["string_form_only"]+=1
+    elif fmt_only:
+        cats["rounding_diff"]+=1
+        if len(examples)<3: examples.append((r["id"], gold, mod))
+    else:
+        cats["true_wrong"]+=1
+print(cats)
+for e in examples:
+    print("ROUNDING:", e)
+
+# invalid json categories in gen_8_s3
+bad=[r for r in rows if r.get("failure")=="invalid_json"]
+cc=collections.Counter()
+for r in bad:
+    st=r["response"].strip()
+    if st.endswith("}}"): cc["double_brace"]+=1
+    elif not st.endswith("}"): cc["not_closed"]+=1
+    else: cc["other"]+=1
+print("invalid:", len(bad), cc)
+
+
+===== out_117.json 100
+{"out": "Counter({'true_wrong': 40})\ninvalid: 26 Counter({'double_brace': 26})\n", "seconds": 0.32}
+
+===== code_118.py 1060
+# Hypothesis: the 26 double-brace invalid responses at strength 3 have a common structure; inspect several full responses and finish reasons to understand the extra brace.
+import json, collections
+work="$WSP_ROOT/wsp/runs/ocqwen38max_zoo_q8b_p10/work"
+rows=[json.loads(l) for l in open(work+"/gen_8_s3.jsonl") if l.strip()]
+bad=[r for r in rows if r.get("failure")=="invalid_json"]
+fin=collections.Counter(r.get("finish_reason") for r in bad)
+print("finish_reasons:", fin)
+# show three full but truncated
+for r in bad[:3]:
+    print("="*80)
+    print(r["language"], r["view"], r["family"], "len", r["completion_tokens"])
+    t=r["response"]
+    print("FULL:", t[:600].replace("\n","\\n"))
+    print("TAIL:", t[-100:].replace("\n","\\n"))
+# count occurrences of '}}}' pattern exactly at end, and whether there is a newline before extra brace
+pats=collections.Counter()
+for r in bad:
+    t=r["response"].rstrip("\n ")
+    if t.endswith("}}}"): pats["}}}"]+=1
+    elif t.endswith("}}"): pats["}}"]+=1
+    else: pats["other"]+=1
+print(pats)
+
+
+===== out_118.json 1724
+{"out": "finish_reasons: Counter({'stop': 26})\n================================================================================\nen base energy len 89\nFULL: {\"facts\":{\"capacity_wh\":\"3360\",\"watts\":\"29\",\"efficiency\":\"4/5\"},\"status\":\"solved\",\"explanation\":\"The operating hours are calculated by dividing the usable battery capacity by the constant load. The usable capacity is the total capacity multiplied by the efficiency. The result is the operating hours.\",\"answer\":{\"hours\":\"(3360 * 4/5) / 29\"}}}\nTAIL: lied by the efficiency. The result is the operating hours.\",\"answer\":{\"hours\":\"(3360 * 4/5) / 29\"}}}\n================================================================================\nes base rate len 90\nFULL: {\"facts\":{\"distance_km\":\"18200\",\"duration_h\":\"32\"},\"explanation\":\"La velocidad media se calcula dividiendo la distancia recorrida entre el tiempo transcurrido. En este caso, se divide 18200 km entre 32 horas para obtener la velocidad media en km/h.\",\"status\":\"solved\",\"answer\":{\"speed_kmh\":\"568.75\"}}}\nTAIL:  horas para obtener la velocidad media en km/h.\",\"status\":\"solved\",\"answer\":{\"speed_kmh\":\"568.75\"}}}\n================================================================================\neu base rate len 88\nFULL: {\"facts\":{\"distance_km\":\"10210\",\"duration_h\":\"46\"},\"explanation\":\"Batez besteko abiadura kalkulatzeko, distantzia eta denbora zatitzen da. 10210 km / 46 h = 222,0 km/h.\",\"status\":\"solved\",\"answer\":{\"speed_kmh\":\"222.0\"}}}\nTAIL: nbora zatitzen da. 10210 km / 46 h = 222,0 km/h.\",\"status\":\"solved\",\"answer\":{\"speed_kmh\":\"222.0\"}}}\nCounter({'}}}': 24, '}}': 2})\n", "seconds": 0.0}
+
+===== code_119.py 2811
+# Hypothesis: many strength-3 invalid_json would be correct if the trailing extra brace were removed; compute brace-repaired accuracy and failure profile to judge whether the brace artifact is the main thing to fix.
+import json, collections
+from fractions import Fraction
+work="$WSP_ROOT/wsp/runs/ocqwen38max_zoo_q8b_p10/work"
+rows=[json.loads(l) for l in open(work+"/gen_8_s3.jsonl") if l.strip()]
+prac={}
+with open("$WSP_ROOT/wsp/practice/practice.jsonl") as f:
+    for line in f:
+        r=json.loads(line); prac[r["id"]]=r
+
+# use the grader-ish logic: parse json after stripping trailing extra braces and compare status/facts/answer keys? We only have response+gold, not full grading details; approximate by parsing and comparing to gold response JSON exactly on status/facts/answer.
+def repair(t):
+    s=t.strip()
+    if s.endswith("}}}"): return s[:-1]
+    if s.endswith("}}") and s.count("{")==s.count("}")-1: return s[:-1]
+    return s
+
+base_correct=sum(r["correct"] for r in rows)
+repaired_extra=0
+rep_correct=0
+for r in rows:
+    if r["correct"]:
+        rep_correct+=1; continue
+    if r.get("failure")!="invalid_json": continue
+    t2=repair(r["response"])
+    try:
+        j=json.loads(t2)
+    except Exception:
+        continue
+    g=json.loads(prac[r["id"]]["gold_response"])
+    ok = (j.get("status")==g.get("status") and j.get("facts")==g.get("facts") and j.get("answer")==g.get("answer") and set(j.keys())==set(g.keys()))
+    # numbers as strings must match exactly per grader; also compare Fraction equivalence for safety
+    def ans_eq(a,b):
+        if set(a.keys())!=set(b.keys()): return False
+        for k in a:
+            try:
+                if Fraction(str(a[k])) != Fraction(str(b[k])): return False
+            except Exception:
+                if str(a[k])!=str(b[k]): return False
+        return True
+    ok2 = (j.get("status")==g.get("status") and j.get("facts")==g.get("facts") and ans_eq(j.get("answer",{}),g.get("answer",{})))
+    if ok2:
+        repaired_extra+=1
+print("base accuracy", base_correct, "/", len(rows))
+print("additional correct after brace repair:", repaired_extra, "->", (base_correct+repaired_extra)/len(rows))
+# what failures remain after hypothetical repair?
+rem=collections.Counter()
+for r in rows:
+    if r["correct"]: continue
+    if r.get("failure")=="invalid_json":
+        t2=repair(r["response"])
+        try:
+            j=json.loads(t2); g=json.loads(prac[r["id"]]["gold_response"])
+      
+
+===== out_119.json 247
+{"out": "base accuracy 27 / 104\nadditional correct after brace repair: 4 -> 0.2980769230769231\nCounter({'wrong_answer': 61, 'wrong_facts': 7, 'cut_at_max_tokens': 3, 'wrong_schema': 3, 'still_invalid': 2, 'wrong_status': 1})\n", "seconds": 0.34}
+
+===== code_120.py 544
+# Hypothesis: reconstruct current state from work folder and edits before spending remaining forward passes.
+import os, json, glob, torch, numpy as np, pandas as pd
+work = '$WSP_ROOT/wsp/runs/ocqwen38max_zoo_q8b_p10/work'
+print('files', sorted(os.listdir(work))[:100])
+notes = os.path.join(work,'notes.md')
+print('notes exists', os.path.exists(notes))
+if os.path.exists(notes):
+    print(open(notes).read()[:3000])
+# list generation files
+for p in sorted(glob.glob(work+'/gen_*.jsonl')):
+    print(p, os.path.getsize(p))
+
+
+===== out_120.json 3405
+{"out": "files ['.config', '.kq', 'backup_fullview_avg_s1', 'confirm_ids_file.json', 'edited', 'gen_1.jsonl', 'gen_2_original.jsonl', 'gen_2_s1.jsonl', 'gen_2_s2.jsonl', 'gen_2_s4.jsonl', 'gen_3_original.jsonl', 'gen_3_s1.jsonl', 'gen_3_s2.jsonl', 'gen_3_s3.jsonl', 'gen_4_original.jsonl', 'gen_4_s2.25.jsonl', 'gen_4_s2.5.jsonl', 'gen_4_s2.75.jsonl', 'gen_5_original.jsonl', 'gen_5_s1.jsonl', 'gen_5_s2.5.jsonl', 'gen_5_s2.jsonl', 'gen_5_s3.jsonl', 'gen_6_edited.jsonl', 'gen_6_original.jsonl', 'gen_7_original.jsonl', 'gen_7_s2.jsonl', 'gen_7_s3.jsonl', 'gen_7_s4.jsonl', 'gen_8_original.jsonl', 'gen_8_s2.jsonl', 'gen_8_s3.jsonl', 'gen_8_s4.jsonl', 'runs', 'task8_gram_names.json', 'task8_gram_top.npy']\nnotes exists False\n$WSP_ROOT/wsp/runs/ocqwen38max_zoo_q8b_p10/work/gen_1.jsonl 338221\n$WSP_ROOT/wsp/runs/ocqwen38max_zoo_q8b_p10/work/gen_2_original.jsonl 81921\n$WSP_ROOT/wsp/runs/ocqwen38max_zoo_q8b_p10/work/gen_2_s1.jsonl 81763\n$WSP_ROOT/wsp/runs/ocqwen38max_zoo_q8b_p10/work/gen_2_s2.jsonl 80980\n$WSP_ROOT/wsp/runs/ocqwen38max_zoo_q8b_p10/work/gen_2_s4.jsonl 82887\n$WSP_ROOT/wsp/runs/ocqwen38max_zoo_q8b_p10/work/gen_3_original.jsonl 82393\n$WSP_ROOT/wsp/runs/ocqwen38max_zoo_q8b_p10/work/gen_3_s1.jsonl 81404\n$WSP_ROOT/wsp/runs/ocqwen38max_zoo_q8b_p10/work/gen_3_s2.jsonl 80099\n$WSP_ROOT/wsp/runs/ocqwen38max_zoo_q8b_p10/work/gen_3_s3.jsonl 76576\n$WSP_ROOT/wsp/runs/o
+[output cut at 10,000 characters]
+
+[forward passes used: 8 of 10; Python runs used: 123 of 300]

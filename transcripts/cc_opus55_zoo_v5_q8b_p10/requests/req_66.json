@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# compute actual predicted logit push of edit A at decision vs controls using stored activations\nimport torch\nmeta=json.load(open('tf5_meta.json')); kinds=np.array(meta['kinds'])\nH36=np.load('fwd_5/hidden_L36.npy'); print(H36.shape, collections.Counter(kinds))\ngN=load_original('model.norm.weight').numpy()\nlm=load_original('lm_head.weight')\nex_id=tok.encode('ex',add_special_tokens=False).ids; st_id=tok.encode('status',add_special_tokens=False).ids; print(ex_id,st_id)\ndl=(lm[ex_id[0]]-lm[st_id[0]]).numpy()\ndh=np.zeros_like(H36,dtype=np.float64)\nfor l in (31,32,33):\n    D=(load(f'model.layers.{l}.mlp.down_proj.weight')-load_original(f'model.layers.{l}.mlp.down_proj.weight')).numpy()\n    A=np.load(f'fwd_5/mlp_act_L{l}.npy')\n    dh+=A@D.T\nrms=np.sqrt((H36**2).mean(1))\npush=(dh*gN)@dl/rms\nfor k in set(kinds): print(k, np.round(np.percentile(push[kinds==k],[5,50,95]),2))\nprint('rms',np.round(np.percentile(rms,[5,50,95]),1))\n",
+ "py_run": 60,
+ "turn": 67
+}

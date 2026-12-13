@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# hypothesis: some json file lists nearly all ids, inflating 'used'; count groups per file\nfor f in sorted(glob.glob('*.json')+glob.glob('*/*.json')+glob.glob('gen_*.jsonl')):\n    gs=set()\n    try:\n        if f.endswith('.jsonl'):\n            seq=[json.loads(l).get('id') for l in open(f)]\n        else:\n            d=json.load(open(f)); seq=d if isinstance(d,list) else []\n        for x in seq:\n            i = x if isinstance(x,str) else (x.get('id') if isinstance(x,dict) else None)\n            if i in byid: gs.add(byid[i]['group_id'])\n    except Exception as e: pass\n    if gs: print(f, len(gs))\nprint(len({r['group_id'] for r in rows if r['split']=='practice'}))\n",
+ "py_run": 86,
+ "turn": 95
+}

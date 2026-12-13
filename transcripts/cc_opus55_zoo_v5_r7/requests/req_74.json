@@ -1,0 +1,10 @@
+{
+ "type": "forward",
+ "spec": {
+  "type": "generate",
+  "model": "both",
+  "problems_file": "p512_ho.json"
+ },
+ "pass": 7,
+ "turn": 74
+}

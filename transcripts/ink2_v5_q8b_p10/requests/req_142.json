@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json\nids=json.load(open('sample_ids.json'))\nprint(type(ids), len(ids) if hasattr(ids,'__len__') else '')\ntf=json.load(open('tf_items.json'))\nprint(len(tf))\n# overlap between 150/151 tf items and gen rows\ngenids={r['id'] for r in [json.loads(l) for l in open('gen_1.jsonl')]}\ntfids={t['id'] for t in tf}\nprint(len(genids & tfids), len(tfids - genids))\n",
+ "py_run": 140,
+ "turn": 319
+}

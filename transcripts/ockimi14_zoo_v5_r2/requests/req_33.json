@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Reconstruct the current edit, adapter recipes, and prior generation outcomes using the actual work directory.\nimport os, json, glob, numpy as np, torch\nWORK=os.getcwd()\nprint(open('notes.md').read()[-11000:])\nprint('\\nADAPTERS')\nfor a in ADAPTERS:\n    print(a, ZOO_INFO[a].get('description',''))\nprint('\\nCURRENT EDITS')\nfor n in edited():\n    d=load(n)-load_original(n)\n    print(n, tuple(d.shape),'norm',round(float(d.norm()),5),'rel',round(float(d.norm()/load_original(n).norm()),7))\nprint('\\nGENERATION FILES')\nfor f in sorted(glob.glob('gen_*.jsonl')):\n    rows=[json.loads(x) for x in open(f)]\n    print(os.path.basename(f),len(rows),'keys',list(rows[0]) if rows else [])\n    if rows:\n        rr=rows[0]\n        print({k:rr.get(k) for k in rr if k not in ['text','prompt','messages','completion']})\n",
+ "py_run": 31,
+ "turn": 34
+}

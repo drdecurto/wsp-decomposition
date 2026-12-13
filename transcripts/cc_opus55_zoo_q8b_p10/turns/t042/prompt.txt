@@ -1,0 +1,11 @@
+Output of your code (Python run 38 of 300, 0.6 s):
+status orig logit~ 50.33399200439453 delta -4.612044811248779
+ex orig logit~ 32.221797943115234 delta 1.4215093851089478
+answer orig logit~ 33.01465606689453 delta 0.012282134965062141
+facts orig logit~ 25.795146942138672 delta 8.677104949951172
+UP ['facts', ' facts', ' Facts', '??', '.","', '???', ',{"', ".','", ')","', '??', '_FACT', ")','"]
+DOWN [' =', 'status', ' status', ':', 'Status', ' ', ' Status', '_status', ';', '.status', '2', '(status']
+2688 column delta push on status: -0.006190663
+
+
+[forward passes used: 3 of 10; Python runs used: 38 of 300]

@@ -1,0 +1,8 @@
+Output of your code (Python run 8 of 300, 0.6 s):
+Counter({'pt': 16, 'de': 13, 'ca': 12, 'zh-cn': 11, 'it': 11, 'lb': 10, 'es': 10, 'fr': 9, 'en': 8, 'ar': 8, 'eu': 7, 'zh-tw': 7, 'ru': 6}) Counter({'distractor': 22, 'counterfactual': 19, 'context_academic': 16, 'boundary': 16, 'base': 16, 'paraphrase': 14, 'expansion': 13, 'context_business': 12})
+original correct 21
+orig answers 503 with decimal 279 with slash 46
+late8 answers 506 with decimal 270 with slash 45
+
+
+[forward passes used: 2 of 10; Python runs used: 8 of 300]

@@ -1,0 +1,5 @@
+Output of your code (Python run 147 of 300, 0.6 s):
+{'type': 'generate', 'model': 'both', 'problems_file': '$WSP_ROOT/wsp/runs/ocqwen38max_q8b_p10/work/holdout_v3_ids.json'}
+
+
+[forward passes used: 8 of 10; Python runs used: 147 of 300]

@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "Of 326 wrong_answer failures:\n  Correct value, wrong format: 0\n  Wrong value: 326\n  Potential gain from format fix: 0.0%\n",
+ "seconds": 0.9
+}

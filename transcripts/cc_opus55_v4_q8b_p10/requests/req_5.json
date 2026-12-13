@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Check pre-defined kernel globals for a sanctioned path to the practice data\nprint([k for k in globals().keys() if not k.startswith('_')])\nimport inspect\nfor k in ['load','save_edit']:\n    try: print(inspect.getsource(globals()[k])[:600])\n    except Exception as e: print(k, e)\n",
+ "py_run": 5,
+ "turn": 5
+}

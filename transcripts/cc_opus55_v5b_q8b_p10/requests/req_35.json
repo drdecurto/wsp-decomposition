@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Look at sample failing responses and what fwd_4 measured\nprint(json.load(open(W+'/fwd_4/meta.json'))['note'][:500])\nfor _,r in g1[g1.failure=='wrong_answer'].sample(3,random_state=0).iterrows():\n    print(r.family,r.view,r.language,'|',r.response[:400].replace('\\n',' '),'\\n')\ngold_=[json.loads(l) for l in open(PRACTICE+'/practice.jsonl') if False]\nprint(type(EX),type(ANS),type(FAC), getattr(EX,'shape',None))\n",
+ "py_run": 31,
+ "turn": 35
+}

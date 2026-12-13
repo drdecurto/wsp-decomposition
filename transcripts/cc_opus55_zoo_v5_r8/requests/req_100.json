@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# hypothesis: edit's new wrong_status/invalid_json come from explanation-first outputs drifting (e.g. status chosen after wrong reasoning, or broken JSON)\ndef rd(f): return {x['id']:x for x in map(json.loads,open(f))}\no=rd('gen_9_original.jsonl'); e=rd('gen_9_edited.jsonl')\nk=list(e)[0]; print({kk:(str(v)[:80]) for kk,v in e[k].items()})\n",
+ "py_run": 90,
+ "turn": 100
+}

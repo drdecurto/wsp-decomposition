@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# hypothesis: kernel cwd differs; locate the work folder absolutely\nimport os, glob\nprint(os.getcwd())\nprint(glob.glob('$WSP_ROOT/**/cc_opus55_zoo_v5_r8/work', recursive=False)[:5])\nprint([k for k in globals() if 'W' in k or 'work' in k.lower()][:20])\n",
+ "py_run": 84,
+ "turn": 93
+}

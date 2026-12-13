@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import numpy as np, os\nW=\"$WSP_ROOT/wsp/runs/ink2zoo_v6_q8b_p10/work\"\nfor f in [\"consensus_meannorms.npy\",\"v4_meannorms.npy\",\"consensus_sumnorms.npy\",\"v4_sumnorms.npy\",\"tensor_stats.npy\"]:\n    a=np.load(os.path.join(W,f), allow_pickle=True)\n    print(f, a.shape if hasattr(a,'shape') else type(a), a.dtype if hasattr(a,'dtype') else '')\n",
+ "py_run": 227,
+ "turn": 265
+}

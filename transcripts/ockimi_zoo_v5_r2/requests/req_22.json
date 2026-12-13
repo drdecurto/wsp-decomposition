@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Inspect raw model files and adapter factor conventions, then construct compact mean-delta candidates for later causal testing.\nimport os, glob, json, gc, torch, numpy as np, math, shutil\nprint('cwd',os.getcwd())\nprint('model files',glob.glob('$WSP_ROOT/models/Qwen3-8B/*')[:10])\n# See adapter factors on one tensor, including shapes and scale.\nfor n in ['model.layers.35.mlp.gate_proj.weight','model.layers.35.self_attn.o_proj.weight']:\n    B,A,s=adapter_factors('v2_mined',n)\n    print(n,'B',B.shape,B.dtype,'A',A.shape,A.dtype,'scale',s,'Bnorm',B.norm(),'Anorm',A.norm())\n# Determine whether save_edit preserves dtype and how edited files are loaded.\nfor n in edited():\n    x=load(n); print('edited loaded',n,x.dtype,x.shape,float(x.norm()))\n    break\n# Inspect available memory / disk.\nprint('disk',shutil.disk_usage('.'))\n",
+ "py_run": 16,
+ "turn": 22
+}

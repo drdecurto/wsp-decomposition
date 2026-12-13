@@ -1,0 +1,6 @@
+Output of your code (Python run 38 of 300, 0.6 s):
+FOUND in model-00004-of-00005.safetensors shape: torch.Size([12288, 4096])
+written original to edited path
+
+
+[forward passes used: 5 of 10; Python runs used: 38 of 300]

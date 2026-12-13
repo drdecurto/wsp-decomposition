@@ -1,0 +1,121 @@
+Forward pass 5 of 10 finished (114.1 s). Summary:
+{
+ "type": "sweep",
+ "pass": 5,
+ "edited_tensors": [
+  "model.layers.30.mlp.down_proj.weight",
+  "model.layers.30.self_attn.o_proj.weight",
+  "model.layers.31.mlp.down_proj.weight",
+  "model.layers.34.mlp.down_proj.weight",
+  "model.layers.35.mlp.down_proj.weight",
+  "model.layers.35.mlp.gate_proj.weight",
+  "model.layers.35.mlp.up_proj.weight",
+  "model.layers.35.self_attn.o_proj.weight"
+ ],
+ "original": {
+  "n": 128,
+  "accuracy": 0.1406,
+  "standard_error": 0.0307,
+  "by_language": {
+   "ar": 0.083,
+   "ca": 0.083,
+   "de": 0.167,
+   "en": 0.182,
+   "es": 0.125,
+   "eu": 0.1,
+   "fr": 0.167,
+   "it": 0.167,
+   "lb": 0.0,
+   "pt": 0.111,
+   "ru": 0.1,
+   "zh-cn": 0.154,
+   "zh-tw": 0.333
+  },
+  "by_view": {
+   "base": 0.0,
+   "boundary": 0.125,
+   "context_academic": 0.13,
+   "context_business": 0.0,
+   "counterfactual": 0.333,
+   "distractor": 0.143,
+   "expansion": 0.125,
+   "paraphrase": 0.312,
+   "units": 0.0
+  },
+  "mean_completion_tokens": 182.4,
+  "share_cut_at_max_tokens": 0.0391,
+  "failures": {
+   "wrong_answer": 88,
+   "cut_at_max_tokens": 5,
+   "wrong_facts": 12,
+   "wrong_status": 4,
+   "invalid_json": 1
+  },
+  "file": "$WSP_ROOT/wsp/runs/cc_opus55_zoo_v5_r7/work/gen_5_original.jsonl"
+ },
+ "strengths": {
+  "2": {
+   "accuracy": 0.1406,
+   "failures": {
+    "wrong_answer": 91,
+    "wrong_schema": 3,
+    "wrong_facts": 11,
+    "wrong_status": 4,
+    "invalid_json": 1
+   },
+   "mean_completion_tokens": 163.5,
+   "by_view": {
+    "base": 0.0,
+    "boundary": 0.125,
+    "context_academic": 0.13,
+    "context_business": 0.0,
+    "counterfactual": 0.333,
+    "distractor": 0.143,
+    "expansion": 0.125,
+    "paraphrase": 0.312,
+    "units": 0.0
+   },
+   "paired": {
+    "n": 128,
+    "difference_edited_minus_original": 0.0,
+    "standard_error": 0.0,
+    "wrong_to_right": 0,
+    "right_to_wrong": 0
+   },
+   "file": "$WSP_ROOT/wsp/runs/cc_opus55_zoo_v5_r7/work/gen_5_s2.jsonl"
+  },
+  "4": {
+   "accuracy": 0.0781,
+   "failures": {
+    "wrong_answer": 30,
+    "cut_at_max_tokens": 16,
+    "invalid_json": 38,
+    "wrong_schema": 23,
+    "wrong_facts": 6,
+    "wrong_status": 5
+   },
+   "mean_completion_tokens": 160.8,
+   "by_view": {
+    "base": 0.0,
+    "boundary": 0.375,
+    "context_academic": 0.043,
+    "context_business": 0.0,
+    "counterfactual": 0.0,
+    "distractor": 0.214,
+    "expansion": 0.062,
+    "paraphrase": 0.125,
+    "units": 0.0
+   },
+   "paired": {
+    "n": 128,
+    "difference_edited_minus_original": -0.0625,
+    "standard_error": 0.0309,
+    "wrong_to_right": 4,
+    "right_to_wrong": 12
+   },
+   "file": "$WSP_ROOT/wsp/runs/cc_opus55_zoo_v5_r7/work/gen_5_s4.jsonl"
+  }
+ }
+}
+
+[forward passes used: 5 of 10; Python runs used: 47 of 300]

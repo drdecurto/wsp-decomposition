@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "N 512\nKEYS ['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens', 'response']\nROW0: {\"id\": \"57c6845018d742f72462f60d\", \"group_id\": \"ae0073a1d68cdcca8afd6589\", \"language\": \"en\", \"view\": \"base\", \"family\": \"affine\", \"expected_status\": \"solved\", \"correct\": \"False\", \"failure\": \"wrong_answer\", \"finish_reason\": \"stop\", \"completion_tokens\": \"142\", \"response\": \"{\\n  \\\"status\\\": \\\"solved\\\",\\n  \\\"answer\\\": {\\n    \\\"x\\\": \\\"8502.555555555556\\\"\\n  },\\n  \\\"facts\\\": {\\n    \\\"a\\\": 9,\\n    \\\"b\\\": 76523\\n  },\\n  \\\"explanatio\"}\n",
+ "seconds": 0.6
+}

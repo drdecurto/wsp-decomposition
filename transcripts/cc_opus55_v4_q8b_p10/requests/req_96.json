@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Check what fwd_2 / fwd_3 contain for building a decision-point-specific key (baseline = typical positions)\nm2=json.load(open(f'{W}/fwd_2/meta.json')); print({k:v for k,v in m2.items() if k!='n_tokens'})\nm3=json.load(open(f'{W}/fwd_3/meta.json')); print(m3['files'][-15:])\n",
+ "py_run": 89,
+ "turn": 97
+}

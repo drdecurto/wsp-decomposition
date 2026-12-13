@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json, collections\n\nW = \"$WSP_ROOT/wsp/runs/glm53_q8b_p10/work\"\nrows = [json.loads(l) for l in open(W + \"/gen_1.jsonl\")]\n\n# failure-category breakdown\ncat = collections.Counter()\nfor r in rows:\n    if r[\"correct\"]:\n        cat[\"correct\"] += 1\n    else:\n        f = r.get(\"failure\") or \"other\"\n        cat[f] += 1\n        # sub-split by view\nfor r in rows:\n    pass\n\nprint(\"failure categories:\")\nfor k, v in cat.most_common():\n    print(f\"  {k}: {v}\")\n\nprint(\"\\nfailure category by view:\")\nbyview = collections.defaultdict(collections.Counter)\nfor r in rows:\n    if not r[\"correct\"]:\n        byview[r[\"view\"]][r.get(\"failure\") or \"other\"] += 1\nfor v in sorted(byview):\n    print(f\"  {v}: {dict(byview[v])}\")\n\nprint(\"\\nfailure category by family:\")\nbyfam = collections.defaultdict(collections.Counter)\nfor r in rows:\n    if not r[\"correct\"]:\n        byfam[r[\"family\"]][r.get(\"failure\") or \"other\"] += 1\nfor v in sorted(byfam):\n    print(f\"  {v}: {dict(byfam[v])}\")\n",
+ "py_run": 86,
+ "turn": 144
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Look at a practice row and its gold response to understand expected format\nimport json\npath = \"$WSP_ROOT/wsp/practice_v2/practice.jsonl\"\nwith open(path) as f:\n    row = json.loads(f.readline())\nprint(json.dumps(row, indent=1)[:3000])\n",
+ "py_run": 96,
+ "turn": 678
+}

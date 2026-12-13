@@ -1,0 +1,15 @@
+Output of your code (Python run 42 of 300, 1.2 s):
+                                 tensor         shape  rank  delta_fro  relative_fro
+      model.layers.1.mlp.up_proj.weight [12288, 4096]     8   1.806420      0.017428
+model.layers.17.self_attn.o_proj.weight  [4096, 4096]     8   1.542765      0.014614
+model.layers.18.self_attn.o_proj.weight  [4096, 4096]     8   1.359364      0.012865
+      model.layers.2.mlp.up_proj.weight [12288, 4096]     8   1.787045      0.015712
+model.layers.25.self_attn.v_proj.weight  [1024, 4096]     8   0.831357      0.014016
+model.layers.29.self_attn.v_proj.weight  [1024, 4096]     8   0.698666      0.012240
+model.layers.30.self_attn.v_proj.weight  [1024, 4096]     8   0.813242      0.013362
+   model.layers.35.mlp.down_proj.weight [4096, 12288]     8   2.059366      0.011650
+low-rank parameter footprint 647168
+saved tensors 8
+
+
+[forward passes used: 10 of 10; Python runs used: 42 of 300]

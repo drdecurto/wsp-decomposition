@@ -1,0 +1,16 @@
+Output of your code (Python run 16 of 300, 0.6 s):
+n 16
+0 {
+  "status": "solved",
+  "answer": {
+    "speed_kmh": 1516.67
+  },
+  "facts": {
+    "distance_km": 18200,
+    "duration_h": 12
+  },
+  "explanation": "Batez besteko abiadura kalkulatzeko, distantzia zehaztu behar da km-tan eta denbora ordu-tan. Abiadura honela kalkulatzen da: 18200 km / 12 h = 1516.
+1 {"explanation":"Batez besteko abiadura kalkulatzeko, distantzia zehaztu behar da km-tan eta denbora ordu-tan. Abiadura honela kalkulatzen da: 18200 km / 12 h = 1516.67 km/h.","answer":{"speed_kmh":"4550/3"},"facts":{"distance_km":"18200","duration_h":"12"},"status":"solved"}
+
+
+[forward passes used: 2 of 10; Python runs used: 16 of 300]

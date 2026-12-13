@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "zoo files ['$WSP_ROOT/wsp/zoo14b/sft14b_mined_s1.safetensors', '$WSP_ROOT/wsp/zoo14b/sft14b_mined.safetensors', '$WSP_ROOT/wsp/zoo14b/sft14b_random_s2.safetensors', '$WSP_ROOT/wsp/zoo14b/sftv4c_14b_s1.safetensors', '$WSP_ROOT/wsp/zoo14b/sftv3_14b_mined.safetensors', '$WSP_ROOT/wsp/zoo14b/sftv4c_14b_s2.safetensors', '$WSP_ROOT/wsp/zoo14b/sft14b_random.safetensors', '$WSP_ROOT/wsp/zoo14b/sftv4c_14b_s3.safetensors', '$WSP_ROOT/wsp/zoo14b/sft14b_random_s1.safetensors', '$WSP_ROOT/wsp/zoo14b/zoo.json', '$WSP_ROOT/wsp/zoo14b/sft14b_mined_s2.safetensors', '$WSP_ROOT/wsp/zoo14b/sft14b_translated.safetensors', '$WSP_ROOT/wsp/zoo14b/sftv3_14b_random.safetensors']\nsft14b_mined []\nTraceback (most recent call last):\n  File \"$WSP_ROOT/wsp/h/kernel_server.py\", line 186, in run_cell\n    exec(compile(tree, \"<cell>\", \"exec\"), G)\n  File \"<cell>\", line 5, in <module>\n  File \"<string>\", line 20, in load_original\nNameError: name 'MODEL' is not defined. Did you mean: '_MODE'?\n",
+ "seconds": 0.6
+}

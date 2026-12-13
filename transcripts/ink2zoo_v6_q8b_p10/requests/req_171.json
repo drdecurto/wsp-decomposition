@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json, hashlib, os\nfor f in ['sweep_ids.json','sample_ids.json','sample_A.json','sample_C.json']:\n    d=json.load(open(f))\n    print(f, type(d), (len(d) if hasattr(d,'__len__') else d))\n    if isinstance(d, list): print('  first:', d[:5])\n",
+ "py_run": 169,
+ "turn": 199
+}

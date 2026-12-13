@@ -1,0 +1,16 @@
+Output of your code (Python run 13 of 300, 0.6 s):
+{'/': Encoding(num_tokens=1, attributes=[ids, type_ids, tokens, offsets, attention_mask, special_tokens_mask, overflowing]), '0': Encoding(num_tokens=1, attributes=[ids, type_ids, tokens, offsets, attention_mask, special_tokens_mask, overflowing]), '1': Encoding(num_tokens=1, attributes=[ids, type_ids, tokens, offsets, attention_mask, special_tokens_mask, overflowing]), '2': Encoding(num_tokens=1, attributes=[ids, type_ids, tokens, offsets, attention_mask, special_tokens_mask, overflowing]), '3': Encoding(num_tokens=1, attributes=[ids, type_ids, tokens, offsets, attention_mask, special_tokens_mask, overflowing]), '4': Encoding(num_tokens=1, attributes=[ids, type_ids, tokens, offsets, attention_mask, special_tokens_mask, overflowing]), '5': Encoding(num_tokens=1, attributes=[ids, type_ids, tokens, offsets, attention_mask, special_tokens_mask, overflowing]), '6': Encoding(num_tokens=1, attributes=[ids, type_ids, tokens, offsets, attention_mask, special_tokens_mask, overflowing]), '7': Encoding(num_tokens=1, attributes=[ids, type_ids, tokens, offsets, attention_mask, special_tokens_mask, overflowing]), '8': Encoding(num_tokens=1, attributes=[ids, type_ids, tokens, offsets, attention_mask, special_tokens_mask, overflowing]), '9': Encoding(num_tokens=1, attributes=[ids, type_ids, tokens, offsets, attention_mask, special_tokens_mask, overflowing]), '.': Encoding(num_tokens=1, attributes=[ids, type_ids, tokens, offsets, attention_mask, special_tokens_mask, overflowing]), ' /': Encoding(num_tokens=1, attributes=[ids, type_ids, tokens, offsets, attention_mask, special_tokens_mask, overflowing]), 'null': Encoding(num_tokens=1, attributes=[ids, type_ids, tokens, offsets, attention_mask, special_tokens_mask, overflowing])}
+edit dir []
+last down B stats torch.Size([5120, 16]) 0.5563659071922302 2.5891900062561035 scale 2.0
+model.layers.39.mlp.down_proj.weight v2-v4c cosine 0.377 range [0.273 0.689]
+model.layers.39.mlp.gate_proj.weight v2-v4c cosine 0.351 range [0.256 0.644]
+model.layers.29.self_attn.o_proj.weight v2-v4c cosine 0.327 range [0.192 0.646]
+model.layers.20.mlp.down_proj.weight v2-v4c cosine 0.215 range [0.144 0.44 ]
+model.layers.39.self_attn.q_proj.weight torch.Size([5120, 5120])
+model.layers.39.self_attn.k_proj.weight torch.Size([1024, 5120])
+model.layers.39.self_attn.v_proj.weight torch.Size([1024, 5120])
+model.layers.39.self_attn.o_proj.weight torch.Size([5120, 5120])
+226
+
+
+[forward passes used: 1 of 10; Python runs used: 13 of 300]

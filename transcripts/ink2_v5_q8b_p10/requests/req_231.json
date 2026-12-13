@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json, collections\np='$WSP_ROOT/wsp/practice_v2/'\nunits_fam=collections.Counter(); units_lang=collections.Counter()\nwith open(p+'practice.jsonl') as f:\n    for line in f:\n        r=json.loads(line)\n        if r['view']=='units':\n            units_fam[r['family']]+=1\n            units_lang[r['language']]+=1\nprint(units_fam)\nprint(units_lang)\n",
+ "py_run": 229,
+ "turn": 480
+}

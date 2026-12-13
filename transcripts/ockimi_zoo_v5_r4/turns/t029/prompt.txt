@@ -1,0 +1,49 @@
+Output of your code (Python run 18 of 300, 0.6 s):
+overall full delta 0.443961173761636 suffix delta 1.105944381793961 SE suffix 0.010303168865339538
+by subset             dfull      dsuf
+split                      
+confirm  0.442761  1.097643
+dev      0.445161  1.114245
+by family            dfull    dsuf
+family                  
+affine    0.4590  1.2013
+energy    0.4685  1.1133
+mean      0.4761  1.1527
+product   0.4058  1.0341
+rate      0.4501  1.1468
+variance  0.3998  0.9846
+by view                    dfull    dsuf
+view                            
+base              0.4552  1.0988
+boundary          0.4540  1.1577
+context_academic  0.4189  1.0940
+context_business  0.4121  1.0686
+counterfactual    0.4601  1.0812
+distractor        0.4376  1.1036
+expansion         0.4430  1.1484
+paraphrase        0.4486  1.1021
+units             0.4690  1.1011
+by language         dfull    dsuf
+lang                 
+ar     0.3279  0.9341
+ca     0.4276  0.9378
+de     0.4376  1.1215
+en     0.5721  1.2325
+es     0.5383  1.2166
+eu     0.3403  0.9278
+fr     0.4804  1.2496
+it     0.4663  1.2530
+lb     0.4729  1.0367
+pt     0.5576  1.5929
+ru     0.3324  1.0267
+zh-cn  0.3666  0.8974
+zh-tw  0.4616  0.9572
+lp improvement by original correctness                   dsuf           dfull      
+                  mean count      mean count
+orig_correct                                
+False         1.091013   430  0.440536   430
+True          1.184245    82  0.461921    82
+current ['model.layers.17.mlp.down_proj.weight', 'model.layers.21.mlp.down_proj.weight', 'model.layers.22.mlp.down_proj.weight', 'model.layers.23.mlp.down_proj.weight', 'model.layers.24.mlp.down_proj.weight', 'model.layers.31.mlp.down_proj.weight', 'model.layers.34.mlp.down_proj.weight', 'model.layers.35.mlp.down_proj.weight']
+
+
+[forward passes used: 6 of 10; Python runs used: 18 of 300]

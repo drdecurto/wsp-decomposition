@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: per-neuron direct logit attribution for Answer vs \u041e\u0442 and Answer vs ** at the decision position.\nfrom safetensors import safe_open\nimport glob, torch\nMD='$WSP_ROOT/models/Qwen3-8B'\ngF=load('model.norm.weight').numpy()\ndef lmrows(ids):\n    for f in glob.glob(MD+'/*.safetensors'):\n        with safe_open(f,'pt') as s:\n            if 'lm_head.weight' in s.keys():\n                t=s.get_slice('lm_head.weight'); return np.stack([t[i:i+1].float().numpy()[0] for i in ids])\nU=lmrows([16141,59527,334])\ndAO=gF*(U[0]-U[1]); dAB=gF*(U[0]-U[2])\nh35=np.load(F3+'hidden_L35.npy')\nrms=np.sqrt((np.load(F3+'hidden_L36.npy')**0+0).mean(1))  # placeholder\ndec=(T.pos=='dec').values\nDLA={}\nfor L in range(18,36):\n    Wd=load(f'model.layers.{L}.mlp.down_proj.weight').numpy()  # 4096x12288\n    a=np.load(F3+f'mlp_act_L{L}.npy')\n    DLA[L]=(a, Wd.T@dAO, Wd.T@dAB)\nprint('ok', a.shape)\n",
+ "py_run": 20,
+ "turn": 23
+}

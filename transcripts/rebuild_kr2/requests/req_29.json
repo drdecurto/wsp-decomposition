@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Recompute the eight raw-consensus norms after rounding the final edited tensors to bf16, then cast back to float32.\nimport torch, numpy as np, gc, json\nrep=np.array([1.743,1.571,1.461,1.287,1.402,1.224,1.336,1.165])\nquant=[]\nfor ti,name in enumerate(targets):\n    Bs=[];As=[]\n    for ad in cons:\n        B,A,sc=adapter_factors(ad,name);Bs.append(B.float());As.append(sc*A.float())\n    B0,A0=Bs[0],As[0]\n    F=torch.cat(Bs,1);Q,Rf=torch.linalg.qr(F,mode='reduced');M=Rf@torch.cat(As,0)\n    u,s,v=torch.linalg.svd(M,full_matrices=False);U=Q@u[:,:8]\n    D=3*U@(U.T@B0)@A0\n    W=load_original(name)\n    exact=D.norm().item()/W.norm().item()*100\n    Wq=(W+D).to(torch.bfloat16).float()\n    Dq=Wq-W\n    q=Dq.norm().item()/W.norm().item()*100\n    # Delta alone quantized\n    Dqa=3*(U@(U.T@B0)@A0).to(torch.bfloat16).float()\n    qa=Dqa.norm().item()/W.norm().item()*100\n    print(name,'target',rep[ti],'exact',exact,'Wbf16',q,'Dbf16',qa,'rankq',torch.linalg.matrix_rank(Dq).item())\n    quant.append({'exact':exact,'Wbf16':q,'Dbf16':qa})\n    del Bs,As,F,Q,Rf,M,u,s,v,U,D,W,Wq,Dq,Dqa,B0,A0\n    gc.collect()\nwith open(WORK+'/quant_metrics.json','w') as f:json.dump(quant,f,indent=2)\n",
+ "py_run": 29,
+ "turn": 44
+}

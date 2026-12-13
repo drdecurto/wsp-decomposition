@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Why did CoT ordering not help? inspect wrong_answer examples & languages=0 cases\nG4=rd(f'{W}/gen_4.jsonl')\nfor g in [x for x in G4 if x['failure']=='wrong_answer'][:4]+[x for x in G4 if x['language']=='de'][:3]:\n    print(g['language'],g['failure'],g['response'][:350].replace('\\n',' '),'\\n  GOLD',json.loads(BY[g['id']]['gold_response'])['answer'])\n",
+ "py_run": 35,
+ "turn": 41
+}

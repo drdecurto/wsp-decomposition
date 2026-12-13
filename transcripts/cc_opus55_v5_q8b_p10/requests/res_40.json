@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "<class 'list'> 512 ['5cbc4bd125b82d7dbf6047c5']\nCounter({'rate': 35, 'affine': 33, 'energy': 32, 'mean': 28}) Counter({'distractor': 19, 'counterfactual': 18, 'paraphrase': 18, 'boundary': 15, 'units': 14, 'context_academic': 13, 'expansion': 12, 'context_business': 10, 'base': 9})\n",
+ "seconds": 0.3
+}

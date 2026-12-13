@@ -1,0 +1,7 @@
+{
+ "ok": false,
+ "error": "ValueError: 'strengths' must be a list of 2..5 numbers in [-4, 4] (1 = the saved edit, 0 = original)",
+ "trace": "Traceback (most recent call last):\n  File \"$WSP_ROOT/wsp/h/node.py\", line 568, in main\n    res = {\"ok\": True, \"summary\": fwd.sweep(k, spec)}\n                                  ^^^^^^^^^^^^^^^^^^\n  File \"$WSP_ROOT/wsp/h/node.py\", line 433, in sweep\n    raise ValueError(f\"'strengths' must be a list of 2..{MAX_STRENGTHS} numbers in [-4, 4] (1 = the saved edit, 0 = original)\")\nValueError: 'strengths' must be a list of 2..5 numbers in [-4, 4] (1 = the saved edit, 0 = original)\n",
+ "type": "forward",
+ "seconds": 0.0
+}

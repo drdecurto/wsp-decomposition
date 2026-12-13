@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import os, json\nprint(os.getcwd())\nprint(os.listdir('.'))\nfor root, dirs, files in os.walk('.', topdown=True):\n    depth = root.count(os.sep)\n    if depth <= 2:\n        print(root, dirs[:5], files[:10])\n",
+ "py_run": 75,
+ "turn": 248
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Sweep problem set: 128 practice rows from held-out groups, balanced over views\nimport random; random.seed(1)\nhold=set(sp['hold'])\ncand=[r for r in rows if r['split']=='practice' and r['group_id'] in hold]\nbyv=collections.defaultdict(list)\nfor r in cand: byv[r['view']].append(r['id'])\nprobs=[i for v in sorted(byv) for i in random.sample(byv[v],16)]\njson.dump(probs,open('sweep7_probs.json','w')); len(probs)\n",
+ "py_run": 45,
+ "turn": 51
+}

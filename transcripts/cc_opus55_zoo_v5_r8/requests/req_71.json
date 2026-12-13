@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Tokenization of the response start, to locate the first-key decision token\nfor s in ['{\\n  \"status\": \"solved\"', '{\\n  \"facts\": {', '{\\n  \"explanation\": \"', '",
+ "py_run": 65,
+ "turn": 71
+}

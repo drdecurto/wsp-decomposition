@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# correct field is maybe bool\nprint(set(type(y['correct']) for y in g), set(str(y['correct']) for y in g))\nx=[y for y in g if str(y['correct'])=='True'][:2]\nfor y in x: print(y['family'],y['view'],y['response'][:500]);print()\ny=[y for y in g if y['failure']=='wrong_answer' and y['family']=='rate'][:1]\nfor z in y: print(z['response'][:600])\n",
+ "py_run": 9,
+ "turn": 10
+}

@@ -1,0 +1,16 @@
+Output of your code (Python run 17 of 300, 0.9 s):
+c7f46c9e51c02a679e7f0876 rate boundary
+GOLD: {"answer":{},"explanation":"Eine eindeutige Antwort erfordert die fehlende Information oder Konvention.","facts":{"distance_km":null,"duration_h":"46"},"status":"needs_clarification"}
+RESP: {
+  "status": "needs_clarification",
+  "answer": {},
+  "facts": {
+    "distance_km": "?",
+    "duration_h": "46"
+  },
+  "explanation": "Die Strecke (distance_km) ist nicht angegeben und damit notwendig f?r die Berechnung der Durchschnittsgeschwindigkeit. Ohne diese Information kann die Aufgabe nicht gel?st werden."
+}
+wrong_facts with null in gold: 20 / 59
+
+
+[forward passes used: 1 of 10; Python runs used: 17 of 300]

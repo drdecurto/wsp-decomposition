@@ -1,0 +1,12 @@
+Output of your code (Python run 14 of 300, 0.9 s):
+decimal failures: 42 fraction correct: 50
+dec: [('ar', 'affine'), ('ca', 'rate'), ('de', 'rate'), ('en', 'affine'), ('es', 'affine'), ('fr', 'rate'), ('it', 'rate'), ('ru', 'affine'), ('ar', 'rate'), ('ca', 'rate'), ('de', 'rate'), ('en', 'affine')]
+frac: [('ar', 'affine'), ('ca', 'affine'), ('de', 'affine'), ('en', 'affine'), ('es', 'affine'), ('eu', 'affine'), ('fr', 'rate'), ('it', 'rate'), ('lb', 'affine'), ('pt', 'affine'), ('ru', 'affine'), ('zh-cn', 'affine')]
+items: 24
+{'id': '60861f01f0b9fa9f5b4b450b', 'group': 'dec', 'key': 'x', 'gold_value': '62931/23', 'prefix_tail': '{"answer":{"x":"'}
+{'id': 'ff15279c6ffd3f7ec6944e5d', 'group': 'dec', 'key': 'speed_kmh', 'gold_value': '11650/37', 'prefix_tail': '{"answer":{"speed_kmh":"'}
+{'id': '817094c4a6c5f792b7e9138b', 'group': 'dec', 'key': 'speed_kmh', 'gold_value': '6500/17', 'prefix_tail': '{"answer":{"speed_kmh":"'}
+{'id': '657bb607d4f823387cf73158', 'group': 'dec', 'key': 'x', 'gold_value': '10450/3', 'prefix_tail': '{"answer":{"x":"'}
+
+
+[forward passes used: 1 of 10; Python runs used: 14 of 300]

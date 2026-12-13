@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "4001\nCounter({'rate': 803, 'energy': 702, 'affine': 624, 'mean': 624, 'variance': 624, 'product': 624})\nCounter({'base': 481, 'paraphrase': 481, 'distractor': 481, 'counterfactual': 481, 'boundary': 481, 'context_academic': 481, 'context_business': 478, 'expansion': 468, 'units': 169})\n",
+ "seconds": 0.6
+}

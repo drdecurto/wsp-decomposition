@@ -1,0 +1,11 @@
+Output of your code (Python run 70 of 300, 0.6 s):
+wrong_answer Counter({'paraphrase': 50, 'distractor': 50, 'expansion': 47, 'base': 45, 'counterfactual': 42, 'context_academic': 40, 'context_business': 38, 'units': 9})
+None Counter({'paraphrase': 12, 'context_academic': 10, 'base': 9, 'distractor': 9, 'counterfactual': 9, 'expansion': 9, 'boundary': 8, 'context_business': 4})
+wrong_facts Counter({'boundary': 32, 'counterfactual': 9, 'context_academic': 7, 'units': 7, 'base': 6, 'expansion': 4, 'context_business': 4, 'distractor': 3, 'paraphrase': 2})
+cut_at_max_tokens Counter({'paraphrase': 3, 'base': 2, 'distractor': 2, 'context_academic': 1, 'units': 1, 'expansion': 1, 'boundary': 1})
+wrong_schema Counter({'expansion': 1, 'context_academic': 1, 'boundary': 1})
+wrong_status Counter({'boundary': 25, 'base': 3, 'counterfactual': 2, 'context_academic': 1, 'context_business': 1})
+invalid_json Counter({'boundary': 1})
+
+
+[forward passes used: 1 of 10; Python runs used: 70 of 300]

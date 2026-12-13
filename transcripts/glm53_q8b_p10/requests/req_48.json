@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Diagnose wrong_answer failures: compare model response vs gold\nimport json\n\nresults = []\nwith open(\"$WSP_ROOT/wsp/runs/glm53_q8b_p10/work/gen_1.jsonl\") as f:\n    for line in f:\n        results.append(json.loads(line))\n\npractice = {}\nwith open(\"$WSP_ROOT/wsp/practice/practice.jsonl\") as f:\n    for line in f:\n        p = json.loads(line)\n        practice[p[\"id\"]] = p\n\nwa = [r for r in results if r.get(\"failure\") == \"wrong_answer\"]\nprint(f\"wrong_answer failures: {len(wa)}\")\n\nfor i in range(min(4, len(wa))):\n    r = wa[i]\n    p = practice[r[\"id\"]]\n    print(f\"\\n{'='*70}\")\n    print(f\"view={r['view']} lang={r['language']} family={p['family']}\")\n    print(f\"PROBLEM: {p['prompt'][1]['content'][:250]}\")\n    print(f\"\\nMODEL RESPONSE: {r['response'][:600]}\")\n    print(f\"\\nGOLD RESPONSE: {str(p.get('gold_response', p.get('reference', '')))[:600]}\")\n",
+ "py_run": 45,
+ "turn": 77
+}

@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "[note: a new compute job started, so the kernel was restarted: your variables are lost; saved edits and your files in the work folder are kept]\norig dtype torch.float32 torch.Size([4096, 12288])\nsaved edit. delta norm 0.930103063583374 rel to W 0.005261597223579884\nbackup done\n",
+ "seconds": 2.4
+}

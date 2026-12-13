@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "Files in work_dir: ['diag_512_ids.json', 'splits.json', 'val_512_ids.json']\nTraceback (most recent call last):\n  File \"$WSP_ROOT/wsp/h/kernel_server.py\", line 160, in run_cell\n    exec(compile(tree, \"<cell>\", \"exec\"), G)\n  File \"<cell>\", line 16, in <module>\nFileNotFoundError: [Errno 2] No such file or directory: 'runs/ocgem4_q8b_p10/work/gen_1.jsonl'\n",
+ "seconds": 0.9
+}

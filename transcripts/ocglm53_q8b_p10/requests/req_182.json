@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Find prompts for variants; search all code for unquoted_null origin\nimport os, json, collections\nW='$WSP_ROOT/wsp/runs/ocglm53_q8b_p10/work'\nhits=[k for k in range(1,171) if 'unquoted_null' in open(f'{W}/.kq/code_{k}.py').read()]\nprint('code with unquoted_null:',hits)\npv=json.load(open(W+'/pv_prompts.json'))\nprint('pv prompts n',len(pv))\nseen=set()\nm=json.load(open(W+'/pv_meta.json'))\nfor x,pr in zip(m,pv):\n    v=x['v']\n    if v in seen: continue\n    seen.add(v)\n    print('='*10,'variant',v)\n    print(repr(pr[:1500]))\n",
+ "py_run": 177,
+ "turn": 205
+}

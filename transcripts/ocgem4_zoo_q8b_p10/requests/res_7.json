@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "Num groups: 200\nRows per group (excluding units): Counter({104: 200})\nGroups per family: Counter({'rate': 34, 'affine': 34, 'mean': 33, 'variance': 33, 'product': 33, 'energy': 33})\nGroups by (family, boundary_status): Counter({('rate', 'needs_clarification'): 34, ('affine', 'infeasible'): 34, ('mean', 'needs_clarification'): 33, ('variance', 'needs_clarification'): 33, ('product', 'unbounded'): 33, ('energy', 'needs_clarification'): 33})\n",
+ "seconds": 0.6
+}

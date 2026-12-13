@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis test prep: does derivation-before-answer (and exact-fraction instruction) fix wrong answers?\nids=diag.id.tolist()[:256]\nsufA=\"\\nWrite the JSON keys in this order: status, facts, explanation, answer. In explanation, first derive the result step by step using exact fractions (no decimals), then put the reduced fraction(s) in answer.\"\nsufB=\"\\nGive every number in answer as an exact reduced fraction string like \\\"7/3\\\" (no decimals).\"\nprobs=ids+ids; prompts=[]\nfor i,pid in enumerate(probs):\n    u=byid.loc[pid].prompt[1]['content']; prompts.append(u+(sufA if i<256 else sufB))\njson.dump(probs,open('p2_ids.json','w')); json.dump(prompts,open('p2_prompts.json','w'))\nprint(prompts[0][-400:])\n",
+ "py_run": 16,
+ "turn": 17
+}

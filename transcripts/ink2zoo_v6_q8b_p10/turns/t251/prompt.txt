@@ -1,0 +1,18 @@
+Output of your code (Python run 212 of 300, 0.3 s):
+<class 'dict'> ['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens', 'response']
+{
+ "id": "c44362e2183b07726c715a9a",
+ "group_id": "35b84e70aab3a364ce7fb0e4",
+ "language": "ar",
+ "view": "units",
+ "family": "rate",
+ "expected_status": "solved",
+ "correct": false,
+ "failure": "wrong_answer",
+ "finish_reason": "stop",
+ "completion_tokens": 150,
+ "response": "{\n  \"status\": \"solved\",\n  \"answer\": {\n    \"speed_kmh\": \"18.65\"\n  },\n  \"facts\": {\n    \"distance_km\": \"12350\",\n    \"duration_h\": \"44\"\n  },\n  \"explanation\": \"\u062a\u0645 \u062a\u062d\u0648\u064a\u0644 2640 \u062f\u0642\u064a\u0642\u0629 \u0625\u0644\u0649 \u0633\u0627\u0639\u0627\u062a \u0628\u0642\u0633\u0645\u0629 2640 \u00f7 60 = 44 \u0633\u0627\u0639\u0629. \u062b\u0645 \u062a\u0645 \u062d\u0633\u0627\u0628 \u0627\u0644\u0633\u0631\u0639\u0629 \u0627\u0644\u0645\u062a\u0648\u0633\u0637\u0629 \u0628\u0642\u0633\u0645\u0629 \u0627\u0644\u0645\u0633\u0627\u0641\u0629 (12350 \u0643\u0645) \u0639\u0644\u0649 \u0627\u0644\u0632\u0645\u0646 (44 \u0633\u0627\u0639\u0629) = 12350 \u00f7 44 = 18.65 \u0643\u0645/\u0633\u0627\u0639\u0629.\"\n}"
+}
+
+
+[forward passes used: 2 of 10; Python runs used: 212 of 300]

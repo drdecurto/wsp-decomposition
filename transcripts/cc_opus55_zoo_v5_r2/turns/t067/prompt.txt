@@ -1,0 +1,16 @@
+Output of your code (Python run 59 of 300, 0.6 s):
+P1 [10.17 11.97 14.28 16.62 18.09]
+P2 [-2.05 -1.95 -1.62 -1.19 -0.22]
+P3 [-1.42 -0.54  0.93  2.24  3.04]
+Pin [-4.96 -3.54 -1.55  5.93  6.98]
+base 13.95 1.17
+boundary 14.27 0.97
+context_academic 14.11 0.72
+context_business 13.75 1.02
+counterfactual 14.23 0.86
+distractor 14.31 0.91
+expansion 15.12 1.2
+paraphrase 14.91 0.79
+
+
+[forward passes used: 7 of 10; Python runs used: 59 of 300]

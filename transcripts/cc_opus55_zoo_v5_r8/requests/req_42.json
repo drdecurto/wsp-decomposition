@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: candA = k * mean_delta; find k\nimport inspect\nprint(inspect.getsource(mean_delta)[:600])\nmd_=mean_delta(nm0).flatten().float()\nprint(float(d_ed@md_/(md_@md_)), float(d_ed@md_/(d_ed.norm()*md_.norm())))\nfor nm_ in candA:\n    d=(load(nm_)-load_original(nm_)); m_=mean_delta(nm_).float()\n    print(nm_.replace('model.layers.',''), round(float((d*m_).sum()/(m_*m_).sum()),2), 'rel', round(float(d.norm()/load_original(nm_).norm()),4))\n",
+ "py_run": 40,
+ "turn": 42
+}

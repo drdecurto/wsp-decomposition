@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: build diagnostic set: stratified practice (tune groups) + some transfer; run original generation\nimport random\nrandom.seed(0)\npg=sorted(df[df.split=='practice'].group_id.unique()); random.shuffle(pg)\ntune_g=set(pg[:140]); hold_g=set(pg[140:])\njson.dump({'tune':sorted(tune_g),'hold':sorted(hold_g)},open('splits.json','w'))\nP=df[(df.split=='practice')&df.group_id.isin(tune_g)&(df.view!='units')]\ndiag=P.groupby(['view']).sample(48,random_state=1)  # 8 views*48=384\nT=df[df.split=='transfer_check'].sample(128,random_state=1)\nids=list(diag.id)+list(T.id)\njson.dump(ids,open('diag1.json','w')); len(ids), diag.language.value_counts().to_dict()\n",
+ "py_run": 5,
+ "turn": 5
+}

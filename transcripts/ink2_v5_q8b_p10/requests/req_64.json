@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import numpy as np, json\nlp = np.load('fwd_2/token_logprobs.npy')  # [n, T-1], nan-padded\nti = np.load('fwd_2/topk_ids.npy')        # [n, T, k]\ntl = np.load('fwd_2/topk_logprobs.npy')   # [n, T, k]\nprint(lp.shape, ti.shape, tl.shape)\nn, T, k = ti.shape\n# gold token at position t is the token T+1... we don't have gold ids here? token_logprobs gives logp of actual next token.\n",
+ "py_run": 62,
+ "turn": 139
+}

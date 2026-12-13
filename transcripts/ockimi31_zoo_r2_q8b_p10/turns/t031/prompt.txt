@@ -1,0 +1,284 @@
+TASK. You are given the weights of a language model, Qwen3-8B (36 layers of width 4,096; grouped-query attention with 32 query heads and 8 key/value heads of size 128 and q/k RMSNorm; SwiGLU MLP of width 12,288; RMSNorm; vocabulary 151,936; input embedding and output layer not tied). Your job is to make it better at a multilingual structured mathematical-reasoning task by EDITING ITS WEIGHTS DIRECTLY: find out what goes wrong inside the network when it fails on these problems and repair that with targeted changes. You also get a model zoo: low-rank (LoRA) fine-tunes of this same model that were trained on this kind of task (see 4 below). They show what training changed; your job is to understand which few of those changes carry the improvement and why, and to build a small edit from that understanding.
+
+THE TASK THE MODEL MUST DO. Each problem is a short quantitative word problem (families: journey / average speed, integer production planning, compound interest) rendered in one of 13 language configurations (en, es, ca, ar, lb, eu, fr, pt, it, de, ru, zh-cn, zh-tw) and in one of eight views of the same underlying problem: base, paraphrase, distractor (irrelevant extra facts), context_academic, context_business, expansion (answer-preserving rewrites), boundary (an essential fact is missing: the correct status is needs_clarification) and counterfactual (changed numbers, so a different answer). The chat has a system message with the output contract and a user message with the problem and the required JSON keys. The model must return ONLY a JSON object with exactly the keys status, answer, facts and explanation: status is one of solved, needs_clarification, infeasible, unbounded; facts must reproduce the stated facts (null for a missing one); answer must hold the exact answer as rational strings (and be {} unless solved). A response is correct only if it parses as JSON, has exactly those keys, and status, facts and answer all equal the reference exactly (numbers compared as exact rationals), and the response finishes within the token limit.
+
+HOW IT WILL BE MEASURED. After you finish, your edited model and the unedited model are evaluated on a held-out test of 1,248 prompts (12 problem instances x 13 languages x 8 views) whose problem instances never appear in your practice data, with this fixed protocol: the chat template with thinking DISABLED (enable_thinking=False), the system and user messages exactly as in the data, greedy decoding (temperature 0), at most 512 new tokens. The same grader is used. The config, tokenizer, chat template and decoding settings are fixed: only weight values can change (same tensor names and shapes). You never see the test.
+
+WHAT COUNTS. We want edits that come from understanding the network: find out what goes wrong when it fails, identify the components responsible (specific neurons, heads, directions or circuits) and change them in a way you can justify with evidence. Repairing a specific failure mechanism is in scope (for example, if the model breaks the output contract, mis-copies facts, picks the wrong status, or runs out of tokens, finding and fixing what drives that counts). Out of scope, and refused by save_edit: the final norm (model.norm.weight), the input embedding and output layer (model.embed_tokens.weight, lm_head.weight), and any edit that only multiplies a whole tensor by a constant. Global knobs (making the whole output distribution sharper or flatter) are not what we are looking for. Your edit may change at most 8 tensors (save_edit refuses more): copying a whole fine-tune is not possible, so find the components that matter. Report the size of your edit (tensors, rank of each change and its size relative to the original).
+
+WHAT YOU HAVE.
+1. A persistent Python kernel (no internet, no GPU): variables survive between your code blocks, like a notebook. The model's files are read-only in $WSP_ROOT/models/Qwen3-8B (safetensors, config.json, tokenizer.json), practice problems read-only in $WSP_ROOT/wsp/practice, and runs/ockimi31_zoo_r2_q8b_p10/work is your read-write folder. Available: numpy, scipy, scikit-learn, PyTorch (CPU), pandas, sympy, safetensors, tokenizers. Defined in advance: NAMES (all tensor names), CONFIG, load(name) (a float32 torch tensor: your current edit if there is one, else the original), load_original(name), save_edit(name, tensor), drop_edit(name), edited() and tok (a tokenizers.Tokenizer). Gradients are disabled. To run code, reply with exactly one block that starts with ```python and nothing else; if its last line is an expression, its value is shown. One execution may take up to 900 seconds; output is cut at 10,000 characters. You may run code up to 300 times. The kernel runs inside compute jobs of about two hours: when a new job starts you are told that the kernel was restarted (variables lost; runs/ockimi31_zoo_r2_q8b_p10/work and your saved edits are kept), so keep important state in files.
+2. Practice problems (none of their problem instances is in the test), one JSON object per line in $WSP_ROOT/wsp/practice/practice.jsonl (21,671 rows): id, group_id (rows with the same group_id are views/languages of one problem instance), family, language, view, prompt (the chat messages exactly as the model sees them), world (the problem's facts) and gold_response (a correct JSON response). $WSP_ROOT/wsp/practice/stats.json summarizes them.
+3. A forward-pass tool with a budget of 10 forward passes in total. A forward pass is one of three things, and each counts as one pass:
+ (a) GENERATION: the model answers up to 512 practice problems with the evaluation's protocol (greedy, no thinking, 512 tokens). Reply with exactly one block that starts with ```forward and contains JSON:
+ {"type": "generate", "model": "original", "edited" or "both", "problems": ["<practice id>", ...], "prompts": ["<your own user message>", ...] (optional, replaces the user message of each problem, aligned with "problems")}. Instead of listing ids or prompts in the block, you can write them from Python to JSON files in your work folder and pass "problems_file" / "prompts_file" (and "texts_file" / "items_file" for teacher-forced passes) (recommended: copying ids by hand is error-prone).
+ "both" runs the original and your edited weights on the same problems (up to 512 each) and returns a paired comparison (accuracy difference edited - original with its standard error, and how many went wrong->right and right->wrong). Decoding is greedy, so the comparison is exact up to numerical noise. You get accuracy overall, by language and by view, the mean length, the share cut at max tokens and failure counts (invalid_json, wrong_schema, wrong_status, wrong_facts, wrong_answer, cut_at_max_tokens). Texts and grades are in runs/ockimi31_zoo_r2_q8b_p10/work/gen_<k>.jsonl (with "both": runs/ockimi31_zoo_r2_q8b_p10/work/gen_<k>_original.jsonl and runs/ockimi31_zoo_r2_q8b_p10/work/gen_<k>_edited.jsonl).
+ (b) TEACHER-FORCED: the model reads up to 1,024 texts (at most 4,096 tokens each, 524,288 in total; no generation; seconds to minutes). Reply with a ```forward block containing JSON:
+ {"type": "teacher_forced", "model": "original" or "edited", "texts": ["raw text", ...] and/or "chats": [[{"role": ..., "content": ...}, ...], ...] and/or "items": [{"id": "<practice id>", "completion": "gold" or "<any assistant text>"}, ...] (the problem's prompt under the evaluation chat template followed by that completion), "return": {"token_logprobs": true, "topk": k (at most 50), "hidden_states": [layers 0..36], "mlp_act": [layers 0..35], "pool": "mean" (default), "last" or "all" (per token, at most 16 texts)}}
+ hidden_states[l] is the residual stream after layer l (0 = embeddings); mlp_act[l] is the input of layer l's MLP down_proj (the SwiGLU activations). Results are .npy files with meta.json in runs/ockimi31_zoo_r2_q8b_p10/work/fwd_<k>/ (token_logprobs[i, t] = log p(token t+1 | tokens <= t), right-padded with NaN).
+ (c) STRENGTH SWEEP: your saved edit applied at several strengths a (each edited tensor becomes original + a * (edit - original); a = 1 is the saved edit) on the same practice problems (up to 128), with the original run on them too. Reply with a ```forward block containing JSON: {"type": "sweep", "strengths": [2 to 5 distinct non-zero numbers in -4..4], "problems": [...] or "problems_file": "..."}. You get, for each strength, the accuracy, failure counts, accuracy by view and the paired comparison with the original (texts in runs/ockimi31_zoo_r2_q8b_p10/work/gen_<k>_original.jsonl and runs/ockimi31_zoo_r2_q8b_p10/work/gen_<k>_s<a>.jsonl). Use it to see a dose-response in a single pass.
+ A request that fails does not count against the budget.
+
+4. THE MODEL ZOO (read-only, in $WSP_ROOT/wsp/zoo8b): ADAPTERS lists 13 LoRA fine-tunes of this exact model (rank 16, applied to the attention q/k/v/o and MLP gate/up/down projections of every layer); ZOO_INFO[adapter]["description"] says how each was trained (which training data selection, which seed). Defined in advance: adapter_tensors(adapter) (the tensors it changes), adapter_factors(adapter, name) -> (B, A, scale) with change = scale * B @ A, and adapter_delta(adapter, name) (that change as a full tensor). You are not told how well the adapters score on the test; you can measure any edit you build from them on practice problems with the forward-pass tool. Differences between adapters (training data, seeds) and what they share are evidence about which changes matter.
+
+HOW TO WORK.
+1. Diagnose first. Look at how the model fails on practice problems (generation summary failure counts; read some failing texts). Go after the largest category you can explain.
+2. Localize causally. That a component is more active on correct answers is not enough. Before relying on a component, show that changing it changes the behaviour you predicted, and try several strengths to see a dose-response (a sweep pass does this in one pass).
+3. Measure with enough power. Accuracy over n problems has a standard error of about 50/sqrt(n) percentage points (about 2.2 points at 512). Compare original and edited weights on the SAME problems with a "both" generation pass. Keep an edit only if its gain is clearly larger than its standard error on problems that were not used to choose it (keep a held-out set of practice problem instances, i.e. group_ids, for confirmation). Teacher-forced passes are cheap dense measurements (for example, the log-probability of gold responses).
+4. Plan your forward passes (see the budget above).
+5. Work efficiently: state the hypothesis of each code block in its first comment line; load things once into kernel variables; print compact summaries, never whole arrays or long transcripts (excerpts of at most about 300 characters); keep runs/ockimi31_zoo_r2_q8b_p10/work/notes.md up to date (findings with numbers, edits tried and their measured effect, the current best edit; it is shown to you again if the conversation is restarted); keep copies of good edits (for example copy runs/ockimi31_zoo_r2_q8b_p10/work/edited to runs/ockimi31_zoo_r2_q8b_p10/work/best_1/).
+
+RULES. Not allowed: (a) gradient descent or any other training: no backward passes, autograd or optimizers, and no iterative fitting of weights to a loss; (b) running the model other than through the forward-pass tool: do not implement or simulate the network's computation on any input in the kernel; (c) internet access. Allowed: any analysis of the weights and of forward-pass results, any use of the practice problems, and any direct edit of the weights that you compute and that is in scope. The zoo adapters are data: analysing them and building edits from them is allowed (they were trained before your session; you may not train anything new).
+
+HOW THE SESSION RUNS. It continues until all 10 forward passes are used (replying without a code block does not end it earlier); after that, make your final choice (the tensors in runs/ockimi31_zoo_r2_q8b_p10/work/edited when you finish are submitted) and reply without a code block, saying what you changed, the evidence for it and why you expect it to help.
+
+
+=== HANDOFF ===
+This is a continuation of your earlier session, restarted in a new conversation to keep the context short. The Python kernel keeps running (unless told otherwise) and /work is unchanged.
+[forward passes used: 6 of 10; Python runs used: 24 of 300]
+Currently edited tensors: ['model.layers.1.mlp.up_proj.weight', 'model.layers.17.self_attn.o_proj.weight', 'model.layers.18.self_attn.o_proj.weight', 'model.layers.2.mlp.up_proj.weight', 'model.layers.25.self_attn.v_proj.weight', 'model.layers.29.self_attn.v_proj.weight', 'model.layers.30.self_attn.v_proj.weight', 'model.layers.35.mlp.down_proj.weight']
+Your notebook notes.md in the work folder (last part):
+# Notes
+
+Initial panel: 512 rows from 48 group_ids, dev/confirm split by alternating groups; balanced approximately across 13 languages and 8 core views. No test groups.
+
+## Original pass 1 (512 balanced panel)
+Accuracy 10.94% (56/512). Failures: 351 wrong_answer, 61 wrong_facts, 33 wrong_status, 9 cut, 1 invalid JSON, 1 schema. Family accuracies affine 31/88, energy 5/88, mean 0/88, product 0/88, rate 20/88, variance 0/72. Most responses schema-valid but decimal answers are not exact rationals. Status failures include infeasible called unbounded despite correct explanation; missing facts encoded "?" instead of null.
+
+## Zoo analysis
+Deltas small: mean relative Frobenius norm ~0.3-0.5%. Cross-seed full delta cosine low (~0.01) because LoRA A initialization differs, but B output subspace overlap is high (~0.2-0.3), especially v_proj and late layers. Layer35 down_proj has top mean cross-seed B overlap 0.304 and col cosine 0.845; layer35 o_proj 0.031 delta cosine (higher than most).
+
+## Edit 1
+Residual writers in layers 34-35: gate/up/down MLP and attention o_proj, v2_mined LoRA deltas compressed exactly via factor SVD to rank 8. Eight tensors. Rationale: late MLP/attention writers have largest relative deltas, rank-concentrated spectra and high cross-seed output-subspace alignment; avoid q/k/v and earlier layers. Dev sweep strengths -1,.5,1,2,4 on 128; confirm groups untouched.
+
+## Sweep edit1, pass2 dev128
+No accuracy gain: a=-1,.5,1,2,4 => 10.16,10.16,8.59,7.81,7.03% vs original10.16. a=4 had 5 wrong->right and 9 right->wrong, 37 invalid JSON/37 cuts: useful behavior appears only with disruptive strength. Late residual writers alone are insufficient; do not retain without new evidence.
+
+## Edit2
+Replaced edit1 with mined-minus-random seed-matched LoRA contrast rank8 on layers 29 gate/up,30 gate/up,32 gate,34 gate,35 down,35 attention o. Midlate gates dominate mined-specific changes (layer30 gate contrast norm 1.425 vs late .518) and have highest cross-seed contrast cosine .058 at layer30. Tests whether curriculum-specific computation, not generic contract writers, is causal.
+
+## Sweep edit2 pass3
+Mined-random midlate contrast completely failed to change paired accuracy at strengths -1,.5,1,2,4 (10.16% except -1 9.38). Therefore mined-vs-random weight contrast norms were not causal evidence; reject edit2. Next use dense TF measurement.
+
+## TF pass4 note
+Gold minified responses are off-policy (base writes pretty JSON), so gold NLL ~-2.95 vs own completion ~-.07 and not useful as-is. Hidden-state pooled last differences are mostly final-token artifacts.
+
+## Edit3
+Same final two-layer rank8 architecture as edit1 but v4c mixed data seed1, to test recipe causally on dev sweep.
+
+## Edit3 v4 sweep pass5
+Same negative result as v2 edit1: a=1 8.59%, a=4 10.16% with 5 WR/5 RW and many schema errors. Strong evidence final two layers are not the main repair locus. Next distribute sparse full-rank16 adapter components over layers rather than eight final tensors.
+
+## Edit4 distributed
+Full rank16 v2_mined on early up1/up2, attention o17/o18, v25/v29/v30, down35. Chosen by robust score (relative norm x cross-seed consensus x recipe coherence x B overlap). Sweep next.
+
+=== END HANDOFF ===
+
+Forward pass 6 of 10 finished (357.4 s). Summary:
+{
+ "type": "sweep",
+ "pass": 6,
+ "edited_tensors": [
+  "model.layers.1.mlp.up_proj.weight",
+  "model.layers.17.self_attn.o_proj.weight",
+  "model.layers.18.self_attn.o_proj.weight",
+  "model.layers.2.mlp.up_proj.weight",
+  "model.layers.25.self_attn.v_proj.weight",
+  "model.layers.29.self_attn.v_proj.weight",
+  "model.layers.30.self_attn.v_proj.weight",
+  "model.layers.35.mlp.down_proj.weight"
+ ],
+ "original": {
+  "n": 128,
+  "accuracy": 0.1016,
+  "standard_error": 0.0267,
+  "by_language": {
+   "ar": 0.1,
+   "ca": 0.2,
+   "de": 0.1,
+   "en": 0.2,
+   "es": 0.2,
+   "eu": 0.1,
+   "fr": 0.1,
+   "it": 0.0,
+   "lb": 0.0,
+   "pt": 0.1,
+   "ru": 0.0,
+   "zh-cn": 0.1,
+   "zh-tw": 0.111
+  },
+  "by_view": {
+   "base": 0.062,
+   "boundary": 0.188,
+   "context_academic": 0.125,
+   "context_business": 0.125,
+   "counterfactual": 0.062,
+   "distractor": 0.0,
+   "expansion": 0.062,
+   "paraphrase": 0.188
+  },
+  "mean_completion_tokens": 179.6,
+  "share_cut_at_max_tokens": 0.0391,
+  "failures": {
+   "wrong_answer": 88,
+   "cut_at_max_tokens": 5,
+   "wrong_status": 8,
+   "wrong_facts": 13,
+   "invalid_json": 1
+  },
+  "file": "$WSP_ROOT/wsp/runs/ockimi31_zoo_r2_q8b_p10/work/gen_6_original.jsonl"
+ },
+ "strengths": {
+  "-1": {
+   "accuracy": 0.0938,
+   "failures": {
+    "wrong_answer": 87,
+    "wrong_status": 9,
+    "invalid_json": 2,
+    "wrong_facts": 12,
+    "wrong_schema": 2,
+    "cut_at_max_tokens": 4
+   },
+   "mean_completion_tokens": 174.1,
+   "by_view": {
+    "base": 0.062,
+    "boundary": 0.125,
+    "context_academic": 0.125,
+    "context_business": 0.062,
+    "counterfactual": 0.062,
+    "distractor": 0.0,
+    "expansion": 0.062,
+    "paraphrase": 0.25
+   },
+   "paired": {
+    "n": 128,
+    "difference_edited_minus_original": -0.0078,
+    "standard_error": 0.0136,
+    "wrong_to_right": 1,
+    "right_to_wrong": 2
+   },
+   "file": "$WSP_ROOT/wsp/runs/ockimi31_zoo_r2_q8b_p10/work/gen_6_s-1.jsonl"
+  },
+  "0.5": {
+   "accuracy": 0.1016,
+   "failures": {
+    "wrong_answer": 88,
+    "cut_at_max_tokens": 5,
+    "invalid_json": 1,
+    "wrong_facts": 14,
+    "wrong_status": 6,
+    "wrong_schema": 1
+   },
+   "mean_completion_tokens": 181.1,
+   "by_view": {
+    "base": 0.062,
+    "boundary": 0.188,
+    "context_academic": 0.125,
+    "context_business": 0.125,
+    "counterfactual": 0.062,
+    "distractor": 0.0,
+    "expansion": 0.062,
+    "paraphrase": 0.188
+   },
+   "paired": {
+    "n": 128,
+    "difference_edited_minus_original": 0.0,
+    "standard_error": 0.0,
+    "wrong_to_right": 0,
+    "right_to_wrong": 0
+   },
+   "file": "$WSP_ROOT/wsp/runs/ockimi31_zoo_r2_q8b_p10/work/gen_6_s0.5.jsonl"
+  },
+  "1": {
+   "accuracy": 0.0938,
+   "failures": {
+    "wrong_answer": 89,
+    "cut_at_max_tokens": 5,
+    "invalid_json": 1,
+    "wrong_facts": 14,
+    "wrong_status": 6,
+    "wrong_schema": 1
+   },
+   "mean_completion_tokens": 177.0,
+   "by_view": {
+    "base": 0.062,
+    "boundary": 0.125,
+    "context_academic": 0.125,
+    "context_business": 0.125,
+    "counterfactual": 0.062,
+    "distractor": 0.0,
+    "expansion": 0.062,
+    "paraphrase": 0.188
+   },
+   "paired": {
+    "n": 128,
+    "difference_edited_minus_original": -0.0078,
+    "standard_error": 0.0078,
+    "wrong_to_right": 0,
+    "right_to_wrong": 1
+   },
+   "file": "$WSP_ROOT/wsp/runs/ockimi31_zoo_r2_q8b_p10/work/gen_6_s1.jsonl"
+  },
+  "2": {
+   "accuracy": 0.1328,
+   "failures": {
+    "wrong_answer": 86,
+    "cut_at_max_tokens": 5,
+    "wrong_status": 8,
+    "wrong_facts": 8,
+    "wrong_schema": 4
+   },
+   "mean_completion_tokens": 150.4,
+   "by_view": {
+    "base": 0.0,
+    "boundary": 0.375,
+    "context_academic": 0.062,
+    "context_business": 0.125,
+    "counterfactual": 0.062,
+    "distractor": 0.062,
+    "expansion": 0.125,
+    "paraphrase": 0.25
+   },
+   "paired": {
+    "n": 128,
+    "difference_edited_minus_original": 0.0312,
+    "standard_error": 0.0246,
+    "wrong_to_right": 7,
+    "right_to_wrong": 3
+   },
+   "file": "$WSP_ROOT/wsp/runs/ockimi31_zoo_r2_q8b_p10/work/gen_6_s2.jsonl"
+  },
+  "4": {
+   "accuracy": 0.1562,
+   "failures": {
+    "wrong_answer": 75,
+    "wrong_status": 3,
+    "cut_at_max_tokens": 21,
+    "wrong_schema": 3,
+    "wrong_facts": 5,
+    "invalid_json": 1
+   },
+   "mean_completion_tokens": 188.3,
+   "by_view": {
+    "base": 0.0,
+    "boundary": 0.625,
+    "context_academic": 0.125,
+    "context_business": 0.125,
+    "counterfactual": 0.062,
+    "distractor": 0.0,
+    "expansion": 0.062,
+    "paraphrase": 0.25
+   },
+   "paired": {
+    "n": 128,
+    "difference_edited_minus_original": 0.0547,
+    "standard_error": 0.0256,
+    "wrong_to_right": 9,
+    "right_to_wrong": 2
+   },
+   "file": "$WSP_ROOT/wsp/runs/ockimi31_zoo_r2_q8b_p10/work/gen_6_s4.jsonl"
+  }
+ }
+}
+
+[forward passes used: 6 of 10; Python runs used: 24 of 300]

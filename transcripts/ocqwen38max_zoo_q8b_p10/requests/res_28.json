@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "total 416 already_ok 62\n 163 value_wrong\n  49 format_fixable\n  12 unparseable\nstatus_bad 21 facts_bad 109\naccuracy now 0.14903846153846154\naccuracy if all 'format_fixable' recovered: 0.2668269230769231\n",
+ "seconds": 0.9
+}

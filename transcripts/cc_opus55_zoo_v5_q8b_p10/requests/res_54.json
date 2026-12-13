@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "133 200 Counter({'mean': 3432, 'variance': 3432, 'product': 104})\n",
+ "seconds": 0.6
+}

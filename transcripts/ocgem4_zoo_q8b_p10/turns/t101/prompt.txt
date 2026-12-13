@@ -1,0 +1,53 @@
+Output of your code (Python run 94 of 300, 0.3 s):
+Unreduced/different string accepted! family=affine gold=30470/17 pred=60940/34
+Unreduced/different string accepted! family=rate gold=190/17 pred=380/34
+Unreduced/different string accepted! family=rate gold=884/5 pred=176.8
+Unreduced/different string accepted! family=affine gold=1309/4 pred=327.25
+Unreduced/different string accepted! family=rate gold=7735/16 pred=483.4375
+Unreduced/different string accepted! family=affine gold=30470/17 pred=60940/34
+Unreduced/different string accepted! family=rate gold=3985/4 pred=996.25
+Unreduced/different string accepted! family=rate gold=815/22 pred=1630/44
+Unreduced/different string accepted! family=rate gold=3985/4 pred=996.25
+Unreduced/different string accepted! family=affine gold=27819/8 pred=3477.375
+Unreduced/different string accepted! family=affine gold=1309/4 pred=327.25
+Unreduced/different string accepted! family=affine gold=5748/25 pred=229.92
+Unreduced/different string accepted! family=rate gold=3985/4 pred=7970/8
+Unreduced/different string accepted! family=affine gold=8127/4 pred=2031.75
+Unreduced/different string accepted! family=affine gold=5748/25 pred=229.92
+Unreduced/different string accepted! family=rate gold=140/11 pred=280/22
+Unreduced/different string accepted! family=affine gold=8127/4 pred=2031.75
+Unreduced/different string accepted! family=affine gold=27819/8 pred=3477.375
+Unreduced/different string accepted! family=affine gold=5748/25 pred=229.92
+Unreduced/different string accepted! family=affine gold=2844/7 pred=19908/49
+Unreduced/different string accepted! family=rate gold=3985/4 pred=7970/8
+Unreduced/different string accepted! family=rate gold=7735/16 pred=483.4375
+Unreduced/different string accepted! family=affine gold=8127/4 pred=2031.75
+Unreduced/different string accepted! family=rate gold=15711/10 pred=1571.1
+Unreduced/different string accepted! family=affine gold=16255/8 pred=2031.875
+Unreduced/different string accepted! family=rate gold=15471/32 pred=483.46875
+Unreduced/different string accepted! family=affine gold=3273/10 pred=6546/20
+Unreduced/different string accepted! family=rate gold=14681/8 pred=1835.125
+Unreduced/different string accepted! family=affine gold=11497/50 pred=229.94
+
+--- Inspect wrong_facts (64 cases) ---
+view=base       fam=variance exp_st=solved              gold_facts={'a': '33', 'b': '18', 'c': '52', 'convention': 'population'} pred_facts={'a': [33, 18, 52], 'b': 3, 'c': 33.333333333333336, 'convention': 'population'}
+view=base       fam=product  exp_st=solved              gold_facts={'domain': 'nonnegative', 'total': '202'} pred_facts={'total': 'x*x*y', 'domain': 'nonnegative'}
+view=base       fam=product  exp_st=solved              gold_facts={'domain': 'nonnegative', 'total': '1137'} pred_facts={'total': 'x + y = 1137', 'domain': 'nonnegative'}
+view=base       fam=product  exp_st=solved              gold_facts={'domain': 'nonnegative', 'total': '1837'} pred_facts={'total': 'x*x*y unter der Nebenbedingung x+y=1837 mit x,y >= 0', 'domain': 'nonnegative'}
+view=paraphrase fam=product  exp_st=solved              gold_facts={'domain': 'nonnegative', 'total': '1898'} pred_facts={'total': 'Maximiere x*x*y unter der Nebenbedingung x + y = 1898 mit x, y >= 0.', 'domain': 'nonnegative'}
+view=paraphrase fam=variance exp_st=solved              gold_facts={'a': '797', 'b': '39', 'c': '48', 'convention': 'population'} pred_facts={'a': [797, 39, 48], 'b': 3, 'c': 60244.66666666667, 'convention': 'population'}
+view=paraphrase fam=variance exp_st=solved              gold_facts={'a': '33', 'b': '18', 'c': '52', 'convention': 'population'} pred_facts={'a': [33, 18, 52], 'b': 'population', 'c': 3, 'convention': 'population'}
+view=paraphrase fam=affine   exp_st=solved              gold_facts={'a': '45', 'b': '56667'} pred_facts={'a': '45 km', 'b': '56667 Wh'}
+
+--- Inspect wrong_status (30 cases) ---
+view=base       fam=variance exp_st=solved              pred_st=needs_clarification gold_facts={'a': '797', 'b': '39', 'c': '48', 'convention': 'population'} pred_facts={'a': 797, 'b': 39, 'c': 48}
+view=base       fam=variance exp_st=solved              pred_st=needs_clarification gold_facts={'a': '1503', 'b': '22', 'c': '29', 'convention': 'population'} pred_facts={'a': 1503, 'b': 22, 'c': 29, 'convention': '?'}
+view=distractor fam=variance exp_st=solved              pred_st=needs_clarification gold_facts={'a': '1324', 'b': '4', 'c': '19', 'convention': 'population'} pred_facts={'a': 1324, 'b': 4, 'c': 19, 'convention': '?'}
+view=context_business fam=mean     exp_st=solved              pred_st=needs_clarification gold_facts={'a': '467', 'b': '18', 'weight_a': '27', 'weight_b': '2'} pred_facts={'a': 467, 'b': 18, 'weight_a': 27, 'weight_b': 2}
+view=boundary   fam=product  exp_st=unbounded           pred_st=solved gold_facts={'domain': 'real', 'total': '1137'} pred_facts={'total': '1137', 'domain': 'real'}
+view=boundary   fam=mean     exp_st=needs_clarification pred_st=solved gold_facts={'a': None, 'b': '46', 'weight_a': '41', 'weight_b': '2'} pred_facts={'a': '?', 'b': '46', 'weight_a': '41', 'weight_b': '2'}
+view=boundary   fam=affine   exp_st=infeasible          pred_st=unbounded gold_facts={'a': '0', 'b': '103840'} pred_facts={'a': '0', 'b': '103840'}
+view=boundary   fam=product  exp_st=unbounded           pred_st=solved gold_facts={'domain': 'real', 'total': '1878'} pred_facts={'total': 1878, 'domain': 'real'}
+
+
+[forward passes used: 1 of 10; Python runs used: 94 of 300]

@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "wrong_answer n=273:  right-value-wrong-format=35   genuinely-wrong-value=238   unparse=0\nfmt by fam: {'rate': 24, 'affine': 11}\nval by fam: {'energy': 99, 'variance': 27, 'product': 17, 'mean': 49, 'affine': 22, 'rate': 5, 'rectangle': 3, 'workrate': 14, 'system': 2}\nfmt examples (model->gold):\n   ('79b7739914c57994b1df3e5f', 'rate', 'base', {'speed_kmh': ['592.2222222222222', '5330/9']})\n   ('bd2423188410d227228bc0a0', 'rate', 'base', {'speed_kmh': ['12.903225806451613', '400/31']})\n   ('9f6c787ad37ad600955e1de6', 'rate', 'base', {'speed_kmh': ['894.2857142857143', '6260/7']})\n   ('f90f25ed8117ce58755b53ed', 'rate', 'base', {'speed_kmh': ['592.2222222222222', '5330/9']})\n   ('0a28be48fe0a0bb638ec0460', 'rate', 'base', {'speed_kmh': ['592.2222222222222', '5330/9']})\n   ('42e9af44a720e9eac26d9229', 'affine', 'paraphrase', {'x': [1792.3529411764705, '30470/17']})\n   ('0b2d28274a6dfde8768b4889', 'rate', 'paraphrase', {'speed_kmh': ['894.2857142857143', '6260/7']})\n   ('1d641b8114739107d16d9895', 'rate', 'paraphrase', {'speed_kmh': ['12.903225806451613', '400/31']})\n",
+ "seconds": 0.6
+}

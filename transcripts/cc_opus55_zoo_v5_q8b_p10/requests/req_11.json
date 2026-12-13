@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Proceed with option (b): use readable PRACTICE data; hold out families 'mean','variance' as stand-in transfer check. Build diagnostic sample.\nimport random\nrandom.seed(0)\ngids=df.groupby('family').group_id.unique().to_dict()\nhold_fams=['mean','variance']\ntune=df[~df.family.isin(hold_fams)]\n# 512 diverse problems for original-model diagnosis\nsamp=tune.groupby(['view']).apply(lambda g:g.sample(min(len(g),60),random_state=0)).reset_index(drop=True)\nsamp=samp.sample(min(512,len(samp)),random_state=0)\njson.dump(samp.id.tolist(),open('diag_ids.json','w'))\nopen('notes.md','w').write(\"\"\"# notes\n- task path practice_v2 is blocked by sandbox (PermissionError); using PRACTICE=/cf/wsp/practice (families rate,energy,affine,mean,variance,product; no transfer_check). Flagged to user.\n- stand-in transfer check: hold out families mean,variance.\n\"\"\")\nprint(len(samp), samp.view.value_counts().to_dict(), samp.family.value_counts().to_dict())\n",
+ "py_run": 11,
+ "turn": 12
+}

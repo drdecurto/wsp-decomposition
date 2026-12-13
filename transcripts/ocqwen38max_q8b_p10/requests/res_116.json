@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "A_all (16, 317, 12288) H_all (16, 317, 4096) n_tokens [264 257 276 270 272 231 258 295 224 260 246 313 317 313 279 243]\ndec positions: 16 valid: 4318\nfwd5 decision scores: [  9.6   3.6 -96.2 -63.8 -28.4  -5.7 100.4  18.4  32.9 101.6 -23.6  38.5  77.6  13.4  19.5  23. ]\nfwd5 all-valid scores: mean -60.43 std 75.79 min -362.35 p99 81.84 p999 111.39 max 124.70\ncount score>20: 539 score>10: 813 score>5: 967\n\nrefined detector: dec scores [  7.5   4.2   7.6   8.3   3.7   3.7 136.3  28.9  59.8 136.6   3.3   9.3  14.6  21.8  31.3  34.8]\nvalid scores: mean -1.18 std 4.29 min -6.61 p99 7.84 max 136.64\ncount>5: 140 >10: 19\n",
+ "seconds": 1.5
+}

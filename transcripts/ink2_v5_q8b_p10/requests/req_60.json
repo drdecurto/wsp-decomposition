@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json\nfrom collections import Counter, defaultdict\nrows = [json.loads(l) for l in open('gen_1.jsonl')]\nprint(len(rows), list(rows[0].keys()))\nprint(json.dumps(rows[0], indent=1)[:1500])\n",
+ "py_run": 58,
+ "turn": 135
+}

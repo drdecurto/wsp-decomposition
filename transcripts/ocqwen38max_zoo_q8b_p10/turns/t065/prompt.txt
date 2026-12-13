@@ -1,0 +1,25 @@
+Output of your code (Python run 59 of 300, 0.3 s):
+Forward pass files summary
+
+ gen_2
+  original   n=104 acc=0.1250 mean_words=57.2 cut=1 fails={'wrong_answer': 73, 'wrong_facts': 13, 'cut_at_max_tokens': 1, 'wrong_status': 4}
+  s1         n=104 acc=0.1250 mean_words=56.3 cut=0 fails={'wrong_answer': 74, 'wrong_facts': 13, 'wrong_status': 4}
+  s2         n=104 acc=0.1250 mean_words=55.4 cut=0 fails={'wrong_answer': 74, 'wrong_facts': 13, 'wrong_status': 4}
+  s4         n=104 acc=0.1250 mean_words=55.8 cut=2 fails={'wrong_answer': 72, 'wrong_facts': 13, 'cut_at_max_tokens': 2, 'wrong_status': 4}
+
+ gen_3
+  original   n=104 acc=0.1346 mean_words=58.1 cut=1 fails={'wrong_answer': 72, 'wrong_facts': 13, 'wrong_status': 4, 'cut_at_max_tokens': 1}
+  s1         n=104 acc=0.1250 mean_words=55.9 cut=1 fails={'wrong_answer': 73, 'wrong_facts': 13, 'cut_at_max_tokens': 1, 'wrong_status': 4}
+  s2         n=104 acc=0.1346 mean_words=53.8 cut=1 fails={'wrong_answer': 70, 'wrong_facts': 15, 'cut_at_max_tokens': 1, 'wrong_status': 4}
+  s3         n=104 acc=0.1731 mean_words=33.1 cut=1 fails={'wrong_answer': 38, 'invalid_json': 35, 'wrong_schema': 5, 'wrong_facts': 6, 'cut_at_max_tokens': 1, 'wrong_status': 1}
+
+ gen_4
+  original   n=104 acc=0.1250 mean_words=56.7 cut=1 fails={'wrong_answer': 73, 'wrong_facts': 13, 'cut_at_max_tokens': 1, 'wrong_status': 4}
+  s2.25      n=104 acc=0.1346 mean_words=51.5 cut=1 fails={'wrong_answer': 66, 'wrong_facts': 16, 'wrong_schema': 2, 'cut_at_max_tokens': 1, 'invalid_json': 2, 'wrong_status': 3}
+  s2.5       n=104 acc=0.1538 mean_words=49.5 cut=4 fails={'wrong_answer': 54, 'invalid_json': 15, 'wrong_schema': 2, 'wrong_facts': 11, 'cut_at_max_tokens': 4, 'wrong_status': 2}
+  s2.75      n=104 acc=0.1538 mean_words=38.1 cut=2 fails={'wrong_answer': 45, 'invalid_json': 27, 'wrong_schema': 3, 'wrong_facts': 10, 'cut_at_max_tokens': 2, 'wrong_status': 1}
+
+gen_1 n 416 acc 0.149 {'wrong_facts': 44, 'wrong_answer': 277, 'cut_at_max_tokens': 6, 'wrong_status': 21, 'invalid_json': 6}
+
+
+[forward passes used: 4 of 10; Python runs used: 59 of 300]

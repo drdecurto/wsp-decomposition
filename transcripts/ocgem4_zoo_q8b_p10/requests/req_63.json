@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Check df_stats by module type (down_proj, o_proj, v_proj, q_proj, k_proj) and check mlp_impact\nfor mod_type in ['mlp.down_proj', 'self_attn.o_proj', 'self_attn.v_proj', 'self_attn.q_proj', 'self_attn.k_proj']:\n    print(f\"\\nTop 10 {mod_type}:\")\n    print(df_stats[df_stats['mod'] == mod_type].sort_values('frob_ens', ascending=False).head(10).to_string())\n\nif 'mlp_impact' in globals():\n    print(\"\\nmlp_impact:\")\n    print(mlp_impact)\n",
+ "py_run": 61,
+ "turn": 66
+}

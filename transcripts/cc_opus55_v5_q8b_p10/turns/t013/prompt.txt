@@ -1,0 +1,12 @@
+Output of your code (Python run 10 of 300, 0.3 s):
+dict_keys(['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens', 'response'])
+318
+rate | {'speed_kmh': '5315/9'} | 
+mean | {'mean': '67248/41'} | 
+energy | {'hours': '89/5'} | 
+mean | {'mean': '100192/59'} | 
+rate | {'speed_kmh': '5315/9'} | 
+mean | {'mean': '100192/59'} | 
+
+
+[forward passes used: 1 of 10; Python runs used: 10 of 300]

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "run_dir = \"$WSP_ROOT/wsp/runs/ink_v5_q8b_p10/work\"\nprint(\"listing:\", os.listdir(run_dir)[:30])\nedited_path = os.path.join(run_dir, \"edited\")\nprint(\"edited exists:\", os.path.exists(edited_path))\nif os.path.exists(edited_path):\n    print(\"edited contents:\", os.listdir(edited_path))\nwith open(os.path.join(run_dir, \"notes.md\")) as f:\n    content = f.read()\nprint(\"notes len:\", len(content))\nprint(content[-3000:])\n",
+ "py_run": 95,
+ "turn": 123
+}

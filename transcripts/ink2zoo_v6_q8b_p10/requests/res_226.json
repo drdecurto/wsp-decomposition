@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "consensus_meannorms.npy True\nv4_meannorms.npy True\nv2_meannorms.npy False\n",
+ "seconds": 0.3
+}

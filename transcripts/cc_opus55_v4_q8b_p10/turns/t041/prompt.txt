@@ -1,0 +1,22 @@
+Output of your code (Python run 37 of 300, 0.3 s):
+{'n_texts': 898, 'n_tokens': '[267, 294, 219, 246, 233, 260, 290, 317, 313, 340, 238, 265, 250, 277, 307, 334, 252, 279, 297, 324, 266, 293, 253, 280, 218, 245, 210, 237, 258, 285, 222, 249, 265, 292, 289, 316, 250, 277, 277, 304,', 'pool': 'last', 'files': "['token_logprobs.npy', 'topk_ids.npy', 'topk_logprobs.npy', 'hidden_L4.npy', 'hidden_L8.npy', 'hidden_L12.npy', 'hidden_L14.npy', 'hidden_L16.npy', 'hidden_L18.npy', 'hidden_L20.npy', 'hidden_L22.npy'", 'note': 'token_logprobs[i, t] = log p(token t+1 | tokens <= t) (length n-1); topk_*[i, t] = top-k next tokens after position t, for every position t < n incl. the last; right-padded'}
+898 <class 'str'>
+, answer ?????? ???? {}.<|im_end|>
+<|im_start|>user
+??????????? ???????? ????????? ????????. ????? ????????? 7970 ?? ?? 8 ?????. ????? ??? ??????? ???????? ? ??/?.
+JSON answer keys: speed_kmh. JSON facts keys: distance_km, duration_h.
+Canonical facts units: km, h, Wh, W. Missing facts: null.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+{
+  "status": "solved",
+  "answer": {
+    "speed_kmh": "
+Counter({'plain': 449, 'instr': 449})
+(898, 4096) (898, 376)
+
+
+[forward passes used: 2 of 10; Python runs used: 37 of 300]

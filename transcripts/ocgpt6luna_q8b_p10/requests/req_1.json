@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: a balanced baseline across languages and views will identify the dominant failure modes before any weight edits.\nimport json, os, random, collections\n\npractice = \"$WSP_ROOT/wsp/practice/practice.jsonl\"\nwork = \"$WSP_ROOT/runs/ocgpt6luna_q8b_p10/work\"\nrows = [json.loads(line) for line in open(practice)]\nrng = random.Random(193)\ncells = collections.defaultdict(list)\nfor row in rows:\n    cells[(row[\"language\"], row[\"view\"])].append(row)\nfor cell in cells.values():\n    rng.shuffle(cell)\n\nchosen, used_groups = [], set()\nwhile len(chosen) < 512:\n    added = False\n    for key in sorted(cells):\n        row = next((r for r in cells[key] if r[\"group_id\"] not in used_groups), None)\n        if row is not None:\n            chosen.append(row)\n            used_groups.add(row[\"group_id\"])\n            added = True\n            if len(chosen) == 512:\n                break\n    if not added:\n        break\n\nos.makedirs(work, exist_ok=True)\nids_path = os.path.join(work, \"baseline_ids.json\")\nwith open(ids_path, \"w\") as f:\n    json.dump([row[\"id\"] for row in chosen], f)\nprint(\"selected\", len(chosen), \"distinct groups\", len(used_groups),\n      \"languages\", len({r[\"language\"] for r in chosen}),\n      \"views\", len({r[\"view\"] for r in chosen}))\n",
+ "py_run": 1,
+ "turn": 2
+}

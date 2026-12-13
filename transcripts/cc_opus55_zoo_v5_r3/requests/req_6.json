@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: find which tensors adapters change most and consistently (shared across seeds/data) \u2014 candidates carrying the gain.\nimport torch, time\nt0=time.time()\ntens=adapter_tensors(ADAPTERS[0]); print(len(tens), tens[:3])\ndef fro_inner(f1,f2):\n    B1,A1,s1=f1;B2,A2,s2=f2\n    return float(s1*s2*((B1.T@B2)*(A1@A2.T)).sum())\nF={}\nfor a in ADAPTERS:\n    for n in tens:\n        B,A,s=adapter_factors(a,n); F[(a,n)]=(B.float(),A.float(),float(s))\nprint(time.time()-t0)\n",
+ "py_run": 6,
+ "turn": 6
+}

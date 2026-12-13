@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Inspect a boundary example to see exact missing-fact contract\nimport json\nwith open('$WSP_ROOT/wsp/practice_v2/practice.jsonl') as f:\n    for line in f:\n        d = json.loads(line)\n        if d['view'] == 'boundary':\n            print(json.dumps(d['prompt'], indent=1)[:2000])\n            print('GOLD:', d['gold_response'])\n            break\n",
+ "py_run": 195,
+ "turn": 416
+}

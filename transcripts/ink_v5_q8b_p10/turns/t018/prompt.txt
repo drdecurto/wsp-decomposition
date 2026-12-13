@@ -1,0 +1,9 @@
+Output of your code (Python run 14 of 300, 0.6 s):
+tok type: <class 'tokenizers.Tokenizer'>
+6050/37 [21, 15, 20, 15, 14, 18, 22] len 7
+163.5135135135135 [16, 21, 18, 13, 20, 16, 18, 20, 16, 18] len 17
+"6050/37" [1, 21, 15, 20, 15, 14, 18, 22, 1] len 9
+"163.513 [1, 16, 21, 18, 13, 20, 16, 18] len 8
+
+
+[forward passes used: 2 of 10; Python runs used: 14 of 300]

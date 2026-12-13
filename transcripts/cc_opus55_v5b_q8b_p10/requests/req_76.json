@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Check top-1 tokens at highest-scoring held-out background positions\ntk4=np.load('fwd_4/topk_ids.npy'); \npos=[(i,t) for i in range(11,16) for t in range(n4[i])]\nfor o in order[:12]:\n    i,t=pos[o]; print(round(sb[o],2), i,t, repr(tok.decode([int(tk4[i,t,0])])), repr(tok.decode([int(tk4[i,t,j]) for j in range(1,3)])))\n",
+ "py_run": 68,
+ "turn": 76
+}

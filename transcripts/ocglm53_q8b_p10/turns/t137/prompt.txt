@@ -1,0 +1,22 @@
+Output of your code (Python run 120 of 300, 0.6 s):
+451 451
+{'vstart_A': 60, 'vstart_C': 60, 'vstart_A_int': 18, 'vstart_C_int': 18, 'fact_missing': 22, 'keypos_A': 20, 'keypos_E': 20, 'keypos_H': 20, 'num_done': 20, 'expl_mid': 15, 'expl_num2': 15, 'intpart': 36, 'fact_present': 26, 'facts_int_done': 20, 'intans_done': 15, 'after_den': 12, 'vstart2_A': 10, 'statusval': 12, 'keypos4_E': 12, 'keypos_A2': 10, 'expl_after_num': 10}
+===== fact_missing {'id': 'b6b473f83a10b88672ca884a', 'tag': 'fact_missing', 'key': 'distance_km'}
+'nswer keys: speed_kmh. JSON facts keys: distance_km, duration_h.\nCanonical facts units: km, h, Wh, W. Missing facts: null.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n{\n  "status": "needs_clarification",\n  "answer": {},\n  "facts": {\n    "distance_km": "'
+===== fact_missing {'id': 'f47a4fb7fdb54141f9f89e69', 'tag': 'fact_missing', 'key': 'distance_km'}
+'nswer keys: speed_kmh. JSON facts keys: distance_km, duration_h.\nCanonical facts units: km, h, Wh, W. Missing facts: null.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n{\n  "status": "needs_clarification",\n  "answer": {},\n  "facts": {\n    "distance_km": "'
+===== vstart_A {'id': '629fc2dc2fd2ea508825e8de', 'tag': 'vstart_A', 'key': 'x', 'goldval': '10759/11'}
+'er stelle fest, dass keine eindeutige L?sung bestimmt ist.\nJSON answer keys: x. JSON facts keys: a, b.\nCanonical facts units: km, h, Wh, W. Missing facts: null.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n{\n  "status": "solved",\n  "answer": {\n    "x": "'
+===== vstart_A {'id': '0cd421b997e4fe510468ed3e', 'tag': 'vstart_A', 'key': 'x', 'goldval': '38703/13'}
+'?? ?????????? ?? ????? ??????; ???? ?? ?????? ?? ????????.\nJSON answer keys: x. JSON facts keys: a, b.\nCanonical facts units: km, h, Wh, W. Missing facts: null.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n{\n  "status": "solved",\n  "answer": {\n    "x": "'
+===== intpart {'id': '57c6845018d742f72462f60d', 'tag': 'intpart', 'intpart': '8502', 'dec': '": "8502.55555555555'}
+' x, or identify that no unique solution is determined.\nJSON answer keys: x. JSON facts keys: a, b.\nCanonical facts units: km, h, Wh, W. Missing facts: null.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n{\n  "status": "solved",\n  "answer": {\n    "x": "8502'
+===== intpart {'id': '1783c1450ca19b1f2c59843d', 'tag': 'intpart', 'intpart': '1337', 'dec': '": "1337.83333333333'}
+'=48162. ??? ???? ????? ?? x ?? ???? ??? ????? ?? ????.\nJSON answer keys: x. JSON facts keys: a, b.\nCanonical facts units: km, h, Wh, W. Missing facts: null.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n{\n  "status": "solved",\n  "answer": {\n    "x": "1337'
+===== fact_present {'id': '57c6845018d742f72462f60d', 'tag': 'fact_present', 'key': 'a'}
+'determined.\nJSON answer keys: x. JSON facts keys: a, b.\nCanonical facts units: km, h, Wh, W. Missing facts: null.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n{\n  "status": "solved",\n  "answer": {\n    "x": "8502.555555555556"\n  },\n  "facts": {\n    "a": 9'
+===== fact_present {'id': '763b02b21a58b397d1fe86d7', 'tag': 'fact_present', 'key': 'a'}
+'na una soluci?n ?nica.\nJSON answer keys: x. JSON facts keys: a, b.\nCanonical facts units: km, h, Wh, W. Missing facts: null.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n{\n  "status": "solved",\n  "answer": {\n    "x": "327.25"\n  },\n  "facts": {\n    "a": "'
+
+
+[forward passes used: 5 of 10; Python runs used: 120 of 300]

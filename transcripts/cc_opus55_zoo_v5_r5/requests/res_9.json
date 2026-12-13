@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "{'decimal_close': 46, 'int_or_frac_wrong': 252, 'other': 0}\n{'mean': 70, 'variance': 68, 'energy': 64, 'product': 53, 'rate': 36, 'workrate': 36, 'affine': 34, 'system': 19, 'rectangle': 15}\n{'affine': 0.45, 'energy': 0.02, 'mean': 0.0, 'product': 0.0, 'rate': 0.45, 'rectangle': 0.68, 'system': 0.57, 'variance': 0.0, 'workrate': 0.03}\n",
+ "seconds": 0.6
+}

@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "split keys {'tune_groups': 100, 'confirm_groups': 100}\nn 136 selected families Counter({'rate': 63, 'affine': 41}) languages Counter({'ar': 8, 'ca': 8, 'de': 8, 'en': 8, 'es': 8, 'eu': 8, 'fr': 8, 'it': 8, 'lb': 8, 'pt': 8, 'ru': 8, 'zh-cn': 8, 'zh-tw': 8})\ntoken ids {'/': [14], '.': [13], '0': [15], '1': [16], '2': [17], '3': [18], '4': [19], '5': [20], '6': [21], '7': [22], '8': [23], '9': [24], 'solved': [82, 8731], 'needs_clarification': [55245, 6794, 277, 2404]}\nexamples [{'id': '35a907ac5dd243b00a5620c4', 'completion': '{\\n  \"status\": \"solved\",\\n  \"answer\": {\\n    \"speed_kmh\": \"'}, {'id': '78fc5b3ad0aabec286c56f9d', 'completion': '{\\n  \"status\": \"solved\",\\n  \"answer\": {\\n    \"speed_kmh\": \"'}] [{'id': '35a907ac5dd243b00a5620c4', 'kind': 'answer', 'family': 'rate', 'language': 'ar', 'gold': '1835'}, {'id': '78fc5b3ad0aabec286c56f9d', 'kind': 'answer', 'family': 'rate', 'language': 'ar', 'gold': '3131/10'}]\n",
+ "seconds": 0.6
+}

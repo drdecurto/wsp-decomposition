@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# How common is '\"?\"' for missing facts in boundary responses, and status when so\nb=[x for x in g if x['view']=='boundary']\ncnt={}\nfor x in b:\n    r=parse(x['response']); \n    if not r: cnt['nojson']=cnt.get('nojson',0)+1; continue\n    fv=list((r.get('facts') or {}).values())\n    k=('q' if '?' in [str(v) for v in fv] else ('null' if None in fv else 'none'), r.get('status'), x['correct'])\n    cnt[k]=cnt.get(k,0)+1\nfor k,v in sorted(cnt.items(),key=lambda z:-z[1]): print(k,v)\n",
+ "py_run": 22,
+ "turn": 24
+}

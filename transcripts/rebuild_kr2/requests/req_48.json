@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Verify whether the candidate is exactly the rank-8 output projection of v2_mined.\nname=targets[0]\nz=torch.load(WORK+'/candidate_svnorm/'+name+'.pt',map_location='cpu',weights_only=True)\nUc=z['U']; Cc=z['core']; Dc=Uc@Cc\nB0,A0,s0=adapter_factors('v2_mined',name); D0=(s0*(B0@A0)).float()\nCproj=Uc.T@D0\nprint('U orthogonality err',float((Uc.T@Uc-torch.eye(8)).abs().max()))\nprint('core vs U^T D0 relerr',float((Cc-Cproj).norm()/Cc.norm()),'core norms',float(Cc.norm()),float(Cproj.norm()))\nprint('D candidate vs projected D0 relerr',float((Dc-Uc@Cproj).norm()/Dc.norm()))\nprint('candidate strength1 rel pct',float(Dc.norm()/load_original(name).norm()*100),'energy',float(Dc.pow(2).sum()/D0.pow(2).sum()))\nprint('candidate singular values',torch.linalg.svdvals(Cc).tolist())\nprint('D0 sv',torch.linalg.svdvals(A0).mul(s0).tolist())\n# singular values of candidate at all targets, plus core projection identity\nfor n in targets:\n    z=torch.load(WORK+'/candidate_svnorm/'+n+'.pt',map_location='cpu',weights_only=True)\n    U=z['U']; C=z['core']; B,A,s=adapter_factors('v2_mined',n)\n    cp=U.T@(s*(B@A).float())\n    print(n,'orth',float((U.T@U-torch.eye(8)).norm()),'core_relerr',float((C-cp).norm()/C.norm()),'sv',torch.linalg.svdvals(C).tolist())\n",
+ "py_run": 48,
+ "turn": 72
+}

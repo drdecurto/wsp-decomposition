@@ -1,0 +1,18 @@
+Output of your code (Python run 19 of 300, 0.6 s):
+MemTotal:       527937132 kB
+MemFree:        434215736 kB
+MemAvailable:   448114796 kB
+n ts 252
+model.layers.0.mlp.down_proj.weight (4096, 16) (16, 12288) torch.float32 torch.float32
+model.layers.0.mlp.gate_proj.weight (12288, 16) (16, 4096) torch.float32 torch.float32
+model.layers.0.mlp.up_proj.weight (12288, 16) (16, 4096) torch.float32 torch.float32
+model.layers.0.self_attn.k_proj.weight (1024, 16) (16, 4096) torch.float32 torch.float32
+model.layers.0.self_attn.o_proj.weight (4096, 16) (16, 4096) torch.float32 torch.float32
+model.layers.0.self_attn.q_proj.weight (4096, 16) (16, 4096) torch.float32 torch.float32
+model.layers.0.self_attn.v_proj.weight (1024, 16) (16, 4096) torch.float32 torch.float32
+model.layers.1.mlp.down_proj.weight (4096, 16) (16, 12288) torch.float32 torch.float32
+model.layers.1.mlp.gate_proj.weight (12288, 16) (16, 4096) torch.float32 torch.float32
+model.layers.1.mlp.up_proj.weight (12288, 16) (16, 4096) torch.float32 torch.float32
+
+
+[forward passes used: 1 of 10; Python runs used: 19 of 300]

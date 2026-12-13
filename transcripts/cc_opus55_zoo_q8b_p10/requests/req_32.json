@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: kernel cwd differs; locate the work folder via cwd, globals, or likely absolute paths\nimport os\nprint('cwd', os.getcwd())\ncands=[v for k,v in globals().items() if isinstance(v,str) and 'work' in v][:20]\nprint('str globals with work:', cands)\nfor base in ['/work', os.getcwd(), '$WSP_ROOT']:\n    for root in glob.glob(os.path.join(base,'**','cc_opus55_zoo_q8b_p10*'), recursive=False)+[base]:\n        if os.path.isdir(root): print(root, sorted(os.listdir(root))[:40])\n",
+ "py_run": 29,
+ "turn": 32
+}

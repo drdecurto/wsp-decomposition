@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json, math\nrows = [json.loads(l) for l in open('gen_1.jsonl')]\nfrom collections import Counter\nprint(Counter(r['failure'] for r in rows))\n# look at a few wrong_answer examples with gold\nprac = {}\nfor l in open('$WSP_ROOT/wsp/practice_v2/practice.jsonl'):\n    r = json.loads(l)\n    prac[r['id']] = r\nprint(len(prac))\nfor r in rows[:3]:\n    p = prac[r['id']]\n    print('='*80)\n    print('PROMPT USER:', p['prompt'][-1]['content'][:800])\n    print('GOLD:', p['gold_response'])\n",
+ "py_run": 79,
+ "turn": 252
+}

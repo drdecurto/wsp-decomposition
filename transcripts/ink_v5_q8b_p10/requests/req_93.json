@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import os, json\ndef count_correct(filename):\n    correct = 0\n    total = 0\n    with open(filename) as f:\n        for line in f:\n            d = json.loads(line)\n            total += 1\n            if d.get(\"correct\"):\n                correct += 1\n    return correct, total\n\nfor f in [\"gen_5_original.jsonl\",\"gen_5_s0.5.jsonl\",\"gen_5_s1.jsonl\",\"gen_5_s2.jsonl\",\"gen_5_s1.jsonl\"]:\n    if os.path.exists(f):\n        c,t = count_correct(f)\n        print(f, \"correct\", c, \"total\", t, \"acc\", c/t)\n",
+ "py_run": 80,
+ "turn": 103
+}

@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "orig Counter({'wrong': 214, 'approx_str': 60, 'approx_num': 12, 'unparse': 1})\nedit Counter({'wrong': 208, 'approx_str': 61, 'approx_num': 4, 'unparse': 1})\nCounter({'energy': 100, 'rate': 86, 'product': 63, 'affine': 38}) Counter({'affine': 53, 'rate': 27, 'energy': 4})\n[(('units', 'wrong_facts'), 29), (('boundary', 'wrong_facts'), 16), (('base', 'wrong_facts'), 11), (('counterfactual', 'wrong_facts'), 11), (('context_academic', 'wrong_facts'), 11), (('context_business', 'wrong_facts'), 8)]\n",
+ "seconds": 0.6
+}

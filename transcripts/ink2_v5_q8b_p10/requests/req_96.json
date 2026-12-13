@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "print(CONFIG.keys() if isinstance(CONFIG, dict) else type(CONFIG))\nprint(len(NAMES))\nprint([n for n in NAMES][:20])\n",
+ "py_run": 94,
+ "turn": 267
+}

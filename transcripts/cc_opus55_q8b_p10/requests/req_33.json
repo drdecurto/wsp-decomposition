@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis check: does E1 reduce decimal answers dose-dependently? Inspect gen_3 files\nW=WORK\ndef rd(p): return [json.loads(l) for l in open(p)]\nfor s in ['original','s1','s2','s3','s4']:\n    G=rd(f'{W}/gen_3_{s}.jsonl')\n    acc=np.mean([g.get('correct',False) for g in G])\n    dec=0; fails=collections.Counter()\n    for g in G:\n        t=g.get('text') or g.get('response','')\n        try:\n            o=json.loads(t); av=o.get('answer',{})\n            if isinstance(av,dict) and any(re.search(r'\\d\\.\\d',str(x)) for x in av.values()): dec+=1\n        except Exception: pass\n        fails[g.get('failure')]+=1\n    print(s, round(acc,3), 'decimal_ans',dec, dict(fails))\nprint(G[0].keys())\n",
+ "py_run": 29,
+ "turn": 33
+}

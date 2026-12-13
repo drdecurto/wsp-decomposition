@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "\nimport json\n\nwork = \"$WSP_ROOT/wsp/runs/glm53_q8b_p10/work\"\n\nwith open(work + \"/gen_1.jsonl\") as f:\n    gen_results = [json.loads(line) for line in f]\n\n# Look at wrong_answer failures - compare model response vs gold\nwrong_answer = [r for r in gen_results if r.get(\"failure\") == \"wrong_answer\"]\n\nfor r in wrong_answer[:5]:\n    print(\"=\" * 70)\n    print(f\"ID: {r['id']}, Family: {r['family']}, Lang: {r['language']}, View: {r['view']}\")\n    print(f\"Expected status: {r['expected_status']}\")\n    print(f\"\\nModel response (first 400 chars):\\n{r['response'][:400]}\")\n    print(f\"\\nModel response (last 300 chars):\\n...{r['response'][-300:]}\")\n\n",
+ "py_run": 76,
+ "turn": 125
+}

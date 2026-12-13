@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "dose saved; relative Frobenius:\nmodel.layers.22.mlp.down_proj.weight 0.0087\nmodel.layers.22.mlp.gate_proj.weight 0.016138\nmodel.layers.22.mlp.up_proj.weight 0.014467\nmodel.layers.23.mlp.down_proj.weight 0.009098\nmodel.layers.23.mlp.gate_proj.weight 0.014461\nmodel.layers.23.mlp.up_proj.weight 0.013989\ntransfer groups 40 Counter({'workrate': 1456, 'rectangle': 1352, 'system': 1352})\npanel 512 practice 128 transfer 384 transfer groups 40\ntransfer family Counter({'system': 128, 'workrate': 128, 'rectangle': 128})\ntransfer views Counter({'distractor': 48, 'expansion': 48, 'boundary': 48, 'context_academic': 48, 'base': 48, 'context_business': 48, 'paraphrase': 48, 'counterfactual': 48})\n",
+ "seconds": 5.1
+}

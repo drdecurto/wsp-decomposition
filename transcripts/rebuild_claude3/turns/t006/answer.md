@@ -1,0 +1,1 @@
+I’ll use one pooled teacher-forced pass to measure both mechanisms at once. The probes will end immediately before the relevant token: the first answer token for fractions, and `null`, a present fact, or `status` for the missing-fact edit. This also lets me check the two reported detector activations before constructing the rank-1 changes.

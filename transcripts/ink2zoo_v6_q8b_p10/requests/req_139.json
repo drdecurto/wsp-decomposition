@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "from safetensors.torch import load_file\nd = load_file('edited/model.layers.22.mlp.gate_proj.weight.safetensors')\nprint(list(d.keys()))\n",
+ "py_run": 137,
+ "turn": 165
+}

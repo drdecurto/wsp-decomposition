@@ -1,0 +1,10 @@
+Output of your code (Python run 34 of 300, 0.6 s):
+sweep composition Counter({('practice', 'energy'): 23, ('practice', 'rate'): 23, ('practice', 'affine'): 21, ('practice', 'variance'): 21, ('practice', 'product'): 20, ('practice', 'mean'): 20})
+groups 85 devhold Counter({'dev': 128})
+langs Counter({'en': 16, 'ru': 16, 'eu': 13, 'lb': 12, 'ar': 10, 'es': 10, 'fr': 8, 'it': 8, 'zh-cn': 8, 'zh-tw': 8, 'de': 7, 'ca': 6, 'pt': 6}) views Counter({'boundary': 17, 'expansion': 17, 'distractor': 16, 'context_academic': 16, 'counterfactual': 15, 'context_business': 15, 'base': 13, 'paraphrase': 13, 'units': 6})
+dev/hold sizes 120 80 devset 512 devids 512
+hold ids sample ['56c0a063b4c1da1169ce91b8', 'b539f7a512b592a937669912', '07c2e795a44978b0211d3d2f']
+current saved edit dirs [('candidate_late_down', 8), ('candidate_mlp_circuits', 8)]
+
+
+[forward passes used: 6 of 10; Python runs used: 34 of 300]

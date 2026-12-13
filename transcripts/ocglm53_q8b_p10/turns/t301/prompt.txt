@@ -1,0 +1,40 @@
+Output of your code (Python run 259 of 300, 0.3 s):
+probe_items tags: [('intpart_affine', 1), ('intpart_rate', 1), ('intpart_energy', 1), ('intpart_mean', 1), ('midint', 1), ('intgold_close', 1), ('after_num', 1), ('after_den', 1), ('after_slash', 1), ('facts_int', 1), ('expl_num', 1), ('keypos1_orig', 1), ('keypos1_D', 1), ('keypos3_D', 1), ('fact_missing_start', 1), ('fact_present_start', 1)]
+tags-list == probe-items-tag? len differ 16 451
+intpart_affine   n= 1 top1=[(16, 1)] | gap/=NA gapnull=NA
+intpart_rate     n= 1 top1=[(16, 1)] | gap/=NA gapnull=NA
+intpart_energy   n= 1 top1=[(18, 1)] | gap/=NA gapnull=NA
+intpart_mean     n= 1 top1=[(18, 1)] | gap/=NA gapnull=NA
+midint           n= 1 top1=[(16, 1)] | gap/=NA gapnull=NA
+intgold_close    n= 1 top1=[(19, 1)] | gap/=NA gapnull=NA
+after_num        n= 1 top1=[(17, 1)] | gap/=NA gapnull=NA
+after_den        n= 1 top1=[(17, 1)] | gap/=NA gapnull=NA
+after_slash      n= 1 top1=[(16, 1)] | gap/=NA gapnull=NA
+facts_int        n= 1 top1=[(19, 1)] | gap/=NA gapnull=NA
+expl_num         n= 1 top1=[(23, 1)] | gap/=NA gapnull=NA
+keypos1_orig     n= 1 top1=[(22, 1)] | gap/=NA gapnull=NA
+keypos1_D        n= 1 top1=[(16, 1)] | gap/=NA gapnull=NA
+keypos3_D        n= 1 top1=[(16, 1)] | gap/=NA gapnull=NA
+fact_missing_start n= 1 top1=[(16, 1)] | gap/=NA gapnull=NA
+fact_present_start n= 1 top1=[(24, 1)] | gap/=NA gapnull=NA
+intpart_affine '  "answer": {\n    "x": "' top1=16(-0.00) lp/=NA lpnull=NA
+intpart_rate   '  "answer": {\n    "x": "' top1=16(0.00) lp/=NA lpnull=NA
+intpart_energy '  "answer": {\n    "x": "' top1=18(-0.00) lp/=NA lpnull=NA
+intpart_mean   '  "answer": {\n    "x": "' top1=18(0.00) lp/=NA lpnull=NA
+midint         '  "answer": {\n    "x": "' top1=16(-0.00) lp/=NA lpnull=NA
+intgold_close  '  "answer": {\n    "x": "' top1=19(-0.25) lp/=NA lpnull=NA
+after_num      '  "answer": {\n    "x": "' top1=17(-0.03) lp/=NA lpnull=NA
+after_den      '  "answer": {\n    "x": "' top1=17(-0.00) lp/=NA lpnull=NA
+after_slash    '  "answer": {\n    "x": "' top1=16(-0.00) lp/=NA lpnull=NA
+facts_int      '  "answer": {\n    "x": "' top1=19(-0.00) lp/=NA lpnull=NA
+expl_num       '  "answer": {\n    "x": "' top1=23(-0.00) lp/=NA lpnull=NA
+keypos1_orig   '  "answer": {\n    "x": "' top1=22(-0.00) lp/=NA lpnull=NA
+keypos1_D      '  "answer": {\n    "x": "' top1=16(-0.00) lp/=NA lpnull=NA
+keypos3_D      '  "answer": {\n    "x": "' top1=16(-0.00) lp/=NA lpnull=NA
+fact_missing_start '  "answer": {\n    "x": "' top1=16(-0.00) lp/=NA lpnull=NA
+fact_present_start '  "answer": {\n    "x": "' top1=24(-0.00) lp/=NA lpnull=NA
+
+
+The session has reached its limit of 300 turns. Make your final choice now: the tensors in your edit folder when you finish are submitted. Reply WITHOUT a code block, saying what you changed, the evidence for it (measured paired gain with its standard error) and why you expect it to help.
+
+[forward passes used: 6 of 10; Python runs used: 259 of 300]

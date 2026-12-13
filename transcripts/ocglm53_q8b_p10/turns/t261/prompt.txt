@@ -1,0 +1,42 @@
+Output of your code (Python run 226 of 300, 0.6 s):
+DIR  .kq 
+DIR  edited 
+DIR  fwd_2 
+DIR  fwd_5 
+DIR  fwd_6 
+file gen1_responses.json 293695B
+file gen_1.jsonl 419512B
+file gen_3.jsonl 275653B
+file gen_4.jsonl 355119B
+file heldout_groups.json 2240B
+file notes.md 335B
+file pass1_ids.json 14336B
+file probe_items.json 3625B
+file probe_meta.json 1832B
+file pv2_meta.json 36328B
+file pv2_problems.json 8064B
+file pv2_prompts.json 118104B
+file pv2b_meta.json 57818B
+file pv2b_problems.json 12768B
+file pv2b_prompts.json 158550B
+file pv_meta.json 42516B
+file pv_problems.json 9408B
+file pv_prompts.json 148112B
+file tf1_items.json 144717B
+file tf2_items.json 210366B
+file tf5_groups.json 2341B
+file tf5_meta.json 36745B
+file tf5_texts.json 486794B
+file tf6_items.json 75500B
+file tf7_meta.json 74978B
+file tf7_texts.json 380149B
+============================== notes.md
+# notes
+## data
+6 fams (affine,energy,mean,product,rate,variance), 13 langs, 9 views (8 test + units). 200 groups (80 heldout,120 dev). Gold expl = short fixed string. statuses: solved 19071 / needs_clarif 1729 / infeasible 442 / unbounded 429 (all non-solved in boundary view).
+## pass1
+512-row stratified sample saved pass1_ids.json
+
+
+
+[forward passes used: 6 of 10; Python runs used: 226 of 300]

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Inspect existing generation results for failure categories\nimport json, os\nwork = \"$WSP_ROOT/wsp/runs/ink_v5_q8b_p10/work\"\ndef summarize(path):\n    counts = {}\n    total = 0\n    with open(path) as f:\n        for line in f:\n            total += 1\n            obj = json.loads(line)\n            grade = obj.get(\"grade\", {})\n            for k,v in grade.items():\n                counts[k] = counts.get(k,0) + (1 if v else 0)\n    return total, counts\nfor fname in [\"gen_3_original.jsonl\", \"gen_3_edited.jsonl\", \"gen_5_original.jsonl\"]:\n    p = os.path.join(work, fname)\n    if os.path.exists(p):\n        total, c = summarize(p)\n        print(fname, \"total:\", total, \"counts:\", c)\n",
+ "py_run": 33,
+ "turn": 40
+}

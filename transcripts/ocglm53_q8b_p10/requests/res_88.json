@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "pv2b problems 114 statuses {'infeasible': 9, 'solved': 60, 'needs_clarification': 36, 'unbounded': 9}\npv2b rows 456\ntf-design solved 60 | int-gold 18\nfact_missing 22\nfact_present 0\nintpart 0 num_done 20 expl_mid 15 expl_num2 15\npass-5 texts 288 token total 77897 max 403\ntags {'vstart_A': 60, 'vstart_C': 60, 'vstart_A_int': 18, 'vstart_C_int': 18, 'fact_missing': 22, 'keypos_A': 20, 'keypos_E': 20, 'keypos_H': 20, 'num_done': 20, 'expl_mid': 15, 'expl_num2': 15}\n",
+ "seconds": 0.9
+}

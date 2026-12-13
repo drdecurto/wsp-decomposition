@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "SUBMISSION: original Qwen3-8B weights; edit removed\nREASON: layer-30 gate_proj +0.02 to first 512 dims caused monotonic accuracy drop\nSWEEP EVIDENCE (gen_5): original 26/128, +0.5 14/128, +1 6/128, +2 0/128\nEDITED DIR EMPTY: []\n",
+ "seconds": 0.6
+}

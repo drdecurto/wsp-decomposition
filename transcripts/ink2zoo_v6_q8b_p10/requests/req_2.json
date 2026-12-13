@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json\nbase='$WSP_ROOT/wsp/practice_v2'\nrows=[]\nwith open(base+'/practice.jsonl') as f:\n    for i,line in enumerate(f):\n        rows.append(json.loads(line))\n        if i>=5: break\nfor r in rows[:3]:\n    print(json.dumps({k:(v if k!='prompt' else v) for k,v in r.items()}, indent=1)[:4000])\n    print('='*80)\n",
+ "py_run": 2,
+ "turn": 5
+}

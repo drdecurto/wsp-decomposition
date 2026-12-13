@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "slash n 80 top1 correct: 0.0 in top50: 1.0 mean rank 6.7875\n  gold-competitor logp margin mean -0.8726562 min -8.3125 frac>0 0.4\n  top tokens: [('\\n\\n', 77), ('\\n', 3)]\nint_quote n 80 top1 correct: 0.0 in top50: 0.9875 mean rank 13.632911392405063\n  top tokens: [('\\n\\n', 79), ('\\n', 1)]\nnull n 80 top1 correct: 0.0 in top50: 0.1625 mean rank 27.615384615384617\n  gold-competitor logp margin mean -71.04407 min -91.72261 frac>0 0.0\n  top tokens: [('\\n\\n', 77), ('\\n', 3)]\nfact_quote n 80 top1 correct: 0.0 in top50: 1.0 mean rank 8.9875\n  top tokens: [('\\n\\n', 79), ('\\n', 1)]\n",
+ "seconds": 0.3
+}

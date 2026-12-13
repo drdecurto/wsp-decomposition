@@ -1,0 +1,19 @@
+Output of your code (Python run 23 of 300, 0.6 s):
+Total responses with '/' in answer: 39
+Total responses with '.' in answer: 269
+By family ('/' in answer): Counter({'affine': 17, 'rate': 11, 'energy': 7, 'product': 2, 'variance': 2})
+By language ('/' in answer): Counter({'zh-cn': 12, 'zh-tw': 10, 'en': 4, 'ru': 4, 'ar': 3, 'ca': 2, 'fr': 2, 'de': 1, 'es': 1})
+By view ('/' in answer): Counter({'paraphrase': 10, 'distractor': 7, 'context_academic': 5, 'expansion': 5, 'counterfactual': 5, 'base': 4, 'context_business': 3})
+  [FRAC | affine | ca | base | correct=True] {   "status": "solved",   "answer": {     "x": "20380/42"   },   "facts": {     "a": "42",     "b": "20380"   },   "explanation": "L'equaci? a*x = b es pot resoldre per x dividint b entre a. Amb a = 42 i b = 20380, la soluci? ?s x = 20380/4
+  [FRAC | affine | en | base | correct=True] {   "status": "solved",   "answer": {     "x": "6321/19"   },   "facts": {     "a": "19",     "b": "6321"   },   "explanation": "The equation a*x = b can be solved for x by dividing both sides by a, resulting in x = b/a. Given a = 19 and b 
+  [FRAC | affine | zh-cn | base | correct=True] {   "status": "solved",   "answer": {     "x": "14577/22"   },   "facts": {     "a": 22,     "b": 14577   },   "explanation": "????????? a*x = b ??? x = b/a??? a ? b ???????? a ? 0????????????" }
+  [FRAC | rate | zh-tw | base | correct=False] {   "status": "solved",   "answer": {     "speed_kmh": "176/1"   },   "facts": {     "distance_km": "8840",     "duration_h": "50"   },   "explanation": "????????????????? 8840 ?? ? 50 ?? = 176.8 km/h???????? 176/1?" }
+  [FRAC | affine | ar | paraphrase | correct=True] {   "status": "solved",   "answer": {     "x": "38703/13"   },   "facts": {     "a": "13",     "b": "38703"   },   "explanation": "??? ???????? a*x = b? ???? ??? ??????? ??? a? ??? ???? x = b/a. ??? ?? a = 13 ?b = 38703? ??? x = 38703/13." 
+  [FRAC | affine | ca | paraphrase | correct=True] {   "status": "solved",   "answer": {     "x": "38703/13"   },   "facts": {     "a": "13",     "b": "38703"   },   "explanation": "Es resol l'equaci? a*x = b en els reals. Donat que a = 13 i b = 38703, es calcula x = b/a = 38703/13." }
+  [FRAC | affine | de | paraphrase | correct=True] {   "status": "solved",   "answer": {     "x": "20380/42"   },   "facts": {     "a": "42",     "b": "20380"   },   "explanation": "Die Gleichung a*x = b wird gel?st, indem x = b/a berechnet wird. Da a = 42 und b = 20380 sind, ergibt sich x 
+  [FRAC | affine | en | paraphrase | correct=True] {   "status": "solved",   "answer": {     "x": "10758/11"   },   "facts": {     "a": "11",     "b": "10758"   },   "explanation": "The equation a*x = b can be solved for x by dividing both sides by a, resulting in x = b/a. Given a = 11 and 
+  [FRAC | affine | fr | paraphrase | correct=True] {   "status": "solved",   "answer": {     "x": "10758/11"   },   "facts": {     "a": "11",     "b": "10758"   },   "explanation": "L'?quation a*x = b avec a = 11 et b = 10758 peut ?tre r?solue en divisant b par a, ce qui donne x = 10758/11.
+  [FRAC | energy | fr | paraphrase | correct=False] {   "status": "solved",   "answer": {     "hours": "19160/35"   },   "facts": {     "capacity_wh": "19160",     "watts": "35",     "efficiency": "4/5"   },   "explanation": "La capacit? utilisable de la batterie est calcul?e en multipliant 
+
+
+[forward passes used: 1 of 10; Python runs used: 23 of 300]

@@ -1,0 +1,192 @@
+Output of your code (Python run 26 of 300, 0.6 s):
+Total: 512, Failures: 454
+
+Failure types:
+  wrong_answer: 326
+  wrong_facts: 74
+  wrong_status: 32
+  cut_at_max_tokens: 19
+  invalid_json: 3
+
+=== Wrong Answer Analysis (326 cases) ===
+Answer format in wrong_answer cases:
+  Contains decimal (.): 205
+  Contains fraction (/): 9
+  Other/parse error: 112
+
+=== Detailed wrong_answer examples ===
+
+--- Example 1 ---
+ID: f3252befad8132d09a79677b
+Family: variance, View: expansion, Language: ar
+Response: {
+  "status": "solved",
+  "answer": {
+    "variance": "16624.666666666666"
+  },
+  "facts": {
+    "a": "552",
+    "b": "9",
+    "c": "75",
+    "convention": "population"
+  },
+  "explanation": "?? ???? ??????? ???????? ???????? 'population' ??? ??? ????? ??????? ???????? ??? ??? ??????? n. ????? ??????? ????? ?????? ?????????? ????????."
+}
+Gold: N/A
+
+--- Example 2 ---
+ID: 1241328776cc1ca3d64db337
+Family: affine, View: context_business, Language: ar
+Response: {
+  "status": "solved",
+  "answer": {
+    "x": "10311.666666666666"
+  },
+  "facts": {
+    "a": "9",
+    "b": "92805"
+  },
+  "explanation": "??? ???????? a*x = b? ???? ??? ??????? ??? a? ?? x = b/a. ?????? ????? ???????: x = 92805 / 9 = 10311.666666666666."
+}
+Gold: N/A
+
+--- Example 3 ---
+ID: d1bce40751495f92264babdd
+Family: variance, View: base, Language: fr
+Response: {
+  "status": "solved",
+  "answer": {
+    "variance": "113333.44444444444"
+  },
+  "facts": {
+    "a": "1327",
+    "b": "4",
+    "c": "14",
+    "convention": "population"
+  },
+  "explanation": "La variance de la population est calcul?e en divisant la somme des carr?s des ?carts par n. La moyenne est (1327 + 4 + 14)/3 = 448.3333333333333. Les ?carts sont (1327 - 448.3333333333333)^2, (4 - 448.3333333333333)^2, (14 - 448.3333333333333)^2. La somme des carr?s des ?carts est 129999.33333333333. Divis
+Gold: N/A
+
+--- Example 4 ---
+ID: 4eb50e523ebe868822c64a77
+Family: variance, View: paraphrase, Language: eu
+Response: {
+  "status": "solved",
+  "answer": {
+    "variance": 15603.666666666667
+  },
+  "facts": {
+    "a": 423,
+    "b": 44,
+    "c": 26,
+    "convention": "population"
+  },
+  "explanation": "Zerrendaren bariantza kalkulatzeko, lehenik batezbesteko aritmetiko konputatzen da. Ondoren, elementu bakoitzaren batezbestekoarekiko diferentzia karratuen batura kalkulatzen da, eta azkenik, n-ren zatiketa egiten da (population konbentzioa)."
+}
+Gold: N/A
+
+--- Example 5 ---
+ID: 6008b69145bfe61970f8afc5
+Family: energy, View: distractor, Language: it
+Response: {
+  "status": "solved",
+  "answer": {
+    "hours": "38.08"
+  },
+  "facts": {
+    "capacity_wh": "2360",
+    "watts": "25",
+    "efficiency": "4/5"
+  },
+  "explanation": "La capacit? utilizzabile della batteria ? calcolata moltiplicando la capacit? totale per la frazione utilizzabile (2360 * 4/5 = 1888 Wh). Le ore di funzionamento si ottengono dividendo la capacit? utilizzabile per il carico costante (1888 / 25 = 38.08 h)."
+}
+Gold: N/A
+
+--- Example 6 ---
+ID: a214b8a5b32d97972ab5cfee
+Family: product, View: counterfactual, Language: pt
+Response: {
+  "status": "solved",
+  "answer": {
+    "x": 1928,
+    "y": 0,
+    "maximum": 3718384
+  },
+  "facts": {
+    "total": 1928,
+    "domain": "nonnegative"
+  },
+  "explanation": "O problema ? maximizar a fun??o x*x*y sujeito ? restri??o x + y = 1928, com x e y n?o negativos. Substituindo y = 1928 - x na fun??o, obtemos f(x) = x^2*(1928 - x). Derivando e encontrando o ponto cr?tico, descobrimos que o m?ximo ocorre em x = 1928 e y = 0, resultando em um valor m?ximo de 3718384."
+}
+Gold: N/A
+
+--- Example 7 ---
+ID: d3737b4f3cf36df2c0599126
+Family: energy, View: context_academic, Language: ar
+Response: {
+  "status": "solved",
+  "answer": {
+    "hours": "1000"
+  },
+  "facts": {
+    "capacity_wh": "8650",
+    "watts": "32",
+    "efficiency": "4/5"
+  },
+  "explanation": "?? ???? ??? ??????? ???????? ???????? ??????: ??? ??????? = (????? ?????? ???? ? ???? ???????) / ????? ?????????. ???: (8650 ? 4/5) / 32 = 6920 / 32 = 216.25 ????. ??? ???? ?? ???? ??? ?? ??????? ???????? ??????? ?? 1000 ????."
+}
+Gold: N/A
+
+--- Example 8 ---
+ID: 7761de3d00ad8365d5cb9ff7
+Family: variance, View: expansion, Language: it
+Response: {
+  "status": "solved",
+  "answer": {
+    "variance": "103644.66666666666"
+  },
+  "facts": {
+    "a": "805",
+    "b": "12",
+    "c": "38",
+    "convention": "population"
+  },
+  "explanation": "La varianza della popolazione ? calcolata dividendo la somma dei quadrati delle deviazioni dalla media per il numero di elementi (n). I valori forniti sono [805, 12, 38]. La media ? (805 + 12 + 38)/3 = 285/3 = 95. Le deviazioni sono (805 - 95) = 710, (12 - 95) = -83, (38 - 95) = -57. I quadrati delle devia
+Gold: N/A
+
+--- Example 9 ---
+ID: 2874a166d0cfce5a3a29f803
+Family: product, View: paraphrase, Language: zh-tw
+Response: {
+  "status": "solved",
+  "answer": {
+    "x": "160",
+    "y": "160",
+    "maximum": "4096000"
+  },
+  "facts": {
+    "total": "320",
+    "domain": "nonnegative"
+  },
+  "explanation": "??? x + y = 320 ???? x*x*y?????????????????? y = 320 - x ????????? f(x) = x^2*(320 - x)???????????? x = 160?y = 160????? 160^2 * 160 = 4096000?"
+}
+Gold: N/A
+
+--- Example 10 ---
+ID: 39cca5eacceaf19a7f436089
+Family: affine, View: expansion, Language: de
+Response: {
+  "status": "solved",
+  "answer": {
+    "x": "406.2959183673469"
+  },
+  "facts": {
+    "a": "49",
+    "b": "19908"
+  },
+  "explanation": "Die Gleichung a*x = b wird gel?st, indem x = b/a berechnet wird. Da a = 49 und b = 19908 sind, ergibt sich x = 19908 / 49 = 406.2959183673469."
+}
+Gold: N/A
+
+
+[forward passes used: 1 of 10; Python runs used: 26 of 300]

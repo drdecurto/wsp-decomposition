@@ -1,0 +1,33 @@
+Output of your code (Python run 45 of 300, 0.6 s):
+
+ITEM 0
+
+ITEM 3
+alignment i 0 p 232
+2 top  " expected current distance
+3 top distance expected current distance
+4 top _km expected current distance
+5 top ": expected current distance
+6 top  "? expected current distance
+alignment i 1 p 239
+2 top ":{" expected current distance
+3 top distance expected current distance
+4 top _km expected current distance
+5 top ": expected current distance
+6 top null expected current distance
+alignment i 3 p 288
+2 top con expected current vention
+3 top vention expected current vention
+4 top ": expected current vention
+5 top  "? expected current vention
+6 top "
+ expected current vention
+alignment i 4 p 286
+2 top con expected current vention
+3 top vention expected current vention
+4 top ":" expected current vention
+5 top  "?" expected current vention
+6 top }," expected current vention
+
+
+[forward passes used: 7 of 10; Python runs used: 45 of 300]

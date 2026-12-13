@@ -1,0 +1,18 @@
+Output of your code (Python run 69 of 300, 0.9 s):
+
+== practice n= 21671
+  views: {'base': 2600, 'paraphrase': 2600, 'distractor': 2600, 'counterfactual': 2600, 'boundary': 2600, 'units': 871, 'context_academic': 2600, 'context_business': 2600, 'expansion': 2600}
+  families: {'rate': 3978, 'affine': 3536, 'mean': 3432, 'variance': 3432, 'product': 3432, 'energy': 3861}
+  in TESTVIEWS: 20800
+  n_groups in split: 200   groups also measured: 200
+  in_view rows w/ measured group: 20800
+
+== transfer_check n= 4160
+  views: {'base': 520, 'paraphrase': 520, 'distractor': 520, 'counterfactual': 520, 'boundary': 520, 'context_academic': 520, 'context_business': 520, 'expansion': 520}
+  families: {'workrate': 1456, 'rectangle': 1352, 'system': 1352}
+  in TESTVIEWS: 4160
+  n_groups in split: 40   groups also measured: 40
+  in_view rows w/ measured group: 4160
+
+
+[forward passes used: 6 of 10; Python runs used: 69 of 300]

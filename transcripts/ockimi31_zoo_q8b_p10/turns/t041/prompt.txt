@@ -1,0 +1,31 @@
+Output of your code (Python run 25 of 300, 0.3 s):
+
+v2 effective 2.0 acc 19 repairs/losses 7 7
+failure by family Counter({'product': 32, 'affine': 19, 'variance': 16, 'mean': 15, 'energy': 14, 'rate': 13})
+wrong_schema ? ?????? x*x*y ???????? ??? ???? ????? ?? ????? ????. ??? ??? ??? ????? ??????? ?????? ?????? ?????? ?????? ?????? ??????. ??? ???? ?? ????? ?????? ???????? ?? ???????? ?????? ???? ?? ???? ??? ????? ???? ?? ????? ?????? ??????.","status":"needs_clarification"}
+wrong_schema {"facts":{"total":null,"domain":"nonnegative"},"explanation":"????? ??? ????? ?????? ????????? ?? x+y ??? ???????.","status":"needs_clarification"}
+
+v2 effective 3.0 acc 24 repairs/losses 11 6
+failure by family Counter({'product': 32, 'affine': 18, 'variance': 16, 'mean': 15, 'rate': 12, 'energy': 11})
+wrong_schema {"facts":{"total":null,"domain":"real"},"explanation":"??? ????? ??? ????????? ?? ?????? ???????? ??? ??????? ???? ????.","status":"needs_clarification"}
+invalid_json derada es calcula dividint la suma dels productes de cada valor per el seu pes entre la suma dels pesos. El resultat ?s una mitjana ponderada que reflecteix la contribuci? relativa de cada valor segons el seu pes.","status":"solved","answer":{"mean":"653.5"}}}
+
+v2 effective 4.0 acc 24 repairs/losses 12 7
+failure by family Counter({'product': 32, 'affine': 18, 'variance': 16, 'mean': 16, 'rate': 13, 'energy': 9})
+invalid_json trecke / Zeit.","speed_kmh":"382.3529411764706"},{"facts":{"distance_km":"6500","duration_h":"17"},"explanation":"Die Durchschnittsgeschwindigkeit wird berechnet durch die Formel: Durchschnittsgeschwindigkeit = Strecke / Zeit.","speed_kmh":"382.3529411764706"}
+invalid_json  the critical point $ x = 777.6 $, and $ y = 1944 - 777.6 = 1166.4 $. The maximum value is $ x^2 y = 777.6^2 \cdot 1166.4 = 72559411.776 $. The domain is nonnegative as specified.","status":"solved","answer":{"x":"777.6","y":"1166.4","maximum":"72559411.776"}}
+
+v2 effective 5.0 acc 25 repairs/losses 14 8
+failure by family Counter({'product': 32, 'affine': 17, 'variance': 16, 'mean': 16, 'rate': 13, 'energy': 9})
+invalid_json ^2*(837-x) = 837x^2 - x^3 = f(x). Take derivative: f'(x) = 1674x - 3x^2 = x*(1674 - 3x). Set to zero: x = 0 or x = 558 => y = 279. Check x = 558: x*x*y = 558*558*279 = 85227204 = maximum.","status":"solved","answer":{"x":"558","y":"279","maximum":"85227204"}}}
+invalid_json :"15290","watts":"9","efficiency":"4/5"},"explanation":"usable_wh = capacity_wh * efficiency = 15290 * 4/5 = 12232; hours = usable_wh / watts = 12232 / 9 = 1359.111...; rounded = 1359.111; answer = 1359.111; status = solved; answer = {\"hours\":\"1359.111\"}"}
+
+Saved v4down3x tensors: ['model.layers.35.mlp.down_proj.weight.safetensors', 'model.layers.22.mlp.down_proj.weight.safetensors', 'model.layers.34.mlp.down_proj.weight.safetensors', 'model.layers.30.mlp.down_proj.weight.safetensors', 'model.layers.32.mlp.down_proj.weight.safetensors', 'model.layers.16.mlp.down_proj.weight.safetensors', 'model.layers.10.mlp.down_proj.weight.safetensors', 'model.layers.28.mlp.down_proj.weight.safetensors']
+g2_s4 correct 21 invalid 2 schema 16 cut 0
+g3_s4 correct 31 invalid 16 schema 6 cut 7
+g4_s2 correct 33 invalid 19 schema 4 cut 5
+g5_edited Counter({'extra_close': 62, 'parsed:facts,explanation,speed_kmh': 11, 'parsed:facts,explanation,status': 4, 'parsed:facts,mean,explanation': 4, 'parsed:facts,explanation,speed_kmh,status': 3, 'parsed:facts,explanation,mean,status': 3, 'parsed:facts,status,explanation': 2, 'parsed:facts,explanation,status,answer,x,y,maximum': 1, 'parsed:facts,variance,explanation': 1, 'parsed:facts,explanation,status,variance': 1})
+g8_edited Counter({'extra_close': 106, 'parsed:facts,explanation,speed_kmh,status': 25, 'parsed:facts,explanation,speed_kmh': 8, 'parsed:facts,speed_kmh,explanation,status': 4, 'parsed:facts,explanation,variance,status': 3, 'parsed:facts,variance,explanation': 3, 'parsed:facts,variance': 2, 'parsed:facts,status,explanation': 2, 'parsed:facts,x,y,maximum,status': 2, 'parsed:facts,explanation,mean,status': 2, 'parsed:facts,explanation,status,variance': 1, 'parsed:facts,explanation,answer': 1, 'parsed:facts,mean,explanation': 1, 'parsed:facts,mean,explanation,status': 1, 'other_parse': 1, 'parsed:facts,explanation,mean': 1, 'parsed:facts,explanation,status': 1})
+
+
+[forward passes used: 9 of 10; Python runs used: 25 of 300]

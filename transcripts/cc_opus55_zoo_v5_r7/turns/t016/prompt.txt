@@ -1,0 +1,34 @@
+Output of your code (Python run 14 of 300, 1.8 s):
+               norm       cos
+typ                          
+down_proj  0.571190  0.334227
+gate_proj  0.978350  0.273357
+k_proj     0.212748  0.219798
+o_proj     0.497832  0.287000
+q_proj     0.459504  0.238571
+up_proj    0.909342  0.278216
+v_proj     0.230387  0.278296
+                                        name   L        typ      norm       cos
+203     model.layers.35.mlp.down_proj.weight  35  down_proj  0.751288  0.413185
+175     model.layers.31.mlp.down_proj.weight  31  down_proj  0.717462  0.402918
+196     model.layers.34.mlp.down_proj.weight  34  down_proj  0.667144  0.391769
+63      model.layers.17.mlp.down_proj.weight  17  down_proj  0.602728  0.390842
+42      model.layers.14.mlp.down_proj.weight  14  down_proj  0.546125  0.383927
+172  model.layers.30.self_attn.o_proj.weight  30     o_proj  0.696266  0.383899
+204     model.layers.35.mlp.gate_proj.weight  35  gate_proj  1.335856  0.383703
+49      model.layers.15.mlp.down_proj.weight  15  down_proj  0.547159  0.378032
+56      model.layers.16.mlp.down_proj.weight  16  down_proj  0.553230  0.376772
+70      model.layers.18.mlp.down_proj.weight  18  down_proj  0.608648  0.373830
+168     model.layers.30.mlp.down_proj.weight  30  down_proj  0.720282  0.372213
+35      model.layers.13.mlp.down_proj.weight  13  down_proj  0.522950  0.370568
+205       model.layers.35.mlp.up_proj.weight  35    up_proj  1.250950  0.370536
+198       model.layers.34.mlp.up_proj.weight  34    up_proj  1.231497  0.369732
+21      model.layers.11.mlp.down_proj.weight  11  down_proj  0.528493  0.363775
+28      model.layers.12.mlp.down_proj.weight  12  down_proj  0.536727  0.362026
+189     model.layers.33.mlp.down_proj.weight  33  down_proj  0.656515  0.360929
+112     model.layers.23.mlp.down_proj.weight  23  down_proj  0.671072  0.356339
+105     model.layers.22.mlp.down_proj.weight  22  down_proj  0.655727  0.356090
+123  model.layers.24.self_attn.o_proj.weight  24     o_proj  0.593059  0.352705
+
+
+[forward passes used: 1 of 10; Python runs used: 14 of 300]

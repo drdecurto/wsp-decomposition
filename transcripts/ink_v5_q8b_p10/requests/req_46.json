@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Verify whether current edited state equals original via paired generation\nimport json, os\nwork = \"$WSP_ROOT/wsp/runs/ink_v5_q8b_p10/work\"\n# Pick 32 practice ids from gen_3 sample\nids = []\nwith open(os.path.join(work, \"gen_3_original.jsonl\")) as f:\n    for i, line in enumerate(f):\n        obj = json.loads(line)\n        ids.append(obj[\"id\"])\n        if len(ids) >= 32:\n            break\n# Write ids to file for forward pass\nwith open(os.path.join(work, \"sample_32.json\"), \"w\") as f:\n    json.dump(ids, f)\nprint(\"selected ids:\", len(ids))\n# Build forward request comparing both on same 32 problems\nreq = {\"type\":\"generate\", \"model\":\"both\", \"problems_file\": os.path.join(work, \"sample_32.json\")}\nwith open(os.path.join(work, \"req_gen.json\"), \"w\") as f:\n    json.dump(req, f)\nprint(\"request saved\")\n",
+ "py_run": 41,
+ "turn": 48
+}

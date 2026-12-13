@@ -1,0 +1,14 @@
+Output of your code (Python run 10 of 300, 0.6 s):
+cat       approx_right  cut_at_max_tokens  ...  wrong_status  wrong_value
+family                                     ...                           
+affine               5                  0  ...             3            6
+energy               0                  2  ...             0           66
+mean                 0                  1  ...             9           88
+product              0                  3  ...            14           41
+rate                31                  0  ...             0           10
+variance             0                  1  ...             5           80
+
+[6 rows x 8 columns]
+
+
+[forward passes used: 1 of 10; Python runs used: 10 of 300]

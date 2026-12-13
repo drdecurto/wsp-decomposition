@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Check gold format vs model failure: does the decimal first appear in explanation (upstream) or only in answer field?\nrows=[json.loads(l) for l in open('$WSP_ROOT/wsp/practice_v2/practice.jsonl')]\nbyid={r['id']:r for r in rows}\ng=[json.loads(l) for l in open('gen_1.jsonl')]\nprint(byid[g[0]['id']]['gold_response'][:400])\nimport re\nwa=[x for x in g if x['failure']=='wrong_answer']\nc=collections.Counter()\nfor x in wa:\n    t=x['response']; i=t.find('\"answer\"'); j=t.find('\"explanation\"')\n    ans=t[i:i+120]; \n    c[('dec_ans' if re.search(r'\\d\\.\\d',ans) else 'nodec_ans', 'order_expl_first' if 0<=j<i else 'ans_first')]+=1\nprint(c)\nprint(collections.Counter(x['family'] for x in g), collections.Counter(x['family'] for x in wa))\n",
+ "py_run": 30,
+ "turn": 34
+}

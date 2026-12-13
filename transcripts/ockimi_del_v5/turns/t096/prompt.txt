@@ -1,0 +1,11 @@
+Output of your code (Python run 72 of 300, 1.2 s):
+heldout overlap baseline ids/groups 0 0
+current selected equals baseline ids True heldout equals baseline ids False
+heldout n/groups 512 81 baseline group overlap 77
+heldout views Counter({'base': 62, 'boundary': 62, 'context_academic': 61, 'context_business': 61, 'counterfactual': 61, 'distractor': 61, 'expansion': 61, 'paraphrase': 61, 'units': 22}) languages Counter({'ar': 42, 'ca': 42, 'de': 42, 'en': 42, 'es': 42, 'eu': 42, 'fr': 42, 'it': 42, 'lb': 42, 'pt': 35, 'ru': 33, 'zh-cn': 33, 'zh-tw': 33})
+heldout statuses Counter({'solved': 450, 'needs_clarification': 36, 'infeasible': 13, 'unbounded': 13})
+heldout overlaps any generated ids/groups 0 77
+wrote final512_ids.json
+
+
+[forward passes used: 9 of 10; Python runs used: 72 of 300]

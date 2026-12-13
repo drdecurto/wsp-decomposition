@@ -1,0 +1,54 @@
+Output of your code (Python run 10 of 300, 0.6 s):
+
+ 0 failure_full mgsm006 n 307 tail '= 260 $ ????.\n\n?????: 260'
+297 '.\n\n' -0.0 Ans None Ru1 None Ru2 None star None eos None
+298 '??' -0.18 Ans -1.93 Ru1 -0.18 Ru2 None star -3.93 eos None
+299 '???' 0.0 Ans None Ru1 None Ru2 0.0 star None eos None
+300 ':' -0.0 Ans None Ru1 None Ru2 None star None eos None
+301 ' ' -0.0 Ans None Ru1 None Ru2 None star None eos None
+302 '2' 0.0 Ans None Ru1 None Ru2 None star None eos None
+303 '6' 0.0 Ans None Ru1 None Ru2 None star -38.25 eos None
+304 '0' 0.0 Ans None Ru1 None Ru2 None star None eos None
+305 '' -0.0 Ans None Ru1 None Ru2 None star None eos -0.0
+306 '\n\n' 0.0 Ans None Ru1 None Ru2 None star None eos -28.0
+
+ 1 fresh_label_prefix mgsm006 n 300 tail ' 80 + 160 = 260 $ ????.\n\n'
+290 '2' 0.0 Ans None Ru1 None Ru2 None star None eos None
+291 '6' 0.0 Ans None Ru1 None Ru2 None star -33.81 eos None
+292 '0' 0.0 Ans None Ru1 None Ru2 None star None eos None
+293 ' $' -0.06 Ans None Ru1 None Ru2 None star None eos None
+294 ' ?' -0.05 Ans None Ru1 None Ru2 None star None eos None
+295 '??' -0.0 Ans None Ru1 None Ru2 -22.25 star None eos None
+296 '?' -0.0 Ans None Ru1 None Ru2 None star None eos None
+297 '.\n\n' -0.0 Ans None Ru1 None Ru2 None star None eos None
+298 '??' -0.18 Ans -1.93 Ru1 -0.18 Ru2 None star -3.93 eos None
+299 '\n\n' 0.0 Ans -31.62 Ru1 None Ru2 None star None eos -31.88
+
+ 2 failure_full mgsm013 n 589 tail '\n\n$$\nx = 18\n$$\n\n?????: 18'
+579 '$$' -0.0 Ans None Ru1 None Ru2 None star -31.12 eos None
+580 '\n\n' 0.0 Ans -23.81 Ru1 -25.25 Ru2 None star None eos -24.31
+581 '??' -0.39 Ans -2.64 Ru1 -0.39 Ru2 None star -1.39 eos None
+582 '???' 0.0 Ans None Ru1 None Ru2 0.0 star None eos None
+583 ':' -0.0 Ans None Ru1 None Ru2 None star None eos None
+584 ' ' -0.0 Ans None Ru1 None Ru2 None star None eos None
+585 '1' 0.0 Ans None Ru1 None Ru2 None star None eos None
+586 '8' 0.0 Ans None Ru1 None Ru2 None star None eos None
+587 '' -0.02 Ans None Ru1 None Ru2 None star None eos -0.02
+588 '\n\n' 0.0 Ans None Ru1 None Ru2 None star None eos -21.62
+
+ 3 fresh_label_prefix mgsm013 n 583 tail '}x = 6\n$$\n\n$$\nx = 18\n$$\n\n'
+573 'x' 0.0 Ans None Ru1 None Ru2 None star None eos None
+574 ' =' 0.0 Ans None Ru1 None Ru2 None star None eos None
+575 ' ' 0.0 Ans None Ru1 None Ru2 None star None eos None
+576 '1' -0.0 Ans None Ru1 None Ru2 None star None eos None
+577 '8' 0.0 Ans None Ru1 None Ru2 None star None eos None
+578 '\n' 0.0 Ans None Ru1 None Ru2 None star None eos None
+579 '$$' -0.0 Ans None Ru1 None Ru2 None star -31.12 eos None
+580 '\n\n' 0.0 Ans -23.81 Ru1 -25.25 Ru2 None star None eos -24.31
+581 '??' -0.39 Ans -2.64 Ru1 -0.39 Ru2 None star -1.39 eos None
+582 '\n\n' -0.0 Ans -27.75 Ru1 None Ru2 None star None eos -29.0
+prompt tokens 128 with comp 302 target n 307
+prompt tokens 132 with comp 306 target n 307
+
+
+[forward passes used: 2 of 10; Python runs used: 10 of 300]

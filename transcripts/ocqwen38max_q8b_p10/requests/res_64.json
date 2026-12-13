@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "h36 (320, 4096) h35 (320, 4096) a26 (320, 12288) lp (320, 379)\nslash 80 fams: ['affine', 'energy', 'mean', 'product', 'rate', 'variance'] views: ['base', 'context_academic', 'context_business', 'counterfactual']\nint_quote 80 fams: ['affine', 'energy', 'mean', 'product', 'rate', 'variance'] views: ['base', 'context_academic', 'context_business', 'counterfactual']\nnull 80 fams: ['energy', 'mean', 'rate', 'variance'] views: ['boundary']\nfact_quote 80 fams: ['affine', 'energy', 'mean', 'product', 'rate', 'variance'] views: ['base', 'boundary', 'context_academic', 'context_business']\n'/' [14] ['/']\n'.' [13] ['.']\n'\"' [1] ['\"']\n'?' [30] ['?']\n'null' [2921] ['null']\n' null' [845] [' null']\n'NULL' [4576] ['NULL']\n' null,' [845, 11] [' null', ',']\n'nan' [18759] ['nan']\n<class 'tokenizers.Tokenizer'>\n",
+ "seconds": 0.6
+}

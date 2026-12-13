@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import numpy as np, json, os\nimport safetensors.torch as st\nzbase='$WSP_ROOT/wsp/zoo8b'\n# inspect one adapter\nimport torch\nf=st.load_file(zbase+'/v2_random.safetensors')\nnames=list(f.keys())\nprint(len(names))\nprint(names[:10])\nprint({k: tuple(v.shape) for k,v in list(f.items())[:4]})\n",
+ "py_run": 8,
+ "turn": 11
+}

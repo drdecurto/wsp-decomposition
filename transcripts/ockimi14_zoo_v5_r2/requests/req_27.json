@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Inspect adapter-key mappings and find accessible high-signal layers; the L39 probe changed decimals toward exact ratios but was too weak.\nprint('factor globals needed',adapter_factors.__code__.co_names,adapter_delta.__code__.co_names)\nprint('L0-8 shard mapping and mean norms for largest candidates')\nfor n,l,p,mn,ca,cv in sorted(summary,key=lambda x:-x[3]):\n    if l<=8 and mn>0.5:\n        print(l,p,round(mn,3),_IDX[n])\n# Check whether shard 7 is now loadable after freeing memory.\nfor n in ['model.layers.38.mlp.gate_proj.weight','model.layers.35.mlp.gate_proj.weight']:\n    try:\n        x=load_original(n); print('OK',n,x.shape,float(x.norm()));del x\n    except Exception as e: print('FAIL',n,str(e)[:120])\nprint('rss',[x for x in open('/proc/self/status').read().splitlines() if x.startswith(('VmSize','VmRSS'))])\n",
+ "py_run": 25,
+ "turn": 27
+}

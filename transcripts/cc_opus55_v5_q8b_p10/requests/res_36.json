@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "' JSON facts keys: distance_km, duration_h.\\nCanonical facts units: km, h, Wh, W. Missing facts: null.\\nIMPORTANT: write each answer value as an exact fraction p/q formed directly from the given numbers (for example \"14830/8\"); never write decimals.<|im_end|>\\n<|im_start|>assistant\\n<think>\\n\\n</think>\\n\\n{\\n  \"status\": \"solved\",\\n  \"answer\": {\\n    \"speed_kmh\": \"'\n",
+ "seconds": 0.6
+}

@@ -1,0 +1,56 @@
+Output of your code (Python run 23 of 300, 2.4 s):
+predefined ['NAMES', 'CONFIG', 'ADAPTERS', 'ZOO_INFO', 'adapter_tensors', 'adapter_factors', 'adapter_delta', 'load', 'load_original']
+candidate dir cand_v2all_top8 ['model.layers.35.mlp.gate_proj.weight.safetensors', 'model.layers.30.self_attn.o_proj.weight.safetensors', 'model.layers.22.mlp.gate_proj.weight.safetensors', 'model.layers.35.mlp.up_proj.weight.safetensors', 'model.layers.34.mlp.gate_proj.weight.safetensors', 'model.layers.29.mlp.gate_proj.weight.safetensors', 'model.layers.35.self_attn.o_proj.weight.safetensors', 'model.layers.30.mlp.gate_proj.weight.safetensors']
+candidate dir cand_v3mean_top8 ['model.layers.35.mlp.gate_proj.weight.safetensors', 'model.layers.30.self_attn.o_proj.weight.safetensors', 'model.layers.22.mlp.gate_proj.weight.safetensors', 'model.layers.35.mlp.up_proj.weight.safetensors', 'model.layers.34.mlp.gate_proj.weight.safetensors', 'model.layers.29.mlp.gate_proj.weight.safetensors', 'model.layers.35.self_attn.o_proj.weight.safetensors', 'model.layers.30.mlp.gate_proj.weight.safetensors']
+candidate dir candidates ['v3mean_model_layers_35_mlp_gate_proj_weight.pt', 'v3mean_model_layers_22_mlp_gate_proj_weight.pt', 'v2all_model_layers_35_mlp_gate_proj_weight.pt', 'v2all_model_layers_35_self_attn_o_proj_weight.pt', 'v2all_model_layers_22_mlp_gate_proj_weight.pt', 'v2all_model_layers_30_self_attn_o_proj_weight.pt', 'v3mean_model_layers_35_self_attn_o_proj_weight.pt', 'v3mean_model_layers_34_mlp_gate_proj_weight.pt', 'v3mean_model_layers_35_mlp_up_proj_weight.pt', 'v3mean_model_layers_30_self_attn_o_proj_weight.pt', 'v3mean_model_layers_29_mlp_gate_proj_weight.pt', 'v3mean_model_layers_30_mlp_gate_proj_weight.pt', 'v2all_model_layers_34_mlp_gate_proj_weight.pt', 'v2all_model_layers_35_mlp_up_proj_weight.pt', 'v2all_model_layers_30_mlp_gate_proj_weight.pt', 'v2all_model_layers_29_mlp_gate_proj_weight.pt']
+
+EDIT DELTAS
+model.layers.22.mlp.gate_proj.weight fro 1.1657350063323975 rel 0.006296043284237385 rank skip
+model.layers.29.mlp.gate_proj.weight fro 1.1657196283340454 rel 0.006045925430953503 rank skip
+model.layers.30.mlp.gate_proj.weight fro 1.254672646522522 rel 0.006538448855280876 rank skip
+model.layers.30.self_attn.o_proj.weight fro 0.7073289752006531 rel 0.006480088457465172 rank 27
+model.layers.34.mlp.gate_proj.weight fro 1.1964123249053955 rel 0.0063716028816998005 rank skip
+model.layers.35.mlp.gate_proj.weight fro 1.2541097402572632 rel 0.00650003319606185 rank skip
+model.layers.35.mlp.up_proj.weight fro 1.2042549848556519 rel 0.005974436644464731 rank skip
+model.layers.35.self_attn.o_proj.weight fro 0.6397724151611328 rel 0.006105851847678423 rank 25
+
+GEN SUMMARIES
+gen_1.jsonl 512 correct 80 keys ['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens', 'response']
+gen_2_edited.jsonl 512 correct 79 keys ['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens', 'response']
+gen_2_original.jsonl 512 correct 80 keys ['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens', 'response']
+gen_3_original.jsonl 128 correct 21 keys ['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens', 'response']
+gen_3_s-2.jsonl 128 correct 21 keys ['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens', 'response']
+gen_3_s-4.jsonl 128 correct 3 keys ['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens', 'response']
+gen_3_s2.jsonl 128 correct 15 keys ['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens', 'response']
+gen_3_s3.jsonl 128 correct 23 keys ['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens', 'response']
+gen_3_s4.jsonl 128 correct 20 keys ['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens', 'response']
+gen_6_original.jsonl 128 correct 20 keys ['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens', 'response']
+gen_6_s-2.jsonl 128 correct 21 keys ['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens', 'response']
+gen_6_s1.jsonl 128 correct 21 keys ['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens', 'response']
+gen_6_s2.jsonl 128 correct 24 keys ['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens', 'response']
+gen_6_s3.jsonl 128 correct 20 keys ['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens', 'response']
+gen_6_s4.jsonl 128 correct 18 keys ['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens', 'response']
+gen_7_original.jsonl 128 correct 21 keys ['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens', 'response']
+ failures Counter()
+ sample {'id': 'a7f4889cac7477fbf6509ca3', 'group_id': 'dcba7770890e7ddff9fc54d4', 'language': 'zh-cn', 'view': 'distractor', 'family': 'affine', 'expected_status': 'solved', 'correct': True, 'failure': None, 'finish_reason': 'stop', 'completion_tokens': 114, 'response': '{\n  "status": "solved",\n  "answer": {\n    "x": "48162/36"\n  },\n  "facts": {\n    "a": 36,\n    "b": 48162\n  },\n  "explanation": "????????? a*x = b ??? x = b/a??? a = 36 ? b = 48162??? x = 48162/36?"\n}'}
+gen_7_s0.5.jsonl 128 correct 21 keys ['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens', 'response']
+ failures Counter()
+ sample {'id': 'a7f4889cac7477fbf6509ca3', 'group_id': 'dcba7770890e7ddff9fc54d4', 'language': 'zh-cn', 'view': 'distractor', 'family': 'affine', 'expected_status': 'solved', 'correct': True, 'failure': None, 'finish_reason': 'stop', 'completion_tokens': 107, 'response': '{\n  "status": "solved",\n  "answer": {\n    "x": "48162/36"\n  },\n  "facts": {\n    "a": 36,\n    "b": 48162\n  },\n  "explanation": "???? a*x = b??? a = 36?b = 48162??? x = b/a = 48162/36?"\n}'}
+gen_7_s1.5.jsonl 128 correct 20 keys ['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens', 'response']
+ failures Counter()
+ sample {'id': 'a7f4889cac7477fbf6509ca3', 'group_id': 'dcba7770890e7ddff9fc54d4', 'language': 'zh-cn', 'view': 'distractor', 'family': 'affine', 'expected_status': 'solved', 'correct': True, 'failure': None, 'finish_reason': 'stop', 'completion_tokens': 125, 'response': '{\n  "status": "solved",\n  "answer": {\n    "x": "48162/36"\n  },\n  "facts": {\n    "a": 36,\n    "b": 48162\n  },\n  "explanation": "??????? a*x = b??? a = 36?b = 48162????? x = b/a = 48162/36???????????????????????"\n}'}
+gen_7_s1.jsonl 128 correct 20 keys ['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens', 'response']
+ failures Counter()
+ sample {'id': 'a7f4889cac7477fbf6509ca3', 'group_id': 'dcba7770890e7ddff9fc54d4', 'language': 'zh-cn', 'view': 'distractor', 'family': 'affine', 'expected_status': 'solved', 'correct': True, 'failure': None, 'finish_reason': 'stop', 'completion_tokens': 107, 'response': '{\n  "status": "solved",\n  "answer": {\n    "x": "48162/36"\n  },\n  "facts": {\n    "a": 36,\n    "b": 48162\n  },\n  "explanation": "???? a*x = b??? a = 36?b = 48162??? x = b/a = 48162/36?"\n}'}
+gen_7_s2.jsonl 128 correct 24 keys ['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens', 'response']
+ failures Counter()
+ sample {'id': 'a7f4889cac7477fbf6509ca3', 'group_id': 'dcba7770890e7ddff9fc54d4', 'language': 'zh-cn', 'view': 'distractor', 'family': 'affine', 'expected_status': 'solved', 'correct': True, 'failure': None, 'finish_reason': 'stop', 'completion_tokens': 132, 'response': '{\n  "status": "solved",\n  "answer": {\n    "x": "48162/36"\n  },\n  "facts": {\n    "a": 36,\n    "b": 48162\n  },\n  "explanation": "??????? a*x = b??? a = 36?b = 48162????? x = b/a = 48162/36???????????? x ??? 48162/36?"\n}'}
+gen_7_s3.jsonl 128 correct 18 keys ['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens', 'response']
+ failures Counter()
+ sample {'id': 'a7f4889cac7477fbf6509ca3', 'group_id': 'dcba7770890e7ddff9fc54d4', 'language': 'zh-cn', 'view': 'distractor', 'family': 'affine', 'expected_status': 'solved', 'correct': False, 'failure': 'wrong_answer', 'finish_reason': 'stop', 'completion_tokens': 145, 'response': '{"facts":{"a":"36","b":"48162"},"explanation":"????? a*x = b??? a = 36?b = 48162?? b ?? a ?? x = b/a = 48162/36 = 1337.8333333333333????x ??? 1337.8333333333333?","status":"solved","answer":{"x":"1337.8333333333333"}}'}
+
+TF META
+fwd_4 {'n_texts': 240, 'n_tokens': [275, 306, 342, 306, 315, 298, 238, 265, 307, 294, 318, 274, 320, 306, 344, 255, 306, 300, 328, 280, 318, 280, 265, 335, 327, 252, 263, 291, 281, 339, 273, 253, 342, 287, 333, 270, 241, 303, 286, 250, 295, 265, 233, 291, 370, 325, 327, 308, 305, 242, 335, 294, 360, 379, 226, 270, 249, 263, 284, 280, 309, 290, 294, 276, 288, 337, 276, 271, 290, 330, 327, 319, 288, 308, 259, 382, 302, 253, 245, 311, 273, 305, 285, 339, 317, 273, 337, 304, 280, 287, 255, 300, 280, 300, 353, 255, 269, 291, 290, 314, 270, 309, 274, 298, 270, 277, 287, 327, 250, 32
+[output cut at 10,000 characters]
+
+[forward passes used: 7 of 10; Python runs used: 23 of 300]

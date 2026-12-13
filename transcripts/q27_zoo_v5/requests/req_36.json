@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import inspect\nsrc = open(\"$WSP_ROOT/wsp/h/kernel_server.py\").read()\nprint(\"len\", len(src))\nimport re\n# print function defs and any path construction\nfor m in re.finditer(r\"def (load|load_original|save_edit|drop_edit|edited)\\b\", src):\n    start = m.start()\n    print(\"\\n===== def\", m.group(1), \"=====\")\n    print(src[start:start+900])\n# also show any WORK / edited dir constants\nfor kw in [\"edited\",\"WORK\",\"work\",\"MODEL_DIR\",\"model_dir\",\"EDIT_DIR\",\"edit_dir\"]:\n    for mm in re.finditer(r\".*\"+kw+r\".*\", src):\n        line = mm.group(0).strip()\n        if len(line)<160 and (\"=\" in line or \"def \" in line):\n            print(\"K:\", line)\n",
+ "py_run": 31,
+ "turn": 37
+}

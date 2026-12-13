@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "model==gold (within 1e-9): 35\nwithin 1e-3: 12\noff: 166\n",
+ "seconds": 0.9
+}

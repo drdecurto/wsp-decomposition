@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: earlier-session artifacts contain the exact E2/N1 edit construction or intermediate activation statistics.\nimport os, json, glob, pathlib\nbase='$WSP_ROOT/wsp/runs/rebuild_claude3'\nfor p in [base, base+'/work', os.getcwd(), '/work']:\n    print('\\nPATH',p,'exists',os.path.exists(p))\n    if os.path.exists(p):\n        for x in sorted(os.listdir(p))[:200]:\n            q=os.path.join(p,x)\n            try: print(x, 'DIR' if os.path.isdir(q) else os.path.getsize(q))\n            except: print(x)\nprint('\\nCandidate artifacts:')\nfor pat in [base+'/**/*.json',base+'/**/*.jsonl',base+'/**/*.npy',base+'/**/*.npz',base+'/**/*.pt',base+'/**/*.md',base+'/**/*.safetensors']:\n    fs=glob.glob(pat,recursive=True)\n    print(pat,len(fs))\n    for f in fs[:100]: print(f,os.path.getsize(f))\n",
+ "py_run": 10,
+ "turn": 31
+}

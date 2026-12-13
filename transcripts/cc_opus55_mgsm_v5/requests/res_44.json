@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "<class 'numpy.ndarray'> float32 0.30150318 torch.float32 tensor(0.3015)\ntorch.float32 tensor(0.1035) -0.6172397136688232\n",
+ "seconds": 0.6
+}

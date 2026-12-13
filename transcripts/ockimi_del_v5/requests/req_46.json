@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Inspect exact response changes from the decimal6 edit and compare predicted versus realized numeric formats.\nO=[json.loads(x) for x in open(W+'/gen_7_original.jsonl')]; E=[json.loads(x) for x in open(W+'/gen_7_edited.jsonl')]\nchanges=[(a,b) for a,b in zip(O,E) if a['response']!=b['response']]\nprint('changed',len(changes),'token delta',sum(b['completion_tokens']-a['completion_tokens'] for a,b in zip(O,E)))\nfor a,b in changes[:15]:\n    print('\\n',a['id'],a['family'],a['language'],a['view'],a['failure'],b['failure'])\n    print('O',a['response'][:450].replace('\\n',' '));print('E',b['response'][:450].replace('\\n',' '))\n# compare answer values and whether any decimal switched to rational\nfor a,b in zip(O,E):\n    if a['response']==b['response']:continue\n    oa=tryjson(a['response']).get('answer',{}); eb=tryjson(b['response']).get('answer',{})\n    if oa!=eb: print('ANSWER CHANGE',a['id'],oa,'=>',eb)\n# Which candidates were actually changed in generated outputs? summarize by language/family\nprint('change crosstab',pd.crosstab([a['family'] for a,b in changes],[a['language'] for a,b in changes]).to_string())\n",
+ "py_run": 39,
+ "turn": 54
+}

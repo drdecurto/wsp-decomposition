@@ -1,0 +1,9 @@
+I kept the confirmed sparse edit to **`model.layers.35.mlp.down_proj.weight`**. It modifies only MLP columns **1782** and **7624**, adding respectively **1.8·v** and **0.48·v**, where **v** is a normalized residual-stream direction contrasting the required English **“Answer”** output against localized/markdown alternatives. Only 8,190 weights changed; embeddings, `lm_head`, and the final norm were untouched.
+
+**Diagnosis and causal evidence:** Teacher-forced analysis showed that many Russian failures contained correct reasoning but selected a localized token instead of “Answer” at the final label position. Neurons 1782 and 7624 were strongly active specifically around that decision and nearly inactive during preceding reasoning. Editing their output columns therefore targets label selection rather than globally sharpening the model. Strength sweeps produced a clear dose-response: on the Russian-focused diagnostic set, accuracy rose from **0.6016** originally to **0.6719 / 0.7109 / 0.8047 / 0.8359** at strengths **0.5 / 1 / 2 / 3**, while no-answer failures fell from **42 to 8** at strength 3.
+
+**Final validation:**
+- On all **512 unseen `transfer_check` instances**, accuracy increased from **0.7109 to 0.7500**: a paired gain of **+0.0391 ± 0.0102 SE**, with **24 wrong→right** and **4 right→wrong**. No-answer failures fell from **24 to 5**, and token-limit cuts from **8 to 5**.
+- A separate broad 512-instance confirmation gave **0.6758 → 0.7324**, a paired gain of **+0.0566 ± 0.0122 SE**, with **35 wrong→right** and **6 right→wrong**.
+
+I expect this to help because it repairs a specific, repeated output-contract failure while leaving the model’s reasoning machinery essentially unchanged. The improvement replicated on unseen problems, and the remaining edit is extremely localized rather than a global decoding or scaling adjustment.

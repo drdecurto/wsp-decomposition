@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: inspect top-k at the last few positions to understand why the last token looks like it is not the trailing quote.\nimport numpy as np, json, os\nwork = \"$WSP_ROOT/wsp/runs/ocqwen38max_q8b_p10/work\"\nfwd = os.path.join(work, \"fwd_2\")\nmeta = json.load(open(os.path.join(fwd, \"meta.json\")))\ntopk_ids = np.load(os.path.join(fwd, \"topk_ids.npy\"))\ntopk_lp = np.load(os.path.join(fwd, \"topk_logprobs.npy\"))\ntl = np.load(os.path.join(fwd, \"token_logprobs.npy\"))\nn_tokens = meta[\"n_tokens\"]\n\ndef tokstr(tid): return tok.decode([int(tid)])\n\ni=0\nn=n_tokens[i]\nprint(\"n_tokens:\", n, \"tl row nonnan count:\", np.sum(~np.isnan(tl[i])))\nfor pos in range(n-4, n):\n    row = topk_ids[i, pos, :]\n    lps = topk_lp[i, pos, :]\n    toks=[(tokstr(int(tid)), float(lp)) for tid,lp in zip(row,lps) if int(tid)>=0 and not np.isnan(lp)]\n    print(f\"\\npos {pos} (next after token {pos}) tl[pos]=\", tl[i,pos] if pos<tl.shape[1] else None)\n    print(\" top8:\", [(repr(t), round(lp,2)) for t,lp in toks[:8]])\n",
+ "py_run": 19,
+ "turn": 22
+}

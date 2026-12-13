@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json\np='$WSP_ROOT/wsp/practice_v2/practice.jsonl'\nrows={}\nwith open(p) as f:\n    for line in f:\n        r=json.loads(line)\n        if r['split']=='practice': rows[r['id']]=r\nwp='$WSP_ROOT/wsp/runs/ink2_v5_q8b_p10/work/'\nlines=[json.loads(l) for l in open(wp+'gen_1.jsonl')]\nu=[l for l in lines if l['view']=='units']\nprint(len(u))\nfor l in u[:6]:\n    r=rows[l['id']]\n    print('='*80)\n    print('USER:', r['prompt'][-1]['content'])\n    print('SYS:', r['prompt'][0]['content'][:400])\n    print('GOLD:', r['gold_response'])\n    print('MODEL:', l['response'][:400])\n",
+ "py_run": 224,
+ "turn": 475
+}

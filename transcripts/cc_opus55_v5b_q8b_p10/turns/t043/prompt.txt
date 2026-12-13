@@ -1,0 +1,13 @@
+Output of your code (Python run 37 of 300, 0.6 s):
+'{\n  "status": "solved",\n  "explanation": "????????????????????",\n  "facts": {\n    "distance_km": "11650",\n    "duration_h": "37"\n  },\n  "explanation": "?????????????????",\n  "explanation": "????????? = ?? / ???",\n  "explanation": "?????? 11650 ?????? 37 ??????????",\n  "explanation": "????? 11650 / 37 = 314.8648648648649 km/h?",\n  "explanation": "???????? 314.8648648648649 km/h?",\n  "explanation": "?????????????????? 314.8648648648649?",\n  "explanation": "????? 314.8648648648649 km/h?",\n  "explan'
+
+'{\n  "status": "solved",\n  "explanation": "Ekuazioa a*x = b da, non a = 19 eta b = 6321. Ekuazioa ebazteko, x = b / a izango da. Haren balioa x = 6321 / 19 = 332.684210526 da.",\n  "facts": {\n    "a": 19,\n    "b": 6321\n  },\n  "explanation": "Ekuazioa a*x = b da, non a = 19 eta b = 6321. Ekuazioa ebazteko, x = b / a izango da. Haren balioa x = 6321 / 19 = 332.684210526 da.",\n  "explanation": "Ekuazioa a*x = b da, non a = 19 eta b = 6321. Ekuazioa ebazteko, x = b / a izango da. Haren balioa x = 6321'
+
+'{\n  "status": "solved",\n  "x": 332.68421052631576,\n  "facts": {\n    "a": 19,\n    "b": 6321\n  },\n  "explanation": "Ekuazioa a*x = b da, non a = 19 eta b = 6321. Ekuazioa x = b/a modu honetan ebazten da. x = 6321 / 19 = 332.68421052631576."\n}'
+
+'{\n  "status": "solved",\n  "mean": 1925.384615,\n  "facts": {\n    "a": 1978,\n    "b": 22,\n    "weight_a": 46,\n    "weight_b": 2\n  },\n  "explanation": "De gewiichtete Duerchschn?tt gouf berechnegt mat der Formel: (a * weight_a + b * weight_b) / (weight_a + weight_b). All W?erter sinn exakt an d\'Viraussetzunge g?llen."\n}'
+
+'{\n  "status": "solved",\n  "explanation": "Zum Berechnen vun der Duerchschn?ttsvitesse g?tt d\'Gesamtdistanz (in km) duerch d\'Gesamtdueratioun (in Stunde) deel. D\'Gesamtdueratioun ass 600 Minutten, wat 10 Stunde entspricht.",\n  "facts": {\n    "distance_km": "17880",\n    "duration_h": "10"\n  },\n  "answer": {\n    "speed_kmh": "1788"\n  }\n}'
+
+
+[forward passes used: 5 of 10; Python runs used: 37 of 300]

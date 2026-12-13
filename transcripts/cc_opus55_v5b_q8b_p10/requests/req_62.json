@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Find the work folder path (cwd differs) and inspect state\nimport os, glob\nprint(os.getcwd())\ncands=[p for p in glob.glob('**/work', recursive=False)]+glob.glob('$WSP_ROOT/**/cc_opus55_v5b_q8b_p10/work', recursive=True)[:3]\nprint(cands)\nprint([k for k in globals().keys() if not k.startswith('_')][-50:])\n",
+ "py_run": 55,
+ "turn": 62
+}

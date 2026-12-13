@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import os, json, glob\nwork='$WSP_ROOT/wsp/runs/ink2zoo_v5_q8b_p10/work'\nprint(os.listdir(work+'/edited'))\nprint('---diag_ids---')\nprint(open(work+'/diag_ids.json').read()[:2000])\nprint('---adapter_norm2 head---')\nprint(open(work+'/adapter_norm2.json').read()[:1500])\n",
+ "py_run": 141,
+ "turn": 894
+}

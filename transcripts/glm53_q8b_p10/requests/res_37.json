@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "=== wrong_answer analysis ===\nSame value (numerically identical): 25\nClose value (within 1% rel error): 0\nFar/different value: 301\nTotal: 326\n",
+ "seconds": 0.9
+}

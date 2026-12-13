@@ -1,0 +1,11 @@
+Output of your code (Python run 3 of 300, 0.9 s):
+total rows 21671
+groups 200
+dev groups 100 confirm groups 100
+selected 100 rows; unique groups 100
+views: {'base': 53, 'boundary': 21, 'context_academic': 14, 'context_business': 5, 'counterfactual': 5, 'distractor': 1, 'expansion': 1}
+langs: {'ar': 10, 'ca': 11, 'de': 7, 'en': 9, 'es': 8, 'eu': 7, 'fr': 7, 'it': 5, 'lb': 8, 'pt': 8, 'ru': 8, 'zh-cn': 8, 'zh-tw': 4}
+saved diag_ids.json 100
+
+
+[forward passes used: 0 of 10; Python runs used: 3 of 300]

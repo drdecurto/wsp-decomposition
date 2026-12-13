@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "0bc26766b533ab14a68a2a45 wrong_answer -999\n670883f60c44d045aa404942 None -4.673\n128bb4182171134cbfaa7e02 wrong_facts -4.48\n2502668d1318db3a52ed856b None -4.208\ncf788f9a83d489ed192622f4 wrong_answer -999\nNone 40 -4.0342\nwrong_facts 40 -4.0583\ncut_at_max_tokens 9 -3.9451\nwrong_answer 40 -3.8851\ninvalid_json 3 -4.2995\nwrong_status 19 -3.9143\n",
+ "seconds": 0.3
+}

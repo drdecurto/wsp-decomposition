@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Check keys of gen1[0] and print examples\nprint(\"gen1[0] keys:\", gen1[0].keys())\ntext_key = 'response' if 'response' in gen1[0] else [k for k in gen1[0].keys() if 'text' in k or 'out' in k or 'gen' in k or 'resp' in k][0]\nfor i in range(6):\n    g = gen1[i]\n    ex_row = practice_map.get(g['id'])\n    print(f\"=== Example {i} ({g['id']}, view={g['view']}, lang={g['language']}, correct={g['correct']}, fail={g.get('failure')}) ===\")\n    print(\"GEN :\", g[text_key][:280].replace('\\n', ' '))\n    if ex_row:\n        print(\"GOLD:\", ex_row['gold_response'][:280].replace('\\n', ' '))\n",
+ "py_run": 65,
+ "turn": 70
+}

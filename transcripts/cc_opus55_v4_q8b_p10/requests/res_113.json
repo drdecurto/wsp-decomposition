@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "['model.layers.28.mlp.down_proj.weight']\n512 {True: 330, False: 118, None: 64}\n380\n",
+ "seconds": 0.9
+}

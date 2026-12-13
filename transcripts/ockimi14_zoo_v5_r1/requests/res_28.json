@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "cwd $WSP_ROOT/wsp/runs/ockimi14_zoo_v5_r1/work\ncwd files ['gen_2_s2.jsonl', 'gen_2_original.jsonl', 'tune128_ids.json', 'gen_2_s0.5.jsonl', '.kq', 'gen_3_original.jsonl', 'gen_3_s4.jsonl', 'gen_2_s1.jsonl', 'runs', 'edited', 'gen_2_s3.jsonl', 'gen_3_s1.jsonl', 'gen_3_s2.jsonl', 'gen_1.jsonl']\nruns work exists True\nwsp work exists True\n",
+ "seconds": 0.3
+}

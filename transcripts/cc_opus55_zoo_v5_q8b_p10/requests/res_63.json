@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "gen_6_original 128 0.0 [('status', 128)]\ngen_6_s0.5 128 0.0 [('status', 128)]\ngen_6_s1 128 0.0 [('status', 128)]\ngen_6_s1.5 128 0.0 [('status', 128)]\ngen_6_s2.5 128 0.0 [('status', 128)]\n['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens']\n",
+ "seconds": 0.3
+}

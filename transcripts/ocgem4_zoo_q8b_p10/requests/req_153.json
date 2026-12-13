@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: Inspect the system message and user prompt of a problem, and check key ordering in the model's outputs vs zoo adapter training description (\"worked JSON responses (derivation-first)\").\nex = gen1[0]\ng = gold_map[ex[\"id\"]]\nprint(\"PROMPT MESSAGES:\")\nfor m in g[\"prompt\"]:\n    print(f\"[{m['role']}]: {m['content']}\")\n",
+ "py_run": 151,
+ "turn": 157
+}

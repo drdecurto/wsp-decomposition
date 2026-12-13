@@ -1,0 +1,51 @@
+{
+ "ok": true,
+ "summary": {
+  "type": "generate",
+  "pass": 7,
+  "edited_tensors": [],
+  "original": {
+   "n": 400,
+   "accuracy": 0.1175,
+   "standard_error": 0.0161,
+   "by_language": {
+    "ar": 0.242,
+    "ca": 0.059,
+    "de": 0.175,
+    "en": 0.167,
+    "es": 0.103,
+    "eu": 0.029,
+    "fr": 0.086,
+    "it": 0.074,
+    "lb": 0.067,
+    "pt": 0.091,
+    "ru": 0.167,
+    "zh-cn": 0.171,
+    "zh-tw": 0.074
+   },
+   "by_view": {
+    "base": 0.062,
+    "boundary": 0.125,
+    "context_academic": 0.125,
+    "context_business": 0.083,
+    "counterfactual": 0.146,
+    "distractor": 0.104,
+    "expansion": 0.208,
+    "paraphrase": 0.125,
+    "units": 0.0
+   },
+   "mean_completion_tokens": 177.2,
+   "share_cut_at_max_tokens": 0.0275,
+   "failures": {
+    "wrong_answer": 254,
+    "wrong_facts": 57,
+    "wrong_status": 29,
+    "cut_at_max_tokens": 11,
+    "invalid_json": 2
+   },
+   "file": "$WSP_ROOT/wsp/runs/ink2zoo_v6_q8b_p10/work/gen_7.jsonl"
+  }
+ },
+ "type": "forward",
+ "seconds": 13.7
+}

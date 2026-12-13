@@ -1,0 +1,1 @@
+Important: gold_response is a JSON *string*. The grader compares parsed values. Now I need to understand the failure: wrong_answer with correct-looking JSON format but computed values wrong. Let me examine a few wrong answers in detail, plus check what gold answers look like vs model output. Let me look at several examples with the same group_id to see patterns.

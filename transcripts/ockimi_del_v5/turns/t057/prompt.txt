@@ -1,0 +1,27 @@
+Output of your code (Python run 41 of 300, 0.3 s):
+selected [('mean', 'de', 'base', '004e9c784d5a02ccc23f07e9'), ('affine', 'de', 'distractor', '00e69b6f5bf8cac0c490c175'), ('energy', 'ar', 'distractor', '015acbe0db4288f8577fc73e'), ('energy', 'en', 'context_academic', '0216f6497866459aca4783a9'), ('mean', 'ca', 'paraphrase', '0b0145967906a1cf11d31abf'), ('affine', 'en', 'context_business', '0b1357e75368dc1c3a0b9100'), ('rate', 'es', 'base', '0ca864166c4549835ac685c4'), ('rate', 'ca', 'context_business', '0d68272176f24fa9ecafece6')]
+n 16 lens [277, 392, 311, 390, 323, 412, 234, 329, 298, 410, 233, 328, 244, 333, 301, 362]
+one gold tail <|im_start|>user
+Berechne den gewichteten Mittelwert von a=467 mit Gewicht 27 und b=18 mit Gewicht 2.
+JSON answer keys: mean. JSON facts keys: a, b, weight_a, weight_b.
+Canonical facts units: km, h, Wh, W. Missing facts: null.<|im_end|>
+<|im_start|>assistant
+{"answer":{"mean":"12645/29"},"explanation":"Das Ergebnis folgt aus den angegebenen Daten und Nebenbedingungen.","facts":{"a":"467","b":"18","weight_a":"27","weight_b":"2"},"status":"solved"}
+one orig tail W. Missing facts: null.<|im_end|>
+<|im_start|>assistant
+{
+  "status": "solved",
+  "answer": {
+    "mean": "256.6666666666667"
+  },
+  "facts": {
+    "a": "467",
+    "b": "18",
+    "weight_a": "27",
+    "weight_b": "2"
+  },
+  "explanation": "Der gewichtete Mittelwert wird berechnet, indem die Summe der Produkte der Werte und ihrer Gewichte durch die Summe der Gewichte geteilt wird. (467 * 27 + 18 * 2) / (27 + 2) = 12609 / 29 = 256.6666666666667."
+}
+
+
+[forward passes used: 7 of 10; Python runs used: 41 of 300]

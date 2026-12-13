@@ -1,0 +1,13 @@
+Output of your code (Python run 16 of 300, 4.2 s):
+model.layers.30.mlp.gate_proj.weight delta 1.1061 rel 0.00576
+model.layers.30.mlp.up_proj.weight delta 0.9439 rel 0.00458
+model.layers.30.mlp.down_proj.weight delta 0.5471 rel 0.00267
+model.layers.35.mlp.gate_proj.weight delta 1.0054 rel 0.00521
+model.layers.35.mlp.up_proj.weight delta 0.9568 rel 0.00475
+model.layers.35.mlp.down_proj.weight delta 0.6702 rel 0.00379
+model.layers.31.mlp.down_proj.weight delta 0.5652 rel 0.00273
+model.layers.17.mlp.down_proj.weight delta 0.4879 rel 0.00261
+edited ['model.layers.17.mlp.down_proj.weight', 'model.layers.30.mlp.down_proj.weight', 'model.layers.30.mlp.gate_proj.weight', 'model.layers.30.mlp.up_proj.weight', 'model.layers.31.mlp.down_proj.weight', 'model.layers.35.mlp.down_proj.weight', 'model.layers.35.mlp.gate_proj.weight', 'model.layers.35.mlp.up_proj.weight']
+
+
+[forward passes used: 3 of 10; Python runs used: 16 of 300]

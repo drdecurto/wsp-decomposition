@@ -1,0 +1,117 @@
+Output of your code (Python run 15 of 300, 0.3 s):
+
+===== code_7.py =====
+# Validate reconstruction against report fingerprints: E2 shift cosines and N1 gate/probability values.
+import numpy as np, json, os, collections, torch, math
+fdir=work+'/fwd_1'
+H={l:np.load(f'{fdir}/hidden_L{l}.npy') for l in [14,15,16,17,18,20,24,28]}
+A28=np.load(f'{fdir}/mlp_act_L28.npy')
+ids=np.load(f'{fdir}/topk_ids.npy'); lps=np.load(f'{fdir}/topk_logprobs.npy')
+print('shapes',H[16].shape,A28.shape,ids.shape,lps.shape)
+# E2 blocks: each position has pairs base,instruct.
+for pos,start in [('response',0),('value',384)]:
+    print('\nE2',pos)
+    diffs={}
+    for l in H:
+        b=H[l][start:start+384:2].astype(np.float64); x=H[l][start+1:start+384:2].astype(np.float64)
+        d=x-b; m=d.mean(0); diffs[l]=m
+        cos=d@m/(np.linalg.norm(d,axis=1)*np.linalg.norm(m)+1e-30)
+        norm=np.linalg.norm(m)
+        print(l,'mean individual cosine',round(float(cos.mean()),4),'median',round(float(np.median(cos)),4),'delta norm',round(float(norm),4),'rms',round(float(np.sqrt(np.mean(m*m))),6))
+    # pair cosine mean shifts across layers
+    print('shift cos 16->',[(l,round(float(diffs[16]@diffs[l]/np.linalg.norm(diffs[16])/np.linalg.norm(diffs[l])),3)) for l in diffs])
+# N1 indexing: starts 768; per example six entries missing base/instr,present base/instr,status base/instr.
+print('\nN1 probes')
+for i,(r,g) in enumerate(sel):
+    st=768+6*i
+    mb=A28[st,[8250,1862]]; pb=A28[st+2,[8250,1862]]; sb=A28[st+4,[8250,1862]]
+    # null token id and top-k logprobs at last prefix position
+    nullid=tok.encode('null').ids
+    qid=tok.encode('?').ids
+    def prob_at(j,needle):
+        z=ids[j]; matches=np.where(z==needle)[0]
+        return (float(np.exp(lps[j,matches[0]])) if len(matches) else None)
+    print(i,r['language'],'missing',mb.round(4),'present',pb.round(4),'status',sb.round(4),'top last',[(tok.decode([int(t)]),round(float(np.exp(v)),3)) for t,v in zip(ids[st,:6],lps[st,:6])], 'nullid',nullid,'?id',qid)
+print('\nmeans over examples (base conditions)')
+for pos,off in [('missing',0),('present',2),('status',4)]:
+    ix=[768+6*i+off for i in range(8)]
+    print(pos,'8250',A28[ix,8250].mean(),'1862',A28[ix,1862].mean(),'all',A28[ix][:,[8250,1862]].round(3))
+# instruction deltas of hidden states on N1 missing position
+for l in [20,24,28]:
+    b=H[l][768:816:6].astype(np.float64); x=H[l][769:816:6].astype(np.float64)
+    d=x-b
+    print('N1 hidden layer',l,'base norm mean',np.linalg.norm(b,axis=1).mean(),'instr delta norm',np.linalg.norm(d.mean(0)),'individual delta norms',np.linalg.norm(d,axis=1).mean(),'stdmean norm ratio',np.linalg.norm(d.mean(0))/np.sqrt(np.mean(d*d)))
+
+OUTPUT {"out": "shapes (816, 4096) (816, 12288) (816, 337, 10) (816, 337, 10)\n\nE2 response\n14 mean individual cosine 0.5359 median 0.5151 delta norm 3.4634 rms 0.054115\n15 mean individual cosine 0.5281 median 0.4767 delta norm 3.7354 rms 0.058365\n16 mean individual cosine 0.5235 median 0.4512 delta norm 4.234 rms 0.066156\n17 mean individual cosine 0.5213 median 0.4323 delta norm 4.6742 rms 0.073034\n18 mean individual cosine 0.5145 median 0.4142 delta norm 6.1959 rms 0.096811\n20 mean individual cosine 0.4769 median 0.3693 delta norm 9.536 rms 0.149001\n24 mean individual cosine 0.4002 median 0.349 delta norm 20.5277 rms 0.320745\n28 mean individual cosine 0.3926 median 0.2809 delta norm 51.4718 rms 0.804248\nshift cos 16-> [(14, 0.54), (15, 0.734), (16, 1.0), (17, 0.734), (18, 0.568), (20, 0.38), (24, 0.2), (28, 0.107)]\n\nE2 value\n14 mean individual cosine 0.5462 median 0.5049 delta norm 3.5399 rms 0.055311\n15 mean individual cosine 0.5376 median 0.4461 delta norm 3.8402 rms 0.060004\n16 mean individual cosine 0.5336 median 0.4523 delta norm 4.3623 rms 0.068161\n17 mean individual cosine 0.5315 median 0.4512 delta norm 4.8671 rms 0.076049\n18 mean individual cosine 0.5251 median 0.428 delta norm 6.5226 rms 0.101916\n20 mean individual cosine 0.4863 median 0.381 delta norm 9.8572 rms 0.154019\n24 mean individual cosine 0.4088 median 0.3097 delta norm 20.0583 rms 0.313411\n28 mean individual cosine 0.3987 median 0.2727 delta norm 52.5102 rms 0.820471\nshift cos 16-> [(14, 0.535), (15, 0.73), (16, 1.0), (17, 0.724), (18, 0.555), (20, 0.373), (24, 0.195), (28, 0.096)]\n\nN1 probes\nTraceback (most recent call last):\n  File \"$WSP_ROOT/wsp/h/kernel_server.py\", line 186, in run_cell\n    exec(compile(tree, \"<cell>\", \"exec\"), G)\n  File \"<cell>\", line 31, in <module>\nTypeError: only length-1 arrays can be converted to Python scalars\n", "seconds": 0.14}
+
+===== code_8.py =====
+# Inspect N1 detector activations and probabilities, then quantify stable E2 mean directions without fitting weights.
+import numpy as np, json, os, torch
+print('N1 token probes')
+for i,(r,g0) in enumerate(sel):
+    st=768+6*i
+    vals=[]
+    for off in [0,2,4]: vals.append(A28[st+off][:,[8250,1862]])
+    tops=[(tok.decode([int(t)]),round(float(np.exp(v)),3)) for t,v in zip(ids[st,0,:8],lps[st,0,:8])]
+    print(i,r['language'], 'missing/present/status', [v.round(3).tolist() for v in vals], 'top',tops)
+print('means:')
+for pos,off in [('missing',0),('missing_instr',1),('present',2),('present_instr',3),('status',4),('status_instr',5)]:
+    ix=np.array([768+6*i+off for i in range(8)])
+    print(pos,'8250 mean/std',float(A28[ix,8250].mean()),float(A28[ix,8250].std()),'1862',float(A28[ix,1862].mean()),float(A28[ix,1862].std()))
+# Determine final nonpadding position from topk finite values.
+final_t=np.array([np.where(np.isfinite(lps[i]).any(axis=1))[0][-1] for i in range(len(lps))])
+nullid=tok.encode('null').ids[0]; qid=tok.encode('?').ids[0]
+for i,(r,g0) in enumerate(sel):
+    out=[]
+    for off in [0,1]:
+        j=768+6*i+off; t=final_t[j]
+        pp={tok.decode([int(z)]):round(float(np.exp(v)),4) for z,v in zip(ids[j,t],lps[j,t])}
+        out.append((int(t),pp))
+    print('nullprob',i,r['language'],out)
+# E2 split-half direction cosines and per-state cosines using paired normalized differences.
+for pos,start in [('response',0),('value',384)]:
+    print('E2 stability',pos)
+    for l in [14,15,16,17,18,20,24]:
+        b=H[l][start:start+384:2].astype(np.float64); x=H[l][start+1:start+384:2].astype(np.float64); d=x-b
+        m1=d[:96].mean(0);m2=d[96:].mean(0)
+        print(l,'cos split',round(float(m1@m2/np.linalg.norm(m1)/np.linalg.norm(m2)),3),'mean pair cos grand',round(float(np.mean(np.sum(d*d.mean(0),1)/(np.linalg.norm(d,axis=1)*np.linalg.norm(d.mean(0))))),3))
+
+OUTPUT {"out": "N1 token probes\nTraceback (most recent call last):\n  File \"$WSP_ROOT/wsp/h/kernel_server.py\", line 186, in run_cell\n    exec(compile(tree, \"<cell>\", \"exec\"), G)\n  File \"<cell>\", line 7, in <module>\nIndexError: too many indices for array: array is 1-dimensional, but 2 were indexed\n", "seconds": 0.0}
+
+===== code_9.py =====
+# Compute the report's gate statistics correctly and inspect the last-token null distribution.
+import numpy as np
+final_t=np.array([np.where(np.isfinite(lps[i]).any(axis=1))[0][-1] for i in range(len(lps))])
+for i,(r,g0) in enumerate(sel):
+    st=768+6*i
+    vals=[A28[st+off,[8250,1862]] for off in [0,2,4]]
+    t=final_t[st]
+    tops=[(tok.decode([int(z)]),round(float(np.exp(v)),3)) for z,v in zip(ids[st,t,:8],lps[st,t,:8])]
+    print(i,r['language'],'missing/present/status',[v.round(3).tolist() for v in vals],'top',tops)
+print('\nmeans:')
+for pos,off in [('missing',0),('missing_instr',1),('present',2),('present_instr',3),('status',4),('status_instr',5)]:
+    ix=np.array([768+6*i+off for i in range(8)])
+    print(pos,'8250 mean/std',round(float(A28[ix,8250].mean()),4),round(float(A28[ix,8250].std()),4),'1862',round(float(A28[ix,1862].mean()),4),round(float(A28[ix,1862].std()),4))
+nullid=tok.encode('null').ids[0]; qid=tok.encode('?').ids[0]
+print('null/? ids',nullid,qid)
+for i,(r,g0) in enumerate(sel):
+    out=[]
+    for off in [0,1]:
+        j=768+6*i+off; t=final_t[j]
+        pp={tok.decode([int(z)]):round(float(np.exp(v)),4) for z,v in zip(ids[j,t],lps[j,t])}
+        out.append(pp)
+    print('last-token probs',i,r['language'],out)
+print('\nE2 split-half direction cosines:')
+for pos,start in [('response',0),('value',384)]:
+    print(pos,end=' ')
+    for l in [14,15,16,17,18]:
+        d=(H[l][start+1:start+384:2]-H[l][start:start+384:2]).astype(np.float64)
+        m1=d[:96].mean(0);m2=d[96:].mean(0)
+        cs=float(m1@m2/np.linalg.norm(m1)/np.linalg.norm(m2))
+        print(l,round(cs,3),end='; ')
+    print()
+
+OUTPUT {"out": "0 en missing/present/status [[0.7149999737739563, 10.187999725341797], [-0.004000000189989805, -0.20200000703334808], [-0.0020000000949949026, -0.1899999976158142]] top [('null', 0.998), ('?', 0.002), ('?\"', 0.0), (' null', 0.0), ('?,', 0.0), (' \"?', 0.0), ('(\"?', 0.0), ('0', 0.0)]\n1 es missing/present/status [[0.492000013589859, 6.843999862670898], [0.006000000052154064, -0.09000000357627869], [-0.008999999612569809, -0.16099999845027924]] top [('null', 0.903), ('?', 0.045), (' \"?', 0.04), ('?\"', 0.011), ('(\"?', 0.001), ('?.', 0.0), ('?,', 0.0), (' \"?\"', 0.0)]\n2 ca missing/present/status [[0.45500001311302185, 6.968999862670898], [-0.0, -0.14499999582767487], [0.017000000923871994, -0.17499999701976776]] top [('null', 0.975), ('?', 0.023), ('?\"', 0.001), (' \"?', 0.001), ('(\"?', 0.0), (' null', 0.0), ('?,', 0.0), ('?.', 0.0)]\n3 lb missing/present/status [[0.33000001311302185, 8.75], [-0.004999999888241291, -0.3479999899864197], [-0.006000000052154064, -0.19900000095367432]] top [('null', 0.934), (' \"?', 0.047), ('?', 0.017), ('(\"?', 0.001), ('?\"', 0.001), ('?,', 0.0), ('false', 0.0), (' \"?\"', 0.0)]\n4 eu missing/present/status [[0.3869999945163727, 7.875], [-0.03400000184774399, -0.42399999499320984], [0.06400000303983688, -0.2370000034570694]] top [('null', 0.979), (' \"?', 0.018), ('?', 0.002), ('(\"?', 0.001), ('?\"', 0.0), (' null', 0.0), ('0', 0.0), ('?,', 0.0)]\n5 fr missing/present/status [[0.257999986410141, 10.0], [-0.008999999612569809, -0.14499
+[output cut at 10,000 characters]
+
+[forward passes used: 2 of 3; Python runs used: 15 of 300]

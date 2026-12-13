@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Read analysis code 160-170 to understand variants A-H and findings\nfor k in [160,161,162,163,164,165,166,167,168,169,170]:\n    p=os.path.join(W,'.kq',f'code_{k}.py')\n    print('='*20,k)\n    print(open(p).read()[:2200])\n",
+ "py_run": 174,
+ "turn": 202
+}

@@ -1,0 +1,11 @@
+Output of your code (Python run 36 of 300, 0.9 s):
+overall: {'value_wrong': 258, 'value_ok_format_bad': 38, 'unparseable': 12, 'correct': 62, 'status': 21, 'facts_only': 25} total 416
+affine {'correct': 30, 'value_ok_format_bad': 13, 'value_wrong': 10, 'unparseable': 1, 'status': 4}
+energy {'value_wrong': 61, 'unparseable': 2, 'facts_only': 8}
+mean {'value_wrong': 58, 'facts_only': 4, 'status': 6, 'unparseable': 1}
+product {'value_wrong': 49, 'unparseable': 5, 'status': 6}
+rate {'value_wrong': 24, 'value_ok_format_bad': 25, 'correct': 32, 'unparseable': 1, 'facts_only': 3}
+variance {'value_wrong': 56, 'status': 5, 'unparseable': 2, 'facts_only': 10}
+
+
+[forward passes used: 2 of 10; Python runs used: 36 of 300]

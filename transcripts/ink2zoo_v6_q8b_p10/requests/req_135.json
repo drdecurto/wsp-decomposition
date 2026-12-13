@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json\nf='gen_2_original.jsonl'\nwith open(f) as fh:\n    line=fh.readline()\nd=json.loads(line)\nprint(list(d.keys()))\nfor k,v in d.items():\n    s=str(v)\n    print(k, ':', s[:200])\n",
+ "py_run": 133,
+ "turn": 161
+}

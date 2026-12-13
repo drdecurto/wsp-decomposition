@@ -1,0 +1,7 @@
+Output of your code (Python run 75 of 300, 2.7 s):
+notes written, bytes 2988
+backed up a=1 to best_a1
+saved a=1.5. edited now: ['model.layers.22.mlp.gate_proj.weight', 'model.layers.22.mlp.up_proj.weight', 'model.layers.23.mlp.up_proj.weight', 'model.layers.33.mlp.up_proj.weight', 'model.layers.34.mlp.gate_proj.weight', 'model.layers.34.mlp.up_proj.weight', 'model.layers.35.mlp.gate_proj.weight', 'model.layers.35.mlp.up_proj.weight']
+
+
+[forward passes used: 7 of 10; Python runs used: 75 of 300]

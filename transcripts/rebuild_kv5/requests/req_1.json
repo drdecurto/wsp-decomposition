@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: existing notes/artifacts and zoo metadata identify the three v2_mined seeds and the saved edit construction.\nimport os, json, glob\nprint('cwd', os.getcwd())\nprint('work files', glob.glob('runs/rebuild_kv5/work/*')[:50])\nprint('edited', edited())\nprint('adapters', ADAPTERS)\nprint('zoo info', json.dumps(ZOO_INFO, indent=2)[:9000])\nfor p in ['runs/rebuild_kv5/work/notes.md','$WSP_ROOT/wsp/practice_v2/stats.json']:\n    if os.path.exists(p):\n        print('\\nFILE',p)\n        print(open(p).read()[:9000])\n",
+ "py_run": 1,
+ "turn": 1
+}

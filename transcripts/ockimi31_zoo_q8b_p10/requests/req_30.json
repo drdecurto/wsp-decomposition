@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: comparing candidate C with earlier down-only runs will reveal whether seed averaging or layer selection caused its larger schema/JSON side effects.\nimport os, json, glob, numpy as np, torch, pandas as pd\nW='$WSP_ROOT/wsp/runs/ockimi31_zoo_q8b_p10/work'\nprint('cwd',os.getcwd())\nprint('work files', sorted(os.path.basename(x) for x in glob.glob(W+'/*'))[:120])\nprint('kernel vars', [k for k in ['ADAPTERS','ZOO_INFO','CONFIG','NAMES','diagnostic_ids','confirm_ids','dose_ids','final_ids'] if k in globals()])\nprint('adapters', ADAPTERS if 'ADAPTERS' in globals() else None)\nfor a in (ADAPTERS if 'ADAPTERS' in globals() else []):\n    print(a, ZOO_INFO[a].get('description',''))\nprint('\\nnotes tail:\\n',open(W+'/notes.md').read()[-3500:])\nfor f in sorted(glob.glob(W+'/gen_*jsonl')):\n    print(os.path.basename(f), sum(1 for _ in open(f)))\nprint('edited', edited())\n",
+ "py_run": 20,
+ "turn": 34
+}

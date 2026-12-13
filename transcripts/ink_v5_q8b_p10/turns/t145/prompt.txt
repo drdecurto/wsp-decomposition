@@ -1,0 +1,6 @@
+Output of your code (Python run 113 of 300, 0.3 s):
+saved edit for model.layers.15.self_attn.k_norm.weight shape torch.Size([128]) mean change 0.09999994933605194
+edited files: ['model.layers.15.self_attn.k_norm.weight.safetensors']
+
+
+[forward passes used: 9 of 10; Python runs used: 113 of 300]

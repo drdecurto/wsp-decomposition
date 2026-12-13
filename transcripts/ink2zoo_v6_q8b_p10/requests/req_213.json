@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import os, json\nW=\"$WSP_ROOT/wsp/runs/ink2zoo_v6_q8b_p10/work\"\ned=os.path.join(W,\"edited\")\nprint(\"edited:\", os.listdir(ed) if os.path.isdir(ed) else ed)\n# summarize gen files\nfor f in [\"gen_1.jsonl\",\"gen_2_s0.5.jsonl\",\"gen_2_s1.jsonl\",\"gen_2_s2.jsonl\",\"gen_2_s4.jsonl\"]:\n    path=os.path.join(W,f)\n    if os.path.exists(path):\n        lines=open(path).read().strip().split(\"\\n\")\n        print(f, len(lines))\n",
+ "py_run": 211,
+ "turn": 249
+}

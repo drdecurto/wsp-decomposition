@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Does fraction use depend on whether gold decimal terminates? (affine/rate)\ndef term(gv):\n    f=Fraction(gv); d=f.denominator\n    while d%2==0: d//=2\n    while d%5==0: d//=5\n    return d==1\nD['term']=[term(str(list(json.loads(allp[i]['gold_response'])['answer'].values())[0])) for i in D.id]\nprint(D[sel].groupby(['term','frac']).agg(n=('ok','size'),ok=('ok','mean'),close=('close','mean')).round(2))\n",
+ "py_run": 82,
+ "turn": 90
+}

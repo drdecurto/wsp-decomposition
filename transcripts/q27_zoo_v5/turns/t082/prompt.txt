@@ -1,0 +1,6 @@
+Output of your code (Python run 72 of 300, 0.3 s):
+gen_7_original.jsonl {'wa_value_wrong': 312, None: 83, 'wrong_facts': 67, 'cut_at_max_tokens': 8, 'wrong_status': 28, 'wa_value_right_fmt': 12, 'wrong_schema': 2}
+gen_7_edited.jsonl {'wa_value_wrong': 311, None: 89, 'wrong_facts': 65, 'wrong_status': 28, 'cut_at_max_tokens': 6, 'wa_value_right_fmt': 11, 'wrong_schema': 2}
+
+
+[forward passes used: 7 of 10; Python runs used: 72 of 300]

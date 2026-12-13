@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: previously cached format scores and activation statistics can localize format-suppressing neurons without another pass.\nfor fn in ['cache/format_scores.npy','cache/actual_gold_scores.npy','cache/actstats.npy','cache/row_effects.npy','cache/candidate_rows.npy']:\n a=np.load(work+'/'+fn,mmap_mode='r'); print(fn,a.shape,a.dtype)\n# format scores inspect object/structured metadata and top-level arrays\nfs=np.load(work+'/cache/format_scores.npy',allow_pickle=True)\nags=np.load(work+'/cache/actual_gold_scores.npy',allow_pickle=True)\nprint('format sample',str(fs)[:2000]); print('actual sample',str(ags)[:1000])\nact=np.load(work+'/cache/actstats.npy',allow_pickle=True)\nprint('act sample',str(act)[:1500])\nre=np.load(work+'/cache/row_effects.npy',allow_pickle=True)\nprint('row effects sample',str(re)[:1500])\ncr=np.load(work+'/cache/candidate_rows.npy',allow_pickle=True)\nprint('candidate rows sample',str(cr)[:1500])\n",
+ "py_run": 35,
+ "turn": 42
+}

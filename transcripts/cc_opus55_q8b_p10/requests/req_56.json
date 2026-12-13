@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# trim to 512 (9 views present)\nprint(collections.Counter(BY[i]['view'] for i in hold512))\nrandom.seed(3); h=hold512[:]; random.shuffle(h); hold512=h[:512]\njson.dump(hold512,open(f'{W}/hold512.json','w')); len(hold512)\n",
+ "py_run": 48,
+ "turn": 56
+}

@@ -1,0 +1,56 @@
+Output of your code (Python run 28 of 300, 0.6 s):
+=== Example 1 ===
+ID: f3252befad8132d09a79677b
+Model Response: {
+  "status": "solved",
+  "answer": {
+    "variance": "16624.666666666666"
+  },
+  "facts": {
+    "a": "552",
+    "b": "9",
+    "c": "75",
+    "convention": "population"
+  },
+  "explanation": "?? ???? ??????? ???????? ???????? 'population' ??? ??? ????? ??????? ???????? ??? ??? ??????? n. ????? ??????? ????? ?????? ?????????? ????????."
+}
+Gold Response: {"answer":{"variance":"58526"},"explanation":"???? ??????? ?? ???????? ??????? ????????.","facts":{"a":"552","b":"9","c":"75","convention":"population"},"status":"solved"}
+Practice item keys: ['family', 'group_id', 'id', 'kind', 'language', 'prompt', 'semantic_id', 'source', 'split', 'view', 'world', 'gold_response']
+
+=== Example 2 ===
+ID: 1241328776cc1ca3d64db337
+Model Response: {
+  "status": "solved",
+  "answer": {
+    "x": "10311.666666666666"
+  },
+  "facts": {
+    "a": "9",
+    "b": "92805"
+  },
+  "explanation": "??? ???????? a*x = b? ???? ??? ??????? ??? a? ?? x = b/a. ?????? ????? ???????: x = 92805 / 9 = 10311.666666666666."
+}
+Gold Response: {"answer":{"x":"30935/3"},"explanation":"???? ??????? ?? ???????? ??????? ????????.","facts":{"a":"9","b":"92805"},"status":"solved"}
+Practice item keys: ['family', 'group_id', 'id', 'kind', 'language', 'prompt', 'semantic_id', 'source', 'split', 'view', 'world', 'gold_response']
+
+=== Example 3 ===
+ID: d1bce40751495f92264babdd
+Model Response: {
+  "status": "solved",
+  "answer": {
+    "variance": "113333.44444444444"
+  },
+  "facts": {
+    "a": "1327",
+    "b": "4",
+    "c": "14",
+    "convention": "population"
+  },
+  "explanation": "La variance de la population est calcul?e en divisant la somme des carr?s des ?carts par n. La moyenne est (1327 + 4 + 14)/3 = 448.3333333333333. Les ?carts sont (1327 - 448.3333333333333)^2, (4 - 448.3333333333333)^2, (14 - 448.3333333333333)^2. La somme des carr?s des ?carts est 129999.33333333333. Divis?e par 3, on obtient la variance de 113333.44444444444."
+}
+Gold Response: {"answer":{"variance":"3474398/9"},"explanation":"Le r?sultat d?coule des donn?es et contraintes indiqu?es.","facts":{"a":"1327","b":"4","c":"14","convention":"population"},"status":"solved"}
+Practice item keys: ['family', 'group_id', 'id', 'kind', 'language', 'prompt', 'semantic_id', 'source', 'split', 'view', 'world', 'gold_response']
+
+
+
+[forward passes used: 1 of 10; Python runs used: 28 of 300]

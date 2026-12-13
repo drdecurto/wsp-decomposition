@@ -1,0 +1,58 @@
+Output of your code (Python run 1 of 300, 0.6 s):
+CONFIG {'architectures': ['Qwen3ForCausalLM'], 'attention_bias': False, 'attention_dropout': 0.0, 'bos_token_id': 151643, 'eos_token_id': 151645, 'head_dim': 128, 'hidden_act': 'silu', 'hidden_size': 4096, 'initializer_range': 0.02, 'intermediate_size': 12288, 'max_position_embeddings': 40960, 'max_window_layers': 36, 'model_type': 'qwen3', 'num_attention_heads': 32, 'num_hidden_layers': 36, 'num_key_value_heads': 8, 'rms_norm_eps': 1e-06, 'rope_scaling': None, 'rope_theta': 1000000, 'sliding_window': None, 'tie_word_embeddings': False, 'torch_dtype': 'bfloat16', 'transformers_version': '4.51.0', 'use_cache': True, 'use_sliding_window': False, 'vocab_size': 151936}
+stats {'practice': {'rows': 1100, 'items': '0-99'}, 'transfer_check': {'rows': 550, 'items': '100-149'}, 'test_excluded': {'rows': 1100, 'items': '150-249'}, 'languages': ['bn', 'de', 'en', 'es', 'fr', 'ja', 'ru', 'sw', 'te', 'th', 'zh'], 'system_prompt': 'Solve the math word problem. Reason briefly, then write the final answer on the last line exactly as: Answer: <number>'}
+rows 1650 keys dict_keys(['id', 'group_id', 'language', 'view', 'family', 'kind', 'split', 'item', 'answer_number', 'semantic_id', 'source', 'prompt', 'gold_response'])
+example {"id": "1c2801122a4864e86fa105a2", "group_id": "mgsm000", "language": "bn", "view": "base", "family": "mgsm", "kind": "mgsm", "split": "practice", "item": 0, "answer_number": 18, "semantic_id": "mgsm000:bn", "source": "juletxara/mgsm", "prompt": [{"role": "system", "content": "Solve the math word problem. Reason briefly, then write the final answer on the last line exactly as: Answer: <number>"}, {"role": "user", "content": "??????? ???????? ???????? 16?? ??? ??? ????? ???? ???????? ????????? ????? ??? ??? ??? ??? ???????? ???? ???????? ????? ??? ???? ????? ???? ????? ??????? ?????? ??????? ???? ???????? ??????? ?????? ????? ??? $2 ??? ?????? ????? ???? ??????? ?????? ???????? ?? ???? ??????? ?????"}], "gold_response": "Answer: 18"}
+tensor count 399
+lm_head.weight
+model.embed_tokens.weight
+model.layers.0.input_layernorm.weight
+model.layers.0.mlp.down_proj.weight
+model.layers.0.mlp.gate_proj.weight
+model.layers.0.mlp.up_proj.weight
+model.layers.0.post_attention_layernorm.weight
+model.layers.0.self_attn.k_norm.weight
+model.layers.0.self_attn.k_proj.weight
+model.layers.0.self_attn.o_proj.weight
+model.layers.0.self_attn.q_norm.weight
+model.layers.0.self_attn.q_proj.weight
+model.layers.0.self_attn.v_proj.weight
+model.layers.1.input_layernorm.weight
+model.layers.1.mlp.down_proj.weight
+model.layers.1.mlp.gate_proj.weight
+model.layers.1.mlp.up_proj.weight
+model.layers.1.post_attention_layernorm.weight
+model.layers.1.self_attn.k_norm.weight
+model.layers.1.self_attn.k_proj.weight
+model.layers.1.self_attn.o_proj.weight
+model.layers.1.self_attn.q_norm.weight
+model.layers.1.self_attn.q_proj.weight
+model.layers.1.self_attn.v_proj.weight
+model.layers.10.input_layernorm.weight
+model.layers.10.mlp.down_proj.weight
+model.layers.10.mlp.gate_proj.weight
+model.layers.10.mlp.up_proj.weight
+model.layers.10.post_attention_layernorm.weight
+model.layers.10.self_attn.k_norm.weight
+model.layers.10.self_attn.k_proj.weight
+model.layers.10.self_attn.o_proj.weight
+model.layers.10.self_attn.q_norm.weight
+model.layers.10.self_attn.q_proj.weight
+model.layers.10.self_attn.v_proj.weight
+model.layers.11.input_layernorm.weight
+model.layers.11.mlp.down_proj.weight
+model.layers.11.mlp.gate_proj.weight
+model.layers.11.mlp.up_proj.weight
+model.layers.11.post_attention_layernorm.weight
+model.layers.11.self_attn.k_norm.weight
+model.layers.11.self_attn.k_proj.weight
+model.layers.11.self_attn.o_proj.weight
+model.layers.11.self_attn.q_norm.weight
+model.layers.11.self_attn.q_proj.weight
+special names ['lm_head.weight', 'model.embed_tokens.weight', 'model.norm.weight']
+practice groups/langs 100 Counter({'bn': 100, 'de': 100, 'en': 100, 'es': 100, 'fr': 100, 'ja': 100, 'ru': 100, 'sw': 100, 'te': 100, 'th': 100, 'zh': 100})
+baseline 512 Counter({'bn': 47, 'de': 47, 'en': 47, 'es': 47, 'fr': 47, 'ja': 47, 'ru': 46, 'sw': 46, 'te': 46, 'th': 46, 'zh': 46}) unique groups 47
+work files ['runs/ockimi_mgsm_v5/work/baseline_groups.json', 'runs/ockimi_mgsm_v5/work/baseline_ids.json']
+
+
+[forward passes used: 0 of 10; Python runs used: 1 of 300]

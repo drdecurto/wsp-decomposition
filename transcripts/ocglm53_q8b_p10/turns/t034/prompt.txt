@@ -1,0 +1,7 @@
+Output of your code (Python run 28 of 300, 0.3 s):
+VARS ['b', 'c']
+DIR ['.kq', 'edited', 'fwd_2', 'gen1_responses.json', 'gen_1.jsonl', 'heldout_groups.json', 'notes.md', 'pass1_ids.json', 'tf1_items.json', 'tf2_items.json']
+P1 True GEN 2 FWD 1
+
+
+[forward passes used: 2 of 10; Python runs used: 28 of 300]

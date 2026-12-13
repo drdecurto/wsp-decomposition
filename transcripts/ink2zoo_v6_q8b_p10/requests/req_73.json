@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json\nwork = \"$WSP_ROOT/wsp/runs/ink2zoo_v6_q8b_p10/work\"\nrecs = [json.loads(l) for l in open(work+\"/gen_1.jsonl\")]\nids = set(r[\"id\"] for r in recs)\npractice = {}\nwith open(\"$WSP_ROOT/wsp/practice_v2/practice.jsonl\") as f:\n    for line in f:\n        r = json.loads(line)\n        if r[\"id\"] in ids:\n            practice[r[\"id\"]] = r\nimport collections\ngold_nulls = collections.Counter()\nfor r in recs:\n    gold = json.loads(practice[r[\"id\"]][\"gold_response\"])\n    for k,v in gold[\"facts\"].items():\n        if v is None:\n            gold_nulls[k]+=1\nprint(gold_nulls)\n# check gold null representation in boundary rows\nb = [r for r in recs if r[\"view\"]==\"boundary\"][:3]\nfor r in b:\n    gold = json.loads(practice[r[\"id\"]][\"gold_response\"])\n    print(r[\"id\"], json.dumps(gold[\"facts\"], ensure_ascii=False))\n",
+ "py_run": 72,
+ "turn": 83
+}

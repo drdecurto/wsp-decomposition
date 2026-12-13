@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "==== gen_1.jsonl rows 416\nkeys: ['completion_tokens', 'correct', 'expected_status', 'failure', 'family', 'finish_reason', 'group_id', 'id', 'language', 'response', 'view']\n  id e32a4fd6ee3aa37e1085ad43\n  group_id c76189a15efd8a54b5578681\n  language ar\n  view base\n  family product\n  expected_status solved\n  correct False\n  failure wrong_facts\n  finish_reason stop\n  completion_tokens 183\n  response {\\n  \"status\": \"solved\",\\n  \"answer\": {\\n    \"x\": \"66.5\",\\n    \"y\": \"66.5\",\\n    \"maximum\": \"4422.0625\"\\n  },\\n  \"facts\": {\\n    \"total\": \"x + y = 133\",\\n    \"domain\": \"\n",
+ "seconds": 0.6
+}

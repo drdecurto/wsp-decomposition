@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Revert to a=1 (from best_a1 backup) and verify it matches the original a=1\nimport os, shutil\nfrom safetensors import safe_open\nWORK = \"$WSP_ROOT/wsp/runs/q27_zoo_v5/work\"\ned = edited()\nbk = os.path.join(WORK, \"best_a1\")\n# save each a=1 tensor back\nfor name in ed:\n    p = os.path.join(bk, name + \".safetensors\")\n    with safe_open(p, framework=\"pt\", device=\"cpu\") as sf:\n        t = sf.get_tensor(sf.keys()[0]).float()\n    save_edit(name, t)\n# verify now equals best_a1\nok = True\nfor name in ed:\n    with safe_open(os.path.join(WORK,\"edited\",name+\".safetensors\"),framework=\"pt\",device=\"cpu\") as sf:\n        cur=sf.get_tensor(sf.keys()[0]).float()\n    with safe_open(os.path.join(bk,name+\".safetensors\"),framework=\"pt\",device=\"cpu\") as sf:\n        ref=sf.get_tensor(sf.keys()[0]).float()\n    o=load_original(name).float()\n    rel=float((cur-o).norm()/o.norm())\n    if float((cur-ref).abs().max())>1e-9: ok=False\n    print(\"  a=1 restored\", name, \"relL2=%.5f\"%rel)\nprint(\"reverted to a=1 exactly:\", ok, \"| edited n=\", len(edited()))\n",
+ "py_run": 76,
+ "turn": 86
+}

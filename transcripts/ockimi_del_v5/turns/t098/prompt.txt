@@ -1,0 +1,14 @@
+Output of your code (Python run 74 of 300, 1.2 s):
+group_splits {'tune_groups': 100, 'confirm_groups': 100}
+generation excluded groups 183 pool rows/groups 1768 17
+ views {'base': 221, 'paraphrase': 221, 'distractor': 221, 'counterfactual': 221, 'boundary': 221, 'context_academic': 221, 'context_business': 221, 'expansion': 221}
+ families {'product': 520, 'variance': 728, 'affine': 312, 'mean': 104, 'energy': 104}
+generation+TF excluded groups 200 pool rows/groups 0 0
+ views {}
+ families {}
+generation+TF+tune excluded groups 200 pool rows/groups 0 0
+ views {}
+ families {}
+
+
+[forward passes used: 9 of 10; Python runs used: 74 of 300]

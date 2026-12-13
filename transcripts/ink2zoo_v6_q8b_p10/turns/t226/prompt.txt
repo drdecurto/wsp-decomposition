@@ -1,0 +1,20 @@
+Output of your code (Python run 194 of 300, 0.3 s):
+base 0.062 3 / 48
+boundary 0.125 6 / 48
+context_academic 0.125 6 / 48
+context_business 0.083 4 / 48
+counterfactual 0.146 7 / 48
+distractor 0.104 5 / 48
+expansion 0.208 10 / 48
+paraphrase 0.125 6 / 48
+units 0.000 0 / 16
+
+affine 0.391
+energy 0.014
+mean 0.000
+product 0.000
+rate 0.292
+variance 0.000
+
+
+[forward passes used: 2 of 10; Python runs used: 194 of 300]

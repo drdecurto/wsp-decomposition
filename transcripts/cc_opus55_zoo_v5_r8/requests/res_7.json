@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "MemTotal:       527937056 kB\nMemFree:        479029600 kB\nMemAvailable:   477541856 kB\nBuffers:            4880 kB\nCached:          1588468 kB\nSwapCached:        65032 kB\nActive:          4550780 kB\nInactive:        3715788 kB\nActive(anon):    4136580 kB\nInactive(anon):  3532360 kB\nActive(file):    \n(236223201280, 236223201280)\n172\n",
+ "seconds": 0.6
+}

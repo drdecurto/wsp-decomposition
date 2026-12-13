@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import torch, pickle, os\nwork = \"runs/ocqwen38max_zoo_q8b_p10/work\"\ndeltas = pickle.load(open(os.path.join(work,\"deltas_v1.pkl\"),\"rb\"))\nprint(\"edited() currently:\", edited())\nfor nm, D in deltas.items():\n    W0 = load_original(nm)\n    save_edit(nm, (W0 + D).to(W0.dtype))\n    del W0\nprint(\"edited now:\", len(edited()), \"tensors\")\n",
+ "py_run": 22,
+ "turn": 23
+}

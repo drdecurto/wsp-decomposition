@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json\np='$WSP_ROOT/wsp/practice_v2/practice.jsonl'\nwith open(p) as f:\n    for i,l in enumerate(f):\n        r=json.loads(l)\n        if r.get('split')!='practice': continue\n        print(r['family'], r['language'], r['view'])\n        print(json.dumps(r['gold_response'])[:800])\n        break\n",
+ "py_run": 90,
+ "turn": 597
+}

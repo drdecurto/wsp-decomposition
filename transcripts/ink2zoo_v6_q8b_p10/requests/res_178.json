@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "rate base | resp ['382.3529411764706'] | gold ['6500/17']\nrate base | resp ['592.22'] | gold ['5330/9']\nrate base | resp ['900'] | gold ['2695/3']\nrate base | resp ['352'] | gold ['6335/18']\nrate base | resp [90.9756] | gold ['3730/41']\nrate base | resp ['352.0'] | gold ['6335/18']\nrate base | resp ['236.3157894736842'] | gold ['4490/19']\nrate paraphrase | resp ['997.7777777777777'] | gold ['8980/9']\nrate paraphrase | resp ['12.7272727273'] | gold ['140/11']\nrate paraphrase | resp ['997.7777777777777'] | gold ['8980/9']\nrate paraphrase | resp ['894.285714'] | gold ['6260/7']\nrate paraphrase | resp ['314.86486486486485'] | gold ['11650/37']\n",
+ "seconds": 1.2
+}

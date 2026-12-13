@@ -1,0 +1,11 @@
+Output of your code (Python run 48 of 300, 0.6 s):
+(pid, comp)
+good 130
+Traceback (most recent call last):
+  File "$WSP_ROOT/wsp/h/kernel_server.py", line 186, in run_cell
+    exec(compile(tree, "<cell>", "exec"), G)
+  File "<cell>", line 17, in <module>
+TypeError: chat_text() missing 1 required positional argument: 'comp'
+
+
+[forward passes used: 5 of 10; Python runs used: 48 of 300]

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import torch, numpy as np, json\nwork = \"$WSP_ROOT/wsp/runs/ink2zoo_v6_q8b_p10/work\"\nmd = torch.load(work+\"/mean_deltas_top8.pt\")\nprint(type(md), list(md.keys()) if isinstance(md, dict) else md.shape)\nts = np.load(work+\"/tensor_stats.npy\")\nprint(ts.shape, ts.dtype)\n",
+ "py_run": 60,
+ "turn": 71
+}

@@ -1,0 +1,95 @@
+Output of your code (Python run 23 of 300, 0.3 s):
+v4 -1 changed 98 fraction 85 null 3 wrong-right ids []
+v4 0.5 changed 84 fraction 83 null 3 wrong-right ids []
+v4 1 changed 109 fraction 85 null 3 wrong-right ids []
+v4 2 changed 118 fraction 83 null 2 wrong-right ids []
+v4 4 changed 128 fraction 60 null 5 wrong-right ids [('energy', 'paraphrase'), ('product', 'boundary'), ('energy', 'context_academic'), ('affine', 'boundary'), ('affine', 'boundary')]
+WR energy es paraphrase new {
+  "facts": {
+    "capacity_wh": "19950",
+    "efficiency": "4/5",
+    "watts": "15"
+  },
+  "explanation": "La capacidad ?til de la bater?a se calcula multiplicando la capacidad total por la eficiencia: 19950 Wh ? 4/5 = 15960 Wh. Luego, se divide entre la carga constante de 15 W para obtener las ho
+WR product zh-tw boundary new {
+  "facts": {
+    "total": 831,
+    "domain": "real"
+  },
+  "explanation": "???? x+y=831??????? x*x*y??? x ? y ????????????? x ? y ????????x*x*y ????? x ? y ???????? x ? y ?????x*x*y ????????????????????????",
+  "status": "unbounded",
+  "answer": {}
+}
+WR energy pt context_academic new {
+  "facts": {
+    "capacity_wh": 19950,
+    "efficiency": 0.8,
+    "watts": 15
+  },
+  "explanation": "A capacidade ?til da bateria ? calculada multiplicando a capacidade total pela efici?ncia: 19950 Wh ? 4/5 = 15960 Wh. Em seguida, divide-se a capacidade ?til pela pot?ncia consumida: 15960 Wh ? 15 
+WR affine ru boundary new {"facts":{"a":"0","b":"36400"},"explanation":"????????? a*x = b ??? a = 0 ? b = 36400 ?? ????? ????????????? ???????, ??? ??? 0*x = 0 ??? ?????? x, ? 0 ? 36400. ?????????????, ????????? ?? ????? ???????.","status":"infeasible","answer":{}}
+WR affine ru boundary new {
+  "facts": {
+    "a": "0",
+    "b": "6321"
+  },
+  "explanation": "????????? a*x = b ??? a = 0 ???????????? ? 0*x = 6321. ??? ????????? ?? ????? ???????, ??? ??? 0*x ?????? ????? 0, ? 0 ?? ????? 6321.",
+  "status": "infeasible",
+  "answer": {}
+}
+
+robust candidate ranking
+                                   name  layer      proj    rel  energy_cons4  mean_cos  seed_B_overlap  robust_score
+      model.layers.1.mlp.up_proj.weight      1   up_proj 0.0061        0.8466    0.8703          0.2820        0.0013
+   model.layers.35.mlp.gate_proj.weight     35 gate_proj 0.0073        0.7907    0.7944          0.2508        0.0012
+model.layers.25.self_attn.v_proj.weight     25    v_proj 0.0049        0.8364    0.8479          0.3036        0.0011
+model.layers.17.self_attn.o_proj.weight     17    o_proj 0.0052        0.8243    0.8592          0.2864        0.0011
+      model.layers.2.mlp.up_proj.weight      2   up_proj 0.0055        0.8130    0.7537          0.3081        0.0010
+      model.layers.3.mlp.up_proj.weight      3   up_proj 0.0058        0.8310    0.8534          0.2524        0.0010
+model.layers.30.self_attn.v_proj.weight     30    v_proj 0.0047        0.8417    0.8289          0.2903        0.0010
+model.layers.26.self_attn.v_proj.weight     26    v_proj 0.0048        0.8104    0.8444          0.2857        0.0009
+model.layers.18.self_attn.o_proj.weight     18    o_proj 0.0046        0.7853    0.8734          0.2952        0.0009
+   model.layers.35.mlp.down_proj.weight     35 down_proj 0.0040        0.8734    0.8644          0.3040        0.0009
+model.layers.27.self_attn.o_proj.weight     27    o_proj 0.0059        0.7289    0.7857          0.2716        0.0009
+     model.layers.35.mlp.up_proj.weight     35   up_proj 0.0062        0.7089    0.8283          0.2523        0.0009
+model.layers.27.self_attn.v_proj.weight     27    v_proj 0.0047        0.7923    0.8467          0.2920        0.0009
+model.layers.30.self_attn.o_proj.weight     30    o_proj 0.0061        0.7577    0.8003          0.2387        0.0009
+model.layers.33.self_attn.o_proj.weight     33    o_proj 0.0049        0.7676    0.8458          0.2759        0.0009
+model.layers.24.self_attn.v_proj.weight     24    v_proj 0.0048        0.7494    0.8412          0.2922        0.0009
+model.layers.35.self_attn.q_proj.weight     35    q_proj 0.0070        0.7207    0.6823          0.2537        0.0009
+model.layers.29.self_attn.v_proj.weight     29    v_proj 0.0045        0.7334    0.8425          0.3121        0.0009
+model.layers.31.self_attn.v_proj.weight     31    v_proj 0.0046        0.7617    0.8364          0.2903        0.0009
+   model.layers.34.mlp.gate_proj.weight     34 gate_proj 0.0072        0.7041    0.7204          0.2341        0.0009
+model.layers.19.self_attn.o_proj.weight     19    o_proj 0.0048        0.7554    0.8611          0.2753        0.0009
+model.layers.35.self_attn.v_proj.weight     35    v_proj 0.0041        0.8059    0.8533          0.2979        0.0008
+model.layers.21.self_attn.o_proj.weight     21    o_proj 0.0049        0.7537    0.8653          0.2676        0.0008
+model.layers.24.self_attn.o_proj.weight     24    o_proj 0.0054        0.7452    0.8300          0.2537        0.0008
+model.layers.35.self_attn.o_proj.weight     35    o_proj 0.0061        0.6906    0.7609          0.2619        0.0008
+    model.layers.2.mlp.gate_proj.weight      2 gate_proj 0.0053        0.8468    0.7338          0.2555        0.0008
+model.layers.22.self_attn.o_proj.weight     22    o_proj 0.0050        0.6906    0.8527          0.2874        0.0008
+model.layers.16.self_attn.v_proj.weight     16    v_proj 0.0039        0.8055    0.8751          0.3013        0.0008
+model.layers.25.self_attn.o_proj.weight     25    o_proj 0.0054        0.6843    0.8288          0.2724        0.0008
+model.layers.20.self_attn.v_proj.weight     20    v_proj 0.0042        0.7825    0.8547          0.2919        0.0008
+model.layers.22.self_attn.v_proj.weight     22    v_proj 0.0045        0.7413    0.8815          0.2785        0.0008
+model.layers.17.self_attn.v_proj.weight     17    v_proj 0.0041        0.7448    0.8847          0.3021        0.0008
+model.layers.34.self_attn.o_proj.weight     34    o_proj 0.0049        0.7458    0.8432          0.2600        0.0008
+model.layers.26.self_attn.o_proj.weight     26    o_proj 0.0054        0.6926    0.8082          0.2633        0.0008
+model.layers.13.self_attn.v_proj.weight     13    v_proj 0.0041        0.7933    0.8356          0.2919        0.0008
+model.layers.18.self_attn.v_proj.weight     18    v_proj 0.0039        0.7641    0.8791          0.3058        0.0008
+model.layers.32.self_attn.o_proj.weight     32    o_proj 0.0051        0.7009    0.8401          0.2647        0.0008
+model.layers.15.self_attn.v_proj.weight     15    v_proj 0.0039        0.8031    0.8564          0.2944        0.0008
+model.layers.31.self_attn.o_proj.weight     31    o_proj 0.0050        0.6765    0.8307          0.2809        0.0008
+model.layers.21.self_attn.v_proj.weight     21    v_proj 0.0040        0.7368    0.8781          0.3061        0.0008
+model.layers.20.self_attn.o_proj.weight     20    o_proj 0.0046        0.7159    0.8775          0.2677        0.0008
+model.layers.28.self_attn.o_proj.weight     28    o_proj 0.0057        0.6706    0.7715          0.2598        0.0008
+model.layers.19.self_attn.v_proj.weight     19    v_proj 0.0039        0.7232    0.8860          0.3052        0.0008
+model.layers.32.self_attn.v_proj.weight     32    v_proj 0.0042        0.7862    0.8439          0.2692        0.0008
+model.layers.28.self_attn.v_proj.weight     28    v_proj 0.0043        0.7702    0.8193          0.2755        0.0008
+     model.layers.34.mlp.up_proj.weight     34   up_proj 0.0060        0.6791    0.7939          0.2321        0.0007
+model.layers.15.self_attn.o_proj.weight     15    o_proj 0.0046        0.7016    0.8589          0.2641        0.0007
+model.layers.14.self_attn.o_proj.weight     14    o_proj 0.0043        0.7555    0.8766          0.2574        0.0007
+model.layers.23.self_attn.v_proj.weight     23    v_proj 0.0043        0.6811    0.8488          0.2920        0.0007
+      model.layers.4.mlp.up_proj.weight      4   up_proj 0.0049        0.7668    0.8366          0.2284        0.0007
+
+
+[forward passes used: 5 of 10; Python runs used: 23 of 300]

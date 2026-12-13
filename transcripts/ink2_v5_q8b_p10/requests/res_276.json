@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "Solve the problem using the stated assumptions. Return only JSON with status, answer, facts, and explanation. Copy the interpreted facts into facts. Use exact rational strings for numbers. If essential information is missing, use needs_clarification; if no feasible solution exists, infeasible; if the objective has no finite maximum, unbounded. Otherwise use solved. Explain briefly in English. Missing fields are shown as ?. For non-solved statuses answer must be {}.\n====USER====\nA battery has 6440 Wh, usable fraction 4/5, and constant load 44 W. Compute operating hours.\nJSON answer keys: hours. JSON facts keys: capacity_wh, watts, efficiency.\nCanonical facts units: km, h, Wh, W. Missing facts: null.\n====GOLD====\n{\"answer\":{\"hours\":\"1288/11\"},\"explanation\":\"The result follows from the stated data and constraints.\",\"facts\":{\"capacity_wh\":\"6440\",\"efficiency\":\"4/5\",\"watts\":\"44\"},\"status\":\"solved\"}\nworld: {\"facts\": {\"capacity_wh\": 6440, \"efficiency\": \"4/5\", \"watts\": 44}, \"family\": \"energy\"}\n",
+ "seconds": 0.9
+}

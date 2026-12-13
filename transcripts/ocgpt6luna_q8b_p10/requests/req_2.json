@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: the kernel exposes the permitted write directory through its working directory or predefined variables; inspect paths before saving the baseline.\nimport os\nprint(\"cwd:\", os.getcwd())\nprint(\"work-related globals:\", {k: v for k, v in globals().items() if \"work\" in k.lower() and isinstance(v, (str, os.PathLike))})\nprint(\"cwd entries:\", os.listdir(os.getcwd())[:30])\n",
+ "py_run": 2,
+ "turn": 3
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Redo: topk at position n-2 (the ' \"' token); prob of copy-distance start vs top choices\nres=[]\nfor i in range(len(items)):\n    if meta[i][1]!='rate' or lab[i]==2: continue\n    w=world(i); dist=w.get('distance_km')\n    if dist is None: continue\n    t=mj['n_tokens'][i]-2\n    first=tok.encode(str(dist)).ids[0]\n    p=list(ti[i,t]); lp=tl[i,t]\n    pr=float(np.exp(lp[p.index(first)])) if first in p else 0\n    res.append((lab[i],round(pr,3),meta[i][3],[(tok.decode([a]),round(float(np.exp(b)),2)) for a,b in zip(p[:3],lp[:3])],dist))\nfor r in res[:14]: print(r)\nprint('mean p(copy) dec',np.mean([r[1] for r in res if r[0]==0]),'frac',np.mean([r[1] for r in res if r[0]==1]))\n",
+ "py_run": 20,
+ "turn": 23
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Build dev / holdout splits by group_id (practice only, excluding 'units' view); sample 512 stratified dev prompts\nimport random\nrandom.seed(0)\nprac=[r for r in rows if r['split']=='practice' and r['view']!='units']\ngroups=sorted(set(r['group_id'] for r in prac)); random.shuffle(groups)\ndev_g=set(groups[:len(groups)//2]); hold_g=set(groups[len(groups)//2:])\nprint(len(groups), collections.Counter(r['family'] for r in prac))\nbyid={r['id']:r for r in rows}\ndef sample(gset, n, seed, split='practice'):\n    rnd=random.Random(seed); pool=[r for r in rows if r['split']==split and r['view']!='units' and (gset is None or r['group_id'] in gset)]\n    cells=collections.defaultdict(list)\n    for r in pool: cells[(r['language'],r['view'])].append(r)\n    keys=sorted(cells); out=[]\n    i=0\n    while len(out)<n:\n        k=keys[i%len(keys)]; c=cells[k]\n        if c: out.append(c.pop(rnd.randrange(len(c)))['id'])\n        i+=1\n    return out\ndev1=sample(dev_g,512,1); json.dump(dev1,open('dev1.json','w'))\nprint(collections.Counter(byid[i]['view'] for i in dev1), collections.Counter(byid[i]['family'] for i in dev1))\n",
+ "py_run": 10,
+ "turn": 10
+}

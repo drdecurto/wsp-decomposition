@@ -1,0 +1,16 @@
+Output of your code (Python run 26 of 300, 21.6 s):
+rectangle n 152 orig 0.5789 edit 0.2632 WR/RW 9 57
+system n 171 orig 0.5789 edit 0.8655 WR/RW 64 15
+workrate n 189 orig 0.0317 edit 0.127 WR/RW 20 2
+aggregate relative Frobenius 0.029884830117225647 rank1 parameters 131072
+22 max_abs_verification_error 5.960464477539063e-08 rel 0.03382204473018646
+23 max_abs_verification_error 5.960464477539063e-08 rel 0.02888030745089054
+24 max_abs_verification_error 5.960464477539063e-08 rel 0.026859132573008537
+25 max_abs_verification_error 5.960464477539063e-08 rel 0.030200038105249405
+26 max_abs_verification_error 5.960464477539063e-08 rel 0.02810484729707241
+27 max_abs_verification_error 5.960464477539063e-08 rel 0.028481891378760338
+28 max_abs_verification_error 5.960464477539063e-08 rel 0.028558196499943733
+29 max_abs_verification_error 5.960464477539063e-08 rel 0.033671002835035324
+
+
+[forward passes used: 10 of 10; Python runs used: 26 of 300]

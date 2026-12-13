@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: the current full-rank edit can be improved by identifying which adapter recipe and tensor changes preserve JSON serialization.\nimport os, glob, json, collections, numpy as np, torch\nprint('files', [os.path.basename(x) for x in glob.glob('*')])\nprint('notes:\\n', open('notes.md').read()[-6500:])\nprint('\\nEdit relative sizes:')\nfor n in edited():\n    o=load_original(n); w=load(n); d=w-o\n    print(n, 'ratio', float(d.norm()/o.norm()), 'scale/check', float((d/(adapter_delta('v4c_8b_s1',n)+adapter_delta('v4c_8b_s2',n)+adapter_delta('v4c_8b_s3',n))*3).abs().median()))\nprint('\\nGeneration files:')\nfor f in sorted(glob.glob('gen*')): print(f, os.path.getsize(f))\nprint('\\nForward files:', [os.path.basename(x) for x in glob.glob('fwd_*')])\n",
+ "py_run": 21,
+ "turn": 33
+}

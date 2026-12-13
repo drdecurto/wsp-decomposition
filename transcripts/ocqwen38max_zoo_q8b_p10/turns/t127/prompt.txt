@@ -1,0 +1,9 @@
+Output of your code (Python run 117 of 300, 0.9 s):
+runs dir: ['ocqwen38max_zoo_q8b_p10']
+backup_fullview_avg_s1: ['model.layers.35.mlp.gate_proj.weight.safetensors', 'model.layers.30.self_attn.o_proj.weight.safetensors', 'model.layers.34.mlp.up_proj.weight.safetensors', 'model.layers.22.mlp.gate_proj.weight.safetensors', 'model.layers.35.mlp.up_proj.weight.safetensors', 'model.layers.34.mlp.gate_proj.weight.safetensors', 'model.layers.35.self_attn.o_proj.weight.safetensors', 'model.layers.30.mlp.gate_proj.weight.safetensors']
+confirm_ids_file.json: ['7b0d447c4a7e00e5d05478de', '9e2436756a059b7cbf550273', 'd9cde31c5e93b103113504ec', '0fab5d8fff567763f1534812', '0fb1ed4fbdc3384482fc9620']
+model.layers.22.mlp.gate_proj.weight shape (12288, 4096) delta fro 0.8779178261756897 orig fro 185.15359497070312 rel 0.004741565324366093
+model.layers.34.mlp.up_proj.weight shape (12288, 4096) delta fro 0.8865761160850525 orig fro 205.50718688964844 rel 0.004314088262617588
+
+
+[forward passes used: 8 of 10; Python runs used: 117 of 300]

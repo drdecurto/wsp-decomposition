@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# cwd is the work dir\nW='.'\nprint(edited())\nP='$WSP_ROOT/wsp/practice_v2'\ndf=pd.read_json(P+'/practice.jsonl',lines=True)\nprint(df.split.value_counts().to_dict(), df.family.value_counts().to_dict(), df.view.value_counts().to_dict())\nr=df.iloc[0]; print(json.dumps(r.prompt,ensure_ascii=False)[:1800]); print(r.gold_response[:600])\n",
+ "py_run": 3,
+ "turn": 3
+}

@@ -1,0 +1,26 @@
+Output of your code (Python run 195 of 300, 0.6 s):
+rate {'wrong_answer': 47, 'wrong_facts': 4}
+affine {'wrong_answer': 32, 'wrong_status': 7}
+mean {'wrong_answer': 51, 'wrong_status': 9, 'invalid_json': 1, 'wrong_facts': 2, 'cut_at_max_tokens': 1}
+variance {'wrong_answer': 47, 'wrong_status': 5, 'wrong_schema': 1, 'wrong_facts': 8, 'cut_at_max_tokens': 3}
+product {'wrong_facts': 30, 'wrong_answer': 23, 'invalid_json': 2, 'cut_at_max_tokens': 1, 'wrong_status': 8}
+energy {'wrong_answer': 54, 'invalid_json': 1, 'wrong_facts': 15, 'cut_at_max_tokens': 1}
+
+b415097102944da491208288 base zh-tw failure= wrong_answer
+{
+  "status": "solved",
+  "answer": {
+    "mean": "141.875"
+  },
+  "facts": {
+    "a": 145,
+    "b": 18,
+    "weight_a": 12,
+    "weight_b": 2
+  },
+  "explanation": "??????????? (a * weight_a + b * weight_b) / (weight_a + weight_b)????????? (145 * 12 + 18 * 2) / (12 + 2) = (1740 + 36) / 14 = 1776 / 14 = 141.875?"
+}
+---
+
+
+[forward passes used: 2 of 10; Python runs used: 195 of 300]

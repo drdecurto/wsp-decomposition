@@ -1,0 +1,21 @@
+Output of your code (Python run 115 of 300, 0.9 s):
+Among wrong_answer failures:
+  Format issue (same value): 52
+  Value error (different value): 272
+
+=== FORMAT ISSUE EXAMPLES ===
+  gold: '30935/3' | model: '10311.666666666666'
+  gold: '898/3' | model: '299.3333333333333'
+  gold: '8981/9' | model: '997.8888888888889'
+  gold: '4550/3' | model: '1516.6666666666666666666666666667'
+  gold: '6051/37' | model: '163.54054054054054'
+
+=== VALUE ERROR EXAMPLES ===
+  gold: '58526' | model: '16624.666666666666'
+  gold: '3474398/9' | model: '113333.44444444444'
+  gold: '301574/9' | model: 15603.666666666668
+  gold: '1888/25' | model: '38.08'
+  gold: '28666923008/27' | model: 1928
+
+
+[forward passes used: 1 of 10; Python runs used: 115 of 300]

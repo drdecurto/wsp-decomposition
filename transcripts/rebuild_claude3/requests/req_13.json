@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Inspect the allowed working directory and recover any prior edit artifacts or notes.\nimport os, glob, json\nprint('cwd', os.getcwd())\nfor p in ['.', 'work', 'runs/rebuild_claude3/work', '/work']:\n    try:\n        print('\\nPATH', p, '->', os.path.abspath(p), 'exists', os.path.exists(p))\n        if os.path.exists(p):\n            for x in sorted(os.listdir(p))[:200]:\n                q=os.path.join(p,x)\n                print(x, 'DIR' if os.path.isdir(q) else os.path.getsize(q))\n    except Exception as e:\n        print(type(e).__name__, str(e))\nprint('\\nRelative candidate artifacts:')\nfor pat in ['work/**/*','runs/rebuild_claude3/work/**/*']:\n    try:\n        fs=[f for f in glob.glob(pat,recursive=True) if os.path.isfile(f)]\n        print(pat,len(fs))\n        for f in fs[:250]: print(f,os.path.getsize(f))\n    except Exception as e: print(type(e).__name__,str(e))\n",
+ "py_run": 11,
+ "turn": 33
+}

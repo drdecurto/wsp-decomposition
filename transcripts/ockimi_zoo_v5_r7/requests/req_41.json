@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Use matched random seeds to separate genuine recipe agreement from initialization artifacts, and select the next edit by agreement strength.\n# Hypothesis: v2_mined_s1 and v4c_8b_s1 share task/format directions; averaging this matched pair should preserve them while adding v4 arithmetic signal.\nmatched=[]\nfor l in range(36):\n    row=[]\n    for p in parts:\n        x=getdelta('v2_mined_s1',l,p); y=getdelta('v4c_8b_s1',l,p)\n        row.append((p,float(cosd(x,y)),float(x.norm()),float(y.norm())))\n        matched.append((float(cosd(x,y)),l,p,float(x.norm()),float(y.norm())))\n    if l in [0,8,16,20,24,28,29,30,31,32,34,35]: print(l,[(q[0].split('.')[-1],round(q[1],2)) for q in row])\nprint('\\nTop matched-seed agreement')\nfor q in sorted(matched,reverse=True)[:35]: print(q[1],q[2],round(q[0],3),round(q[3],2),round(q[4],2))\nprint('\\nLayer mean agreement')\nfor l in range(36):\n z=[q[0] for q in matched if q[1]==l]; print(l,round(np.mean(z),3),end='; ')\nprint()\n",
+ "py_run": 30,
+ "turn": 53
+}

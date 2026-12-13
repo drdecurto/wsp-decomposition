@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "held pool 4316 groups 40 Counter({'product': 936, 'mean': 832, 'variance': 832, 'energy': 702, 'rate': 702, 'affine': 312})\neval 128 Counter({'mean': 27, 'product': 26, 'energy': 22, 'rate': 21, 'variance': 20, 'affine': 12}) Counter({'boundary': 96, 'distractor': 9, 'counterfactual': 5, 'context_business': 5, 'paraphrase': 5, 'base': 4, 'context_academic': 2, 'expansion': 2}) Counter({'en': 14, 'zh-tw': 14, 'ca': 13, 'es': 13, 'ru': 12, 'zh-cn': 11, 'pt': 11, 'ar': 9, 'it': 8, 'de': 7, 'eu': 6, 'lb': 6, 'fr': 4})\nsaved ['model.layers.32.mlp.down_proj.weight']\n",
+ "seconds": 0.9
+}

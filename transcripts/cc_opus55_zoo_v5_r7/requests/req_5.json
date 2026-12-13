@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Build a stratified held-out split by group_id; diagnosis set of 512 practice rows\nimport numpy as np, random\nprac=df[df.split=='practice']; tr=df[df.split=='transfer_check']\ngids=sorted(prac.group_id.unique()); rng=random.Random(0); rng.shuffle(gids)\nhalf=len(gids)//2; selG=set(gids[:half]); holdG=set(gids[half:])\nprint(len(gids), prac.family.value_counts().to_dict(), prac.language.nunique())\ndef sample(sub,n,seed):\n    return sub.sample(n=n,random_state=seed).id.tolist()\ndiag=sample(prac[prac.group_id.isin(selG)],512,1)\njson.dump(diag,open('diag.json','w'))\njson.dump({'sel':sorted(selG),'hold':sorted(holdG)},open('splits.json','w'))\nprint(prac[prac.id.isin(diag)].view.value_counts().to_dict())\n",
+ "py_run": 5,
+ "turn": 5
+}

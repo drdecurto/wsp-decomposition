@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Retry with clones + gc; check memory\nimport gc, resource\nF={}\ntry:\n    for a in ADAPTERS:\n        for n in names:\n            B,A,s=adapter_factors(a,n); F[(a,n)]=((B.float()*s).clone(),A.float().clone()); del B,A\n        gc.collect()\n        print(a, resource.getrusage(resource.RUSAGE_SELF).ru_maxrss//1024, 'MB')\nexcept Exception as e: print('ERR',a,n,e)\n",
+ "py_run": 11,
+ "turn": 12
+}

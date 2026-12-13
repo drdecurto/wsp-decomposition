@@ -1,0 +1,23 @@
+Output of your code (Python run 65 of 300, 4.5 s):
+edited dir files:
+   model.layers.22.mlp.gate_proj.weight.safetensors size 201326672
+   model.layers.22.mlp.up_proj.weight.safetensors size 201326672
+   model.layers.23.mlp.up_proj.weight.safetensors size 201326672
+   model.layers.33.mlp.up_proj.weight.safetensors size 201326672
+   model.layers.34.mlp.gate_proj.weight.safetensors size 201326672
+   model.layers.34.mlp.up_proj.weight.safetensors size 201326672
+   model.layers.35.mlp.gate_proj.weight.safetensors size 201326672
+   model.layers.35.mlp.up_proj.weight.safetensors size 201326672
+
+  model.layers.22.mlp.gate_proj.weight       relL2=0.00410  maxabs=0.0011
+  model.layers.22.mlp.up_proj.weight         relL2=0.00325  maxabs=0.0009
+  model.layers.23.mlp.up_proj.weight         relL2=0.00343  maxabs=0.0010
+  model.layers.33.mlp.up_proj.weight         relL2=0.00309  maxabs=0.0012
+  model.layers.34.mlp.gate_proj.weight       relL2=0.00419  maxabs=0.0013
+  model.layers.34.mlp.up_proj.weight         relL2=0.00385  maxabs=0.0012
+  model.layers.35.mlp.gate_proj.weight       relL2=0.00452  maxabs=0.0013
+  model.layers.35.mlp.up_proj.weight         relL2=0.00399  maxabs=0.0011
+total delta L2 = 5.9645
+
+
+[forward passes used: 6 of 10; Python runs used: 65 of 300]

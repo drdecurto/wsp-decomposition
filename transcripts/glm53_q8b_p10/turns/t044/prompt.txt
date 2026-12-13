@@ -1,0 +1,90 @@
+Output of your code (Python run 25 of 300, 0.3 s):
+Total failures: 454
+Failure types: {'wrong_status': 32, 'wrong_facts': 74, 'wrong_answer': 326, 'cut_at_max_tokens': 19, 'invalid_json': 3}
+
+Wrong answer count: 326
+
+======================================================================
+ID: f3252befad8132d09a79677b
+Family: variance, View: expansion, Language: ar
+Response: {
+  "status": "solved",
+  "answer": {
+    "variance": "16624.666666666666"
+  },
+  "facts": {
+    "a": "552",
+    "b": "9",
+    "c": "75",
+    "convention": "population"
+  },
+  "explanation": "?? ???? ??????? ???????? ???????? 'population' ??? ??? ????? ??????? ???????? ??? ??? ??????? n. ????? ??????? ????? ?????? ?????????? ????????."
+}
+
+======================================================================
+ID: 1241328776cc1ca3d64db337
+Family: affine, View: context_business, Language: ar
+Response: {
+  "status": "solved",
+  "answer": {
+    "x": "10311.666666666666"
+  },
+  "facts": {
+    "a": "9",
+    "b": "92805"
+  },
+  "explanation": "??? ???????? a*x = b? ???? ??? ??????? ??? a? ?? x = b/a. ?????? ????? ???????: x = 92805 / 9 = 10311.666666666666."
+}
+
+======================================================================
+ID: d1bce40751495f92264babdd
+Family: variance, View: base, Language: fr
+Response: {
+  "status": "solved",
+  "answer": {
+    "variance": "113333.44444444444"
+  },
+  "facts": {
+    "a": "1327",
+    "b": "4",
+    "c": "14",
+    "convention": "population"
+  },
+  "explanation": "La variance de la population est calcul?e en divisant la somme des carr?s des ?carts par n. La moyenne est (1327 + 4 + 14)/3 = 448.3333333333333. Les ?carts sont (1327 - 448.3333333333333)^2, (4 - 448.3333333333333)^2, (14 - 448.3333333333333)^2. La somme des carr?s des ?carts est 129999.33333333333. Divis?e par 3, on obtient la variance de 113333.44444444444."
+}
+
+======================================================================
+ID: 4eb50e523ebe868822c64a77
+Family: variance, View: paraphrase, Language: eu
+Response: {
+  "status": "solved",
+  "answer": {
+    "variance": 15603.666666666667
+  },
+  "facts": {
+    "a": 423,
+    "b": 44,
+    "c": 26,
+    "convention": "population"
+  },
+  "explanation": "Zerrendaren bariantza kalkulatzeko, lehenik batezbesteko aritmetiko konputatzen da. Ondoren, elementu bakoitzaren batezbestekoarekiko diferentzia karratuen batura kalkulatzen da, eta azkenik, n-ren zatiketa egiten da (population konbentzioa)."
+}
+
+======================================================================
+ID: 6008b69145bfe61970f8afc5
+Family: energy, View: distractor, Language: it
+Response: {
+  "status": "solved",
+  "answer": {
+    "hours": "38.08"
+  },
+  "facts": {
+    "capacity_wh": "2360",
+    "watts": "25",
+    "efficiency": "4/5"
+  },
+  "explanation": "La capacit? utilizzabile della batteria ? calcolata moltiplicando la capacit? totale per la frazione utilizzabile (2360 * 4/5 = 1888 Wh). Le ore di funzionamento si ottengono dividendo la capacit? utilizzabile per il carico costante (1888 / 25 = 38.08 h)."
+}
+
+
+[forward passes used: 1 of 10; Python runs used: 25 of 300]

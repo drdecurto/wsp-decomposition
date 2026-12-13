@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Render chat template manually (thinking disabled) and verify token count matches TF meta (n_tokens-1 = without appended token)\nimport ast\ndef msgs(id_): \n    p=byid[id_]['prompt']; return ast.literal_eval(p) if isinstance(p,str) else p\ndef render(ms,completion):\n    s=''.join(f\"<|im_start|>{m['role']}\\n{m['content']}<|im_end|>\\n\" for m in ms)\n    return s+\"<|im_start|>assistant\\n<think>\\n\\n</think>\\n\\n\"+completion\nfor i in range(3):\n    t=render(msgs(items[i]['id']),items[i]['completion'])\n    print(len(tok.encode(t).ids), mj['n_tokens'][i])\n",
+ "py_run": 21,
+ "turn": 24
+}

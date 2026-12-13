@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "{'n_texts': '389', 'pool': 'last', 'files': \"['token_logprobs.npy', 'topk_ids.npy', 'topk_logprobs.npy', 'hidden_L0.npy', 'hidden_L4.npy', 'hidden_L8.npy', 'hidden_L12.npy', 'hidden_L14.npy', 'hidden_L16.npy', 'hidden_L18.npy', 'hidden_L20.npy', 'hidden_L22.npy', 'hidden_L24.npy', 'hidden_L26.npy', 'hidden_L28.npy', 'hidden_L30.npy', 'hidden_L\", 'note': 'token_logprobs[i, t] = log p(token t+1 | tokens <= t) (length n-1); topk_*[i, t] = top-k next tokens after position t, for every position t < n incl. the last; right-padded'}\n[212 218 253 211 214] [212, 218, 253, 211, 214]\n206 ['_k', '_km'] [1. 0.] 0.0\n207 ['mh', 'mph'] [1. 0.] -5.6028207e-06\n208 ['\":', ')\":'] [1. 0.] 0.0\n209 [' \"', ' {\\n'] [1. 0.] -1.1920922e-06\n210 ['5', '1'] [0.98 0.02] -44.64825\n211 ['\\n\\n', '\\n'] [1. 0.] nan\n",
+ "seconds": 0.6
+}

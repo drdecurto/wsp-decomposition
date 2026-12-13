@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: need detailed row schema from gen files to compare failure modes of original vs edited.\nimport json, os\nwork = '$WSP_ROOT/wsp/runs/ocqwen38max_q8b_p10/work'\nfor tag in ['gen_6_original','gen_6_edited','gen_8_original','gen_8_edited']:\n    p=os.path.join(work,tag+'.jsonl')\n    if os.path.exists(p):\n        r=json.loads(open(p).readline())\n        print(tag, list(r.keys()))\n        if 'grade' in r: print('grade keys', r['grade'])\n        if 'response' in r: print('resp', str(r['response'])[:120])\n        print()\n",
+ "py_run": 139,
+ "turn": 153
+}

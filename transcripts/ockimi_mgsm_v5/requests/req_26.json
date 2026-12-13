@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Rebuild the dose-response set deterministically with 100 Russian instances plus 28 multilingual controls.\nother=[]\nfor lang in ['en','de','es','sw','te','zh','bn','ja','fr','th']:\n    ids=[r['id'] for r in pr if r['language']==lang]\n    other+=ids[:3]\nsweepids=ru_ids+other[:28]\njson.dump(sweepids,open(work+'/sweep1_ids.json','w'))\nprint(len(sweepids),collections.Counter(byid[x]['language'] for x in sweepids))\n",
+ "py_run": 21,
+ "turn": 26
+}

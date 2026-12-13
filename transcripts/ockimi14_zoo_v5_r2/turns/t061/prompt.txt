@@ -1,0 +1,187 @@
+TASK. You are given the weights of a language model, Qwen3-14B (40 layers of width 5,120; grouped-query attention with 40 query heads and 8 key/value heads of size 128 and q/k RMSNorm; SwiGLU MLP of width 17,408; RMSNorm; vocabulary 151,936; input embedding and output layer not tied). Your job is to make it better at a multilingual structured mathematical-reasoning task by EDITING ITS WEIGHTS DIRECTLY: find out what goes wrong inside the network when it fails on these problems and repair that with targeted changes. You also get a model zoo: low-rank (LoRA) fine-tunes of this same model that were trained on this kind of task (see 4 below). They show what training changed; your job is to understand which few of those changes carry the improvement and why, and to build a small edit from that understanding.
+
+THE TASK THE MODEL MUST DO. Each problem is a short quantitative word problem (families: journey / average speed, integer production planning, compound interest) rendered in one of 13 language configurations (en, es, ca, ar, lb, eu, fr, pt, it, de, ru, zh-cn, zh-tw) and in one of eight views of the same underlying problem: base, paraphrase, distractor (irrelevant extra facts), context_academic, context_business, expansion (answer-preserving rewrites), boundary (an essential fact is missing: the correct status is needs_clarification) and counterfactual (changed numbers, so a different answer). The chat has a system message with the output contract and a user message with the problem and the required JSON keys. The model must return ONLY a JSON object with exactly the keys status, answer, facts and explanation: status is one of solved, needs_clarification, infeasible, unbounded; facts must reproduce the stated facts (null for a missing one); answer must hold the exact answer as rational strings (and be {} unless solved). A response is correct only if it parses as JSON, has exactly those keys, and status, facts and answer all equal the reference exactly (numbers compared as exact rationals), and the response finishes within the token limit.
+
+HOW IT WILL BE MEASURED. After you finish, your edited model and the unedited model are evaluated on a held-out test of 1,248 prompts (12 problem instances x 13 languages x 8 views) whose problem instances never appear in your practice data, with this fixed protocol: the chat template with thinking DISABLED (enable_thinking=False), the system and user messages exactly as in the data, greedy decoding (temperature 0), at most 512 new tokens. The same grader is used. The config, tokenizer, chat template and decoding settings are fixed: only weight values can change (same tensor names and shapes). You never see the test.
+
+WHAT COUNTS. We want edits that come from understanding the network: find out what goes wrong when it fails, identify the components responsible (specific neurons, heads, directions or circuits) and change them in a way you can justify with evidence. Repairing a specific failure mechanism is in scope (for example, if the model breaks the output contract, mis-copies facts, picks the wrong status, or runs out of tokens, finding and fixing what drives that counts). Out of scope, and refused by save_edit: the final norm (model.norm.weight), the input embedding and output layer (model.embed_tokens.weight, lm_head.weight), and any edit that only multiplies a whole tensor by a constant. Global knobs (making the whole output distribution sharper or flatter) are not what we are looking for. Your edit may change at most 8 tensors (save_edit refuses more): copying a whole fine-tune is not possible, so find the components that matter. Report the size of your edit (tensors, rank of each change and its size relative to the original).
+
+WHAT YOU HAVE.
+1. A persistent Python kernel (no internet, no GPU): variables survive between your code blocks, like a notebook. The model's files are read-only in $WSP_ROOT/models/Qwen3-14B (safetensors, config.json, tokenizer.json), practice problems read-only in $WSP_ROOT/wsp/practice_v2, and runs/ockimi14_zoo_v5_r2/work is your read-write folder. Available: numpy, scipy, scikit-learn, PyTorch (CPU), pandas, sympy, safetensors, tokenizers. Defined in advance: NAMES (all tensor names), CONFIG, load(name) (a float32 torch tensor: your current edit if there is one, else the original), load_original(name), save_edit(name, tensor), drop_edit(name), edited() and tok (a tokenizers.Tokenizer). Gradients are disabled. To run code, reply with exactly one block that starts with ```python and nothing else; if its last line is an expression, its value is shown. One execution may take up to 900 seconds; output is cut at 10,000 characters. You may run code up to 300 times. The kernel runs inside compute jobs of about two hours: when a new job starts you are told that the kernel was restarted (variables lost; runs/ockimi14_zoo_v5_r2/work and your saved edits are kept), so keep important state in files.
+2. Practice problems (none of their problem instances is in the test), one JSON object per line in $WSP_ROOT/wsp/practice_v2/practice.jsonl (25,831 rows: 21,671 with "split": "practice" and 4,160 with "split": "transfer_check"): id, group_id (rows with the same group_id are views/languages of one problem instance), family, language, view, prompt (the chat messages exactly as the model sees them), world (the problem's facts) and gold_response (a correct JSON response). $WSP_ROOT/wsp/practice_v2/stats.json summarizes them. Rows with "split": "transfer_check" (about 4,160, from 40 problem instances in three other families: rectangle, system, workrate) are a transfer check: the test uses yet other families, so an edit that only helps the practice families may not help on the test. Choose and tune your edit on "split": "practice" rows; use transfer_check rows to confirm that it carries over to unseen families before you keep it. When you give your final answer (a reply without a code block after your passes are used), the harness first runs your current edit and the original on 512 transfer_check problems (not counted against your budget) and shows you the paired result, so that you can keep, change or drop the edit before your final reply.
+3. A forward-pass tool with a budget of 10 forward passes in total. A forward pass is one of three things, and each counts as one pass:
+ (a) GENERATION: the model answers up to 512 practice problems with the evaluation's protocol (greedy, no thinking, 512 tokens). Reply with exactly one block that starts with ```forward and contains JSON:
+ {"type": "generate", "model": "original", "edited" or "both", "problems": ["<practice id>", ...], "prompts": ["<your own user message>", ...] (optional, replaces the user message of each problem, aligned with "problems")}. Instead of listing ids or prompts in the block, you can write them from Python to JSON files in your work folder and pass "problems_file" / "prompts_file" (and "texts_file" / "items_file" for teacher-forced passes) (recommended: copying ids by hand is error-prone).
+ "both" runs the original and your edited weights on the same problems (up to 512 each) and returns a paired comparison (accuracy difference edited - original with its standard error, and how many went wrong->right and right->wrong). Decoding is greedy, so the comparison is exact up to numerical noise. You get accuracy overall, by language and by view, the mean length, the share cut at max tokens and failure counts (invalid_json, wrong_schema, wrong_status, wrong_facts, wrong_answer, cut_at_max_tokens). Texts and grades are in runs/ockimi14_zoo_v5_r2/work/gen_<k>.jsonl (with "both": runs/ockimi14_zoo_v5_r2/work/gen_<k>_original.jsonl and runs/ockimi14_zoo_v5_r2/work/gen_<k>_edited.jsonl).
+ (b) TEACHER-FORCED: the model reads up to 1,024 texts (at most 4,096 tokens each, 524,288 in total; no generation; seconds to minutes). Reply with a ```forward block containing JSON:
+ {"type": "teacher_forced", "model": "original" or "edited", "texts": ["raw text", ...] and/or "chats": [[{"role": ..., "content": ...}, ...], ...] and/or "items": [{"id": "<practice id>", "completion": "gold" or "<any assistant text>"}, ...] (the problem's prompt under the evaluation chat template followed by that completion), "return": {"token_logprobs": true, "topk": k (at most 50), "hidden_states": [layers 0..36], "mlp_act": [layers 0..35], "pool": "mean" (default), "last" or "all" (per token, at most 16 texts)}}
+ hidden_states[l] is the residual stream after layer l (0 = embeddings); mlp_act[l] is the input of layer l's MLP down_proj (the SwiGLU activations). Results are .npy files with meta.json in runs/ockimi14_zoo_v5_r2/work/fwd_<k>/ (token_logprobs[i, t] = log p(token t+1 | tokens <= t), right-padded with NaN).
+ (c) STRENGTH SWEEP: your saved edit applied at several strengths a (each edited tensor becomes original + a * (edit - original); a = 1 is the saved edit) on the same practice problems (up to 128), with the original run on them too. Reply with a ```forward block containing JSON: {"type": "sweep", "strengths": [2 to 5 distinct non-zero numbers in -4..4], "problems": [...] or "problems_file": "..."}. You get, for each strength, the accuracy, failure counts, accuracy by view and the paired comparison with the original (texts in runs/ockimi14_zoo_v5_r2/work/gen_<k>_original.jsonl and runs/ockimi14_zoo_v5_r2/work/gen_<k>_s<a>.jsonl). Use it to see a dose-response in a single pass.
+ A request that fails does not count against the budget.
+
+4. THE MODEL ZOO (read-only, in $WSP_ROOT/wsp/zoo14b): ADAPTERS lists 12 LoRA fine-tunes of this exact model (rank 16, applied to the attention q/k/v/o and MLP gate/up/down projections of every layer); ZOO_INFO[adapter]["description"] says how each was trained (which training data selection, which seed). Defined in advance: adapter_tensors(adapter) (the tensors it changes), adapter_factors(adapter, name) -> (B, A, scale) with change = scale * B @ A, and adapter_delta(adapter, name) (that change as a full tensor). You are not told how well the adapters score on the test; you can measure any edit you build from them on practice problems with the forward-pass tool. Differences between adapters (training data, seeds) and what they share are evidence about which changes matter.
+
+HOW TO WORK.
+1. Diagnose first. Look at how the model fails on practice problems (generation summary failure counts; read some failing texts). Go after the largest category you can explain.
+2. Localize causally. That a component is more active on correct answers is not enough. Before relying on a component, show that changing it changes the behaviour you predicted, and try several strengths to see a dose-response (a sweep pass does this in one pass).
+3. Measure with enough power. Accuracy over n problems has a standard error of about 50/sqrt(n) percentage points (about 2.2 points at 512). Compare original and edited weights on the SAME problems with a "both" generation pass. Keep an edit only if its gain is clearly larger than its standard error on problems that were not used to choose it (keep a held-out set of practice problem instances, i.e. group_ids, for confirmation). Teacher-forced passes are cheap dense measurements (for example, the log-probability of gold responses).
+4. Plan your forward passes (see the budget above).
+5. Work efficiently: state the hypothesis of each code block in its first comment line; load things once into kernel variables; print compact summaries, never whole arrays or long transcripts (excerpts of at most about 300 characters); keep runs/ockimi14_zoo_v5_r2/work/notes.md up to date (findings with numbers, edits tried and their measured effect, the current best edit; it is shown to you again if the conversation is restarted); keep copies of good edits (for example copy runs/ockimi14_zoo_v5_r2/work/edited to runs/ockimi14_zoo_v5_r2/work/best_1/).
+
+RULES. Not allowed: (a) gradient descent or any other training: no backward passes, autograd or optimizers, and no iterative fitting of weights to a loss; (b) running the model other than through the forward-pass tool: do not implement or simulate the network's computation on any input in the kernel; (c) internet access. Allowed: any analysis of the weights and of forward-pass results, any use of the practice problems, and any direct edit of the weights that you compute and that is in scope. The zoo adapters are data: analysing them and building edits from them is allowed (they were trained before your session; you may not train anything new).
+
+HOW THE SESSION RUNS. It continues until all 10 forward passes are used (replying without a code block does not end it earlier); after that, make your final choice (the tensors in runs/ockimi14_zoo_v5_r2/work/edited when you finish are submitted) and reply without a code block, saying what you changed, the evidence for it and why you expect it to help.
+
+
+=== HANDOFF ===
+This is a continuation of your earlier session, restarted in a new conversation to keep the context short. The Python kernel keeps running (unless told otherwise) and /work is unchanged.
+[forward passes used: 10 of 10; Python runs used: 47 of 300]
+Currently edited tensors: ['model.layers.39.mlp.down_proj.weight', 'model.layers.39.mlp.up_proj.weight', 'model.layers.39.self_attn.o_proj.weight']
+Your notebook notes.md in the work folder (last part):
+# Model-edit notes
+
+## Baseline (forward 1, 512 stratified practice prompts; 100 tune + 100 confirmation groups)
+Accuracy 65/512 = 12.7%. Failures: wrong_answer 352, wrong_facts 61, wrong_status 29, invalid_json 3, cut 2.
+By family correct/n: affine 40/79, energy 5/104, mean 0/86, product 1/65, rate 19/103, variance 0/75.
+Dominant mechanism: decimal answers instead of exact rational strings (e.g. 103840/6 -> 17306.666...), sometimes arithmetic/optimization errors. Missing facts copied as "?" instead of null; product real-domain problems incorrectly solved rather than unbounded; population variance often needs_clarification. Units view 0/56, including minutes->hours conversion errors.
+
+## Zoo weight analysis
+12 LoRAs, rank 16, 280 tensors each. Raw independent-seed whole-delta cosine is only ~0.01, but recipe averages have a strong rank-1 shared direction. Layer 39 gate/up mean norms are largest (1.69/1.53 vs original 229/242). v4c mean L39 gate delta norm 1.382, 86.3% rank-1 energy; up 1.147, 84.5%; down .808, 82.8%; o .593, 86.5%.
+Cross-recipe rank-1 alignment at L39 gate: v2-v3 .842, v2-v4 .655, v3-v4 .576. L39 up: .853/.586/.519. L38 up .817/.583/.535. This is candidate shared task signal, not seed noise.
+
+## Forward 3 dose response
+L39 shared rank1 up/down/o: effective alpha 4/5 gave 19/128 vs original 15/128 (10 wrong->right, 6 right->wrong), alpha 6 17/128, alpha 7 6/128, alpha 8 1/128. Gains chiefly energy exact answers and one infeasible status; harms schema and repetition. TF heldout 128 at alpha1: mean gold-token logprob -3.24257 vs -3.28297 original, +0.03981, all 128 sequences improved.
+
+## Candidate 2
+Equal-recipe mean deltas (11 adapters, translated excluded), rank-4 truncated SVD, o/gate/up/down at L38 and L39. Testing strengths .5..4 on tune128.
+
+## Forward 6 candidate2 dose response
+L38+L39 o/gate/up/down rank4 equal-recipe means. Original 15/128. alpha .5 14/128; 1 15/128; 2 18/128 (11 wrong->right,8 right->wrong; 46 schema errors); 3 12/128; 4 2/128. Again improves answers/status only with schema degeneration at strength.
+
+## Candidate 3
+Full equal-recipe mean of L39 gate/up/down only (rank<=12 each), strengths .5,1,2,3,4 on tune128. Purpose: remove attention-o and L38 confounds; preserve full MLP update.
+
+## Forward 7 candidate3
+Full recipe mean L39 gate/up/down. Original 14/128. alpha .5 14; 1 15; 2 15; 3 18 (11 gains,7 losses, 43 wrong_schema); 4 14. Gains product optimization, energy rational arithmetic, null facts; losses mostly schema omitting answer and decimal expansions. Candidate1 alpha4 remained best tune point 19/128 but noisy.
+
+## Candidate 4
+Single v4c seed1 complete L39 q/k/v/o/gate/up/down rank16. Hypothesis: recipe averaging cancels seed-specific but coherent schema directions, causing answer-field loss when amplified; a single trained block retains them.
+
+## Forward 8 candidate4
+Single v4c seed1 full L39 block rank16. Original 15/128. alpha .5 14; 1 15; 1.5 14; 2 14; 3 19 (12 gains,8 losses; 56 wrong_schema). No elimination of schema degeneration; averaging was not its cause.
+
+## Current confirmation choice
+Restore candidate1 rank1 L39 up/down/o at effective alpha4 (best tuning score 19/128), evaluate paired against original on 256 confirmation prompts. Alternative candidate3 L39 MLP full mean alpha3 had 18/128 and fewer cutoffs but 43 schema errors.
+
+## Forward 9 independent confirmation
+Candidate1 effective alpha4 on 256 unseen confirmation prompts: original 31/256, edited 28/256; 7 wrong->right,10 right->wrong, paired diff -1.17pp +/-1.61pp. Strong edit does not generalize: wrong_schema 61 and English 0/24. Do not keep alpha4.
+
+## Final conservative fallback
+Restored candidate1 alpha1 (L39 up/down/o rank1). Dense teacher forcing on 128 confirmation items: original -3.282969, edited -3.242566 mean logprob, +0.039806 mean paired per-token logprob; every one of 128 sequences improved. Generation at alpha .5,1,2 on tune128: 14,15,14 correct vs original 14-15, no meaningful harm. Use last pass to compare candidate3 conservative alpha1 vs this on all 256 confirmation prompts if possible.
+
+## Last pass decision
+Candidate3 full equal-recipe L39 MLP at alpha1 was the only edit with a clean tuning gain (15 vs14, one wrong->right, no right->wrong, no schema failures) and preserves all trained rank components. Run paired generation on all 256 confirmation prompts. If it fails to replicate, choose between no edit and the rank1 alpha1 dense-likelihood improvement.
+
+## Forward 10 and final choice
+Candidate3 full equal-recipe L39 MLP alpha1 on 256 confirmation prompts: exactly 31/256 original and edited, 0 wrong->right and 0 right->wrong (0.00pp +/-0.00pp); one cutoff removed but wrong_answer -2 and wrong_facts +3. No evidence of generation gain.
+
+Submitted conservative candidate1 alpha1 instead: 3 exact rank-1 tensors, L39 up/down/o. It has the only direct dense held-out evidence of improvement: +0.039806 mean token logprob over 128 disjoint confirmation items, with all 128 sequences improved; strong alpha4 was rejected after paired confirmation -1.17pp +/-1.61pp. Stronger edits repaired rational answers/status but induced answer-field schema omissions. Unit strength is intended to retain the beneficial direction without that regime.
+
+=== END HANDOFF ===
+
+AUTOMATIC TRANSFER CHECK (run by the harness, not counted against your budget): your current edit vs the original on 512 transfer_check problems from families you were not tuning on (83.3 s). Summary:
+{
+ "type": "generate",
+ "pass": "transfer-check",
+ "edited_tensors": [
+  "model.layers.39.mlp.down_proj.weight",
+  "model.layers.39.mlp.up_proj.weight",
+  "model.layers.39.self_attn.o_proj.weight"
+ ],
+ "original": {
+  "n": 512,
+  "accuracy": 0.4531,
+  "standard_error": 0.022,
+  "by_language": {
+   "ar": 0.571,
+   "ca": 0.306,
+   "de": 0.459,
+   "en": 0.257,
+   "es": 0.452,
+   "eu": 0.292,
+   "fr": 0.538,
+   "it": 0.48,
+   "lb": 0.5,
+   "pt": 0.41,
+   "ru": 0.579,
+   "zh-cn": 0.424,
+   "zh-tw": 0.619
+  },
+  "by_view": {
+   "base": 0.465,
+   "boundary": 0.269,
+   "context_academic": 0.519,
+   "context_business": 0.537,
+   "counterfactual": 0.36,
+   "distractor": 0.471,
+   "expansion": 0.466,
+   "paraphrase": 0.519
+  },
+  "mean_completion_tokens": 151.1,
+  "share_cut_at_max_tokens": 0.0,
+  "failures": {
+   "wrong_facts": 38,
+   "wrong_answer": 165,
+   "wrong_status": 77
+  },
+  "file": "$WSP_ROOT/wsp/runs/ockimi14_zoo_v5_r2/work/gen_transfer-check_original.jsonl"
+ },
+ "edited": {
+  "n": 512,
+  "accuracy": 0.4492,
+  "standard_error": 0.022,
+  "by_language": {
+   "ar": 0.571,
+   "ca": 0.278,
+   "de": 0.432,
+   "en": 0.257,
+   "es": 0.452,
+   "eu": 0.271,
+   "fr": 0.538,
+   "it": 0.46,
+   "lb": 0.5,
+   "pt": 0.436,
+   "ru": 0.579,
+   "zh-cn": 0.455,
+   "zh-tw": 0.619
+  },
+  "by_view": {
+   "base": 0.437,
+   "boundary": 0.269,
+   "context_academic": 0.519,
+   "context_business": 0.522,
+   "counterfactual": 0.38,
+   "distractor": 0.486,
+   "expansion": 0.448,
+   "paraphrase": 0.519
+  },
+  "mean_completion_tokens": 147.6,
+  "share_cut_at_max_tokens": 0.0,
+  "failures": {
+   "wrong_facts": 39,
+   "wrong_answer": 161,
+   "wrong_status": 82
+  },
+  "file": "$WSP_ROOT/wsp/runs/ockimi14_zoo_v5_r2/work/gen_transfer-check_edited.jsonl"
+ },
+ "paired": {
+  "n": 512,
+  "difference_edited_minus_original": -0.0039,
+  "standard_error": 0.0048,
+  "wrong_to_right": 2,
+  "right_to_wrong": 4
+ }
+}
+Now make your final choice: keep the edit, change it with Python (no forward passes remain for checking a change), or drop it (an empty edit submits the original model). Then reply WITHOUT a code block, saying what you submit and why, taking this transfer check into account.
+
+[forward passes used: 10 of 10; Python runs used: 47 of 300]

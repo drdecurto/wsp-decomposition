@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Read the practice data and summarize its structure\nimport json\nfrom collections import Counter\n\nPATH = \"$WSP_ROOT/wsp/practice/practice.jsonl\"\nrows = []\nwith open(PATH) as f:\n    for line in f:\n        line = line.strip()\n        if not line: continue\n        rows.append(json.loads(line))\n\nprint(\"total rows:\", len(rows))\nprint(\"families:\", Counter(r[\"family\"] for r in rows))\nprint(\"views:\", Counter(r[\"view\"] for r in rows))\nprint(\"languages:\", sorted(set(r[\"language\"] for r in rows)))\n",
+ "py_run": 6,
+ "turn": 11
+}

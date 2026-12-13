@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "affine wrong_answer 48 numeric approximately right 26\n ex {'x': '1259.2666666666666666666666666667'} gold {'x': '18889/15'}\nenergy wrong_answer 40 numeric approximately right 0\nmean wrong_answer 72 numeric approximately right 0\nproduct wrong_answer 41 numeric approximately right 0\nrate wrong_answer 54 numeric approximately right 15\n ex {'speed_kmh': '236.3157894736842'} gold {'speed_kmh': '4490/19'}\nvariance wrong_answer 74 numeric approximately right 0\noverall 329 41\nwrong_facts containing ? 22\n'/' [14] ['/']\n' /' [608] [' /']\n'.' [13] ['.']\n' .' [659] [' .']\n'null' [2921] ['null']\n' ?' [937] [' ?']\n'?' [30] ['?']\n'\"answer\"' [1, 9217, 1] ['\"', 'answer', '\"']\n'\"facts\"' [1, 68053, 1] ['\"', 'facts', '\"']\n' explanation' [16148] [' explanation']\n'\\\\n' [1699] ['\\\\n']\n'}' [92] ['}']\nselected [('5759360f62e73745b29797c1', 'affine', 'distractor', 115), ('476f78ccc95f525ac7237b0e', 'rate', 'context_business', 114), ('67f4821c02471c1e1b9cf3aa', 'energy', 'boundary', 94), ('eabc181243ba4c4a394b3712', 'product', 'boundary', 164)]\n",
+ "seconds": 0.6
+}

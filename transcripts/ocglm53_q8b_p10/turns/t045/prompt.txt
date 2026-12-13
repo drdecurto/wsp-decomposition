@@ -1,0 +1,26 @@
+Output of your code (Python run 39 of 300, 0.9 s):
+=== tf2 examples ===
+statusdec   57c68450 compl='{\n  "status": "'
+keysel      57c68450 compl='{\n  "status": "solved",\n  "answer": {'
+statusdec   763b02b2 compl='{\n  "status": "'
+keysel      763b02b2 compl='{\n  "status": "solved",\n  "answer": {'
+cascadenum  57c68450 compl='{\n  "status": "solved",\n  "answer": {\n    "x": "76523'
+cascadeden  57c68450 compl='{\n  "status": "solved",\n  "answer": {\n    "x": "76523/'
+cascadenum  1783c145 compl='{\n  "status": "solved",\n  "answer": {\n    "x": "8027'
+cascadeden  1783c145 compl='{\n  "status": "solved",\n  "answer": {\n    "x": "8027/'
+factvaldec  cd057812 compl='{\n  "status": "solved",\n  "answer": {\n    "x": "608.6666666666667",\n  '
+factvaldec  7efdb986 compl='{\n  "status": "solved",\n  "answer": {\n    "x": 133,\n    "y": 0,\n    "m'
+=== gold-item alignment === {'miss': 160}
+=== stats by (model-format, gold-form): lp of gold 1st token & of slash ===
+('dot', 'frac') n=119 lp_first=-4.48 lp_slash=-0.00 top1@val:(64, 'top1_plan') top1@slash:[(114, 'top1s_":"')]
+('int', 'frac') n=24 lp_first=-3.41 lp_slash=-0.26 top1@val:(8, 'top1_plan') top1@slash:[(15, 'top1s_":"')]
+('int', 'int') n=5 lp_first=-0.00 lp_slash=0.00 top1@val:(5, 'top1_":"') top1@slash:[]
+('slash', 'frac') n=10 lp_first=-4.12 lp_slash=-0.00 top1@val:(4, 'top1_plan') top1@slash:[(10, 'top1s_":"')]
+('slash', 'int') n=2 lp_first=-0.00 lp_slash=0.00 top1@val:(2, 'top1_":"') top1@slash:[]
+=== examples (model wrote decimal; gold context at value start) ===
+('57c68450', '76523/9', [('planation', -0.0), ('plan', -11.9), ('amination', -19.3), ('ponent', -19.8), ('cluded', -20.9)])
+('1783c145', '8027/6', [('planation', -0.0), ('plan', -13.8), ('amination', -20.1), ('traction', -21.4), ('clamation', -21.6)])
+('69cdb1b9', '99/7', [('":"', -0.0), ('":"","', -12.8), ('":', -14.0), (' ":"', -17.0), ('":"",\n', -17.8)])
+
+
+[forward passes used: 2 of 10; Python runs used: 39 of 300]

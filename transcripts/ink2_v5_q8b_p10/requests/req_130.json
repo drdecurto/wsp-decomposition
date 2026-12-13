@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import os, json\nprint(os.listdir('fwd_2') if os.path.isdir('fwd_2') else 'no fwd_2')\nprint(os.listdir('edited') if os.path.isdir('edited') else 'no edited dir')\nprint(os.listdir('.'))\n",
+ "py_run": 128,
+ "turn": 307
+}

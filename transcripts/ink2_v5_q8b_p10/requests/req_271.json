@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import os, json\nimport numpy as np\nwd = os.getcwd()\nmeta = json.load(open(wd + '/fwd_2/meta.json'))\nprint(json.dumps(meta, indent=1)[:3000])\n",
+ "py_run": 269,
+ "turn": 521
+}

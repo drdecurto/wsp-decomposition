@@ -1,0 +1,23 @@
+Output of your code (Python run 39 of 300, 0.6 s):
+          correct_o  correct_v
+family                        
+affine         0.42       0.71
+energy         0.03       0.53
+mean           0.00       0.61
+product        0.00       0.06
+rate           0.25       0.68
+variance       0.00       0.27
+failure_v          cut_at_max_tokens  invalid_json  ...  wrong_facts  wrong_status
+failure_o                                           ...                           
+cut_at_max_tokens                  0             0  ...            0             0
+ok                                 0             0  ...            0             0
+wrong_answer                       7             7  ...            7             0
+wrong_facts                        2             1  ...           25             1
+wrong_schema                       1             0  ...            0             0
+wrong_status                       3             3  ...            0            13
+
+[6 rows x 6 columns]
+'{\n  "status": "solved",\n  "facts": {\n    "a": 9,\n    "b": 76523\n  },\n  "explanation": "?????????? a*x = b??? a = 9?b = 76523?????????? a??? x = b / a??????x = 76523 / 9????????????76523 ? 9 ??????? 1??? x = 76523/9?",\n  "answer": {\n    "x": "76523/9"\n  }\n}'
+
+
+[forward passes used: 5 of 10; Python runs used: 39 of 300]

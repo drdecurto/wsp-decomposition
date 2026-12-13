@@ -1,0 +1,7 @@
+{
+ "ok": false,
+ "error": "FileNotFoundError: [Errno 2] No such file or directory: '$WSP_ROOT/wsp/runs/cc_opus55_zoo_v5_r8/work/runs/cc_opus55_zoo_v5_r8/work/tf7_texts.json'",
+ "trace": "Traceback (most recent call last):\n  File \"$WSP_ROOT/wsp/h/node.py\", line 566, in main\n    res = {\"ok\": True, \"summary\": fwd.teacher_forced(k, spec)}\n                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"$WSP_ROOT/wsp/h/node.py\", line 485, in teacher_forced\n    texts += [str(t) for t in self._idfile(spec[\"texts_file\"])]\n                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"$WSP_ROOT/wsp/h/node.py\", line 384, in _idfile\n    v = json.loads(p.read_text())\n                   ^^^^^^^^^^^^^\n  File \"/apps/ACC/MINIFORGE/25.3.0-3/lib/python3.12/pathlib.py\", line 1027, in read_text\n    with self.open(mode='r', encoding=encoding, errors=errors) as f:\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [Errno 2] No such file or directory: '$WSP_ROOT/wsp/runs/cc_opus55_zoo_v5_r8/work/runs/cc_opus55_zoo_v5_r8/work/tf7_texts.json'\n",
+ "type": "forward",
+ "seconds": 0.0
+}

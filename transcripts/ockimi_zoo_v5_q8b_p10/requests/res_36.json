@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "n 512 groups 40\nfamily {'rectangle': 152, 'system': 171, 'workrate': 189}\nlanguage {'ar': 38, 'ca': 47, 'de': 40, 'en': 28, 'es': 35, 'eu': 45, 'fr': 37, 'it': 41, 'lb': 42, 'pt': 45, 'ru': 40, 'zh-cn': 30, 'zh-tw': 44}\nview {'base': 66, 'boundary': 68, 'context_academic': 60, 'context_business': 56, 'counterfactual': 56, 'distractor': 56, 'expansion': 76, 'paraphrase': 74}\n",
+ "seconds": 0.6
+}

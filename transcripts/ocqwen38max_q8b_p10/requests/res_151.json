@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "gen_6 acc 77 78 wrong->right 0 right->wrong 1\n fail_o {'wrong_facts': 70, 'wrong_answer': 318, 'cut_at_max_tokens': 12, 'wrong_status': 31, 'invalid_json': 2, 'wrong_schema': 2}\n fail_e {'wrong_facts': 72, 'wrong_answer': 316, 'cut_at_max_tokens': 9, 'wrong_status': 32, 'invalid_json': 3, 'wrong_schema': 2}\n\ngen_8 acc 77 77 wrong->right 1 right->wrong 1\n fail_o {'wrong_facts': 69, 'wrong_answer': 320, 'cut_at_max_tokens': 9, 'wrong_status': 33, 'invalid_json': 2, 'wrong_schema': 2}\n fail_e {'wrong_facts': 72, 'wrong_answer': 316, 'cut_at_max_tokens': 11, 'wrong_status': 32, 'invalid_json': 2, 'wrong_schema': 2}\n\n",
+ "seconds": 0.3
+}

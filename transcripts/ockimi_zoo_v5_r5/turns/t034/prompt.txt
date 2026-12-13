@@ -1,0 +1,58 @@
+Output of your code (Python run 27 of 300, 0.6 s):
+ADAPTERS ['v2_mined', 'v2_mined_s1', 'v2_mined_s2', 'v2_no_counterfactual', 'v2_random', 'v2_random_s1', 'v2_random_s2', 'v2_translated', 'v3_mined', 'v3_random', 'v4c_8b_s1', 'v4c_8b_s2', 'v4c_8b_s3']
+v2_mined SFT on worked JSON responses (derivation-first), 13 languages, 3M tokens, one epoch, LoRA r16 alpha32, lr 1e-4; training rows weighted toward the base model's own verified errors; seed 42
+v2_mined_s1 SFT on worked JSON responses (derivation-first), 13 languages, 3M tokens, one epoch, LoRA r16 alpha32, lr 1e-4; training rows weighted toward the base model's own verified errors; seed 1
+v2_mined_s2 SFT on worked JSON responses (derivation-first), 13 languages, 3M tokens, one epoch, LoRA r16 alpha32, lr 1e-4; training rows weighted toward the base model's own verified errors; seed 2
+v2_no_counterfactual SFT on worked JSON responses (derivation-first), 13 languages, 3M tokens, one epoch, LoRA r16 alpha32, lr 1e-4; ablation: like random but without the counterfactual views; seed 42
+v2_random SFT on worked JSON responses (derivation-first), 13 languages, 3M tokens, one epoch, LoRA r16 alpha32, lr 1e-4; training rows sampled uniformly over the views of the training problems; seed 42
+v2_random_s1 SFT on worked JSON responses (derivation-first), 13 languages, 3M tokens, one epoch, LoRA r16 alpha32, lr 1e-4; training rows sampled uniformly over the views of the training problems; seed 1
+v2_random_s2 SFT on worked JSON responses (derivation-first), 13 languages, 3M tokens, one epoch, LoRA r16 alpha32, lr 1e-4; training rows sampled uniformly over the views of the training problems; seed 2
+v2_translated SFT on worked JSON responses (derivation-first), 13 languages, 3M tokens, one epoch, LoRA r16 alpha32, lr 1e-4; training rows from the base view only (no paraphrase/distractor/boundary/counterfactual views); seed 42
+v3_mined status-diverse training data (many more needs_clarification / infeasible / unbounded rows) on top of the v2 recipe; training rows weighted toward the base model's own verified errors; seed 42
+v3_random status-diverse training data (many more needs_clarification / infeasible / unbounded rows) on top of the v2 recipe; training rows sampled uniformly over the views of the training problems; seed 42
+v4c_8b_s1 mixture: 50% task JSON rows (mined curriculum), 25% the same solved problems written as prose, 25% verified multilingual GSM8K solutions (from a larger teacher); seed 1
+v4c_8b_s2 mixture: 50% task JSON rows (mined curriculum), 25% the same solved problems written as prose, 25% verified multilingual GSM8K solutions (from a larger teacher); seed 2
+v4c_8b_s3 mixture: 50% task JSON rows (mined curriculum), 25% the same solved problems written as prose, 25% verified multilingual GSM8K solutions (from a larger teacher); seed 3
+
+ adapter_component_stats2.csv
+                                   name  mean_norm  v4c_norm  v2r_norm  v2m_norm  seed_cos  layer          kind   signal  cross_cos  cross_min  consensus_signal  full_seed_cos  full_consensus
+    model.layers.0.mlp.down_proj.weight   0.367107  0.404416  0.355604  0.354432  0.062924      0 mlp_down_proj 0.023100   0.366660   0.028992          0.134604       0.063832        0.023433
+    model.layers.0.mlp.gate_proj.weight   0.588605  0.614371  0.574706  0.579837  0.019372      0 mlp_gate_proj 0.011403   0.361142   0.010846          0.212570       0.020108        0.011836
+      model.layers.0.mlp.up_proj.weight   0.599934  0.629036  0.584265  0.590884  0.019214      0   mlp_up_proj 0.011527   0.361182   0.010781          0.216686       0.020779        0.012466
+ model.layers.0.self_attn.k_proj.weight   0.163286  0.172183  0.159121  0.159789  0.023555      0   attn_k_proj 0.003846   0.348780   0.006681          0.056951       0.020145        0.003289
+ model.layers.0.self_attn.o_proj.weight   0.341798  0.369185  0.332889  0.333531  0.048774      0   attn_o_proj 0.016671   0.371220   0.026426          0.126882       0.046786        0.015992
+ model.layers.0.self_attn.q_proj.weight   0.319893  0.328593  0.314005  0.318668  0.019858      0   attn_q_proj 0.006353   0.342141   0.010560          0.109448       0.017364        0.005555
+ model.layers.0.self_attn.v_proj.weight   0.162371  0.178542  0.156599  0.156563  0.022775      0   attn_v_proj 0.003698   0.368797   0.014671          0.059882       0.023558        0.003825
+    model.layers.1.mlp.down_proj.weight   0.459617  0.517738  0.449822  0.437078  0.252477      1 mlp_down_proj 0.116043   0.440817   0.131093          0.202607       0.254009        0.116747
+    model.layers.1.mlp.gate_proj.weight   0.621241  0.686119  0.599466  0.599603  0.177990      1 mlp_gate_proj 0.110575   0.407938   0.094119          0.253428       0.177907        0.110523
+      model.layers.1.mlp.up_proj.weight   0.661976  0.688866  0.645524  0.651906  0.158075      1   mlp_up_proj 0.104642   0.417049   0.058964          0.276077       0.162941        0.107863
+ model.layers.1.self_attn.k_proj.weight   0.156649  0.161977  0.153021  0.157381  0.017757      1   attn_k_proj 0.002782   0.360325   0.005156          0.056445       0.020652        0.003235
+ model.layers.1.self_attn.o_proj.weight   0.353237  0.377849  0.344608  0.343724  0.062847      1   attn_o_proj 0.022200   0.375069   0.031937          0.132488       0.058149        0.020540
+ model.layers.1.self_attn.q_proj.weight   0.318157  0.346650  0.306030  0.311615  0.051401      1   attn_q_proj 0.016354   0.363670   0.020634          0.115704       0.051342        0.016335
+ model.layers.1.self_attn.v_proj.weight   0.180917  0.211452  0.168841  0.172247  0.076858      1   attn_v_proj 0.013905   0.371338   0.036593          0.067181       0.081367        0.014721
+   model.layers.10.mlp.down_proj.weight   0.494257  0.536345  0.484444  0.481853  0.279626     10 mlp_down_proj 0.138207   0.439868   0.136253          0.217408       0.280562        0.138670
+   model.layers.10.mlp.gate_proj.weight   0.742242  0.780666  0.733636  0.733207  0.111083     10 mlp_gate_proj 0.082450   0.373390   0.060581          0.277146       0.115444        0.085687
+     model.layers.10.mlp.up_proj.weight   0.731810  0.757974  0.728685  0.726645  0.118904     10   mlp_up_proj 0.087015   0.390718   0.066960          0.285932       0.109908        0.080432
+model.layers.10.self_attn.k_proj.weight   0.188251  0.193867  0.185285  0.188250  0.052733     10   attn_k_proj 0.009927   0.349453   0.020745          0.065785       0.057527        0.010829
+model.layers.10.self_attn.o_proj.weight   0.427014  0.443678  0.425857  0.422916  0.103326     10   attn_o_proj 0.044122   0.385328   0.056904          0.164540       0.102415        0.043733
+model.layers.10.self_attn.q_proj.weight   0.416122  0.419518  0.414449  0.417372  0.079124     10   attn_q_proj 0.032925   0.354198   0.033902          0.147390       0.089498        0.037242
+model.layers.10.self_attn.v_proj.weight   0.210525  0.210437  0.210657  0.207512  0.142969     10   attn_v_proj 0.030099   0.405278   0.075212          0.085321       0.138386        0.029134
+   model.layers.11.mlp.down_proj.weight   0.528493  0.558877  0.518420  0.515280  0.311562     11 mlp_down_proj 0.164658   0.466826   0.148725          0.246714       0.312135        0.164962
+                                    ...        ...       ...       ...       ...       ...    ...           ...      ...        ...        ...               ...            ...             ...
+ model.layers.6.self_attn.v_proj.weight   0.193106  0.209408  0.188787  0.187843  0.088711      6   attn_v_proj 0.017131   0.375969   0.044528          0.072602       0.090600        0.017495
+    model.layers.7.mlp.down_proj.weight   0.426301  0.472057  0.411729  0.410670  0.223898      7 mlp_down_proj 0.095448   0.414042   0.104085          0.176507       0.225708        0.096220
+    model.layers.7.mlp.gate_proj.weight   0.752372  0.762146  0.750097  0.740682  0.127465      7 mlp_gate_proj 0.095901   0.354624   0.063920          0.266809       0.129973        0.097788
+      model.layers.7.mlp.up_proj.weight   0.668663  0.687713  0.660111  0.664112  0.112103      7   mlp_up_proj 0.074959   0.402150   0.076971          0.268903       0.100386        0.067124
+ model.layers.7.self_attn.k_proj.weight   0.171549  0.167438  0.173017  0.171200  0.026354      7   attn_k_proj 0.004521   0.328778   0.011967          0.056401       0.032402        0.005559
+ model.layers.7.self_attn.o_proj.weight   0.377840  0.390486  0.372424  0.374439  0.057125      7   attn_o_proj 0.021584   0.373432   0.033473          0.141098       0.063750        0.024087
+ model.layers.7.self_attn.q_proj.weight   0.377930  0.363264  0.379650  0.382123  0.078759      7   attn_q_proj 0.029765   0.341168   0.040807          0.128938       0.082637        0.031231
+ model.layers.7.self_attn.v_proj.weight   0.190648  0.197934  0.185085  0.192371  0.106955      7   attn_v_proj 0.020391   0.380853   0.061393          0.072609       0.114209        0.021774
+    model.layers.8.mlp.down_proj.weight   0.439477  0.471734  0.427755  0.430731  0.194973      8 mlp_down_proj 0.085686   0.401400   0.088432          0.176406       0.203586        0.089471
+    model.layers.8.mlp.gate_proj.weight   0.685711  0.716507  0.672433  0.676930  0.086651      8 mlp_gate_proj 0.059418   0.372870   0.052823          0.255681       0.082798        0.056776
+      model.layers.8.mlp.up_proj.weight   0.695792  0.716732  0.684432  0.693641  0.077096      8   mlp_up_proj 0.053643   0.373390   0.045824          0.259802       0.081693        0.056841
+ model.layers.8.self_attn.k_proj.weight   0.178571  0.182643  0.173587  0.178860  0.036006      8   attn_k_proj 0.006430   0.345494   0.020048          0.061695       0.041299        0.007375
+ model.layers.8.self_attn.o_proj.weight   0.412627  0.432745  0.408022  0.406270  0.071133      8   attn_o_proj 0.029351   0.372350   0.039390          0.153642       0.087809        0.036232
+ model.layers.8.self_attn.q_proj.weight   0.380044  0.408473  0.367870  0.37771
+[output cut at 10,000 characters]
+
+[forward passes used: 6 of 10; Python runs used: 27 of 300]

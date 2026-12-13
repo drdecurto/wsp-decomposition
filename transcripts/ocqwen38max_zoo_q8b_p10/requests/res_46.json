@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "orig key orders: Counter({('status', 'answer', 'facts', 'explanation'): 104})\ns4   key orders: Counter({('status', 'answer', 'facts', 'explanation'): 104})\n\nFULL EDITED RESPONSE for 090fc7c97d418a5073a4d1f0 wrong_answer\n{\n  \"status\": \"solved\",\n  \"answer\": {\n    \"mean\": \"285.6\"\n  },\n  \"facts\": {\n    \"a\": \"409\",\n    \"b\": \"25\",\n    \"weight_a\": \"60\",\n    \"weight_b\": \"2\"\n  },\n  \"explanation\": \"?? ???? ??????? ?????? ???????? ??????: (a * weight_a + b * weight_b) / (weight_a + weight_b) = (409*60 + 25*2)/(60+2) = 24540 + 50 / 62 = 24590 / 62 = 285.6.\"\n}\n\nFULL ORIGINAL RESPONSE\n{\n  \"status\": \"solved\",\n  \"answer\": {\n    \"mean\": \"286.6666666666667\"\n  },\n  \"facts\": {\n    \"a\": \"409\",\n    \"b\": \"25\",\n    \"weight_a\": \"60\",\n    \"weight_b\": \"2\"\n  },\n  \"explanation\": \"?? ???? ??????? ?????? ???????? ??????: (a * weight_a + b * weight_b) / (weight_a + weight_b) = (409 * 60 + 25 * 2) / (60 + 2) = 24580 / 62 = 286.6666666666667.\"\n}\n",
+ "seconds": 0.6
+}

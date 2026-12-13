@@ -1,0 +1,28 @@
+Output of your code (Python run 58 of 300, 0.6 s):
+Total in gen1: 512
+Sample gen1 keys: ['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens', 'response']
+Outcomes: Counter({'unknown': 439, 'correct': 73})
+  id: 524a99e4d833901dd2455975
+  group_id: a770e874c51bb0f445ce2bbf
+  language: ar
+  view: base
+  family: affine
+  expected_status: solved
+  correct: True
+  failure: None
+  finish_reason: stop
+  completion_tokens: 113
+  response: {
+  "status": "solved",
+  "answer": {
+    "x": "845"
+  },
+  "facts": {
+    "a": "30",
+    "b": "25350"
+  },
+  "explanation": "??? ???????? a*x = b? ???? ??? ??????? ??? a? ?? x = b/a. ?????? ????? ???????: x = 25350 / 30 = 845."
+}
+
+
+[forward passes used: 1 of 10; Python runs used: 58 of 300]

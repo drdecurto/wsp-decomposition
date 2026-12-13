@@ -1,0 +1,17 @@
+Output of your code (Python run 90 of 300, 0.6 s):
+tf4 classes: Counter({'slash': 80, 'int_quote': 80, 'null': 80, 'fact_quote': 80})
+tf5 classes: Counter({'slash': 6, 'null': 4, 'int_quote': 3, 'fact_quote': 3})
+tf5 targets: Counter({'/': 6, '"': 6, 'null': 4})
+
+cos(v_ans, meanA_dec-bg): 0.19318130612373352
+fact_quote 3 cos(v_ans, mean dec rows): -0.2663094103336334
+int_quote 3 cos(v_ans, mean dec rows): 0.12115880101919174
+null 4 cos(v_ans, mean dec rows): -0.07339135557413101
+slash 6 cos(v_ans, mean dec rows): 0.11565286666154861
+
+null vector mutual cos: 0.7184575200080872 0.7040136456489563 0.7453428506851196 0.2718075215816498
+v_null norms: 70.12418 45.553555 48.302757 50.500713 36.296955
+v_null nonzero: 6088 v_ans nonzero: 6052
+
+
+[forward passes used: 5 of 10; Python runs used: 90 of 300]

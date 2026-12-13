@@ -1,0 +1,6 @@
+Output of your code (Python run 60 of 300, 0.9 s):
+<class 'dict'> ['35.mlp.gate_proj', '35.mlp.up_proj', '34.mlp.up_proj', '30.mlp.gate_proj', '34.mlp.gate_proj', '22.mlp.gate_proj', '29.mlp.gate_proj', '25.mlp.gate_proj']
+(252, 4) float64
+
+
+[forward passes used: 1 of 10; Python runs used: 60 of 300]

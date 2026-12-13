@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Locate the true missing-value choice (after the colon) using decoded token context rather than assumed offsets.\nfor ii in range(6):\n    ids=enc7[ii].ids if hasattr(enc7[ii],'ids') else enc7[ii]\n    toks=[tok.decode([int(x)]) for x in ids]\n    # colon token immediately before null or quote-question value\n    jj=[j for j,x in enumerate(ids) if x in [2921,7521]]\n    print('\\nitem',ii)\n    for j in jj:\n        print('sequence',[(k,repr(toks[k])) for k in range(j-3,j+2)])\n        for pos in range(max(0,j-3),min(TI.shape[1],j+2)):\n            print(' pos',pos,'top5',[(repr(tok.decode([int(t)])),round(float(l),2)) for t,l in zip(TI[ii,pos,:5],TL[ii,pos,:5])],'A',round(float(A[ii,pos,9840]),2))\n",
+ "py_run": 91,
+ "turn": 109
+}

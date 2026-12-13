@@ -1,0 +1,17 @@
+Output of your code (Python run 126 of 300, 1.2 s):
+v2_random 252 0.1 s
+v2_random_s1 252 0.3 s
+v2_random_s2 252 0.4 s
+v2_mined 252 0.5 s
+v2_mined_s1 252 0.7 s
+Traceback (most recent call last):
+  File "<cell>", line 16, in <module>
+MemoryError: 
+Traceback (most recent call last):
+  File "$WSP_ROOT/wsp/h/kernel_server.py", line 160, in run_cell
+    exec(compile(tree, "<cell>", "exec"), G)
+  File "<cell>", line 16, in <module>
+pyo3_runtime.PanicException: PyObject pointer is null
+
+
+[forward passes used: 1 of 10; Python runs used: 126 of 300]

@@ -1,0 +1,12 @@
+Output of your code (Python run 99 of 300, 0.6 s):
+wrong_answer 296 [('answer_values', 158), ('answer_values,facts_values', 99), ('answer_values,facts_types', 39)]
+wrong_facts 83 [('answer_values,facts_values', 43), ('facts_values', 39), ('facts_keys', 1)]
+wrong answers approximately mathematically correct 0 / 296
+wrong facts approximately mathematically correct 0 / 83
+0 actual id 27244 ' "?' topids [(27244, '\' "?\'', -0.0002479245886206627), (330, '\' "\'', -9.000247955322266), (845, "' null'", -9.000247955322266)]
+1 actual id 2921 'null' topids [(2921, "'null'", -0.47962528467178345), (27244, '\' "?\'', -1.1046252250671387), (30, "'?'", -3.6046252250671387)]
+3 actual id 27244 ' "?' topids [(27244, '\' "?\'', -0.00871462095528841), (330, '\' "\'', -4.75871467590332), (17607, "' ?\\n'", -9.25871467590332)]
+4 actual id 2921 'null' topids [(82729, '\' "?"\'', -0.14564739167690277), (7521, '\'?"\'', -2.5206472873687744), (2921, "'null'", -3.0206472873687744)]
+
+
+[forward passes used: 9 of 10; Python runs used: 99 of 300]

@@ -1,0 +1,59 @@
+Output of your code (Python run 9 of 300, 0.3 s):
+keys dict_keys(['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens', 'response'])
+sample meta {'id': '1138d0aad7dac4457f7dc921', 'group_id': '188c6ff32a097e76ae1ef2d6', 'language': 'en', 'view': 'base', 'family': 'rate', 'expected_status': 'solved', 'correct': True, 'failure': None, 'finish_reason': 'stop', 'completion_tokens': 103, 'response': '{\n  "status": "solved",\n  "answer": {\n    "speed_kmh": "1835"\n  },\n  "facts": {\n    "distance_km": "14680",\n    "duration_h": "8"\n  },\n  "explanation": "The average speed is calculated by dividing the total distance traveled by the total time taken. Here, 14680 km divided by 8 hours equals 1835 km/h."\n}'}
+
+IDX 0 ID 1138d0aad7dac4457f7dc921 grade True text ''
+
+IDX 1 ID eeeb29b6bb85831d0b2b9b0b grade False text ''
+
+IDX 2 ID 1a1b9d756c3c6a2099037118 grade True text ''
+keys grades Counter({'wrong_answer': 329, 'None': 86, 'wrong_facts': 52, 'wrong_status': 37, 'cut_at_max_tokens': 6, 'invalid_json': 2})
+
+CATEGORY wrong_answer
+id 6267a64b050930996b872f5d rate eu base world {'facts': {'distance_km': 1630, 'duration_h': 44}, 'family': 'rate'}
+gold {"answer":{"speed_kmh":"815/22"},"explanation":"Emaitza adierazitako datu eta murrizketetatik ondorioztatzen da.","facts":{"distance_km":"1630","duration_h":"44"},"status":"solved"}
+out {   "status": "solved",   "answer": {     "speed_kmh": 37.045   },   "facts": {     "distance_km": 1630,     "duration_h": 44   },   "explanation": "Batez besteko abiadura kalkulatzeko, distantzia zehaztu behar da km-tan eta denbora ordu-tan. Abiadura = distantzia / denbora. 1630 km / 44 h = 37.045 km/h." }
+id 3e572c3c72bf8f2e064e439a energy lb base world {'facts': {'capacity_wh': 10980, 'efficiency': '4/5', 'watts': 30}, 'family': 'energy'}
+gold {"answer":{"hours":"1464/5"},"explanation":"D'Resultat erg?tt sech aus den uginnene Donn?e?n a Bed?ngungen.","facts":{"capacity_wh":"10980","efficiency":"4/5","watts":"30"},"status":"solved"}
+out {   "status": "solved",   "answer": {     "hours": "732"   },   "facts": {     "capacity_wh": "10980",     "watts": "30",     "efficiency": "4/5"   },   "explanation": "De Batterie huet e Total vun 10980 Wh. De Notzbare Undeel ass 4/5, also 10980 * 4/5 = 8784 Wh. De Notzbare Undeel g?tt mat 30 W laascht, also 8784 / 30 = 292.8 Stonnen. D'Betribsdauer ass 292.8 Stonnen. D'Kuerzform ass 732 Stonnen." }
+id 7470f8548da52271fbaa791f variance zh-cn base world {'facts': {'a': 117, 'b': 16, 'c': 21, 'convention': 'population'}, 'family': 'variance'}
+gold {"answer":{"variance":"19442/9"},"explanation":"??????????????","facts":{"a":"117","b":"16","c":"21","convention":"population"},"status":"solved"}
+out {   "status": "solved",   "answer": {     "variance": "105.5"   },   "facts": {     "a": "117",     "b": "16",     "c": "21",     "convention": "population"   },   "explanation": "???????? population ?????? n??????????????????????????????????" }
+id c074bddc1670efdf14a0cfac variance de base world {'facts': {'a': 264, 'b': 29, 'c': 33, 'convention': 'population'}, 'family': 'variance'}
+gold {"answer":{"variance":"108602/9"},"explanation":"Das Ergebnis folgt aus den angegebenen Daten und Nebenbedingungen.","facts":{"a":"264","b":"29","c":"33","convention":"population"},"status":"solved"}
+out {   "status": "solved",   "answer": {     "variance": "10665.666666666666"   },   "facts": {     "a": 264,     "b": 29,     "c": 33,     "convention": "population"   },   "explanation": "Die Varianz wird berechnet, indem zun?chst der Mittelwert der Daten berechnet wird. Danach wird die Summe der quadrierten Abweichungen vom Mittelwert durch die Anzahl der Daten (n) geteilt. Da die Konvention 'population' gew?hlt wurde, wird durch n geteilt. Die berechnete Varianz betr?gt 10665.666666666666." }
+
+CATEGORY wrong_facts
+id 56bd9b06e8756c3d78392dda product ru base world {'facts': {'domain': 'nonnegative', 'total': 1040}, 'family': 'product'}
+gold {"answer":{"maximum":"4499456000/27","x":"2080/3","y":"1040/3"},"explanation":"????????? ??????? ?? ????????? ?????? ? ???????????.","facts":{"domain":"nonnegative","total":"1040"},"status":"solved"}
+out {   "status": "solved",   "answer": {     "x": "520",     "y": "520",     "maximum": "270400000"   },   "facts": {     "total": "x + y = 1040",     "domain": "nonnegative"   },   "explanation": "??? ???????????? ??????? x*x*y ??? ??????? x + y = 1040 ? x, y ? 0, ????? ???????? y ????? x: y = 1040 - x. ?????????? ? ???????, ???????? x^2 * (1040 - x). ???????? ???? ??????? ??????????? ??? x = 520, y = 520, ? ???????? ??????? ????? 270400000." }
+id 106765a3853509bb48cd6a8b product eu base world {'facts': {'domain': 'nonnegative', 'total': 48}, 'family': 'product'}
+gold {"answer":{"maximum":"16384","x":"32","y":"16"},"explanation":"Emaitza adierazitako datu eta murrizketetatik ondorioztatzen da.","facts":{"domain":"nonnegative","total":"48"},"status":"solved"}
+out {   "status": "solved",   "answer": {     "x": 32,     "y": 16,     "maximum": 512   },   "facts": {     "total": "512",     "domain": "nonnegative"   },   "explanation": "Problema maximizatu behar dugu x*x*y, x+y=48 baldintzapean, x eta y nonnegative direla jakinik. Ekuazioa x+y=48 dela, y=48-x izango da. Honek x*x*(48-x) funtzioa sortuko du. Funtzio hori maximizatzeko, deribatu eta zero izateko puntua bilatu. Deribatua 3x^2 - 2x*48 = 0 da, x=32 izango da. Honek y=16 izango da. Funtzioaren balio maximoa 32*32*16=512 da." }
+id 17748666bd30676bbf8410b7 product en base world {'facts': {'domain': 'nonnegative', 'total': 46}, 'family': 'product'}
+gold {"answer":{"maximum":"389344/27","x":"92/3","y":"46/3"},"explanation":"The result follows from the stated data and constraints.","facts":{"domain":"nonnegative","total":"46"},"status":"solved"}
+out {   "status": "solved",   "answer": {     "x": "23",     "y": "23",     "maximum": "12167"   },   "facts": {     "total": "x + y = 46",     "domain": "nonnegative"   },   "explanation": "To maximize the function x*x*y under the constraint x + y = 46 with x, y ? 0, we substitute y = 46 - x into the function to get x*x*(46 - x). This simplifies to 46x^2 - x^3. Taking the derivative and setting it to zero gives x = 23, and substituting back gives y = 23. The maximum value is 23*23*23 = 12167." }
+id bed73e6dbf826c42df27115c variance ca boundary world {'facts': {'a': 767, 'b': 9, 'c': 69, 'convention': None}, 'family': 'variance'}
+gold {"answer":{},"explanation":"Una resposta ?nica requereix la informaci? o convenci? que falta.","facts":{"a":"767","b":"9","c":"69","convention":null},"status":"needs_clarification"}
+out {   "status": "needs_clarification",   "answer": {},   "facts": {     "a": 767,     "b": 9,     "c": 69,     "convention": "?"   },   "explanation": "No s'ha especificat la convenci? per calcular la vari?ncia (poblaci? o mostra)." }
+
+CATEGORY wrong_status
+id b341ba87b8c1013acb36dc20 variance eu base world {'facts': {'a': 1739, 'b': 8, 'c': 49, 'convention': 'population'}, 'family': 'variance'}
+gold {"answer":{"variance":"5854142/9"},"explanation":"Emaitza adierazitako datu eta murrizketetatik ondorioztatzen da.","facts":{"a":"1739","b":"8","c":"49","convention":"population"},"status":"solved"}
+out {   "status": "needs_clarification",   "answer": {},   "facts": {     "a": 1739,     "b": 8,     "c": 49,     "convention": "?"   },   "explanation": "Konbentzioa ez da zehaztu, eta hori bariantza kalkulatzeko beharrezkoa da. Population edo sample konbentzioa izan daiteke." }
+id e0794f853e1778d598413b0d variance eu base world {'facts': {'a': 1995, 'b': 32, 'c': 17, 'convention': 'population'}, 'family': 'variance'}
+gold {"answer":{"variance":"7766078/9"},"explanation":"Emaitza adierazitako datu eta murrizketetatik ondorioztatzen da.","facts":{"a":"1995","b":"32","c":"17","convention":"population"},"status":"solved"}
+out {   "status": "needs_clarification",   "answer": {},   "facts": {     "a": [1995, 32, 17],     "b": "population",     "c": "variance",     "convention": "?"   },   "explanation": "Konbentzioa ez da zehaztu, beraz, zehaztu nahi den konbentzioa (population edo sample) izan behar da." }
+id a4a162374848c6010ddced50 product it boundary world {'facts': {'domain': 'real', 'total': 1334}, 'family': 'product'}
+gold {"answer":{},"explanation":"Con variabili reali senza restrizioni, l'obiettivo cresce senza limite superiore finito.","facts":{"domain":"real","total":"1334"},"status":"unbounded"}
+out {   "status": "solved",   "answer": {     "x": "667",     "y": "667",     "maximum": "444889"   },   "facts": {     "total": "2",     "domain": "real"   },   "explanation": "Il problema richiede di massimizzare la funzione x*x*y con il vincolo x + y = 1334. Sostituendo y = 1334 - x nella funzione, si ottiene una funzione quadratica in x. Il massimo si trova nel vertice della parabola, che corrisponde a x = 667 e y = 667. Il valore massimo ? 667*667*667 = 444889." }
+id 80a20ace8a45a81afea83426 product pt boundary world {'facts': {'domain': 'real', 'total': 995}, 'family': 'product'}
+gold {"answer":{},"explanation":"Com vari?veis reais sem restri??o, o objetivo cresce sem limite superior finito.","facts":{"domain":"real","total":"995"},"status":"unbounded"}
+out {   "status": "solved",   "answer": {     "x": 331.6666666666667,     "y": 663.3333333333333,     "maximum": 111111111.1111111   },   "facts": {     "total": 995,     "domain": "real"   },   "explanation": "O problema foi resolvido usando substitui??o da restri??o x + y = 995 na fun??o objetivo x*x*y. A fun??o foi maximizada usando c?lculo diferencial, encontrando o valor m?ximo em x ? 331.67 e y ? 663.33, resultando em um m?ximo de aproximadamente 111111111.11." }
+
+CATEGORY invalid_json
+id d3d0d542680ba1bb03f05bbb mean pt boundary world {'facts': {'a': None, 'b': 11, 'weight_a': 66, 'weight_b': 2}, 'family': 'mean'}
+gold {"answer":{},"explanation":"Uma resposta ?nica requer a informa??o ou conven??o em falta.","facts":{"a":null,"b":"11","weight_a":"66","weight_b":"2"},"st
+[output cut at 10,000 characters]
+
+[forward passes used: 1 of 10; Python runs used: 9 of 300]

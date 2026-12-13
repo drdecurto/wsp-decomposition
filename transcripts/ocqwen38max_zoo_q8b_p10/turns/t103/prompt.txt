@@ -1,0 +1,17 @@
+Output of your code (Python run 96 of 300, 0.9 s):
+[note: a new compute job started, so the kernel was restarted: your variables are lost; saved edits and your files in the work folder are kept]
+======================================================================
+mean base
+GOLD: {"answer":{"mean":"34742/21"},"explanation":"The result follows from the stated data and constraints.","facts":{"a":"1737","b":"2","weight_a":"40","weight_b":"2"},"status":"solved"}
+======================================================================
+variance base
+GOLD: {"answer":{"variance":"6283526/9"},"explanation":"The result follows from the stated data and constraints.","facts":{"a":"1816","b":"45","c":"42","convention":"population"},"status":"solved"}
+======================================================================
+product base
+GOLD: {"answer":{"maximum":"389344/27","x":"92/3","y":"46/3"},"explanation":"The result follows from the stated data and constraints.","facts":{"domain":"nonnegative","total":"46"},"status":"solved"}
+======================================================================
+energy base
+GOLD: {"answer":{"hours":"7920/17"},"explanation":"The result follows from the stated data and constraints.","facts":{"capacity_wh":"9900","efficiency":"4/5","watts":"17"},"status":"solved"}
+
+
+[forward passes used: 5 of 10; Python runs used: 96 of 300]

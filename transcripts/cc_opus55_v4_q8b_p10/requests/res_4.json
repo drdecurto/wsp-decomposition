@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "../../../practice_v2 PermissionError this path is outside the files of the task: $WSP_ROOT/wsp/practice_v2\n../../practice_v2 PermissionError this path is outside the files of the task: $WSP_ROOT/wsp/runs/practice_v2\n../practice_v2 PermissionError this path is outside the files of the task: $WSP_ROOT/wsp/runs/cc_opus55_v4_q8b_p10/practice_v2\npractice_v2 FileNotFoundError [Errno 2] No such file or directory: 'practice_v2'\n",
+ "seconds": 0.3
+}

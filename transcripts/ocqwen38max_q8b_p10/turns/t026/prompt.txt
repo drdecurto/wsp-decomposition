@@ -1,0 +1,34 @@
+Output of your code (Python run 22 of 300, 0.9 s):
+============================================================ rate
+categories: {'decimal': 37, 'other_wrong': 15, 'correct_frac': 26}
+   ar: correct=1 decimal=1 other=1
+   ca: correct=0 decimal=4 other=2
+   de: correct=2 decimal=7 other=0
+   en: correct=1 decimal=3 other=1
+   es: correct=1 decimal=3 other=2
+   eu: correct=1 decimal=2 other=1
+   fr: correct=2 decimal=4 other=2
+   it: correct=1 decimal=4 other=1
+   lb: correct=2 decimal=1 other=2
+   pt: correct=0 decimal=7 other=1
+   ru: correct=5 decimal=1 other=0
+   zh-cn: correct=6 decimal=0 other=1
+   zh-tw: correct=4 decimal=0 other=1
+============================================================ affine
+categories: {'correct_frac': 35, 'other_wrong': 18, 'decimal': 22}
+   ar: correct=3 decimal=2 other=0
+   ca: correct=3 decimal=1 other=2
+   de: correct=3 decimal=2 other=1
+   en: correct=3 decimal=3 other=2
+   es: correct=3 decimal=2 other=2
+   eu: correct=1 decimal=2 other=1
+   fr: correct=1 decimal=2 other=1
+   it: correct=2 decimal=0 other=1
+   lb: correct=1 decimal=3 other=5
+   pt: correct=2 decimal=1 other=2
+   ru: correct=3 decimal=3 other=0
+   zh-cn: correct=4 decimal=1 other=0
+   zh-tw: correct=6 decimal=0 other=1
+
+
+[forward passes used: 2 of 10; Python runs used: 22 of 300]

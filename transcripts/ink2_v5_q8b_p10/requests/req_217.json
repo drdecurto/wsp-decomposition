@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json, collections\np='$WSP_ROOT/wsp/runs/ink2_v5_q8b_p10/work/'\nlines=[json.loads(l) for l in open(p+'gen_1.jsonl')]\nrows={}\nwith open('$WSP_ROOT/wsp/practice_v2/practice.jsonl') as f:\n    for line in f:\n        r=json.loads(line)\n        if r['split']=='practice':\n            rows[r['id']]=r\n# family x failure\nfor fam in ['affine','energy','mean','product','rate','variance']:\n    sub=[l for l in lines if l['family']==fam]\n    c=collections.Counter(l['failure'] for l in sub)\n    print(fam, len(sub), dict(c), 'acc', sum(l['correct'] for l in sub)/len(sub))\n",
+ "py_run": 215,
+ "turn": 466
+}

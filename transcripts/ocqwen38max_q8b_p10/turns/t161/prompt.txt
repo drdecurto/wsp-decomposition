@@ -1,0 +1,11 @@
+Output of your code (Python run 146 of 300, 0.6 s):
+holdout rows 11050 groups 102
+selected 510 missing groups 0
+unique 510
+{'energy': 85, 'product': 85, 'variance': 85, 'rate': 85, 'mean': 85, 'affine': 85}
+{'boundary': 102, 'base': 102, 'counterfactual': 102, 'distractor': 102, 'paraphrase': 102}
+{'zh-cn': 60, 'es': 45, 'de': 40, 'eu': 40, 'ru': 45, 'pt': 40, 'ar': 40, 'en': 40, 'ca': 35, 'it': 25, 'fr': 30, 'lb': 40, 'zh-tw': 30}
+$WSP_ROOT/wsp/runs/ocqwen38max_q8b_p10/work/holdout_v3_ids.json
+
+
+[forward passes used: 8 of 10; Python runs used: 146 of 300]

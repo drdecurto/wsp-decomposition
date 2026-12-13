@@ -1,0 +1,122 @@
+Output of your code (Python run 5 of 300, 0.6 s):
+gen keys dict_keys(['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens', 'response'])
+first record {"id": "2a0b0c162efb23787f9fbfee", "group_id": "a7f36d877834b5dbe76b9e73", "language": "en", "view": "distractor", "family": "affine", "expected_status": "solved", "correct": false, "failure": "wrong_answer", "finish_reason": "stop", "completion_tokens": 115, "response": "{\n  \"status\": \"solved\",\n  \"answer\": {\n    \"x\": \"412\"\n  },\n  \"facts\": {\n    \"a\": \"43\",\n    \"b\": \"17632\"\n  },\n  \"explanation\": \"The equation a*x = b can be solved for x by dividing both sides by a. Given a = 43 and b = 17632, x = b / a = 17632 / 43 = 412.\"\n}"}
+
+ family
+affine {'n': 76, 'correct': 34}
+energy {'n': 99, 'correct': 3}
+mean {'n': 79}
+product {'n': 87}
+rate {'n': 80, 'correct': 29}
+variance {'n': 91}
+
+ view
+base {'n': 63, 'correct': 12}
+boundary {'n': 60, 'correct': 10}
+context_academic {'n': 58, 'correct': 3}
+context_business {'n': 61, 'correct': 10}
+counterfactual {'n': 61, 'correct': 10}
+distractor {'n': 65, 'correct': 8}
+expansion {'n': 60, 'correct': 7}
+paraphrase {'n': 59, 'correct': 6}
+units {'n': 25}
+
+ language
+ar {'n': 38, 'correct': 6}
+ca {'n': 41, 'correct': 5}
+de {'n': 33, 'correct': 6}
+en {'n': 44, 'correct': 3}
+es {'n': 44, 'correct': 4}
+eu {'n': 35, 'correct': 3}
+fr {'n': 43, 'correct': 4}
+it {'n': 37, 'correct': 7}
+lb {'n': 44, 'correct': 3}
+pt {'n': 36, 'correct': 7}
+ru {'n': 41, 'correct': 7}
+zh-cn {'n': 43, 'correct': 6}
+zh-tw {'n': 33, 'correct': 5}
+
+FAIL affine en distractor grade None None
+OUT 
+GOLD {"answer":{"x":"17632/43"},"explanation":"The result follows from the stated data and constraints.","facts":{"a":"43","b":"17632"},"status":"solved"}
+
+FAIL mean zh-cn counterfactual grade None None
+OUT 
+GOLD {"answer":{"mean":"28166/37"},"explanation":"??????????????","facts":{"a":"782","b":"14","weight_a":"72","weight_b":"2"},"status":"solved"}
+
+FAIL energy ru base grade None None
+OUT 
+GOLD {"answer":{"hours":"855/4"},"explanation":"????????? ??????? ?? ????????? ?????? ? ???????????.","facts":{"capacity_wh":"8550","efficiency":"4/5","watts":"32"},"status":"solved"}
+
+FAIL product es boundary grade None None
+OUT 
+GOLD {"answer":{},"explanation":"Con variables reales sin restricci?n de signo, el objetivo crece sin cota superior finita.","facts":{"domain":"real","total":"1898"},"status":"unbounded"}
+
+FAIL energy en counterfactual grade None None
+OUT 
+GOLD {"answer":{"hours":"1356/5"},"explanation":"The result follows from the stated data and constraints.","facts":{"capacity_wh":"9831","efficiency":"4/5","watts":"29"},"status":"solved"}
+
+FAIL energy zh-cn base grade None None
+OUT 
+GOLD {"answer":{"hours":"1288/11"},"explanation":"??????????????","facts":{"capacity_wh":"6440","efficiency":"4/5","watts":"44"},"status":"solved"}
+
+FAIL mean ca context_academic grade None None
+OUT 
+GOLD {"answer":{"mean":"7021/9"},"explanation":"El resultat s'obt? de les dades i les restriccions indicades.","facts":{"a":"995","b":"28","weight_a":"7","weight_b":"2"},"status":"solved"}
+
+FAIL variance zh-cn paraphrase grade None None
+OUT 
+GOLD {"answer":{"variance":"1455362/3"},"explanation":"??????????????","facts":{"a":"1503","b":"22","c":"29","convention":"population"},"status":"solved"}
+
+FAIL mean es counterfactual grade None None
+OUT 
+GOLD {"answer":{"mean":"46111/28"},"explanation":"El resultado se obtiene de los datos y las restricciones indicados.","facts":{"a":"1706","b":"49","weight_a":"54","weight_b":"2"},"status":"solved"}
+
+FAIL energy eu context_business grade None None
+OUT 
+GOLD {"answer":{"hours":"14712/47"},"explanation":"Emaitza adierazitako datu eta murrizketetatik ondorioztatzen da.","facts":{"capacity_wh":"18390","efficiency":"4/5","watts":"47"},"status":"solved"}
+
+FAIL mean zh-cn context_business grade None None
+OUT 
+GOLD {"answer":{"mean":"13868/21"},"explanation":"??????????????","facts":{"a":"728","b":"18","weight_a":"19","weight_b":"2"},"status":"solved"}
+
+FAIL energy zh-cn units grade None None
+OUT 
+GOLD {"answer":{"hours":"855/4"},"explanation":"??????????????","facts":{"capacity_wh":"8550","efficiency":"4/5","watts":"32"},"status":"solved"}
+
+FAIL product ru paraphrase grade None None
+OUT 
+GOLD {"answer":{"maximum":"86870556","x":"558","y":"279"},"explanation":"????????? ??????? ?? ????????? ?????? ? ???????????.","facts":{"domain":"nonnegative","total":"837"},"status":"solved"}
+
+FAIL mean de base grade None None
+OUT 
+GOLD {"answer":{"mean":"47037/43"},"explanation":"Das Ergebnis folgt aus den angegebenen Daten und Nebenbedingungen.","facts":{"a":"1145","b":"46","weight_a":"41","weight_b":"2"},"status":"solved"}
+
+FAIL affine ca paraphrase grade None None
+OUT 
+GOLD {"answer":{"x":"14577/22"},"explanation":"El resultat s'obt? de les dades i les restriccions indicades.","facts":{"a":"22","b":"14577"},"status":"solved"}
+
+FAIL affine en context_academic grade None None
+OUT 
+GOLD {"answer":{"x":"51920/3"},"explanation":"The result follows from the stated data and constraints.","facts":{"a":"6","b":"103840"},"status":"solved"}
+
+FAIL energy ru units grade None None
+OUT 
+GOLD {"answer":{"hours":"14712/47"},"explanation":"????????? ??????? ?? ????????? ?????? ? ???????????.","facts":{"capacity_wh":"18390","efficiency":"4/5","watts":"47"},"status":"solved"}
+
+FAIL product pt distractor grade None None
+OUT 
+GOLD {"answer":{"maximum":"4121204000/27","x":"2020/3","y":"1010/3"},"explanation":"O resultado decorre dos dados e restri??es indicados.","facts":{"domain":"nonnegative","total":"1010"},"status":"solved"}
+
+FAIL affine pt boundary grade None None
+OUT 
+GOLD {"answer":{},"explanation":"As restri??es indicadas n?o admitem nenhuma solu??o vi?vel.","facts":{"a":"0","b":"11496"},"status":"infeasible"}
+
+FAIL variance ru expansion grade None None
+OUT 
+GOLD {"answer":{"variance":"878750/9"},"explanation":"????????? ??????? ?? ????????? ?????? ? ???????????.","facts":{"a":"681","b":"31","c":"6","convention":"population"},"status":"solved"}
+
+Answer mismatch patterns
+
+
+[forward passes used: 1 of 10; Python runs used: 5 of 300]

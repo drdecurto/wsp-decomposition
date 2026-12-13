@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "512 Counter({'rate': 87, 'affine': 85, 'mean': 85, 'variance': 85, 'product': 85, 'energy': 85}) Counter({'it': 49, 'zh-tw': 47, 'en': 45, 'ru': 42, 'de': 41, 'pt': 39, 'eu': 39, 'ar': 39, 'es': 38, 'ca': 37, 'zh-cn': 36, 'lb': 34, 'fr': 26})\nconfirm 512 Counter({'variance': 110, 'product': 100, 'mean': 91, 'energy': 86, 'rate': 77, 'affine': 48})\n",
+ "seconds": 0.6
+}

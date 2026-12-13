@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "notes written 2413\n'/' [14] ['/']\n'.' [13] ['.']\n' null' [845] [' null']\n'null' [2921] ['null']\n' ?' [937] [' ?']\n'?' [30] ['?']\n' solved' [27956] [' solved']\n' needs_clarification' [3880, 6794, 277, 2404] [' needs', '_cl', 'ar', 'ification']\n' infeasible' [304, 89277, 1238] [' in', 'feas', 'ible']\n' unbounded' [650, 65686] [' un', 'bounded']\n'0' [15] ['0']\n'1' [16] ['1']\n'2' [17] ['2']\n'3' [18] ['3']\n'4' [19] ['4']\n'5' [20] ['5']\n'6' [21] ['6']\n'7' [22] ['7']\n'8' [23] ['8']\n'9' [24] ['9']\n'\"/\"' [3115, 1] ['\"/', '\"']\n'\".\"' [65720] ['\".\"']\n' /' [608] [' /']\n'  null' [220, 845] [' ', ' null']\n'{\"' [4913] ['{\"']\n'\"status\"' [1, 2829, 1] ['\"', 'status', '\"']\nSINGLE '/' 14\nSINGLE '.' 13\nSINGLE '?' 30\nSINGLE 'null' 2921\nSINGLE ' null' 845\nSINGLE ' solved' 27956\n",
+ "seconds": 0.3
+}

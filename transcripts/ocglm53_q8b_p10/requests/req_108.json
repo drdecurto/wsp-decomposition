@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: PRACTICE got clobbered; reload practice data fresh into clean variables.\nimport json, collections\nW='$WSP_ROOT/wsp/runs/ocglm53_q8b_p10/work'\nPR=[json.loads(l) for l in open('$WSP_ROOT/wsp/practice/practice.jsonl')]\nprint(len(PR), sorted(PR[0].keys()))\nprint({k:(str(v)[:120]) for k,v in PR[0].items() if k!='prompt'})\nPM={r['id']:r for r in PR}\nrows=[json.loads(l) for l in open(W+'/gen_1.jsonl')]\nwa=[r for r in rows if r['failure']=='wrong_answer']\nprint('n wrong_answer', len(wa))\nimport re\nfor r in wa[:8]:\n    ga=json.loads(PM[r['id']]['gold_response'])\n    try: ma=json.loads(r['response'])\n    except Exception: ma={}\n    print('---', r['family'], r['view'], r['language'], 'status', ga['status'])\n    print(' gold ans:', str(ga.get('answer'))[:150])\n    print(' model ans:', str(ma.get('answer'))[:150])\n",
+ "py_run": 103,
+ "turn": 118
+}

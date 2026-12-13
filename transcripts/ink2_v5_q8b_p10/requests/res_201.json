@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "<class 'list'> 151\n[\n {\n  \"id\": \"3d30d8d72a1f23ac14ad0858\",\n  \"completion\": \"gold\"\n },\n {\n  \"id\": \"60897b3264db74afa4249f85\",\n  \"completion\": \"gold\"\n },\n {\n  \"id\": \"ffcf3b010499537558925d13\",\n  \"completion\": \"gold\"\n }\n]\n['n_texts', 'n_tokens', 'pool', 'files', 'note']\n",
+ "seconds": 0.6
+}

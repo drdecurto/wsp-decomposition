@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "{'A': 100, 'B': 100}\n{'A': \"['a770e874c51bb0f445ce2bbf', 'c76189a15efd8a54b5578681', '53e60c2ae7fa6c0d73b3be4a']\", 'B': \"['35efe1f62762c8c2ac926b06', '7b0c7dde4216d7db349a7c1b', '7c4ade9220d0aeb2dcada339']\"}\n",
+ "seconds": 0.6
+}

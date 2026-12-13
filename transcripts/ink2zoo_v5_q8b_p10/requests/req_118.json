@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Look at zoo.json descriptions and adapter norms summary\nimport json\nZ = '$WSP_ROOT/wsp/zoo8b'\nwith open(Z+'/zoo.json') as f: zoo = json.load(f)\nprint(type(zoo))\nprint(json.dumps(zoo, indent=1)[:3000])\n",
+ "py_run": 117,
+ "turn": 792
+}

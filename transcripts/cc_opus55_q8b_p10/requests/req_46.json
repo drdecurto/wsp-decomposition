@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# check text ordering\nprint(tex[1]==tr[0]['hint'], tex[396]==tr[0]['hint'], tex[1]==tr[1]['plain'])\n",
+ "py_run": 40,
+ "turn": 46
+}

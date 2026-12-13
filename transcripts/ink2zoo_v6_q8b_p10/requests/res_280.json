@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "gen_2_original.jsonl (100, 0.15, {'wrong_answer': 62, 'cut_at_max_tokens': 3, 'wrong_facts': 13, 'wrong_status': 6, 'invalid_json': 1})\ngen_2_s1.jsonl (100, 0.16, {'wrong_answer': 64, 'wrong_facts': 14, 'wrong_status': 6})\ngen_2_s4.jsonl (100, 0.27, {'wrong_facts': 6, 'invalid_json': 18, 'wrong_answer': 39, 'wrong_status': 5, 'wrong_schema': 3, 'cut_at_max_tokens': 2})\ngen_3_original.jsonl (512, 0.107421875, {'wrong_answer': 333, 'wrong_status': 31, 'wrong_facts': 84, 'cut_at_max_tokens': 8, 'invalid_json': 1})\ngen_3_edited.jsonl (512, 0.189453125, {'invalid_json': 99, 'wrong_facts': 42, 'wrong_answer': 225, 'wrong_status': 27, 'cut_at_max_tokens': 15, 'wrong_schema': 7})\n",
+ "seconds": 0.3
+}

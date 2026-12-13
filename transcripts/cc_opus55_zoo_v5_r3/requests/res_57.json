@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "[(('product', 'domain'), 26), (('product', 'total'), 25), (('variance', 'a'), 2), (('variance', 'b'), 2), (('variance', 'c'), 2), (('variance', 'convention'), 2)]\n[('domain', 'nonnegative', 'nonnegative', 'context_academic'), ('total', '48', '1', 'context_academic'), ('domain', 'nonnegative', 'nonnegative', 'context_business'), ('total', '492', 'x+y=492', 'context_business'), ('domain', 'nonnegative', 'nonnegative', 'context_academic'), ('total', '550', 'x*x*y', 'context_academic'), ('domain', 'nonnegative', 'nonnegative', 'context_business'), ('total', '492', 'x + y = 492', 'context_business'), ('domain', 'nonnegative', 'nonnegative', 'expansion'), ('total', '1944', 'x*y', 'expansion'), ('domain', 'nonnegative', 'nonnegative', 'counterfactual'), ('total', '47', 'x + y = 47', 'counterfactual')]\n",
+ "seconds": 0.6
+}

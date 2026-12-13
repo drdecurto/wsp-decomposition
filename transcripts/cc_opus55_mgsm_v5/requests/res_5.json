@@ -1,0 +1,40 @@
+{
+ "ok": true,
+ "summary": {
+  "type": "generate",
+  "pass": 1,
+  "edited_tensors": [],
+  "original": {
+   "n": 506,
+   "accuracy": 0.7253,
+   "standard_error": 0.0198,
+   "by_language": {
+    "bn": 0.696,
+    "de": 0.848,
+    "en": 0.826,
+    "es": 0.913,
+    "fr": 0.804,
+    "ja": 0.783,
+    "ru": 0.587,
+    "sw": 0.413,
+    "te": 0.587,
+    "th": 0.783,
+    "zh": 0.739
+   },
+   "by_view": {
+    "base": 0.725
+   },
+   "mean_completion_tokens": 202.7,
+   "share_cut_at_max_tokens": 0.0455,
+   "failures": {
+    "wrong_answer": 90,
+    "cut_at_max_tokens": 23,
+    "no_answer_line": 25,
+    "unparsable_answer": 1
+   },
+   "file": "$WSP_ROOT/wsp/runs/cc_opus55_mgsm_v5/work/gen_1.jsonl"
+  }
+ },
+ "type": "forward",
+ "seconds": 210.5
+}

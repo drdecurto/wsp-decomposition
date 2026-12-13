@@ -1,0 +1,10 @@
+Output of your code (Python run 76 of 300, 0.3 s):
+Traceback (most recent call last):
+  File "$WSP_ROOT/wsp/h/kernel_server.py", line 186, in run_cell
+    exec(compile(tree, "<cell>", "exec"), G)
+  File "<cell>", line 5, in <module>
+  File "<string>", line 44, in save_edit
+KeyError: 'unknown tensor t'
+
+
+[forward passes used: 9 of 10; Python runs used: 76 of 300]

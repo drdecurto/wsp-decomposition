@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "load globals dict_keys(['__name__', '__builtins__', 'json', 'os', 'np', 'torch', '_m', '_save_file', '_load_file', '__warningregistry__', '_IDX', 'NAMES', 'CONFIG', '_FORBID', '_ED', 'tok', 'load_original', 'load', 'edited', 'drop_edit', '_MAXT', '_MODE', '_DCAP', '_deleted_count', 'save_edit', '_re', 'ZOO_INFO', 'ADAPTERS', '_ZK', '_zoo_keys', 'adapter_tensors', 'adapter_factors', 'adapter_delta', 'glob', 'collections', 'base', 'work', 'rows', 'random', 'rng', 'pr', 'groups', 'tune_groups', 'confirm_groups', 'strat_sample', 'sel', 'gen1', 'byid', 'zoo', 'ats', 're', 'lp', 'gram_stats', 'cross', 'norms', 'summary', 'pickle', 'zoo_svd', 'gc', 'resource', 'shutil', 'time', 'nm', 'safe_open', 'inspect', 'ctypes', 'threading', 'a'])\nTraceback (most recent call last):\n  File \"$WSP_ROOT/wsp/h/kernel_server.py\", line 186, in run_cell\n    exec(compile(tree, \"<cell>\", \"exec\"), G)\n  File \"<cell>\", line 3, in <module>\nRuntimeError: dictionary changed size during iteration\n",
+ "seconds": 0.3
+}

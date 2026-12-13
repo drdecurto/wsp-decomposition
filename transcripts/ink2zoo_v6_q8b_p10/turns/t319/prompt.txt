@@ -1,0 +1,20 @@
+Output of your code (Python run 266 of 300, 0.6 s):
+tensor_names n= 252 ts cols= (252, 4)
+30.mlp.gate_proj ts= [1.5291 1.5246 1.4368 0.2961] cmn=1.448 v4mn=1.533
+35.mlp.gate_proj ts= [1.4132 1.2255 1.3178 0.3193] cmn=1.321 v4mn=1.379
+29.mlp.gate_proj ts= [1.3949 1.4349 1.4692 0.2652] cmn=1.392 v4mn=1.604
+34.mlp.gate_proj ts= [1.3363 1.1989 1.165  0.2517] cmn=1.247 v4mn=1.338
+28.mlp.gate_proj ts= [1.2839 1.217  1.2284 0.2398] cmn=1.224 v4mn=1.462
+31.mlp.gate_proj ts= [1.2825 1.2135 1.2473 0.1858] cmn=1.248 v4mn=1.310
+30.mlp.up_proj ts= [1.2679 1.1274 1.2686 0.2006] cmn=1.201 v4mn=1.340
+35.mlp.up_proj ts= [1.2601 1.2109 1.2441 0.3014] cmn=1.234 v4mn=1.310
+22.mlp.gate_proj ts= [1.2444 1.2196 1.1279 0.307 ] cmn=1.204 v4mn=1.391
+32.mlp.gate_proj ts= [1.2353 1.2109 1.2041 0.2053] cmn=1.219 v4mn=1.228
+34.mlp.up_proj ts= [1.2231 1.1995 1.2385 0.3025] cmn=1.218 v4mn=1.274
+25.mlp.gate_proj ts= [1.2095 1.1507 1.2513 0.275 ] cmn=1.184 v4mn=1.409
+27.mlp.gate_proj ts= [1.2018 1.1264 1.2825 0.216 ] cmn=1.184 v4mn=1.433
+29.mlp.up_proj ts= [1.1956 1.1712 1.1755 0.1916] cmn=1.194 v4mn=1.307
+31.mlp.up_proj ts= [1.1735 1.1454 1.1489 0.169 ] cmn=1.159 v4mn=1.206
+
+
+[forward passes used: 2 of 10; Python runs used: 266 of 300]

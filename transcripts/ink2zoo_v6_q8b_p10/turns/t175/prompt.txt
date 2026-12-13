@@ -1,0 +1,14 @@
+Output of your code (Python run 146 of 300, 1.2 s):
+35.mlp.gate_proj (12288, 4096) norm 0.9019
+35.mlp.up_proj (12288, 4096) norm 0.8331
+34.mlp.up_proj (12288, 4096) norm 0.8249
+30.mlp.gate_proj (12288, 4096) norm 0.848
+34.mlp.gate_proj (12288, 4096) norm 0.8184
+22.mlp.gate_proj (12288, 4096) norm 0.8135
+29.mlp.gate_proj (12288, 4096) norm 0.8274
+25.mlp.gate_proj (12288, 4096) norm 0.7773
+adapter full norm 1.4169079065322876
+match mean? False
+
+
+[forward passes used: 2 of 10; Python runs used: 146 of 300]

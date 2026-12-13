@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Build a stratified baseline sample: ~512 ids spread over families x views x languages.\nimport json, random\nfrom collections import Counter, defaultdict\n\nPATH = \"$WSP_ROOT/wsp/practice/practice.jsonl\"\nby_id = {}\nrows = []\nwith open(PATH) as f:\n    for line in f:\n        line = line.strip()\n        if not line: continue\n        r = json.loads(line)\n        rows.append(r)\n        by_id[r[\"id\"]] = r\n\nrandom.seed(0)\nfams = sorted(set(r[\"family\"] for r in rows))\nviews = sorted(set(r[\"view\"] for r in rows))\nlangs = sorted(set(r[\"language\"] for r in rows))\nprint(\"fams:\", fams)\nprint(\"views:\", views)\nprint(\"langs:\", langs)\nprint(\"rows:\", len(rows))\n\n# Show the prompt for one non-English example to see the multilingual structure\nex = [r for r in rows if r[\"language\"] != \"en\"][0]\nprint(json.dumps(ex[\"prompt\"], indent=1, ensure_ascii=False)[:2000])\n",
+ "py_run": 11,
+ "turn": 20
+}

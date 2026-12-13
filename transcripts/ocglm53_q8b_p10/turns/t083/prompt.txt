@@ -1,0 +1,47 @@
+Output of your code (Python run 72 of 300, 0.6 s):
+tag, ans_fmt_only_diff, facts_fmt_only_diff, status_ok -> count
+('wrong_answer', False, False, True) 298
+('wrong_facts', False, False, True) 61
+('wrong_status', False, False, False) 48
+('CORRECT', True, False, True) 46
+('CORRECT', False, False, True) 33
+unparsable_or_schema 14
+('wrong_answer', False, True, True) 10
+('CORRECT', False, True, True) 2
+
+wrong_answer n= 308 | numeric-EQUAL (format only): 0 | numeric-DIFF (compute): 308
+ compute-error model form: Counter({'decimal': 233, 'plain': 62, 'has_slash': 13})
+ compute-error gold form : Counter({'has_slash': 281, 'plain': 27})
+ format-only model form  : Counter()
+ format-only gold form   : Counter()
+
+-- compute-error samples --
+affine base gold {'x': '76523/9'} model {'x': '8502.555555555556'}
+affine base gold {'x': '8027/6'} model {'x': '1337.8333333333333'}
+affine base gold {'x': '99/7'} model {'x': 14.142857142857142}
+affine base gold {'x': '42196/27'} model {'x': '1562.81481481'}
+energy base gold {'hours': '12232/9'} model {'hours': '640'}
+energy base gold {'hours': '4672/19'} model {'hours': '151.57894736842105'}
+energy base gold {'hours': '5896/13'} model {'hours': '210'}
+energy base gold {'hours': '316/5'} model {'hours': '29.6'}
+energy base gold {'hours': '5896/13'} model {'hours': '14740 * 4 / 5 / 26'}
+energy base gold {'hours': '14712/47'} model {'hours': '85.5'}
+energy base gold {'hours': '4672/19'} model {'hours': '154.21'}
+energy base gold {'hours': '1607/2'} model {'hours': 2008.75}
+
+-- format-only samples --
+
+wrong_facts n= 61 | values differ: 61 | answer numeric-eq: 29
+ fam product base goldans {'maximum': '3044193988/27', 'x': '1826/3', 'y': '913/3'}
+ fam product base goldans {'maximum': '17643776', 'x': '328', 'y': '164'}
+ fam product base goldans {'maximum': '1088391168', 'x': '1296', 'y': '648'}
+ fam product base goldans {'maximum': '389344/27', 'x': '92/3', 'y': '46/3'}
+ fam product base goldans {'maximum': '389344/27', 'x': '92/3', 'y': '46/3'}
+ fam affine paraphrase goldans {'x': '30935/3'}
+
+wrong_status n= 48 [(('unbounded', 'solved'), 25), (('infeasible', 'unbounded'), 10), (('solved', 'needs_clarification'), 6), (('needs_clarification', 'solved'), 5), (('infeasible', 'solved'), 2)]
+
+cut_at_max n= 9 views: Counter({'paraphrase': 3, 'context_academic': 2, 'context_business': 2, 'base': 1, 'boundary': 1})
+
+
+[forward passes used: 3 of 10; Python runs used: 72 of 300]

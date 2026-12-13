@@ -1,0 +1,7 @@
+Output of your code (Python run 150 of 300, 0.9 s):
+v1 delta norm 0.9301031231880188 shape (4096, 12288)
+v1 meta {'tensors': ['model.layers.35.mlp.down_proj.weight'], 'beta_null': 3.0, 'beta_slash': 2.0, 'v_null': 'v_sel_null_L35 top30 norm target mean 1', 'v_slash': 'v_sel_slash_L35 top30 norm target mean 1', 'u_slash': 'unit RMS-corrected /-dot dir', 'u_null': 'unit RMS-corrected null-(quote+? avg)'}
+edited tensors: ['model.layers.35.mlp.down_proj.weight']
+
+
+[forward passes used: 9 of 10; Python runs used: 150 of 300]

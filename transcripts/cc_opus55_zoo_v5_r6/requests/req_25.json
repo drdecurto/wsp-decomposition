@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# How often facts-first per condition\ndef first_key(r):\n    import re\n    m=re.match(r'\\s*\\{\\s*\"(\\w+)\"',r); return m.group(1) if m else None\nfor fn in ['gen_2_original.jsonl','gen_2_s1.jsonl','gen_2_s2.jsonl','gen_2_s4.jsonl','gen_3_s0.67.jsonl','gen_3_s1.33.jsonl']:\n    s=[json.loads(l) for l in open(fn)]\n    print(fn, collections.Counter(first_key(x['response']) for x in s).most_common(3), 'compact',np.mean([x['response'].startswith('{\"') for x in s]).round(2), 'acc',np.mean([x['correct'] for x in s]).round(3))\n",
+ "py_run": 22,
+ "turn": 25
+}

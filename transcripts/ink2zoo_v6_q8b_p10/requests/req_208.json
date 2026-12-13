@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Examine the singular structure of the consensus delta and per-adapter deltas on edited tensors\nimport torch, json\nimport numpy as np\nfull = 'model.layers.35.mlp.gate_proj.weight'\ndeltas = {ad: adapter_delta(ad, full).float() for ad in ADAPTERS}\nU, S, Vh = torch.linalg.svd(torch.stack(list(deltas.values())).mean(0), full_matrices=False)\nprint('mean delta top singular values:', S[:8].numpy())\n# check U/V subspace overlap across adapters: principal angles between top-1 left singular vectors\ntopu = {}\nfor ad, d in deltas.items():\n    Uu, Ss, Vh_ = torch.linalg.svd(d, full_matrices=False)\n    topu[ad] = Uu[:, 0]\nkeys = list(topu)\nimport itertools\ncosmat = np.zeros((len(keys), len(keys)))\nfor i, a in enumerate(keys):\n    for j, b in enumerate(keys):\n        cosmat[i,j] = abs(float(topu[a] @ topu[b]))\nprint('top-1 left singular vector |cos| min/mean:', cosmat[np.triu_indices(len(keys),1)].min(), cosmat[np.triu_indices(len(keys),1)].mean())\n# Also check sign consistency: project each adapter delta onto mean top direction\nu1 = U[:,0]; v1 = Vh[0,:]\nprint('top direction u1 shape', u1.shape)\nfor ad, d in deltas.items():\n    print(ad, 'proj rms', float(d @ v1) , 'coef', float(u1 @ d @ v1))\n",
+ "py_run": 206,
+ "turn": 237
+}

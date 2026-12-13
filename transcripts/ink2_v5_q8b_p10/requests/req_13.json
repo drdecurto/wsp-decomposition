@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Analyze failure details from gen_1.jsonl\nimport json\npath='$WSP_ROOT/wsp/runs/ink2_v5_q8b_p10/work/gen_1.jsonl'\nrows=[json.loads(l) for l in open(path)]\nprint(len(rows), rows[0].keys())\nfrom collections import Counter\nprint(Counter(r.get('grade',{}).get('failure') for r in rows))\n# show a few wrong_answer examples\nshown=0\nfor r in rows:\n    g=r.get('grade',{})\n    if g.get('failure')=='wrong_answer' and shown<5:\n        print('id',r['id'],'view',r.get('view'),'lang',r.get('language'))\n        print('GOLD:', r.get('gold_response','')[:300])\n        print('OUT:', r.get('output','')[:400])\n        print('====')\n        shown+=1\n",
+ "py_run": 12,
+ "turn": 43
+}

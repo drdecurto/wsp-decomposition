@@ -1,0 +1,223 @@
+Output of your code (Python run 188 of 300, 0.9 s):
+=== code 88 ===
+# BUILD pv2b (A/E/H/F2) and pass-5 tf texts (vstart A/C pairs, facts margins, keypos margins, intpart)
+import json, collections, random, os, re
+W='$WSP_ROOT/wsp/runs/ocglm53_q8b_p10/work'
+prac={}
+for l in open('$WSP_ROOT/wsp/practice/practice.jsonl'):
+    r=json.loads(l); prac[r['id']]=r
+held=set(json.load(open(W+'/heldout_groups.json')))
+dev=set(d['group_id'] for d in prac.values())-held
+def chat_text(sys,user,completion):
+    return ('<|im_start|>system\n'+sys+'<|im_end|>\n<|im_start|>user\n'+user
+            +'<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n'+completion)
+def gold(d): return json.loads(d['gold_response'])
+g1=[json.loads(l) for l in open(W+'/gen_1.jsonl')]
+V={
+ 'A': lambda u: u,
+ 'E': lambda u: u.rstrip()+'\nOutput JSON keys in this order: status, facts, explanation, answer.',
+ 'H': lambda u: u.rstrip()+'\nOutput JSON keys in this order: status, explanation, facts, answer.',
+ 'C': lambda u: u.rstrip()+'\nEvery numeric value in answer must be an exact rational written as "p/q" (or an integer), never a decimal.',
+ 'F2':lambda u: u.rstrip()+'\nCompute the result step by step in the explanation field before writing the answer field, and write the same value in the answer field.',
+}
+# ---------------- pv2b ----------------
+random.seed(23)
+pool=[d for d in prac.values() if d['group_id'] in dev and d['view']!='units']
+bys=collections.defaultdict(list)
+for d in pool: bys[(d['family'],gold(d)['status'])].append(d)
+sel=[]
+for k in sorted(bys):
+    fam,st=k; rows=bys[k]; random.shuffle(rows)
+    sel += rows[:10] if st=='solved' else rows[:9]
+print('pv2b problems',len(sel),'statuses',dict(collections.Counter(gold(d)['status'] for d in sel)))
+problems=[];prompts=[];meta=[]
+for d in sel:
+    u=d['prompt'][-1]['content']
+    for v in ['A','E','H','F2']:
+        problems.append(d['id']); prompts.append(V[v](u)); meta.append({'id':d['id'],'v':v,'family':d['family'],'status':gold(d)['status'],'lang':d['language'],'view':d['view']})
+json.dump(problems,open(W+'/pv2b_problems.json','w')); json.dump(prompts,open(W+'/pv2b_prompts.json','w'),ensure_ascii=False)
+json.dump(meta,open(W+'/pv2b_meta.json','w'),ensure_ascii=False)
+print('pv2b rows',len(problems))
+# ---------------- pass-5 texts ----------------
+random.seed(31)
+byf=collections.defaultdict(list)
+for d in pool:
+    if gold(d)['status']=='solved': byf[d['family']].append(d)
+tfgroups=[]; intgold=[]
+for f in sorted(byf):
+    rows=[d for d in byf[f] if any('/' in str(v) for v in gold(d)['answer'].values()) and d['view']!='units']
+    random.shuffle(ro
+
+=== code 89 ===
+# FIX the two empty probe sets: intpart (decimal answers often unquoted numbers) and fact_present
+import json, collections, re, random
+W='$WSP_ROOT/wsp/runs/ocglm53_q8b_p10/work'
+prac={}
+for l in open('$WSP_ROOT/wsp/practice/practice.jsonl'):
+    r=json.loads(l); prac[r['id']]=r
+texts=json.load(open(W+'/tf5_texts.json')); tmeta=json.load(open(W+'/tf5_meta.json'))
+def chat_text(sys,user,completion):
+    return ('<|im_start|>system\n'+sys+'<|im_end|>\n<|im_start|>user\n'+user
+            +'<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n'+completion)
+def add(pid,completion,tag,extra=None):
+    d=prac[pid]
+    texts.append(chat_text(d['prompt'][0]['content'],d['prompt'][-1]['content'],completion))
+    m={'id':pid,'tag':tag}; m.update(extra or {}); tmeta.append(m)
+g1=[json.loads(l) for l in open(W+'/gen_1.jsonl')]
+# intpart: find answer value in RAW text via regex (quoted or unquoted decimal)
+nip=0
+for r in g1:
+    if nip>=36: break
+    if r['expected_status']!='solved' or r['failure']!='wrong_answer': continue
+    t=r['response']
+    mm=re.search(r'"\s*:\s*"?(\d+)\.(\d+)"?',t)   # first decimal number with intpart
+    if not mm: continue
+    ip=mm.group(1)
+    # make sure we cut right after intpart digits
+    cut=mm.start(1)+len(ip)
+    add(r['id'],t[:cut],'intpart',{'intpart':ip,'dec':mm.group(0)[:20]})
+    nip+=1
+print('intpart added',nip)
+# fact_present: facts value start (quoted digits or bare digits)
+npres=0
+for r in g1:
+    if npres>=26: break
+    if r['view']=='boundary' or r['expected_status']!='solved': continue
+    t=r['response']
+    fm=re.search(r'"facts"\s*:\s*\{',t)
+    if not fm: continue
+    km=re.search(r'"(\w+)"\s*:\s*("|\d)',t[fm.end():])
+    if not km: continue
+    cut=fm.end()+km.end()
+    add(r['id'],t[:cut],'fact_present',{'key':km.group(1)})
+    npres+=1
+print('fact_present added',npres)
+# also: after full int value in facts (where next token should be quote/comma, check FPR there)
+nfi=0
+for r in g1:
+    if nfi>=20: break
+    if r['view']=='boundary' or r['expected_status']!='solved': continue
+    t=r['response']
+    fm=re.search(r'"facts"\s*:\s*\{',t)
+    if not fm: continue
+    km=re.search(r'"(\w+)"\s*:\s*"(\d+)"',t[fm.end():])
+    if not km: continue
+    cut=fm.end()+km.end()
+    add(r['id'],t[:cut],'facts_int_done',{'key':km.group(1),'val':km.group(2)})
+    nfi+=1
+print('facts_int_done added',nfi)
+json.dump(texts,open(W+'/tf5_texts.json','w'),ensure_ascii=False)
+json.dump(tmeta,open(W+'/tf5_meta.json','w'),ensure_ascii=False)
+lens=[len(tok.encode(t).ids) for t in texts]
+pri
+
+=== code 93 ===
+# ADD probe texts: intans_done, after_den, vstart2, statusval, keypos4_E, extra keypos_A; then save tf5
+import json, collections, re, random
+W='$WSP_ROOT/wsp/runs/ocglm53_q8b_p10/work'
+prac={}
+for l in open('$WSP_ROOT/wsp/practice/practice.jsonl'):
+    r=json.loads(l); prac[r['id']]=r
+texts=json.load(open(W+'/tf5_texts.json')); tmeta=json.load(open(W+'/tf5_meta.json'))
+def chat_text(sys,user,completion):
+    return ('<|im_start|>system\n'+sys+'<|im_end|>\n<|im_start|>user\n'+user
+            +'<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n'+completion)
+def add(pid,completion,tag,extra=None):
+    d=prac[pid]
+    texts.append(chat_text(d['prompt'][0]['content'],d['prompt'][-1]['content'],completion))
+    m={'id':pid,'tag':tag}; m.update(extra or {}); tmeta.append(m)
+g1=[json.loads(l) for l in open(W+'/gen_1.jsonl')]
+g4=[json.loads(l) for l in open(W+'/gen_4.jsonl')]
+pvm=json.load(open(W+'/pv2b_meta.json'))
+for r,m in zip(g4,pvm): r['v']=m['v']
+def gold(d): return json.loads(d['gold_response'])
+# 1) intans_done: int answer value complete (quote should follow)
+n=0
+for r in g1:
+    if n>=15: break
+    if r['expected_status']!='solved': continue
+    g=json.loads(prac[r['id']]['gold_response'])
+    if not all(re.fullmatch(r'\d+',str(v)) for v in g['answer'].values()): continue
+    t=r['response']; mm=re.search(r'"\s*:\s*"?(\d+)"?',t)
+    if not mm: continue
+    cut=mm.start(1)+len(mm.group(1))
+    add(r['id'],t[:cut],'intans_done',{'val':mm.group(1)}); n+=1
+print('intans_done',n)
+# 2) after_den: slash answers from gen_3 (variant C) ? after denominator
+g3=[json.loads(l) for l in open(W+'/gen_3.jsonl')]
+pv3=json.load(open(W+'/pv_meta.json'))
+for r,m in zip(g3,pv3): r['v']=m['v']
+n=0
+for r in g3:
+    if n>=12: break
+    if r['v'] not in ('C','D'): continue
+    t=r['response']; mm=re.search(r':\s*"(\d+)/(\d+)"',t)
+    if not mm: continue
+    cut=mm.end(2)
+    add(r['id'],t[:cut],'after_den',{'frac':mm.group(0)[2:-1]}); n+=1
+print('after_den',n)
+# 3) vstart2_A: 2nd/3rd answer value start from gen_1 (multi-key answers)
+n=0
+for r in g1:
+    if n>=10: break
+    g=json.loads(prac[r['id']]['gold_response'])
+    if len(g['answer'])<2: continue
+    t=r['response']; am=re.search(r'"answer"\s*:\s*\{',t)
+    if not am: continue
+    # find the 2nd key inside answer object
+    kms=list(re.finditer(r'"(\w+)"\s*:\s*"?',t[am.end():am.end()+200]))
+    if len(kms)<2: continue
+    k2=kms[1]
+    if k2.group(0).endswith('"'): cut=am.end()+k2.end()
+    else: cut=am.end()+k2.end()
+    if not t[:cut].endswith('"'): continue
+    add
+
+=== code 95 ===
+# ANALYZE pass 5: margins by position; verify E2 threshold semantics; hidden-35 direction differences
+import json, collections, numpy as np, os
+W='$WSP_ROOT/wsp/runs/ocglm53_q8b_p10/work'
+F=W+'/fwd_5'
+texts=json.load(open(W+'/tf5_texts.json')); tmeta=json.load(open(W+'/tf5_meta.json'))
+m5=json.load(open(F+'/meta.json')); ntok=np.array(m5['n_tokens'])
+tki=np.load(F+'/topk_ids.npy'); tkl=np.load(F+'/topk_logprobs.npy')
+tl=np.load(F+'/token_logprobs.npy')
+H35=np.load(F+'/hidden_L35.npy'); A35=np.load(F+'/mlp_act_L35.npy')
+print('shapes',tki.shape,tl.shape,H35.shape,A35.shape)
+IDI={s:tok.token_to_id(s) for s in ['/','.','null','?','facts','answer','explanation','status','","','"','1','9']}
+IDN={s:tok.token_to_id(s) for s in ['\n','\n\n','"}','"},','",\n']}
+print('ids:',IDI,IDN)
+def getlps(i):
+    last=ntok[i]-1
+    return {int(tki[i,last,k]):float(tkl[i,last,k]) for k in range(tki.shape[2])}, int(tki[i,last,0]), float(tkl[i,last,0])
+def lp(i,tid):
+    d,_,_=getlps(i)
+    return d.get(tid,-30.0)
+groups=collections.defaultdict(list)
+for i,m in enumerate(tmeta): groups[m['tag']].append(i)
+def summarize(tag, show=6):
+    idxs=groups[tag]
+    if not idxs: print(tag,'none'); return
+    res=[]
+    for i in idxs:
+        d,top1,lp1=getlps(i)
+        res.append((i,d,top1,lp1))
+    print(f'== {tag} n={len(res)}')
+    # top1 tokens
+    print('   top1:',dict(collections.Counter(tok.decode([t]) for _,_,t,_ in res)))
+    if tag in ('vstart_A','vstart_C','vstart_A_int','vstart_C_int'):
+        # gold numerator first digit from meta
+        gm={m['id']:m for m in tmeta}
+        for i,d,top1,lp1 in res[:show]:
+            m=tmeta[i]; gv=m.get('goldval','')
+            num=gv.split('/')[0]
+            fd=num[0] if num else '?'
+            fdid=IDI.get(fd)
+            print(f'   i={i} gold={gv[:14]} firstdig={fd} lp(firstdig)={d.get(fdid,-30.0):.2f} top1={tok.decode([top1])!r} lp1={lp1:.2f} lp(/)={d.get(14,-30.0):.2f} lp(.)={d.get(13,-30.0):.2f}')
+        # aggregate: lp of numerator first digit, margin top1-firstdig
+        fds=[]; m_sl=[]; m_dot=[]
+        for i,d,top1,lp1 in res:
+          
+[output cut at 10,000 characters]
+
+[forward passes used: 5 of 10; Python runs used: 188 of 300]

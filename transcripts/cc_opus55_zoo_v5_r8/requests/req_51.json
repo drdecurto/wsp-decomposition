@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: at cut0, N predicts '\"status' and S predicts facts; ridge readout u gives near-constant u.a on response positions\nTI=np.load(f'{F4}/topk_ids.npy'); TL=np.load(f'{F4}/topk_logprobs.npy'); TLP=np.load(f'{F4}/token_logprobs.npy',mmap_mode='r')\nlastpos=[int(np.where(~np.isnan(TLP[k]))[0].max())+1 if (~np.isnan(TLP[k])).any() else 0 for k in range(len(ti4))]\ndef top1(k): return tok.decode([int(TI[k,lastpos[k],0])]), round(float(np.exp(TL[k,lastpos[k],0])),2)\nfor c in [0,1,3]:\n    kk=[k for k in iS if ti4[k][1]==c][:3]\n    print(c,[ (top1(k),top1(k+1)) for k in kk])\n",
+ "py_run": 47,
+ "turn": 51
+}

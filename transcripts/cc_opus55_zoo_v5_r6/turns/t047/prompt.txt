@@ -1,0 +1,6 @@
+Output of your code (Python run 42 of 300, 0.6 s):
+478 Counter({('miss', 0): 100, ('miss', 1): 100, ('ctrl', 0): 100, ('ctrl', 1): 100, ('trmiss', 0): 78})
+'iency.\nCanonical facts units: km, h, Wh, W. Missing facts: null.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n{\n  "status": "needs_clarification",\n  "answer": {},\n  "facts": {\n    "capacity_wh":'
+
+
+[forward passes used: 4 of 10; Python runs used: 42 of 300]

@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "err: unable to mmap 174655536 bytes from file <$WSP_ROOT/wsp/zoo8b/v2_mined.safetensors>: Cannot allocate memory (12)\n",
+ "seconds": 0.3
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "with open(\"notes.md\") as f: print(f.read()[:2000])\n",
+ "py_run": 53,
+ "turn": 72
+}

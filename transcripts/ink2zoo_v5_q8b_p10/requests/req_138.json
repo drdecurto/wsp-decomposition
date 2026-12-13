@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import os, json, glob, time\nwork='$WSP_ROOT/runs/ink2zoo_v5_q8b_p10/work'\nprint(os.listdir(work))\nfor f in glob.glob(work+'/*'):\n    print(os.path.getsize(f), os.path.basename(f))\n",
+ "py_run": 137,
+ "turn": 890
+}

@@ -1,0 +1,14 @@
+Output of your code (Python run 34 of 300, 0.9 s):
+N 512 correct 81
+FAIL {'wrong_answer': 308, 'cut_at_max_tokens': 9, 'wrong_facts': 61, 'wrong_schema': 1, 'wrong_status': 48, 'invalid_json': 4}
+SOLVED-EXP by fam: {'affine': '41/68', 'energy': '0/68', 'mean': '0/68', 'product': '0/68', 'rate': '21/70', 'variance': '0/66'}
+SOLVED-EXP by view: {'base': '9/58', 'context_academic': '11/57', 'context_business': '12/58', 'counterfactual': '8/60', 'distractor': '8/59', 'expansion': '8/60', 'paraphrase': '6/56'}
+BOUNDARY n=92 correct=19
+BOUNDARY expected: {'infeasible': 25, None: 2, 'needs_clarification': 39, 'unbounded': 26}
+BOUNDARY exp->model: {('infeasible', 'unbounded'): 10, ('infeasible', 'infeasible'): 13, ('infeasible', 'solved'): 2, (None, None): 2, ('needs_clarification', 'needs_clarification'): 34, ('needs_clarification', 'solved'): 5, ('unbounded', 'solved'): 25, ('unbounded', 'unbounded'): 1}
+WRONG_ANSWER n=308 {'near3%': 85, 'has_dot': 233, 'far': 214, 'expr_or_unparsable': 9, 'has_slash': 5}
+GOLD value forms (solved rows): {'frac': 365, 'int': 43}
+FRAC-GOLD wrong_answer rows: {'goldfrac_in_expl': 8, 'modelval_near': 85, 'not_in_expl': 273, 'modelval_far': 196}
+
+
+[forward passes used: 2 of 10; Python runs used: 34 of 300]

@@ -1,0 +1,9 @@
+Output of your code (Python run 60 of 300, 0.6 s):
+<class 'list'> [['2ea83a71c63b123c91dfcfcc', 'A', 'units', 'solved'], ['2ea83a71c63b123c91dfcfcc', 'B', 'units', 'solved'], ['2ea83a71c63b123c91dfcfcc', 'X1', 'units', 'solved'], ['2ea83a71c63b123c91dfcfcc', 'X2', 'units', 'solved'], ['2ea83a71c63b123c91dfcfcc', 'N3', 'units', 'solved'], ['2ea83a71c63b123c91dfcfcc', 'N5', 'units', 'solved'], ['1940be20e7c2d44c4f849c93', 'A', 'boundary', 'needs_clarification'], ['1940be20e7c2d44c4f849c93', 'B', 'boundary', 'needs_clarification'], ['1940be20e7c2d44c4f849c93', 'X1', 'boundary', 'needs_clarification'], ['1940be20e7c2d44c4f849c93', 'X2', 'boundary', 'needs_clarif
+960
+' fields are shown as ?. For non-solved statuses answer must be {}.<|im_end|>\n<|im_start|>user\nA battery has 479/25 kWh, usable fraction 4/5, and constant load 35 W. Compute operating hours.\nJSON answer keys: hours. JSON facts keys: capacity_wh, watts, efficiency.\nCanonical facts units: km, h, Wh, W. Missing facts: null.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n{\n  "status": "solved",\n  "'
+'|im_start|>user\nA battery has 479/25 kWh, usable fraction 4/5, and constant load 35 W. Compute operating hours.\nJSON answer keys: hours. JSON facts keys: capacity_wh, watts, efficiency.\nCanonical facts units: km, h, Wh, W. Missing facts: null.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n{\n  "'
+[(('A', 'base', 'solved'), 25), (('B', 'base', 'solved'), 25), (('X1', 'base', 'solved'), 25), (('X2', 'base', 'solved'), 25), (('N3', 'base', 'solved'), 25), (('N5', 'base', 'solved'), 25), (('A', 'context_business', 'solved'), 21), (('B', 'context_business', 'solved'), 21), (('X1', 'context_business', 'solved'), 21), (('X2', 'context_business', 'solved'), 21), (('N3', 'context_business', 'solved'), 21), (('N5', 'context_business', 'solved'), 21)]
+
+
+[forward passes used: 7 of 10; Python runs used: 60 of 300]

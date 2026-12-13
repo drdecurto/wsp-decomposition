@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Analyze failure patterns by family/view and look at examples\nimport json, collections, os\nos.chdir('$WSP_ROOT/wsp/runs/ink2_v5_q8b_p10/work')\nrows = [json.loads(l) for l in open('gen_1.jsonl')]\nbyfam = collections.Counter(); okfam = collections.Counter()\nbyview = collections.Counter(); okview = collections.Counter()\nfail = collections.Counter(r['failure'] for r in rows if not r['correct'])\nfor r in rows:\n    byfam[r['family']] += 1; okfam[r['family']] += r['correct']\n    byview[r['view']] += 1; okview[r['view']] += r['correct']\nprint('family:', {f: f\"{okfam[f]}/{byfam[f]}\" for f in byfam})\nprint('view:', {v: f\"{okview[v]}/{byview[v]}\" for v in byview})\nprint('failure:', fail)\nprint('expected_status counts:', collections.Counter(r['expected_status'] for r in rows))\nprint('finish_reason:', collections.Counter(r['finish_reason'] for r in rows))\n",
+ "py_run": 235,
+ "turn": 486
+}

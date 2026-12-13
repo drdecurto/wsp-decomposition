@@ -1,0 +1,142 @@
+Output of your code (Python run 122 of 300, 0.6 s):
+
+===== out_111.json 2080
+{"out": "identical: 19 different: 85\n============================================================\n7b0d447c4a7e00e5d05478de ar base rate\nO: {   \"status\": \"solved\",   \"answer\": {     \"speed_kmh\": \"280.68\"   },   \"facts\": {     \"distance_km\": \"12350\",     \"duration_h\": \"44\"   },   \"explanation\": \"?? ???? ????? ?????? ????? ??????? (12350 ??) ??? ????? (44 ????) ????? 280.68 ??/????.\" }\nE: {   \"status\": \"solved\",   \"answer\": {     \"speed_kmh\": \"280.68\"   },   \"facts\": {     \"distance_km\": \"12350\",     \"duration_h\": \"44\"   },   \"explanation\": \"?? ???? ????? ?????? ????? ??????? (12350 ??) ??? ????? (44 ????) ????? 280.68 ??/????.\" }\n============================================================\n9e2436756a059b7cbf550273 ca base affine\nO: {   \"status\": \"solved\",   \"answer\": {     \"x\": \"20380/42\"   },   \"facts\": {     \"a\": \"42\",     \"b\": \"20380\"   },   \"explanation\": \"L'equaci? a*x = b es pot resoldre per x dividint b entre a. Amb a = 42 i b = 20380, la soluci? ?s x = 20380/42.\" }\nE: {   \"status\": \"solved\",   \"answer\": {     \"x\": \"20380/42\"   },   \"facts\": {     \"a\": \"42\",     \"b\": \"20380\"   },   \"explanation\": \"L'equaci? a*x = b es resol dividint b entre a, donant x = b/a. Amb a = 42 i b = 20380, la soluci? ?s x = 20380/42.\" }\n============================================================\n826d2b3865e9dab1d5372652 fr base rate\nO: {   \"status\": \"solved\",   \"answer\": {     \"speed_kmh\": \"1788\"   },   \"facts\": {     \"distance_km\": \"17880\",     \"duration_h\": \"10\"   },   \"explanation\": \"La vitesse moyenne est calcul?e en divisant la distance parcourue par la dur?e. 17880 km divis? \nE: {   \"status\": \"solved\",   \"answer\": {     \"speed_kmh\": \"1788\"   },   \"facts\": {     \"distance_km\": \"17880\",     \"duration_h\": \"10\"   },   \"explanation\": \"La vitesse moyenne est calcul?e en divisant la distance parcourue par la dur?e du trajet. 17880 \n\nmean len orig 166.1153846153846 edited 161.82692307692307\n", "seconds": 0.01}
+
+===== code_111.py 1126
+# Hypothesis: gen_6 edited texts may differ cosmetically without flipping correctness; quantify text divergence between original and edited to see if the mined-consensus edit is too weak.
+import json, collections
+work="$WSP_ROOT/wsp/runs/ocqwen38max_zoo_q8b_p10/work"
+def load_jsonl(p): return [json.loads(l) for l in open(p) if l.strip()]
+o={r["id"]:r for r in load_jsonl(work+"/gen_6_original.jsonl")}
+e={r["id"]:r for r in load_jsonl(work+"/gen_6_edited.jsonl")}
+same=0; diff=0
+diff_examples=[]
+for i in o:
+    if o[i]["response"]==e[i]["response"]: same+=1
+    else:
+        diff+=1
+        if len(diff_examples)<3: diff_examples.append(i)
+print("identical:", same, "different:", diff)
+for i in diff_examples:
+    print("="*60)
+    print(i, o[i]["language"], o[i]["view"], o[i]["family"])
+    print("O:", o[i]["response"][:250].replace("\n"," "))
+    print("E:", e[i]["response"][:250].replace("\n"," "))
+# token-length change
+import statistics
+lo=[o[i]["completion_tokens"] for i in o]; le=[e[i]["completion_tokens"] for i in e]
+print("\nmean len orig", sum(lo)/len(lo), "edited", sum(le)/len(le))
+
+
+===== out_113.json 564
+{"out": "Traceback (most recent call last):\n  File \"$WSP_ROOT/wsp/h/kernel_server.py\", line 156, in run_cell\n    tree = ast.parse(code, mode=\"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/apps/ACC/MINIFORGE/25.3.0-3/lib/python3.12/ast.py\", line 52, in parse\n    return compile(source, filename, mode, flags,\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<unknown>\", line 11\n    elif t.endswith(\"\n                    ^\nSyntaxError: unterminated string literal (detected at line 11)\n", "seconds": 0.0}
+
+===== code_113.py 576
+# Hypothesis: strength-3 gains are offset by 31 invalid_json; categorize those invalid outputs (extra brace, truncation, key quoting) to find the secondary failure mechanism.
+import json, collections, re
+work="$WSP_ROOT/wsp/runs/ocqwen38max_zoo_q8b_p10/work"
+rows=[json.loads(l) for l in open(work+"/gen_7_s3.jsonl") if l.strip()]
+bad=[r for r in rows if r.get("failure")=="invalid_json"]
+print("invalid count", len(bad))
+cats=collections.Counter()
+for r in bad:
+    t=r["response"]
+    if t.endswith("}}"): cats["double_brace"]+=1
+    elif t.endswith("
+
+===== code_114.py 1203
+# Fix: avoid literal triple backticks in code; categorize invalid_json failures in gen_7_s3.
+import json, collections
+work="$WSP_ROOT/wsp/runs/ocqwen38max_zoo_q8b_p10/work"
+rows=[json.loads(l) for l in open(work+"/gen_7_s3.jsonl") if l.strip()]
+bad=[r for r in rows if r.get("failure")=="invalid_json"]
+print("invalid count", len(bad))
+fence = "`"*3
+cats=collections.Counter()
+for r in bad:
+    t=r["response"]
+    st=t.strip()
+    if st.endswith("}}"): cats["double_brace"]+=1
+    elif st.endswith(fence): cats["code_fence"]+=1
+    elif not st.endswith("}"): cats["not_closed"]+=1
+    elif t.count("{") != t.count("}"): cats["brace_mismatch"]+=1
+    else: cats["other"]+=1
+print(cats)
+shown=collections.Counter()
+for r in bad:
+    t=r["response"]; st=t.strip()
+    if st.endswith("}}"): c="double_brace"
+    elif st.endswith(fence): c="code_fence"
+    elif not st.endswith("}"): c="not_closed"
+    elif t.count("{") != t.count("}"): c="brace_mismatch"
+    else: c="other"
+    if shown[c]<2:
+        shown[c]+=1
+        print("="*70)
+        print(c, r["language"], r["view"])
+        print("TAIL:", st[-250:].replace("\n"," "))
+        print("HEAD:", st[:120].replace("\n"," "))
+
+
+===== out_114.json 1098
+{"out": "invalid count 31\nCounter({'double_brace': 31})\n======================================================================\ndouble_brace de base\nTAIL: _km\":\"5330\",\"duration_h\":\"9\"},\"explanation\":\"Die Durchschnittsgeschwindigkeit wird berechnet, indem die zur?ckgelegte Strecke durch die ben?tigte Zeit geteilt wird. Die Einheit ist km/h.\",\"status\":\"solved\",\"answer\":{\"speed_kmh\":\"592.2222222222222\"}}}\nHEAD: {\"facts\":{\"distance_km\":\"5330\",\"duration_h\":\"9\"},\"explanation\":\"Die Durchschnittsgeschwindigkeit wird berechnet, indem d\n======================================================================\ndouble_brace en base\nTAIL: en, the operating hours are obtained by dividing the usable capacity by the constant load. The usable capacity is 3360 * 4/5 = 2688 Wh. Dividing by the constant load of 29 W gives 2688 / 29 = 92.6896551724 hours.\",\"answer\":{\"hours\":\"92.6896551724\"}}}\nHEAD: {\"facts\":{\"capacity_wh\":\"3360\",\"watts\":\"29\",\"efficiency\":\"4/5\"},\"status\":\"solved\",\"explanation\":\"The usable capacity is \n", "seconds": 0.0}
+
+===== out_115.json 1238
+{"out": "after drop: []\nsaved model.layers.30.mlp.gate_proj.weight: changed entries 50331314 of 50331648, relative change 0.005275\nsaved model.layers.29.mlp.gate_proj.weight: changed entries 50331317 of 50331648, relative change 0.005106\nsaved model.layers.34.mlp.gate_proj.weight: changed entries 50331299 of 50331648, relative change 0.004817\nsaved model.layers.34.mlp.up_proj.weight: changed entries 50331238 of 50331648, relative change 0.004314\nsaved model.layers.22.mlp.gate_proj.weight: changed entries 50331298 of 50331648, relative change 0.004742\nsaved model.layers.25.mlp.gate_proj.weight: changed entries 50331238 of 50331648, relative change 0.004425\nsaved model.layers.31.mlp.gate_proj.weight: changed entries 50331288 of 50331648, relative change 0.004474\nsaved model.layers.28.mlp.gate_proj.weight: changed entries 50331252 of 50331648, relative change 0.004376\nedited now: ['model.layers.22.mlp.gate_proj.weight', 'model.layers.25.mlp.gate_proj.weight', 'model.layers.28.mlp.gate_proj.weight', 'model.layers.29.mlp.gate_proj.weight', 'model.layers.30.mlp.gate_proj.weight', 'model.layers.31.mlp.gate_proj.weight', 'model.layers.34.mlp.gate_proj.weight', 'model.layers.34.mlp.up_proj.weight']\n", "seconds": 1.88}
+
+===== code_115.py 932
+# Hypothesis: all 31 invalid_json at strength 3 are trailing-extra-brace artifacts, likely driven by layer-35 MLP edits near the output; build a variant without layer-35 tensors (replaced by next-best consensus tensors) and sweep strengths.
+import torch
+mined = ['v2_mined','v2_mined_s1','v2_mined_s2']
+variant = [
+ 'model.layers.30.mlp.gate_proj.weight',
+ 'model.layers.29.mlp.gate_proj.weight',
+ 'model.layers.34.mlp.gate_proj.weight',
+ 'model.layers.34.mlp.up_proj.weight',
+ 'model.layers.22.mlp.gate_proj.weight',
+ 'model.layers.25.mlp.gate_proj.weight',
+ 'model.layers.31.mlp.gate_proj.weight',
+ 'model.layers.28.mlp.gate_proj.weight',
+]
+for n in edited():
+    drop_edit(n)
+print("after drop:", edited())
+for name in variant:
+    deltas=[adapter_delta(a,name) for a in mined]
+    delta = torch.stack(deltas).mean(0)
+    o = load_original(name)
+    msg = save_edit(name, o + delta)
+    print(msg)
+print("edited now:", edited())
+
+
+===== out_117.json 100
+{"out": "Counter({'true_wrong': 40})\ninvalid: 26 Counter({'double_brace': 26})\n", "seconds": 0.32}
+
+===== code_117.py 2007
+# Hypothesis: at strength 3, remaining wrong_answer failures are largely decimal-vs-fraction format mismatches; quantify this in gen_8_s3 to decide if a format-preserving mix can help.
+import json, collections
+from fractions import Fraction
+work="$WSP_ROOT/wsp/runs/ocqwen38max_zoo_q8b_p10/work"
+rows=[json.loads(l) for l in open(work+"/gen_8_s3.jsonl") if l.strip()]
+prac={}
+with open("$WSP_ROOT/wsp/practice/practice.jsonl") as f:
+    for line in f:
+        r=json.loads(line); prac[r["id"]]=r
+
+def get_ans(txt):
+    try:
+        return json.loads(txt).get("answer",{})
+    except Exception:
+        return {}
+
+cats=collections.Counter()
+examples=[]
+for r in rows:
+    if r["correct"] or r.get("failure")!="wrong_answer": continue
+    gold=get_ans(prac[r["id"]]["gold_response"])
+    m
+[output cut at 10,000 characters]
+
+[forward passes used: 8 of 10; Python runs used: 122 of 300]

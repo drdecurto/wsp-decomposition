@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json, math\nimport numpy as np\nNAMES_SET = None\nprint(type(NAMES) if 'NAMES' in globals() else \"no NAMES\")\n",
+ "py_run": 114,
+ "turn": 292
+}

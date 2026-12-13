@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "'{\\n  \"status\": \"solved\",\\n  \"answer\": {\\n    \"speed_kmh\": \"996.25\"\\n  },\\n  \"facts\": {\\n    \"distance_km\": \"7970\",\\n    \"durati'\n[151644, 151667]\n449 {'wrong_answer': 324, 'ok': 67, 'wrong_facts': 41, 'cut_at_max_tokens': 9, 'wrong_status': 6, 'invalid_json': 2}\n",
+ "seconds": 0.3
+}

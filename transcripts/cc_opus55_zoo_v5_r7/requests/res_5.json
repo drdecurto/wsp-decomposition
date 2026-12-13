@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "200 {'rate': 3978, 'energy': 3861, 'affine': 3536, 'mean': 3432, 'variance': 3432, 'product': 3432} 13\n{'expansion': 72, 'context_business': 70, 'boundary': 64, 'distractor': 61, 'paraphrase': 58, 'base': 57, 'context_academic': 54, 'counterfactual': 53, 'units': 23}\n",
+ "seconds": 0.6
+}

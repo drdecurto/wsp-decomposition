@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Apply layer 15 self_attn k_norm targeted edit (small additive to first 512 dims)\nname = \"model.layers.15.self_attn.k_norm.weight\"\norig = load_original(name)\nedit = orig.clone()\nedit[:512] += 0.1  # targeted, small\nsave_edit(name, edit)\nprint(\"saved edit for\", name, \"shape\", edit.shape, \"mean change\", (edit[:512]-orig[:512]).mean().item())\n# Check edited folder contents\nimport os\nedited_dir = \"$WSP_ROOT/wsp/runs/ink_v5_q8b_p10/work/edited\"\nprint(\"edited files:\", os.listdir(edited_dir))\n",
+ "py_run": 113,
+ "turn": 144
+}

@@ -1,0 +1,205 @@
+Forward pass 10 of 10 finished (280.1 s). Summary:
+{
+ "type": "sweep",
+ "pass": 10,
+ "edited_tensors": [
+  "model.layers.22.mlp.down_proj.weight",
+  "model.layers.22.mlp.gate_proj.weight",
+  "model.layers.22.mlp.up_proj.weight",
+  "model.layers.23.mlp.down_proj.weight",
+  "model.layers.23.mlp.gate_proj.weight",
+  "model.layers.23.mlp.up_proj.weight"
+ ],
+ "original": {
+  "n": 128,
+  "accuracy": 0.4297,
+  "standard_error": 0.0438,
+  "by_language": {
+   "ar": 0.5,
+   "ca": 0.4,
+   "de": 0.3,
+   "en": 0.4,
+   "es": 0.5,
+   "eu": 0.6,
+   "fr": 0.3,
+   "it": 0.667,
+   "lb": 0.2,
+   "pt": 0.3,
+   "ru": 0.444,
+   "zh-cn": 0.6,
+   "zh-tw": 0.4
+  },
+  "by_view": {
+   "base": 0.625,
+   "boundary": 0.375,
+   "context_academic": 0.375,
+   "context_business": 0.562,
+   "counterfactual": 0.188,
+   "distractor": 0.688,
+   "expansion": 0.375,
+   "paraphrase": 0.25
+  },
+  "mean_completion_tokens": 158.5,
+  "share_cut_at_max_tokens": 0.0156,
+  "failures": {
+   "wrong_facts": 14,
+   "wrong_answer": 48,
+   "cut_at_max_tokens": 2,
+   "wrong_status": 9
+  },
+  "file": "$WSP_ROOT/wsp/runs/ockimi_zoo_v5_r5/work/gen_10_original.jsonl"
+ },
+ "strengths": {
+  "0.5": {
+   "accuracy": 0.3828,
+   "failures": {
+    "wrong_facts": 11,
+    "wrong_answer": 33,
+    "invalid_json": 13,
+    "cut_at_max_tokens": 3,
+    "wrong_status": 12,
+    "wrong_schema": 7
+   },
+   "mean_completion_tokens": 141.9,
+   "by_view": {
+    "base": 0.562,
+    "boundary": 0.438,
+    "context_academic": 0.375,
+    "context_business": 0.312,
+    "counterfactual": 0.188,
+    "distractor": 0.562,
+    "expansion": 0.188,
+    "paraphrase": 0.438
+   },
+   "paired": {
+    "n": 128,
+    "difference_edited_minus_original": -0.0469,
+    "standard_error": 0.0442,
+    "wrong_to_right": 13,
+    "right_to_wrong": 19
+   },
+   "file": "$WSP_ROOT/wsp/runs/ockimi_zoo_v5_r5/work/gen_10_s0.5.jsonl"
+  },
+  "0.666667": {
+   "accuracy": 0.4141,
+   "failures": {
+    "wrong_facts": 13,
+    "wrong_answer": 31,
+    "invalid_json": 5,
+    "cut_at_max_tokens": 4,
+    "wrong_status": 18,
+    "wrong_schema": 4
+   },
+   "mean_completion_tokens": 149.9,
+   "by_view": {
+    "base": 0.562,
+    "boundary": 0.25,
+    "context_academic": 0.562,
+    "context_business": 0.438,
+    "counterfactual": 0.188,
+    "distractor": 0.625,
+    "expansion": 0.375,
+    "paraphrase": 0.312
+   },
+   "paired": {
+    "n": 128,
+    "difference_edited_minus_original": -0.0156,
+    "standard_error": 0.04,
+    "wrong_to_right": 12,
+    "right_to_wrong": 14
+   },
+   "file": "$WSP_ROOT/wsp/runs/ockimi_zoo_v5_r5/work/gen_10_s0.666667.jsonl"
+  },
+  "0.833333": {
+   "accuracy": 0.4531,
+   "failures": {
+    "wrong_facts": 16,
+    "wrong_answer": 28,
+    "wrong_status": 20,
+    "invalid_json": 2,
+    "wrong_schema": 2,
+    "cut_at_max_tokens": 2
+   },
+   "mean_completion_tokens": 146.7,
+   "by_view": {
+    "base": 0.562,
+    "boundary": 0.5,
+    "context_academic": 0.562,
+    "context_business": 0.375,
+    "counterfactual": 0.188,
+    "distractor": 0.688,
+    "expansion": 0.375,
+    "paraphrase": 0.375
+   },
+   "paired": {
+    "n": 128,
+    "difference_edited_minus_original": 0.0234,
+    "standard_error": 0.0422,
+    "wrong_to_right": 16,
+    "right_to_wrong": 13
+   },
+   "file": "$WSP_ROOT/wsp/runs/ockimi_zoo_v5_r5/work/gen_10_s0.833333.jsonl"
+  },
+  "1": {
+   "accuracy": 0.5156,
+   "failures": {
+    "wrong_facts": 11,
+    "wrong_answer": 29,
+    "cut_at_max_tokens": 2,
+    "wrong_status": 19,
+    "invalid_json": 1
+   },
+   "mean_completion_tokens": 145.5,
+   "by_view": {
+    "base": 0.625,
+    "boundary": 0.562,
+    "context_academic": 0.625,
+    "context_business": 0.375,
+    "counterfactual": 0.375,
+    "distractor": 0.688,
+    "expansion": 0.438,
+    "paraphrase": 0.438
+   },
+   "paired": {
+    "n": 128,
+    "difference_edited_minus_original": 0.0859,
+    "standard_error": 0.043,
+    "wrong_to_right": 21,
+    "right_to_wrong": 10
+   },
+   "file": "$WSP_ROOT/wsp/runs/ockimi_zoo_v5_r5/work/gen_10_s1.jsonl"
+  },
+  "1.25": {
+   "accuracy": 0.5312,
+   "failures": {
+    "wrong_answer": 35,
+    "cut_at_max_tokens": 3,
+    "wrong_facts": 9,
+    "wrong_status": 13
+   },
+   "mean_completion_tokens": 145.8,
+   "by_view": {
+    "base": 0.688,
+    "boundary": 0.625,
+    "context_academic": 0.75,
+    "context_business": 0.375,
+    "counterfactual": 0.25,
+    "distractor": 0.688,
+    "expansion": 0.438,
+    "paraphrase": 0.438
+   },
+   "paired": {
+    "n": 128,
+    "difference_edited_minus_original": 0.1016,
+    "standard_error": 0.0427,
+    "wrong_to_right": 22,
+    "right_to_wrong": 9
+   },
+   "file": "$WSP_ROOT/wsp/runs/ockimi_zoo_v5_r5/work/gen_10_s1.25.jsonl"
+  }
+ }
+}
+
+You have used all forward passes. Make your final choice now: the tensors in /work/edited when you finish are submitted. Reply WITHOUT a code block, saying what you changed, the evidence for it (measured paired gain with its standard error) and why you expect it to help. (You may still run Python to finalize the edit before that reply.)
+
+[forward passes used: 10 of 10; Python runs used: 38 of 300]

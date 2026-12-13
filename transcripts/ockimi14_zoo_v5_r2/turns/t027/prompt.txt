@@ -1,0 +1,26 @@
+Output of your code (Python run 24 of 300, 0.6 s):
+strength 0.5 response changes 52 flips 0
+strength 1 response changes 77 flips 1
+99c38a9d3be2ae69fa3ddb64 False -> True None OUT {   "status": "solved",   "answer": {     "x": "32",     "y": "16",     "maximum": "16384"   },   "facts": {     "total": "48",     "domain": "nonnegative"   },   "explanation": "Il problema richiede di massimizzare l'es
+strength 2 response changes 104 flips 0
+strength 3 response changes 124 flips 3
+f9622f9c69f50456dd9cb7eb True -> False wrong_answer OUT {   "facts": {     "a": "9",     "b": "76523"   },   "explanation": "Es resol l'equaci? a*x = b dividint b entre a. Com que a = 9 i b = 76523, x = 76523 / 9.",   "status": "solved",   "answer": {     "x": "8502.555555555
+99c38a9d3be2ae69fa3ddb64 False -> True None OUT {   "facts": {     "total": "48",     "domain": "nonnegative"   },   "explanation": "Il problema richiede di massimizzare l'espressione x*x*y sotto il vincolo x + y = 48, con x e y nonnegativi. Utilizzando il vincolo, po
+202d9e73cca93a42dbe74311 False -> True None OUT {   "facts": {     "distance_km": 400,     "duration_h": 31   },   "explanation": "????????????????????????400?????31??????????400????31???",   "status": "solved",   "answer": {     "speed_kmh": "400/31"   } }
+strength 4 response changes 128 flips 16
+20645c39dabe3cf4e0023039 False -> True None OUT {   "facts": {     "capacity_wh": "8230",     "efficiency": "4/5",     "watts": "32"   },   "explanation": "La capacitat ?til de la bateria ?s 8230 Wh multiplicada per la fracci? utilitzable 4/5, que d?na 6584 Wh. Dividi
+f9622f9c69f50456dd9cb7eb True -> False wrong_answer OUT {   "facts": {     "a": "9",     "b": "76523"   },   "explanation": "Es resol l'equaci? a*x = b dividint b entre a. Com que a = 9 i b = 76523, x = 76523 / 9 = 8502.555... que es pot expressar com a 8502.555555555555.",  
+c4a631fb1474939b6a90849f False -> True None OUT {   "facts": {     "a": "0",     "b": "44928"   },   "explanation": "Die Gleichung lautet 0*x = 44928. Da 0*x immer 0 ergibt, kann diese Gleichung nicht f?r einen reellen Wert von x erf?llt werden. Es gibt keine L?sung."
+'/' [14]
+'null' [2921]
+'?' [30]
+'solved' [82, 8731]
+'needs_clarification' [55245, 6794, 277, 2404]
+'unbounded' [359, 65686]
+'infeasible' [258, 89277, 1238]
+'"answer"' [1, 9217, 1]
+'"facts"' [1, 68053, 1]
+'explanation' [327, 35890]
+
+
+[forward passes used: 2 of 10; Python runs used: 24 of 300]

@@ -1,0 +1,11 @@
+Output of your code (Python run 39 of 300, 0.3 s):
+wrong_answer breakdown (325 total): {'decimal_wrong_val': 166, 'int_or_other_wrong_val': 61, 'decimal_approx_close': 68, 'integer_rounded_close': 18, 'fraction_wrong_val': 12}
+  affine    : {'decimal_approx_close': 30, 'integer_rounded_close': 5, 'int_or_other_wrong_val': 2, 'decimal_wrong_val': 6}
+  energy    : {'decimal_wrong_val': 32, 'int_or_other_wrong_val': 30, 'fraction_wrong_val': 7}
+  mean      : {'decimal_wrong_val': 60, 'decimal_approx_close': 1, 'int_or_other_wrong_val': 4}
+  product   : {'int_or_other_wrong_val': 23, 'decimal_wrong_val': 7}
+  rate      : {'decimal_approx_close': 37, 'integer_rounded_close': 13, 'fraction_wrong_val': 3}
+  variance  : {'decimal_wrong_val': 61, 'int_or_other_wrong_val': 2, 'fraction_wrong_val': 2}
+
+
+[forward passes used: 1 of 10; Python runs used: 39 of 300]

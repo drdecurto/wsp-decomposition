@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Direct logit attribution of each adapter's down_proj delta at P1/P2/P3 on (answer - facts) and (answer - ex)\nh36=np.load(D4+'hidden_L36.npy',mmap_mode='r')\nrms=np.sqrt((np.asarray(h36)**2).mean(1))\ndir_af=(Un[9217]-Un[68053]); dir_ae=(Un[9217]-Un[327])\nLs=[20,22,24,26,27,28,29,30,31,32,33,34,35]\nacts={L:torch.tensor(np.load(D4+f'mlp_act_L{L}.npy')) for L in Ls}\nmasks={p:torch.tensor((T4.pt==p).values) for p in ['P1','P2','P3','Pin']}\nres=[]\nfor L in Ls:\n    n=f'model.layers.{L}.mlp.down_proj.weight'\n    for a in ADAPTERS:\n        B,Am=F[(a,n)]\n        out=(acts[L]@Am.T)@B.T  # N x 4096\n        e_af=(out@dir_af)/torch.tensor(rms); e_ae=(out@dir_ae)/torch.tensor(rms)\n        res.append([L,a]+[e_af[masks[p]].mean().item() for p in ['P1','P3']]+[e_ae[masks[p]].mean().item() for p in ['P2','P3']])\nRR=pd.DataFrame(res,columns=['L','a','af_P1','af_P3','ae_P2','ae_P3'])\nprint(RR.groupby('L')[['af_P1','af_P3','ae_P2','ae_P3']].mean().round(2).T.to_string())\n",
+ "py_run": 26,
+ "turn": 30
+}

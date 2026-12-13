@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Reconstruct session state, inspect notes/artifacts and current edit before choosing the final three passes.\nimport os, json, glob, numpy as np, torch, pandas as pd\nwork='runs/ockimi_del_v5/work'\nprint('cwd',os.getcwd())\nprint('notes:\\n',open(work+'/notes.md').read()[-12000:])\nprint('\\nwork files',[(os.path.basename(p),os.path.getsize(p)) for p in glob.glob(work+'/*') if os.path.isfile(p)])\nprint('dirs', [os.path.basename(p) for p in glob.glob(work+'/*') if os.path.isdir(p)])\nprint('edited',edited(),'deleted',deleted_total())\nprint('vars', [k for k in globals().keys() if not k.startswith('_')][:100])\nfor n in edited():\n    w=load(n); wo=load_original(n); inds=(w!=wo).nonzero()\n    print(n, 'entries',len(inds),'rows',sorted(set(inds[:,0].tolist())), 'shape',tuple(w.shape))\n",
+ "py_run": 46,
+ "turn": 61
+}

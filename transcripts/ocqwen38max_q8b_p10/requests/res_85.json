@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "completion tokens: [(4913, '{\"'), (9217, 'answer'), (22317, '\":{\"'), (30382, 'hours'), (3252, '\":\"'), (20, '5'), (24, '9'), (20, '5'), (17, '2')]\nn_tokens 264\noffset -3 top1 matches 0 / 9\noffset -2 top1 matches 0 / 9\noffset -1 top1 matches 0 / 9\noffset 0 top1 matches 0 / 9\noffset 1 top1 matches 0 / 8\noffset 2 top1 matches 0 / 7\noffset 3 top1 matches 0 / 6\n",
+ "seconds": 0.6
+}

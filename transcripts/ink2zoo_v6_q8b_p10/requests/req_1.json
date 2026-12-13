@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json, os\nimport numpy as np\n\n# Explore practice data, zoo info, and work folder\nbase='$WSP_ROOT/wsp/practice_v2'\nprint(os.listdir(base))\nwith open(base+'/stats.json') as f:\n    stats=json.load(f)\nprint(json.dumps(stats, indent=1)[:3000])\n",
+ "py_run": 1,
+ "turn": 4
+}

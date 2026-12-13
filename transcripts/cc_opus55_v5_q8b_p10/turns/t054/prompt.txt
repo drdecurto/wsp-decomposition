@@ -1,0 +1,59 @@
+Output of your code (Python run 46 of 300, 3.3 s):
+24 1 tgt [0.98 1.  ] ctl max/99 1.0 0.18
+24 10 tgt [0.97 1.  ] ctl max/99 1.0 0.1
+24 100 tgt [0.96 1.  ] ctl max/99 0.99 0.08
+30 1 tgt [0.97 1.  ] ctl max/99 1.0 0.37
+30 10 tgt [0.98 1.  ] ctl max/99 1.0 0.14
+30 100 tgt [0.97 1.  ] ctl max/99 1.0 0.09
+$WSP_ROOT/envs/vllm32/lib/python3.12/site-packages/sklearn/linear_model/_ridge.py:264: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 9.858609928414808e-08.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+$WSP_ROOT/envs/vllm32/lib/python3.12/site-packages/sklearn/linear_model/_ridge.py:264: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 7.777388333352064e-08.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+$WSP_ROOT/envs/vllm32/lib/python3.12/site-packages/sklearn/linear_model/_ridge.py:264: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 7.985534722365628e-08.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+$WSP_ROOT/envs/vllm32/lib/python3.12/site-packages/sklearn/linear_model/_ridge.py:264: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 1.1333543170621851e-07.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+33 1 tgt [0.96 1.  ] ctl max/99 1.74 0.98
+33 10 tgt [0.98 1.  ] ctl max/99 1.0 0.3
+33 100 tgt [0.97 1.  ] ctl max/99 1.0 0.15
+$WSP_ROOT/envs/vllm32/lib/python3.12/site-packages/sklearn/linear_model/_ridge.py:264: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 5.190769059026934e-08.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+$WSP_ROOT/envs/vllm32/lib/python3.12/site-packages/sklearn/linear_model/_ridge.py:264: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 5.2440000786191376e-08.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+$WSP_ROOT/envs/vllm32/lib/python3.12/site-packages/sklearn/linear_model/_ridge.py:264: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 4.337385206554245e-08.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+$WSP_ROOT/envs/vllm32/lib/python3.12/site-packages/sklearn/linear_model/_ridge.py:264: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 5.634940691834345e-08.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+34 1 tgt [0.94 1.  ] ctl max/99 1.25 0.89
+34 10 tgt [0.98 1.  ] ctl max/99 1.0 0.3
+34 100 tgt [0.97 1.  ] ctl max/99 1.0 0.13
+$WSP_ROOT/envs/vllm32/lib/python3.12/site-packages/sklearn/linear_model/_ridge.py:266: UserWarning: Singular matrix in solving dual problem. Using least-squares solution instead.
+  warnings.warn(
+$WSP_ROOT/envs/vllm32/lib/python3.12/site-packages/sklearn/linear_model/_ridge.py:266: UserWarning: Singular matrix in solving dual problem. Using least-squares solution instead.
+  warnings.warn(
+$WSP_ROOT/envs/vllm32/lib/python3.12/site-packages/sklearn/linear_model/_ridge.py:266: UserWarning: Singular matrix in solving dual problem. Using least-squares solution instead.
+  warnings.warn(
+$WSP_ROOT/envs/vllm32/lib/python3.12/site-packages/sklearn/linear_model/_ridge.py:264: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 1.4208237884838493e-11.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+35 1 tgt [0.94 1.  ] ctl max/99 5.25 2.99
+$WSP_ROOT/envs/vllm32/lib/python3.12/site-packages/sklearn/linear_model/_ridge.py:264: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 1.0461410404616345e-08.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+$WSP_ROOT/envs/vllm32/lib/python3.12/site-packages/sklearn/linear_model/_ridge.py:264: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 9.689447466598722e-09.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+$WSP_ROOT/envs/vllm32/lib/python3.12/site-packages/sklearn/linear_model/_ridge.py:264: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 1.016790918129118e-08.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+$WSP_ROOT/envs/vllm32/lib/python3.12/site-packages/sklearn/linear_model/_ridge.py:264: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 9.985480886598452e-09.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+35 10 tgt [0.97 1.  ] ctl max/99 1.0 0.6
+$WSP_ROOT/envs/vllm32/lib/python3.12/site-packages/sklearn/linear_model/_ridge.py:264: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 1.161202902721925e-07.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+$WSP_ROOT/envs/vllm32/lib/python3.12/site-packages/sklearn/linear_model/_ridge.py:264: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 1.1877583006025816e-07.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+$WSP_ROOT/envs/vllm32/lib/python3.12/site-packages/sklearn/linear_model/_ridge.py:264: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 9.264433487032875e-08.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+$WSP_ROOT/envs/vllm32/lib/python3.12/site-packages/sklearn/linear_model/_ridge.py:264: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 1.1244065234450318e-07.
+  dual_coef = linalg.solve(K, y, assume_a="pos", overwrite_a=False)
+35 100 tgt [0.97 1.  ] ctl max/99 1.0 0.21
+
+
+[forward passes used: 6 of 10; Python runs used: 46 of 300]

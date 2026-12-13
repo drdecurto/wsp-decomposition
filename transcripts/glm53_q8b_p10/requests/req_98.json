@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json, collections\nfrom fractions import Fraction\n\nW = \"$WSP_ROOT/wsp/runs/glm53_q8b_p10/work\"\nrows = [json.loads(l) for l in open(W + \"/gen_1.jsonl\")]\n\nP = {}\nwith open(\"$WSP_ROOT/wsp/practice/practice.jsonl\") as f:\n    for line in f:\n        d = json.loads(line)\n        P[d[\"id\"]] = d\n\n# The model outputs decimal approximations instead of exact rationals.\n# Check: what does gold look like when the answer is an integer?\n\nint_gold = 0\nfrac_gold = 0\nfor r in rows:\n    gold = P.get(r[\"id\"])\n    if gold is None:\n        continue\n    g = gold[\"gold_response\"]\n    ans = json.loads(g)[\"answer\"]\n    for k, v in ans.items():\n        if isinstance(v, str):\n            if \"/\" in v:\n                frac_gold += 1\n            else:\n                int_gold += 1\n\nprint(f\"integer gold answers: {int_gold}, fractional gold answers: {frac_gold}\")\n",
+ "py_run": 95,
+ "turn": 157
+}

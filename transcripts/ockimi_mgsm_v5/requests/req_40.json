@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: compact metadata inspection will reveal how to teacher-force residual contract failures without repeating the large diagnostic dump.\ncols=torch.where((d!=0).any(0))[0].tolist()\nprint('changed MLP columns',cols,'changed elements',int((d!=0).sum()),'total delta norm',float(d.norm()))\nfor j in cols: print(j,float(d[:,j].norm()),float(d[:,j].abs().max()))\nprint('v',v.shape,float(np.linalg.norm(v)),float(v.min()),float(v.max()))\nfor f in ['tf2_meta.json','tf2a_meta.json','tf2b_meta.json','tf3_meta.json']:\n print(f,open(f).read()[:800])\nfor dd in ['fwd_2','fwd_3']:\n print(dd,[(os.path.basename(x),os.path.getsize(x)) for x in glob.glob(dd+'/*')])\nfor f in ['tf2_items.json','tf3_items.json']:\n z=json.load(open(f));print(f,'n',len(z),'keys',z[0].keys()); print(str(z[:1])[:600])\n",
+ "py_run": 32,
+ "turn": 41
+}

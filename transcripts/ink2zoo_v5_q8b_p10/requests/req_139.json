@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import os, glob\nfor p in ['$WSP_ROOT/wsp/runs/ink2zoo_v5_q8b_p10/work',\n          '$WSP_ROOT/wsp/runs',\n          '$WSP_ROOT/wsp']:\n    print(p, os.path.exists(p))\n",
+ "py_run": 138,
+ "turn": 891
+}

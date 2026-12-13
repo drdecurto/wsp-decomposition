@@ -1,0 +1,5 @@
+Output of your code (Python run 62 of 300, 0.6 s):
+<class 'numpy.ndarray'> (16,) 1.8417041993415468 <class 'numpy.ndarray'> (3952,) 20.526215060920183 (16, 622, 4096) (16, 4096) 5114.072012938769 0.1
+
+
+[forward passes used: 9 of 10; Python runs used: 62 of 300]

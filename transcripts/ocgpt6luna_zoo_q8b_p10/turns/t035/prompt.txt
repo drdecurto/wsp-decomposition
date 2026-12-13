@@ -1,0 +1,20 @@
+Output of your code (Python run 19 of 300, 0.6 s):
+gen_1.jsonl 512 acc 0.1484 failure {'wrong_facts': 76, 'wrong_answer': 322, None: 76, 'wrong_status': 25, 'cut_at_max_tokens': 8, 'invalid_json': 5}
+gen_2_original.jsonl 256 acc 0.1641 failure {'wrong_answer': 176, None: 42, 'invalid_json': 3, 'wrong_status': 5, 'wrong_facts': 25, 'cut_at_max_tokens': 5}
+gen_2_edited.jsonl 256 acc 0.1602 failure {'wrong_answer': 178, None: 41, 'invalid_json': 2, 'wrong_status': 7, 'wrong_facts': 25, 'cut_at_max_tokens': 3}
+gen_4_original.jsonl 384 acc 0.1589 failure {'wrong_answer': 231, 'wrong_facts': 56, 'wrong_status': 22, None: 61, 'cut_at_max_tokens': 8, 'invalid_json': 6}
+gen_4_edited.jsonl 384 acc 0.1589 failure {'wrong_answer': 233, 'wrong_facts': 55, 'wrong_status': 22, None: 61, 'wrong_schema': 1, 'cut_at_max_tokens': 8, 'invalid_json': 4}
+gen_5_original.jsonl 128 acc 0.1562 failure {'wrong_facts': 21, 'wrong_answer': 77, 'wrong_status': 7, None: 20, 'cut_at_max_tokens': 2, 'invalid_json': 1}
+gen_5_s-2.jsonl 128 acc 0.1562 failure {'wrong_facts': 20, 'wrong_answer': 80, 'wrong_status': 6, None: 20, 'cut_at_max_tokens': 1, 'invalid_json': 1}
+gen_5_s-4.jsonl 128 acc 0.1562 failure {'wrong_facts': 17, 'wrong_answer': 81, 'wrong_status': 5, None: 20, 'cut_at_max_tokens': 3, 'invalid_json': 2}
+gen_5_s2.jsonl 128 acc 0.1484 failure {'wrong_facts': 19, 'wrong_answer': 77, 'wrong_status': 8, 'cut_at_max_tokens': 3, None: 19, 'wrong_schema': 1, 'invalid_json': 1}
+gen_5_s4.jsonl 128 acc 0.1484 failure {'wrong_facts': 17, 'wrong_answer': 78, 'wrong_schema': 3, 'cut_at_max_tokens': 1, None: 19, 'wrong_status': 9, 'invalid_json': 1}
+gen_6_original.jsonl 384 acc 0.1589 failure {'wrong_answer': 234, 'wrong_facts': 54, 'wrong_status': 23, None: 61, 'cut_at_max_tokens': 7, 'invalid_json': 5}
+gen_6_edited.jsonl 384 acc 0.1562 failure {'wrong_answer': 227, 'wrong_status': 25, 'wrong_facts': 56, None: 60, 'wrong_schema': 4, 'cut_at_max_tokens': 9, 'invalid_json': 3}
+trial_ids.json ["160d8deeea3c203abe349e96", "6b2d9d47f4fe9d43935fc02c", "ae8105fab828617ef396c704", "8796e6218de4f00015499c30", "ee3a0bcf9181c948bcd25746", "91a08f774d527c2a8c7929eb", "123f403d9c98fd8b141aaecc", "fa41058ed7ba074d670295a8", "fc95422ed0009a3d8680b92a", "65b8e9f49c5d949f676e9898", "3dc2e30738b168eadf7e0a82", "301b8c9692369859bbafe7ef", "dd7d6fc1052ea2dc89875e00", "9d0f595a339918d4eb317c80", "ed9327261a96dbdf1ce2f894", "7f34e086a2612ceb698aba2f", "87eadadac85f2aaa4954c74c", "15a544918ce3807319f2cf
+trial2_ids.json ["e3db447c3b8be239edd4e47a", "5f4e980c6c9b8a6a8389c006", "c8e3a8e8be822222dc110b75", "0130682b3b6328c10f8e9d5a", "7de490996548fabc679cad66", "21bb9540acd003a67885bda6", "1fe72d8bef49d09ce42c61a2", "5dc169a4b1bc018604ca2d70", "391aedd50bd7455678b97fba", "c7f74385a4ef8246075ec145", "35dcab208472116e9b1acd34", "12365cad06560812797a93d7", "428c0072bdfe8d0db2a26b3e", "f03d7ec957f67bd8a2507931", "32a884f6a8fa538953bb35ab", "937f424bb05023285663071d", "d9974dc2a19930a5be0ce556", "2f5032e84b42d18a42c2aa
+trial3_ids.json ["8bba262ba3c24fc6287b1649", "f70d79658975eaf83b623b64", "48370e737e8cf153800495d7", "3be1f136843988d0314184d4", "3085ed53aee8aaa34147a452", "af8398d826dee2f795196aa5", "c9b623d7c4cfa3d933c78cfe", "5525610e1754ef862df195a8", "e3db447c3b8be239edd4e47a", "e633a4e9bc64f48ae91f4734", "428c0072bdfe8d0db2a26b3e", "1fe72d8bef49d09ce42c61a2", "3eb7f193aacc24879d78235d", "2426d846063b522ed6619cf7", "33d74c7c3e8f0402acc69606", "55e96cc93cc2c7fcea4b1ff7", "8796e6218de4f00015499c30", "4d1849bd859cf6e63e2e16
+trial4_ids.json ["b5ab14039c9aaf19c5cdd90b", "249193d0808f752dca5203ec", "9cc7abfcf958a15fa5e59e57", "15a544918ce3807319f2cfd9", "189c50fcb365ff6e4dea00bd", "efbf75c3ef5afa8498716012", "07c2e795a44978b0211d3d2f", "6fe962ffe0ca12646483d03e", "f7f22b398b236465fc93e960", "ec97aee947e3de12863c6452", "be7bdcb5a472c022c8548c1a", "32a884f6a8fa538953bb35ab", "d9974dc2a19930a5be0ce556", "1a2161852f72a6a26957d459", "c8e3a8e8be822222dc110b75", "9321548fd4edcd98cfc92d89", "fab15c5000233abffacbf829", "267e3abb01ec450e6dbd13
+
+
+[forward passes used: 6 of 10; Python runs used: 19 of 300]

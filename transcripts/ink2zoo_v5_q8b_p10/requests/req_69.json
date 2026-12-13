@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import os, json\nprint(os.path.getsize(\"gen_1.jsonl\"))\nprint(open(\"diag_ids.json\").read()[:500])\nwith open(\"gen_1.jsonl\") as f:\n    line = f.readline()\nd = json.loads(line)\nprint(json.dumps(d, indent=1)[:2000])\n",
+ "py_run": 68,
+ "turn": 327
+}

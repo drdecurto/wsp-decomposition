@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Check the chat template for non-thinking generation prompt\nimport glob\np='$WSP_ROOT/models/Qwen3-8B'\nprint(os.listdir(p))\ntc=json.load(open(p+'/tokenizer_config.json'))\nt=tc['chat_template']; i=t.find('add_generation_prompt'); print(t[i-50:i+400])\n",
+ "py_run": 26,
+ "turn": 29
+}

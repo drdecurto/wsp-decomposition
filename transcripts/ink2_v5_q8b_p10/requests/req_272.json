@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import os, json\nwd = os.getcwd()\naa = json.load(open(wd + '/answer_analysis.json'))\nprint(json.dumps(aa, indent=1)[:6000])\n",
+ "py_run": 270,
+ "turn": 522
+}

@@ -1,0 +1,8 @@
+Output of your code (Python run 43 of 300, 4.8 s):
+18 200 1.0 fk_te 1.00?0.08 fk6 1.01 derive 0.94 others mean 0.010 p99 0.125 max 0.23
+20 200 1.0 fk_te 1.00?0.10 fk6 0.98 derive 0.71 others mean 0.001 p99 0.087 max 0.29
+22 200 1.0 fk_te 1.00?0.06 fk6 1.01 derive 0.58 others mean -0.007 p99 0.108 max 0.24
+24 200 1.0 fk_te 1.00?0.10 fk6 1.03 derive 0.58 others mean -0.005 p99 0.106 max 0.31
+
+
+[forward passes used: 6 of 10; Python runs used: 43 of 300]

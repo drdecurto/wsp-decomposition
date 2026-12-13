@@ -1,0 +1,19 @@
+Output of your code (Python run 15 of 300, 0.6 s):
+380
+correct  False  True 
+form                 
+dec        213     37
+frac        11     19
+int         79     21
+form      dec  frac  int
+fam                     
+affine     24    11   11
+energy     23     5   35
+mean       67     2    5
+product    11     2   29
+rate       62    10   20
+variance   63     0    0
+274
+
+
+[forward passes used: 1 of 10; Python runs used: 15 of 300]

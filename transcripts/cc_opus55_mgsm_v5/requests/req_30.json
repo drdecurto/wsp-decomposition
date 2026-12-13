@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: ablating three final-line \"answer-suppressing\" neurons (L31n10023 ru-selective; L34n228, L35n3300 decision-selective) raises p(Answer) at the final line, fixing \"\u041e\u0442\u0432\u0435\u0442:\"/bold failures.\nABL=[(31,10023),(34,228),(35,3300)]\ndef make_edit(neurons, scale):\n    by=collections.defaultdict(list)\n    for L,i in neurons: by[L].append(i)\n    for L,idx in by.items():\n        n=f'model.layers.{L}.mlp.down_proj.weight'\n        Wd=load_original(n).clone(); Wd[:,idx]*=scale; save_edit(n,Wd)\nmake_edit(ABL,0.0)\nprint(edited())\n# predicted logit shifts at dec positions (from DLA) by language\nsh=np.zeros(len(T)); shB=np.zeros(len(T))\nfor L,i in ABL:\n    Wd=load_original(f'model.layers.{L}.mlp.down_proj.weight').numpy()[:,i]\n    sh-= DLA[L][0][:,i]*(Wd@(gF*UAO))/T.rms.values; shB-=DLA[L][0][:,i]*(Wd@(gF*UAB))/T.rms.values\nT['shAO']=sh; T['shAB']=shB\nprint(T[T.pos=='dec'].groupby('lang')[['shAO','shAB']].mean().round(2).T.to_string())\nprint(T[T.pos=='ctl'].groupby('lang')[['shAO','shAB']].mean().round(2).T.to_string())\n",
+ "py_run": 27,
+ "turn": 30
+}

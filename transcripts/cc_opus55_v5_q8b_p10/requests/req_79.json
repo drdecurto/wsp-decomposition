@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Inspect s2: cut outputs and boundary failures; did answers become fractions?\nS2=[json.loads(l) for l in open('gen_9_s2.jsonl')]; S0={r['id']:r for r in (json.loads(l) for l in open('gen_9_original.jsonl'))}\ncut=[r for r in S2 if r['failure']=='cut_at_max_tokens']\nprint(Counter(r['family'] for r in cut)); print(cut[0]['response'][:300]); print('...',cut[0]['response'][-200:])\nbd=[r for r in S2 if r['view']=='boundary' and not r['correct']]\nprint(Counter(r['failure'] for r in bd)); print(bd[0]['response'][:250])\nimport re\nfrac=lambda R: np.mean(['/' in (re.search(r'\"answer\":\\s*\\{[^}]*\\}',r['response'] or '') or [''])[0] for r in R])\nprint('frac in answer: orig',frac(list(S0.values())),'s2',frac(S2))\n",
+ "py_run": 70,
+ "turn": 80
+}

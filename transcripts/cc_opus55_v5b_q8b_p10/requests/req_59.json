@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Old k34 projections at key-slot positions in fwd_4 (own responses), by predicted key\ntk4=np.load(W+'/fwd_4/topk_ids.npy'); tl4=np.load(W+'/fwd_4/topk_logprobs.npy')\npr=X@k34\nKEYS={ANS:'answer',FAC:'facts',EX:'ex',2829:'status'}\nres=Counter(); vals={}\nfor i in range(16):\n    for t in range(NT4[i]):\n        k_=int(tk4[i,t,0])\n        if k_ in KEYS and tl4[i,t,0]>-2:\n            vals.setdefault(KEYS[k_],[]).append(float(pr[off[i]+t]))\nprint({k:(len(v),np.round(np.quantile(v,[0,.5,1]),2).tolist()) for k,v in vals.items()})\nprint('all-token |proj| p99 %.2f p99.9 %.2f'%tuple(np.quantile(np.abs(pr[~decmask]),[.99,.999])))\n",
+ "py_run": 52,
+ "turn": 59
+}

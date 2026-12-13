@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: the work dir is at an absolute path; find it via cwd / globals\nimport os\nprint(os.getcwd())\nprint([k for k in globals().keys() if not k.startswith('_') and k not in ('In','Out')][:150])\nfor c in ['/work','work','../work']:\n    print(c, os.path.exists(c))\n",
+ "py_run": 30,
+ "turn": 32
+}

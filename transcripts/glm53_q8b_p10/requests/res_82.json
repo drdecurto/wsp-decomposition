@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "Categorization of wrong_answer failures:\n  wrong_value: 324\n  right_value_wrong_format: 2\n  parse_error: 0\n  missing_answer: 0\n\nTotal wrong_answer failures: 326\n\nThis means the model is computing WRONG VALUES, not just formatting wrong.\nThe 'right value wrong format' cases (where model gets decimal approximation\nof correct fraction) are: 2\n\nFormat comparison (sample of 100 wrong_answer cases):\n  gold_fraction: 110\n  gold_decimal: 0\n  gold_integer: 10\n  model_fraction: 2\n  model_decimal: 85\n  model_integer: 33\n",
+ "seconds": 0.9
+}

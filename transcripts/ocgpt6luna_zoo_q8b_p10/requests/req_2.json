@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: a broad baseline generation sample will reveal the dominant failure modes before choosing any weight edits.\nimport json, random, os\nrandom.seed(12)\n# Sample one prompt per group where possible, then add further rows to cover language/view variation.\nby_group={}\nfor r in rows: by_group.setdefault(r[\"group_id\"],[]).append(r)\ngroups=list(by_group)\nrandom.shuffle(groups)\nsample=[]\nfor g in groups:\n    sample.append(random.choice(by_group[g]))\nremaining=[r for r in rows if r not in sample]\nrandom.shuffle(remaining)\nsample=(sample+remaining)[:512]\nwork=\"$WSP_ROOT/runs/ocgpt6luna_zoo_q8b_p10/work\"\nos.makedirs(work,exist_ok=True)\nwith open(work+\"/diag_ids.json\",\"w\") as f: json.dump([r[\"id\"] for r in sample],f)\nprint(\"sample\",len(sample),\"groups\",len(set(r[\"group_id\"] for r in sample)))\n",
+ "py_run": 2,
+ "turn": 3
+}

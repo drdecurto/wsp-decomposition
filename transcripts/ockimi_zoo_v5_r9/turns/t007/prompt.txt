@@ -1,0 +1,105 @@
+Output of your code (Python run 5 of 300, 10.2 s):
+Highest within-recipe seed cosine (robust updates)
+ layer      proj  v2rand  v2mine   v4c  rand_v4  minseed
+    31 down_proj   0.372   0.371 0.384    0.327    0.371
+    17 down_proj   0.371   0.378 0.357    0.275    0.357
+    35 down_proj   0.347   0.350 0.436    0.313    0.347
+    18 down_proj   0.355   0.340 0.341    0.241    0.340
+    14 down_proj   0.357   0.350 0.320    0.248    0.320
+    30 down_proj   0.326   0.324 0.320    0.294    0.320
+    15 down_proj   0.350   0.338 0.315    0.245    0.315
+    34 down_proj   0.317   0.315 0.351    0.328    0.315
+    13 down_proj   0.316   0.314 0.340    0.253    0.314
+    12 down_proj   0.304   0.324 0.311    0.239    0.304
+    22 gate_proj   0.304   0.304 0.337    0.276    0.304
+    11 down_proj   0.322   0.303 0.303    0.245    0.303
+    30    o_proj   0.298   0.302 0.326    0.326    0.298
+    35 gate_proj   0.316   0.330 0.297    0.326    0.297
+    23 down_proj   0.312   0.295 0.384    0.271    0.295
+    19 down_proj   0.292   0.292 0.334    0.248    0.292
+    35   up_proj   0.299   0.291 0.300    0.297    0.291
+    16 down_proj   0.350   0.337 0.286    0.234    0.286
+    20 down_proj   0.286   0.287 0.325    0.244    0.286
+    22 down_proj   0.281   0.293 0.385    0.262    0.281
+    21 down_proj   0.283   0.280 0.353    0.230    0.280
+    34   up_proj   0.300   0.297 0.275    0.310    0.275
+    30 gate_proj   0.293   0.272 0.283    0.185    0.272
+     6 down_proj   0.344   0.328 0.269    0.207    0.269
+    10 down_proj   0.284   0.268 0.283    0.220    0.268
+    25 gate_proj   0.272   0.266 0.323    0.255    0.266
+    24 down_proj   0.261   0.274 0.420    0.260    0.261
+    33 down_proj   0.260   0.263 0.301    0.300    0.260
+    28 down_proj   0.257   0.262 0.311    0.251    0.257
+    29 gate_proj   0.263   0.256 0.308    0.175    0.256
+    34 gate_proj   0.249   0.271 0.282    0.284    0.249
+    35    o_proj   0.249   0.250 0.326    0.315    0.249
+    24    o_proj   0.242   0.241 0.344    0.296    0.241
+    32 down_proj   0.249   0.240 0.246    0.282    0.240
+    23 gate_proj   0.249   0.240 0.337    0.256    0.240
+
+Median cosines by projection
+           v2rand  v2mine    v4c  rand_v4  minseed
+proj                                              
+down_proj   0.282   0.277  0.311    0.244    0.268
+gate_proj   0.184   0.196  0.200    0.202    0.165
+k_proj      0.059   0.062  0.063    0.160    0.055
+o_proj      0.154   0.154  0.160    0.228    0.149
+q_proj      0.093   0.091  0.108    0.179    0.086
+up_proj     0.159   0.158  0.154    0.206    0.135
+v_proj      0.151   0.142  0.139    0.213    0.126
+
+Median minseed cosine by layer
+layer
+35    0.249
+30    0.217
+22    0.208
+27    0.196
+25    0.192
+26    0.182
+24    0.179
+34    0.176
+31    0.166
+19    0.162
+28    0.160
+32    0.160
+23    0.157
+20    0.153
+29    0.143
+17    0.142
+13    0.138
+21    0.132
+33    0.129
+11    0.126
+14    0.122
+15    0.119
+18    0.115
+16    0.111
+12    0.106
+10    0.101
+7     0.096
+9     0.091
+4     0.088
+6     0.085
+3     0.075
+8     0.073
+5     0.065
+1     0.062
+2     0.052
+0     0.016
+
+Candidate tensor delta and original relative norms
+model.layers.31.mlp.down_proj.weight rel [0.00337, 0.00334, 0.003715, 0.003594]
+model.layers.17.mlp.down_proj.weight rel [0.003086, 0.003104, 0.003314, 0.003405]
+model.layers.35.mlp.down_proj.weight rel [0.004098, 0.004057, 0.004309, 0.005146]
+model.layers.18.mlp.down_proj.weight rel [0.00315, 0.003092, 0.003417, 0.00359]
+model.layers.14.mlp.down_proj.weight rel [0.002785, 0.002853, 0.002916, 0.003021]
+model.layers.30.mlp.down_proj.weight rel [0.00347, 0.003473, 0.003764, 0.003759]
+model.layers.15.mlp.down_proj.weight rel [0.002884, 0.002895, 0.002964, 0.002973]
+model.layers.34.mlp.down_proj.weight rel [0.003318, 0.00331, 0.003298, 0.003753]
+model.layers.13.mlp.down_proj.weight rel [0.002643, 0.002656, 0.002645, 0.002976]
+model.layers.12.mlp.down_proj.weight rel [0.00278, 0.002893, 0.002742, 0.003158]
+model.layers.22.mlp.gate_proj.weight rel [0.006754, 0.006635, 0.006679, 0.007573]
+model.layers.11.mlp.down_proj.weight rel [0.002818, 0.002821, 0.002722, 0.003025]
+
+
+[forward passes used: 1 of 10; Python runs used: 5 of 300]

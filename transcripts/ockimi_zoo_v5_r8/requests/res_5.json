@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "wnorm entries 252\ntorch.Size([4096, 16]) torch.Size([16, 12288]) 2.0 0.03083106316626072\n0\n",
+ "seconds": 0.6
+}

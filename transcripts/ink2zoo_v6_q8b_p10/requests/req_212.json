@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import os, json\nW=\"$WSP_ROOT/wsp/runs/ink2zoo_v6_q8b_p10/work\"\nprint(os.path.exists(W))\nfor f in sorted(os.listdir(W)):\n    print(f)\n",
+ "py_run": 210,
+ "turn": 248
+}

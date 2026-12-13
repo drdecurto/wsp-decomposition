@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Recover state: read full notes, list work dir files, and summarize the currently saved edit (per-tensor rank / relative size)\nimport os, json, torch\nprint(open('notes.md').read()[-4000:])\nprint(sorted(os.listdir('.')))\nfor n in edited():\n    d = load(n) - load_original(n)\n    s = torch.linalg.svdvals(d)\n    r = int((s > s[0]*1e-3).sum())\n    print(n, 'rank~', r, 'rel', round((d.norm()/load_original(n).norm()).item(), 4))\n",
+ "py_run": 27,
+ "turn": 31
+}

@@ -1,0 +1,76 @@
+Output of your code (Python run 44 of 300, 0.6 s):
+work files: ['.kq', 'edited', 'fwd_2', 'gen1_responses.json', 'gen_1.jsonl', 'heldout_groups.json', 'notes.md', 'pass1_ids.json', 'tf1_items.json', 'tf2_items.json']
+
+stats.json: {
+ "rows": 21671,
+ "by_view": {
+  "base": 2600,
+  "paraphrase": 2600,
+  "distractor": 2600,
+  "counterfactual": 2600,
+  "boundary": 2600,
+  "units": 871,
+  "context_academic": 2600,
+  "context_business": 2600,
+  "expansion": 2600
+ },
+ "languages": [
+  "ar",
+  "ca",
+  "de",
+  "en",
+  "es",
+  "eu",
+  "fr",
+  "it",
+  "lb",
+  "pt",
+  "ru",
+  "zh-cn",
+  "zh-tw"
+ ],
+ "families": [
+  "affine",
+  "energy",
+  "mean",
+  "product",
+  "rate",
+  "variance"
+ ],
+ "test_groups_excluded": 12
+}
+
+practice fields: ['family', 'gold_response', 'group_id', 'id', 'kind', 'language', 'prompt', 'semantic_id', 'source', 'split', 'view', 'world']
+  family = affine
+  language = ar
+  view = boundary
+  group_id = f7cbabf7bfb36015bac66940
+prompt: [{"content": "\u062d\u0644 \u0627\u0644\u0645\u0633\u0623\u0644\u0629 \u0648\u0641\u0642 \u0627\u0644\u0627\u0641\u062a\u0631\u0627\u0636\u0627\u062a \u0627\u0644\u0645\u0630\u0643\u0648\u0631\u0629. \u0623\u0639\u062f JSON \u0641\u0642\u0637 \u0628\u0627\u0644\u0645\u0641\u0627\u062a\u064a\u062d status \u0648answer \u0648facts \u0648explanation. \u0636\u0639 \u0627\u0644\u0645\u0639\u0637\u064a\u0627\u062a \u0627\u0644\u0645\u0641\u0633\u0631\u0629 \u0641\u064a facts. \u0627\u0643\u062a\u0628 \u0627\u0644\u0623\u0639\u062f\u0627\u062f \u0643\u0633\u0644\u0627\u0633\u0644 \u062a\u0645\u062b\u0644 \u0643\u0633\u0648\u0631\u064b\u0627 \u062f\u0642\u064a\u0642\u0629. \u0639\u0646\u062f \u0646\u
+world: {"facts": {"a": 0, "b": 93931}, "family": "affine"}
+gold_response: "{\"answer\":{},\"explanation\":\"\u0644\u0627 \u062a\u0633\u0645\u062d \u0627\u0644\u0642\u064a\u0648\u062f \u0627\u0644\u0645\u0630\u0643\u0648\u0631\u0629 \u0628\u0623\u064a \u062d\u0644 \u0645\u0645\u0643\u0646.\",\"facts\":{\"a\":\"0\",\"b\":\"93931\"},\"status\":\"infeasible\"}"
+
+gen_1.jsonl 512 rows
+    id = 57c6845018d742f72462f60d
+    group_id = ae0073a1d68cdcca8afd6589
+    language = en
+    view = base
+    family = affine
+    expected_status = solved
+    correct = False
+    failure = wrong_answer
+    finish_reason = stop
+    completion_tokens = 142
+    response = {
+  "status": "solved",
+  "answer": {
+    "x": "8502.555555555556"
+  },
+  "facts": {
+    "a": 9,
+    "b": 76523
+  },
+  "explanation": "The equation a*x = b can be solved for x by dividing both sides by a, resulting in x = b/a. Given a = 9 and b = 765
+
+
+
+[forward passes used: 2 of 10; Python runs used: 44 of 300]

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Start adapter analysis: norms of deltas across adapters per tensor\nimport torch, numpy as np, json, time\nt0=time.time()\nnames = adapter_tensors(\"v2_mined\")\nprint(len(names), \"tensors\")\n# cache deltas for all adapters for all names (float32, manageable)\ndeltas = {}\nfor a in ADAPTERS:\n    for n in names:\n        deltas[(a,n)] = adapter_delta(a, n)\nprint(\"loaded\", len(deltas), \"deltas in\", round(time.time()-t0,1), \"s\")\nnp.save(\"/tmp/x.npy\", np.zeros(1))  # placeholder\n",
+ "py_run": 53,
+ "turn": 260
+}

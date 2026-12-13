@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# analyze wrong_status shift in pass 8: expected vs predicted status\ndef pst(r):\n    try: return json.loads(r['response']).get('status')\n    except Exception: return 'bad'\nO=rd('gen_8_original.jsonl'); E=rd('gen_8_edited.jsonl')\nprint('orig', collections.Counter((r['expected_status'],pst(r)) for r in O).most_common(8))\nprint('edit', collections.Counter((r['expected_status'],pst(r)) for r in E).most_common(8))\nprint(collections.Counter(r['family'] for r in E if r['failure']=='wrong_status'))\nx=[r for r in E if r['failure']=='wrong_status'][0]; print(repr(x['response'][:300]))\n",
+ "py_run": 70,
+ "turn": 79
+}

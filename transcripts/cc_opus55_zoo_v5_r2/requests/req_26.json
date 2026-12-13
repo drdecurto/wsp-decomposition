@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Runner-ups at P1; build raw-text template and verify token count vs pass-3 items\nc=Counter()\nfor i in np.where(pos=='P1')[0]:\n    ids_,lp=at(i); c[(tok.decode([int(ids_[1])]))]+=1\nprint('P1 2nd:',c.most_common(6))\ndef chat_text(pid,comp):\n    s,u=byid.loc[pid].prompt[0]['content'],byid.loc[pid].prompt[1]['content']\n    return f\"<|im_start|>system\\n{s}<|im_end|>\\n<|im_start|>user\\n{u}<|im_end|>\\n<|im_start|>assistant\\n<think>\\n\\n</think>\\n\\n{comp}\"\nfor i in [0,1,2]:\n    it=items[i]; print(len(tok.encode(chat_text(it['id'],it['completion']),add_special_tokens=False).ids), nt[i])\n",
+ "py_run": 23,
+ "turn": 26
+}

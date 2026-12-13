@@ -1,0 +1,9 @@
+Output of your code (Python run 88 of 300, 0.3 s):
+FINAL: original Qwen3-8B submitted; edit removed
+EDIT ATTEMPTED: model.layers.30.mlp.gate_proj.weight +0.02 first 512 dims
+SWEEP (128 practice): original 26/128 (20.3%), +0.5 14/128, +1 6/128, +2 0/128
+CONCLUSION: monotonic accuracy degradation; targeted change harmful; reverted
+EDITED DIR EMPTY: []
+
+
+[forward passes used: 6 of 10; Python runs used: 88 of 300]

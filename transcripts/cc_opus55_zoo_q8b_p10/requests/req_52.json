@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: late-MLP consensus shifts format (facts-first / compact gold style) but not correctness; inspect starts per strength\nfor s in ['original','s2','s3','s4']:\n    d=pd.read_json(f'gen_5_{s}.jsonl',lines=True)\n    print(s, d.response.str[:14].value_counts().head(4).to_dict())\nd=pd.read_json('gen_5_s3.jsonl',lines=True)\nfor f_ in ['wrong_schema','invalid_json']:\n    print(f_, repr(d[d.failure==f_].response.iloc[0][:300]))\n",
+ "py_run": 47,
+ "turn": 52
+}

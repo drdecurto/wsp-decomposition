@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "VARS ['b', 'c']\nDIR ['.kq', 'edited', 'fwd_2', 'gen1_responses.json', 'gen_1.jsonl', 'heldout_groups.json', 'notes.md', 'pass1_ids.json', 'tf1_items.json', 'tf2_items.json']\nP1 True GEN 2 FWD 1\n",
+ "seconds": 0.3
+}

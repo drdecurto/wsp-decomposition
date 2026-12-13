@@ -1,0 +1,9 @@
+Output of your code (Python run 13 of 300, 0.6 s):
+affine tail '{\n  "status": "solved",\n  "answer": {\n    "x": "' ids 14 13 gold {'x': '93931/33'} solved
+rate tail '{\n  "status": "solved",\n  "answer": {\n    "speed_kmh": "' ids 14 13 gold {'speed_kmh': '190/17'} solved
+energy tail '{\n  "status": "needs_clarification",\n  "answer": {},\n  "facts": {\n    "capacity_wh": "' ids 2921 30 gold {} needs_clarification
+product tail '{\n  "status": ' ids 359 82 gold {} unbounded
+n 4
+
+
+[forward passes used: 5 of 10; Python runs used: 13 of 300]

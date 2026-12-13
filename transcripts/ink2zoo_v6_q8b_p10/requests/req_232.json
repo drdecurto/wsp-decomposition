@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import os\n# check free memory\ntry:\n    with open(\"/proc/meminfo\") as f:\n        info=dict(l.split(\":\",1) for l in f.read().strip().splitlines())\n    print({k:info[k].strip() for k in [\"MemTotal\",\"MemAvailable\",\"MemFree\"]})\nexcept Exception as e:\n    print(e)\nprint(\"ADAPTERS\", ADAPTERS)\n",
+ "py_run": 230,
+ "turn": 268
+}

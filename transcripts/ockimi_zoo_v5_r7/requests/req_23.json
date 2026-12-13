@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Inspect preserved state, full notes, adapter metadata, and prior result files before choosing the next causal edit.\nimport os, json, glob, numpy as np, torch, math, statistics\nprint('cwd', os.getcwd())\nprint('work files', [os.path.basename(x) for x in glob.glob('runs/ockimi_zoo_v5_r7/work/*')][:80])\nprint('ADAPTERS', ADAPTERS)\nfor a in ADAPTERS:\n    print(a, ZOO_INFO[a])\nprint('\\nNOTES:\\n', open('runs/ockimi_zoo_v5_r7/work/notes.md').read()[-12000:])\nprint('\\nedited', edited())\nprint('kernel vars', [k for k in globals() if not k.startswith('_')][-80:])\n",
+ "py_run": 15,
+ "turn": 31
+}

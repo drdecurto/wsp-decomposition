@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Reconstruct the held-out sample and inspect prior generation results to choose a sufficiently powered final paired test.\nimport os, glob, json, collections, numpy as np\nwork=os.getcwd()\nprint('work',work)\nprint('files', [os.path.basename(x) for x in sorted(glob.glob(work+'/*'))])\nprint('notes tail:\\n'+open(work+'/notes.md').read()[-9000:])\nprint('selected type/len',type(selected),len(selected))\nprint('selected first', selected[:2] if isinstance(selected,list) else list(selected.items())[:2])\nfor fn in sorted(glob.glob(work+'/gen_*.jsonl')):\n    rr=[json.loads(x) for x in open(fn)]\n    if not rr: continue\n    print('\\n',os.path.basename(fn),'n',len(rr),'keys',list(rr[0]))\n    print('correct',sum(bool(x.get('correct')) for x in rr),'failures',collections.Counter(x.get('failure') for x in rr))\n    print('sample',{k:rr[0].get(k) for k in ['id','group_id','family','language','view','correct','failure']})\n",
+ "py_run": 70,
+ "turn": 93
+}

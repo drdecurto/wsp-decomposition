@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Build contrastive teacher-forced texts: plain vs \"exact fraction\" instruction, prefix ends right at the first answer value\nprint(repr(g.response.iloc[0][:120]))\ntpl=lambda s,u,a: f\"<|im_start|>system\\n{s}<|im_end|>\\n<|im_start|>user\\n{u}<|im_end|>\\n<|im_start|>assistant\\n<think>\\n\\n</think>\\n\\n{a}\"\nprint(tok.encode(\"<|im_start|><think>\").ids)\nINSTR=\"\\nWrite every number in answer as an exact integer or reduced fraction such as 10450/3; never use decimals.\"\nsol=diag[diag['view']!='boundary'].merge(g[['id','correct','failure','response']],on='id')\nsol=sol[sol.gold_response.str.contains('\"status\":\"solved\"')] if 'gold_response' in sol else sol.merge(G[['gold_response']],left_on='id',right_index=True)\nsol=sol[sol.gold_response.str.contains('\"status\":\"solved\"')]\ndef firstkey(u): return re.search(r'JSON answer keys: ([^,.\\n]+)',u).group(1).strip()\nprint(len(sol), sol.failure.fillna('ok').value_counts().to_dict())\n",
+ "py_run": 15,
+ "turn": 17
+}

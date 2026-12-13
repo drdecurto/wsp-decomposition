@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Inspect adapter tensors and their norms; compare adapters\nimport torch, numpy as np\nfor a in ADAPTERS[:3]:\n    ts = adapter_tensors(a)\n    print(a, len(ts), ts[:3])\n",
+ "py_run": 50,
+ "turn": 257
+}

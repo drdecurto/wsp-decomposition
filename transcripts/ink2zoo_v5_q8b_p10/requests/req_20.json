@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Check memory availability and tensor sizes\nimport os, subprocess, gc, torch, json\ndef mem():\n    with open('/proc/meminfo') as f:\n        for l in f:\n            if l.startswith(('MemAvailable','MemTotal','MemFree')):\n                print(l.strip())\nmem()\nts=adapter_tensors('v2_random')\nprint('n ts', len(ts))\nfor t in ts[:10]:\n    B,A,scale=adapter_factors('v2_random',t)\n    print(t, tuple(B.shape), tuple(A.shape), B.dtype, A.dtype)\n",
+ "py_run": 19,
+ "turn": 27
+}

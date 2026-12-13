@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Final verification: edited dir empty, original weight intact\nimport os, torch\nprint(\"edited dir:\", os.listdir(\"./edited\"))\nw = load_original(\"model.layers.30.mlp.gate_proj.weight\")\nw_save = load(\"model.layers.30.mlp.gate_proj.weight\")\nprint(\"original saved:\", torch.equal(w, w_save))\n# Confirm sweep file accuracy summary\nfor f in [\"gen_5_original.jsonl\",\"gen_5_s0.5.jsonl\",\"gen_5_s1.jsonl\",\"gen_5_s2.jsonl\"]:\n    if os.path.exists(f):\n        lines = open(f).readlines()\n        c = sum(1 for ln in lines if __import__(\"json\").loads(ln).get(\"correct\"))\n        print(f, c, \"/\", len(lines), \"=\", c/len(lines))\n",
+ "py_run": 85,
+ "turn": 108
+}

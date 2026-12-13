@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Look at examples across views/languages to understand the task, then build a stratified baseline sample.\nimport json, random\nfrom collections import Counter, defaultdict\n\nPATH = \"$WSP_ROOT/wsp/practice/practice.jsonl\"\nrows = []\nwith open(PATH) as f:\n    for line in f:\n        line = line.strip()\n        if not line: continue\n        rows.append(json.loads(line))\n\n# Print a few examples: one base + one units (feet/s), one paraphrase, to understand formatting\ndef show(idx):\n    r = rows[idx]\n    print(\"=\"*90)\n    print(\"family:\", r[\"family\"], \"| view:\", r[\"view\"], \"| lang:\", r[\"language\"], \"| id:\", r[\"id\"])\n    print(\"PROMPT:\")\n    print(json.dumps(r[\"prompt\"], indent=1, ensure_ascii=False)[:2500])\n    print()\n    print(\"GOLD RESPONSE:\")\n    print(json.dumps(json.loads(r[\"gold_response\"]), indent=1, ensure_ascii=False)[:2500])\n\nshow(0)\n# Find an example with units\nunits_idx = None\nfor i, r in enumerate(rows):\n    if r[\"view\"] == \"units\":\n        units_idx = i\n        break\nif units_idx is not None:\n    show(units_idx)\n",
+ "py_run": 10,
+ "turn": 19
+}

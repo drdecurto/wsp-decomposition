@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "group_splits {'tune_groups': 100, 'confirm_groups': 100}\ngeneration excluded groups 183 pool rows/groups 1768 17\n views {'base': 221, 'paraphrase': 221, 'distractor': 221, 'counterfactual': 221, 'boundary': 221, 'context_academic': 221, 'context_business': 221, 'expansion': 221}\n families {'product': 520, 'variance': 728, 'affine': 312, 'mean': 104, 'energy': 104}\ngeneration+TF excluded groups 200 pool rows/groups 0 0\n views {}\n families {}\ngeneration+TF+tune excluded groups 200 pool rows/groups 0 0\n views {}\n families {}\n",
+ "seconds": 1.2
+}

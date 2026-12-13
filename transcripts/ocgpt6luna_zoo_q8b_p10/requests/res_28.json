@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "model.layers.35.mlp.down_proj.weight cos [0.436 0.467 0.417] norms [0.905 0.796 0.842] base 176.77\nmodel.layers.31.mlp.down_proj.weight cos [0.385 0.4   0.379] norms [0.74  0.723 0.746] base 207.04\nTraceback (most recent call last):\n  File \"$WSP_ROOT/wsp/h/kernel_server.py\", line 160, in run_cell\n    exec(compile(tree, \"<cell>\", \"exec\"), G)\n  File \"<cell>\", line 13, in <module>\n  File \"$WSP_ROOT/wsp/h/kernel_server.py\", line 134, in hook\n    raise PermissionError(f\"this path is outside the files of the task: {p}\")\nPermissionError: this path is outside the files of the task: $GROUP/cf/wsp/runs/ocgpt6luna_zoo_q8b_p10/work\n",
+ "seconds": 0.9
+}

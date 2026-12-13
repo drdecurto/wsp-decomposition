@@ -1,0 +1,34 @@
+Output of your code (Python run 8 of 300, 4.8 s):
+strength -1 keys dict_keys(['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens', 'response']) correct ids 17
+strength 0.5 keys dict_keys(['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens', 'response']) correct ids 17
+strength 1 keys dict_keys(['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens', 'response']) correct ids 17
+strength 2 keys dict_keys(['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens', 'response']) correct ids 18
+ RIGHT affine paraphrase zh-tw {"facts":{"a":"26","b":"33956"},"explanation":"???? a*x = b??? a = 26?b = 33956??? x = b/a = 33956/26 = 1306????x ??? 1306?","status":"solved","answer":{"x":"1306"}}
+ RIGHT mean boundary it {"facts":{"a":null,"b":"46","weight_a":"41","weight_b":"2"},"explanation":"La variabile a ? mancante e necessaria per calcolare la media ponderata.","status":"needs_clarification","answer":{}}
+ RIGHT affine context_business fr {"facts":{"a":"8","b":"16254"},"explanation":"L'?quation a*x = b peut ?tre r?solue pour x en divisant les deux c?t?s par a. Ainsi, x = b/a = 16254/8 = 2031.75.","status":"solved","answer":{"x":"2031.75"}}
+ RIGHT rate context_business zh-tw {"facts":{"distance_km":"17070","duration_h":"24"},"explanation":"???? = ??? ? ??? = 17070 ? 24 = 711.25 km/h","status":"solved","answer":{"speed_kmh":"711.25"}}
+ RIGHT rate boundary eu {"facts":{"distance_km":null,"duration_h":9},"explanation":"Falta da distantzia kalkulatzeko, batez besteko abiadura kalkulatzeko behar da.","status":"needs_clarification","answer":{}}
+failure excerpts
+invalid_json {"facts":{"a":"1854","b":"15","c":"73","convention":"population"},"explanation":"Se calcula la varianza de la poblaci?n con los datos dados y la convenci?n especificada.","status":"solved","answer":{"variance":"1277144.6666666666"}}}
+wrong_schema {"facts":{"a":590,"b":2,"weight_a":17,"weight_b":2},"explanation":"De gewiichtete Duerchschn?tt gouf berechnegt mat der Formel: (a * weight_a + b * weight_b) / (weight_a + weight_b).","mean":343.0}
+wrong_answer {"facts":{"distance_km":"5330","duration_h":"9"},"explanation":"??????? ???????? ?????????????? ??? ????????? ??????????? ?????????? ? ???????, ???????????? ?? ??? ???????????. ??? ????? ????? ????????? ?????????? ? ?? ?? ????? ? ?????: 5330 / 9 = 592.222... ??/?.","status":"solved","answer":{"speed
+wrong_facts {"facts":{"capacity_wh":"1529/100 Wh","watts":"9 W","efficiency":"4/5"},"status":"solved","explanation":"The battery capacity is converted to Wh, the usable fraction is applied, and the operating hours are calculated by dividing the usable energy by the constant load.","answer":{"hours":"(1529/100)*
+strength 4 keys dict_keys(['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens', 'response']) correct ids 22
+ RIGHT affine paraphrase zh-tw {"facts":{"a":"26","b":"33956"},"explanation":"??? a*x = b??? x = b/a = 33956/26 = 1306????x = 1306 ?????","status":"solved","answer":{"x":"1306"}}
+ RIGHT mean boundary it {"facts":{"a":null,"b":"46","weight_a":"41","weight_b":"2"},"explanation":"a ? mancante e necessario per calcolare la media ponderata.","status":"needs_clarification","answer":{}}
+ RIGHT affine context_business fr {"facts":{"a":"8","b":"16254"},"explanation":"Une ?quation lin?aire a*x = b avec a = 8 et b = 16254 peut ?tre r?solue pour x = b/a = 16254/8 = 2031.75.","status":"solved","answer":{"x":"2031.75"}}
+ RIGHT rate counterfactual de {"facts":{"distance_km":"15471","duration_h":"32"},"explanation":"Die Durchschnittsgeschwindigkeit wird berechnet durch die Division der zur?ckgelegten Strecke durch die ben?tigte Zeit.","status":"solved","answer":{"speed_kmh":"483.46875"}}
+ RIGHT energy context_academic fr {"facts":{"capacity_wh":"3160","watts":"40","efficiency":"4/5"},"explanation":"capacity_wh = 3160 Wh ; efficiency = 4/5 = 0.8 ; usable_capacity_wh = capacity_wh*efficiency = 3160*0.8 = 2528 Wh ; hours = usable_capacity_wh/watts = 2528/40 = 63.2 h ; answer = 63
+failure excerpts
+invalid_json {"facts":{"a":"1667","b":"34","c":"30","convention":"population"},"explanation":"??????[1667, 34, 30]????population????n??????????????????????????????????????????3?????(1667 + 34 + 30)/3 = 573.6666666666667??????????????????(1667 - 573.6666666666667)^2 = 1193333.3333333333?(34 - 573.6666666666667)^2
+wrong_schema {"facts":{"a":"590","b":"2","weight_a":"17","weight_b":"2"},"explanation":"De gewiichtete Duerchschn?tt gouf berechnegt mat der Formel: mean = (a*weight_a + b*weight_b)/(weight_a + weight_b). D'Resultat ass 589.888...","mean":"589.8888888888889","status":"solved"}
+wrong_answer {"facts":{"distance_km":"5330","duration_h":"9"},"explanation":"??????? ???????? ?????????????? ??? ????????? ??????????? ?????????? ? ???????. ??? ????? ????? ????????? ?????????? ?? ?????: 5330 / 9 = 592.222... ??/?.","status":"solved","answer":{"speed_kmh":"592.2222222222222"}}
+wrong_facts {"facts":{"capacity_wh":"58100 Wh","watts":"26 W","efficiency":"4/5"},"explanation":"capacity_wh = 581 kWh = 58100 Wh; efficiency = 4/5 = 0.8; usable_capacity_wh = capacity_wh * efficiency = 58100 * 0.8 = 46480 Wh; hours = usable_capacity_wh / watts = 46480 / 26 = 1787.6923076923077; rounded = 1787.
+
+serialization files ['$WSP_ROOT/wsp/runs/ockimi_zoo_v5_r9/work/edited/model.layers.35.mlp.down_proj.weight.safetensors', '$WSP_ROOT/wsp/runs/ockimi_zoo_v5_r9/work/edited/model.layers.17.mlp.down_proj.weight.safetensors', '$WSP_ROOT/wsp/runs/ockimi_zoo_v5_r9/work/edited/model.layers.34.mlp.down_proj.weight.safetensors', '$WSP_ROOT/wsp/runs/ockimi_zoo_v5_r9/work/edited/model.layers.30.mlp.down_proj.weight.safetensors', '$WSP_ROOT/wsp/runs/ockimi_zoo_v5_r9/work/edited/model.layers.23.mlp.down_proj.weight.safetensors', '$WSP_ROOT/wsp/runs/ockimi_zoo_v5_r9/work/edited/model.layers.31.mlp.down_proj.weight.safetensors', '$WSP_ROOT/wsp/runs/ockimi_zoo_v5_r9/work/edited/model.layers.24.mlp.down_proj.weight.safetensors', '$WSP_ROOT/wsp/runs/ockimi_zoo_v5_r9/work/edited/model.layers.33.mlp.down_proj.weight.safetensors']
+model.layers.35.mlp.down_proj.weight dtype torch.float32 rank 208 nnz changed bf16 0.5010589361190796 bf16 rel 0.0029560395050793886
+model.layers.31.mlp.down_proj.weight dtype torch.float32 rank 208 nnz changed bf16 0.41107118129730225 bf16 rel 0.002369719324633479
+model.layers.30.mlp.down_proj.weight dtype torch.float32 rank 208 nnz changed bf16 0.41381144523620605 bf16 rel 0.002326004207134247
+
+
+[forward passes used: 2 of 10; Python runs used: 8 of 300]

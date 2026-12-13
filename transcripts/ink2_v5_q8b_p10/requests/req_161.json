@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Analyze teacher-forced gold logprobs: worst gold tokens\nimport numpy as np, json\nwork = '$WSP_ROOT/wsp/runs/ink2_v5_q8b_p10/work'\nlp = np.load(work+'/fwd_2/token_logprobs.npy')\nmeta = json.load(open(work+'/fwd_2/meta.json'))\nitems = json.load(open(work+'/tf_items.json'))\nprint(lp.shape, len(items), list(items[0].keys()) if isinstance(items, list) else type(items))\nprint(json.dumps(items[0], indent=1)[:800])\n",
+ "py_run": 159,
+ "turn": 348
+}

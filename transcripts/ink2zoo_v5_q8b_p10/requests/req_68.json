@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import os, json\nwd = \".\"\nprint(os.listdir(wd))\nprint(\"edited:\", os.listdir(\"edited\") if os.path.isdir(\"edited\") else None)\nprint(open(\".kq\").read()[:2000] if os.path.exists(\".kq\") else \"no .kq\")\n",
+ "py_run": 67,
+ "turn": 326
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Look at one full group: all rows with the same group_id\nimport json\nfrom collections import Counter\n\nPATH = \"$WSP_ROOT/wsp/practice/practice.jsonl\"\nrows = []\nwith open(PATH) as f:\n    for line in f:\n        line = line.strip()\n        if not line: continue\n        rows.append(json.loads(line))\n\ngid = \"186725273545a0b0faf865fd\"\ngroup = [r for r in rows if r[\"group_id\"]==gid]\nprint(f\"group {gid}: {len(group)} rows\")\nprint(\"languages in group:\", [r[\"language\"] for r in group])\nprint(\"views in group:\", sorted(set(r[\"view\"] for r in group)))\nprint()\n\nfor r in group:\n    if r[\"view\"]==\"base\":\n        print(\"PROMPT (base, lang={})\".format(r[\"language\"]))\n        print(json.dumps(r[\"prompt\"], indent=1, ensure_ascii=False)[:3000])\n        print()\n        print(\"GOLD RESPONSE:\")\n        print(json.dumps(json.loads(r[\"gold_response\"]), indent=1, ensure_ascii=False)[:2000])\n        break\n",
+ "py_run": 9,
+ "turn": 17
+}

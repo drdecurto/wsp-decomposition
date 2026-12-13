@@ -1,0 +1,10 @@
+Output of your code (Python run 76 of 300, 0.6 s):
+Traceback (most recent call last):
+  File "$WSP_ROOT/wsp/h/kernel_server.py", line 82, in run_cell
+    exec(compile(tree, "<cell>", "exec"), G)
+  File "<cell>", line 22, in <module>
+  File "<cell>", line 21, in sel
+ValueError: all the input arrays must have same number of dimensions, but the array at index 0 has 1 dimension(s) and the array at index 2 has 2 dimension(s)
+
+
+[forward passes used: 5 of 10; Python runs used: 76 of 300]

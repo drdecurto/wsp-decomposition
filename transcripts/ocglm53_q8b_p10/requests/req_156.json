@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Summarize probe design + look at gold answer values: how often non-integer rationals, sizes, digit lengths\nimport json, collections, re\nfrom fractions import Fraction\nP='$WSP_ROOT/wsp/practice/practice.jsonl'\nW='$WSP_ROOT/wsp/runs/ocglm53_q8b_p10/work'\nrows=[json.loads(l) for l in open(P)]\n# gold answer stats\ncnt=collections.Counter(); fracinfo=[]\nfor r in rows:\n    g=json.loads(r['gold_response'])\n    if g['status']!='solved': continue\n    for k,v in g['answer'].items():\n        s=str(v)\n        if re.fullmatch(r'-?\\d+', s): cnt['integer']+=1\n        elif re.fullmatch(r'-?\\d+/\\d+', s):\n            f=Fraction(s); cnt['fraction']+=1\n            fracinfo.append((len(s), f.denominator, f.numerator, r['family'], s))\n        else: cnt['other:'+s[:10]]+=1\nprint(cnt.most_common())\nprint('fraction len stats:', collections.Counter(x[0] for x in fracinfo).most_common())\nprint('sample fracs:', [x[4] for x in fracinfo[:10]])\nprint('fraction count by family:', collections.Counter(x[3] for x in fracinfo))\n",
+ "py_run": 151,
+ "turn": 178
+}

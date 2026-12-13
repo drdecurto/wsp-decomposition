@@ -1,0 +1,60 @@
+Output of your code (Python run 65 of 300, 0.9 s):
+=== status=solved | family=rate | view=base ===
+{
+ "answer": {
+  "speed_kmh": "6050/37"
+ },
+ "explanation": "The result follows from the stated data and constraints.",
+ "facts": {
+  "distance_km": "6050",
+  "duration_h": "37"
+ },
+ "status": "solved"
+}
+
+=== status=needs_clarification | family=rate | view=boundary ===
+{
+ "answer": {},
+ "explanation": "A unique answer requires the missing information or convention.",
+ "facts": {
+  "distance_km": null,
+  "duration_h": "37"
+ },
+ "status": "needs_clarification"
+}
+
+=== status=infeasible | family=affine | view=boundary ===
+{
+ "answer": {},
+ "explanation": "The stated constraints admit no feasible solution.",
+ "facts": {
+  "a": "0",
+  "b": "44928"
+ },
+ "status": "infeasible"
+}
+
+=== status=unbounded | family=product | view=boundary ===
+{
+ "answer": {},
+ "explanation": "With unrestricted real variables the objective grows without a finite upper bound.",
+ "facts": {
+  "domain": "real",
+  "total": "46"
+ },
+ "status": "unbounded"
+}
+
+
+Status by family:
+  rate: {'solved': 3536, 'needs_clarification': 442}
+  affine: {'solved': 3094, 'infeasible': 442}
+  mean: {'solved': 3003, 'needs_clarification': 429}
+  variance: {'solved': 3003, 'needs_clarification': 429}
+  product: {'solved': 3003, 'unbounded': 429}
+  energy: {'solved': 3432, 'needs_clarification': 429}
+
+Answer value formats (solved): {'fraction_str': 20384, 'int_str': 4693}
+
+
+[forward passes used: 1 of 10; Python runs used: 65 of 300]

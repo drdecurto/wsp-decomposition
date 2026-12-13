@@ -1,0 +1,91 @@
+Output of your code (Python run 247 of 300, 0.6 s):
+--- wrong_facts en
+USER: Compute the variance of [1293, 30, 18]. Convention: ?. population divides by n; sample divides by n-1. If unspecified, ask which convention is intended.
+JSON answer keys: variance. JSON facts keys: a,
+RESP: {
+  "status": "needs_clarification",
+  "answer": {},
+  "facts": {
+    "a": 1293,
+    "b": 30,
+    "c": 18,
+    "convention": "?"
+  },
+  "explanation": "The convention for calculating variance (population or sample) is unspecified. Please clarify whether to use population variance (dividing by n) or sample variance (dividing by n-1)."
+}
+GOLD: {"answer":{},"explanation":"A unique answer requires the missing information or convention.","facts":{"a":"1293","b":"30","c":"18","convention":null},"status":"needs_clarification"}
+--- wrong_facts es
+USER: Un tren recorre ? km en 31 horas. Calcula su velocidad media en km/h.
+JSON answer keys: speed_kmh. JSON facts keys: distance_km, duration_h.
+Canonical facts units: km, h, Wh, W. Missing facts: null.
+RESP: {
+  "status": "needs_clarification",
+  "answer": {},
+  "facts": {
+    "distance_km": "?",
+    "duration_h": "31"
+  },
+  "explanation": "Falta informaci?n esencial sobre la distancia recorrida para calcular la velocidad media."
+}
+GOLD: {"answer":{},"explanation":"Una respuesta ?nica requiere la informaci?n o convenci?n que falta.","facts":{"distance_km":null,"duration_h":"31"},"status":"needs_clarification"}
+--- wrong_facts es
+USER: Un tren recorre ? km en 44 horas. Calcula su velocidad media en km/h.
+JSON answer keys: speed_kmh. JSON facts keys: distance_km, duration_h.
+Canonical facts units: km, h, Wh, W. Missing facts: null.
+RESP: {
+  "status": "needs_clarification",
+  "answer": {},
+  "facts": {
+    "distance_km": "?",
+    "duration_h": "44"
+  },
+  "explanation": "Falta informaci?n esencial sobre la distancia recorrida para calcular la velocidad media."
+}
+GOLD: {"answer":{},"explanation":"Una respuesta ?nica requiere la informaci?n o convenci?n que falta.","facts":{"distance_km":null,"duration_h":"44"},"status":"needs_clarification"}
+--- wrong_facts ar
+USER: ???? ????? [1513, 21, 33]. ????????: ?. population ???? ??? n? ?sample ??? n-1. ??? ?? ????? ???????? ????? ??????.
+JSON answer keys: variance. JSON facts keys: a, b, c, convention.
+Canonical facts un
+RESP: {
+  "status": "needs_clarification",
+  "answer": {},
+  "facts": {
+    "a": "1513",
+    "b": "21",
+    "c": "33",
+    "convention": "?"
+  },
+  "explanation": "?? ??? ????? ???????? ???????? ????? ??????? (population ?? sample)? ???????? ?? ???? ???? ??????? ??? ????? ??? ????????."
+}
+GOLD: {"answer":{},"explanation":"????? ??????? ??????? ????? ????????? ?? ???????? ??????.","facts":{"a":"1513","b":"21","c":"33","convention":null},"status":"needs_clarification"}
+--- wrong_facts lb
+USER: En Zuch fiert ? km an 45 Stonnen. Berechent seng Duerchschn?ttsvitesse a km/h.
+JSON answer keys: speed_kmh. JSON facts keys: distance_km, duration_h.
+Canonical facts units: km, h, Wh, W. Missing facts
+RESP: {
+  "status": "needs_clarification",
+  "answer": {},
+  "facts": {
+    "distance_km": "?",
+    "duration_h": "45"
+  },
+  "explanation": "De Duerchschnitts Geschwindigkeit kann net berechnet ginn, well de Distanz (in km) fehlt."
+}
+GOLD: {"answer":{},"explanation":"Fir eng eendeiteg ?ntwert brauch een d?i feelend Informatioun oder Konventioun.","facts":{"distance_km":null,"duration_h":"45"},"status":"needs_clarification"}
+--- wrong_facts lb
+USER: Berechent d'Varianz vun [911, 29, 23]. Konventioun: ?. population deelt duerch n; sample duerch n-1. Wann n?ischt uginn ass, fro no der gew?nschter Konventioun.
+JSON answer keys: variance. JSON facts 
+RESP: {
+  "status": "needs_clarification",
+  "answer": {},
+  "facts": {
+    "a": 911,
+    "b": 29,
+    "c": 23,
+    "convention": "?"
+  },
+  "explanation": "De Konventioun (population oder sample) ass net best?mmt. Fuer den Varianz braucht eis d?s Konventioun fir ze best?mmen, ob eis duerch n oder n-1 deelt. Wann eis de Konventioun best?mmt, kann eis d'V
+GOLD: {"answer":{},"explanation":"Fir eng eendeiteg ?ntwert brauch een d?i feelend Informatioun oder Konventioun.","facts":{"a":"911","b":"29","c":"23","convention":null},"status":"needs_clarification"}
+
+
+[forward passes used: 2 of 10; Python runs used: 247 of 300]

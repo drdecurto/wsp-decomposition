@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "{\n  \"model.layers.39.self_attn.q_proj.weight\": {\n    \"rank\": 16,\n    \"norm\": 0.8732622265815735,\n    \"relative\": 0.007827878929674625\n  },\n  \"model.layers.39.self_attn.k_proj.weight\": {\n    \"rank\": 16,\n    \"norm\": 0.25152185559272766,\n    \"relative\": 0.005076979286968708\n  },\n  \"model.layers.39.self_attn.v_proj.weight\": {\n    \"rank\": 16,\n    \"norm\": 0.2434641271829605,\n    \"relative\": 0.003966163378208876\n  },\n  \"model.layers.39.self_attn.o_proj.weight\": {\n    \"rank\": 16,\n    \"norm\": 0.7669152021408081,\n    \"relative\": 0.006568881217390299\n  },\n  \"model.layers.39.mlp.gate_proj.weight\": {\n    \"rank\": 16,\n    \"norm\": 1.8672714233398438,\n    \"relative\": 0.008147310465574265\n  },\n  \"model.layers.39.mlp.up_proj.weight\": {\n    \"rank\": 16,\n    \"norm\": 1.515465259552002,\n    \"relative\": 0.006251144222915173\n  },\n  \"model.layers.39.mlp.down_proj.weight\": {\n    \"rank\": 16,\n    \"norm\": 0.9674995541572571,\n    \"relative\": 0.004455985501408577\n  }\n}\nsaved 7\n",
+ "seconds": 11.1
+}

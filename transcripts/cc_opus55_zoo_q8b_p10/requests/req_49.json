@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: h36 is post-final-norm; true ex-status gap ~ -90 and pre-norm residual rms (~L34 rms) is large, explaining under-dosing\nh=torch.tensor(h36[:256]); z=h@Wu.T\nprint('top1',pd.Series([tok.decode([i]) for i in z.argmax(1).tolist()]).value_counts().head(3).to_dict())\ngap=z[:,327]-z[:,2829]; print('true gap ex-status mean',gap.mean().item(),'min',gap.min().item())\nfor c in [9217,68053]: print(tok.decode([c]), (z[:,c]-z[:,2829]).mean().item())\nfor l in [30,32,34]:\n    hl=np.load(f'fwd_3/hidden_L{l}.npy')[:256]; print('L',l,'rms',np.sqrt((hl**2).mean(1)).mean().round(2))\n",
+ "py_run": 45,
+ "turn": 49
+}

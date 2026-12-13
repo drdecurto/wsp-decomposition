@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import os, sys\nprint(\"cwd:\", os.getcwd())\n# find work path\nfor root, dirs, files in os.walk(\"$WSP_ROOT\") :\n    if \"ink_v5_q8b_p10\" in root:\n        print(\"found:\", root)\n        break\n",
+ "py_run": 94,
+ "turn": 122
+}

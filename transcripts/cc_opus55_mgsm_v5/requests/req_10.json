@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: model mostly reasons in the problem language; responses in English (low non-ASCII share) may be more accurate/shorter.\ndef nonascii(s):\n    s=re.sub(r'[\\d\\s\\W_]','',s)\n    return sum(ord(c)>127 for c in s)/max(1,len(s))\ndf['na']=df.response.map(nonascii)\ndf['eng']=df.na<0.2\nprint(df.groupby('language').agg(acc=('correct','mean'),eng=('eng','mean'),tok=('completion_tokens','mean')).round(2).T.to_string())\nprint(df[df.language.isin(['sw'])].response.head(3).map(lambda s:s[:200]).tolist())\n",
+ "py_run": 9,
+ "turn": 10
+}

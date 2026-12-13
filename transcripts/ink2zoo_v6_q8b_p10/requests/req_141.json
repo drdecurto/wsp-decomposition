@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json\nfrom collections import Counter\n# Load gold for the 100 problems in gen_2, analyze failure answer formats\nids = [json.loads(l)['id'] for l in open('gen_2_original.jsonl')]\ngold = {}\nwith open('$WSP_ROOT/wsp/practice_v2/practice.jsonl') as f:\n    for line in f:\n        d = json.loads(line)\n        if d['id'] in set(ids):\n            gold[d['id']] = d\nprint(len(gold))\nprint(list(gold[ids[0]].keys()))\n",
+ "py_run": 139,
+ "turn": 167
+}

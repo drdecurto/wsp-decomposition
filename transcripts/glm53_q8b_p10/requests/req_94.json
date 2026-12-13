@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json, collections, re\n\nW = \"$WSP_ROOT/wsp/runs/glm53_q8b_p10/work\"\nrows = [json.loads(l) for l in open(W + \"/gen_1.jsonl\")]\n\n# find rows where response is very long (indicating looping)\nlong_rows = [r for r in rows if len(r[\"response\"]) > 3000]\nprint(f\"long responses (>3000 chars): {len(long_rows)}\")\nfor r in long_rows[:3]:\n    print(f\"family={r['family']} view={r['view']} lang={r['language']}\")\n    print(f\"failure={r.get('failure')}\")\n    print(f\"finish_reason: {r.get('finish_reason')}\")\n    print(f\"response: {r['response'][:400]}\")\n    print()\n",
+ "py_run": 91,
+ "turn": 151
+}

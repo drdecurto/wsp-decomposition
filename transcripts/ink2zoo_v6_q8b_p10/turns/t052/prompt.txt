@@ -1,0 +1,25 @@
+Output of your code (Python run 43 of 300, 53.7 s):
+layer 0
+layer 5
+layer 10
+layer 15
+layer 20
+layer 25
+layer 30
+TOP 12 by consensus (sum) norm:
+35.mlp.gate_proj sum 7.749 avg_single 1.321
+35.mlp.up_proj sum 7.21 avg_single 1.234
+34.mlp.up_proj sum 7.088 avg_single 1.218
+30.mlp.gate_proj sum 6.987 avg_single 1.448
+34.mlp.gate_proj sum 6.972 avg_single 1.247
+22.mlp.gate_proj sum 6.832 avg_single 1.204
+29.mlp.gate_proj sum 6.592 avg_single 1.392
+25.mlp.gate_proj sum 6.392 avg_single 1.184
+32.mlp.gate_proj sum 6.31 avg_single 1.219
+23.mlp.gate_proj sum 6.292 avg_single 1.152
+28.mlp.gate_proj sum 6.151 avg_single 1.224
+24.mlp.gate_proj sum 6.099 avg_single 1.148
+total consensus norm 52.093
+
+
+[forward passes used: 1 of 10; Python runs used: 43 of 300]

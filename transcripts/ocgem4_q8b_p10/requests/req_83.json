@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: Look at the token sequence of EVERY SINGLE ONE of the 512 responses in gen1:\n# 459 + 42 + 7 + 4 = 512!\n# Literally 512 out of 512 responses start with the exact tokens:\n#   pos 0: `{\\n`\n#   pos 1: `  `\n#   pos 2: `\"`\n#   pos 3: `status`\n#   pos 4: `\":`\n#   pos 5: ` \"`\n#   pos 6..: `solved` / `needs_clarification` / `unbounded` / `infeasible`\n# And what comes right after `\"status\": \"...\",\\n  \"`?\n# Let's check the token after `\"status\": \"...\",\\n  \"` across all 512 responses!\n\nsecond_key_toks = Counter()\nthird_key_toks = Counter()\nfor r in gen1:\n    try:\n        obj = json.loads(r[\"response\"])\n        ks = list(obj.keys())\n        second_key_toks[ks[1] if len(ks) > 1 else None] += 1\n        third_key_toks[ks[2] if len(ks) > 2 else None] += 1\n    except:\n        pass\nprint(\"Second key:\", second_key_toks)\nprint(\"Third key :\", third_key_toks)\n",
+ "py_run": 82,
+ "turn": 87
+}

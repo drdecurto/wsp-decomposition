@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json\n# what was the source of the mean_deltas? Look at consensus files: v4 vs consensus\nimport numpy as np\nfor f in ['v4_meannorms.npy','consensus_meannorms.npy','consensus_sumnorms.npy','v4_sumnorms.npy']:\n    try:\n        a = np.load(f, allow_pickle=True)\n        print(f, a.shape if hasattr(a,'shape') else type(a))\n    except Exception as e: print(f, 'ERR', e)\n",
+ "py_run": 150,
+ "turn": 178
+}

@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "special ids 151645 151643 [151645, 198]\ncompletion token strings ['{\"', 'answer', '\":{\"', 'maximum', '\":\"', '2', '1', '7', '7', '5', '9', '7', '5', '6', '\",\"', 'x', '\":\"', '7', '5', '8']\nn diff counts Counter({5: 252})\nsuffix tokens [151645, 198] ['<|im_end|>', '?']\n                mean  median  count\nkind family                        \nbase affine   -0.056  -0.044     20\n     energy   -0.071  -0.064     21\n     mean     -0.063  -0.059     22\n     product  -0.100  -0.099     19\n     rate     -0.035  -0.032     21\n     variance -0.108  -0.105     21\ngold affine   -2.925  -2.905     21\n     energy   -3.033  -3.017     21\n     mean     -2.884  -2.759     22\n     product  -3.029  -2.966     21\n     rate     -3.081  -3.084     21\n     variance -2.752  -2.643     22\npaired gold/base mean -2.9476378 -0.07193877 gold preferred 0.0\nTraceback (most recent call last):\n  File \"$WSP_ROOT/wsp/h/kernel_server.py\", line 160, in run_cell\n    exec(compile(tree, \"<cell>\", \"exec\"), G)\n  File \"<cell>\", line 29, in <module>\nTypeError: 'numpy.float32' object is not iterable\n",
+ "seconds": 0.9
+}

@@ -1,0 +1,8 @@
+Output of your code (Python run 127 of 300, 0.6 s):
+edited base acc 23 / 416 = 0.0553
+invalid tails Counter({'}}}': 102, '"}}': 12})
+repair categories {'repaired_but_wrong': 98, 'still_invalid': 13, 'repaired_correct': 3}
+acc after brace repair 0.0625
+
+
+[forward passes used: 9 of 10; Python runs used: 127 of 300]

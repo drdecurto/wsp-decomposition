@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: 'edited' dir and .kq hold previous edit attempts; gen_3/gen_4 may be edited-model generations.\nimport os, json\nW='$WSP_ROOT/wsp/runs/ocglm53_q8b_p10/work'\nprint('.kq:', open(W+'/.kq').read()[:2000])\nprint('edited dir:', os.listdir(W+'/edited')[:20])\ned=W+'/edited'\nfor f in os.listdir(ed):\n    p=os.path.join(ed,f)\n    print(f, os.path.getsize(p) if os.path.isfile(p) else 'dir')\nprint('gen1_responses.json:', open(W+'/gen1_responses.json').read()[:300])\n",
+ "py_run": 108,
+ "turn": 123
+}

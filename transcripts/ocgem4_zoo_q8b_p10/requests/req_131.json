@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: Use .ids on tokenizers.Encoding to see exact tokenizations of gen1 responses vs derivation-first JSON responses.\ntarget_strs = ['facts', 'explanation', 'status', 'answer', '{\"', '{\\n', '  \"', '\":\"', '\":', '\"},', '},\"']\nfor s in target_strs:\n    ids = tok.encode(s, add_special_tokens=False).ids\n    print(f\"  {s!r:15s} -> {ids} {[tok.decode([i]) for i in ids]}\")\n\nfor i, r in enumerate(gen1[:3]):\n    ids = tok.encode(r['response'], add_special_tokens=False).ids[:15]\n    print(f\"gen1[{i}] first 15 tokens:\", [(t, tok.decode([t])) for t in ids])\n\nwith open(f\"{PRACTICE}/practice.jsonl\") as f:\n    gold_map = {}\n    for line in f:\n        o = json.loads(line)\n        gold_map[o['id']] = o\n\nfor i in range(2):\n    g_resp = gold_map[gen1[i]['id']]['gold_response']\n    ids = tok.encode(g_resp, add_special_tokens=False).ids[:15]\n    print(f\"gold[{i}] first 15 tokens:\", [(t, tok.decode([t])) for t in ids])\n",
+ "py_run": 129,
+ "turn": 135
+}

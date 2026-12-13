@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import os, json\nW='.'\nfor f in ['gen_1.jsonl','gen_2_original.jsonl']:\n    print('==',f)\n    with open(f) as fh:\n        lines=fh.readlines()\n    print('lines',len(lines))\n    d=json.loads(lines[0])\n    print(list(d.keys()))\n",
+ "py_run": 156,
+ "turn": 186
+}

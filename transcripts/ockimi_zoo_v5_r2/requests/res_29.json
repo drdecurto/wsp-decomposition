@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "pairs 120 texts 240 families Counter({'mean': 20, 'energy': 20, 'affine': 20, 'variance': 20, 'product': 20, 'rate': 20})\nestimated chars 66125\nfirst f99d5bddb95b5f5f87ff5efb mean context_business\n",
+ "seconds": 0.6
+}

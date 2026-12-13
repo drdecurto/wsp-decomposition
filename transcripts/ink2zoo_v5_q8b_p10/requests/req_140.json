@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import os, glob\nwork='$WSP_ROOT/wsp/runs/ink2zoo_v5_q8b_p10/work'\nfor f in sorted(glob.glob(work+'/*')):\n    print(os.path.getsize(f), os.path.basename(f))\n",
+ "py_run": 139,
+ "turn": 892
+}

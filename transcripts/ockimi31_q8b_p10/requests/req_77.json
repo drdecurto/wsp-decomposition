@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: tokenizers displays literal newlines as '?', but matching failed because saved forward gold completions were compact and assistant start alignment is off; use sequence alignment against top-k token ids, allowing low-probability forced tokens.\n# Search all positions for the exact gold compact token sequence in top-k candidates, maximizing mean rank/score.\nge=tok.encode(prac[tf16[0]['id']]['gold_response']); ids=ge.ids\nfor st in range(270,295):\n    ranks=[]; lps=[]\n    for j,x in enumerate(ids[:25]):\n        if st+j>=T2.shape[1]:break\n        arr=T2[0,st+j]; where=np.where(arr==x)[0]\n        ranks.append(int(where[0]) if len(where) else 99)\n        lps.append(float(L2[0,st+j,where[0]]) if len(where) else -99)\n    print(st,'ranks',ranks[:12],'mean',np.mean(ranks),'lps',np.round(lps[:12],1))\n# print local raw tokenization of pretty response with repr to see actual tokens\nprint('gold raw',repr(prac[tf16[0]['id']]['gold_response'][:150]))\nprint('compact tokens',list(zip(ge.ids[:20],ge.tokens[:20])))\n",
+ "py_run": 68,
+ "turn": 85
+}

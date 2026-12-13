@@ -1,0 +1,18 @@
+Output of your code (Python run 67 of 300, 0.9 s):
+=== solved-expected rows (60 per family): variant x family ===
+fam        A                      B                      C                      D                     
+affine     ok 7 {'exact': 7, 'apprx': 3} {'dec': 7, 'frac': 2, 'int': 1} ok 8 {'exact': 8, 'apprx': 2} {'dec': 7, 'frac': 2, 'int': 1} ok10 {'exact': 10} {'frac': 7, 'dec': 3} ok10 {'exact': 10} {'frac': 9, 'int': 1}
+energy     ok 0 {} {'dec': 5, 'int': 3, 'empty': 1, 'frac': 1} ok 4 {'exact': 4, 'apprx': 2} {'dec': 7, 'int': 3} ok 0 {} {'frac': 10}   ok 5 {'exact': 5, 'apprx': 1} {'frac': 6, 'dec': 1, 'int': 3}
+mean       ok 0 {} {'empty': 2, 'dec': 6, 'int': 2} ok 1 {'exact': 1, 'apprx': 7} {'dec': 9, 'empty': 1} ok 0 {} {'empty': 2, 'frac': 8} ok 7 {'exact': 7} {'frac': 8, 'dec': 1, 'empty': 1}
+product    ok 0 {} {'dec': 4, 'int': 6} ok 1 {} {'empty': 1, 'frac': 2, 'int': 4, 'dec': 3} ok 0 {} {'frac': 9, 'empty': 1} ok 0 {} {'int': 5, 'frac': 4, 'dec': 1}
+rate       ok 2 {'exact': 2, 'apprx': 5} {'dec': 7, 'frac': 2, 'int': 1} ok 2 {'exact': 2, 'apprx': 6} {'dec': 9, 'frac': 1} ok 5 {'exact': 5} {'frac': 9, 'dec': 1} ok 7 {'exact': 7} {'frac': 10}
+variance   ok 0 {} {'dec': 8, 'empty': 2} ok 0 {'apprx': 2} {'dec': 8, 'int': 2} ok 0 {} {'frac': 10}   ok 3 {'exact': 3} {'frac': 10}
+
+=== value-right (exact+apprx) by variant ===
+A value-right {'affine': 10, 'energy': 0, 'mean': 0, 'product': 0, 'rate': 7, 'variance': 0} sum 17 | ok {'affine': 7, 'energy': 0, 'mean': 0, 'product': 0, 'rate': 2, 'variance': 0} sum 9
+B value-right {'affine': 10, 'energy': 6, 'mean': 8, 'product': 0, 'rate': 8, 'variance': 2} sum 34 | ok {'affine': 8, 'energy': 4, 'mean': 1, 'product': 1, 'rate': 2, 'variance': 0} sum 16
+C value-right {'affine': 10, 'energy': 0, 'mean': 0, 'product': 0, 'rate': 5, 'variance': 0} sum 15 | ok {'affine': 10, 'energy': 0, 'mean': 0, 'product': 0, 'rate': 5, 'variance': 0} sum 15
+D value-right {'affine': 10, 'energy': 6, 'mean': 7, 'product': 0, 'rate': 7, 'variance': 3} sum 33 | ok {'affine': 10, 'energy': 5, 'mean': 7, 'product': 0, 'rate': 7, 'variance': 3} sum 32
+
+
+[forward passes used: 3 of 10; Python runs used: 67 of 300]

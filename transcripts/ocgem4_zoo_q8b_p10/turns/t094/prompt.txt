@@ -1,0 +1,14 @@
+Output of your code (Python run 87 of 300, 0.6 s):
+gen_1 total: 512, correct: 66 (0.129)
+Failures: {}
+  base              :   8/ 64 (0.125)
+  boundary          :  11/ 64 (0.172)
+  context_academic  :   7/ 64 (0.109)
+  context_business  :   5/ 64 (0.078)
+  counterfactual    :   7/ 64 (0.109)
+  distractor        :   9/ 64 (0.141)
+  expansion         :  11/ 64 (0.172)
+  paraphrase        :   8/ 64 (0.125)
+
+
+[forward passes used: 1 of 10; Python runs used: 87 of 300]

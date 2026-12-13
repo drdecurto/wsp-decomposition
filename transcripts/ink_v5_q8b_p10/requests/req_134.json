@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import os\nedited_dir = \"$WSP_ROOT/wsp/runs/ink_v5_q8b_p10/work/edited\"\nfor f in os.listdir(edited_dir):\n    os.remove(os.path.join(edited_dir, f))\nprint(\"submitted empty edit; edited contents:\", os.listdir(edited_dir))\n",
+ "py_run": 115,
+ "turn": 148
+}

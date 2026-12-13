@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Inspect the exact prior attribution method and tensor layouts; avoid repeating the orientation/pooling mistakes.\nimport os, json, numpy as np\nfor i in range(31,46):\n    p=f'.kq/code_{i}.py'\n    if os.path.exists(p):\n        s=open(p).read()\n        print('\\n### CODE',i,'\\n',s[:8500])\n        o=f'.kq/out_{i}.json'\n        if os.path.exists(o): print('OUT',open(o).read()[:1000])\nfor d in ['fwd_2','fwd_5','fwd_6']:\n    print('\\n',d,open(d+'/meta.json').read()[:3000])\n    for f in ['token_logprobs.npy','topk_ids.npy','mlp_act_L35.npy','hidden_L36.npy']:\n        p=d+'/'+f\n        if os.path.exists(p):\n            x=np.load(p,mmap_mode='r'); print(f,x.shape,x.dtype)\n",
+ "py_run": 50,
+ "turn": 66
+}

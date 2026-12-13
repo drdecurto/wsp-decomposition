@@ -1,0 +1,26 @@
+Output of your code (Python run 29 of 300, 0.3 s):
+n paired: 440  delta +0.0023 SE 0.0039
+BY FAMILY:
+  energy           n=117 orig=0.017 ed=0.017 d=+0.000
+  affine           n= 86 orig=0.547 ed=0.547 d=+0.000
+  mean             n= 65 orig=0.000 ed=0.000 d=+0.000
+  rate             n= 55 orig=0.382 ed=0.382 d=+0.000
+  variance         n= 39 orig=0.000 ed=0.000 d=+0.000
+  product          n= 38 orig=0.000 ed=0.000 d=+0.000
+  workrate         n= 14 orig=0.000 ed=0.000 d=+0.000
+  rectangle        n= 13 orig=0.769 ed=0.846 d=+0.077
+  system           n= 13 orig=0.846 ed=0.846 d=+0.000
+BY VIEW:
+  base             n= 90 orig=0.344 ed=0.356 d=+0.011
+  paraphrase       n= 50 orig=0.140 ed=0.140 d=+0.000
+  distractor       n= 50 orig=0.180 ed=0.180 d=+0.000
+  context_academic n= 50 orig=0.220 ed=0.240 d=+0.020
+  context_business n= 50 orig=0.160 ed=0.160 d=+0.000
+  expansion        n= 50 orig=0.160 ed=0.160 d=+0.000
+  boundary         n= 50 orig=0.240 ed=0.240 d=+0.000
+  counterfactual   n= 50 orig=0.100 ed=0.080 d=-0.020
+fail orig: {'wrong_answer': 273, None: 91, 'wrong_status': 24, 'cut_at_max_tokens': 7, 'invalid_json': 5, 'wrong_facts': 40}
+fail ed  : {'wrong_answer': 274, None: 92, 'wrong_status': 25, 'invalid_json': 4, 'wrong_facts': 38, 'cut_at_max_tokens': 6, 'wrong_schema': 1}
+
+
+[forward passes used: 4 of 10; Python runs used: 29 of 300]

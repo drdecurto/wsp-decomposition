@@ -1,0 +1,234 @@
+{
+ "ok": true,
+ "summary": {
+  "type": "sweep",
+  "pass": 3,
+  "edited_tensors": [
+   "model.layers.0.mlp.gate_proj.weight",
+   "model.layers.1.mlp.gate_proj.weight",
+   "model.layers.10.mlp.gate_proj.weight",
+   "model.layers.11.mlp.gate_proj.weight",
+   "model.layers.12.mlp.gate_proj.weight",
+   "model.layers.13.mlp.gate_proj.weight",
+   "model.layers.14.mlp.gate_proj.weight",
+   "model.layers.15.mlp.gate_proj.weight",
+   "model.layers.16.mlp.gate_proj.weight",
+   "model.layers.17.mlp.gate_proj.weight",
+   "model.layers.18.mlp.gate_proj.weight",
+   "model.layers.19.mlp.gate_proj.weight",
+   "model.layers.2.mlp.gate_proj.weight",
+   "model.layers.20.mlp.gate_proj.weight",
+   "model.layers.21.mlp.gate_proj.weight",
+   "model.layers.22.mlp.gate_proj.weight",
+   "model.layers.23.mlp.gate_proj.weight",
+   "model.layers.24.mlp.gate_proj.weight",
+   "model.layers.25.mlp.gate_proj.weight",
+   "model.layers.26.mlp.gate_proj.weight",
+   "model.layers.27.mlp.gate_proj.weight",
+   "model.layers.28.mlp.gate_proj.weight",
+   "model.layers.29.mlp.gate_proj.weight",
+   "model.layers.3.mlp.gate_proj.weight",
+   "model.layers.30.mlp.gate_proj.weight",
+   "model.layers.31.mlp.gate_proj.weight",
+   "model.layers.32.mlp.gate_proj.weight",
+   "model.layers.33.mlp.gate_proj.weight",
+   "model.layers.34.mlp.gate_proj.weight",
+   "model.layers.35.mlp.gate_proj.weight",
+   "model.layers.4.mlp.gate_proj.weight",
+   "model.layers.5.mlp.gate_proj.weight",
+   "model.layers.6.mlp.gate_proj.weight",
+   "model.layers.7.mlp.gate_proj.weight",
+   "model.layers.8.mlp.gate_proj.weight",
+   "model.layers.9.mlp.gate_proj.weight"
+  ],
+  "original": {
+   "n": 128,
+   "accuracy": 0.0625,
+   "standard_error": 0.0214,
+   "by_language": {
+    "ar": 0.0,
+    "ca": 0.0,
+    "de": 0.091,
+    "en": 0.0,
+    "es": 0.077,
+    "eu": 0.0,
+    "fr": 0.0,
+    "it": 0.111,
+    "lb": 0.0,
+    "pt": 0.0,
+    "ru": 0.125,
+    "zh-cn": 0.25,
+    "zh-tw": 0.154
+   },
+   "by_view": {
+    "base": 0.071,
+    "boundary": 0.133,
+    "context_academic": 0.0,
+    "context_business": 0.0,
+    "counterfactual": 0.071,
+    "distractor": 0.059,
+    "expansion": 0.133,
+    "paraphrase": 0.067
+   },
+   "mean_completion_tokens": 181.3,
+   "share_cut_at_max_tokens": 0.0234,
+   "failures": {
+    "wrong_answer": 93,
+    "wrong_facts": 16,
+    "wrong_status": 7,
+    "cut_at_max_tokens": 3,
+    "invalid_json": 1
+   },
+   "file": "$WSP_ROOT/wsp/runs/ockimi_delzoo_v5/work/gen_3_original.jsonl"
+  },
+  "strengths": {
+   "-1": {
+    "accuracy": 0.0625,
+    "failures": {
+     "wrong_answer": 92,
+     "wrong_facts": 16,
+     "cut_at_max_tokens": 4,
+     "wrong_status": 7,
+     "invalid_json": 1
+    },
+    "mean_completion_tokens": 181.8,
+    "by_view": {
+     "base": 0.071,
+     "boundary": 0.133,
+     "context_academic": 0.0,
+     "context_business": 0.0,
+     "counterfactual": 0.071,
+     "distractor": 0.059,
+     "expansion": 0.133,
+     "paraphrase": 0.067
+    },
+    "paired": {
+     "n": 128,
+     "difference_edited_minus_original": 0.0,
+     "standard_error": 0.0,
+     "wrong_to_right": 0,
+     "right_to_wrong": 0
+    },
+    "file": "$WSP_ROOT/wsp/runs/ockimi_delzoo_v5/work/gen_3_s-1.jsonl"
+   },
+   "0.5": {
+    "accuracy": 0.0625,
+    "failures": {
+     "wrong_answer": 93,
+     "wrong_facts": 16,
+     "wrong_status": 7,
+     "cut_at_max_tokens": 3,
+     "invalid_json": 1
+    },
+    "mean_completion_tokens": 179.1,
+    "by_view": {
+     "base": 0.071,
+     "boundary": 0.133,
+     "context_academic": 0.0,
+     "context_business": 0.0,
+     "counterfactual": 0.071,
+     "distractor": 0.059,
+     "expansion": 0.133,
+     "paraphrase": 0.067
+    },
+    "paired": {
+     "n": 128,
+     "difference_edited_minus_original": 0.0,
+     "standard_error": 0.0,
+     "wrong_to_right": 0,
+     "right_to_wrong": 0
+    },
+    "file": "$WSP_ROOT/wsp/runs/ockimi_delzoo_v5/work/gen_3_s0.5.jsonl"
+   },
+   "1": {
+    "accuracy": 0.0625,
+    "failures": {
+     "wrong_answer": 93,
+     "wrong_facts": 16,
+     "wrong_status": 7,
+     "cut_at_max_tokens": 3,
+     "invalid_json": 1
+    },
+    "mean_completion_tokens": 179.0,
+    "by_view": {
+     "base": 0.071,
+     "boundary": 0.133,
+     "context_academic": 0.0,
+     "context_business": 0.0,
+     "counterfactual": 0.071,
+     "distractor": 0.059,
+     "expansion": 0.133,
+     "paraphrase": 0.067
+    },
+    "paired": {
+     "n": 128,
+     "difference_edited_minus_original": 0.0,
+     "standard_error": 0.0,
+     "wrong_to_right": 0,
+     "right_to_wrong": 0
+    },
+    "file": "$WSP_ROOT/wsp/runs/ockimi_delzoo_v5/work/gen_3_s1.jsonl"
+   },
+   "2": {
+    "accuracy": 0.0625,
+    "failures": {
+     "wrong_answer": 96,
+     "wrong_facts": 15,
+     "wrong_status": 7,
+     "invalid_json": 1,
+     "cut_at_max_tokens": 1
+    },
+    "mean_completion_tokens": 172.4,
+    "by_view": {
+     "base": 0.071,
+     "boundary": 0.133,
+     "context_academic": 0.0,
+     "context_business": 0.0,
+     "counterfactual": 0.071,
+     "distractor": 0.059,
+     "expansion": 0.133,
+     "paraphrase": 0.067
+    },
+    "paired": {
+     "n": 128,
+     "difference_edited_minus_original": 0.0,
+     "standard_error": 0.0,
+     "wrong_to_right": 0,
+     "right_to_wrong": 0
+    },
+    "file": "$WSP_ROOT/wsp/runs/ockimi_delzoo_v5/work/gen_3_s2.jsonl"
+   },
+   "4": {
+    "accuracy": 0.0625,
+    "failures": {
+     "wrong_answer": 97,
+     "wrong_facts": 13,
+     "wrong_status": 7,
+     "cut_at_max_tokens": 2,
+     "invalid_json": 1
+    },
+    "mean_completion_tokens": 174.2,
+    "by_view": {
+     "base": 0.071,
+     "boundary": 0.133,
+     "context_academic": 0.0,
+     "context_business": 0.0,
+     "counterfactual": 0.071,
+     "distractor": 0.059,
+     "expansion": 0.133,
+     "paraphrase": 0.067
+    },
+    "paired": {
+     "n": 128,
+     "difference_edited_minus_original": 0.0,
+     "standard_error": 0.0,
+     "wrong_to_right": 0,
+     "right_to_wrong": 0
+    },
+    "file": "$WSP_ROOT/wsp/runs/ockimi_delzoo_v5/work/gen_3_s4.jsonl"
+   }
+  }
+ },
+ "type": "forward",
+ "seconds": 428.0
+}

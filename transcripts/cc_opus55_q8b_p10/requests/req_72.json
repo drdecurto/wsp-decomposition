@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Read p(null) vs p('\"?') at decision positions, plain vs hint; status token probs\nimport numpy as np\nF='fwd_8'; meta=json.load(open(f'{F}/meta.json'))\ntki=np.load(f'{F}/topk_ids.npy'); tkl=np.load(f'{F}/topk_logprobs.npy')\nnt=meta['n_tokens']; last=np.array(nt)-1\nLI=tki[np.arange(len(nt)),last]; LL=tkl[np.arange(len(nt)),last]\nID=lambda s: tok.token_to_id(s)\ninull=ID('\u0120null'); iq=ID('\u0120\"?'); iqs=ID('\u0120\"'); ineeds=ID('needs'); isol=ID('solved')\nprint(inull,iq,iqs,ineeds,isol)\ndef p(i,t):\n    w=np.where(LI[i]==t)[0]; return float(np.exp(LL[i,w[0]])) if len(w) else 0.0\nkinds=np.array([r[0] for r in recs])\nfor k in ['miss','miss_hint','pres']:\n    ix=np.where(kinds==k)[0]\n    print(k, 'null %.3f  \"? %.3f  \" %.3f  top1null %.2f'%(np.mean([p(i,inull) for i in ix]),np.mean([p(i,iq) for i in ix]),np.mean([p(i,iqs) for i in ix]),np.mean([LI[i,0]==inull for i in ix])))\nfor k in ['stat_b','stat_s']:\n    ix=np.where(kinds==k)[0]\n    print(k,'needs %.3f solved %.3f'%(np.mean([p(i,ineeds) for i in ix]),np.mean([p(i,isol) for i in ix])))\n",
+ "py_run": 62,
+ "turn": 72
+}

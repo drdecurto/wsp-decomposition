@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "direction norms per comp [np.float32(4.730178), np.float32(4.4241867), np.float32(4.3135843), np.float32(4.4767094)]\ngain per beta vs comps [3.6401665210723877, 3.6551413536071777, 3.7811391353607178, 3.8336708545684814]\nbg selector score mean -0.01 p90 0.06 p99 0.64 max 1.27\nfwd7 neg score p90 0.01 p99 0.31 max 1.11\nsaved beta 3.5 delta norm 0.09409985691308975\n",
+ "seconds": 1.2
+}

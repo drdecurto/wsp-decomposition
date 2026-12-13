@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "render signature (msgs) comp signature <class 'str'>\nTraceback (most recent call last):\n  File \"$WSP_ROOT/wsp/h/kernel_server.py\", line 160, in run_cell\n    exec(compile(tree, \"<cell>\", \"exec\"), G)\n  File \"<cell>\", line 4, in <module>\n  File \"<cell>\", line 10, in render\nTypeError: string indices must be integers, not 'str'\n",
+ "seconds": 0.6
+}

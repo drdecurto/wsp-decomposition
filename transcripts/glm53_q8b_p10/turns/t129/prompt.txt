@@ -1,0 +1,23 @@
+Output of your code (Python run 79 of 300, 0.9 s):
+Categorization of wrong_answer failures:
+  wrong_value: 324
+  right_value_wrong_format: 2
+  parse_error: 0
+  missing_answer: 0
+
+Total wrong_answer failures: 326
+
+This means the model is computing WRONG VALUES, not just formatting wrong.
+The 'right value wrong format' cases (where model gets decimal approximation
+of correct fraction) are: 2
+
+Format comparison (sample of 100 wrong_answer cases):
+  gold_fraction: 110
+  gold_decimal: 0
+  gold_integer: 10
+  model_fraction: 2
+  model_decimal: 85
+  model_integer: 33
+
+
+[forward passes used: 1 of 10; Python runs used: 79 of 300]

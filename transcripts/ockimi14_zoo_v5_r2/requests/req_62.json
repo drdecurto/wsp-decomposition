@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: archived dose-response outputs can distinguish whether unit strength is the best-supported conservative choice or whether halving/dropping it is safer.\nimport os, glob, json\nfor p in sorted(glob.glob(work+'/gen_*.jsonl')):\n    try:\n        rows=[json.loads(x) for x in open(p)]\n        print(os.path.basename(p),len(rows),'correct',sum(r['correct'] for r in rows),'failures',dict(__import__('collections').Counter(r['failure'] for r in rows)))\n    except Exception as e: print(p,e)\nprint('\\nforward dirs', [os.path.basename(x) for x in glob.glob(work+'/fwd_*')])\n",
+ "py_run": 50,
+ "turn": 63
+}

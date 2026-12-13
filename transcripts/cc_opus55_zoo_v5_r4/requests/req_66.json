@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: at cut points, top-1 token distinguishes unit (' km' etc.) vs quote tokens; check alignment with labels and find the token sets\nF=f'{W}/fwd_8'\ntid=np.load(f'{F}/topk_ids.npy') if 'np' in dir() else None\nimport numpy as np, torch\ntid=np.load(f'{F}/topk_ids.npy'); tlp=np.load(f'{F}/topk_logprobs.npy'); A=np.load(f'{F}/mlp_act_L35.npy')\nprint(tid.shape,tlp.shape,A.shape)\nul=json.load(open(f'{W}/units_labels.json')); y=np.array([l[0] for l in ul])\nt1=tid[:,0] if tid.ndim==2 else tid[:,-1,0]\ndec=lambda i: tok.decode([int(i)])\nc1=collections.Counter(dec(t) for t in t1[y==1]); c0=collections.Counter(dec(t) for t in t1[y==0])\nprint('pos top1',c1.most_common(12)); print('neg top1',c0.most_common(12))\n",
+ "py_run": 54,
+ "turn": 68
+}

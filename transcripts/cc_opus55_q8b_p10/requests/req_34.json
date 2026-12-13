@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Look at remaining wrong_answer examples at s4: model answer vs gold\nGs=rd(f'{W}/gen_3_s4.jsonl')\nk=0\nfor g in Gs:\n    if g['failure']=='wrong_answer':\n        o=json.loads(g['response']); gold=json.loads(byid[g['id']]['gold_response'])\n        print(g['family'][:12],g['language'],g['view'][:6],'|',json.dumps(o['answer'])[:110],'| gold',json.dumps(gold['answer'])[:110])\n        k+=1\n        if k>=18: break\n",
+ "py_run": 30,
+ "turn": 34
+}

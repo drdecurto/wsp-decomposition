@@ -1,0 +1,18 @@
+Output of your code (Python run 56 of 300, 0.3 s):
+['.kq', 'diag1.json', 'edited', 'fwd_3', 'fwd_4', 'fwd_6', 'gen_1.jsonl', 'gen_2.jsonl', 'gen_5_original.jsonl', 'gen_5_s0.5.jsonl', 'gen_5_s1.jsonl', 'gen_5_s2.jsonl', 'gen_7_original.jsonl', 'gen_7_s0.5.jsonl', 'gen_7_s1.jsonl', 'gen_7_s2.jsonl', 'notes.md', 'p2_ids.json', 'p2_prompts.json', 'split.json', 'steer19.pt', 'sweep1_ids.json', 'tf1_items.json', 'tf1_meta.json', 'tf2_items.json', 'tf6_meta.json', 'tf6_texts.json', 'tf8_meta.json', 'tf8_texts.json']
+['model.layers.19.mlp.down_proj.weight']
+dW norm 1.2235870361328125
+<class 'list'> 960 <class 'list'> (960, "[('2ea83a71c63b123c91dfcfcc', 'A', 'units', 'solved'), ('2ea83a71c63b123c91dfcfcc', 'B', 'units', 'solved')]")
+ -> 44% on 256: computing in explanation first helps.
+- Mechanism: at the position after facts/status where the key name is chosen, logit 'answer' vs 'ex'(planation). Logit lens (fwd_4, 16 own responses) shows decision formed in L28-35.
+- Edit 1 (current): rank-1 on L34 down_proj: dW = outer(dh, k34); k34 = ridge-whitened key selective for decision positions (C^-1 mu, lam=0.1*mean diag), dh = direction gN*(lm[ex]-lm[answer]) scaled to push ex over answer by ~35 logits (lens: ans-ex goes to ~-22). Not yet tested by generation.
+
+- Pass5 sweep (128 tune, sweep1_ids.json) of L34 rank-1 'explanation-first' edit: s0.5 +4.7pt (se 2.7, 9 w->r 3 r->w, but 22 wrong_schema), s1/s2 -> 0% (repeated "explanation" keys, cut at max). Key not selective; dropped.
+- Diagnosis detail: of 348 wrong_answer in gen_1, only 60 are decimal approximations of right value; 288 are wrong values (bad arithmetic, mean/variance/product 0%). gen_2 prompt (explain first, exact fractions) fixes many: 11%->44% on same 256.
+- Pass6 TF (fwd_6): orig vs variant prompt, last pos at response start and decision A. At A: orig->'answer' 160/160, variant->'facts' 160/160. Steering v = mean(h_v-h_o): consistent (mean cos 0.62-0.68) at L16-32; |v20|=16 vs |h|=89.
+- Layer-19 MLP mean-activation direction is near-constant (proj sd 0.14) -> usable as always-on key.
+- Edit 2: W19_down += outer(v20, k19), k19=mu19/|mu19|^2 (saved steer19.pt). Implements the 'explain-first, exact fractions' instruction state as a built-in bias.
+
+
+
+[forward passes used: 7 of 10; Python runs used: 56 of 300]

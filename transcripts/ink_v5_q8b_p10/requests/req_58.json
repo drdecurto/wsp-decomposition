@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import os, json, random\nwork = \"$WSP_ROOT/runs/ink_v5_q8b_p10/work\"\nwith open(\"$WSP_ROOT/wsp/practice_v2/practice.jsonl\") as f:\n    practice = [json.loads(line) for line in f]\nrows = [r for r in practice if r.get(\"split\") == \"practice\"]\ngroups = {}\nfor r in rows:\n    groups.setdefault(r[\"group_id\"], []).append(r[\"id\"])\nglist = list(groups.keys())\nrandom.seed(42); random.shuffle(glist)\nids = []\nfor gid in glist[:20]:\n    ids.extend(groups[gid])\nids = ids[:128]\npath = os.path.join(work, \"practice_ids_128.json\")\nwith open(path, \"w\") as f:\n    json.dump(ids, f)\nprint(\"wrote\", len(ids), \"to\", path)\n",
+ "py_run": 48,
+ "turn": 64
+}

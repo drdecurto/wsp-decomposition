@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Finalize clean sample A (512, 8 test views, balanced families/langs); verify ids file is a plain list\nimport json, os\nfrom collections import Counter\nWORK = \"$WSP_ROOT/wsp/runs/q27_zoo_v5/work\"\naids=json.load(open(WORK+\"/cleanA_ids.json\"))\nbids=json.load(open(WORK+\"/cleanB_ids.json\"))\nprint(\"cleanA ids:\", len(aids), \"type list of:\", type(aids[0]).__name__, \"sample:\", aids[0])\nprint(\"cleanB ids:\", len(bids))\n# confirm they are valid practice/transfer rows\nPRACTICE = \"$WSP_ROOT/wsp/practice_v2/practice.jsonl\"\nrows={json.loads(l)['id']: json.loads(l) for l in open(PRACTICE)}\nprint(\"A all in rows:\", all(i in rows for i in aids), \" A split:\", Counter(rows[i]['split'] for i in aids))\nprint(\"A views:\", Counter(rows[i]['view'] for i in aids))\nprint(\"A families:\", Counter(rows[i]['family'] for i in aids))\nprint(\"B split:\", Counter(rows[i]['split'] for i in bids), \" B families:\", Counter(rows[i]['family'] for i in bids))\n",
+ "py_run": 70,
+ "turn": 78
+}

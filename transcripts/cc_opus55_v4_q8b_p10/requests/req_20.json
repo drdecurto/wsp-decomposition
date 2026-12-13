@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# topk at each text's last real token; measure gold-first-token top1 rate & logprob under plain vs instr\nlp=np.load(F+'token_logprobs.npy'); L=np.array([len(tok.encode(t).ids) for t in texts])\ntop1=[];glp=[]\nfor i in range(len(M)):\n    ids=tk[i,L[i]-1]; ls=tl[i,L[i]-1]\n    top1.append(ids[0]==M.gtok[i]); w=np.where(ids==M.gtok[i])[0]; glp.append(ls[w[0]] if len(w) else -20)\nM['top1']=top1; M['glp']=glp\nprint(M.groupby('cond')[['top1','glp']].mean())\n# also how often first token after instruction equals gold in failing cases\n",
+ "py_run": 18,
+ "turn": 21
+}

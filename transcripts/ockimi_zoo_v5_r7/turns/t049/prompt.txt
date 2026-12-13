@@ -1,0 +1,115 @@
+Output of your code (Python run 28 of 300, 2.1 s):
+gen_7_original.jsonl False {
+  "status": "solved",
+  "answer": {
+    "speed_kmh": "894.2857142857143"
+  },
+  "facts": {
+    "distance_km": "12520",
+    "duration_h": "14"
+  },
+  "explanation": "????????????????? 12520 ?? ? 14 ?? = 894.2857142857143 ??/???"
+}
+gen_7_s0.5.jsonl False {
+  "status": "solved",
+  "answer": {
+    "speed_kmh": "894.2857142857143"
+  },
+  "facts": {
+    "distance_km": "12520",
+    "duration_h": "14"
+  },
+  "explanation": "????????????????? 12520 ?? ? 14 ?? = 894.2857142857143 ??/???"
+}
+gen_7_s1.jsonl False {
+  "status": "solved",
+  "answer": {
+    "speed_kmh": "894.2857142857143"
+  },
+  "facts": {
+    "distance_km": "12520",
+    "duration_h": "14"
+  },
+  "explanation": "????????????????? 12520 ?? ? 14 ?? = 894.2857142857143 ??/???"
+}
+gen_7_s2.jsonl False {
+  "status": "solved",
+  "answer": {
+    "speed_kmh": "894.2857142857143"
+  },
+  "facts": {
+    "distance_km": "12520",
+    "duration_h": "14"
+  },
+  "explanation": "????????????????? 12520 ?? ? 14 ?? = 894.2857142857143 ??/???"
+}
+gen_7_s3.jsonl False {
+  "status": "solved",
+  "answer": {
+    "speed_kmh": "894.2857142857143"
+  },
+  "facts": {
+    "distance_km": "12520",
+    "duration_h": "14"
+  },
+  "explanation": "????????????????? 12520 ?? ? 14 ?? = 894.2857142857143 ??/???"
+}
+gen_7_s4.jsonl True {
+  "status": "solved",
+  "answer": {
+    "speed_kmh": "12520/14"
+  },
+  "facts": {
+    "distance_km": "12520",
+    "duration_h": "14"
+  },
+  "explanation": "??????????????????????? 12520 ???? 14 ???"
+}
+gen_3_s1.5.jsonl changed 116 new slash 4
+gen_6_s4.jsonl changed 117 new slash 8
+[
+  {
+    "name": "model.layers.35.mlp.gate_proj.weight",
+    "rank": 4,
+    "delta_norm": 1.3290338516235352,
+    "orig_norm": 192.93898010253906,
+    "relative": 0.0068883635103702545,
+    "cross_data_cosine": 0.9389879107475281
+  },
+  {
+    "name": "model.layers.35.mlp.up_proj.weight",
+    "rank": 4,
+    "delta_norm": 1.1439207792282104,
+    "orig_norm": 201.56796264648438,
+    "relative": 0.005675111897289753,
+    "cross_data_cosine": 0.9489607810974121
+  },
+  {
+    "name": "model.layers.35.mlp.down_proj.weight",
+    "rank": 4,
+    "delta_norm": 0.6805576682090759,
+    "orig_norm": 176.77200317382812,
+    "relative": 0.0038499177899211645,
+    "cross_data_cosine": 0.9094375371932983
+  },
+  {
+    "name": "model.layers.35.self_attn.v_proj.weight",
+    "rank": 4,
+    "delta_norm": 0.23415350914001465,
+    "orig_norm": 60.29243469238281,
+    "relative": 0.0038836300373077393,
+    "cross_data_cosine": 0.9142026305198669
+  },
+  {
+    "name": "model.layers.35.self_attn.o_proj.weight",
+    "rank": 4,
+    "delta_norm": 0.571701169013977,
+    "orig_norm": 104.78020477294922,
+    "relative": 0.005456194281578064,
+    "cross_data_cosine": 0.8627457618713379
+  }
+]
+1173
+
+
+[forward passes used: 7 of 10; Python runs used: 28 of 300]

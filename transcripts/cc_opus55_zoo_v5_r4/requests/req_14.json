@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "with open('notes.md', 'a') as fh:\n    fh.write(\"- run 13 (float64): LoRA A factors = seed fingerprint (same seed ~0.99, diff seed ~0.00)\\n\"\n             \"  - v3_mined & v3_random A ~0.993 to seed-1 group, -0.003 to seed-42 -> metadata 'seed 42' is WRONG; trained with seed 1\\n\"\n             \"  - v3 B sim to v2_*_s1 (~0.90) == sim between independent s1 runs -> fresh run from s1 init, not warm-start\\n\"\n             \"  - v4c_sN A 0.975 to v2 sN (more drift: longer/larger mixture training); v4c_s3 unique init\\n\"\n             \"- no forward passes used, no weights edited (still awaiting task objective)\\n\")\nprint(open('notes.md').read()[-900:])\n",
+ "py_run": 14,
+ "turn": 15
+}

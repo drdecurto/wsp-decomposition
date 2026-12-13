@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: saved edits are still at strength 1; inspect partition files and consensus SVD scalars to decide rescaling/repair strategy.\nimport json, os\nwork=\"runs/ocqwen38max_zoo_q8b_p10/work\"\n\nconfirm = json.load(open(f\"{work}/confirm_ids.json\"))\nsweep = json.load(open(f\"{work}/sweep_ids_dev.json\"))\npart = json.load(open(f\"{work}/group_partition.json\"))\ndiag = json.load(open(f\"{work}/diag_ids.json\"))\nprint(\"confirm n\", len(confirm), \"sweep n\", len(sweep), \"diag n\", len(diag))\nprint(\"overlap confirm&sweep\", len(set(confirm)&set(sweep)))\nprint(\"partition keys\", list(part.keys())[:20])\nfor k,v in part.items():\n    if isinstance(v,list): print(k, len(v))\n\nscalars = json.load(open(f\"{work}/consensus_svd_scalars.json\"))\nprint(\"\\nscalars type\", type(scalars))\nprint(json.dumps(scalars)[:3000])\n",
+ "py_run": 66,
+ "turn": 71
+}

@@ -1,0 +1,9 @@
+Output of your code (Python run 21 of 300, 1.2 s):
+Sample size: 650
+Views: {'context_business': 78, 'base': 78, 'distractor': 78, 'context_academic': 78, 'counterfactual': 78, 'paraphrase': 78, 'expansion': 78, 'boundary': 78, 'units': 26}
+Languages: {'eu': 50, 'ar': 50, 'it': 50, 'zh-cn': 50, 'zh-tw': 50, 'ca': 50, 'en': 50, 'de': 50, 'fr': 50, 'pt': 50, 'ru': 50, 'lb': 50, 'es': 50}
+Families: {'energy': 117, 'rate': 117, 'mean': 104, 'product': 104, 'variance': 104, 'affine': 104}
+Saved IDs to $WSP_ROOT/wsp/runs/glm53_q8b_p10/work/set_a.json
+
+
+[forward passes used: 0 of 10; Python runs used: 21 of 300]

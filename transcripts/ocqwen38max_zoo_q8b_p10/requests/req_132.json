@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: inspect the zoo adapters' descriptions and the brace-artifact distribution to find a cleaner edit direction.\nimport json, collections\n# zoo info\ntry:\n    print(\"ADAPTERS:\", ADAPTERS)\n    for a in ADAPTERS:\n        d = ZOO_INFO[a].get(\"description\",\"\")\n        print(\"\\n\", a, \"::\", d[:300])\nexcept Exception as e:\n    print(\"zoo info err\", e)\n",
+ "py_run": 124,
+ "turn": 133
+}

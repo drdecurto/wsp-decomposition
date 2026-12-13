@@ -1,0 +1,9 @@
+Output of your code (Python run 86 of 300, 1.2 s):
+intpart added 36
+fact_present added 26
+facts_int_done added 20
+pass-5 texts 370 token total 98989 max 403
+tags {'vstart_A': 60, 'vstart_C': 60, 'vstart_A_int': 18, 'vstart_C_int': 18, 'fact_missing': 22, 'keypos_A': 20, 'keypos_E': 20, 'keypos_H': 20, 'num_done': 20, 'expl_mid': 15, 'expl_num2': 15, 'intpart': 36, 'fact_present': 26, 'facts_int_done': 20}
+
+
+[forward passes used: 3 of 10; Python runs used: 86 of 300]

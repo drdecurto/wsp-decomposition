@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: much of wrong_answer = decimal (non-exact) answers; quantify answer format among wrong vs right.\nimport re\ndef ans_vals(resp):\n    try: j=json.loads(resp); return list(j.get('answer',{}).values()) if isinstance(j.get('answer'),dict) else None\n    except: return None\ndef fmt(v):\n    s=str(v)\n    if '.' in s: return 'decimal'\n    if '/' in s: return 'frac'\n    if re.fullmatch(r'-?\\d+',s): return 'int'\n    return 'other'\ngd['fmts']=gd.response.map(lambda r: tuple(sorted(set(fmt(v) for v in (ans_vals(r) or [])))))\ngd['strnum']=gd.response.map(lambda r: '\"answer\": {' in r and bool(re.search(r'\"answer\":\\s*\\{[^}]*:\\s*-?\\d',r)))\nprint(pd.crosstab(gd.fmts, gd.failure.fillna('ok')).to_string())\n# gold answer formats\ngd['goldfmt']=gd.id.map(lambda i: tuple(sorted(set(fmt(v) for v in json.loads(byid.loc[i].gold_response)['answer'].values()))))\nprint(pd.crosstab(gd.goldfmt, gd.fmts).to_string())\n",
+ "py_run": 10,
+ "turn": 11
+}

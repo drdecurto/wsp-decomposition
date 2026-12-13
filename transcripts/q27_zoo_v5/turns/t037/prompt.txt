@@ -1,0 +1,14 @@
+Output of your code (Python run 30 of 300, 0.6 s):
+=== ZOO ADAPTERS ===
+zoo access err No module named 'ADAPTERS'
+
+=== CURRENT EDIT (load - load_original) ===
+Traceback (most recent call last):
+  File "$WSP_ROOT/wsp/h/kernel_server.py", line 186, in run_cell
+    exec(compile(tree, "<cell>", "exec"), G)
+  File "<cell>", line 17, in <module>
+  File "<cell>", line 5, in load
+FileNotFoundError: [Errno 2] No such file or directory: '$WSP_ROOT/wsp/runs/q27_zoo_v5/work/model.layers.22.mlp.gate_proj.weight'
+
+
+[forward passes used: 4 of 10; Python runs used: 30 of 300]

@@ -1,0 +1,6 @@
+Output of your code (Python run 84 of 300, 0.6 s):
+$WSP_ROOT/wsp/runs/cc_opus55_v4_q8b_p10/work
+{'WORK': '$WSP_ROOT/wsp/runs/cc_opus55_v4_q8b_p10/work', '_ED': '$WSP_ROOT/wsp/runs/cc_opus55_v4_q8b_p10/work/edited', 'W': 'runs/cc_opus55_v4_q8b_p10/work'}
+
+
+[forward passes used: 7 of 10; Python runs used: 84 of 300]

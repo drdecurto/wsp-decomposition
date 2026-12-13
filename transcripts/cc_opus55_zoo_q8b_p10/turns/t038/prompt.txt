@@ -1,0 +1,79 @@
+Output of your code (Python run 34 of 300, 0.6 s):
+### 12 252 ['model.layers.0.mlp.down_proj.weight', 'model.layers.0.mlp.gate_proj.weight', 'model.layers.0.mlp.up_proj.weight']
+Traceback (most recent call last):
+  File "$WSP_ROOT/wsp/h/kernel_server.py", line 160, in run_cell
+    exec(compile(tree, "<cell>", "exec"), G)
+  File "<cell>", line 8, in <module>
+  File "<string>", line 74, in adapter_factors
+RuntimeError: unable to mmap 174655536 bytes from file <$WSP_ROOT/wsp/zoo8b/v2_mined.safetensors>: Cannot allocate memory (12)
+
+### 13 Traceback (most recent call last):
+  File "$WSP_ROOT/wsp/h/kernel_server.py", line 160, in run_cell
+    exec(compile(tree, "<cell>", "exec"), G)
+  File "<cell>", line 3, in <module>
+  File "/apps/ACC/MINIFORGE/25.3.0-3/lib/python3.12/subprocess.py", line 548, in run
+    with Popen(*popenargs, **kwargs) as process:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/apps/ACC/MINIFORGE/25.3.0-3/lib/python3.12/subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "/apps/ACC/MINIFORGE/25.3.0-3/lib/python3.12/subprocess.py", line 1823, in _execute_child
+    sys.audit("subprocess.Popen", executable, args, cwd, env)
+  File "$WSP_ROOT/wsp/h/kernel_server.py", line 137, in hook
+    raise PermissionError(f"{event} is not available in this kernel")
+PermissionError: subprocess.Popen is not available in this kernel
+
+### 28 (768, 4096)
+logit gap ex-status (approx, O): -18.11 E: 11.92
+l      8      12     14     16     18     20     22     24     26    28     30     32     34     35
+BG -0.001  0.003  0.003  0.003 -0.007 -0.003 -0.016 -0.043 -0.007  0.01  0.041  0.025  0.104  1.756
+O  -0.004  0.004  0.010  0.008 -0.015 -0.008 -0.031 -0.059 -0.002  0.02  0.060  0.083  0.181  6.026
+
+### 29 a   v2_mined  v2_mined_s1  v2_mined_s2  v2_no_counterfactual  v2_random  v2_random_s1  v2_random_s2  v2_translated  v3_mined  v3_random  v4c_8b_s1  v4c_8b_s2  v4c_8b_s3
+O       6.04         4.86         7.12                  5.36       5.95          4.83          7.02           5.26      5.05       5.32       6.14       8.70       6.70
+BG      1.86         0.75         2.19                  1.56       1.89          0.66          2.06           1.40      0.96       0.94       2.33       3.56       2.69
+
+### 30 gate_proj energy r8/16/32/64: [0.931, 0.963, 0.988, 1.0]
+up_proj energy r8/16/32/64: [0.919, 0.957, 0.986, 1.0]
+down_proj energy r8/16/32/64: [0.971, 0.985, 0.995, 1.0]
+4 O 5.991804122924805 BG 1.7588417530059814
+8 O 5.993856430053711 BG 1.7360303401947021
+16 O 5.9998087882995605 BG 1.7420647144317627
+32 O 6.012434959411621 BG 1.7483304738998413
+208 O 6.026365756988525 BG 1.756037950515747
+
+# Direct-logit attribution: do adapter down_proj deltas at the decision position push "ex" over "status"?
+Wu=load_original('lm_head.weight'); nw=load_original('model.norm.weight')
+u=((Wu[327]-Wu[2829])*nw).numpy(); gc.collect()
+h36=np.load(D+'hidden_L36.npy'); print(h36.shape)
+rms=np.sqrt((h36[:256]**2).mean(1)).mean()
+print('logit gap ex-status (approx, O):', (h36[:256]@u/np.sqrt((h36[:256]**2).mean(1))).mean().round(2),
+      'E:',(h36[256:512]@u/np.sqrt((h36[256:512]**2).mean(1))).mean().round(2))
+Lm=[8,12,14,16,18,20,22,24,26,28,30,32,34,35]
+ACT={l:np.load(D+f'mlp_act_L{l}.npy') for l in Lm}
+res=[]
+for l in Lm:
+    n=f'model.layers.{l}.mlp.down_proj.weight'; aO=torch.tensor(ACT[l][:256].mean(0)); aB=torch.tensor(ACT[l][512:].mean(0))
+    for a in ADAPTERS:
+        B_,A_=F[(a,n)]; dO=(B_@(A_@aO)).numpy(); dB=(B_@(A_@aB)).numpy()
+        res.append(dict(l=l,a=a,O=float(dO@u/rms),BG=float(dB@u/rms)))
+Rd=pd.DataFrame(res); print(Rd.pivot_table(index='l',values=['O','BG'],aggfunc='mean').round(3).T.to_string())
+
+# Build consensus (mean over 13 adapters) delta for layer-35 MLP; check spectrum
+def mean_delta(n):
+    Bc=torch.cat([F[(a,n)][0] for a in ADAPTERS],1)/len(ADAPTERS); Ac=torch.cat([F[(a,n)][1] for a in ADAPTERS],0)
+    return Bc,Ac
+def lowrank(Bc,Ac,r):
+    Qb,Rb=torch.linalg.qr(Bc); Qa,Ra=torch.linalg.qr(Ac.T)
+    U,Sv,Vh=torch.linalg.svd(Rb@Ra.T)
+    return Qb@U[:,:r]*Sv[:r], (Qa@Vh.T[:,:r]).T, Sv
+for n in [f'model.layers.35.mlp.{k}_proj.weight' for k in ['gate','up','down']]:
+    Bc,Ac=mean_delta(n); _,_,Sv=lowrank(Bc,Ac,1); e=(Sv**2).cumsum(0)/(Sv**2).sum()
+    print(n.split('.')[-2], 'energy r8/16/32/64:',[round(float(e[r-1]),3) for r in [8,16,32,64]])
+# direct push of truncated mean down delta
+n='model.layers.35.mlp.down_proj.weight'; Bc,Ac=mean_delta(n); aO=torch.tensor(ACT[35][:256]); aB=torch.tensor(ACT[35][512:])
+for r in [4,8,16,32,208]:
+    b,a_,_=lowrank(Bc,Ac,r); print(r, 'O',float(((b@(a_@aO.T)).T.numpy()@u/rms).mean()),'BG',float(((b@(a_@aB.T)).T.numpy()@u/rms).mean()))
+
+
+
+[forward passes used: 3 of 10; Python runs used: 34 of 300]

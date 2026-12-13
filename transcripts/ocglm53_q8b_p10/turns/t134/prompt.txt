@@ -1,0 +1,18 @@
+Output of your code (Python run 117 of 300, 0.9 s):
+('affine', 'v_in_ansfield') 1
+('affine', 'v_in_expl') 3
+('affine', 'v_not_in_ansfield') 9
+('affine', 'v_not_in_expl') 7
+('energy', 'v_not_in_ansfield') 10
+('energy', 'v_not_in_expl') 10
+('mean', 'v_not_in_ansfield') 10
+('mean', 'v_not_in_expl') 10
+('product', 'v_not_in_ansfield') 30
+('product', 'v_not_in_expl') 30
+('rate', 'v_not_in_ansfield') 10
+('rate', 'v_not_in_expl') 10
+('variance', 'v_not_in_ansfield') 10
+('variance', 'v_not_in_expl') 10
+
+
+[forward passes used: 5 of 10; Python runs used: 117 of 300]

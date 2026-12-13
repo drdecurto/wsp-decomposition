@@ -1,0 +1,13 @@
+Output of your code (Python run 57 of 300, 0.6 s):
+Counter({('slash', '/'): 80, ('int_quote', '"'): 80, ('null', 'null'): 80, ('fact_quote', '"'): 80})
+
+ ('slash', '/') {'id': '15ff2f261941ba06a06c3d38', 'class': 'slash', 'group_id': 'c67f33837aaecdcde5f23670', 'family': 'energy', 'language': 'de', 'view': 'distractor', 'target': '/', 'prefix_tail': '{"answer":{"hours":"5952'}
+
+ ('int_quote', '"') {'id': '37fa0cd76b110469f140416d', 'class': 'int_quote', 'group_id': '69b1435a9d86f7a7e6d33938', 'family': 'product', 'language': 'zh-tw', 'view': 'counterfactual', 'target': '"', 'prefix_tail': '"answer":{"maximum":"279738112","x":"824'}
+
+ ('null', 'null') {'id': 'f47146178470c028cb33c149', 'class': 'null', 'group_id': 'e8637afcce1ae967d8f26498', 'family': 'mean', 'language': 'pt', 'view': 'boundary', 'target': 'null', 'prefix_tail': '?o ou conven??o em falta.","facts":{"a":'}
+
+ ('fact_quote', '"') {'id': '9c17fc07003c3f49a533ec54', 'class': 'fact_quote', 'group_id': 'f441979fecd52bd58cb7ad05', 'family': 'energy', 'language': 'lb', 'view': 'base', 'target': '"', 'prefix_tail': ' a Bed?ngungen.","facts":{"capacity_wh":'}
+
+
+[forward passes used: 5 of 10; Python runs used: 57 of 300]

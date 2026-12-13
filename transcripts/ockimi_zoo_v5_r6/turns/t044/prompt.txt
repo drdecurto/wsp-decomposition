@@ -1,0 +1,9 @@
+Output of your code (Python run 35 of 300, 0.6 s):
+Traceback (most recent call last):
+  File "$WSP_ROOT/wsp/h/kernel_server.py", line 186, in run_cell
+    exec(compile(tree, "<cell>", "exec"), G)
+  File "<cell>", line 15, in <module>
+TypeError: consensus_delta() missing 1 required positional argument: 'indices'
+
+
+[forward passes used: 6 of 10; Python runs used: 35 of 300]

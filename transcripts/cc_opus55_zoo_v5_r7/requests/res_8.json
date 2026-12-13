@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "{'decimal_wrong': 193, 'exact_wrong': 75, 'decimal_close': 36, 'unparseable': 1}\n('variance', {'variance': '7766078/9'}, {'variance': '112616.66666666666'})\n('variance', {'variance': '405938/3'}, {'variance': '123212.66666666666'})\n('energy', {'hours': '12288/41'}, {'hours': '120'})\n('product', {'maximum': '158607284', 'x': '682', 'y': '341'}, {'x': 1023, 'y': 0, 'maximum': 1046529})\n('mean', {'mean': '35784/67'}, {'mean': '345.5'})\n('mean', {'mean': '79508/57'}, {'mean': '1428.6666666666667'})\n",
+ "seconds": 0.6
+}

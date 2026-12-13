@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Within-cell mean-difference direction (all families); leave-one-language-out AUC of projection within cells\nfrom sklearn.metrics import roc_auc_score\ndef cell_dir(H,idx):\n    num=np.zeros(H.shape[1]); w=0\n    for c in np.unique(cell[idx]):\n        s=idx&(cell==c)\n        if y[s].sum()>=1 and (1-y[s]).sum()>=1:\n            n=min(y[s].sum(),(1-y[s]).sum()); num+=n*(H[s&(y==1)].mean(0)-H[s&(y==0)].mean(0)); w+=n\n    return num/w\nallidx=np.ones(len(D),bool)\nfor L in [20,24,26,28,30,32,34]:\n    H=H7[L]; sc_all=[];yy_all=[]\n    for lg in np.unique(langs):\n        te=(langs==lg)&m2\n        if y[te].sum()==0: continue\n        u=cell_dir(H,(langs!=lg)); u/=np.linalg.norm(u)\n        p=H@u\n        for c in np.unique(cell[te]):\n            s=te&(cell==c); sc_all+=list(p[s]-p[s].mean()); yy_all+=list(y[s])\n    print(L, round(roc_auc_score(yy_all,sc_all),3), len(yy_all))\n",
+ "py_run": 81,
+ "turn": 89
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Build EDIT#4 = EDIT#3 + rank-1 unit-suppression term on down_proj[35] (target 15 nats); back up EDIT#3 first\nimport shutil, os\nif not os.path.exists(f'{W}/best_3_bak'): shutil.copytree(f'{W}/edited', f'{W}/best_3_bak')\nbeta=15/per_unit\nname='model.layers.35.mlp.down_proj.weight'\ncur=load(name).double(); orig=load_original(name).double()\ndW=-beta*torch.outer(vn, torch.tensor(k))\nnew=cur+dW\nsave_edit(name,new.float())\ntorch.save({'vn':vn,'k':torch.tensor(k),'beta':beta},f'{W}/units_fix.pt')\nprint('rel dW',float(dW.norm()/orig.norm()),'rel total down35',float((new-orig).norm()/orig.norm()), edited())\nos.makedirs(f'{W}/best_4',exist_ok=True); shutil.rmtree(f'{W}/best_4'); shutil.copytree(f'{W}/edited',f'{W}/best_4')\nopen(f'{W}/notes.md','a').write(f\"\\n- PASS9 TF raw texts: unit state in mlp_act35 at number end separable (group-CV AUC 0.995). EDIT#4 = EDIT#3 + rank-1 on down_proj35: dW=-beta*vn k^T, k=centered balanced-LR key (median pos proj=1, neg median 0.09), vn=g*(mean U[units]-mean U[quote tokens]) normalized, 15 nats @rms20; in-sample 118/148 unit decisions flipped, 1 neg broken. rel dW {float(dW.norm()/orig.norm()):.4f}. saved best_4 (EDIT#3 in best_3_bak). PASS10 plan: both on confirm_ids (direct compare to pass7 EDIT#3).\\n\")\n",
+ "py_run": 64,
+ "turn": 79
+}

@@ -1,0 +1,1 @@
+The raw file is readable. Time costs matter grotesk. Let me look at gold responses to understand the exact answer format expected.

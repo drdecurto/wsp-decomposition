@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Categorize wrong answers: decimal vs fraction, and whether value numerically close to gold\nfrom fractions import Fraction\nimport re\ndef parse(s):\n    try:\n        i=s.index('{'); return json.loads(s[i:s.rindex('}')+1])\n    except Exception: return None\ncats={}\nex=[]\nfor x in g:\n    if x['failure']!='wrong_answer': continue\n    gold=json.loads(byid.loc[x['id'],'gold_response']); r=parse(x['response'])\n    c='other'\n    try:\n        for k,gv in gold['answer'].items():\n            rv=str(r['answer'].get(k)); G=Fraction(gv)\n            if '.' in rv:\n                c='decimal_close' if abs(float(rv)-float(G))<1e-6*max(1,abs(float(G))) else 'decimal_wrong'\n            else:\n                try: Fraction(rv); c='exact_wrong'\n                except: c='unparseable'\n            if c!='decimal_close': break\n    except Exception as e: c='err'\n    cats[c]=cats.get(c,0)+1\n    if c in('exact_wrong','decimal_wrong') and len(ex)<6: ex.append((x['family'],gold['answer'],r['answer']))\nprint(cats); \nfor e in ex: print(e)\n",
+ "py_run": 7,
+ "turn": 8
+}

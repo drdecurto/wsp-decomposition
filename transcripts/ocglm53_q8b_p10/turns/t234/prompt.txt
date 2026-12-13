@@ -1,0 +1,23 @@
+Output of your code (Python run 200 of 300, 0.6 s):
+failure counts: [('wrong_answer', 623), (None, 257), ('wrong_facts', 237), ('wrong_status', 158), ('cut_at_max_tokens', 19), ('invalid_json', 9), ('wrong_schema', 1)]
+finish_reason: [('stop', 1285), ('length', 19)]
+
+--- wrong_answer gen_1.jsonl affine en base len 142
+'{\n  "status": "solved",\n  "answer": {\n    "x": "8502.555555555556"\n  },\n  "facts": {\n    "a": 9,\n    "b": 76523\n  },\n  "explanation": "The equation a*x = b can be solved for x by dividing both sides by a, resulting in x = b/a. Given a = 9 and b = 76523, x = 76523/9 = 8502.555555555556."\n}'
+--- cut_at_max_tokens gen_1.jsonl energy ru base len 512
+'{\n  "status": "solved",\n  "answer": {\n    "hours": "102"\n  },\n  "facts": {\n    "capacity_wh": "8550",\n    "watts": "32",\n    "efficiency": "4/5"\n  },\n  "explanation": "????? ??????? ???????????? 8550 Wh, ????????????? 4/5, ??????, ????????? ??????? 8550 * 4/5 = 6840 Wh. ??? ?????????? ???????? 32 W '
+--- wrong_facts gen_1.jsonl product lb base len 287
+'{\n  "status": "solved",\n  "answer": {\n    "x": "608.6666666666667",\n    "y": "304.3333333333333",\n    "maximum": "371111.1111111111"\n  },\n  "facts": {\n    "total": "913",\n    "domain": "real"\n  },\n  "explanation": "Zum Maxim?ieren vun x*x*y mat der Bed?ngung x + y = 913, kann een y als 913 - x ausdr'
+--- wrong_schema gen_1.jsonl variance lb base len 82
+'{\n  "status": "solved",\n  "answer": {\n    "variance": "61544.66666666667"\n  },\n  "facts": {\n    "a": "423",\n    "b": "44",\n    "c": "26"\n  },\n  "convention": "population"\n}'
+--- wrong_status gen_1.jsonl variance eu base len 110
+'{\n  "status": "needs_clarification",\n  "answer": {},\n  "facts": {\n    "a": 1293,\n    "b": 30,\n    "c": 18,\n    "convention": "?"\n  },\n  "explanation": "Konbentzioa ez da zehaztu, eta bariantza kalkulatzeko beharrezkoa da. Population edo sample konbentzioa aukeratu behar da."\n}'
+--- invalid_json gen_1.jsonl product fr paraphrase len 220
+'{\n  "status": "solved",\n  "answer": {\n    "x": "222",\n    "y": "222",\n    "maximum": "492888"\n  },\n  "facts": {\n    "total": "444",\n    "domain": "nonnegative"\n  },\n  "explanation": "Pour maximiser l\'expression $ x^2 y $ sous la contrainte $ x + y = 444 $ avec $ x, y \\geq 0 $, on substitue $ y = 444'
+--- wrong_status gen_3.jsonl affine pt boundary len 117
+'{\n  "status": "unbounded",\n  "answer": {},\n  "facts": {\n    "a": 0,\n    "b": 56667\n  },\n  "explanation": "A equa??o a*x = b, com a = 0 e b ? 0, n?o possui solu??o, pois 0*x = 0 para qualquer x. Como b = 56667 ? 0, a equa??o ? imposs?vel. Portanto, n?o h? solu??o ?nica e o sistema ? considerado unbou'
+--- wrong_answer gen_3.jsonl affine lb expansion len 136
+'{\n  "status": "solved",\n  "answer": {\n    "x": "1562.81481481"\n  },\n  "facts": {\n    "a": "27",\n    "b": "42196"\n  },\n  "explanation": "De Gleichung a*x = b kann mat a = 27 an b = 42196 gel?st ginn. D\'Loesung fir x ass x = b/a = 42196/27 = 1562.81481481."\n}'
+
+
+[forward passes used: 6 of 10; Python runs used: 200 of 300]

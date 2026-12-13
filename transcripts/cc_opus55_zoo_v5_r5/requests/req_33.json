@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Inspect available TF results (fwd_3) and notes to plan attribution of first-key decision across layers\nimport os\nfor f in sorted(os.listdir('.')): print(f)\nprint(json.load(open('fwd_3/meta.json')) if os.path.exists('fwd_3/meta.json') else None)\n",
+ "py_run": 29,
+ "turn": 33
+}

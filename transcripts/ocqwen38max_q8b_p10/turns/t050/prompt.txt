@@ -1,0 +1,125 @@
+Output of your code (Python run 44 of 300, 0.6 s):
+[PosixPath('$WSP_ROOT/models/Qwen3-8B/.cache'), PosixPath('$WSP_ROOT/models/Qwen3-8B/LICENSE'), PosixPath('$WSP_ROOT/models/Qwen3-8B/config.json'), PosixPath('$WSP_ROOT/models/Qwen3-8B/download_provenance.json'), PosixPath('$WSP_ROOT/models/Qwen3-8B/generation_config.json'), PosixPath('$WSP_ROOT/models/Qwen3-8B/merges.txt'), PosixPath('$WSP_ROOT/models/Qwen3-8B/model-00001-of-00005.safetensors'), PosixPath('$WSP_ROOT/models/Qwen3-8B/model-00002-of-00005.safetensors'), PosixPath('$WSP_ROOT/models/Qwen3-8B/model-00003-of-00005.safetensors'), PosixPath('$WSP_ROOT/models/Qwen3-8B/model-00004-of-00005.safetensors'), PosixPath('$WSP_ROOT/models/Qwen3-8B/model-00005-of-00005.safetensors'), PosixPath('$WSP_ROOT/models/Qwen3-8B/model.safetensors.index.json'), PosixPath('$WSP_ROOT/models/Qwen3-8B/tokenizer.json'), PosixPath('$WSP_ROOT/models/Qwen3-8B/tokenizer_config.json'), PosixPath('$WSP_ROOT/models/Qwen3-8B/vocab.json')]
+config keys ['architectures', 'attention_bias', 'attention_dropout', 'bos_token_id', 'eos_token_id', 'head_dim', 'hidden_act', 'hidden_size', 'initializer_range', 'intermediate_size', 'max_position_embeddings', 'max_window_layers', 'model_type', 'num_attention_heads', 'num_hidden_layers', 'num_key_value_heads', 'rms_norm_eps', 'rope_scaling', 'rope_theta', 'sliding_window', 'tie_word_embeddings', 'torch_dtype', 'transformers_version', 'use_cache', 'use_sliding_window', 'vocab_size']
+model_type qwen3
+hidden_size 4096
+num_hidden_layers 36
+num_attention_heads 32
+num_key_value_heads 8
+head_dim 128
+tie_word_embeddings False
+max_position_embeddings 40960
+vocab_size 151936
+
+ tokenizer_config.json 9732
+{
+  "add_bos_token": false,
+  "add_prefix_space": false,
+  "added_tokens_decoder": {
+    "151643": {
+      "content": "<|endoftext|>",
+      "lstrip": false,
+      "normalized": false,
+      "rstrip": false,
+      "single_word": false,
+      "special": true
+    },
+    "151644": {
+      "content": "<|im_start|>",
+      "lstrip": false,
+      "normalized": false,
+      "rstrip": false,
+      "single_word": false,
+      "special": true
+    },
+    "151645": {
+      "content": "<|im_end|>",
+      "lstrip": false,
+      "normalized": false,
+      "rstrip": false,
+      "single_word": false,
+      "special": true
+    },
+    "151646": {
+      "content": "<|object_ref_start|>",
+      "lstrip": false,
+      "normalized": false,
+      "rstrip": false,
+      "single_word": false,
+      "special": true
+    },
+    "151647": {
+      "content": "<|object_ref_end|>",
+      "lstrip": false,
+      "normalized": false,
+      "rstrip": false,
+      "single_word": false,
+      "special": true
+    },
+    "151648": {
+      "content": "<|box_start|>",
+      "lstrip": false,
+      "normalized": false,
+      "rstrip": false,
+      "single_word": false,
+      "special": true
+    },
+    "151649": {
+      "content": "<|box_end|>",
+      "lstrip": false,
+      "normalized": false,
+      "rstrip": false,
+      "single_word": false,
+      "special": true
+    },
+    "151650": {
+      "content": "<|quad_start|>",
+      "lstrip": false,
+      "normalized": false,
+      "rstrip": false,
+      "single_word": false,
+      "special": true
+    },
+    "151651": {
+      "content": "<|quad_end|>",
+      "lstrip": false,
+      "normalized": false,
+      "rstrip": false,
+      "single_word": false,
+      "special": true
+    },
+    "151652": {
+      "content": "<|vision_start|>",
+      "lstrip": false,
+      "normalized": false,
+      "rstrip": false,
+      "single_word": false,
+      "special": true
+    },
+    "151653": {
+      "content": "<|vision_end|>",
+      "lstrip": false,
+      "normalized": false,
+     
+
+ generation_config.json 239
+{
+    "bos_token_id": 151643,
+    "do_sample": true,
+    "eos_token_id": [
+        151645,
+        151643
+    ],
+    "pad_token_id": 151643,
+    "temperature": 0.6,
+    "top_k": 20,
+    "top_p": 0.95,
+    "transformers_version": "4.51.0"
+}
+
+tok type <class 'tokenizers.Tokenizer'>
+tok vocab size 151669
+added tokens sample [(151649, AddedToken("<|box_end|>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=True)), (151650, AddedToken("<|quad_start|>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=True)), (151651, AddedToken("<|quad_end|>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=True)), (151652, AddedToken("<|vision_start|>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=True)), (151653, AddedToken("<|vision_end|>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=True)), (151654, AddedToken("<|vision_pad|>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=True)), (151655, AddedToken("<|image_pad|>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=True)), (151656, AddedToken("<|video_pad|>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=True)), (151657, AddedToken("<tool_call>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=False)), (151658, AddedToken("</tool_call>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=False)), (151659, AddedToken("<|fim_prefix|>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=False)), (151660, AddedToken("<|fim_middle|>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=False)), (151661, AddedToken("<|fim_suffix|>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=False)), (151662, AddedToken("<|fim_pad|>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=False)), (151663, AddedToken("<|repo_name|>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=False)), (151664, AddedToken("<|file_sep|>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=False)), (151665, AddedToken("<tool_response>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=False)), (151666, AddedToken("</tool_response>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=False)), (151667, AddedToken("<think>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=False)), (151668, AddedToken("</think>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=False))]
+
+
+[forward passes used: 4 of 10; Python runs used: 44 of 300]

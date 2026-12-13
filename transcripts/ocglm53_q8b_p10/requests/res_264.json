@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "756 '\",\\n'\n698 '\"\\n'\n13493 ' ,\\n'\n82 's'\n55245 'needs'\n2921 'null'\n11 ','\n17837 ' gel'\n9217 'answer'\n327 'ex'\n68053 'facts'\n16 '1'\n17 '2'\n18 '3'\n23 '8'\n264 ' a'\n345 ',\\n'\n608 ' /'\n43686 '???'\n38800 '????'\n13968 'ques'\n'null' [2921]\n' nul' [308, 360]\n'needs' [55245]\n'n' [77]\n'ne' [811]\n'infeasible' [258, 89277, 1238]\n'in' [258]\n'unbounded' [359, 65686]\n'un' [359]\n'solved' [82, 8731]\n's' [82]\n'so' [704]\n'unb' [359, 65]\n'infe' [258, 1859]\nTraceback (most recent call last):\n  File \"$WSP_ROOT/wsp/h/kernel_server.py\", line 160, in run_cell\n    exec(compile(tree, \"<cell>\", \"exec\"), G)\n  File \"<cell>\", line 9, in <module>\nFileNotFoundError: [Errno 2] No such file or directory: '$WSP_ROOT/wsp/runs/ocglm53_q8b_p10/work/fwd_5/meta.json'\n",
+ "seconds": 0.6
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json, torch\nimport numpy as np\n# What is mean_deltas_top8 made of? cos with each adapter delta\nd8 = torch.load('mean_deltas_top8.pt')\nkey_map = {k: 'model.layers.'+k+'.weight' for k in d8}\nfor a in ADAPTERS:\n    sims=[]\n    for k,name in key_map.items():\n        try:\n            ad = adapter_delta(a, name).float()\n            sims.append(torch.nn.functional.cosine_similarity(d8[k].flatten(), ad.flatten(), dim=0).item())\n        except Exception as e:\n            sims.append(float('nan'))\n    print(a, 'meancos', round(float(np.nanmean(sims)),4))\n",
+ "py_run": 118,
+ "turn": 139
+}

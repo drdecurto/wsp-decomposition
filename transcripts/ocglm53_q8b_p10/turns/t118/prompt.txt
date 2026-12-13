@@ -1,0 +1,11 @@
+Output of your code (Python run 102 of 300, 0.3 s):
+<class 'str'> 45
+Traceback (most recent call last):
+  File "$WSP_ROOT/wsp/h/kernel_server.py", line 84, in run_cell
+    val = eval(compile(last, "<cell>", "eval"), G)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<cell>", line 8, in <module>
+AttributeError: 'str' object has no attribute 'items'
+
+
+[forward passes used: 5 of 10; Python runs used: 102 of 300]

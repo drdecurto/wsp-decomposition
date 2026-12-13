@@ -1,0 +1,107 @@
+{
+ "ok": true,
+ "summary": {
+  "type": "sweep",
+  "pass": 4,
+  "edited_tensors": [
+   "model.layers.31.mlp.down_proj.weight",
+   "model.layers.32.mlp.down_proj.weight",
+   "model.layers.33.mlp.down_proj.weight",
+   "model.layers.34.mlp.down_proj.weight",
+   "model.layers.35.mlp.down_proj.weight"
+  ],
+  "original": {
+   "n": 128,
+   "accuracy": 0.5938,
+   "standard_error": 0.0434,
+   "by_language": {
+    "bn": 0.8,
+    "de": 1.0,
+    "en": 1.0,
+    "es": 0.5,
+    "fr": 1.0,
+    "ja": 0.75,
+    "ru": 0.54,
+    "sw": 0.5,
+    "te": 0.5,
+    "th": 1.0,
+    "zh": 1.0
+   },
+   "by_view": {
+    "base": 0.594
+   },
+   "mean_completion_tokens": 173.5,
+   "share_cut_at_max_tokens": 0.0156,
+   "failures": {
+    "no_answer_line": 43,
+    "cut_at_max_tokens": 2,
+    "wrong_answer": 7
+   },
+   "file": "$WSP_ROOT/wsp/runs/cc_opus55_mgsm_v5/work/gen_4_original.jsonl"
+  },
+  "strengths": {
+   "0.5": {
+    "accuracy": 0.8203,
+    "failures": {
+     "no_answer_line": 12,
+     "wrong_answer": 10,
+     "cut_at_max_tokens": 1
+    },
+    "mean_completion_tokens": 167.4,
+    "by_view": {
+     "base": 0.82
+    },
+    "paired": {
+     "n": 128,
+     "difference_edited_minus_original": 0.2266,
+     "standard_error": 0.0371,
+     "wrong_to_right": 29,
+     "right_to_wrong": 0
+    },
+    "file": "$WSP_ROOT/wsp/runs/cc_opus55_mgsm_v5/work/gen_4_s0.5.jsonl"
+   },
+   "1": {
+    "accuracy": 0.875,
+    "failures": {
+     "wrong_answer": 12,
+     "no_answer_line": 3,
+     "cut_at_max_tokens": 1
+    },
+    "mean_completion_tokens": 169.8,
+    "by_view": {
+     "base": 0.875
+    },
+    "paired": {
+     "n": 128,
+     "difference_edited_minus_original": 0.2812,
+     "standard_error": 0.0414,
+     "wrong_to_right": 37,
+     "right_to_wrong": 1
+    },
+    "file": "$WSP_ROOT/wsp/runs/cc_opus55_mgsm_v5/work/gen_4_s1.jsonl"
+   },
+   "2": {
+    "accuracy": 0.875,
+    "failures": {
+     "wrong_answer": 13,
+     "cut_at_max_tokens": 1,
+     "no_answer_line": 2
+    },
+    "mean_completion_tokens": 168.7,
+    "by_view": {
+     "base": 0.875
+    },
+    "paired": {
+     "n": 128,
+     "difference_edited_minus_original": 0.2812,
+     "standard_error": 0.0429,
+     "wrong_to_right": 38,
+     "right_to_wrong": 2
+    },
+    "file": "$WSP_ROOT/wsp/runs/cc_opus55_mgsm_v5/work/gen_4_s2.jsonl"
+   }
+  }
+ },
+ "type": "forward",
+ "seconds": 227.2
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Inspect factor shapes/types to fix the norm computation without materializing full deltas.\nn=ats[0]\nB,A,s=adapter_factors(ADAPTERS[0],n)\nprint(type(B),type(A),type(s))\nprint('B',getattr(B,'shape',None),'A',getattr(A,'shape',None),'scale',s)\nprint('B dtype',getattr(B,'dtype',None))\nprint('sample factor names',n)\n",
+ "py_run": 3,
+ "turn": 3
+}

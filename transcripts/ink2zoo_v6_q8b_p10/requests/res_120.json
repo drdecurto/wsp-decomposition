@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "v2_random meancos 0.5518\nv2_random_s1 meancos 0.7299\nv2_random_s2 meancos 0.6032\nv2_mined meancos 0.5783\nv2_mined_s1 meancos 0.7724\nv2_mined_s2 meancos 0.6347\nv2_translated meancos 0.3969\nv2_no_counterfactual meancos 0.3633\nv3_random meancos 0.7038\nv3_mined meancos 0.7495\nv4c_8b_s1 meancos 0.6844\nv4c_8b_s2 meancos 0.5941\nv4c_8b_s3 meancos 0.4608\n",
+ "seconds": 6.6
+}

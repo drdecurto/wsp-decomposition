@@ -1,0 +1,6 @@
+Output of your code (Python run 36 of 300, 1.8 s):
+saved ['model.layers.39.mlp.down_proj.weight'] rank1 rel 0.003393001388758421 norm 0.7367006540298462 full relative 217.12359619140625
+strengths will be -2,1,2,4 on same 128 prompts as full-update sweep
+
+
+[forward passes used: 3 of 10; Python runs used: 36 of 300]

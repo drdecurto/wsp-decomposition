@@ -1,0 +1,1 @@
+The practice files differ from the original description, so I’ll construct a deterministic 24-group confirmation panel from the actual split and preserve it for the forward check.

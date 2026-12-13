@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: understand the provided load/save_edit implementation to avoid path errors.\nimport inspect\ntry:\n    print(\"load source:\\n\", inspect.getsource(load))\nexcept Exception as e:\n    print(\"load source fail\", e)\ntry:\n    print(\"load_original source:\\n\", inspect.getsource(load_original))\nexcept Exception as e:\n    print(\"load_original source fail\", e)\ntry:\n    print(\"save_edit source:\\n\", inspect.getsource(save_edit))\nexcept Exception as e:\n    print(\"save_edit source fail\", e)\n\n# print predefined globals likely\nfor k in sorted(globals().keys()):\n    if not k.startswith('_'):\n        print(k, type(globals()[k]).__name__)\n",
+ "py_run": 63,
+ "turn": 68
+}

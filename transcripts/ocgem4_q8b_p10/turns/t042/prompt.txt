@@ -1,0 +1,70 @@
+Output of your code (Python run 37 of 300, 0.3 s):
+[en] SYSTEM: Solve the problem using the stated assumptions. Return only JSON with status, answer, facts, and explanation. Copy the interpreted facts into facts. Use exact rational strings for numbers. If essential information is missing, use needs_clarification; if no feasible solution exists, infeasible; if the objective has no finite maximum, unbounded. Otherwise use solved. Explain briefly in English. Missing fields are shown as ?. For non-solved statuses answer must be {}.
+[es] SYSTEM: Resuelve el problema con los supuestos indicados. Devuelve solo JSON con status, answer, facts y explanation. Incluye los datos interpretados en facts. Expresa los n?meros como cadenas racionales exactas. Si falta informaci?n esencial, usa needs_clarification; si no existe soluci?n factible, infeasible; si el objetivo no tiene m?ximo finito, unbounded. En los dem?s casos usa solved. Explica brevemente en espa?ol. Los datos ausentes se indican con ?. Si status no es solved, answer debe ser {}.
+[de] SYSTEM: L?se die Aufgabe mit den angegebenen Annahmen. Gib nur JSON mit status, answer, facts und explanation zur?ck. ?bernimm die interpretierten Daten in facts. Schreibe Zahlen als exakte rationale Zeichenketten. Fehlen wesentliche Informationen, verwende needs_clarification; gibt es keine zul?ssige L?sung, infeasible; hat das Ziel kein endliches Maximum, unbounded. Andernfalls verwende solved. Erkl?re kurz auf Deutsch. Fehlende Daten sind mit ? markiert. Ist status nicht solved, muss answer {} sein.
+[fr] SYSTEM: R?sous le probl?me avec les hypoth?ses indiqu?es. Renvoie uniquement du JSON avec status, answer, facts et explanation. Recopie les donn?es interpr?t?es dans facts. Exprime les nombres sous forme de cha?nes rationnelles exactes. S'il manque une information essentielle, utilise needs_clarification ; s'il n'existe aucune solution r?alisable, infeasible ; si l'objectif n'a pas de maximum fini, unbounded. Sinon utilise solved. Explique bri?vement en fran?ais. Les donn?es manquantes sont indiqu?es par ?. Si status n'est pas solved, answer doit ?tre {}.
+[zh-cn] SYSTEM: ?????????????????? status?answer?facts ? explanation ? JSON?????????? facts?????????????????????????? needs_clarification??????????? infeasible?????????????? unbounded????? solved??????????????? ? ???? status ?? solved ??answer ??? {}?
+
+--- Check when model gets answer RIGHT vs WRONG ---
+CORRECT [affine|ar|base]:
+  GOLD: {"answer":{"x":"845"},"explanation":"???? ??????? ?? ???????? ??????? ????????.","facts":{"a":"30","b":"25350"},"status":"solved"}
+  PRED: {   "status": "solved",   "answer": {     "x": "845"   },   "facts": {     "a": "30",     "b": "25350"   },   "explanation": "??? ???????? a*x = b? ???? ??? ??????? ??? a? ?? x = b/a. ?????? ????? ???
+CORRECT [rate|ar|base]:
+  GOLD: {"answer":{"speed_kmh":"1835"},"explanation":"???? ??????? ?? ???????? ??????? ????????.","facts":{"distance_km":"14680","duration_h":"8"},"status":"solved"}
+  PRED: {   "status": "solved",   "answer": {     "speed_kmh": "1835"   },   "facts": {     "distance_km": "14680",     "duration_h": "8"   },   "explanation": "?? ???? ?????? ???????? ????? ??????? (14680 ??
+CORRECT [affine|ca|base]:
+  GOLD: {"answer":{"x":"10190/21"},"explanation":"El resultat s'obt? de les dades i les restriccions indicades.","facts":{"a":"42","b":"20380"},"status":"solved"}
+  PRED: {   "status": "solved",   "answer": {     "x": "20380/42"   },   "facts": {     "a": "42",     "b": "20380"   },   "explanation": "L'equaci? a*x = b es pot resoldre per x dividint b entre a. Amb a = 4
+CORRECT [affine|en|base]:
+  GOLD: {"answer":{"x":"6321/19"},"explanation":"The result follows from the stated data and constraints.","facts":{"a":"19","b":"6321"},"status":"solved"}
+  PRED: {   "status": "solved",   "answer": {     "x": "6321/19"   },   "facts": {     "a": "19",     "b": "6321"   },   "explanation": "The equation a*x = b can be solved for x by dividing both sides by a, r
+CORRECT [affine|es|base]:
+  GOLD: {"answer":{"x":"1456"},"explanation":"El resultado se obtiene de los datos y las restricciones indicados.","facts":{"a":"25","b":"36400"},"status":"solved"}
+  PRED: {   "status": "solved",   "answer": {     "x": "1456"   },   "facts": {     "a": "25",     "b": "36400"   },   "explanation": "La ecuaci?n a*x = b se resuelve dividiendo ambos lados entre a, lo que da
+CORRECT [rate|eu|base]:
+  GOLD: {"answer":{"speed_kmh":"1571"},"explanation":"Emaitza adierazitako datu eta murrizketetatik ondorioztatzen da.","facts":{"distance_km":"15710","duration_h":"10"},"status":"solved"}
+  PRED: {   "status": "solved",   "answer": {     "speed_kmh": 1571   },   "facts": {     "distance_km": 15710,     "duration_h": 10   },   "explanation": "Batez besteko abiadura kalkulatzeko distantzia zehaz
+CORRECT [affine|it|base]:
+  GOLD: {"answer":{"x":"845"},"explanation":"Il risultato segue dai dati e dai vincoli indicati.","facts":{"a":"30","b":"25350"},"status":"solved"}
+  PRED: {   "status": "solved",   "answer": {     "x": "845"   },   "facts": {     "a": "30",     "b": "25350"   },   "explanation": "La soluzione dell'equazione a*x = b nei reali ? x = b/a. Sostituendo i val
+CORRECT [affine|lb|base]:
+  GOLD: {"answer":{"x":"1456"},"explanation":"D'Resultat erg?tt sech aus den uginnene Donn?e?n a Bed?ngungen.","facts":{"a":"25","b":"36400"},"status":"solved"}
+  PRED: {   "status": "solved",   "answer": {     "x": "1456"   },   "facts": {     "a": "25",     "b": "36400"   },   "explanation": "De Gleichung a*x = b kann mat a = 25 an b = 36400 gel?st ginn. D'Loesung 
+CORRECT [affine|pt|base]:
+  GOLD: {"answer":{"x":"9667"},"explanation":"O resultado decorre dos dados e restri??es indicados.","facts":{"a":"3","b":"29001"},"status":"solved"}
+  PRED: {   "status": "solved",   "answer": {     "x": 9667   },   "facts": {     "a": 3,     "b": 29001   },   "explanation": "A equa??o a*x = b ? resolvida dividindo b por a. Com a = 3 e b = 29001, x = 2900
+CORRECT [rate|pt|base]:
+  GOLD: {"answer":{"speed_kmh":"1571"},"explanation":"O resultado decorre dos dados e restri??es indicados.","facts":{"distance_km":"15710","duration_h":"10"},"status":"solved"}
+  PRED: {   "status": "solved",   "answer": {     "speed_kmh": 1571   },   "facts": {     "distance_km": 15710,     "duration_h": 10   },   "explanation": "A velocidade m?dia ? calculada dividindo a dist?ncia
+CORRECT [affine|ru|base]:
+  GOLD: {"answer":{"x":"845"},"explanation":"????????? ??????? ?? ????????? ?????? ? ???????????.","facts":{"a":"30","b":"25350"},"status":"solved"}
+  PRED: {   "status": "solved",   "answer": {     "x": "845"   },   "facts": {     "a": "30",     "b": "25350"   },   "explanation": "??? ????????? a*x = b, ??? a = 30 ? b = 25350, ??????: x = b / a = 25350 /
+CORRECT [affine|zh-cn|base]:
+  GOLD: {"answer":{"x":"14577/22"},"explanation":"??????????????","facts":{"a":"22","b":"14577"},"status":"solved"}
+  PRED: {   "status": "solved",   "answer": {     "x": "14577/22"   },   "facts": {     "a": 22,     "b": 14577   },   "explanation": "????????? a*x = b ??? x = b/a??? a ? b ???????? a ? 0????????????" }
+CORRECT [affine|ar|paraphrase]:
+  GOLD: {"answer":{"x":"38703/13"},"explanation":"???? ??????? ?? ???????? ??????? ????????.","facts":{"a":"13","b":"38703"},"status":"solved"}
+  PRED: {   "status": "solved",   "answer": {     "x": "38703/13"   },   "facts": {     "a": "13",     "b": "38703"   },   "explanation": "??? ???????? a*x = b? ???? ??? ??????? ??? a? ??? ???? x = b/a. ??? ?
+CORRECT [affine|ca|paraphrase]:
+  GOLD: {"answer":{"x":"38703/13"},"explanation":"El resultat s'obt? de les dades i les restriccions indicades.","facts":{"a":"13","b":"38703"},"status":"solved"}
+  PRED: {   "status": "solved",   "answer": {     "x": "38703/13"   },   "facts": {     "a": "13",     "b": "38703"   },   "explanation": "Es resol l'equaci? a*x = b en els reals. Donat que a = 13 i b = 38703
+CORRECT [affine|de|paraphrase]:
+  GOLD: {"answer":{"x":"10190/21"},"explanation":"Das Ergebnis folgt aus den angegebenen Daten und Nebenbedingungen.","facts":{"a":"42","b":"20380"},"status":"solved"}
+  PRED: {   "status": "solved",   "answer": {     "x": "20380/42"   },   "facts": {     "a": "42",     "b": "20380"   },   "explanation": "Die Gleichung a*x = b wird gel?st, indem x = b/a berechnet wird. Da a
+CORRECT [affine|en|paraphrase]:
+  GOLD: {"answer":{"x":"978"},"explanation":"The result follows from the stated data and constraints.","facts":{"a":"11","b":"10758"},"status":"solved"}
+  PRED: {   "status": "solved",   "answer": {     "x": "10758/11"   },   "facts": {     "a": "11",     "b": "10758"   },   "explanation": "The equation a*x = b can be solved for x by dividing both sides by a,
+CORRECT [rate|es|paraphrase]:
+  GOLD: {"answer":{"speed_kmh":"1571"},"explanation":"El resultado se obtiene de los datos y las restricciones indicados.","facts":{"distance_km":"15710","duration_h":"10"},"status":"solved"}
+  PRED: {   "status": "solved",   "answer": {     "speed_kmh": "1571"   },   "facts": {     "distance_km": "15710",     "duration_h": "10"   },   "explanation": "La velocidad media se calcula dividiendo la di
+CORRECT [affine|fr|paraphrase]:
+  GOLD: {"answer":{"x":"978"},"explanation":"Le r?sultat d?coule des donn?es et contraintes indiqu?es.","facts":{"a":"11","b":"10758"},"status":"solved"}
+  PRED: {   "status": "solved",   "answer": {     "x": "10758/11"   },   "facts": {     "a": "11",     "b": "10758"   },   "explanation": "L'?quation a*x = b avec a = 11 et b = 10758 peut ?tre r?solue en divi
+CORRECT [affine|it|paraphrase]:
+  GOLD: {"answer":{"x":"1456"},"explanation":"Il risultato segue dai dati e dai vincoli indicati.","facts":{"a":"25","b":"36400"},"status":"solved"}
+  PRED: {   "status": "solved",   "answer": {     "x": "1456"   },   "facts": {     "a": "25",     "b": "36400"   },   "explanation": "La soluzione dell'equazione a*x = b, con a = 25 e b = 36400, si ottiene d
+CORRECT [affine|lb|paraphrase]:
+  GOLD: {"answer":{"x":"9667"},"explanation":"D'Resultat erg?tt sech aus den uginnene Don
+[output cut at 10,000 characters]
+
+[forward passes used: 1 of 10; Python runs used: 37 of 300]

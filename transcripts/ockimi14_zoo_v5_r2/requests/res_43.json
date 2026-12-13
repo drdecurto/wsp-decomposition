@@ -1,0 +1,22 @@
+{
+ "ok": true,
+ "summary": {
+  "n_texts": 128,
+  "total_tokens": 38369,
+  "mean_token_logprob": -3.2425663471221924,
+  "files": [
+   "token_logprobs.npy"
+  ],
+  "type": "teacher_forced",
+  "pass": 5,
+  "model": "edited",
+  "edited_tensors": [
+   "model.layers.39.mlp.down_proj.weight",
+   "model.layers.39.mlp.up_proj.weight",
+   "model.layers.39.self_attn.o_proj.weight"
+  ],
+  "folder": "$WSP_ROOT/wsp/runs/ockimi14_zoo_v5_r2/work/fwd_5"
+ },
+ "type": "forward",
+ "seconds": 21.9
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: negative E improves status rather than formatting; analyze which exact case flips and whether direct-format deletion has any systematic numerical benefit worth retaining.\norig7=[json.loads(x) for x in open(work+'/gen_7_original.jsonl')]\nfor strength in ['-1','0.5','1','2']:\n ee=[json.loads(x) for x in open(work+f'/gen_7_s{strength}.jsonl')]\n def sf(rs):return (sum('/' in x['response'][x['response'].find('\"answer\"'):x['response'].find('\"facts\"')] for x in rs),sum('.' in x['response'][x['response'].find('\"answer\"'):x['response'].find('\"facts\"')] for x in rs))\n print('\\nstrength',strength,'slash/dot',sf(orig7),sf(ee))\n for o,e in zip(orig7,ee):\n  if o['correct']!=e['correct']:\n   print('FLIP',o['id'],o['family'],o['view'],o['language'],o['correct'],'->',e['correct'],'orig fail',o['failure'],'new fail',e['failure'])\n   print('OLD',o['response'][:700].replace('\\n',' '));print('NEW',e['response'][:700].replace('\\n',' '))\n # numeric exact relative gold count\n ex=0;cl=0\n for r in ee:\n  a=parse_answer(r['response']);g=goldans(r);x=nums(a);y=nums(g)\n  if len(x)==len(y) and len(x):\n   ex+=all(abs(xx-yy)<1e-7*max(1,abs(yy)) for xx,yy in zip(x,y))\n   cl+=all(abs(xx-yy)<.01*max(1,abs(yy)) for xx,yy in zip(x,y))\n print('numeric exact close',ex,cl)\n",
+ "py_run": 51,
+ "turn": 60
+}

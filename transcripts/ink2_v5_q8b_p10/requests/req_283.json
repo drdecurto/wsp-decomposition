@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json, os\nimport numpy as np\nwd = os.getcwd()\ntl = np.load(wd + '/fwd_2/token_logprobs.npy')\ntopk_ids = np.load(wd + '/fwd_2/topk_ids.npy')\ntopk_lp = np.load(wd + '/fwd_2/topk_logprobs.npy')\nitems = json.load(open(wd + '/tf_items.json'))\nprint(tl.shape, topk_ids.shape, len(items))\n# tok is available?\nprint(type(tok))\n",
+ "py_run": 281,
+ "turn": 534
+}

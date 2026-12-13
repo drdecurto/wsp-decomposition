@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "keys: ['v2_mined', 'v4c_8b_s1', 'v3_mined', 'v2_random']\nTraceback (most recent call last):\n  File \"$WSP_ROOT/wsp/h/kernel_server.py\", line 186, in run_cell\n    exec(compile(tree, \"<cell>\", \"exec\"), G)\n  File \"<cell>\", line 6, in <module>\nTypeError: not enough arguments for format string\n",
+ "seconds": 0.6
+}

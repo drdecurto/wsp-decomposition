@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: kernel restarted and helper environment changed; inspect provided helpers and work/edited state before finalizing.\nimport inspect, os\nprint([x for x in dir() if not x.startswith('_')][:80])\ntry:\n    print(inspect.getsource(load)[:2000])\nexcept Exception as ex:\n    print('load err', ex)\ntry:\n    print(inspect.getsource(edited)[:1000])\nexcept Exception as ex:\n    print('edited err', ex)\ntry:\n    print(inspect.getsource(save_edit)[:1500])\nexcept Exception as ex:\n    print('save_edit err', ex)\n",
+ "py_run": 154,
+ "turn": 170
+}

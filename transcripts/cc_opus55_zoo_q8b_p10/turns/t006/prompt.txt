@@ -1,0 +1,6 @@
+Output of your code (Python run 5 of 300, 0.6 s):
+<cell>:4: UserWarning: you are shuffling a 'StringArray' object which is not a subclass of 'Sequence'; `shuffle` is not guaranteed to behave correctly. E.g., non-numpy array/tensor objects with view semantics may contain duplicates after shuffling.
+512 {'product': 204, 'energy': 103, 'rate': 103, 'variance': 102}
+
+
+[forward passes used: 0 of 10; Python runs used: 5 of 300]

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json, collections\nwork = \"$WSP_ROOT/wsp/runs/ink2zoo_v6_q8b_p10/work\"\nfail = collections.Counter(); lang = collections.Counter(); view = collections.Counter()\ncorr_by = collections.Counter(); tot_by = collections.Counter()\nrows = []\nwith open(work + \"/gen_1.jsonl\") as f:\n    for line in f:\n        d = json.loads(line); rows.append(d)\n        tot_by[d[\"language\"]] += 1\n        if d[\"correct\"]: corr_by[d[\"language\"]] += 1\n        else: fail[d[\"failure\"]] += 1\nprint(\"failures:\", fail)\nfor L in sorted(tot_by): print(L, corr_by[L], \"/\", tot_by[L])\n",
+ "py_run": 86,
+ "turn": 101
+}

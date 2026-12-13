@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Identify which trained changes the current last-layer down_proj edit summarizes, and checkpoint it.\nimport shutil, os, time\nif not os.path.exists('checkpoint_down39'): shutil.copytree('edited','checkpoint_down39')\nprint('ADAPTERS',ADAPTERS)\nats=adapter_tensors(ADAPTERS[0]); print('n tensors',len(ats),'first',ats[:12],'last',ats[-4:])\nname='model.layers.39.mlp.down_proj.weight'\nW0=load_original(name); D=(load(name)-W0).numpy()\n# Leading SVD vectors for subsequent comparisons\nU,S,Vt=sla.svd(D,full_matrices=False,lapack_driver='gesdd',check_finite=False)\nprint('S top',S[:8])\nrows=[]; t=time.time()\nDn=np.linalg.norm(D)\nfor ad in ADAPTERS:\n B,A,scale=adapter_factors(ad,name)\n Bn=B.numpy(); An=A.numpy()\n # inner product without materializing the adapter's full update\n inn=scale*float(np.sum((D@An.T)*Bn.T))\n dn=scale*float(np.linalg.norm(Bn@An))\n rows.append((ad,inn/(Dn*dn),inn/(dn*dn),dn,float(scale)))\nprint('adapter: cosine with D, optimal multiplier of adapter delta to D, adapter norm, scale')\nfor x in rows: print(x)\nprint('elapsed',time.time()-t)\nnp.savez('down39_edit_svd.npz',U=U[:,:64],S=S[:64],Vt=Vt[:64])\n",
+ "py_run": 27,
+ "turn": 38
+}

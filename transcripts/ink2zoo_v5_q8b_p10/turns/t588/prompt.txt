@@ -1,0 +1,5 @@
+Output of your code (Python run 84 of 300, 0.6 s):
+err unable to mmap 174655536 bytes from file <$WSP_ROOT/wsp/zoo8b/v2_mined.safetensors>: Cannot allocate memory (12)
+
+
+[forward passes used: 1 of 10; Python runs used: 84 of 300]

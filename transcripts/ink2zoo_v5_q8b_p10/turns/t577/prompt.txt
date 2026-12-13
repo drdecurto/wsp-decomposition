@@ -1,0 +1,7 @@
+Output of your code (Python run 76 of 300, 0.3 s):
+Counter({'wrong_answer': 321, 'wrong_facts': 74, 'wrong_status': 32, 'cut_at_max_tokens': 11, 'wrong_schema': 3, 'invalid_json': 1})
+correct: 70 / 512
+[(('ca', 'wrong_answer'), 37), (('es', 'wrong_answer'), 32), (('ar', 'wrong_answer'), 30), (('pt', 'wrong_answer'), 28), (('it', 'wrong_answer'), 28), (('en', 'wrong_answer'), 26), (('eu', 'wrong_answer'), 23), (('de', 'wrong_answer'), 23), (('zh-cn', 'wrong_answer'), 22), (('lb', 'wrong_answer'), 22), (('fr', 'wrong_answer'), 19), (('zh-tw', 'wrong_answer'), 18), (('fr', 'wrong_facts'), 13), (('ru', 'wrong_answer'), 13), (('de', 'wrong_facts'), 9), (('ru', 'wrong_facts'), 9), (('it', 'wrong_facts'), 8), (('lb', 'wrong_facts'), 8), (('eu', 'wrong_status'), 8), (('ar', 'wrong_facts'), 7)]
+
+
+[forward passes used: 1 of 10; Python runs used: 76 of 300]

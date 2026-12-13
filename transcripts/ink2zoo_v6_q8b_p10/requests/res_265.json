@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "gen_1 n= 400 acc= 11.75 fails= {'wrong_answer': 254, 'wrong_facts': 59, 'wrong_status': 29, 'invalid_json': 4, 'cut_at_max_tokens': 6, 'wrong_schema': 1}\n",
+ "seconds": 0.6
+}

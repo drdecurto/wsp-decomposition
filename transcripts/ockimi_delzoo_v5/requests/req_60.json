@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: reviewing saved masks and all measured pass results will identify whether any candidate has a reliable positive dose-response worth confirming.\nimport os, json, glob, torch, numpy as np, pandas as pd\nwork='$WSP_ROOT/runs/ockimi_delzoo_v5/work'\nprint('cwd files', sorted(os.path.basename(x) for x in glob.glob(work+'/*'))[-80:])\nprint('\\nNOTES\\n',open(work+'/notes.md').read()[-8000:])\nprint('\\nEDITED', edited(), 'deleted', deleted_total())\nfor f in sorted(glob.glob(work+'/*.pt')):\n    try:\n        x=torch.load(f,map_location='cpu',weights_only=False)\n        if isinstance(x,dict):\n            desc={k:(tuple(v.shape),int(v.sum()) if v.dtype==torch.bool else None) for k,v in x.items() if hasattr(v,'shape')}\n            print(os.path.basename(f),len(x),str(desc)[:600])\n        else: print(os.path.basename(f),type(x),str(x)[:300])\n    except Exception as e: print(f,e)\nprint('\\nGEN FILES')\nfor f in sorted(glob.glob(work+'/gen*.jsonl')):\n    rows=[json.loads(l) for l in open(f)]\n    print(os.path.basename(f),len(rows),rows[0].keys())\n",
+ "py_run": 52,
+ "turn": 61
+}

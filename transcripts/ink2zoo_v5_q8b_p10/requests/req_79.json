@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json, os\nstats_path = '$WSP_ROOT/wsp/practice_v2/stats.json'\ntry:\n    print(open(stats_path).read()[:2000])\nexcept Exception as e:\n    print('err', e)\n",
+ "py_run": 78,
+ "turn": 578
+}

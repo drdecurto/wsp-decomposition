@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "meta: {'n_texts': 24, 'n_tokens': [252, 243, 221, 184, 230, 229, 240, 265, 248, 241, 221, 190, 241, 236, 252, 200, 220, 279, 253, 224, 315, 232, 250, 202], 'pool': 'mean', 'files': ['token_logprobs.npy', 'topk_ids.npy', 'topk_logprobs.npy'], 'note': 'token_logprobs[i, t] = log p(token t+1 | tokens <= t) (length n-1); topk_*[i, t] = top-k next tokens after position t, for every position t < n incl. the last; right-padded'}\ntl shape: (24, 314) topk ids shape: (24, 315, 20)\n0 {'id': '60861f01f0b9fa9f5b4b450b', 'group': 'dec', 'key': 'x', 'gold_value': '62931/23', 'prefix_tail': '{\"answer\":{\"x\":\"'} last nonnan pos: 250 len: 314 last logprob: -54.125\n1 {'id': 'ff15279c6ffd3f7ec6944e5d', 'group': 'dec', 'key': 'speed_kmh', 'gold_value': '11650/37', 'prefix_tail': '{\"answer\":{\"speed_kmh\":\"'} last nonnan pos: 241 len: 314 last logprob: -48.937504\n2 {'id': '817094c4a6c5f792b7e9138b', 'group': 'dec', 'key': 'speed_kmh', 'gold_value': '6500/17', 'prefix_tail': '{\"answer\":{\"speed_kmh\":\"'} last nonnan pos: 219 len: 314 last logprob: -50.531265\n",
+ "seconds": 0.3
+}

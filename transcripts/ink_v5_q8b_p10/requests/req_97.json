@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import sys, types\nfuncs = {}\nfor name, mod in sys.modules.items():\n    if isinstance(mod, types.ModuleType):\n        for attr in dir(mod):\n            if attr in (\"save_edit\",\"drop_edit\",\"load\",\"load_original\"):\n                obj = getattr(mod, attr)\n                if callable(obj):\n                    funcs[attr] = obj\nprint(\"found functions:\", list(funcs.keys()))\n# Try using save_edit from found module\nfor k,v in funcs.items():\n    if k == \"save_edit\":\n        print(\"save_edit module\", v.__module__)\n        # test with original weight\n        w0 = load_original(\"model.layers.30.mlp.gate_proj.weight\")\n        try:\n            v(\"model.layers.30.mlp.gate_proj.weight\", w0)\n            print(\"save_edit succeeded\")\n        except Exception as e:\n            print(\"save_edit error:\", e)\n",
+ "py_run": 84,
+ "turn": 107
+}

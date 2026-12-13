@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Analyze teacher-forced gold-token logprobs to find systematic low-probability tokens.\nimport json, os, collections, math, re\nimport numpy as np\nfrom tokenizers import Tokenizer\nfwd='fwd_2'\nmeta=json.load(open(fwd+'/meta.json'))\nprint(json.dumps(meta, indent=1)[:2000])\ntl=np.load(fwd+'/token_logprobs.npy', allow_pickle=True)\ntop_ids=np.load(fwd+'/topk_ids.npy', allow_pickle=True)\ntop_lp=np.load(fwd+'/topk_logprobs.npy', allow_pickle=True)\nprint('shapes', tl.shape, top_ids.shape, top_lp.shape)\nprint('n nan rows?', np.isnan(tl).all(axis=1).sum() if tl.dtype==object else '')\nprint(type(tl), tl.dtype)\n",
+ "py_run": 40,
+ "turn": 111
+}

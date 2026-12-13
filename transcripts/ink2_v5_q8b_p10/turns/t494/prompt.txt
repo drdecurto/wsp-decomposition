@@ -1,0 +1,41 @@
+Output of your code (Python run 242 of 300, 0.6 s):
+EXACT_MATCH?? 60
+different_value 24
+different_str 20
+EXACT_MATCH_str?? 18
+null_vs_? 16
+same_value_type_diff 14
+null_vs:65 1
+val_vs_null 1
+key_mismatch:convention 1
+
+--- different_value
+('f1e035d5d0d24c8afea1e93b', 'total', '493', '1')
+('1c18306821656a5cf40d61f5', 'weight_a', '65', 2)
+('3591943094deb06b9e791524', 'capacity_wh', '9830', '98300')
+('7bb162b776d97cda0bc1b3c1', 'capacity_wh', '14740', '737/50')
+('2229c3e11f8fb585bde37927', 'capacity_wh', '15290', '611.6')
+('a05d4c3e9f3e88771975afce', 'capacity_wh', '3160', '79/25')
+('9e1782326f3463e68f11f6b9', 'capacity_wh', '6440', '644')
+('335ac81ab3ca2e69abb5335a', 'capacity_wh', '16070', '160700')
+--- different_str
+('128bb4182171134cbfaa7e02', 'total', '1010', 'x + y = 1010')
+('5e3ccef4b33ef61e2c287aed', 'total', '1334', 'x+y=1334')
+('3712a23609271b62e7443256', 'total', '1235', 'x + y = 1235')
+('3d5a1db5db78ecb74fe782bc', 'domain', 'nonnegative', 'real')
+('770bc5d2944282d04e9e56ba', 'total', '1023', '511.5 + 511.5 = 1023')
+('c3856cbf4ecab448191808fc', 'total', '1225', 'x + y = 1225')
+('049dcdb3253dfa60d001cb9a', 'total', '133', 'x + y = 133')
+('02784351baa7075bf519fc55', 'total', '202', '101 + 101 = 202')
+--- null_vs_?
+('3f60fcccb52ebf9c8a5b3438', 'convention')
+('ac0b2ece34b3323bae0dbd1a', 'distance_km')
+('f8a03eee45e5480b76d753f2', 'distance_km')
+('0dfa3f3b73f8f78d43d1cf40', 'convention')
+('ff784a625b192dcb74a3ae58', 'distance_km')
+('657c7b39a0028c6f680f802b', 'convention')
+('16e079e1f69bb6857a52de1b', 'distance_km')
+('c599813c73b04c0f57646955', 'convention')
+
+
+[forward passes used: 2 of 10; Python runs used: 242 of 300]

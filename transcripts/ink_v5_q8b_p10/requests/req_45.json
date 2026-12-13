@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Properly register original via save_edit API\nimport torch, os\nname = \"model.layers.30.mlp.gate_proj.weight\"\norig_t = load_original(name)\n# Drop old edit to clear metadata\ntry:\n    drop_edit(name)\n    print(\"dropped old edit\")\nexcept Exception as e:\n    print(\"drop error:\", e)\n# Save original back\nsave_edit(name, orig_t)\nprint(\"saved original to edit framework\")\n# Verify load works\ncurr = load(name)\nprint(\"load ok, shape:\", curr.shape, \"same?\", torch.allclose(orig_t, curr))\n# Check edited folder contents\ned = \"$WSP_ROOT/wsp/runs/ink_v5_q8b_p10/work/edited\"\nprint(\"edited contents:\", os.listdir(ed))\n",
+ "py_run": 40,
+ "turn": 47
+}

@@ -1,0 +1,78 @@
+Output of your code (Python run 22 of 300, 4.5 s):
+[
+  {
+    "name": "model.layers.34.mlp.gate_proj.weight",
+    "source": "v4c_8b_s1",
+    "rank": 8,
+    "delta_fro": 1.2733243703842163,
+    "weight_fro": 187.7725830078125,
+    "relative_fro": 0.00678120506927371,
+    "energy": 0.9329460859298706
+  },
+  {
+    "name": "model.layers.34.mlp.up_proj.weight",
+    "source": "v4c_8b_s1",
+    "rank": 8,
+    "delta_fro": 1.236330270767212,
+    "weight_fro": 205.50718688964844,
+    "relative_fro": 0.006015995517373085,
+    "energy": 0.9374609589576721
+  },
+  {
+    "name": "model.layers.34.mlp.down_proj.weight",
+    "source": "v4c_8b_s1",
+    "rank": 8,
+    "delta_fro": 0.7138856649398804,
+    "weight_fro": 195.88009643554688,
+    "relative_fro": 0.0036445034202188253,
+    "energy": 0.9517647624015808
+  },
+  {
+    "name": "model.layers.34.self_attn.o_proj.weight",
+    "source": "v4c_8b_s1",
+    "rank": 8,
+    "delta_fro": 0.5231480598449707,
+    "weight_fro": 111.0127182006836,
+    "relative_fro": 0.004712505731731653,
+    "energy": 0.9439167380332947
+  },
+  {
+    "name": "model.layers.35.mlp.gate_proj.weight",
+    "source": "v4c_8b_s1",
+    "rank": 8,
+    "delta_fro": 1.2834300994873047,
+    "weight_fro": 192.93898010253906,
+    "relative_fro": 0.006651999894529581,
+    "energy": 0.9438371062278748
+  },
+  {
+    "name": "model.layers.35.mlp.up_proj.weight",
+    "source": "v4c_8b_s1",
+    "rank": 8,
+    "delta_fro": 1.2639477252960205,
+    "weight_fro": 201.56796264648438,
+    "relative_fro": 0.006270578596740961,
+    "energy": 0.9534767270088196
+  },
+  {
+    "name": "model.layers.35.mlp.down_proj.weight",
+    "source": "v4c_8b_s1",
+    "rank": 8,
+    "delta_fro": 0.8996665477752686,
+    "weight_fro": 176.77200317382812,
+    "relative_fro": 0.005089417565613985,
+    "energy": 0.9881510734558105
+  },
+  {
+    "name": "model.layers.35.self_attn.o_proj.weight",
+    "source": "v4c_8b_s1",
+    "rank": 8,
+    "delta_fro": 0.7294748425483704,
+    "weight_fro": 104.78020477294922,
+    "relative_fro": 0.006961952894926071,
+    "energy": 0.9663235545158386
+  }
+]
+
+
+[forward passes used: 4 of 10; Python runs used: 22 of 300]

@@ -1,0 +1,6 @@
+Output of your code (Python run 33 of 300, 9.0 s):
+{'model.layers.39.mlp.down_proj.weight': 2.136066436767578, 'model.layers.39.mlp.up_proj.weight': 3.6242787837982178, 'model.layers.39.self_attn.o_proj.weight': 1.505988597869873}
+tune ids 128
+
+
+[forward passes used: 2 of 10; Python runs used: 33 of 300]

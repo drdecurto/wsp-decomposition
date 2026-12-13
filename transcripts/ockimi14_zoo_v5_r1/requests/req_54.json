@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Resolve the harness output path and compare consensus rankings across final layers and projection types.\nimport glob\nprint('gen paths',glob.glob('$WSP_ROOT/**/gen_7_original.jsonl',recursive=True)[:10])\nprint('cwd',os.getcwd())\nzs['fullname']='model.layers.'+zs.layer.astype(str)+'.'+(zs.proj.str.contains('proj').map({True:'',False:''})) # placeholder\n# Explicit candidate ranking.\nfor metric in ['rel','mined_cos','mined_snr','random_cos','random_snr','v4c_cos','v4c_snr']:\n    q=zs.sort_values(metric,ascending=False).head(16)\n    print('\\nTOP',metric)\n    print(q[['layer','proj',metric]].to_string(index=False))\nprint('\\nLATE LAYERS')\nprint(zs[zs.layer>=34].to_string(index=False))\n",
+ "py_run": 44,
+ "turn": 66
+}

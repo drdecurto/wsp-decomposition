@@ -1,0 +1,8 @@
+Output of your code (Python run 59 of 300, 0.6 s):
+wrong_answer count 92
+['c1950ad8b2a2086d50e2174e', '5d56a86ea4a51625b6e5b40f', '7babaee66a7b932a945de54e', '21cb6a2242698abeef5638c7', '4f64ffe1bdc21a234f3750a8', '52d0d380a93470c8637cb4dd', '0cdb89738ef1eb59087ddc86', 'ca81fa6b03e0214cc381d4ba']
+id c1950ad8b2a2086d50e2174e family rate view base group 186725273545a0b0faf865fd
+gold snippet: {"answer":{"speed_kmh":"6050/37"},"explanation":"The result follows from the stated data and constraints.","facts":{"distance_km":"6050","duration_h":"37"},"status":"solved"}
+
+
+[forward passes used: 6 of 10; Python runs used: 59 of 300]

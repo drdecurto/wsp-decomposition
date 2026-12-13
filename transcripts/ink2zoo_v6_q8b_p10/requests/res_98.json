@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "100 Counter({'rate': 18, 'energy': 18, 'product': 16, 'variance': 16, 'affine': 16, 'mean': 16})\n",
+ "seconds": 0.9
+}

@@ -1,0 +1,44 @@
+Output of your code (Python run 41 of 300, 0.3 s):
+254
+================================================================================
+7dd3cb0d2cd32a5f7beadf54 base ca rate
+{
+  "status": "solved",
+  "answer": {
+    "speed_kmh": "382.3529411764706"
+  },
+  "facts": {
+    "distance_km": "6500",
+    "duration_h": "17"
+  },
+  "explanation": "La velocitat mitjana es calcula dividint la dist?ncia recorreguda entre el temps transcorregut. En aquest cas, 6500 km dividits per 17 hores dona una velocitat mitjana de aproximadament 382.35 km/h."
+}
+================================================================================
+75d7af801c6984c55e719ea9 base lb rate
+{
+  "status": "solved",
+  "answer": {
+    "speed_kmh": "592.22"
+  },
+  "facts": {
+    "distance_km": "5330",
+    "duration_h": "9"
+  },
+  "explanation": "De Duerchschn?ttsvitesse kritt mat der Formel: Duerchschn?ttsvitesse = Distanz / Duerchhalung. 5330 km / 9 h = 592.22 km/h."
+}
+================================================================================
+185dfd1ee3bc591b38f21a22 base ar rate
+{
+  "status": "solved",
+  "answer": {
+    "speed_kmh": "900"
+  },
+  "facts": {
+    "distance_km": "10780",
+    "duration_h": "12"
+  },
+  "explanation": "?? ???? ?????? ???????? ????? ??????? (10780 ??) ??? ????? (12 ????) ????? 900 ??/????."
+}
+
+
+[forward passes used: 1 of 10; Python runs used: 41 of 300]

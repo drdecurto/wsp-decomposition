@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Check gen_1 and sweep results\nimport json\nwith open('gen_1.jsonl') as fh:\n    d = json.loads(fh.readline())\nprint(list(d.keys()))\n# summarize if it's a comparison record\n",
+ "py_run": 184,
+ "turn": 215
+}

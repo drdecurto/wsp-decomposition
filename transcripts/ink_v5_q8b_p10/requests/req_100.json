@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "print(\"SUBMISSION: original Qwen3-8B weights; edit removed\")\nprint(\"REASON: layer-30 gate_proj +0.02 to first 512 dims caused monotonic accuracy drop\")\nprint(\"SWEEP EVIDENCE (gen_5): original 26/128, +0.5 14/128, +1 6/128, +2 0/128\")\nprint(\"EDITED DIR EMPTY:\", __import__(\"os\").listdir(\"./edited\"))\n",
+ "py_run": 87,
+ "turn": 111
+}

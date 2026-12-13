@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Build split of group_ids into selection (A) and holdout (B); sample 512 diagnostic prompts from A\nimport numpy as np, random\nrng=np.random.default_rng(0)\ng=P.group_id.unique(); rng.shuffle(g)\nA=set(g[:len(g)//2]); B=set(g[len(g)//2:])\njson.dump({'A':list(map(str,A)),'B':list(map(str,B))},open('split.json','w'))\nPA=P[P.group_id.isin(A)&(P.view!='units')]\n# stratify: sample per (language, view) ~ 512/(13*8)=~5\nS=PA.groupby(['language','view'],group_keys=False).apply(lambda d:d.sample(5,random_state=1))\nS=S.sample(512,random_state=2) if len(S)>512 else S\nprint(len(S), S.family.value_counts().to_dict())\njson.dump(list(S.id),open('diag1.json','w'))\n",
+ "py_run": 5,
+ "turn": 5
+}

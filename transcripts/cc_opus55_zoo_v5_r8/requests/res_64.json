@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens', 'response']\noriginal 128 0.086 [('wrong_answer', 79), ('wrong_facts', 27), (None, 11), ('wrong_status', 6), ('cut_at_max_tokens', 5)]\ns0.5 128 0.102 [('wrong_answer', 80), ('wrong_facts', 25), (None, 13), ('wrong_status', 7), ('invalid_json', 2), ('cut_at_max_tokens', 1)]\ns1 128 0.086 [('wrong_answer', 77), ('wrong_facts', 28), (None, 11), ('wrong_status', 7), ('cut_at_max_tokens', 3), ('invalid_json', 2)]\ns2 128 0.062 [('wrong_answer', 39), ('wrong_schema', 26), ('wrong_facts', 22), ('cut_at_max_tokens', 18), ('wrong_status', 8), (None, 8)]\n",
+ "seconds": 0.9
+}

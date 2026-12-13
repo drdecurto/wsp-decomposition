@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "0 rms 0.0 rel 0.0 cos 1.0\n8 rms 0.0 rel 0.0 cos 1.0\n16 rms 0.0 rel 0.0 cos 1.0\n24 rms 0.0 rel 0.0 cos 1.0\n28 rms 0.0 rel 0.0 cos 1.0\n29 rms 0.0 rel 0.0 cos 1.0\n30 rms 0.0436 rel 0.0062 cos 0.99998\n31 rms 0.0918 rel 0.0116 cos 0.99993\n32 rms 0.1086 rel 0.0125 cos 0.99993\n34 rms 0.1584 rel 0.0145 cos 0.9999\n35 rms 0.2052 rel 0.0146 cos 0.9999\n36 rms 0.1013 rel 0.0441 cos 0.99903\n\n family\naffine 32 0.543\nenergy 32 0.562\nmean 32 0.591\nproduct 32 0.537\nrate 32 0.544\nvariance 32 0.508\n\n view\nbase 24 0.557\nboundary 24 0.51\ncontext_academic 24 0.523\ncontext_business 24 0.558\ncounterfactual 24 0.577\ndistractor 24 0.552\nexpansion 24 0.577\nparaphrase 24 0.526\n\n language\nar 15 0.43\nca 15 0.532\nde 15 0.577\nen 15 0.58\nes 14 0.551\neu 17 0.619\nfr 13 0.585\nit 15 0.619\nlb 14 0.688\npt 15 0.614\nru 15 0.466\nzh-cn 15 0.418\nzh-tw 14 0.44\n\nNumeric closeness Counter({('energy', 'far'): 71, ('mean', 'far'): 64, ('variance', 'far'): 64, ('rate', 'far'): 55, ('affine', 'far'): 36, ('product', 'far'): 35})\n",
+ "seconds": 0.3
+}

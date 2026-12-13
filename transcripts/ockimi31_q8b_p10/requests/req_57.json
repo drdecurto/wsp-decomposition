@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: all diagnostics remain in the actual cwd work folder; summarize prior generations and current neuron edit before spending another pass.\nimport os, glob, json, numpy as np, torch\nW=os.getcwd(); print('WORK',W)\nprint(open(W+'/notes.md').read())\nprint('\\nFILES')\nfor p in sorted(glob.glob(W+'/*')): print(os.path.basename(p),os.path.getsize(p) if os.path.isfile(p) else 'dir')\nprint('VARS',[k for k in globals() if not k.startswith('_')])\nfor p in sorted(glob.glob(W+'/gen_*.jsonl')): print('GEN',os.path.basename(p),sum(1 for _ in open(p)))\nfor p in sorted(glob.glob(W+'/fwd_*/meta.json')): print('META',os.path.basename(os.path.dirname(p)),open(p).read()[:700])\nname='model.layers.32.mlp.down_proj.weight'\nA=load_original(name); B=load(name); d=(B-A)\nix=(d!=0).nonzero()\nprint('EDIT diff norm',d.norm().item(),'nonzero',len(ix),'index range', (ix[:5].tolist(),ix[-5:].tolist()) if len(ix) else None)\nif len(ix):\n    j=int(ix[0,1]); print('COLUMN',j,'ratio norm',B[:,j].norm().item()/A[:,j].norm().item(),'unique ratios',torch.unique(B[:,j]/A[:,j])[:10])\nfor fn in ['diag_ids.json','confirm_ids.json']:\n    if os.path.exists(W+'/'+fn):\n        x=json.load(open(W+'/'+fn)); print(fn,len(x),x[:3])\n",
+ "py_run": 49,
+ "turn": 63
+}

@@ -1,0 +1,21 @@
+Output of your code (Python run 71 of 300, 1.8 s):
+usable 201 74.0
+(35, 9510, 0.22, 1.94, 26.42) ['?', '?', ',', '\n', '...\n', ' \n'] [' cityName', ' objectId', 'mPid', 'endTime', ' itemId', ' itemName']
+(35, 3576, 0.4, 1.05, 56.01) ['', '?', '?', '?', '?', '?'] ['', ' ?????', '?', '?', '?', '?']
+(35, 6412, 0.37, 0.59, 69.28) ['?', '\ufeff', '?', '?', '\ufeff\n', '?'] ['DSP', '', 'pairs', 'Fear', 'magnitude', 'coding']
+(35, 8545, 0.36, 0.5, 50.19) ['?', '(KP', '??', '_Parms', '??', '?'] ['ll', '++++++++++++++++++++++++++++++++', '%%\n', ' immac', ' onslaught', ' @}']
+(25, 6842, -0.68, -0.22, 0.33) ['?', '?y', 'ADM', 'Alg', '\\R', 'aged'] ['IDA', 'WithTag', 'toMatchSnapshot', ' Meredith', ' Pers', 'Pers']
+(34, 9448, 0.42, 0.35, -1.77) ['??', 'OwnProperty', 'cluded', 'Indented', '????', ' nya'] ['ewart', ' //~', 'anza', 'eea', ' spons', 'endment']
+(32, 6897, -0.57, -0.23, 3.88) [' and', '?', ' or', '?', '?', '?'] ['???', '???', 'OfClass', '???', '??', "'||"]
+(25, 8973, -0.52, -0.25, -0.05) ['????', '??', ' elkaar', 'ascript', '?', 'opensource'] ['spec', ' B', '???', 'ondo', ' R', 'ordes']
+(34, 851, -0.4, -0.29, -14.97) ['&#', '?', "''", '~', '*', '?'] ['FML', ' startPos', '.breakpoints', '...\n\n\n\n\n\n', '.started', 'tres']
+(30, 7105, -0.67, -0.16, 3.79) ['??', 'unately', '???', ':type', ' getCount', ':name'] ['ipse', '?', '?', 'bral', ' ?', ' intellig']
+(28, 7586, -0.57, -0.17, 3.05) ['?', 'anker', 'etas', 'INGS', 'kus', '??'] ['???', '??', '??', '???', '????', '??']
+(34, 6244, -0.36, -0.25, 1.49) ['?', 'andex', 'trie', ' ?.', 'cities', 'inema'] ['II', '\\\n', ' Bab', ' taper', ' inquiries', 'BB']
+(34, 9899, -0.51, -0.17, 3.5) [' w?', ' ?wi?t', ' mi?dzynarodow', ' ??', ' ?', ' ?????'] ['s', 'es', 'e', 'ing', 'er', 'y']
+(30, 1954, -0.42, -0.17, -0.67) ['??', ' fraction', '????', ' fractions', ' Fraction', '_fraction'] [' forward', 'forward', '?', '_SL', ' FORWARD', 'hausen']
+(33, 5393, 0.42, 0.17, -0.07) ['??', ' Dangerous', '",\r\n', ' uncomfort', 'isko', '"),\r\n'] ['??', '?', 'hack', 'Iter', ' rav', '?']
+(25, 4406, -0.63, -0.11, 0.36) ['?', ' ??', '?', 'nge', 'oodle', 'ives'] ['spec', '?', 'azzo', ' {_', '?', '?']
+
+
+[forward passes used: 6 of 10; Python runs used: 71 of 300]

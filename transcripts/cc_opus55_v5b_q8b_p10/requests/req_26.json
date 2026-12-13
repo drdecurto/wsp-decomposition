@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Selectivity analysis of L34 (and L31) MLP activations at decision positions vs all others\ndef collect(L):\n    A=np.load(F4+f'mlp_act_L{L}.npy',mmap_mode='r')\n    X=[];lab=[];tid=[]\n    for i in range(16):\n        x=np.asarray(A[i,:NT4[i]],dtype=np.float32); X.append(x)\n        l=np.zeros(NT4[i],bool); l[D[i]]=True; lab.append(l); tid.append(np.full(NT4[i],i))\n    return np.concatenate(X),np.concatenate(lab),np.concatenate(tid)\nfor L in [28,31,34]:\n    X,lab,tid=collect(L)\n    mu1=X[lab].mean(0); sd0=X[~lab].std(0)+1e-3; mu0=X[~lab].mean(0)\n    z=(mu1-mu0)/sd0\n    top=np.argsort(-np.abs(z))[:8]\n    print(L, X.shape, [(int(n),round(float(z[n]),1),round(float(mu1[n]),2), round(float(np.abs(X[~lab][:,n]).max()),2)) for n in top[:6]])\n",
+ "py_run": 22,
+ "turn": 26
+}

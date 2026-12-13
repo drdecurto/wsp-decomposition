@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Which adapter changes write directly onto the '/' vs '.' logit direction (and '\"' (330) vs ' ' (220) quote-the-number direction)?\nlm=load_original('lm_head.weight'); nw=load_original('model.norm.weight')\ndef udir(a,b): u=(lm[a]-lm[b])*nw; return u/u.norm()\nU={'slash_vs_dot':udir(14,13),'quote_vs_space':udir(330,220)}\nout=[]\nfor n in names:\n    if not any(m in n for m in ['o_proj','down_proj']): continue\n    fs={a:g(a,n) for a in ADAPTERS}\n    row={'name':n}\n    for kname,u in U.items():\n        # per-adapter projection vector u^T B A (length in-dim); mean over adapters\n        vs=[(u@B)@A for B,A in fs.values()]\n        mv=torch.stack(vs).mean(0)\n        row[kname]=float(mv.norm()); row[kname+'_cons']=float(mv.norm()/torch.stack(vs).norm(dim=1).mean())\n    out.append(row)\nO=pd.DataFrame(out); O.to_csv('zoo_udir.csv')\nprint(O.sort_values('slash_vs_dot',ascending=False).head(10).to_string())\nprint(O.sort_values('quote_vs_space',ascending=False).head(6).to_string())\n",
+ "py_run": 23,
+ "turn": 25
+}

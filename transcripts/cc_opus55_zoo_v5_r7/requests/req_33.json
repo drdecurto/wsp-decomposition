@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Inspect prior forward results and key variables to reconstruct findings\nW=WORK; print(W, sorted(os.listdir(W)))\nfor f in sorted(glob.glob(W+'/gen_*.jsonl')): print(f.split('/')[-1], sum(1 for _ in open(f)))\nfor f in sorted(glob.glob(W+'/fwd_*/meta.json')):\n    m_=json.load(open(f)); print(f.split('/')[-2], {k:(v if len(str(v))<200 else str(v)[:200]) for k,v in m_.items() if k!='texts'})\nprint(type(diag), str(diag)[:600])\nprint(len(selG),len(holdG),len(sample))\n",
+ "py_run": 30,
+ "turn": 33
+}

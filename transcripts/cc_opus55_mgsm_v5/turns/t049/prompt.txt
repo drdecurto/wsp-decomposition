@@ -1,0 +1,21 @@
+Output of your code (Python run 44 of 300, 0.9 s):
+            correct_o  correct_e
+language_o                      
+bn               0.80       0.80
+de               1.00       1.00
+en               1.00       1.00
+es               0.50       0.50
+fr               1.00       1.00
+ja               0.75       0.75
+ru               0.54       0.91
+sw               0.50       0.25
+te               0.50       0.50
+th               1.00       1.00
+zh               1.00       1.00
+sw 'i) + 1.5 saa (siku ya tatu) = 6 saa  \n\nKwa kila wiki, John anakimbia 6 saa.  \nKwa kila saa, John anakimbia maili 60.  \n\nKwa kila wiki, John anakimbia:  \n6 saa ? 60 maili/saa = 360 maili  \n\nAnswer: 360'
+ru ' ?? 2 ???? ?????? ???? ? ??? = 11 - 2 = 9 ???.\n4. ??? ?? 5 ??? ?????? ???????? ? ??????? = 9 - 5 = 4 ????.\n\n**?????: 4**'
+es ' que Corey ? Amy tiene 11 - 2 = 9 a?os.\n- Amy es 5 a?os mayor que Jackson ? Jackson tiene 9 - 5 = 4 a?os.\n\n**Answer: 4**'
+sw ' $33 = $17  \n\nEach pizza box costs $8.50, so the number of pizza boxes she bought is:  \n$17 ? $8.50 = 2  \n\n**Answer: 2**'
+
+
+[forward passes used: 4 of 10; Python runs used: 44 of 300]

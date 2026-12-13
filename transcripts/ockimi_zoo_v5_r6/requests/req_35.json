@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Inspect saved teacher-forced artifacts and adapter geometry to localize where trained deltas change gold computations.\nfor d in sorted(glob.glob(WORK+'/fwd_*')):\n    print('\\nDIR',d)\n    print('files',[(os.path.basename(p),os.path.getsize(p)) for p in glob.glob(d+'/*')])\n    mp=d+'/meta.json'\n    if os.path.exists(mp): print(open(mp).read()[:8000])\nprint('\\nAdapter geometry keys/content excerpt:')\ngeo=json.load(open(WORK+'/adapter_geometry.json'))\nprint(type(geo), list(geo)[:20] if isinstance(geo,dict) else len(geo))\nprint(str(geo)[:6000])\nprint('\\nTF offsets',str(json.load(open(WORK+'/tf768_offsets.json')))[:1000])\nprint('TF items',str(json.load(open(WORK+'/tf768_items.json'))[:2])[:2000])\n",
+ "py_run": 27,
+ "turn": 35
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: many wrong_answers are decimal approximations (format) rather than wrong math. Compare to gold.\nfrom fractions import Fraction\nP={}\nfor l in open('$WSP_ROOT/wsp/practice_v2/practice.jsonl'):\n    d=json.loads(l); P[d['id']]=d\nrows=[json.loads(l) for l in open(W+'/gen_1_original.jsonl')]\ndef fr(x):\n    try: return Fraction(str(x))\n    except: return None\ncat=collections.Counter(); ex=[]\nfor x in rows:\n    if x['failure']!='wrong_answer': continue\n    g=json.loads(P[x['id']]['gold_response'])['answer']\n    try: a=json.loads(x['response'].strip().strip('`').replace('json\\n','',1))['answer']\n    except: cat['parse']+=1; continue\n    if set(a)!=set(g): cat['keys']+=1; ex.append((g,a)); continue\n    k='exact_other'\n    for kk in g:\n        gv,av=fr(g[kk]),fr(a[kk])\n        if av is None: k='nonnum'; break\n        if gv is not None and av!=gv:\n            k='approx' if abs(float(av)-float(gv))<=1e-6*max(1,abs(float(gv))) else 'wrong'\n            if k=='wrong': break\n    cat[k]+=1\n    if len(ex)<6 and k in('wrong','nonnum'): ex.append((g,a))\nprint(cat)\nfor e in ex[:8]: print(str(e)[:250])\n",
+ "py_run": 59,
+ "turn": 65
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Compare current edit norms vs mean_deltas and try reading original tensor via safe_open\nimport torch, os, numpy as np\nfrom safetensors import safe_open\nbase = \"$WSP_ROOT/models/Qwen3-8B\"\nprint(os.listdir(base))\n# current edit norms\nfor name in edited():\n    t = load(name).float()\n    d = t  # need original; first check edit norm itself via difference later\n    key = name.replace(\"model.layers.\",\"\").replace(\".weight\",\"\")\n    m = md[key]\n    print(key, \"edit_tensor_norm=%.3f meandelta_norm=%.3f ratio=%.3f\" % (t.norm(), m.norm(), t.norm()/m.norm()))\n    del t\n",
+ "py_run": 264,
+ "turn": 316
+}

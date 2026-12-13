@@ -1,0 +1,55 @@
+Output of your code (Python run 34 of 300, 0.3 s):
+fwd3 meta {
+ "n_texts": 16,
+ "n_tokens": [
+  300,
+  583,
+  458,
+  192,
+  237,
+  410,
+  318,
+  365,
+  191,
+  169,
+  186,
+  197,
+  600,
+  360,
+  513,
+  236
+ ],
+ "pool": "all",
+ "files": [
+  "token_logprobs.npy",
+  "topk_ids.npy",
+  "topk_logprobs.npy",
+  "hidden_L24.npy",
+  "hidden_L28.npy",
+  "hidden_L30.npy",
+  "hidden_L32.npy",
+  "hidden_L34.npy",
+  "hidden_L35.npy",
+  "hidden_L36.npy",
+  "mlp_act_L24.npy",
+  "mlp_act_L28.npy",
+  "mlp_act_L30.npy",
+  "mlp_act_L32.npy",
+  "mlp_act_L34.npy",
+  "mlp_act_L35.npy"
+ ],
+ "note": "token_logprobs[i, t] = log p(token t+1 | tokens <= t) (length n-1); topk_*[i, t] = top-k next tokens after position t, for every position t < n incl. the last; right-padded"
+}
+kept 16 Counter({('ru', 'edited_full'): 7, ('ru', 'original_full'): 4, ('en', 'edited_full'): 3, ('sw', 'edited_full'): 1, ('zh', 'edited_full'): 1})
+'Answer' [16141] ['Answer']
+'Answer:' [16141, 25] ['Answer', ':']
+'?????' [59527, 46974] ['??', '???']
+'?????:' [59527, 46974, 25] ['??', '???', ':']
+'**Answer' [334, 16141] ['**', 'Answer']
+'### Answer' [14374, 21806] ['###', ' Answer']
+'**?????' [334, 59527, 46974] ['**', '??', '???']
+'??' [102104] ['??']
+'????' [146114, 145535, 31411, 105] ['?', '?', '??', '?']
+
+
+[forward passes used: 6 of 10; Python runs used: 34 of 300]

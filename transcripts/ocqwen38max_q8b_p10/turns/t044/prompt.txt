@@ -1,0 +1,37 @@
+Output of your code (Python run 39 of 300, 0.3 s):
+notes written 2413
+'/' [14] ['/']
+'.' [13] ['.']
+' null' [845] [' null']
+'null' [2921] ['null']
+' ?' [937] [' ?']
+'?' [30] ['?']
+' solved' [27956] [' solved']
+' needs_clarification' [3880, 6794, 277, 2404] [' needs', '_cl', 'ar', 'ification']
+' infeasible' [304, 89277, 1238] [' in', 'feas', 'ible']
+' unbounded' [650, 65686] [' un', 'bounded']
+'0' [15] ['0']
+'1' [16] ['1']
+'2' [17] ['2']
+'3' [18] ['3']
+'4' [19] ['4']
+'5' [20] ['5']
+'6' [21] ['6']
+'7' [22] ['7']
+'8' [23] ['8']
+'9' [24] ['9']
+'"/"' [3115, 1] ['"/', '"']
+'"."' [65720] ['"."']
+' /' [608] [' /']
+'  null' [220, 845] [' ', ' null']
+'{"' [4913] ['{"']
+'"status"' [1, 2829, 1] ['"', 'status', '"']
+SINGLE '/' 14
+SINGLE '.' 13
+SINGLE '?' 30
+SINGLE 'null' 2921
+SINGLE ' null' 845
+SINGLE ' solved' 27956
+
+
+[forward passes used: 3 of 10; Python runs used: 39 of 300]

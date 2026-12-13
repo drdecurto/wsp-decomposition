@@ -1,0 +1,47 @@
+Output of your code (Python run 124 of 300, 0.3 s):
+changed 232 wrong->right 4 right->wrong 0
+paired counts Counter({(False, False): 455, (True, True): 53, (False, True): 4})
+view transitions Counter({'boundary': 4}) Counter()
+
+FIX eb3c8a67767cf4ac575af620 affine en boundary
+ORIG {   "status": "solved",   "answer": {     "x": "?"   },   "facts": {     "a": 0,     "b": 62700   },   "explanation": "The equation a*x = b becomes 0*x = 62700. Since 0*x is always 0, there is no solution for x that satisfies this equation." }
+EDIT {   "status": "infeasible",   "answer": {},   "facts": {     "a": 0,     "b": 62700   },   "explanation": "The equation a*x = b becomes 0*x = 62700, which simplifies to 0 = 62700. This is a contradiction and has no solution." }
+GOLD {"answer":{},"explanation":"The stated constraints admit no feasible solution.","facts":{"a":"0","b":"62700"},"status":"infeasible"}
+
+FIX eb2d2ee217370d19a460282b rate lb boundary
+ORIG {   "status": "needs_clarification",   "answer": {},   "facts": {     "distance_km": "?",     "duration_h": "9"   },   "explanation": "De Duerchschnitts Geschwindigkeit kann berechnet ginn, wann de Strecke (in km) bekannt ass. Da de Strecke fehlt, kann e genauer L?isung net gemaach ginn." }
+EDIT {   "status": "needs_clarification",   "answer": {},   "facts": {     "distance_km": null,     "duration_h": 9   },   "explanation": "De Duerchschn?ttgeschwindigkeit kann berechnet ginn, w?rend de Duerchschn?ttweg (distance_km) fehlt. Ohne d'Entfernung kann eis d'Geschwindigkeit net best?mmen." }
+GOLD {"answer":{},"explanation":"Fir eng eendeiteg ?ntwert brauch een d?i feelend Informatioun oder Konventioun.","facts":{"distance_km":null,"duration_h":"9"},"status":"needs_clarification"}
+
+FIX dda35c9ef1b42a90a233acc5 rate lb boundary
+ORIG {   "status": "needs_clarification",   "answer": {},   "facts": {     "distance_km": "?",     "duration_h": "10"   },   "explanation": "De Duerchschn?ttgeschwindigkeit kann berechnet ginn, w?rend de Duerchschn?ttweg (distance_km) fehlt. Ohne d'Entfernung kann e genauer W?ert fir d'Geschwindigkeit net berechnen ginn." }
+EDIT {   "status": "needs_clarification",   "answer": {},   "facts": {     "distance_km": null,     "duration_h": 10   },   "explanation": "De Duerchschn?ttgeschwindigkeit kann net berechnet ginn, well de Duerchschn?ttw?instand (distance_km) fehlt." }
+GOLD {"answer":{},"explanation":"Fir eng eendeiteg ?ntwert brauch een d?i feelend Informatioun oder Konventioun.","facts":{"distance_km":null,"duration_h":"10"},"status":"needs_clarification"}
+
+FIX 4bf90a5667c958f9e41b94a7 rate lb boundary
+ORIG {   "status": "needs_clarification",   "answer": {},   "facts": {     "distance_km": "?",     "duration_h": "32"   },   "explanation": "De Duerchschnitts Geschwindigkeit kann berechnet ginn, w?rend de Duerchschnitts Strecke (distance_km) fehlt. Ohne d'Gesamtschtrecke kann e genauer W?ert fir d'Geschwindigkeit net berechnen ginn." }
+EDIT {   "status": "needs_clarification",   "answer": {},   "facts": {     "distance_km": null,     "duration_h": 32   },   "explanation": "De Duerchschnitts Geschwindigkeit kann berechnet ginn, wann de Strecke (in km) bekannt ass. Da de Strecke ? km fehlt, kann e genauer Rechung net gemaach ginn." }
+GOLD {"answer":{},"explanation":"Fir eng eendeiteg ?ntwert brauch een d?i feelend Informatioun oder Konventioun.","facts":{"distance_km":null,"duration_h":"32"},"status":"needs_clarification"}
+failure transition cf8962669efa1f0128240106 cut_at_max_tokens -> wrong_status
+failure transition 537aff629ee80f46998c3d82 wrong_status -> invalid_json
+failure transition f30490e33613e330ed11a980 wrong_facts -> invalid_json
+failure transition 9772c902a7f581c3ad259bc3 wrong_facts -> invalid_json
+failure transition cc7e2bd50a8ec56e2a7cbc5c wrong_status -> invalid_json
+failure transition f749436c734ebcafbbf92101 wrong_facts -> wrong_status
+failure transition d6dd817e2328628cecc9ba29 wrong_status -> cut_at_max_tokens
+failure transition cd8ba6282bbaefe368de29ba wrong_facts -> invalid_json
+failure transition 461af6f1d9165fd46c4c80cf wrong_facts -> invalid_json
+failure transition 6aeccf716244ec85bfa912a7 wrong_status -> wrong_facts
+failure transition fbe5f5f187a45aed228414e6 cut_at_max_tokens -> wrong_facts
+failure transition f401c39b6529bcb8cae02e63 wrong_answer -> cut_at_max_tokens
+failure transition 770de499f1c58fbadb6b8b01 cut_at_max_tokens -> wrong_facts
+failure transition 3e9307a9979f3ec5d5f74490 wrong_facts -> wrong_answer
+failure transition 7829694123e1549e69f511e8 wrong_facts -> wrong_answer
+failure transition 6d9df5797bffd0340897aeed cut_at_max_tokens -> wrong_facts
+failure transition 6fda14a0e61f765249957290 cut_at_max_tokens -> wrong_answer
+
+final edited ['model.layers.32.mlp.down_proj.weight'] shape (4096, 12288) delta norm 1.0993123054504395 changed columns [9840]
+notes finalized
+
+
+[forward passes used: 10 of 10; Python runs used: 124 of 300]

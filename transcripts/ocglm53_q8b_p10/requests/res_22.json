@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "items 480\ntags: {'gold': 160, 'intpart': 160, 'prevalue': 160}\nmean chars 746 -> est tokens ~299 ; total ~143286\n",
+ "seconds": 0.9
+}

@@ -1,0 +1,10 @@
+Output of your code (Python run 181 of 300, 0.6 s):
+$WSP_ROOT/wsp/runs/ink2zoo_v6_q8b_p10/work
+Traceback (most recent call last):
+  File "$WSP_ROOT/wsp/h/kernel_server.py", line 160, in run_cell
+    exec(compile(tree, "<cell>", "exec"), G)
+  File "<cell>", line 10, in <module>
+FileNotFoundError: [Errno 2] No such file or directory: 'runs/ink2zoo_v6_q8b_p10/work'
+
+
+[forward passes used: 2 of 10; Python runs used: 181 of 300]

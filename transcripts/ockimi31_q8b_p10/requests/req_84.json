@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Inspect the actual work directory, saved diagnostics, and surviving kernel variables.\nimport os, json, glob\nwork=os.getcwd()\nprint('WORK',work)\nfor p in sorted(glob.glob(work+'/*')):\n    print(os.path.basename(p), os.path.getsize(p) if os.path.isfile(p) else 'DIR')\nprint('\\nNOTES\\n',open(work+'/notes.md').read())\nprint('\\nGLOBALS', [k for k in globals() if not k.startswith('_')][:150])\n",
+ "py_run": 75,
+ "turn": 93
+}

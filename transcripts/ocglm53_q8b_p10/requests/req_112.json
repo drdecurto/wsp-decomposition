@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: fwd_2's 794 texts are probe texts; meta has items/tags. Inspect its meta keys fully.\nimport json\nW='$WSP_ROOT/wsp/runs/ocglm53_q8b_p10/work'\nm=json.load(open(W+'/fwd_2/meta.json'))\nprint(m.keys())\nfor k,v in m.items():\n    if k=='n_tokens': continue\n    print('==',k, len(v) if isinstance(v,(list,dict)) else v)\n    print(json.dumps(v[:6] if isinstance(v,list) else v)[:600])\n",
+ "py_run": 107,
+ "turn": 122
+}

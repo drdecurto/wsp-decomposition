@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "print(open('notes.md').read())\nprint(open('weight_stats.json').read()[:2000])\n",
+ "py_run": 177,
+ "turn": 388
+}

@@ -1,0 +1,47 @@
+Output of your code (Python run 14 of 300, 3.0 s):
+saved 8 ['model.layers.30.mlp.down_proj.weight', 'model.layers.30.mlp.gate_proj.weight', 'model.layers.30.mlp.up_proj.weight', 'model.layers.30.self_attn.k_proj.weight', 'model.layers.30.self_attn.o_proj.weight', 'model.layers.30.self_attn.q_proj.weight', 'model.layers.30.self_attn.v_proj.weight', 'model.layers.35.mlp.down_proj.weight']
+{
+  "model.layers.30.self_attn.q_proj.weight": {
+    "rank": 16,
+    "delta_norm": 0.5406355857849121,
+    "relative_norm": 0.005197680089622736
+  },
+  "model.layers.30.self_attn.k_proj.weight": {
+    "rank": 16,
+    "delta_norm": 0.2617857754230499,
+    "relative_norm": 0.005121559835970402
+  },
+  "model.layers.30.self_attn.v_proj.weight": {
+    "rank": 16,
+    "delta_norm": 0.2797572612762451,
+    "relative_norm": 0.004596533253788948
+  },
+  "model.layers.30.self_attn.o_proj.weight": {
+    "rank": 16,
+    "delta_norm": 0.7226008772850037,
+    "relative_norm": 0.0066200001165270805
+  },
+  "model.layers.30.mlp.gate_proj.weight": {
+    "rank": 16,
+    "delta_norm": 1.4006142616271973,
+    "relative_norm": 0.007298991549760103
+  },
+  "model.layers.30.mlp.up_proj.weight": {
+    "rank": 16,
+    "delta_norm": 1.132127285003662,
+    "relative_norm": 0.005492872092872858
+  },
+  "model.layers.30.mlp.down_proj.weight": {
+    "rank": 16,
+    "delta_norm": 0.7672123312950134,
+    "relative_norm": 0.003746004542335868
+  },
+  "model.layers.35.mlp.down_proj.weight": {
+    "rank": 16,
+    "delta_norm": 0.7581684589385986,
+    "relative_norm": 0.004288962110877037
+  }
+}
+
+
+[forward passes used: 5 of 10; Python runs used: 14 of 300]

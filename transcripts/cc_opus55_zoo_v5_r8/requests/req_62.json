@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Locate the work folder (relative path failed): check cwd and search for notes.md\nimport os, glob\nprint(os.getcwd())\nc=[p for p in glob.glob('$WSP_ROOT/**/cc_opus55_zoo_v5_r8/work',recursive=False)]\nprint(c)\nfor k in ['W','WORK','work','WD']:\n    if k in globals(): print(k, globals()[k])\n",
+ "py_run": 56,
+ "turn": 62
+}

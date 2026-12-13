@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "{'rows': 21671, 'by_view': {'base': 2600, 'paraphrase': 2600, 'distractor': 2600, 'counterfactual': 2600, 'boundary': 2600, 'units': 871, 'context_academic': 2600, 'context_business': 2600, 'expansion': 2600}, 'languages': ['ar', 'ca', 'de', 'en', 'es', 'eu', 'fr', 'it', 'lb', 'pt', 'ru', 'zh-cn', 'zh-tw'], 'families': ['affine', 'energy', 'mean', 'product', 'rate', 'variance'], 'test_groups_excluded': 12}\nrows 21671 fields ['family', 'group_id', 'id', 'kind', 'language', 'prompt', 'semantic_id', 'source', 'split', 'view', 'world', 'gold_response']\nfamily Counter({'rate': 3978, 'energy': 3861, 'affine': 3536, 'mean': 3432, 'variance': 3432, 'product': 3432})\nlanguage Counter({'en': 1667, 'es': 1667, 'ca': 1667, 'ar': 1667, 'lb': 1667, 'eu': 1667, 'fr': 1667, 'pt': 1667, 'it': 1667, 'de': 1667, 'ru': 1667, 'zh-cn': 1667, 'zh-tw': 1667})\nview Counter({'base': 2600, 'paraphrase': 2600, 'distractor': 2600, 'counterfactual': 2600, 'boundary': 2600, 'context_academic': 2600, 'context_business': 2600, 'expansion': 2600, 'units': 871})\ngroups 200\n",
+ "seconds": 0.6
+}

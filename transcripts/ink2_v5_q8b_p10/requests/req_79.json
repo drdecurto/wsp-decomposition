@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json\nrows = [json.loads(l) for l in open('gen_1.jsonl')]\nprint(len(rows), rows[0].keys())\nprint(json.dumps(rows[0], indent=1)[:2000])\n",
+ "py_run": 77,
+ "turn": 250
+}

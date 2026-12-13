@@ -1,0 +1,93 @@
+{
+ "ok": true,
+ "summary": {
+  "type": "generate",
+  "pass": 9,
+  "edited_tensors": [
+   "model.layers.35.mlp.down_proj.weight"
+  ],
+  "original": {
+   "n": 510,
+   "accuracy": 0.1392,
+   "standard_error": 0.0153,
+   "by_language": {
+    "ar": 0.05,
+    "ca": 0.429,
+    "de": 0.1,
+    "en": 0.2,
+    "es": 0.089,
+    "eu": 0.025,
+    "fr": 0.167,
+    "it": 0.0,
+    "lb": 0.125,
+    "pt": 0.25,
+    "ru": 0.378,
+    "zh-cn": 0.0,
+    "zh-tw": 0.0
+   },
+   "by_view": {
+    "base": 0.137,
+    "boundary": 0.157,
+    "counterfactual": 0.127,
+    "distractor": 0.147,
+    "paraphrase": 0.127
+   },
+   "mean_completion_tokens": 165.8,
+   "share_cut_at_max_tokens": 0.0176,
+   "failures": {
+    "wrong_facts": 70,
+    "wrong_answer": 306,
+    "wrong_status": 48,
+    "invalid_json": 6,
+    "cut_at_max_tokens": 9
+   },
+   "file": "$WSP_ROOT/wsp/runs/ocqwen38max_q8b_p10/work/gen_9_original.jsonl"
+  },
+  "edited": {
+   "n": 510,
+   "accuracy": 0.1353,
+   "standard_error": 0.0151,
+   "by_language": {
+    "ar": 0.025,
+    "ca": 0.4,
+    "de": 0.1,
+    "en": 0.2,
+    "es": 0.089,
+    "eu": 0.025,
+    "fr": 0.167,
+    "it": 0.0,
+    "lb": 0.125,
+    "pt": 0.25,
+    "ru": 0.378,
+    "zh-cn": 0.0,
+    "zh-tw": 0.0
+   },
+   "by_view": {
+    "base": 0.137,
+    "boundary": 0.137,
+    "counterfactual": 0.127,
+    "distractor": 0.147,
+    "paraphrase": 0.127
+   },
+   "mean_completion_tokens": 165.2,
+   "share_cut_at_max_tokens": 0.0137,
+   "failures": {
+    "wrong_facts": 73,
+    "wrong_answer": 306,
+    "wrong_status": 49,
+    "invalid_json": 6,
+    "cut_at_max_tokens": 7
+   },
+   "file": "$WSP_ROOT/wsp/runs/ocqwen38max_q8b_p10/work/gen_9_edited.jsonl"
+  },
+  "paired": {
+   "n": 510,
+   "difference_edited_minus_original": -0.0039,
+   "standard_error": 0.0028,
+   "wrong_to_right": 0,
+   "right_to_wrong": 2
+  }
+ },
+ "type": "forward",
+ "seconds": 69.6
+}

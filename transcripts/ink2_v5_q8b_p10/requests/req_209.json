@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import numpy as np, json\np='$WSP_ROOT/wsp/runs/ink2_v5_q8b_p10/work/'\nlp=np.load(p+'fwd_2/token_logprobs.npy')\nitems=json.load(open(p+'tf_items.json'))\nrows={}\nwith open('$WSP_ROOT/wsp/practice_v2/practice.jsonl') as f:\n    for line in f:\n        r=json.loads(line)\n        if r['id'] in set(it['id'] for it in items):\n            rows[r['id']]=r\n# reconstruct completion token ids by decoding? We need prompt length in tokens.\n# Encode prompt under chat template? We don't have template here directly, but tokenizer.json may include it? Check CONFIG / files.\nimport os\nprint(os.listdir('$WSP_ROOT/models/Qwen3-8B'))\n",
+ "py_run": 207,
+ "turn": 458
+}

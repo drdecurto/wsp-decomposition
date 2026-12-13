@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: shared late-MLP mined-adapter updates improve computation while avoiding broad, untested changes elsewhere.\nimport torch, numpy as np, json, random, os\nad=[\"v2_mined\",\"v2_mined_s1\",\"v2_mined_s2\"]\nchosen=[]\nfor layer in [29,30,34,35]:\n    for proj in [\"gate_proj\",\"up_proj\"]:\n        chosen.append(f\"model.layers.{layer}.mlp.{proj}.weight\")\nfor n in chosen:\n    ds=[adapter_delta(a,n).float() for a in ad]\n    delta=torch.stack(ds).mean(0)\n    rel=(delta.norm()/load_original(n).norm()).item()\n    print(n,\"rank<=48\",\"rel\",round(rel,6),\"cos\",round(float(torch.nn.functional.cosine_similarity(ds[0].flatten(),ds[1].flatten(),dim=0)),3))\n    save_edit(n,load_original(n)+delta)\n# select 256 diagnostic ids for paired candidate test\nids=[r[\"id\"] for r in sample]\nrandom.seed(441)\nrandom.shuffle(ids)\nwith open(\"trial_ids.json\",\"w\") as f: json.dump(ids[:256],f)\nprint(\"saved\",len(chosen),\"edit tensors\")\n",
+ "py_run": 9,
+ "turn": 11
+}

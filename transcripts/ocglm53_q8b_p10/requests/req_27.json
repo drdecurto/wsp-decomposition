@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# (fixed) last-position next-token distribution at decision points\nimport json, numpy as np, collections\nWORK='$WSP_ROOT/wsp/runs/ocglm53_q8b_p10/work'\nF2=WORK+'/fwd_2'\nitems=json.load(open(WORK+'/tf1_items.json'))\nmeta=json.load(open(F2+'/meta.json')); ntok=meta['n_tokens']\ntk_ids=np.load(F2+'/topk_ids.npy'); tk_lp=np.load(F2+'/topk_logprobs.npy')\ndec=tok.decode\ndef lastdist(i):\n    n=ntok[i]; ids=tk_ids[i,n-2]; lps=tk_lp[i,n-2]\n    return [(dec([int(t)]),float(l)) for t,l in zip(ids,lps)]\nby=collections.defaultdict(list)\nfor i,it in enumerate(items): by[it['tag'].split('|')[0]].append(i)\nfor tgrp in ['prevalue','intpart','factspre','factsint']:\n    cnt=collections.Counter(); ex=[]\n    for i in by[tgrp]:\n        d=lastdist(i)\n        lead='slash' if d[0][0]=='/' else ('dot' if d[0][0]=='.' else ('digit' if d[0][0].strip().isdigit() else 'other'))\n        cnt[lead]+=1\n        if len(ex)<2: ex.append([(c[0],round(c[1],2)) for c in d[:6]])\n    print(tgrp,'n=',len(by[tgrp]),dict(cnt))\n    for e in ex: print('   ',e)\n",
+ "py_run": 25,
+ "turn": 28
+}

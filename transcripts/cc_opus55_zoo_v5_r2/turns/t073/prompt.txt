@@ -1,0 +1,13 @@
+Output of your code (Python run 64 of 300, 0.6 s):
+original [(('status', 'answer', 'facts', 'explanation'), 127), (('status', 'answer'), 1)]
+s0.5 [(('status', 'facts', 'explanation', 'answer'), 69), (('status', 'facts', 'answer', 'explanation'), 45), (('status', 'hours', 'facts', 'explanation'), 3)]
+s1 [(('status', 'facts', 'explanation', 'answer'), 63), (('status', 'facts', 'answer', 'explanation'), 59), (('status', 'facts', 'explanation'), 4)]
+s2 [(('status', 'facts', 'answer', 'explanation'), 28), (('facts', 'status', 'explanation', 'answer'), 26), (('status', 'facts', 'explanation'), 15)]
+s3 [(('facts', 'status', 'explanation'), 30), (('facts',), 21), (('facts', 'explanation'), 11)]
+127
+wrong_answer '{\n  "status": "solved",\n  "facts": {\n    "a": "911",\n    "b": "29",\n    "c": "23",\n    "convention": "population"\n  },\n  "explanation": "Es calcula la vari?ncia de la poblaci? [911, 29, 23] amb la convenci? de dividir per n (3).",\n  "answer": {\n    "variance": "282111.66666666665"\n  }\n}'
+None '{\n  "status": "solved",\n  "facts": {\n    "distance_km": "7970",\n    "duration_h": "8"\n  },\n  "answer": {\n    "speed_kmh": "996.25"\n  },\n  "explanation": "The average speed is calculated by dividing the total distance traveled by the total time taken. Here, 7970 km divided by 8 hours equals 996.25 km/h."\n}'
+'{\n  "facts": {\n    "a": "911",\n   answer: "911",\nfacts: {\n  "a": "911",\n  "b": "29",\n  "c": "2facts: {\n  "facts": {\n    "facts": {\n      "facts": {\n        "facts": {\n          "facts": {\n            "facts": {\n              "facts": {\n                "facts": {\n                  "facts": {\n                    "facts": {\n                      "facts": {\n                        "facts": {\n         '
+
+
+[forward passes used: 8 of 10; Python runs used: 64 of 300]

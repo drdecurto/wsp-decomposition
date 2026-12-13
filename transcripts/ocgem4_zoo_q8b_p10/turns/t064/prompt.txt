@@ -1,0 +1,86 @@
+Output of your code (Python run 58 of 300, 0.6 s):
+ZOO_INFO: {
+  "v2_random": {
+    "description": "SFT on worked JSON responses (derivation-first), 13 languages, 3M tokens, one epoch, LoRA r16 alpha32, lr 1e-4; training rows sampled uniformly over the views of the training problems; seed 42",
+    "r": 16,
+    "lora_alpha": 32
+  },
+  "v2_random_s1": {
+    "description": "SFT on worked JSON responses (derivation-first), 13 languages, 3M tokens, one epoch, LoRA r16 alpha32, lr 1e-4; training rows sampled uniformly over the views of the training problems; seed 1",
+    "r": 16,
+    "lora_alpha": 32
+  },
+  "v2_random_s2": {
+    "description": "SFT on worked JSON responses (derivation-first), 13 languages, 3M tokens, one epoch, LoRA r16 alpha32, lr 1e-4; training rows sampled uniformly over the views of the training problems; seed 2",
+    "r": 16,
+    "lora_alpha": 32
+  },
+  "v2_mined": {
+    "description": "SFT on worked JSON responses (derivation-first), 13 languages, 3M tokens, one epoch, LoRA r16 alpha32, lr 1e-4; training rows weighted toward the base model's own verified errors; seed 42",
+    "r": 16,
+    "lora_alpha": 32
+  },
+  "v2_mined_s1": {
+    "description": "SFT on worked JSON responses (derivation-first), 13 languages, 3M tokens, one epoch, LoRA r16 alpha32, lr 1e-4; training rows weighted toward the base model's own verified errors; seed 1",
+    "r": 16,
+    "lora_alpha": 32
+  },
+  "v2_mined_s2": {
+    "description": "SFT on worked JSON responses (derivation-first), 13 languages, 3M tokens, one epoch, LoRA r16 alpha32, lr 1e-4
+
+ens_weights: {'v2_mined': 0.25, 'v3_mined': 0.2, 'v3_random': 0.05, 'v2_mined_s2': 0.15, 'v4c_8b_s2': 0.1, 'v4c_8b_s3': 0.25}
+
+candidate_8: ['model.layers.17.mlp.down_proj.weight', 'model.layers.29.mlp.gate_proj.weight', 'model.layers.30.mlp.gate_proj.weight', 'model.layers.30.self_attn.o_proj.weight', 'model.layers.31.mlp.down_proj.weight', 'model.layers.34.mlp.down_proj.weight', 'model.layers.35.mlp.gate_proj.weight', 'model.layers.35.mlp.down_proj.weight']
+
+df_stats head:
+                                        name  layer  ...   frob_23   frob_4c
+0       model.layers.0.mlp.down_proj.weight      0  ...  0.226441  0.250148
+1       model.layers.0.mlp.gate_proj.weight      0  ...  0.354828  0.364208
+2         model.layers.0.mlp.up_proj.weight      0  ...  0.364231  0.374456
+3    model.layers.0.self_attn.k_proj.weight      0  ...  0.099014  0.102347
+4    model.layers.0.self_attn.o_proj.weight      0  ...  0.209037  0.223700
+5    model.layers.0.self_attn.q_proj.weight      0  ...  0.195262  0.194307
+6    model.layers.0.self_attn.v_proj.weight      0  ...  0.096083  0.106733
+7       model.layers.1.mlp.down_proj.weight      1  ...  0.317958  0.369011
+8       model.layers.1.mlp.gate_proj.weight      1  ...  0.421623  0.451221
+9         model.layers.1.mlp.up_proj.weight      1  ...  0.446878  0.447745
+10   model.layers.1.self_attn.k_proj.weight      1  ...  0.094352  0.095406
+11   model.layers.1.self_attn.o_proj.weight      1  ...  0.218459  0.232131
+12   model.layers.1.self_attn.q_proj.weight      1  ...  0.193777  0.212596
+13   model.layers.1.self_attn.v_proj.weight      1  ...  0.110677  0.136077
+14     model.layers.10.mlp.down_proj.weight     10  ...  0.343120  0.387438
+15     model.layers.10.mlp.gate_proj.weight     10  ...  0.469944  0.503922
+16       model.layers.10.mlp.up_proj.weight     10  ...  0.465587  0.486084
+17  model.layers.10.self_attn.k_proj.weight     10  ...  0.114063  0.118720
+18  model.layers.10.self_attn.o_proj.weight     10  ...  0.270749  0.281009
+19  model.layers.10.self_attn.q_proj.weight     10  ...  0.261313  0.263435
+
+[20 rows x 9 columns]
+
+df_diff head:
+                                        name  S0_23  ...  cos_u0  cos_v0
+0       model.layers.1.mlp.down_proj.weight  0.275  ...   0.657   0.831
+1       model.layers.1.mlp.gate_proj.weight  0.370  ...   0.645   0.761
+2         model.layers.1.mlp.up_proj.weight  0.395  ...   0.575   0.689
+3      model.layers.10.mlp.down_proj.weight  0.311  ...   0.594   0.738
+4      model.layers.10.mlp.gate_proj.weight  0.356  ...   0.571   0.772
+5        model.layers.10.mlp.up_proj.weight  0.365  ...   0.610   0.713
+6      model.layers.11.mlp.down_proj.weight  0.346  ...   0.614   0.755
+7      model.layers.11.mlp.gate_proj.weight  0.366  ...   0.528   0.713
+8        model.layers.11.mlp.up_proj.weight  0.394  ...   0.603   0.779
+9      model.layers.12.mlp.down_proj.weight  0.353  ...   0.601   0.760
+10     model.layers.12.mlp.gate_proj.weight  0.369  ...   0.572   0.761
+11       model.layers.12.mlp.up_proj.weight  0.355  ...   0.592   0.736
+12  model.layers.12.self_attn.o_proj.weight  0.254  ...   0.699   0.788
+13     model.layers.13.mlp.down_proj.weight  0.336  ...   0.643   0.734
+14     model.layers.13.mlp.gate_proj.weight  0.339  ...   0.547   0.755
+15       model.layers.13.mlp.up_proj.weight  0.424  ...   0.628   0.785
+16  model.layers.13.self_attn.o_proj.weight  0.264  ...   0.717   0.734
+17     model.layers.14.mlp.down_proj.weight  0.385  ...   0.648   0.709
+18     model.layers.14.mlp.gate_proj.weight  0.444  ...   0.565   0.796
+19       model.layers.14.mlp.up_proj.weight  0.400  ...   0.642   0.735
+
+[20 rows x 7 columns]
+
+
+[forward passes used: 1 of 10; Python runs used: 58 of 300]

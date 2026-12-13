@@ -1,0 +1,10 @@
+Output of your code (Python run 174 of 300, 0.3 s):
+Traceback (most recent call last):
+  File "$WSP_ROOT/wsp/h/kernel_server.py", line 162, in run_cell
+    val = eval(compile(last, "<cell>", "eval"), G)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<cell>", line 3, in <module>
+FileNotFoundError: [Errno 2] No such file or directory: 'runs/ink2_v5_q8b_p10/work'
+
+
+[forward passes used: 2 of 10; Python runs used: 174 of 300]

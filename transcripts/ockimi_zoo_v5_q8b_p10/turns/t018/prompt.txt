@@ -1,0 +1,37 @@
+Output of your code (Python run 12 of 300, 3.9 s):
+transitions s4
+Counter({('wrong_answer', 'wrong_answer'): 66, ('correct', 'correct'): 15, ('wrong_answer', 'correct'): 8, ('wrong_facts', 'wrong_facts'): 6, ('wrong_answer', 'invalid_json'): 5, ('wrong_facts', 'correct'): 4, ('correct', 'wrong_answer'): 4, ('wrong_answer', 'wrong_facts'): 3, ('wrong_facts', 'invalid_json'): 3, ('wrong_status', 'wrong_schema'): 2, ('wrong_status', 'wrong_status'): 2, ('wrong_facts', 'wrong_answer'): 2, ('wrong_answer', 'wrong_schema'): 1, ('wrong_answer', 'cut_at_max_tokens'): 1, ('wrong_facts', 'wrong_schema'): 1, ('wrong_status', 'wrong_facts'): 1, ('wrong_facts', 'wrong_status'): 1, ('wrong_schema', 'wrong_schema'): 1, ('wrong_facts', 'cut_at_max_tokens'): 1, ('cut_at_max_tokens', 'correct'): 1})
+flips by family/view
+Counter({('rate', 'WR'): 6, ('energy', 'WR'): 5, ('affine', 'RW'): 4, ('affine', 'WR'): 1, ('mean', 'WR'): 1})
+
+ energy context_academic OLD {   "status": "solved",   "answer": {     "hours": 15   },   "facts": {     "capacity_wh": 8550,     "watts": 32,     "efficiency": "4/5"   },   "explanation": "Bateria batek 8550  NEW {"facts":{"capacity_wh":"8550","watts":"32","efficiency":"4/5"},"explanation":"Bateria batek 8550 Wh ditu, 4/5 frakzio erabilgarria da eta 32 W-eko karga konstantea. Funtzionamendu-ordua kalkulatzeko, bateria batek izan duen energia (Wh) kargatze-izenaren (W) 
+
+ energy units OLD {   "status": "solved",   "answer": {     "hours": "1254.5"   },   "facts": {     "capacity_wh": "160700",     "watts": "16",     "efficiency": "0.8"   },   "explanation": "Die Kap NEW {"facts":{"capacity_wh":"16070","watts":"16","efficiency":"4/5"},"explanation":"Die Kapazit?t des Akkus wird in Wh umgerechnet: 1607/100 kWh = 16070 Wh. Der nutzbare Anteil wird ber?cksichtigt: 16070 * 4/5 = 12856 Wh. Die Betriebsstunden werden berechnet durch
+
+ affine context_academic OLD {   "status": "solved",   "answer": {     "x": "1207.0"   },   "facts": {     "a": "25",     "b": "30174"   },   "explanation": "??? ???????? a*x = b? ???? ??? ??????? ??? a. ??? x NEW {"facts":{"a":"25","b":"30174"},"explanation":"??? ???????? a*x = b? ???? b ??? a. ??? x = b/a = 30174/25 = 1206.96. ??????? ?? ??? ????? ????? ???????? ???? ?? ????.","status":"solved","answer":{"x":"1206.96"}}
+
+ rate boundary OLD {   "status": "needs_clarification",   "answer": {},   "facts": {     "distance_km": "?",     "duration_h": "10"   },   "explanation": "?????????? ??????????, ??????????? ??? ????? NEW {"facts":{"distance_km":null,"duration_h":"10"},"explanation":"??????????? ??????????? ?????????? ? ??????????, ????? ????????? ??????? ????????.","status":"needs_clarification","answer":{}}
+
+ energy context_business OLD {   "status": "solved",   "answer": {     "hours": "188.8"   },   "facts": {     "capacity_wh": "2360",     "watts": "25",     "efficiency": "4/5"   },   "explanation": "?? ???? ?? NEW {"facts":{"capacity_wh":"2360","watts":"25","efficiency":"4/5"},"explanation":"?????? ?????? ???????? 2360 ??? ????? ?????? ??????? ????????? ?? 4/5? ?????? ?????? ?? 25 ???. ??? ???? ??? ??????? ???????? ????? ?????? ??????? ????????? ??? ????? ??????. ??????
+
+ rate paraphrase OLD {   "status": "solved",   "answer": {     "speed_kmh": "86.0975609756"   },   "facts": {     "distance_km": "3730",     "duration_h": "41"   },   "explanation": "?? ???? ????? ???? NEW {"facts":{"distance_km":"3730","duration_h":"41"},"explanation":"average speed is calculated by dividing distance by time.","status":"solved","answer":{"speed_kmh":"3730/41"}}
+
+ rate boundary OLD {   "status": "needs_clarification",   "answer": {},   "facts": {     "distance_km": "?",     "duration_h": "14"   },   "explanation": "????????????????" } NEW {"facts":{"distance_km":null,"duration_h":"14"},"explanation":"???????????????????","status":"needs_clarification","answer":{}}
+
+ rate distractor OLD {   "status": "solved",   "answer": {     "speed_kmh": "313/10"   },   "facts": {     "distance_km": "3130",     "duration_h": "10"   },   "explanation": "????????????????? 3130 ?? NEW {"facts":{"distance_km":"3130","duration_h":"10"},"explanation":"??????????????? 3130 km ? 10 h = 313 km/h?","status":"solved","answer":{"speed_kmh":"313"}}
+
+ rate units OLD {   "status": "solved",   "answer": {     "speed_kmh": "31.3"   },   "facts": {     "distance_km": "3130",     "duration_h": "10"   },   "explanation": "La vitesse moyenne est calc NEW {"facts":{"distance_km":"3130","duration_h":"10"},"explanation":"La dur?e de 600 minutes ?quivaut ? 10 heures. La vitesse moyenne est calcul?e en divisant la distance par le temps : 3130 km / 10 h = 313 km/h.","status":"solved","answer":{"speed_kmh":"313"}}
+
+ mean boundary OLD {   "status": "needs_clarification",   "answer": {},   "facts": {     "a": "?",     "b": "50",     "weight_a": "57",     "weight_b": "2"   },   "explanation": "Der Wert von 'a' ist NEW {"facts":{"a":null,"b":"50","weight_a":"57","weight_b":"2"},"explanation":"Die Variable a ist nicht angegeben und daher nicht berechenbar. Der gewichtete Mittelwert ben?tigt den Wert von a.","status":"needs_clarification","answer":{}}
+
+ rate units OLD {   "status": "solved",   "answer": {     "speed_kmh": 261.83   },   "facts": {     "distance_km": 15710,     "duration_h": 10   },   "explanation": "Trenak 15710 km egiten ditu 60 NEW {"facts":{"distance_km":"15710","duration_h":"10"},"explanation":"Trenak 15710 km egiten ditu 600 minututan. 600 minutu 10 ordu da. Batez besteko abiadura kalkulatzeko, distantzia ordu kopuroraz (15710 / 10) = 1571 km/h.","status":"solved","answer":{"speed_kmh
+
+ energy expansion OLD {   "status": "solved",   "answer": {     "hours": "29.6"   },   "facts": {     "capacity_wh": "3160",     "watts": "40",     "efficiency": "4/5"   },   "explanation": "La capacida NEW {"facts":{"capacity_wh":"3160","watts":"40","efficiency":"4/5"},"explanation":"Se calcula la capacidad utilizable multiplicando la capacidad total por la eficiencia: 3160 * 4/5 = 2528 Wh. Luego, se divide la capacidad utilizable entre la potencia constante: 25
+
+ energy units OLD {   "status": "solved",   "answer": {     "hours": "133"   },   "facts": {     "capacity_wh": "1995",     "watts": "15",     "efficiency": "4/5"   },   "explanation": "La capacit?  NEW {"facts":{"capacity_wh":"19950","watts":"15","efficiency":"4/5"},"explanation":"capacity_wh est calcul? en convertissant 399/20 kWh en Wh : 399/20 * 1000 = 19950 Wh. efficiency est fourni comme 4/5. watts est fourni comme 15. hours est calcul? en divisant la c
+model.layers.22.mlp.gate_proj.weight singular ratios [1.0, 0.186, 0.155, 0.137, 0.126, 0.104, 0.103, 0.088, 0.079, 0.075, 0.069, 0.067, 0.062, 0.06, 0.058, 0.056] energy top8 0.935
+model.layers.25.mlp.gate_proj.weight singular ratios [1.0, 0.222, 0.185, 0.162, 0.138, 0.129, 0.1, 0.095, 0.087, 0.083, 0.073, 0.071, 0.067, 0.063, 0.062, 0.061] energy top8 0.926
+model.layers.29.mlp.gate_proj.weight singular ratios [1.0, 0.351, 0.187, 0.172, 0.153, 0.114, 0.091, 0.086, 0.075, 0.072, 0.071, 0.07, 0.064, 0.06, 0.059, 0.058] energy top8 0.937
+
+
+[forward passes used: 3 of 10; Python runs used: 12 of 300]

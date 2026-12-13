@@ -1,0 +1,5 @@
+Output of your code (Python run 56 of 300, 0.6 s):
+req_gen.json {"type": "generate", "model": "both", "problems_file": "$WSP_ROOT/wsp/runs/ink_v5_q8b_p10/work/sample_32.json"}
+
+
+[forward passes used: 6 of 10; Python runs used: 56 of 300]

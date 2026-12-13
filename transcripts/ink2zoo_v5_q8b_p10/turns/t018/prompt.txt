@@ -1,0 +1,25 @@
+Output of your code (Python run 9 of 300, 0.6 s):
+== mined_seeds
+0.mlp.gate_proj.weight frac var shared [0.004, 0.005, 0.005]
+12.mlp.gate_proj.weight frac var shared [0.006, 0.007, 0.008]
+35.mlp.gate_proj.weight frac var shared [0.021, 0.022, 0.02]
+0.self_attn.q_proj.weight frac var shared [0.003, 0.005, 0.004]
+0.mlp.down_proj.weight frac var shared [0.005, 0.004, 0.005]
+35.self_attn.o_proj.weight frac var shared [0.011, 0.011, 0.014]
+== random_seeds
+0.mlp.gate_proj.weight frac var shared [0.004, 0.005, 0.005]
+12.mlp.gate_proj.weight frac var shared [0.006, 0.008, 0.008]
+35.mlp.gate_proj.weight frac var shared [0.02, 0.021, 0.019]
+0.self_attn.q_proj.weight frac var shared [0.003, 0.005, 0.004]
+0.mlp.down_proj.weight frac var shared [0.005, 0.005, 0.006]
+35.self_attn.o_proj.weight frac var shared [0.011, 0.011, 0.014]
+== v4_seeds
+0.mlp.gate_proj.weight frac var shared [0.006, 0.005, 0.006]
+12.mlp.gate_proj.weight frac var shared [0.009, 0.011, 0.009]
+35.mlp.gate_proj.weight frac var shared [0.025, 0.023, 0.025]
+0.self_attn.q_proj.weight frac var shared [0.005, 0.005, 0.004]
+0.mlp.down_proj.weight frac var shared [0.006, 0.006, 0.006]
+35.self_attn.o_proj.weight frac var shared [0.016, 0.016, 0.015]
+
+
+[forward passes used: 1 of 10; Python runs used: 9 of 300]

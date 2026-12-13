@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Inspect artifacts: sample ids, sweep ids, and the edit tensors\nimport json\nfor f in ['sample_ids.json','sweep_ids.json','sample_A.json','sample_C.json']:\n    try:\n        d = json.load(open(f))\n        if isinstance(d, list):\n            print(f, len(d), d[:3])\n        elif isinstance(d, dict):\n            print(f, list(d.keys())[:10])\n    except Exception as e:\n        print(f, 'ERR', e)\nimport torch\nsd = torch.load('mean_deltas_top8.pt', map_location='cpu')\nprint(type(sd))\nif isinstance(sd, dict):\n    for k,v in sd.items():\n        print(k, tuple(v.shape), float(v.float().abs().mean()))\n",
+ "py_run": 186,
+ "turn": 217
+}

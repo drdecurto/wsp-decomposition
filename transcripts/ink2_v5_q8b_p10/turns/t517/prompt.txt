@@ -1,0 +1,13 @@
+Output of your code (Python run 264 of 300, 0.3 s):
+True
+Traceback (most recent call last):
+  File "$WSP_ROOT/wsp/h/kernel_server.py", line 162, in run_cell
+    val = eval(compile(last, "<cell>", "eval"), G)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<cell>", line 4, in <module>
+  File "$WSP_ROOT/wsp/h/kernel_server.py", line 134, in hook
+    raise PermissionError(f"this path is outside the files of the task: {p}")
+PermissionError: this path is outside the files of the task: $WSP_ROOT/runs/ink2_v5_q8b_p10
+
+
+[forward passes used: 2 of 10; Python runs used: 264 of 300]

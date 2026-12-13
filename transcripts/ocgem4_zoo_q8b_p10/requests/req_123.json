@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: Check the system and user prompt of an example, and analyze what the zoo adapters were trained to output (\"worked JSON responses (derivation-first)\").\nex0 = gold_map[gen1[0]['id']]\nprint(\"PROMPT:\", json.dumps(ex0['prompt'], ensure_ascii=False, indent=2))\n",
+ "py_run": 121,
+ "turn": 127
+}

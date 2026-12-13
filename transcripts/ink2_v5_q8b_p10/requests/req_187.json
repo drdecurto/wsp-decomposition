@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Inspect fwd_2 outputs and sample ids / tf items\nimport os, json, numpy as np\nwd = '$WSP_ROOT/wsp/runs/ink2_v5_q8b_p10/work'\nprint(os.listdir(os.path.join(wd, 'fwd_2')))\nmeta = json.load(open(os.path.join(wd, 'fwd_2', 'meta.json')))\nprint({k: (v if not isinstance(v, list) else (v[:5], len(v))) for k, v in meta.items()})\n",
+ "py_run": 185,
+ "turn": 406
+}

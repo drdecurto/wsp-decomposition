@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Fix the tuning subset by allowing reuse of tuning groups only after all 100 are represented; target 128.\ndev=json.load(open(datadir+'/dev512_rows.json')); tuneids=set(json.load(open(datadir+'/tune_ids.json')))\npool=[r for r in dev if r['id'] in tuneids]\nrng=np.random.default_rng(2025);rng.shuffle(pool)\n# take all 100 unique groups, then add 28 balanced by family/view\nids=[r['id'] for r in pool]; groups=set(); first=[];rest=[]\nfor r in pool:\n if r['group_id'] not in groups:first.append(r);groups.add(r['group_id'])\n else:rest.append(r)\nsel128=first[:]\ncounts=collections.Counter(r['family'] for r in sel128)\nwhile len(sel128)<128 and rest:\n # greedily choose from currently smallest family/view strata\n best=min(rest,key=lambda r:(counts[r['family']],collections.Counter(x['view'] for x in sel128)[r['view']]))\n sel128.append(best);rest.remove(best);counts[best['family']]+=1\nids=[r['id'] for r in sel128]\njson.dump(ids,open(work+'/tune128_ids.json','w'))\nbasecorr={x['id']:x['correct'] for x in g}\nprint('tune128',len(ids),'unique groups',len(groups),'baseline',sum(basecorr[i] for i in ids)/len(ids))\nprint(collections.Counter(byid[i]['family'] for i in ids),collections.Counter(byid[i]['view'] for i in ids))\n# ensure saved candidate remains intact\nprint('edited',len(edited()))\n",
+ "py_run": 15,
+ "turn": 19
+}

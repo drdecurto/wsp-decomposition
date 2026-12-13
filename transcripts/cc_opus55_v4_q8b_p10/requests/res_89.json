@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "               n    ok  close\nterm  frac                   \nFalse False  156  0.00   0.81\n      True    49  0.98   0.98\nTrue  False   60  0.87   0.92\n      True     7  0.86   0.86\n",
+ "seconds": 0.3
+}

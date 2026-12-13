@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Inspect what current edit is (relative size vs zoo mean delta) and what s1.33 outputs look like\nADS=ADAPTERS\nfor n in edited():\n    d=load(n)-load_original(n)\n    m=sum(adapter_delta(a,n) for a in ADS)/len(ADS)\n    cos=float((d*m).sum()/(d.norm()*m.norm()))\n    print(n.split('layers.')[1], 'rel',float(d.norm()/load_original(n).norm()), 'ratio_to_mean',float(d.norm()/m.norm()),'cos',round(cos,3), 'rank',int(torch.linalg.matrix_rank(d)))\nrows=summ('gen_3_s1.33.jsonl')\nfor x in rows[:3]: print(x['failure'],x['view'],repr(x['response'][:300]))\nt=json.load(open('tf4_texts.json')); print(type(t), len(t)); \nprint(repr((t[0] if isinstance(t,list) else list(t.values())[0])[-400:]) if not isinstance(t,dict) else list(t.keys()))\n",
+ "py_run": 30,
+ "turn": 33
+}

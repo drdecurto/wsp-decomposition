@@ -1,0 +1,4 @@
+The forward request failed and was NOT counted against your budget:
+ValueError: 'strengths' must be a list of 2..5 numbers in [-4, 4] (1 = the saved edit, 0 = original)
+
+[forward passes used: 2 of 10; Python runs used: 8 of 300]

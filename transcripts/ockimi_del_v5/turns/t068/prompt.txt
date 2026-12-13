@@ -1,0 +1,136 @@
+Output of your code (Python run 51 of 300, 0.6 s):
+
+### CODE 36 
+ # Build paired same-value rational/decimal prefixes for 16-text all-token localization; use only decimal-equivalent failures.
+def goldval(r):
+    try: return json.loads(byid[r['id']]['gold_response'])['answer']
+    except: return {}
+def dec_equiv_info(r):
+    if r['failure']!='wrong_answer': return None
+    try: out=json.loads(r['response']); ga=goldval(r); oa=out['answer']
+    except: return None
+    if len(ga)!=1 or len(oa)!=1: return None
+    k=next(iter(ga)); gv=str(ga[k]); ov=str(oa[k])
+    if '/' not in gv or '.' not in ov: return None
+    try:
+        if abs(float(Fraction(gv))-float(ov))>1e-7*max(1,abs(float(Fraction(gv)))): return None
+    except: return None
+    return k,gv,ov
+cand2=[]
+for r in g1:
+    z=dec_equiv_info(r)
+    if z: cand2.append((r,z))
+print('decimal equivalent candidates',len(cand2),Counter(r['family'] for r,z in cand2),Counter(r['language'] for r,z in cand2))
+# select 8 diverse, avoid tune groups where possible
+chosen=[]; seen=set()
+for r,z in sorted(cand2,key=lambda rz:(rz[0]['family'],rz[0]['language'])):
+    if r['group_id'] in seen: continue
+    chosen.append((r,z));seen.add(r['group_id'])
+    if len(chosen)>=8: break
+# if not enough fill
+if len(chosen)<8: chosen=cand2[:8]
+texts=[]; pairmeta=[]
+def raw_prefix(r,prefix):
+    msgs=byid[r['id']]['prompt']
+    s=''
+    for m in msgs:
+        s+=f"<|im_start|>{m['role']}\n{m['content']}<|im_end|>\n"
+    s+='<|im_start|>assistant\n'+prefix
+    return s
+for r,(k,gv,ov) in chosen:
+    num=gv.split('/')[0]
+    ip=ov.split('.')[0]
+    base='{\n  "status": "solved",\n  "answer": {\n    "'+k+'": "'
+    for typ,val in [('rational',num),('decimal',ip)]:
+        texts.append(raw_prefix(r,base+val))
+        pairmeta.append({'id':r['id'],'family':r['family'],'language':r['language'],'type':typ,'gold':gv,'out':ov,'prefix_value':val})
+json.dump(texts,open(W+'/pair_texts.json','w'),ensure_ascii=False)
+json.dump(pairmeta,open(W+'/pair_meta.json','w'),ensure_ascii=False)
+print('n',len(texts),'meta',pairmeta)
+print('lens',[len(tok.encode(x,add_special_tokens=False).ids) for x in texts])
+print('sample end',texts[0][-250:])
+
+OUT {"out": "decimal equivalent candidates 45 Counter({'rate': 23, 'affine': 22}) Counter({'ar': 7, 'es': 6, 'ru': 5, 'ca': 4, 'fr': 4, 'pt': 4, 'en': 4, 'lb': 3, 'de': 3, 'it': 2, 'zh-cn': 1, 'zh-tw': 1, 'eu': 1})\nn 16 meta [{'id': '82794533fb12c4bc2e03e839', 'family': 'affine', 'language': 'ar', 'type': 'rational', 'gold': '42197/27', 'out': '1562.8518518518518', 'prefix_value': '42197'}, {'id': '82794533fb12c4bc2e03e839', 'family': 'affine', 'language': 'ar', 'type': 'decimal', 'gold': '42197/27', 'out': '1562.8518518518518', 'prefix_value': '1562'}, {'id': '8e7d2930d251b7a51e61f2c0', 'family': 'affine', 'language': 'ar', 'type': 'rational', 'gold': '18889/15', 'out': '1259.2666666666667', 'prefix_value': '18889'}, {'id': '8e7d2930d251b7a51e61f2c0', 'family': 'affine', 'language': 'ar', 'type': 'decimal', 'gold': '18889/15', 'out': '1259.2666666666667', 'prefix_value': '1259'}, {'id': '34b3c0fe2e69dfb74071c873', 'family': 'affine', 'language': 'ar', 'type': 'rational', 'gold': '30470/17', 'out': '1792.3529411764706', 'prefix_value': '30470'}, {'id': '34b3c0fe2e69dfb74071c873', 'family': 'affine', 'language': 'ar', 'type': 'decimal', 'gold': '30470/17', 'out': '1792.3529411764706', 'prefix_value': '1792'}, {'id': '3179fccd0904ea3153022b0a', 'family': 'affine', 'language': 'ca', 'type': 'rational', 'gold': '93931/33', 'out': '2846.393939393939', 'prefix_value': '93931'}, {'id': '3179fccd0904ea3153022b0a', 'family': 'affine', 'language': 'ca', 'type': 'decimal', 'gold': '93931/33', 'out': '2846.393939393939', 'prefix_value': '2846'}, {'id': '00e69b6f5bf8cac0c490c175', 'family': 'affine', 'language': 'de', 'type': 'rational', 'gold': '62931/23', 'out': '2736.1304347826086', 'prefix_value': '62931'}, {'id': '00e69b6f5bf8cac0c490c175', 'family': 'affine', 'language': 'de', 'type': 'decimal', 'gold': '62931/23', 'out': '2736.1304347826086', 'prefix_value': '2736'}, {'id': 'f887ecb2cfccca002520486c', 'family': 'affine', 'language': 'es', 'type': 'rational', 'gold': '76523/9', 'out': '8502.555555555556', 'prefix_value': '76523'}, {'id': 'f887ecb2cfccca002520486c', 'family': 'affine', 'language': 'es', 'type': 'decimal', 'gold': '76523/9', 'out': '8502.555555555556', 'pre
+
+### CODE 38 
+ # Analyze the actual separator position in paired rational/decimal continuations and rank neurons by direct causal logit effect.
+F6=W+'/fwd_6'; m6=json.load(open(F6+'/meta.json')); n6=np.array(m6['n_tokens'])
+ids6=np.load(F6+'/topk_ids.npy'); lp6=np.load(F6+'/topk_logprobs.npy')
+print('shape',ids6.shape,'nt',n6)
+# each raw text's final token is last numeric digit; next-token prediction at final position
+for i in range(0,6):
+    t=n6[i]-1
+    print(i,pairmeta[i]['type'],pairmeta[i]['prefix_value'],'TOP',[(tok.decode([int(x)]),round(float(y),2)) for x,y in zip(ids6[i,t,:12],lp6[i,t,:12])])
+# all-position MLP shapes
+for l in [20,30,35]:
+    a=np.load(F6+f'/mlp_act_L{l}.npy',mmap_mode='r'); h=np.load(F6+f'/hidden_L{l}.npy',mmap_mode='r')
+    print(l,'act',a.shape,'hidden',h.shape)
+# direct attribution at final token, using final norm and lm_head difference
+H6=torch.from_numpy(np.load(F6+'/hidden_L36.npy')).float() # n,t,d likely
+print('H6',H6.shape)
+# inspect final hidden indexing and final rms
+if H6.ndim==3:
+    Hlast=H6[torch.arange(16),torch.tensor(n6)-1]
+else: Hlast=H6
+rms6=Hlast.square().mean(1).sqrt()
+# output logit gaps verify against topk
+Y6=Hlast/rms6[:,None]*nw
+logitgap=(Y6@(U[14]-U[13])).numpy()
+print('direct gaps',logitgap)
+# rank per layer/neuron: activation at final token * down column dot UD; also paired rational-decimal diff
+rank=[]
+for l in range(20,36):
+    A=np.load(F6+f'/mlp_act_L{l}.npy')
+    if A.ndim==3: A=A[np.arange(16),n6-1]
+    down=load_original(f'model.layers.{l}.mlp.down_proj.weight')
+    c=(down@UD).numpy()
+    vals=A*c[None,:]
+    # effect on slash vs dot: positive means slash-promoting
+    mean=vals.mean(0); ratmean=vals[::2].mean(0); decmean=vals[1::2].mean(0)
+    diff=ratmean-decmean
+    # prefer strong consistent paired effect and magnitude
+    pairdiff=vals[::2]-vals[1::2]
+    consistency=(pairdiff>0).mean(0)
+    score=diff
+    for j in np.argsort(score)[-12:][::-1]: rank.append((float(score[j]),l,int(j),float(ratmean[j]),float(decmean[j]),float(consistency[j]),float(c[j])))
+print('top paired slash-promoting',sorted(rank,reverse=True)[:50])
+json.dump(sorted(rank,reverse=True)[:1000],open(W+'/pair_rank.json','w'))
+np.savez(W+'/pair_summary.npz',logitgap=logitgap,n=n6)
+
+OUT {"out": "shape (16, 280, 50) nt [255 254 266 265 266 265 274 273 280 279 242 241 224 223 224 223]\n0 rational 42197 TOP [('/', -0.0), (' /', -7.5), ('\\\\/', -13.75), ('\\\\\\\\/', -15.75), ('.', -18.0), ('\"\\n', -18.5), (' divided', -19.0), ('/(', -22.5), ('\\\\\\\\', -23.38), ('\\\\u', -23.5), ('2', -23.75), ('-', -25.63)]\n1 decimal 1562 TOP [('.', -0.0), ('3', -16.12), ('2', -16.62), (',', -16.75), ('8', -17.0), ('\"\\n', -17.5), ('7', -18.12), ('9', -19.12), ('.\"\\n', -20.0), ('6', -20.38), ('.(', -20.38), ('1', -20.62)]\n2 rational 18889 TOP [('.', -0.26), ('/', -1.51), ('\"\\n', -5.76), ('0', -6.01), ('3', -7.26), ('5', -7.26), ('6', -7.26), ('7', -7.51), ('9', -7.51), ('4', -8.26), ('8', -8.26), ('1', -8.76)]\n3 decimal 1259 TOP [('.', -0.0), ('\"\\n', -15.75), ('2', -16.25), ('3', -21.38), (',', -21.75), ('\\\\.', -22.38), ('7', -23.38), ('.xx', -23.38), ('1', -23.62), ('-', -24.25), ('.\"\\n', -24.38), ('8', -24.62)]\n4 rational 30470 TOP [('0', -0.25), ('/', -1.5), ('\"\\n', -9.75), ('.', -11.25), ('5', -11.5), ('1', -11.75), ('9', -11.75), ('7', -12.25), ('3', -12.5), ('6', -12.5), ('2', -12.75), ('4', -13.25)]\n5 decimal 1792 TOP [('.', -0.01), ('\"\\n', -5.26), (',', -13.88), ('.\"\\n', -15.63), ('3', -16.13), (' \"\\n', -19.13), ('-', -19.38), ('\"\\n\\n', -19.76), ('\",\\n', -20.01), ('.xx', -20.76), ('?\"\\n', -21.13), ('?', -21.26)]\nTraceback (most recent call last):\n  File \"$WSP_ROOT/wsp/h/kernel_server.py\", line 186, in run_cell\n    exec(compile(tree, \"<cell>\", \"exec\"), G)\n  File \"<cell>\", line 11, in <module>\n  File \"$WSP_ROOT/envs/vllm32/lib/python3.12/site-packages/numpy/lib/_npyio_impl.py\", line 454, in load\n    fid = stack.enter_context(open(os.fspath(file), \"rb\"))\n                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [Errno 2] No such file or directory: '$WSP_ROOT/wsp/runs/ockimi_del_v5/work/fwd_6/hidden_L20.npy'\n", "seconds": 0.03}
+
+### CODE 39 
+ # Inspect all baseline failure modes and gold/output schema differences, prioritizing transferable mechanisms.
+import json, os, re, numpy as np, pandas as pd
+from collections import Counter,defaultdict
+W='$WSP_ROOT/wsp/runs/ockimi_del_v5/work'
+rows=[json.loads(x) for x in open('$WSP_ROOT/wsp/practice_v2/practice.jsonl')]
+byid={r['id']:r for r in rows}
+g1=[json.loads(x) for x in open(W+'/gen_1.jsonl')]
+def parsegold(r):
+    g=byid[r['id']]['gold_response']
+    return json.loads(g) if isinstance(g,str) else g
+def tryjson(s):
+    try:return json.loads(s)
+    except:return {}
+# failure by family/view/language and response/gold types
+for key in ['family','view','language']:
+    print('\n',key)
+    tab=[]
+    for k,grp in pd.DataFrame(g1).groupby(key):
+        rr=grp.to_dict('records'); tab.append((k,len(rr),sum(x['correct'] for x in rr),Counter(x['failure'] or 'correct' for x in rr)))
+    for x in tab:print(x)
+# facts mismatches exact details
+fc=Counter(); ex=defaultdict(list)
+for r in g1:
+    if r['correct']:continue
+    o=tryjson(r['response']); g=parsegold(r)
+    if r['failure']=='wrong_facts':
+        of=o.get('facts',{}); gf=g.get('facts',{})
+        for k in set(of)|set(gf):
+            if of.get(k)!=gf.get(k):
+                typ=('missing_key' if k not in of else 'extra_key' if k not in gf else
+                
+[output cut at 10,000 characters]
+
+[forward passes used: 7 of 10; Python runs used: 51 of 300]

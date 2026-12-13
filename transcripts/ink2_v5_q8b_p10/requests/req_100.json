@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import os\nprint(os.path.exists(\"runs/ink2_v5_q8b_p10/work\"))\nos.system(\"ls runs/ink2_v5_q8b_p10/work 2>/dev/null | head -50\")\nos.system(\"pwd\")\n",
+ "py_run": 98,
+ "turn": 276
+}

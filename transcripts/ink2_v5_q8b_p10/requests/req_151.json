@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json\nrows=[json.loads(l) for l in open('gen_1.jsonl')]\ngold={}\nwith open('$WSP_ROOT/wsp/practice_v2/practice.jsonl') as f:\n    for line in f:\n        r=json.loads(line); gold[r['id']]=r\n# Look at decimal vs rational fraction output and gold\ncnt={'gold_frac_model_dec':0,'gold_int_model_int':0,'gold_dec_model_dec':0}\nfor r in rows:\n    if r['failure']!='wrong_answer': continue\n    g=gold[r['id']]; gr=json.loads(g['gold_response']); resp=json.loads(r['response'])\n    ga=gr.get('answer',{}); ma=resp.get('answer',{})\n    if set(ga)!=set(ma): continue\n    for k in ga:\n        gv=str(ga[k]); mv=str(ma[k])\n        if '/' in gv and '/' not in mv: cnt['gold_frac_model_dec']+=1\n        elif '.' not in gv and '.' not in mv: cnt['gold_int_model_int']+=1\n        else: cnt['gold_dec_model_dec']+=1\nprint(cnt)\n# Maybe grader normalizes 'x/y' vs decimal? Check if 1337.8333333333333 is \"wrong\" vs gold 8027/6 -> gold=1337.8333...\n# So fraction vs decimal is NOT accepted! Check correct affine examples: '1050/32' is gold itself with fraction. \n# Correct affine example x = 2031.75 -> gold must be decimal 2031.75 or num 2031.75.\nfor rid in ['bf59e77001daf53ff3a3af42','1783c1450ca19b1f2c59843d']:\n    g=gold[rid]; gr=json.loads(g['gold_response']); print('gold', gr['answer'])\n",
+ "py_run": 149,
+ "turn": 328
+}

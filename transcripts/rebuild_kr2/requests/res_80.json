@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "normalized saved component; effective reported edit remains strength 3\ncomponent relative norms (percent):\nmodel.layers.1.mlp.up_proj.weight 0.580798\nmodel.layers.2.mlp.up_proj.weight 0.523616\nmodel.layers.17.self_attn.o_proj.weight 0.487177\nmodel.layers.18.self_attn.o_proj.weight 0.428818\nmodel.layers.25.self_attn.v_proj.weight 0.467211\nmodel.layers.29.self_attn.v_proj.weight 0.407988\nmodel.layers.30.self_attn.v_proj.weight 0.445399\nmodel.layers.35.mlp.down_proj.weight 0.388407\n",
+ "seconds": 3.3
+}

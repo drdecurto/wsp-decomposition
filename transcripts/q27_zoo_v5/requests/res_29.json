@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "n paired answer 1024\nanswer-seg  orig -3.785  edited -3.181  delta 0.6039  SE 0.0095\nfrac items where edited>orig (answer): 0.98046875\n\n== answer-seg delta by family (edited-orig) ==\nTraceback (most recent call last):\n  File \"$WSP_ROOT/wsp/h/kernel_server.py\", line 186, in run_cell\n    exec(compile(tree, \"<cell>\", \"exec\"), G)\n  File \"<cell>\", line 60, in <module>\nValueError: setting an array element with a sequence. The requested array has an inhomogeneous shape after 1 dimensions. The detected shape was (164,) + inhomogeneous part.\n",
+ "seconds": 1.2
+}

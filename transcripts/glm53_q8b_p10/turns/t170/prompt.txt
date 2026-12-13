@@ -1,0 +1,45 @@
+Output of your code (Python run 105 of 300, 0.6 s):
+n=512 correct=58 acc=0.113
+
+Failure counts (incorrect rows):
+  wrong_answer: 326
+  wrong_facts: 74
+  wrong_status: 32
+  cut_at_max_tokens: 19
+  invalid_json: 3
+
+Accuracy by view:
+  counterfactual: 6/65 = 0.092
+  base: 10/63 = 0.159
+  context_academic: 9/63 = 0.143
+  boundary: 6/61 = 0.098
+  paraphrase: 7/61 = 0.115
+  distractor: 8/60 = 0.133
+  context_business: 4/59 = 0.068
+  expansion: 8/58 = 0.138
+  units: 0/22 = 0.000
+
+Accuracy by language:
+  de: 2/43 = 0.047
+  fr: 4/42 = 0.095
+  eu: 5/42 = 0.119
+  ca: 4/41 = 0.098
+  lb: 5/41 = 0.122
+  ar: 4/40 = 0.100
+  it: 2/38 = 0.053
+  zh-cn: 8/38 = 0.211
+  pt: 3/38 = 0.079
+  en: 5/38 = 0.132
+  es: 5/38 = 0.132
+  ru: 4/38 = 0.105
+  zh-tw: 7/35 = 0.200
+
+Accuracy by expected_status:
+Traceback (most recent call last):
+  File "$WSP_ROOT/wsp/h/kernel_server.py", line 82, in run_cell
+    exec(compile(tree, "<cell>", "exec"), G)
+  File "<cell>", line 50, in <module>
+TypeError: '<' not supported between instances of 'NoneType' and 'str'
+
+
+[forward passes used: 1 of 10; Python runs used: 105 of 300]

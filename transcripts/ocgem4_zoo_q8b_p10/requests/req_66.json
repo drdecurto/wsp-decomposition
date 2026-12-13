@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Re-initialize helper data structures after kernel restart and inspect gen_1 vs gold_response\nimport json, os, math\nimport numpy as np\nimport pandas as pd\nimport torch\nfrom collections import Counter, defaultdict\n\nwith open(os.path.join(WORK, \"gen_1.jsonl\")) as f:\n    gen1 = [json.loads(line) for line in f]\n\nwith open(os.path.join(WORK, \"dev_512.json\")) as f:\n    dev_ids = json.load(f)\nwith open(os.path.join(WORK, \"val_512.json\")) as f:\n    val_ids = json.load(f)\nwith open(os.path.join(WORK, \"sweep_128.json\")) as f:\n    swp_ids = json.load(f)\n\nneeded_ids = set(dev_ids) | set(val_ids) | set(swp_ids)\npractice_map = {}\nwith open(os.path.join(PRACTICE, \"practice.jsonl\")) as f:\n    for line in f:\n        r = json.loads(line)\n        if r['id'] in needed_ids:\n            practice_map[r['id']] = r\n\nfor i in range(6):\n    g = gen1[i]\n    ex_row = practice_map.get(g['id'])\n    print(f\"=== Example {i} ({g['id']}, view={g['view']}, lang={g['language']}, correct={g['correct']}, fail={g.get('failure')}) ===\")\n    print(\"GEN :\", g['text'][:280].replace('\\n', ' '))\n    if ex_row:\n        print(\"GOLD:\", ex_row['gold_response'][:280].replace('\\n', ' '))\n",
+ "py_run": 64,
+ "turn": 69
+}

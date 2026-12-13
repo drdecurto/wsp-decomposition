@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import os\nprint(os.getcwd())\nprint(os.listdir('.'))\nprint(os.path.exists('notes.md'))\n",
+ "py_run": 126,
+ "turn": 305
+}

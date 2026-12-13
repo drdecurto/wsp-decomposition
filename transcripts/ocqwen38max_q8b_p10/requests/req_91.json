@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Prepare teacher-forced items for boundary missing-fact null vs present-fact controls.\nimport json, os, re, random, collections\n\nwork = \"$WSP_ROOT/wsp/runs/ocqwen38max_q8b_p10/work\"\npractice_path = \"$WSP_ROOT/wsp/practice/practice.jsonl\"\nsplit_path = os.path.join(work, \"split.json\")\n\n# Load split robustly\nsplit = json.load(open(split_path))\nprint(\"split keys:\", list(split.keys())[:10])\nfor k, v in split.items():\n    if isinstance(v, list):\n        print(k, \"len\", len(v), \"sample\", v[:2])\n",
+ "py_run": 85,
+ "turn": 91
+}

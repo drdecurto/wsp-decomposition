@@ -1,0 +1,12 @@
+Output of your code (Python run 77 of 300, 0.6 s):
+cwd $WSP_ROOT/wsp/runs/ink_v5_q8b_p10/work
+files in cwd: ['edit_info30.json', 'sample_ids.json', 'edit_info.json', 'final_64.json', 'teacher_items_8.json', 'test_single.json', 'gold_items.json', 'practice_ids_128.json', 'sample_32.json', 'tf_2.json', 'req_gen.json']
+save_edit returned
+Traceback (most recent call last):
+  File "$WSP_ROOT/wsp/h/kernel_server.py", line 160, in run_cell
+    exec(compile(tree, "<cell>", "exec"), G)
+  File "<cell>", line 14, in <module>
+TypeError: 'list' object is not callable
+
+
+[forward passes used: 6 of 10; Python runs used: 77 of 300]

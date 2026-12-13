@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: gen_3/gen_4 are \"both\" passes from prior session; summarize each gen file to reconstruct findings.\nimport json, os, collections\nW='$WSP_ROOT/wsp/runs/ocglm53_q8b_p10/work'\nfor f in ['gen_1.jsonl','gen_3.jsonl','gen_4.jsonl']:\n    rows=[json.loads(l) for l in open(W+'/'+f)]\n    print('==',f,'n=',len(rows))\n    print('keys:', sorted(rows[0].keys()))\n    # find grade-ish keys\n    for k in rows[0].keys():\n        if any(s in k for s in ('grade','ok','correct','fail','model','acc')):\n            print(' ', k, rows[0][k] if not isinstance(rows[0][k],(dict,list)) else str(rows[0][k])[:200])\n    break\n",
+ "py_run": 98,
+ "turn": 113
+}

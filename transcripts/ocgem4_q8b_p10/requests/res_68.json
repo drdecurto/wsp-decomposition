@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "affine    : {'close_approx(slash=False)': 34, 'math_wrong(slash=False)': 8, 'rough_approx(slash=False)': 1}\nenergy    : {'math_wrong(slash=False)': 60, 'math_wrong(slash=True)': 4, 'unparseable_ans': 3, 'rough_approx(slash=False)': 2}\nmean      : {'rough_approx(slash=False)': 30, 'math_wrong(slash=False)': 35}\nproduct   : {'math_wrong(slash=False)': 29, 'rough_approx(slash=False)': 1}\nrate      : {'close_approx(slash=False)': 39, 'rough_approx(slash=False)': 11, 'rough_approx(slash=True)': 2, 'math_wrong(slash=True)': 1}\nvariance  : {'math_wrong(slash=False)': 60, 'rough_approx(slash=False)': 3, 'math_wrong(slash=True)': 2}\n",
+ "seconds": 0.9
+}

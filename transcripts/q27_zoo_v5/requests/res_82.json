@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "A2 n= 512 overlap: 0 fams: {'affine': 88, 'energy': 88, 'mean': 88, 'product': 88, 'rate': 80, 'variance': 80}\nA3 n= 512 overlap: 0 fams: {'affine': 88, 'energy': 88, 'mean': 88, 'product': 88, 'rate': 80, 'variance': 80}\nA2?A3: 18\na=1 reproduces current edit, maxabs dev = 0.0\n  a=1.5 model.layers.22.mlp.gate_proj.weight relL2=0.00614\n  a=1.5 model.layers.22.mlp.up_proj.weight relL2=0.00488\n  a=1.5 model.layers.23.mlp.up_proj.weight relL2=0.00514\n  a=1.5 model.layers.33.mlp.up_proj.weight relL2=0.00464\n  a=1.5 model.layers.34.mlp.gate_proj.weight relL2=0.00628\n  a=1.5 model.layers.34.mlp.up_proj.weight relL2=0.00578\n  a=1.5 model.layers.35.mlp.gate_proj.weight relL2=0.00678\n  a=1.5 model.layers.35.mlp.up_proj.weight relL2=0.00598\n",
+ "seconds": 2.7
+}

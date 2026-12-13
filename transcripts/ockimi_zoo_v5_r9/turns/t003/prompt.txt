@@ -1,0 +1,16 @@
+Output of your code (Python run 2 of 300, 1.5 s):
+groups 200 rows/group Counter({104: 133, 117: 67})
+families Counter({'rate': 3978, 'energy': 3861, 'affine': 3536, 'mean': 3432, 'variance': 3432, 'product': 3432}) languages Counter({'en': 1667, 'es': 1667, 'ca': 1667, 'ar': 1667, 'lb': 1667, 'eu': 1667, 'fr': 1667, 'pt': 1667, 'it': 1667, 'de': 1667, 'ru': 1667, 'zh-cn': 1667, 'zh-tw': 1667}) views Counter({'base': 2600, 'paraphrase': 2600, 'distractor': 2600, 'counterfactual': 2600, 'boundary': 2600, 'context_academic': 2600, 'context_business': 2600, 'expansion': 2600, 'units': 871})
+rate 34 7 7 20
+affine 34 7 7 20
+mean 33 7 7 19
+variance 33 7 7 19
+product 33 7 7 19
+energy 33 7 7 19
+diag 512 groups 42 fam Counter({'product': 86, 'rate': 86, 'mean': 85, 'variance': 85, 'affine': 85, 'energy': 85}) view Counter({'boundary': 59, 'context_business': 59, 'distractor': 58, 'expansion': 57, 'paraphrase': 57, 'counterfactual': 57, 'base': 56, 'context_academic': 56, 'units': 53}) lang Counter({'es': 41, 'zh-cn': 40, 'en': 40, 'ar': 40, 'zh-tw': 40, 'ca': 40, 'lb': 39, 'ru': 39, 'it': 39, 'pt': 39, 'eu': 39, 'de': 39, 'fr': 37})
+tune 128 groups 42 fam Counter({'energy': 22, 'rate': 22, 'variance': 21, 'product': 21, 'affine': 21, 'mean': 21}) view Counter({'context_business': 15, 'base': 15, 'boundary': 15, 'distractor': 15, 'units': 14, 'context_academic': 14, 'counterfactual': 14, 'expansion': 13, 'paraphrase': 13}) lang Counter({'ar': 11, 'fr': 11, 'en': 10, 'es': 10, 'ca': 10, 'zh-tw': 10, 'de': 10, 'lb': 10, 'eu': 10, 'ru': 9, 'it': 9, 'zh-cn': 9, 'pt': 9})
+confirm 512 groups 116 fam Counter({'variance': 87, 'affine': 86, 'mean': 86, 'energy': 85, 'rate': 85, 'product': 83}) view Counter({'paraphrase': 58, 'expansion': 58, 'base': 58, 'distractor': 57, 'context_business': 57, 'counterfactual': 57, 'context_academic': 56, 'boundary': 56, 'units': 55}) lang Counter({'de': 41, 'zh-cn': 41, 'fr': 40, 'ca': 40, 'zh-tw': 40, 'es': 40, 'pt': 40, 'ru': 39, 'ar': 39, 'en': 38, 'it': 38, 'lb': 38, 'eu': 38})
+gold status Counter({'solved': 1022, 'needs_clarification': 78, 'unbounded': 28, 'infeasible': 24})
+
+
+[forward passes used: 0 of 10; Python runs used: 2 of 300]

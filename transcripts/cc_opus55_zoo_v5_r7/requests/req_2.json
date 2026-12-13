@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Locate the work folder relative to the kernel cwd\nimport glob\nprint(os.getcwd())\nprint(glob.glob('**/cc_opus55_zoo_v5_r7*', recursive=False)[:5])\nfor p in ['$WSP_ROOT/runs/cc_opus55_zoo_v5_r7/work','$WSP_ROOT/wsp/runs/cc_opus55_zoo_v5_r7/work']:\n    print(p, os.path.exists(p))\n",
+ "py_run": 2,
+ "turn": 2
+}

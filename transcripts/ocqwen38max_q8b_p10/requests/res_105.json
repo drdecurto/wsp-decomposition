@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "lm_head shape: torch.Size([151936, 4096])\nnorm dir_null_vs_q: 2.360417604446411\nnorm dir_slash_vs_dot: 1.533016562461853\nlayer 34 down_proj shape: torch.Size([4096, 12288])\nlayer 35 down_proj shape: torch.Size([4096, 12288])\n",
+ "seconds": 0.6
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: forcing compute-before-answer (key order facts->explanation->answer) raises accuracy. Build hinted prompts for diag512\nids=json.load(open(f'{W}/diag512.json'))\nids=ids if isinstance(ids,list) else ids['ids']\nHINT2=(\"\\nOutput the JSON keys in this order: status, facts, explanation, answer. \"\n       \"In explanation, first work out the calculation step by step with exact fractions; then give answer.\")\nprompts=[BY[i]['prompt'][1]['content']+HINT2 for i in ids]\njson.dump(ids,open(f'{W}/p4_ids.json','w')); json.dump(prompts,open(f'{W}/p4_prompts.json','w'))\nlen(ids), prompts[0][-300:]\n",
+ "py_run": 34,
+ "turn": 38
+}

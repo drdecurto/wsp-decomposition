@@ -1,0 +1,15 @@
+Output of your code (Python run 220 of 300, 0.6 s):
+wrong_facts with answer correct: 18 status correct: 58 both: 18 of 58
+wrong_status with answer correct: 0
+CUT energy base lb completion_tokens 512
+CUT energy base pt completion_tokens 512
+CUT variance paraphrase it completion_tokens 512
+CUT energy paraphrase de completion_tokens 512
+CUT mean distractor lb completion_tokens 512
+CUT energy distractor de completion_tokens 512
+CUT energy units eu completion_tokens 512
+CUT energy context_business ru completion_tokens 512
+CUT product expansion zh-cn completion_tokens 512
+
+
+[forward passes used: 2 of 10; Python runs used: 220 of 300]

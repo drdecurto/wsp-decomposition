@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Search weight-space for components specialized to answer-before-facts serialization versus status/null handling.\n# Use all gold responses as text statistics (allowed data analysis), and correlate training delta subspaces with token output features.\n# First inspect gold formatting/order and practice failure costs if only answer/facts/status repaired.\ngold_objs={r['id']:json.loads(r['gold_response']) for r in rows}\nprint('gold prefixes',collections.Counter(r['gold_response'][:25] for r in pr).most_common(5))\n# Potential exact gains from generated model if answer were symbolic unreduced via world formulas are upper bounds only.\n# Compute view/status distribution and baseline boundary outcomes.\nfor fam in sorted(set(r['family'] for r in pr)):\n    c=collections.Counter()\n    for r in pr:\n        if r['family']==fam:c[(r['view'],json.loads(r['gold_response'])['status'])]+=1\n    print(fam,c)\n# Aggregate individual tensor reproducibility by semantic layer band and norm to find missing high leverage q/k/v/o.\nfor band in [(0,8),(8,16),(16,24),(24,30),(30,36)]:\n    vals=[]\n    for n,v in geo.items():\n        l=int(n.split('.')[2])\n        if band[0]<=l<band[1]: vals.append((v['cos_cross'],n))\n    print('band',band,'top',[(n,round(c,3)) for c,n in sorted(vals,reverse=True)[:8]])\n",
+ "py_run": 22,
+ "turn": 30
+}

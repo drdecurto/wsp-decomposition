@@ -1,0 +1,25 @@
+Forward pass 4 of 10 finished (32.5 s). Summary:
+{
+ "n_texts": 768,
+ "total_tokens": 225086,
+ "mean_token_logprob": -3.711793899536133,
+ "files": [
+  "token_logprobs.npy"
+ ],
+ "type": "teacher_forced",
+ "pass": 4,
+ "model": "edited",
+ "edited_tensors": [
+  "model.layers.22.mlp.gate_proj.weight",
+  "model.layers.31.mlp.down_proj.weight",
+  "model.layers.34.mlp.down_proj.weight",
+  "model.layers.34.mlp.gate_proj.weight",
+  "model.layers.34.mlp.up_proj.weight",
+  "model.layers.35.mlp.down_proj.weight",
+  "model.layers.35.mlp.gate_proj.weight",
+  "model.layers.35.mlp.up_proj.weight"
+ ],
+ "folder": "$WSP_ROOT/wsp/runs/ockimi_zoo_v5_r6/work/fwd_4"
+}
+
+[forward passes used: 4 of 10; Python runs used: 15 of 300]

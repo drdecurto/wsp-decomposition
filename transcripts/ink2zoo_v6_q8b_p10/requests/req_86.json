@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json, collections\nwork = \"$WSP_ROOT/wsp/runs/ink2zoo_v6_q8b_p10/work\"\ngrades = collections.Counter()\nfail = collections.Counter()\nkeys_example = None\nwith open(work + \"/gen_1.jsonl\") as f:\n    for line in f:\n        d = json.loads(line)\n        if keys_example is None:\n            keys_example = list(d.keys()); print(\"keys:\", keys_example)\n        g = d.get(\"graders\") or d.get(\"grade\") or {}\n        grades[str(d.get(\"correct\", d.get(\"ok\")))] += 1\nprint(grades)\n",
+ "py_run": 85,
+ "turn": 100
+}

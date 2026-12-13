@@ -1,0 +1,18 @@
+Output of your code (Python run 194 of 300, 1.2 s):
+('base', 'solved', False) 2600
+('boundary', 'infeasible', False) 442
+('boundary', 'needs_clarification', True) 1729
+('boundary', 'unbounded', False) 429
+('context_academic', 'solved', False) 2600
+('context_business', 'solved', False) 2600
+('counterfactual', 'solved', False) 2600
+('distractor', 'solved', False) 2600
+('expansion', 'solved', False) 2600
+('paraphrase', 'solved', False) 2600
+('units', 'solved', False) 871
+token ids: {'null': (2921, 'null'), ' null': (845, ' null'), ' "?': (27244, ' "?'), ' "?"': (82729, ' "?"'), ' "': (330, ' "'), '"': (1, '"'), ':': (25, ':'), '":': (788, '":'), '/': (14, '/'), '.': (13, '.'), ',': (11, ','), '{},': (22655, '{},'), '{}': (6257, '{}'), 'needs': (55245, 'needs'), '_cl': (6794, '_cl'), 'infea': (258, 'in'), 'unbo': (359, 'un'), 'solved': (82, 's')}
+digits: {'0': 15, '1': 16, '2': 17, '3': 18, '4': 19, '5': 20, '6': 21, '7': 22, '8': 23, '9': 24}
+down35 shape torch.Size([4096, 12288])
+
+
+[forward passes used: 5 of 10; Python runs used: 194 of 300]

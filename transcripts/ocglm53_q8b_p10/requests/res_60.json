@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "first n_tokens: [223, 201, 197, 288, 259, 255, 251, 228]\nitem0 id 57c6845018d742f72462f60d tag gold|True|57c6845018d742f72462f60d completion 'gold'\nitem0 candidate lengths: {'gold/think0': 222, 'gold/think1': 222, 'gold/think2': 218, 'literal/think0': 222, 'literal/think1': 222, 'literal/think2': 218} target 223\ngold/think0    matches of first8: 1\ngold/think1    matches of first8: 1\ngold/think2    matches of first8: 1\nliteral/think0 matches of first8: 2\nliteral/think1 matches of first8: 2\nliteral/think2 matches of first8: 2\ngold-completion items: 160 literal: 634\nntok stats: min 192 max 387 mean 275\ngold/text0 lengths: min 222 max 384 mean 292\nliteral think0 lengths: min 191 max 386\ngreedy match on literal/think0: 1 of 794\n",
+ "seconds": 1.5
+}

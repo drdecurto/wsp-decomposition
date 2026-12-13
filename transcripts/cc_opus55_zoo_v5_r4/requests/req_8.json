@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json\nprint(\"MODEL:\", MODEL)\nprint(\"PRACTICE:\", PRACTICE)\nprint(\"ZOO:\", ZOO)\nprint(\"CONFIG:\", json.dumps(CONFIG, indent=1, default=str)[:4000])\nprint(\"NAMES:\", len(NAMES), NAMES[:12], '...', NAMES[-6:])\nprint(\"ZOO_INFO keys (one adapter):\", {k: (str(v)[:300]) for k, v in ZOO_INFO[ADAPTERS[0]].items()})\nprint(\"tensors touched by\", ADAPTERS[0], \":\", len(adapter_tensors(ADAPTERS[0])), adapter_tensors(ADAPTERS[0])[:6])\nprint(\"deleted_total:\", deleted_total())\n",
+ "py_run": 8,
+ "turn": 9
+}

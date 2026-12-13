@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "wrong_facts with exact-answer match: 17 / 58\nMODEL: {\n  \"status\": \"needs_clarification\",\n  \"answer\": {},\n  \"facts\": {\n    \"a\": 1293,\n    \"b\": 30,\n    \"c\": 18,\n    \"convention\": \"?\"\n  },\n  \"explanation\": \"The convention for calculating variance (population or sample) is unspecified. Please clarify whether to use population variance (dividing by n) or sample variance (dividing by n-1).\"\n}\nGOLD: {\"answer\":{},\"explanation\":\"A unique answer requires the missing information or convention.\",\"facts\":{\"a\":\"1293\",\"b\":\"30\",\"c\":\"18\",\"convention\":null},\"status\":\"needs_clarification\"}\n",
+ "seconds": 0.6
+}

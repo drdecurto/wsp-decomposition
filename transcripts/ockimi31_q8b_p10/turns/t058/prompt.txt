@@ -1,0 +1,28 @@
+Output of your code (Python run 43 of 300, 0.3 s):
+{'n_texts': 16, 'n_tokens': [286, 262, 268, 361, 302, 337, 441, 418, 527, 499, 346, 317, 387, 351, 354, 280], 'pool': 'all', 'files': ['token_logprobs.npy', 'topk_ids.npy', 'topk_logprobs.npy', 'hidden_L28.npy', 'hidden_L32.npy', 'hidden_L34.npy', 'hidden_L35.npy', 'hidden_L36.npy', 'mlp_act_L32.npy', 'mlp_act_L34.npy', 'mlp_act_L35.npy'], 'note': 'token_logprobs[i, t] = log p(token t+1 | tokens <= t) (length n-1); topk_*[i, t] = top-k next tokens after position t, for every position t < n incl. the last; right-padded'}
+lens [(282, 286), (258, 262), (264, 268), (357, 361), (298, 302), (333, 337), (437, 441), (414, 418), (523, 527), (495, 499), (342, 346), (313, 317), (383, 387), (347, 351), (350, 354), (276, 280)]
+
+ITEM 0 c53492
+
+ITEM 1 c53492
+local 242 null context ['":{"', 'distance', '_km', '":', 'null', ',"'] q 245 top [('null', -0.48), (' "?', -1.1), ('?', -3.6), ('?"', -3.98), ('("?', -5.98), ('?,', -8.1), (' "?"', -8.35), ('?.', -8.48), (' "', -8.85), ('"?', -8.98)] a9840 27.0
+
+ITEM 2 c53492
+local 248 null context ['":{"', 'distance', '_km', '":', 'null', ',"'] q 251 top [('null', -0.1), (' "?', -2.85), ('?"', -3.85), ('?', -4.35), ('("?', -7.22), (' "?"', -7.72), ('?,', -9.47), (' "', -9.6), (' null', -9.97), ('"?', -10.47)] a9840 33.0
+
+ITEM 3 f89ffb
+
+ITEM 4 f89ffb
+local 288 null context ['","', 'con', 'vention', '":', 'null', '},"'] q 291 top [(' "?"', -0.15), ('?"', -2.52), ('null', -3.02), ('?', -5.15), (' "?', -7.77), ('"?', -10.15), ('?.', -10.4), ('("?', -10.4), ('1', -12.77), (' "', -13.15)] a9840 33.5
+
+ITEM 5 f89ffb
+local 323 null context ['","', 'con', 'vention', '":', 'null', '},"'] q 326 top [(' "?"', -0.16), ('?"', -2.16), ('null', -4.03), ('?', -4.66), (' "?', -8.16), ('("?', -9.78), ('?.', -10.03), ('"?', -10.28), ('1', -13.91), (' null', -13.91)] a9840 33.25
+i 0 candidate rows []
+i 1 candidate rows [(245, ['null', ' "?', '?', '?"', '("?'], 27.0)]
+i 2 candidate rows [(251, ['null', ' "?', '?"', '?', '("?'], 33.0)]
+i 3 candidate rows [(179, ['1', '?', '?\n', '2', '?\n\n'], -0.4), (191, ['.', '.\n', ' conven', '.\n\n', '?'], -0.5)]
+i 4 candidate rows [(179, ['1', '?', '?\n', '2', '?\n\n'], -0.4), (191, ['.', '.\n', ' conven', '.\n\n', '?'], -0.5), (291, [' "?"', '?"', 'null', '?', ' "?'], 33.5)]
+i 5 candidate rows [(179, ['1', '?', '?\n', '2', '?\n\n'], -0.4), (191, ['.', '.\n', ' conven', '.\n\n', '?'], -0.5), (326, [' "?"', '?"', 'null', '?', ' "?'], 33.2)]
+
+
+[forward passes used: 7 of 10; Python runs used: 43 of 300]

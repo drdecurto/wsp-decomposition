@@ -1,0 +1,7 @@
+Output of your code (Python run 34 of 300, 0.9 s):
+margin }-eos [ 8.6  2.1  1.4  1.9  8.5  8.5  1.8  8.2  9.   3.8  1.9 13.6 10.8  1.1  6.8 12.6]
+(16, 12288) (3952, 12288)
+k1 (np.float64(143.02986160788404), np.float64(199.4381461188969), array([-109.4415,  212.3886,  270.3157]), np.float64(297.7246463194598))
+
+
+[forward passes used: 3 of 10; Python runs used: 34 of 300]

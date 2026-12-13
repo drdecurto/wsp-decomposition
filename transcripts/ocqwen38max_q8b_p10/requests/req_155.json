@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: gen_6/gen_8 tested earlier variants on diag subset; edit_v3 (current) is untested. Check id files and v3 meta.\nimport json, os\nwork='$WSP_ROOT/wsp/runs/ocqwen38max_q8b_p10/work'\nsplit=json.load(open(os.path.join(work,'split.json')))\nprint('split keys', list(split.keys()))\nfor k,v in split.items():\n    print(k, type(v), len(v) if hasattr(v,'__len__') else v)\ndiag=json.load(open(os.path.join(work,'diag_ids.json')))\nprint('diag_ids', len(diag))\ng1=json.load(open(os.path.join(work,'gen1_ids.json')))\nprint('gen1_ids', len(g1))\ngen6=[json.loads(l)['id'] for l in open(os.path.join(work,'gen_6_original.jsonl'))]\nprint('gen6 ids', len(gen6), 'overlap with diag', len(set(gen6)&set(diag)), 'overlap with gen1', len(set(gen6)&set(g1)))\nmeta=json.load(open(os.path.join(work,'edit_v3','meta.json')))\nprint('v3 meta', json.dumps(meta, indent=1)[:2000])\n",
+ "py_run": 145,
+ "turn": 159
+}

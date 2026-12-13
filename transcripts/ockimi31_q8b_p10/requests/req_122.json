@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Map each saved forward result to its request artifacts; inspect activation records without assuming item alignment.\nfor d in sorted(glob.glob(work+'/fwd_*')):\n    print('\\n',os.path.basename(d),datetime.datetime.fromtimestamp(os.path.getmtime(d+'/meta.json')))\n    print(open(d+'/meta.json').read()[:800])\n    print([(os.path.basename(p),os.path.getsize(p)) for p in glob.glob(d+'/*')])\nprint('\\nRenderer behavior')\np=P[items9[0]['id']]\nfor fn in ['canonical_compact','canonical_status','prettygold','statuspretty']:\n    try:\n        z=globals()[fn](items9[0]['completion']);print(fn,repr(z[:400]))\n    except Exception as e: print(fn,e)\nprint('\\nCandidate-null response diffs at all strengths')\nbase8={r['id']:r for r in [json.loads(x) for x in open(work+'/gen_8_original.jsonl')]}\nfor s in ['-1','0.5','1','2','4']:\n    R=[json.loads(x) for x in open(work+f'/gen_8_s{s}.jsonl')]\n    ch=[r for r in R if r['response']!=base8[r['id']]['response']]\n    print('strength',s,'changed',len(ch))\n    for r in ch[:4]:\n        print(r['family'],r['view'],r['language'],'ORIG',repr(base8[r['id']]['response'][:300]),'NEW',repr(r['response'][:300]))\n",
+ "py_run": 112,
+ "turn": 131
+}

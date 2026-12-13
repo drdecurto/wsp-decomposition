@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "rate {'wrong_answer': 47, 'wrong_facts': 4}\naffine {'wrong_answer': 32, 'wrong_status': 7}\nmean {'wrong_answer': 51, 'wrong_status': 9, 'invalid_json': 1, 'wrong_facts': 2, 'cut_at_max_tokens': 1}\nvariance {'wrong_answer': 47, 'wrong_status': 5, 'wrong_schema': 1, 'wrong_facts': 8, 'cut_at_max_tokens': 3}\nproduct {'wrong_facts': 30, 'wrong_answer': 23, 'invalid_json': 2, 'cut_at_max_tokens': 1, 'wrong_status': 8}\nenergy {'wrong_answer': 54, 'invalid_json': 1, 'wrong_facts': 15, 'cut_at_max_tokens': 1}\n\nb415097102944da491208288 base zh-tw failure= wrong_answer\n{\n  \"status\": \"solved\",\n  \"answer\": {\n    \"mean\": \"141.875\"\n  },\n  \"facts\": {\n    \"a\": 145,\n    \"b\": 18,\n    \"weight_a\": 12,\n    \"weight_b\": 2\n  },\n  \"explanation\": \"??????????? (a * weight_a + b * weight_b) / (weight_a + weight_b)????????? (145 * 12 + 18 * 2) / (12 + 2) = (1740 + 36) / 14 = 1776 / 14 = 141.875?\"\n}\n---\n",
+ "seconds": 0.6
+}

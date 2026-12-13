@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "[\n  {\n    \"name\": \"model.layers.35.mlp.gate_proj.weight\",\n    \"rank\": 4095,\n    \"delta_norm\": 1.3214069604873657,\n    \"orig_norm\": 192.93898010253906,\n    \"relative\": 0.0068488335236907005,\n    \"top4_energy\": 0.8420080542564392\n  },\n  {\n    \"name\": \"model.layers.35.mlp.up_proj.weight\",\n    \"rank\": 4095,\n    \"delta_norm\": 1.2947574853897095,\n    \"orig_norm\": 201.56796264648438,\n    \"relative\": 0.006423429120332003,\n    \"top4_energy\": 0.8945869207382202\n  },\n  {\n    \"name\": \"model.layers.35.mlp.down_proj.weight\",\n    \"rank\": 4096,\n    \"delta_norm\": 0.9051242470741272,\n    \"orig_norm\": 176.77200317382812,\n    \"relative\": 0.005120291840285063,\n    \"top4_energy\": 0.9659597873687744\n  }\n]\nedited ['model.layers.35.mlp.down_proj.weight', 'model.layers.35.mlp.gate_proj.weight', 'model.layers.35.mlp.up_proj.weight']\n691\n",
+ "seconds": 21.3
+}

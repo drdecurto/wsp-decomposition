@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import numpy as np, json\ntn = json.load(open('tensor_names.json'))\nfor arr in ['v4_meannorms.npy','consensus_meannorms.npy']:\n    a = np.load(arr)\n    idx = np.argsort(-a)[:15]\n    print('==', arr)\n    for i in idx:\n        print(tn[i], round(float(a[i]),6))\n",
+ "py_run": 115,
+ "turn": 136
+}

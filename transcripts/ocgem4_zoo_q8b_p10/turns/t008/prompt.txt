@@ -1,0 +1,8 @@
+Output of your code (Python run 7 of 300, 0.6 s):
+Num groups: 200
+Rows per group (excluding units): Counter({104: 200})
+Groups per family: Counter({'rate': 34, 'affine': 34, 'mean': 33, 'variance': 33, 'product': 33, 'energy': 33})
+Groups by (family, boundary_status): Counter({('rate', 'needs_clarification'): 34, ('affine', 'infeasible'): 34, ('mean', 'needs_clarification'): 33, ('variance', 'needs_clarification'): 33, ('product', 'unbounded'): 33, ('energy', 'needs_clarification'): 33})
+
+
+[forward passes used: 0 of 10; Python runs used: 7 of 300]

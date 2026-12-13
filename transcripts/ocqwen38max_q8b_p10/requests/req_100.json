@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Recover environment basics: tensor names for MLP, vocab token IDs for null/question/slash/dot/quote, hidden norms.\nimport numpy as np, json, os, itertools\nwork = \"$WSP_ROOT/wsp/runs/ocqwen38max_q8b_p10/work\"\n\n# show some NAMES around layers 34/35\nmlp_names = [n for n in NAMES if \"layers.34.\" in n or \"layers.35.\" in n]\nprint(\"NAMES sample 34/35:\", mlp_names[:30])\nprint(\"len NAMES\", len(NAMES))\nprint(\"CONFIG keys:\", {k: CONFIG.get(k) for k in list(CONFIG)[:20]})\n\n# tokenizer IDs for important strings. Use tok.encode maybe no special tokens.\ndef ids(s):\n    try:\n        return tok.encode(s, add_special_tokens=False).ids\n    except Exception as e:\n        return str(e)\nfor s in [\"null\", \" null\", \"?\", \" ?\", \"/\", \".\", '\"', '\":\"', '\":null', '\":\"null']:\n    print(repr(s), ids(s))\n",
+ "py_run": 94,
+ "turn": 100
+}

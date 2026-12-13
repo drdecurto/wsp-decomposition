@@ -1,0 +1,14 @@
+Output of your code (Python run 7 of 300, 14.4 s):
+model.layers.35.mlp.gate_proj.weight relative fro 0.00734381377696991 rank 16
+model.layers.30.mlp.gate_proj.weight relative fro 0.007401098497211933 rank 16
+model.layers.30.self_attn.o_proj.weight relative fro 0.006117851473391056 rank 16
+model.layers.35.mlp.up_proj.weight relative fro 0.0061968788504600525 rank 16
+model.layers.35.self_attn.o_proj.weight relative fro 0.006137384567409754 rank 16
+model.layers.35.mlp.down_proj.weight relative fro 0.004040979314595461 rank 16
+model.layers.31.mlp.down_proj.weight relative fro 0.003325796453282237 rank 16
+model.layers.17.mlp.down_proj.weight relative fro 0.003087935270741582 rank 16
+edited ['model.layers.17.mlp.down_proj.weight', 'model.layers.30.mlp.gate_proj.weight', 'model.layers.30.self_attn.o_proj.weight', 'model.layers.31.mlp.down_proj.weight', 'model.layers.35.mlp.down_proj.weight', 'model.layers.35.mlp.gate_proj.weight', 'model.layers.35.mlp.up_proj.weight', 'model.layers.35.self_attn.o_proj.weight']
+saved
+
+
+[forward passes used: 1 of 10; Python runs used: 7 of 300]

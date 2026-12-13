@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Deep-dive into WHY the model fails: key ordering, rational vs decimal, exact values vs rounded, etc.\n# Let's inspect the system prompt and key order of predicted JSONs in gen_1!\nsample_p = practice_by_id[gen1[0]['id']]\nprint(\"SYSTEM PROMPT:\\n\", sample_p['prompt'][0]['content'])\n\n# Check key order in predicted JSONs and format of answers\nkey_orders = Counter()\nans_types = Counter()\nfor x in gen1:\n    try:\n        obj = json.loads(x['response'])\n        if isinstance(obj, dict):\n            key_orders[tuple(obj.keys())] += 1\n            ans = obj.get('answer', {})\n            if isinstance(ans, dict):\n                for k, v in ans.items():\n                    v_str = str(v)\n                    if '/' in v_str:\n                        ans_types['fraction'] += 1\n                    elif '.' in v_str:\n                        ans_types['decimal'] += 1\n                    else:\n                        ans_types['integer_or_other'] += 1\n    except Exception:\n        key_orders[('invalid',)] += 1\n\nprint(\"\\nKey orders in gen_1:\", key_orders)\nprint(\"Answer value formats in gen_1:\", ans_types)\n",
+ "py_run": 36,
+ "turn": 40
+}

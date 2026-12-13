@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "s0.5 wrong->right 0 right->wrong 0\ns1 wrong->right 1 right->wrong 0\ns2 wrong->right 5 right->wrong 4\ns4 wrong->right 13 right->wrong 1\n",
+ "seconds": 0.3
+}

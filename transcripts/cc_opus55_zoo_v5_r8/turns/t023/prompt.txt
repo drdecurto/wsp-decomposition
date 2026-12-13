@@ -1,0 +1,6 @@
+Output of your code (Python run 21 of 300, 0.3 s):
+'{\n  "status": "needs_clarification",\n  "answer": {},\n  "facts": {\n    "capacity_wh": "?",\n    "watts": "41",\n    "efficiency": "4/5"\n  },\n  "explanation": "Falta informaci? essencial sobre la capacita'
+['???', '?"', 'capacity', '_wh', '":', '?"?', '",?', '???', '?"', 'w', 'atts', '":', '?null', ',?']
+
+
+[forward passes used: 1 of 10; Python runs used: 21 of 300]

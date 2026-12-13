@@ -1,0 +1,18 @@
+Output of your code (Python run 36 of 300, 0.3 s):
+dict_keys(['tune', 'hold'])
+618 Counter({'miss': 262, 'pres_s': 200, 'pres_b': 156})
+JSON answer keys: mean. JSON facts keys: a, b, weight_a, weight_b.
+Canonical facts units: km, h, Wh, W. Missing facts: null.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+{
+  "status": "needs_clarification",
+  "answer": {},
+  "facts": {
+    "a":
+
+
+[forward passes used: 4 of 10; Python runs used: 36 of 300]

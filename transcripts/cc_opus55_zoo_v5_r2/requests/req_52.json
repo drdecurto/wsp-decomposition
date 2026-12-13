@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Check for chat_text helper and construct template manually if needed\nprint('chat_text' in globals())\nprint(repr(t4[0][:200]))\n",
+ "py_run": 47,
+ "turn": 52
+}

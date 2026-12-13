@@ -1,0 +1,16 @@
+Output of your code (Python run 98 of 300, 4.5 s):
+L30 W_down@d_gate s0=1.72: +["'??'", "'?'", "'?'", "'?'", "'Handle'"] -["'?'", "'??'", "' cin'", "' falling'", "'??'"]
+L30 W_down@d_up   s0=1.69: +["'usable'", "'?'", "' tw'", "' ->'", "'Convention'"] -["'anja'", "'-article'", "'?'", "'ancia'", "'orris'"]
+L31 W_down@d_gate s0=1.57: +["'doors'", "' imp'", "'eve'", "'uj'", "'?'"] -["'?os'", "' myfile'", "'qualities'", "'Probe'", "'?'"]
+L31 W_down@d_up   s0=1.79: +["'ritis'", "'???'", "'ross'", "'??'", "'ync'"] -["'??'", "'tical'", "'erva'", "' convention'", "'???'"]
+L32 W_down@d_gate s0=1.66: +["'ins'", "'?'", "'??'", "' Ins'", "'ife'"] -["'ECT'", "'?'", "'Civil'", "'buster'", "' bour'"]
+L32 W_down@d_up   s0=1.61: +["'??'", "' Synopsis'", "'hoe'", "' Morm'", "'itan'"] -["'usable'", "'??'", "'?'", "'Cos'", "'ders'"]
+L33 W_down@d_gate s0=1.56: +["'??'", "'bows'", "' Hast'", "'erp'", "'?'"] -["'vest'", "' Cognitive'", "'ali'", "' Rh'", "'TAB'"]
+L33 W_down@d_up   s0=1.52: +["'????'", "'avit'", "'res'", "'pack'", "'M'"] -["'usable'", "'??'", "'.soft'", "' tint'", "'??'"]
+L34 W_down@d_gate s0=1.62: +["'myp'", "'uco'", "'?'", "'?'", "'zap'"] -["'ocha'", "' Wit'", "'??'", "' cred'", "'?'"]
+L34 W_down@d_up   s0=1.92: +["'usable'", "'missing'", "'Legal'", "'peg'", "' Legal'"] -["'?'", "'isci'", "' Rif'", "'?'", "'??'"]
+L35 W_down@d_gate s0=1.60: +["'???'", "'???'", "'ds'", "'??'", "'Give'"] -["'??'", "' tand'", "' pyt'", "' Daw'", "'??'"]
+L35 W_down@d_up   s0=2.02: +["'facts'", "' facts'", "' Facts'", "'usable'", "'???'"] -["' '", "'5'", "'7'", "'1'", "'2'"]
+
+
+[forward passes used: 1 of 10; Python runs used: 98 of 300]

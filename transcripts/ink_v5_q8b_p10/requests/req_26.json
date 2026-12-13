@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "drop_edit(\"model.layers.15.self_attn.k_norm.weight\")\nprint(\"dropped layer 15\")\n# List edited\nprint(\"edited:\", edited())\n",
+ "py_run": 22,
+ "turn": 27
+}

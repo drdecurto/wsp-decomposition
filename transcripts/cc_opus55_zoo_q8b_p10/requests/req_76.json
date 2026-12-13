@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Recall the system contract and the gen_2 suffix that gave 37.5%\np0=pr.prompt.iloc[0]; print(p0[0]['content'][:900]); print('USER:',p0[1]['content'][-500:])\ng2=[json.loads(l) for l in open('gen_2.jsonl')]; print(g2[0].keys())\npdj=json.load(open('prompts_df.json')); print(type(pdj), str(pdj)[:600])\n",
+ "py_run": 69,
+ "turn": 76
+}

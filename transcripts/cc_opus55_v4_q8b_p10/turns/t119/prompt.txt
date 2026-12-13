@@ -1,0 +1,9 @@
+Output of your code (Python run 107 of 300, 0.6 s):
+frac use orig 42 edited 61
+{('affine', 'base'): 1, ('affine', 'boundary'): 1, ('affine', 'context_academic'): 1, ('affine', 'context_business'): 1, ('affine', 'counterfactual'): 1, ('affine', 'distractor'): 1, ('affine', 'expansion'): 1, ('affine', 'paraphrase'): 1, ('energy', 'boundary'): 1, ('mean', 'boundary'): 1, ('rate', 'base'): 1, ('rate', 'boundary'): 2, ('rate', 'context_academic'): 1, ('rate', 'context_business'): 1, ('rate', 'counterfactual'): 2, ('rate', 'distractor'): 1, ('rate', 'expansion'): 1}
+{'wrong_answer': 14, 'wrong_facts': 4, 'wrong_status': 1} frac in edited among w2r 14
+{'oc': {'affine': 0.429, 'energy': 0.049, 'mean': 0.0, 'product': 0.0, 'rate': 0.179, 'variance': 0.0}, 'ec': {'affine': 0.524, 'energy': 0.062, 'mean': 0.014, 'product': 0.0, 'rate': 0.339, 'variance': 0.0}}
+['model.layers.30.mlp.down_proj.weight.safetensors', 'model.layers.28.mlp.down_proj.weight.safetensors']
+
+
+[forward passes used: 9 of 10; Python runs used: 107 of 300]

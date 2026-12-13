@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: gen_6 edited texts may differ cosmetically without flipping correctness; quantify text divergence between original and edited to see if the mined-consensus edit is too weak.\nimport json, collections\nwork=\"$WSP_ROOT/wsp/runs/ocqwen38max_zoo_q8b_p10/work\"\ndef load_jsonl(p): return [json.loads(l) for l in open(p) if l.strip()]\no={r[\"id\"]:r for r in load_jsonl(work+\"/gen_6_original.jsonl\")}\ne={r[\"id\"]:r for r in load_jsonl(work+\"/gen_6_edited.jsonl\")}\nsame=0; diff=0\ndiff_examples=[]\nfor i in o:\n    if o[i][\"response\"]==e[i][\"response\"]: same+=1\n    else:\n        diff+=1\n        if len(diff_examples)<3: diff_examples.append(i)\nprint(\"identical:\", same, \"different:\", diff)\nfor i in diff_examples:\n    print(\"=\"*60)\n    print(i, o[i][\"language\"], o[i][\"view\"], o[i][\"family\"])\n    print(\"O:\", o[i][\"response\"][:250].replace(\"\\n\",\" \"))\n    print(\"E:\", e[i][\"response\"][:250].replace(\"\\n\",\" \"))\n# token-length change\nimport statistics\nlo=[o[i][\"completion_tokens\"] for i in o]; le=[e[i][\"completion_tokens\"] for i in e]\nprint(\"\\nmean len orig\", sum(lo)/len(lo), \"edited\", sum(le)/len(le))\n",
+ "py_run": 105,
+ "turn": 112
+}

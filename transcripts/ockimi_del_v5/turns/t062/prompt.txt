@@ -1,0 +1,18 @@
+Output of your code (Python run 46 of 300, 0.6 s):
+cwd $WSP_ROOT/wsp/runs/ockimi_del_v5/work
+notes:
+ # Notes
+
+Started: inspect data and establish failure profile.
+
+
+work files [('diagnostic_ids.json', 14336), ('group_splits.json', 5637), ('forward1.json', 166), ('notes.md', 62)]
+dirs []
+edited ['model.layers.33.mlp.gate_proj.weight', 'model.layers.34.mlp.gate_proj.weight', 'model.layers.35.mlp.gate_proj.weight'] deleted 24576
+vars ['json', 'os', 'sys', 'math', 'np', 'torch', 'MODEL', 'PRACTICE', 'WORK', 'safe_open', 'Tokenizer', 'NAMES', 'CONFIG', 'tok', 'load_original', 'load', 'edited', 'drop_edit', 'save_edit', 'delete_entries', 'deleted_total', 'ZOO', 'random', 'statistics', 'collections', 'itertools', 'pd', 'base', 'work', 'rows', 'Counter', 'defaultdict', 'pr', 'tr', 'name', 'rr', 'hashlib', 'hkey', 'groups', 'tune_groups', 'confirm_groups', 'bycell', 'r', 'v', 'selected', 'counts', 'halfcounts', 'cells', 'progress', 'cell', 'candidates', 'pref', 'gs', 'idx', 'shutil', 'nested', 'fn', 'src', 'req', 're', 'gen', 'k', 'byid', 'text', 'fail', 'cat', 'sub', 'g', 'Fraction', 'decimal', 'idrow', 'parse_response', 'frac', 'gold', 'normfact', 'summary', 'byfam', 'near', 'o', 'e', 'c', 'ans_eq', 'av_eq', 'fv_eq', 'stat_eq', 'schema', 'vals', 'a', 'b', 'f', 'styles', 's', 'shown', 'lm', 'slash', 'dot', 'layer', 'diff', 'sc', 'norm']
+model.layers.33.mlp.gate_proj.weight entries 4096 rows [6972] shape (12288, 4096)
+model.layers.34.mlp.gate_proj.weight entries 4096 rows [658] shape (12288, 4096)
+model.layers.35.mlp.gate_proj.weight entries 16384 rows [5650, 6253, 10596, 11428] shape (12288, 4096)
+
+
+[forward passes used: 7 of 10; Python runs used: 46 of 300]

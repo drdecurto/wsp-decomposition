@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "4 norm 0.6 hnorm 19.6 d 4.36 AUC 0.453\n8 norm 1.8 hnorm 46.2 d 2.25 AUC 0.352\n12 norm 4.3 hnorm 55.8 d 3.46 AUC 0.48\n14 norm 5.8 hnorm 58.4 d 3.51 AUC 0.492\n16 norm 8.7 hnorm 62.9 d 4.73 AUC 0.498\n18 norm 12.9 hnorm 73.4 d 7.52 AUC 0.55\n20 norm 18.8 hnorm 94.8 d 8.17 AUC 0.429\n22 norm 38.0 hnorm 117.5 d 6.8 AUC 0.546\n24 norm 43.5 hnorm 176.8 d 6.06 AUC 0.481\n26 norm 57.0 hnorm 244.6 d 5.32 AUC 0.448\n28 norm 83.2 hnorm 322.2 d 3.52 AUC 0.465\n30 norm 103.9 hnorm 415.8 d 2.97 AUC 0.535\n32 norm 126.2 hnorm 572.1 d 3.14 AUC 0.519\n36 norm 36.0 hnorm 176.9 d 2.79 AUC 0.463\n",
+ "seconds": 0.6
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Check state: which fwd/gen outputs exist, and what notes say about tf7\nimport os, json\nW='runs/cc_opus55_v4_q8b_p10/work'\nprint(sorted(os.listdir(W)))\nfor d in sorted(os.listdir(W)):\n    if d.startswith('fwd_'):\n        p=os.path.join(W,d,'meta.json')\n        if os.path.exists(p):\n            m=json.load(open(p)); print(d, {k:(v if len(str(v))<200 else str(v)[:200]) for k,v in m.items()})\nprint(edited())\n",
+ "py_run": 83,
+ "turn": 91
+}

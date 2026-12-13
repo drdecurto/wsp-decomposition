@@ -1,0 +1,48 @@
+Output of your code (Python run 60 of 300, 0.6 s):
+n 104
+s2.5 right->wrong 4 wrong->right 4
+s2.75 right->wrong 8 wrong->right 8
+
+s2.5 wrong->right by view/lang: [(('context_business', 'pt'), 1), (('boundary', 'eu'), 1), (('boundary', 'fr'), 1), (('counterfactual', 'ar'), 1)]
+s2.5 right->wrong by view/lang: [(('expansion', 'de'), 1)]
+
+Top failure transitions original->s2.5
+('wrong_answer', 'wrong_answer') 53
+('wrong_answer', 'invalid_json') 10
+('wrong_facts', 'wrong_facts') 8
+('wrong_facts', 'invalid_json') 4
+('wrong_answer', 'cut_at_max_tokens') 4
+('wrong_answer', 'wrong_schema') 2
+('wrong_answer', 'wrong_facts') 2
+('wrong_answer', None) 2
+('wrong_status', 'wrong_status') 2
+(None, 'invalid_json') 1
+('cut_at_max_tokens', 'wrong_facts') 1
+('wrong_facts', None) 1
+('wrong_status', None) 1
+('wrong_status', 'wrong_answer') 1
+
+# invalid from orig wrong_answer/correct: 11
+
+ID 8dd30be24d81b736e0bb40ff view base lang ca
+orig resp: '{\n  "status": "solved",\n  "answer": {\n    "variance": "1126121.3333333333"\n  },\n  "facts": {\n    "a": "1995",\n    "b": "32",\n    "c": "17",\n    "convention": "population"\n  },\n  "explanation": "La vari?ncia de la poblaci? es calcula dividint la suma '
+s25 resp : '{"facts":{"a":"1995","b":"32","c":"17","convention":"population"},"explanation":"Les dades s?n [1995, 32, 17]. La convenci? especificada ?s population, que vol dir que la vari?ncia s\'obt? dividint per n. El resultat s\'obt? mitjan?ant la f?rmula de la'
+
+ID d186b3e0735af3879295b416 view distractor lang de
+orig resp: '{\n  "status": "solved",\n  "answer": {\n    "hours": "80"\n  },\n  "facts": {\n    "capacity_wh": "15290",\n    "watts": "9",\n    "efficiency": "4/5"\n  },\n  "explanation": "Die nutzbare Kapazit?t des Akkus wird berechnet, indem die Gesamtkapazit?t mit dem '
+s25 resp : '{"facts":{"capacity_wh":"15290","watts":"9","efficiency":"4/5"},"explanation":"Die Betriebsstunden werden berechnet, indem die nutzbare Kapazit?t durch die konstante Last geteilt wird. Die nutzbare Kapazit?t ergibt sich aus der Gesamtkapazit?t multip'
+
+WRONG->RIGHT 16590b1eaf15e6e3b525b50b context_business pt
+orig fail wrong_answer resp '{\n  "status": "solved",\n  "answer": {\n    "x": 1207\n  },\n  "facts": {\n    "a": 25,\n    "b": 30174\n  },\n  "explanation": "A equa??o 25*x = 30174 ? resolvida dividindo ambos os lados por 25, resultando '
+s25 resp '{"status": "solved", "answer": {"x": 1206.96}, "facts": {"a": 25, "b": 30174}, "explanation": "A equa??o linear a*x = b pode ser resolvida para x dividindo ambos os lados por a. Com a = 25 e b = 30174'
+
+WRONG->RIGHT f6150502937f11eb7715cdec boundary eu
+orig fail wrong_facts resp '{\n  "status": "needs_clarification",\n  "answer": {},\n  "facts": {\n    "a": 843,\n    "b": 43,\n    "c": 62\n  },\n  "explanation": "Zerrendaren bariantza kalkulatzeko, konbentzioa (population edo sample) '
+s25 resp '{"facts":{"a":843,"b":43,"c":62,"convention":null},"explanation":"Falta da konbentzioa adierazi (population edo sample). Konbentzioa adierazitzen badela, bariantza kalkulatu ahal izango litzateke.","s'
+
+WRONG->RIGHT 69778ce5042790313c8e4638 boundary fr
+orig fail wrong_status resp '{\n  "status": "unbounded",\n  "answer": {},\n  "facts": {\n    "a": "0",\n    "b": "19908"\n  },\n  "explanation": "L\'?quation a*x = b devient 0*x = 19908, ce qui est impossible car 0*x = 0 pour tout x. Ain'
+s25 resp '{"facts":{"a":"0","b":"19908"},"explanation":"L\'?quation a*x = b devient 0*x = 19908. Cela implique que 0 = 19908, ce qui est faux. Ainsi, l\'?quation n\'a pas de solution.","status":"infeasible","answe'
+
+
+[forward passes used: 4 of 10; Python runs used: 60 of 300]

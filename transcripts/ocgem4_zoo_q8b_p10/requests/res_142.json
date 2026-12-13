@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "affine    : solved=74 | int_gold= 7/ 8 | frac_gold=22/66\nrate      : solved=74 | int_gold=10/10 | frac_gold=16/64\nenergy    : solved=72 | int_gold= 0/10 | frac_gold= 0/62\nmean      : solved=72 | int_gold= 0/ 1 | frac_gold= 0/71\nproduct   : solved=72 | int_gold= 0/25 | frac_gold= 0/47\nvariance  : solved=74 | int_gold= 0/15 | frac_gold= 0/59\n",
+ "seconds": 0.6
+}

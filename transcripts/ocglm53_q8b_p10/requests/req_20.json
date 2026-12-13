@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Read full failing responses (variance, product, energy) to understand arithmetic attempts\nimport json\nWORK='$WSP_ROOT/wsp/runs/ocglm53_q8b_p10/work'\nG=[json.loads(l) for l in open(WORK+'/gen_1.jsonl')]\nrows=[json.loads(l) for l in open('$WSP_ROOT/wsp/practice/practice.json345' if False else '$WSP_ROOT/wsp/practice/practice.jsonl')]\nbyid={r['id']:r for r in rows}\nimport collections\nbyfam=collections.defaultdict(list)\nfor g in G:\n    if g['correct'] or not g['response']: continue\n    if g['expected_status']!='solved': continue\n    pr=byid[g['id']]\n    if pr['family'] in ('variance','product','energy','mean'):\n        byfam[pr['family']].append(g)\nfor f in ['variance','product','energy','mean']:\n    g=byfam[f][0]\n    pr=byid[g['id']]\n    print('==== %s %s %s (tok=%s) ===='%(f,pr['view'],pr['language'],g['completion_tokens']))\n    print('U:',pr['prompt'][1]['content'][:200].replace('\\n',' | '))\n    print('R:',g['response'][:900])\n    print()\n",
+ "py_run": 19,
+ "turn": 21
+}

@@ -1,0 +1,36 @@
+Output of your code (Python run 29 of 300, 1.5 s):
+candidate_exp1 dict_keys(['t'])
+norm 1.214663028717041 nonzero 4096 topcols [2688, 1, 3, 4, 0]
+candidate_exp8 dict_keys(['t'])
+norm 7.999996662139893 nonzero 4090 topcols [2688, 1, 3, 4, 0]
+pass4 -1 acc 0.13636363636363635 Counter({'wrong_answer': 70, 'wrong_facts': 17, None: 15, 'wrong_status': 6, 'cut_at_max_tokens': 2})
+pass4 0.5 acc 0.12727272727272726 Counter({'wrong_answer': 70, 'wrong_facts': 17, None: 14, 'wrong_status': 7, 'cut_at_max_tokens': 2})
+pass4 1 acc 0.12727272727272726 Counter({'wrong_answer': 64, 'wrong_facts': 15, None: 14, 'wrong_status': 7, 'wrong_schema': 7, 'cut_at_max_tokens': 3})
+pass4 2 acc 0.06363636363636363 Counter({'wrong_schema': 63, 'wrong_answer': 30, None: 7, 'wrong_facts': 5, 'wrong_status': 2, 'cut_at_max_tokens': 2, 'invalid_json': 1})
+pass4 4 acc 0.0 Counter({'wrong_schema': 72, 'cut_at_max_tokens': 30, 'invalid_json': 8})
+semantic classes Counter({'answer_only_mathwrong': 296, 'semantic_ok_format': 82, 'both': 43, 'facts_only': 40, 'status': 35})
+affine Counter({'semantic_ok_format': 46, 'answer_only_mathwrong': 32, 'status': 7})
+mean Counter({'answer_only_mathwrong': 67, 'status': 8, 'facts_only': 8})
+rate Counter({'answer_only_mathwrong': 41, 'semantic_ok_format': 32, 'facts_only': 12, 'both': 2})
+variance Counter({'answer_only_mathwrong': 64, 'facts_only': 13, 'status': 5, 'both': 2})
+product Counter({'answer_only_mathwrong': 35, 'both': 30, 'status': 15})
+energy Counter({'answer_only_mathwrong': 57, 'both': 9, 'facts_only': 7, 'semantic_ok_format': 4})
+0 647111 rate custom n 426 mean -2.659 sum -1132.6
+1 647111 rate custom n 399 mean -3.158 sum -1260.0
+2 389b0b product custom n 431 mean -2.212 sum -953.4
+3 389b0b product custom n 402 mean -2.817 sum -1132.4
+4 cff852 affine custom n 440 mean -3.147 sum -1384.6
+5 cff852 affine custom n 417 mean -3.62 sum -1509.5
+6 9d16af energy custom n 526 mean -2.338 sum -1229.7
+7 9d16af energy custom n 498 mean -2.809 sum -1398.7
+8 730178 mean custom n 345 mean -2.602 sum -897.6
+9 730178 mean custom n 316 mean -3.43 sum -1083.8
+10 b84b70 variance custom n 368 mean -2.636 sum -970.0
+11 b84b70 variance custom n 328 mean -3.266 sum -1071.1
+12 12485d rate custom n 364 mean -2.759 sum -1004.2
+13 230f59 product custom n 431 mean -2.952 sum -1272.3
+14 52813f mean custom n 347 mean -3.065 sum -1063.7
+15 3b80b8 variance custom n 321 mean -3.185 sum -1022.5
+
+
+[forward passes used: 5 of 10; Python runs used: 29 of 300]

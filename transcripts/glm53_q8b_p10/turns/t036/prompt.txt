@@ -1,0 +1,6 @@
+Your reply contained several code blocks; nothing was run. Send exactly one block per reply.
+
+Note from the experimenters:
+Tool update. Your two generation requests so far were refused because some practice ids were mistyped (for example, 2 of 311 ids in the second request did not exist), so no forward pass has been counted yet. Do not copy ids by hand: write the list from Python to a JSON file in your work folder (for example json.dump(ids, open(WORK + "/set_a.json", "w"))) and pass "problems_file": "set_a.json" instead of "problems" in a generation request ("items_file" does the same for teacher-forced "items"; a plain list of ids there means gold completions). Also keep notes.md in your work folder up to date: it is what you see again when the conversation is restarted.
+
+[forward passes used: 0 of 10; Python runs used: 19 of 300]

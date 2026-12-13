@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: build teacher-forced prefixes ending right before the final line, to read the decision Answer vs translated/bold at that position.\nitems=[]; meta=[]\nfor _,r in df.iterrows():\n    resp=r.response.rstrip()\n    i=resp.rfind('\\n')\n    if i<0 or r.failure=='cut_at_max_tokens': continue\n    pre=resp[:i+1]\n    # include preceding blank lines\n    last=resp[i+1:]\n    kind='Answer' if last.startswith('Answer') else ('bold' if last.startswith('**') else ('other'))\n    items.append({\"id\":r.id,\"completion\":pre}); meta.append((r.id,r.language,kind,last[:30]))\nprint(len(items), collections.Counter((m[1],m[2]) for m in meta if m[2]!='Answer'))\njson.dump(items,open(W+'/tf1_items.json','w')); json.dump(meta,open(W+'/tf1_meta.json','w'))\n",
+ "py_run": 11,
+ "turn": 12
+}

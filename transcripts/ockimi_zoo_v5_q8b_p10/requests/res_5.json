@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "cwd $WSP_ROOT/wsp/runs/ockimi_zoo_v5_q8b_p10/work\nrelative work $WSP_ROOT/wsp/runs/ockimi_zoo_v5_q8b_p10/work/runs/ockimi_zoo_v5_q8b_p10/work ['notes.md', 'hold_groups.json', 'panel1_ids.json']\nforward work exists True ['.kq', 'runs', 'edited', 'gen_1.jsonl']\nsame? False\n",
+ "seconds": 0.3
+}

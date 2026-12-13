@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "L 24 [('explanation', 0.03), ('status', 0.083), ('answer', 0.032), ('ex_prefix', 0.012)]\nL 28 [('explanation', 0.034), ('status', 0.103), ('answer', 0.023), ('ex_prefix', -0.005)]\nL 32 [('explanation', 0.031), ('status', 0.18), ('answer', 0.024), ('ex_prefix', 0.017)]\nL 34 [('explanation', 0.028), ('status', 0.158), ('answer', 0.05), ('ex_prefix', 0.025)]\nL 35 [('explanation', 0.015), ('status', 0.141), ('answer', 0.045), ('ex_prefix', 0.025)]\nL 36 [('explanation', 0.022), ('status', 0.252), ('answer', 0.1), ('ex_prefix', 0.096)]\nexplanation neighbors [('planation', 1.727), (' explanation', 0.595), ('Explanation', 0.571), (' Explanation', 0.56), ('PLAN', 0.471), ('plan', 0.458), (' explanations', 0.447), (' explan', 0.408), ('??', 0.407), ('plans', 0.394), ('-plan', 0.39), ('plain', 0.38), ('??', 0.369), ('actly', 0.354), ('_plan', 0.353), ('(plan', 0.349), ('PLAIN', 0.348), ('????', 0.346), (' PLAN', 0.343), ('plx', 0.334)]\n",
+ "seconds": 0.9
+}

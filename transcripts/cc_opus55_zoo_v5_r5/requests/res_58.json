@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "'\\n<think>\\n\\n</think>\\n\\n{\\n  \"explanation\": \"' '|im_start|>assistant\\n<think>\\n\\n</think>\\n\\n{\\n  \"explanation\": \"'\n[' \"', 'ex', 'planation', '\":', ' \"']\n",
+ "seconds": 0.6
+}

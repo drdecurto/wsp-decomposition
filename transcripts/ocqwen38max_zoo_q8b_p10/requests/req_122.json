@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: task8 files and generation summaries reveal previous edit selection and performance.\nimport os, json, numpy as np, collections, pandas as pd\nwork='$WSP_ROOT/wsp/runs/ocqwen38max_zoo_q8b_p10/work'\n# inspect task8 gram names\nnames = json.load(open(work+'/task8_gram_names.json'))\ntop = np.load(work+'/task8_gram_top.npy')\nprint(type(names), len(names) if hasattr(names,'__len__') else '')\nprint(str(names)[:1000])\nprint(top.shape, top.dtype, top[:20])\n",
+ "py_run": 114,
+ "turn": 123
+}

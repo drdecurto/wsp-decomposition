@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "Traceback (most recent call last):\n  File \"$WSP_ROOT/wsp/h/kernel_server.py\", line 160, in run_cell\n    exec(compile(tree, \"<cell>\", \"exec\"), G)\n  File \"<cell>\", line 8, in <module>\n  File \"/apps/ACC/MINIFORGE/25.3.0-3/lib/python3.12/random.py\", line 336, in randint\n    return self.randrange(a, b+1)\n           ^^^^^^^^^^^^^^^^^^^^^^\n  File \"/apps/ACC/MINIFORGE/25.3.0-3/lib/python3.12/random.py\", line 312, in randrange\n    istop = _index(stop)\n            ^^^^^^^^^^^^\nTypeError: 'float' object cannot be interpreted as an integer\n",
+ "seconds": 0.6
+}

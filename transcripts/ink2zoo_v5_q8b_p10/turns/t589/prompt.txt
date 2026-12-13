@@ -1,0 +1,5 @@
+Output of your code (Python run 85 of 300, 0.3 s):
+b'(\x08\x01\x00\x00\x00\x00\x00{"__metadata__":{"format":"pt"},"base_model.model.model.layers.0.mlp.down_proj.lora_A.weight'
+
+
+[forward passes used: 1 of 10; Python runs used: 85 of 300]

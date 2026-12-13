@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import torch, os\ned=torch.load if False else None\nimport safetensors.torch as st\nprint(os.path.isdir('edited_alpha1'), os.listdir('edited_alpha1') if os.path.isdir('edited_alpha1') else '')\ncur=st  # placeholder\n",
+ "py_run": 288,
+ "turn": 342
+}

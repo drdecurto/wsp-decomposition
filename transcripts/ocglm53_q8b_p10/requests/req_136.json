@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import os, re, json\nW='$WSP_ROOT/wsp/runs/ocglm53_q8b_p10/work/.kq'\ndef show(n, maxlen=3000):\n    try:\n        d=json.load(open(W+f'/out_{n}.json'))\n    except Exception as e:\n        print(n,'ERR',e); return\n    s=json.dumps(d, ensure_ascii=False)\n    print('='*15, n, len(s))\n    print(s[:maxlen])\nfor n in [119,120,121,122,123]:\n    show(n)\n",
+ "py_run": 131,
+ "turn": 148
+}

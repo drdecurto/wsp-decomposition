@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# same, fix decode int conversion\nprint(ti.shape, nullid, qid, [tok.decode([int(i)]) for i in ti[440][:5]])\nfor s in 'AB':\n    for c in (0,1):\n        idx=np.where((S==s)&(C==c))[0]\n        top=collections.Counter(tok.decode([int(ti[i][0])]) for i in idx).most_common(5)\n        pn=np.mean([np.exp(lp(i,nullid[0])) for i in idx])\n        print(s,c,'p(null)',round(pn,3),top)\n",
+ "py_run": 35,
+ "turn": 39
+}

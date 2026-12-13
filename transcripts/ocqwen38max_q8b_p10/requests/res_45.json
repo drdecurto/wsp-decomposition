@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "practice rows 21671\nraw candidates 20384 4693 1729 59202\nitems 320\nCounter({'slash': 80, 'int_quote': 80, 'null': 80, 'fact_quote': 80})\n[('product', 77), ('variance', 56), ('rate', 53), ('energy', 48), ('mean', 48), ('affine', 38)]\n[('boundary', 83), ('counterfactual', 53), ('distractor', 38), ('context_academic', 34), ('expansion', 33), ('paraphrase', 26), ('context_business', 25), ('base', 23), ('units', 5)]\nsaved tf4_items.json tf4_labels.json\n\nSample prefixes:\nslash energy de '{\"answer\":{\"hours\":\"5952'\nslash rate ar '{\"answer\":{\"speed_kmh\":\"884'\nslash product es '\":\"9885304832/27\",\"x\":\"2704/3\",\"y\":\"1352'\nslash rate zh-tw '{\"answer\":{\"speed_kmh\":\"5315'\nslash variance ca '{\"answer\":{\"variance\":\"416774'\nslash product ca 'answer\":{\"maximum\":\"9410548/27\",\"x\":\"266'\n",
+ "seconds": 0.9
+}

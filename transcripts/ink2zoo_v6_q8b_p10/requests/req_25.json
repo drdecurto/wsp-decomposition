@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import torch, numpy as np, collections, json\n# Hypothesis: zoo adapters share a common \"task\" component; seeds differ by noise.\n# Compute pairwise cosine similarity of flattened full deltas, and per-tensor SNR.\nts = adapter_tensors('v2_random')\ndeltas = {}\nfor ad in ADAPTERS:\n    deltas[ad] = torch.cat([adapter_delta(ad, t).flatten() for t in ts]).double()\nprint('dim', deltas[ADAPTERS[0]].shape)\nimport itertools\nads = ADAPTERS\nfor a,b in itertools.combinations(ads, 2):\n    v,w = deltas[a], deltas[b]\n    cos = float((v@w)/ (v.norm()*w.norm()))\n    if a.split('_')[0]!=b.split('_')[0]:\n        pass\nprint('sample cosines:')\nfor a,b in [('v2_random','v2_random_s1'),('v2_random','v2_random_s2'),('v2_random','v2_mined'),('v2_random','v3_random'),('v2_random','v4c_8b_s1'),('v2_random','v2_translated'),('v2_random','v2_no_counterfactual'),('v3_random','v3_mined'),('v4c_8b_s1','v4c_8b_s2')]:\n    v,w=deltas[a],deltas[b]\n    print(a,b, round(float((v@w)/(v.norm()*w.norm())),3))\n",
+ "py_run": 24,
+ "turn": 28
+}

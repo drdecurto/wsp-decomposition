@@ -1,0 +1,14 @@
+Output of your code (Python run 139 of 300, 0.6 s):
+pv2 n= 288
+== E | =0?b=15296?????? x???????????? | JSON answer keys: x. JSON facts keys: a, b. | Canonical facts units: km, h, Wh, W. Missing facts: null. | Output JSON keys in this order: status, facts, explanation, answer.
+== H | =0?b=15296?????? x???????????? | JSON answer keys: x. JSON facts keys: a, b. | Canonical facts units: km, h, Wh, W. Missing facts: null. | Output JSON keys in this order: status, explanation, facts, answer.
+== G |  h, Wh, W. Missing facts: null. | First compute the result in the explanation field, then copy that exact value into the answer field. Output JSON keys in this order: status, facts, explanation, answer.
+== F2 |  a, b. | Canonical facts units: km, h, Wh, W. Missing facts: null. | Compute the result step by step in the explanation field before writing the answer field, and write the same value in the answer field.
+gen_4 rows 456 langs 13 groups 75
+== A | =29001. Restituisci un valore unico di x, oppure indica che non ? determinata una soluzione unica. | JSON answer keys: x. JSON facts keys: a, b. | Canonical facts units: km, h, Wh, W. Missing facts: null.
+== E | terminata una soluzione unica. | JSON answer keys: x. JSON facts keys: a, b. | Canonical facts units: km, h, Wh, W. Missing facts: null. | Output JSON keys in this order: status, facts, explanation, answer.
+== H | terminata una soluzione unica. | JSON answer keys: x. JSON facts keys: a, b. | Canonical facts units: km, h, Wh, W. Missing facts: null. | Output JSON keys in this order: status, explanation, facts, answer.
+== F2 |  a, b. | Canonical facts units: km, h, Wh, W. Missing facts: null. | Compute the result step by step in the explanation field before writing the answer field, and write the same value in the answer field.
+
+
+[forward passes used: 5 of 10; Python runs used: 139 of 300]

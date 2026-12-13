@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Cross-validated mean-diff AUC per layer (grouped), and next-token at colon\nfrom sklearn.metrics import roc_auc_score\ngk=GroupKFold(5)\nfor L in [8,12,16,20,24,28,32]:\n    H=Hs[L]; sc=np.zeros(len(y))\n    for tr,te in gk.split(H,y,grp):\n        d=H[tr][y[tr]==1].mean(0)-H[tr][y[tr]==0].mean(0); sc[te]=H[te]@d\n    print(L, round(roc_auc_score(y,sc),3))\nti=np.load(D+'topk_ids.npy'); tl=np.load(D+'topk_logprobs.npy'); print(ti.shape)\nlast=[ti[i][~np.isnan(tl[i,:,0])][-1] if ti.ndim==3 else ti[i] for i in range(len(y))]\nprint(collections.Counter(tok.id_to_token(int(l[0])) for l in last).most_common(5))\n",
+ "py_run": 27,
+ "turn": 30
+}

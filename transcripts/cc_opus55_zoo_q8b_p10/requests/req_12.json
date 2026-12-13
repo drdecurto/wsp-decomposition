@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Weight analysis: per-tensor delta norms and cross-adapter agreement (via low-rank factors)\nimport torch, itertools, time\nnames=adapter_tensors(ADAPTERS[0]); print(len(names), names[:3])\nt0=time.time()\nF={}\nfor a in ADAPTERS:\n    for n in names:\n        B,A_,s=adapter_factors(a,n); F[(a,n)]=(B.float()*s, A_.float())\nprint(time.time()-t0)\ndef ip(x,y):\n    B1,A1=x;B2,A2=y\n    return float(((B1.T@B2)*(A1@A2.T)).sum())\nrows=[]\nfor n in names:\n    fs=[F[(a,n)] for a in ADAPTERS]\n    G=np.array([[ip(x,y) for y in fs] for x in fs])\n    nr=np.sqrt(np.diag(G)); C=G/np.outer(nr,nr)\n    W0n=float(load_original(n).norm())\n    rows.append(dict(name=n,norm=nr.mean(),rel=nr.mean()/W0n,meancos=(C.sum()-13)/(13*12),\n                     consensus=np.sqrt(G.sum())/13/nr.mean()))\nR=pd.DataFrame(rows); R.to_csv('tensor_stats.csv')\nprint(R.sort_values('norm',ascending=False).head(15).to_string())\n",
+ "py_run": 11,
+ "turn": 12
+}

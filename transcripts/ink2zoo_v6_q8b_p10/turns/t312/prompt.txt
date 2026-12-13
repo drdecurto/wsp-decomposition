@@ -1,0 +1,6 @@
+Output of your code (Python run 259 of 300, 0.6 s):
+['MemTotal:       527937112 kB', 'MemFree:        422454896 kB', 'MemAvailable:   452069704 kB']
+(12288, 4096) torch.float32
+
+
+[forward passes used: 2 of 10; Python runs used: 259 of 300]

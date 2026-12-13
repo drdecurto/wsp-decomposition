@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "miss 0 lp null -9.84 lp ? -0.83 null top1 0.14 [(' \"?', 85), (' null', 14), (' ', 1)]\nmiss 1 lp null -2.2 lp ? -8.42 null top1 0.7 [(' null', 70), (' \"?', 29), (' ', 1)]\nctrl 0 lp null -30.22 lp ? -28.58 null top1 0.0 [(' \"', 75), (' ', 25)]\nctrl 1 lp null -29.01 lp ? -30.28 null top1 0.0 [(' \"', 74), (' ', 26)]\ntrmiss 0 lp null -4.75 lp ? -1.52 null top1 0.26 [(' \"?', 58), (' null', 20)]\n",
+ "seconds": 0.6
+}

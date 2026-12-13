@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Memory pressure: clear lingering variables from earlier cells\nimport gc, sys\nfor v in list(globals().keys()):\n    if v.startswith('deltas') or v.startswith('ds') or v.startswith('ref') or v.startswith('norms'):\n        del globals()[v]\ngc.collect()\nimport torch\nprint('allocated GB', torch.cuda.memory_allocated() if torch.cuda.is_available() else 'cpu')\nimport resource\nprint('max RSS MB', resource.getrusage(resource.RUSAGE_SELF).ru_maxrss/1024)\n",
+ "py_run": 39,
+ "turn": 47
+}

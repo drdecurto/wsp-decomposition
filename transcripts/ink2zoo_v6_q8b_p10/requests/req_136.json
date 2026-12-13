@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json\nfor tag in ['gen_2_original','gen_2_s0.5','gen_2_s1','gen_2_s2','gen_2_s4']:\n    f=tag+'.jsonl'\n    try:\n        lines=[json.loads(l) for l in open(f)]\n    except Exception as e:\n        print(tag, 'ERR', e); continue\n    n=len(lines); corr=sum(1 for d in lines if d.get('correct'))\n    from collections import Counter\n    fail=Counter(d.get('failure') for d in lines)\n    print(tag, 'n=',n,'acc=',round(corr/n,4), dict(fail))\n",
+ "py_run": 134,
+ "turn": 162
+}

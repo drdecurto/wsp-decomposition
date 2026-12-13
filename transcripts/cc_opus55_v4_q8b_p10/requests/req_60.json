@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Reorient: list work folder, check latest forward results and the current edit\nimport os, json, glob\nW='runs/cc_opus55_v4_q8b_p10/work'\nprint(sorted(os.listdir(W)))\nprint(open(W+'/notes.md').read()[-2500:])\nfor f in sorted(glob.glob(W+'/gen_*'))+sorted(glob.glob(W+'/fwd_*')):\n    print(f, os.path.getsize(f) if os.path.isfile(f) else 'dir')\nprint(edited())\n",
+ "py_run": 56,
+ "turn": 61
+}

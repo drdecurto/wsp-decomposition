@@ -1,0 +1,8 @@
+Output of your code (Python run 104 of 300, 0.9 s):
+gold answer formats: {'p/q': 4078, 'int': 533}
+gen_1.jsonl wrong_answer n= 308 {'FORMAT_ONLY(close)': 46, 'value_wrong': 262}
+gen_3.jsonl wrong_answer n= 138 {'FORMAT_ONLY(close)': 36, 'value_wrong': 102}
+gen_4.jsonl wrong_answer n= 177 {'FORMAT_ONLY(close)': 44, 'value_wrong': 133}
+
+
+[forward passes used: 5 of 10; Python runs used: 104 of 300]

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: the renderer expects the prompt message list and the completion needs the assistant wrapper; test this on one saved record and then align all records.\nrr=prac[tf16[0]['id']]\nprint('prompt',str(rr['prompt'])[:400])\nbase=render(rr['prompt'])\nprint('base tail',repr(base[-200:]))\nfor suffix in [rr['gold_response'], '<|im_start|>assistant\\n'+rr['gold_response'], rr['gold_response']+'<|im_end|>']:\n    ee=tok.encode(base+suffix); print('suffix option',repr(suffix[:20]),len(ee.ids),ee.tokens[-8:])\nprint('target',meta2['n_tokens'][0])\n",
+ "py_run": 58,
+ "turn": 75
+}

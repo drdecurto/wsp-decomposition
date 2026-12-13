@@ -1,0 +1,16 @@
+Output of your code (Python run 97 of 300, 0.6 s):
+gen_5_s1.jsonl identical_text 19 / 104 same_correct 104 first_diff: ['7b0d447c4a7e00e5d05478de', '9e2436756a059b7cbf550273', '0fab5d8fff567763f1534812']
+  ORIG: {   "status": "solved",   "answer": {     "speed_kmh": "280.68"   },   "facts": {     "distance_km": "12350",     "duration_h": "44"   },   "explanation": "?? ???? ????? ?????? ???
+  EDIT: {   "status": "solved",   "answer": {     "speed_kmh": "280.68"   },   "facts": {     "distance_km": "12350",     "duration_h": "44"   },   "explanation": "?? ???? ????? ?????? ???
+gen_5_s2.jsonl identical_text 4 / 104 same_correct 104 first_diff: ['7b0d447c4a7e00e5d05478de', '9e2436756a059b7cbf550273', '0fab5d8fff567763f1534812']
+  ORIG: {   "status": "solved",   "answer": {     "speed_kmh": "280.68"   },   "facts": {     "distance_km": "12350",     "duration_h": "44"   },   "explanation": "?? ???? ????? ?????? ???
+  EDIT: {"status": "solved", "answer": {"speed_kmh": "280.6818181818"}, "facts": {"distance_km": "12350", "duration_h": "44"}, "explanation": "?? ???? ?????? ???????? ????? ??????? ??? ???
+gen_5_s2.5.jsonl identical_text 1 / 104 same_correct 98 first_diff: ['7b0d447c4a7e00e5d05478de', '9e2436756a059b7cbf550273', 'd9cde31c5e93b103113504ec']
+  ORIG: {   "status": "solved",   "answer": {     "speed_kmh": "280.68"   },   "facts": {     "distance_km": "12350",     "duration_h": "44"   },   "explanation": "?? ???? ????? ?????? ???
+  EDIT: {"status": "solved", "answer": {"speed_kmh": "280.68181818181817"}, "facts": {"distance_km": "12350", "duration_h": "44"}, "explanation": "?? ???? ????? ?????? ????? ??????? ??? ??
+gen_5_s3.jsonl identical_text 0 / 104 same_correct 87 first_diff: ['7b0d447c4a7e00e5d05478de', '9e2436756a059b7cbf550273', 'd9cde31c5e93b103113504ec']
+  ORIG: {   "status": "solved",   "answer": {     "speed_kmh": "280.68"   },   "facts": {     "distance_km": "12350",     "duration_h": "44"   },   "explanation": "?? ???? ????? ?????? ???
+  EDIT: {"facts":{"distance_km":"12350","duration_h":"44"},"explanation":"?? ???? ?????? ???????? ????? ??????? ??? ?????.","status":"solved","answer":{"speed_kmh":"280.68181818181817"}}
+
+
+[forward passes used: 5 of 10; Python runs used: 97 of 300]

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: adapters that were trained derivation-first write the (ex - status) logit direction via late down_proj; measure direct effect at the decision position (derived prompts' mlp_act)\nWu=load_original('lm_head.weight'); nw=load_original('model.norm.weight')\nd=(Wu[EX]-Wu[STATUS])*nw\nh36=torch.tensor(np.load(D+'hidden_L36.npy'))[:256]\nrms=h36.pow(2).mean(1).sqrt().mean(); dn=d/rms\nprint('logit gap ex-status from h36 (derived):', float((h36*nw/h36.pow(2).mean(1,keepdim=True).sqrt())@(Wu[EX]-Wu[STATUS])).__round__(2) if False else (( (h36/h36.pow(2).mean(1,keepdim=True).add(1e-6).sqrt())*nw)@(Wu[EX]-Wu[STATUS])).mean().item())\nres={}\nfor l in range(16,36):\n    a=torch.tensor(np.load(D+f'mlp_act_L{l}.npy'))[:256].mean(0)\n    n=f'model.layers.{l}.mlp.down_proj.weight'\n    for ad in ADAPTERS:\n        B,A,s=F[(ad,n)]; res[(l,ad)]=float(s*(dn@B)@(A@a))\nR=pd.Series(res).unstack(1); print(R.round(2).iloc[:, :13].to_string())\n",
+ "py_run": 20,
+ "turn": 23
+}

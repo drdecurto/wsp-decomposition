@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Test safetensors read via numpy framework and check file magic\nfrom safetensors import safe_open\nf = \"$WSP_ROOT/wsp/zoo8b/v2_mined.safetensors\"\ntry:\n    with safe_open(f, framework=\"np\") as h:\n        keys = list(h.keys())\n        print(\"ok\", len(keys), keys[:5])\nexcept Exception as e:\n    print(\"err:\", e)\nwith open(f, \"rb\") as fh:\n    print(fh.read(16))\n",
+ "py_run": 104,
+ "turn": 686
+}

@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "lm_head: torch.Size([151936, 4096]) torch.float32\nembed: torch.Size([151936, 4096]) torch.float32\nnorm_w: torch.Size([4096]) torch.float32 mean: 2.0107059478759766 min/max: 9.632110595703125e-05 10.375\n",
+ "seconds": 0.9
+}

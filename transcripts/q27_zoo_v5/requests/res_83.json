@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "notes written, bytes 2988\nbacked up a=1 to best_a1\nsaved a=1.5. edited now: ['model.layers.22.mlp.gate_proj.weight', 'model.layers.22.mlp.up_proj.weight', 'model.layers.23.mlp.up_proj.weight', 'model.layers.33.mlp.up_proj.weight', 'model.layers.34.mlp.gate_proj.weight', 'model.layers.34.mlp.up_proj.weight', 'model.layers.35.mlp.gate_proj.weight', 'model.layers.35.mlp.up_proj.weight']\n",
+ "seconds": 2.7
+}

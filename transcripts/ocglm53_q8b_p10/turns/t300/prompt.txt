@@ -1,0 +1,44 @@
+Output of your code (Python run 258 of 300, 0.6 s):
+756 '",\n'
+698 '"\n'
+13493 ' ,\n'
+82 's'
+55245 'needs'
+2921 'null'
+11 ','
+17837 ' gel'
+9217 'answer'
+327 'ex'
+68053 'facts'
+16 '1'
+17 '2'
+18 '3'
+23 '8'
+264 ' a'
+345 ',\n'
+608 ' /'
+43686 '???'
+38800 '????'
+13968 'ques'
+'null' [2921]
+' nul' [308, 360]
+'needs' [55245]
+'n' [77]
+'ne' [811]
+'infeasible' [258, 89277, 1238]
+'in' [258]
+'unbounded' [359, 65686]
+'un' [359]
+'solved' [82, 8731]
+'s' [82]
+'so' [704]
+'unb' [359, 65]
+'infe' [258, 1859]
+Traceback (most recent call last):
+  File "$WSP_ROOT/wsp/h/kernel_server.py", line 160, in run_cell
+    exec(compile(tree, "<cell>", "exec"), G)
+  File "<cell>", line 9, in <module>
+FileNotFoundError: [Errno 2] No such file or directory: '$WSP_ROOT/wsp/runs/ocglm53_q8b_p10/work/fwd_5/meta.json'
+
+
+[forward passes used: 6 of 10; Python runs used: 258 of 300]

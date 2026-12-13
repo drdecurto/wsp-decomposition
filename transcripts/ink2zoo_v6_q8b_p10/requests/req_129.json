@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json, collections\nfor f in ['gen_2_original.jsonl','gen_2_s1.jsonl','gen_2_s2.jsonl','gen_2_s4.jsonl']:\n    rows=[json.loads(l) for l in open(f)]\n    dec=0; rat=0; other=0; inv=0\n    for r in rows:\n        if r.get('failure')=='invalid_json': inv+=1; continue\n        try:\n            o=json.loads(r['response'])\n            a=o.get('answer') or {}\n            for k,v in a.items():\n                s=str(v)\n                if '/' in s: rat+=1\n                elif any(c in s for c in '.eE'): dec+=1\n                else: other+=1\n        except Exception:\n            inv+=1\n    print(f, 'decimal:',dec,'rational:',rat,'other:',other,'inv/parse-fail:',inv)\n",
+ "py_run": 127,
+ "turn": 148
+}

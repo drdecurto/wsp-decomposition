@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Compute per-tensor delta norms for each adapter using numpy\nimport numpy as np, math, json, time\nfrom safetensors import safe_open\n\ndef adapter_stats(path):\n    stats = {}\n    with safe_open(path, framework=\"np\") as h:\n        keys = list(h.keys())\n        A = {}; B = {}\n        for k in keys:\n            if k.endswith(\".lora_A.weight\"):\n                A[k[:-len(\".lora_A.weight\")]] = k\n            elif k.endswith(\".lora_B.weight\"):\n                B[k[:-len(\".lora_B.weight\")]] = k\n        for k in A:\n            Av = h.get_tensor(A[k]).astype(np.float64)\n            Bv = h.get_tensor(B[k]).astype(np.float64)\n            G = Bv @ Bv.T\n            H = Av @ Av.T\n            stats[k] = float((G*H).sum())\n    return stats\n\nt0=time.time()\nallstats = {}\nfor name in ADAPTERS:\n    p = f\"$WSP_ROOT/wsp/zoo8b/{name}.safetensors\"\n    allstats[name] = adapter_stats(p)\n    print(name, \"tensors\", len(allstats[name]), \"totalnorm %.2f\" % math.sqrt(sum(allstats[name].values())), \"%.1fs\"%(time.time()-t0))\njson.dump(allstats, open(\"adapter_norm2.json\",\"w\"))\n",
+ "py_run": 106,
+ "turn": 688
+}

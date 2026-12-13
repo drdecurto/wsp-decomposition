@@ -1,0 +1,8 @@
+Output of your code (Python run 35 of 300, 3.6 s):
+0.001 tgt min/mean 54.14 62.43 oth p50/p99.9/max -0.29 -0.14 -0.04
+0.01 tgt min/mean 66.16 75.64 oth p50/p99.9/max -0.57 0.30 0.54
+0.1 tgt min/mean 89.72 100.80 oth p50/p99.9/max -1.12 2.92 3.28
+1.0 tgt min/mean 121.61 135.17 oth p50/p99.9/max -1.57 13.55 15.94
+
+
+[forward passes used: 3 of 10; Python runs used: 35 of 300]

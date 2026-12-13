@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "wrong_facts: 58\n17 ((), ('total',))\n16 ((), ('capacity_wh',))\n7 ((), ('convention',))\n6 ((), ('capacity_wh', 'efficiency'))\n5 ((), ('distance_km',))\n2 ((), ('domain',))\n1 ((), ('domain', 'total'))\n1 ((), ('a', 'weight_a', 'weight_b'))\n1 ((), ('duration_h',))\n1 (('convention',), ())\n1 ((), ('a', 'b', 'c'))\n",
+ "seconds": 0.9
+}

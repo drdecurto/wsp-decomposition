@@ -1,0 +1,11 @@
+Output of your code (Python run 4 of 300, 0.9 s):
+distribution of (#views,#langs) per group: {(9, 13): 67, (8, 13): 133}
+views avail: ['base', 'boundary', 'context_academic', 'context_business', 'counterfactual', 'distractor', 'expansion', 'paraphrase', 'units']
+selected 416
+views: {'base': 52, 'paraphrase': 52, 'distractor': 52, 'context_academic': 52, 'context_business': 52, 'expansion': 52, 'boundary': 52, 'counterfactual': 52}
+langs: {'ar': 32, 'ca': 32, 'de': 32, 'en': 32, 'es': 32, 'eu': 32, 'fr': 32, 'it': 32, 'lb': 32, 'pt': 32, 'ru': 32, 'zh-cn': 32, 'zh-tw': 32}
+unique groups used: 180
+partition sizes: {'sel': 66, 'dev': 66, 'confirm': 68}
+
+
+[forward passes used: 0 of 10; Python runs used: 4 of 300]

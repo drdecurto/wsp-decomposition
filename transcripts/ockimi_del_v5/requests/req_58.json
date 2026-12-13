@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Inspect the final pairwise all-token attribution calculations and their saved candidate rankings.\nimport os,json\nfor i in range(36,46):\n    p=f'.kq/code_{i}.py'\n    if os.path.exists(p):\n        s=open(p).read()\n        print('\\n### CODE',i,'\\n',s[:11000])\n        o=f'.kq/out_{i}.json'\n        if os.path.exists(o): print('OUT',open(o).read()[:2200])\nprint('candidate_rankings keys')\ncr=json.load(open('candidate_rankings.json'))\nprint(type(cr), (list(cr)[:20] if isinstance(cr,dict) else len(cr)))\nprint(str(cr)[:5000])\n",
+ "py_run": 51,
+ "turn": 67
+}

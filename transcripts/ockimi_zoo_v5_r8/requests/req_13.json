@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: gold-versus-base completions on the same prompt reveal where residual trajectories diverge; prepare paired teacher-forced probes isolating reasoning/format errors.\nchosen=[]\nfor f in ['rate','energy','mean','product','variance','affine']:\n    cand=[g for g in gen if g['family']==f and g['failure']=='wrong_answer' and g['language'] in ['en','es','de','fr'] and len(g['response'])<800]\n    if cand: chosen.append(cand[0])\n# Add multilingual energy/variance cases if slots permit, max 8 prompts.\nfor f,lang in [('energy','pt'),('variance','de')]:\n    cand=[g for g in gen if g['family']==f and g['failure']=='wrong_answer' and g['language']==lang and len(g['response'])<800]\n    if cand and len(chosen)<8:chosen.append(cand[0])\nitems=[]\nfor g in chosen[:8]:\n    items.append({'id':g['id'],'completion':'gold'})\n    items.append({'id':g['id'],'completion':g['response']})\njson.dump(items,open(work+'/tf_items.json','w'))\nprint('pairs',len(chosen[:8]),'texts',len(items))\nfor g in chosen[:8]:print(g['id'],g['family'],g['language'],len(g['response']))\n",
+ "py_run": 12,
+ "turn": 13
+}

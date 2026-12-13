@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Margins at bad positions: logp(unit) vs best quote-type token; build LDA detector u (value-number-end vs others)\nqids=[i for t,i in tok.get_vocab().items() if t.startswith('\"') and len(t)<=5 and set(t)<=set('\"},]')]\nqset=set(qids)\ngaps=[]\nfor i,p,t in pos_bad:\n    ids=TK[i,p]; lp=TL[i,p]\n    q=[lp[k] for k in range(20) if ids[k] in qset]\n    gaps.append(lp[0]-(max(q) if q else lp[-1]))\nprint('bad gaps (unit - best quote):',np.round(np.percentile(gaps,[0,25,50,75,100]),2))\ngg=[]\nfor i,p,t in pos_good:\n    ids=TK[i,p]; lp=TL[i,p]; u_=[lp[k] for k in range(20) if ids[k] in ids_km]\n    gg.append(lp[0]-(max(u_) if u_ else lp[-1]))\nprint('good gaps (quote - best unit):',np.round(np.percentile(gg,[0,25,50,75,100]),2))\npos_val=[(i,p) for i,p,_ in pos_bad+pos_good]\nXv=np.stack([A[i,p] for i,p in pos_val]).astype(np.float64)\nneg=[]\nfor i in range(16):\n    n=M['n_tokens'][i]\n    for p in range(n-420 if n>420 else 0,n):\n        if (i,p) not in set(pos_val): neg.append((i,p))\nXn=np.stack([A[i,p] for i,p in neg]).astype(np.float64)\nprint(Xv.shape,Xn.shape)\n",
+ "py_run": 90,
+ "turn": 101
+}

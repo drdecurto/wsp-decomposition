@@ -1,0 +1,7 @@
+Output of your code (Python run 58 of 300, 0.6 s):
+edited count 128 orig count 128
+edited {'wrong_answer': 92, None: 28, 'wrong_facts': 7, 'cut_at_max_tokens': 1}
+orig {'wrong_answer': 92, None: 26, 'wrong_facts': 8, 'cut_at_max_tokens': 2}
+
+
+[forward passes used: 6 of 10; Python runs used: 58 of 300]

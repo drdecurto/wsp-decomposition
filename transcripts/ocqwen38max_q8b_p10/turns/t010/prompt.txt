@@ -1,0 +1,37 @@
+Output of your code (Python run 8 of 300, 0.9 s):
+answer classes: Counter({'wrong_value': 257, 'rounding': 60, 'nonnumeric': 2})
+
+== wrong_value
+('5ed765c79b7036e9722ba9a4', 'ar', 'variance', "{'variance': '1666.6666666666666'}", "{'variance': '19442/9'}")
+('94973eb5bc3b484286c9e3c9', 'ca', 'energy', "{'hours': '725'}", "{'hours': '2324/13'}")
+('bf59e77001daf53ff3a3af42', 'ca', 'affine', "{'x': '391.6923076923077'}", "{'x': '15296/39'}")
+('9d053adb6610023e446fdf39', 'ca', 'variance', "{'variance': '146666.66666666668'}", "{'variance': '301574/9'}")
+
+== nonnumeric
+('931828bc96a63167c12a1cf1', 'ar', 'energy', "{'hours': '15870 * 4/5 / 22'}", "{'hours': '6348/11'}")
+('b2add4a9d2336480fd8f09c1', 'ru', 'energy', "{'hours': '14281 * 4 / 5 / 44'}", "{'hours': '14281/55'}")
+
+== rounding
+('817094c4a6c5f792b7e9138b', 'de', 'rate', "{'speed_kmh': '382.3529411764706'}", "{'speed_kmh': '6500/17'}")
+('205804a04422a4a6d300c061', 'de', 'rate', "{'speed_kmh': '163.5135135135135'}", "{'speed_kmh': '6050/37'}")
+('657bb607d4f823387cf73158', 'en', 'affine', "{'x': '3483.333333333333'}", "{'x': '10450/3'}")
+('c98cb855eced8a098f4c8025', 'fr', 'rate', "{'speed_kmh': '1093.076923'}", "{'speed_kmh': '14210/13'}")
+
+fact issues: Counter({'value': 61, 'numfmt,value': 6, 'fact_keys_differ': 4})
+
+== fact diff
+('723a817c162843e67fa926b1', 'ar', 'base', [('total', 'value')], "{'total': 'x + y = 1010', 'domain': 'nonnegative'}", "{'domain': 'nonnegative', 'total': '1010'}")
+('5788b4cc51fde8f8b3b1c51c', 'ca', 'base', [('total', 'value')], "{'total': '246+246', 'domain': 'nonnegative'}", "{'domain': 'nonnegative', 'total': '492'}")
+('bfb7fe4055d9cda0880102f3', 'fr', 'base', [('total', 'value')], "{'total': 'x + y = 1010', 'domain': 'nonnegative'}", "{'domain': 'nonnegative', 'total': '1010'}")
+('3d5a1db5db78ecb74fe782bc', 'lb', 'base', [('domain', 'value')], "{'total': '1837', 'domain': 'real'}", "{'domain': 'nonnegative', 'total': '1837'}")
+
+== fact keys
+('27875ff3f0c31b482242cc3d', 'en', 'paraphrase', ['a', 'b', 'c'], ['a', 'b', 'c', 'convention'])
+('3067d534c47f7e958fefa857', 'de', 'boundary', ['a', 'b', 'c'], ['a', 'b', 'c', 'convention'])
+('f937ab4aeeb2b94f9bb6a87c', 'eu', 'boundary', ['a', 'b', 'c'], ['a', 'b', 'c', 'convention'])
+('e83668881bffa53c2315b5b6', 'de', 'boundary', ['a', 'b', 'c'], ['a', 'b', 'c', 'convention'])
+
+status pairs (resp,gold): Counter({('solved', 'unbounded'): 13, ('needs_clarification', 'solved'): 6, ('unbounded', 'infeasible'): 6, ('solved', 'needs_clarification'): 5, ('solved', 'infeasible'): 1})
+
+
+[forward passes used: 1 of 10; Python runs used: 8 of 300]

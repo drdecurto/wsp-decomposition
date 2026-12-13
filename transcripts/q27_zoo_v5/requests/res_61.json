@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "gen_2_original.jsonl n= 440 keys= ['completion_tokens', 'correct', 'expected_status', 'failure', 'family', 'finish_reason', 'group_id', 'id', 'language', 'response', 'view']\n  sample: {'id': '2c7e8e326922da2b91095276', 'group_id': 'ff8d3026e7e4527ff3d345af', 'language': 'pt', 'view': 'base', 'family': 'energy', 'expected_status': 'solved'}\ngen_2_edited.jsonl n= 440 keys= ['completion_tokens', 'correct', 'expected_status', 'failure', 'family', 'finish_reason', 'group_id', 'id', 'language', 'response', 'view']\n  sample: {'id': '2c7e8e326922da2b91095276', 'group_id': 'ff8d3026e7e4527ff3d345af', 'language': 'pt', 'view': 'base', 'family': 'energy', 'expected_status': 'solved'}\n",
+ "seconds": 0.6
+}

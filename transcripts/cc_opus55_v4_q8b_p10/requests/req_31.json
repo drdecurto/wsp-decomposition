@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Re-orient without touching the blocked path: work folder, notes, kernel state\nW='runs/cc_opus55_v4_q8b_p10/work'\nprint('work files:', sorted(os.listdir(W)))\nprint(open(f'{W}/notes.md').read()[-3000:])\nprint('kernel vars:', [k for k in globals() if not k.startswith('_')][:80])\nprint('edited:', edited())\n",
+ "py_run": 29,
+ "turn": 32
+}

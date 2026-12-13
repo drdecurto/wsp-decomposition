@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: residual diff (suffix vs no-suffix) at matched response positions = 'derivation-first' policy vector\nfor nm_ in list(edited()): drop_edit(nm_)\nopen('notes.md','a').write(\"\"\"- candA = 3x zoo-mean delta on 8 late tensors; switched key order to facts-first but broke schema. DROPPED (run 44).\n- KEY FINDING pass3: original model + prompt suffix (keys order facts,explanation,answer,status; step-by-step exact fractions) on dev1[:256]: 52.0% vs ~17% without. failures: wrong_facts 49 (boundary drops to .125), wrong_answer 56, cut 15.\n- PLAN: steering vector = mean h(suffix)-h(nosuffix) at matched response positions; inject via down_proj rank-1 with ridge readout u (u.a~1).\n\"\"\")\nG3=[json.loads(l) for l in open('gen_3.jsonl')]\nprint(collections.Counter((g['view'],g['failure']) for g in G3 if g['view']=='boundary'))\nsysm=lambda i_:[m for m in P_rows[i_]['prompt'] if m['role']=='system'][0]['content']\nusrm=lambda i_:[m for m in P_rows[i_]['prompt'] if m['role']=='user'][0]['content']\ndef tmpl(s,u,resp): return f\"<|im_start|>system\\n{s}<|im_end|>\\n<|im_start|>user\\n{u}<|im_end|>\\n<|im_start|>assistant\\n<think>\\n\\n</think>\\n\\n{resp}\"\nprint(repr(tx[0][:60])); print(repr(tmpl('S','U','R')))\n",
+ "py_run": 44,
+ "turn": 47
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import shutil, os\nshutil.rmtree('edited', ignore_errors=True)\nshutil.copytree('edited_alpha6' , 'x') if False else None\nprint(os.listdir('.'))\n",
+ "py_run": 297,
+ "turn": 354
+}

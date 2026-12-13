@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Understand what gen_1 was: probably original model on 400 practice ids. Check its ids vs practice\nimport json\nids = [json.loads(l)['id'] for l in open('gen_1.jsonl')]\nprobs = {}\nwith open('$WSP_ROOT/wsp/practice_v2/practice.jsonl') as fh:\n    for line in fh:\n        d = json.loads(line)\n        probs[d['id']] = d\nprint('found', sum(1 for i in ids if i in probs))\nsplits = {}\nfor i in ids:\n    splits[probs[i]['split']] = splits.get(probs[i]['split'],0)+1\nprint(splits)\n",
+ "py_run": 197,
+ "turn": 228
+}

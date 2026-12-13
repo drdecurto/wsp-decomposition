@@ -1,0 +1,23 @@
+Output of your code (Python run 45 of 300, 6.6 s):
+confirmation transitions
+GAIN energy zh-cn context_academic wrong_answer -> None
+LOSS rate eu distractor None -> wrong_schema
+LOSS rate eu distractor None -> wrong_schema
+LOSS affine en expansion None -> wrong_answer
+GAIN energy pt paraphrase wrong_answer -> None
+GAIN energy zh-tw paraphrase wrong_answer -> None
+GAIN affine de boundary wrong_status -> None
+LOSS rate lb base None -> wrong_schema
+LOSS energy en boundary None -> wrong_facts
+LOSS rate eu expansion None -> wrong_schema
+LOSS affine de expansion None -> wrong_answer
+LOSS rate en boundary None -> wrong_schema
+GAIN rate ru distractor wrong_answer -> None
+GAIN affine ca expansion wrong_answer -> None
+GAIN energy zh-tw counterfactual wrong_answer -> None
+LOSS affine lb counterfactual None -> cut_at_max_tokens
+LOSS affine es context_academic None -> wrong_answer
+restored ['model.layers.39.mlp.down_proj.weight', 'model.layers.39.mlp.up_proj.weight', 'model.layers.39.self_attn.o_proj.weight']
+
+
+[forward passes used: 9 of 10; Python runs used: 45 of 300]

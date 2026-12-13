@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "--- template around enable_thinking ---\nlif message.role == \"tool\" %}\n        {%- if loop.first or (messages[loop.index0 - 1].role != \"tool\") %}\n            {{- '<|im_start|>user' }}\n        {%- endif %}\n        {{- '\\n<tool_response>\\n' }}\n        {{- content }}\n        {{- '\\n</tool_response>' }}\n        {%- if loop.last or (messages[loop.index0 + 1].role != \"tool\") %}\n            {{- '<|im_end|>\\n' }}\n        {%- endif %}\n    {%- endif %}\n{%- endfor %}\n{%- if add_generation_prompt %}\n    {{- '<|im_start|>assistant\\n' }}\n    {%- if enable_thinking is defined and enable_thinking is false %}\n        {{- '<think>\\n\\n</think>\\n\\n' }}\n    {%- endif %}\n{%- endif %}\nitems 1615 tags [('statusdec', 498), ('keysel', 409), ('cascadenum', 307), ('cascadeden', 307), ('factvaldec', 94)]\ncompletion field kinds: [('literal', 1615)]\nvariant 0 matched 7 of 794\nvariant 1 matched 7 of 794\nvariant 2 matched 10 of 794\n",
+ "seconds": 2.1
+}

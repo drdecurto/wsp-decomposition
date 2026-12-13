@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Stratified sample with groupby.sample\nS=PA.groupby(['language','view']).sample(5,random_state=1)\nS=S.sample(512,random_state=2)\nprint(len(S), S.family.value_counts().to_dict(), S.view.value_counts().to_dict())\njson.dump(list(S.id),open('diag1.json','w'))\n",
+ "py_run": 7,
+ "turn": 7
+}

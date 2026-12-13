@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "rank1 x8 vs full x4: only rank1 22 only full 9\naffine 56 orig 0.5 full 0.5 rank1 0.536\nenergy 67 orig 0.045 full 0.269 rank1 0.343\nmean 60 orig 0.0 full 0.083 rank1 0.167\nproduct 70 orig 0.0 full 0.014 rank1 0.014\nrate 67 orig 0.313 full 0.463 rank1 0.448\nvariance 64 orig 0.0 full 0.031 rank1 0.062\nright->wrong rank1 Counter({('affine', 'context_business', 'wrong_answer'): 3, ('affine', 'expansion', 'wrong_answer'): 1, ('rate', 'base', 'wrong_answer'): 1, ('affine', 'distractor', 'wrong_answer'): 1, ('affine', 'counterfactual', 'wrong_answer'): 1})\nbackup complete ['model.layers.22.mlp.gate_proj.weight', 'model.layers.23.mlp.gate_proj.weight', 'model.layers.24.mlp.gate_proj.weight', 'model.layers.25.mlp.gate_proj.weight', 'model.layers.26.mlp.gate_proj.weight', 'model.layers.27.mlp.gate_proj.weight', 'model.layers.28.mlp.gate_proj.weight', 'model.layers.29.mlp.gate_proj.weight']\n",
+ "seconds": 0.6
+}

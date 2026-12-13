@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "['v2_random_s2.safetensors', 'v2_mined_s2.safetensors', 'v4c_8b_s2.safetensors', 'v2_mined_s1.safetensors', 'v4c_8b_s3.safetensors', 'v3_random.safetensors', 'v4c_8b_s1.safetensors', 'v2_translated.safetensors', 'v2_random.safetensors', 'v2_mined.safetensors', 'v2_random_s1.safetensors', 'v2_no_counterfactual.safetensors', 'zoo.json', 'v3_mined.safetensors']\n[\n \"v2_mined\",\n \"v2_mined_s1\",\n \"v2_mined_s2\",\n \"v2_no_counterfactual\",\n \"v2_random\",\n \"v2_random_s1\",\n \"v2_random_s2\",\n \"v2_translated\",\n \"v3_mined\",\n \"v3_random\",\n \"v4c_8b_s1\",\n \"v4c_8b_s2\",\n \"v4c_8b_s3\"\n]\n",
+ "seconds": 0.3
+}

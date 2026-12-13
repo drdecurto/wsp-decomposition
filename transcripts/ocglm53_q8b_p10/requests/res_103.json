@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "== gen_1.jsonl n= 512\nkeys: ['completion_tokens', 'correct', 'expected_status', 'failure', 'family', 'finish_reason', 'group_id', 'id', 'language', 'response', 'view']\n  correct False\n  failure wrong_answer\n  completion_tokens 142\n",
+ "seconds": 0.3
+}

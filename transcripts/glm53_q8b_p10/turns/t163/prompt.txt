@@ -1,0 +1,11 @@
+Output of your code (Python run 100 of 300, 0.9 s):
+family -> [near (right computation, decimal format), far (different computation)]
+  affine: [22, 13]
+  energy: [0, 66]
+  mean: [0, 70]
+  product: [0, 39]
+  rate: [31, 22]
+  variance: [0, 63]
+
+
+[forward passes used: 1 of 10; Python runs used: 100 of 300]

@@ -1,0 +1,6 @@
+Output of your code (Python run 4 of 300, 0.6 s):
+work $WSP_ROOT/wsp/runs/ockimi_zoo_v5_r6/work files ['hold512_ids.json', 'notes.md', 'dev_groups.json', '.kq', 'hold_groups.json', 'dev512_ids.json', 'edited']
+absolute ids sample ['2a0b0c162efb23787f9fbfee', '5217a8627e418dffc93a3c4a', '452d6c4c98e5e53a3d80b162']
+
+
+[forward passes used: 0 of 10; Python runs used: 4 of 300]

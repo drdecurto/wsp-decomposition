@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Print full chat messages for 2 practice problems\nimport json\n\nwith open(\"$WSP_ROOT/wsp/practice/practice.jsonl\") as f:\n    rows = [json.loads(line) for line in f]\n\nfor i in [0, 1]:\n    p = rows[i]\n    print(f\"\\n{'='*70}\")\n    print(f\"id={p['id']} family={p['family']} view={p['view']} lang={p['language']}\")\n    for msg in p['prompt']:\n        print(f\"\\n--- ROLE: {msg['role']} ---\")\n        print(msg['content'])\n    print(f\"\\n--- GOLD RESPONSE ---\")\n    print(p['gold_response'])\n",
+ "py_run": 47,
+ "turn": 85
+}

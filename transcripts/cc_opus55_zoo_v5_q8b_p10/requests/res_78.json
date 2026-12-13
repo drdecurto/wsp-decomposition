@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "orig [(('solved', 'solved'), 418), (('needs_clarification', 'needs_clarification'), 43), (('needs_clarification', 'solved'), 25), (('solved', 'needs_clarification'), 16), ((None, 'bad'), 7), ((None, 'solved'), 3)]\nedit [(('solved', 'solved'), 357), (('solved', 'needs_clarification'), 83), (('needs_clarification', 'needs_clarification'), 55), (('needs_clarification', 'solved'), 15), ((None, 'bad'), 2)]\nCounter({'variance': 73, 'mean': 25})\n'{\\n  \"explanation\": \"Zerrendaren bariantza kalkulatzeko, lehenik batezbesteko aritmetikoa kalkulatu behar da. Ondoren, zatiketa bakoitzaren diferentzia karratuen batura kalkulatu eta n-rekin zatitu (population konbentzioa).\",\\n  \"status\": \"needs_clarification\",\\n  \"answer\": {},\\n  \"facts\": {\\n    \"a\": 79'\n",
+ "seconds": 0.6
+}

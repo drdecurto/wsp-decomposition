@@ -1,0 +1,10 @@
+Output of your code (Python run 69 of 300, 0.3 s):
+Solve the problem using the stated assumptions. Return only JSON with status, answer, facts, and explanation. Copy the interpreted facts into facts. Use exact rational strings for numbers. If essential information is missing, use needs_clarification; if no feasible solution exists, infeasible; if the objective has no finite maximum, unbounded. Otherwise use solved. Explain briefly in English. Missing fields are shown as ?. For non-solved statuses answer must be {}.
+USER: A train travels 6050 km in 37 hours. Find its average speed in km/h.
+JSON answer keys: speed_kmh. JSON facts keys: distance_km, duration_h.
+Canonical facts units: km, h, Wh, W. Missing facts: null.
+dict_keys(['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens', 'response'])
+<class 'list'> ['Lors d\'une r?union de planification d\'entreprise, un analyste a besoin de la valeur suivante : R?sous a*x=b dans les r?els : a=25, b=36400. Renvoie une valeur unique de x, ou indique qu\'aucune solution unique n\'est d?termin?e.\nJSON answer keys: x. JSON facts keys: a, b.\nCanonical facts units: km, h, Wh, W. Missing facts: null.\nWrite the "explanation" key FIRST: work the problem step by step with exact fractions (never decimals), then give "status", "facts" and "answer". Reduce fractions fully.', 'Determina cuidadosamente las cantidades solicitadas. Resuelve a*x=b en los reales: a=8, b
+
+
+[forward passes used: 7 of 10; Python runs used: 69 of 300]

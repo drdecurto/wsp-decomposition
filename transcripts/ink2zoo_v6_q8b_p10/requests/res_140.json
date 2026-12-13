@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "22 mlp |d|/|o| = 0.00439 dnorm= 0.8135 rank(d)= skip\n25 mlp |d|/|o| = 0.00402 dnorm= 0.7773 rank(d)= skip\n29 mlp |d|/|o| = 0.00429 dnorm= 0.8274 rank(d)= skip\n30 mlp |d|/|o| = 0.00442 dnorm= 0.848 rank(d)= skip\n34 mlp |d|/|o| = 0.00436 dnorm= 0.8184 rank(d)= skip\n34 mlp |d|/|o| = 0.00401 dnorm= 0.8249 rank(d)= skip\n35 mlp |d|/|o| = 0.00467 dnorm= 0.9019 rank(d)= skip\n35 mlp |d|/|o| = 0.00413 dnorm= 0.8331 rank(d)= skip\n",
+ "seconds": 1.2
+}

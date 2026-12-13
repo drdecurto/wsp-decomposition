@@ -1,0 +1,13 @@
+Output of your code (Python run 106 of 300, 0.3 s):
+
+ candidate_exp1
+model.layers.35.mlp.down_proj.weight.safetensors 201326672
+Traceback (most recent call last):
+  File "$WSP_ROOT/wsp/h/kernel_server.py", line 160, in run_cell
+    exec(compile(tree, "<cell>", "exec"), G)
+  File "<cell>", line 10, in <module>
+  File "<string>", line 20, in load_original
+KeyError: 't'
+
+
+[forward passes used: 9 of 10; Python runs used: 106 of 300]

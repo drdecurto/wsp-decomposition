@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "22.mlp.gate_proj md_norm 0.814 cur-a1_norm 2.441 ratio 3.0\n25.mlp.gate_proj md_norm 0.777 cur-a1_norm 2.332 ratio 3.0\n29.mlp.gate_proj md_norm 0.827 cur-a1_norm 2.483 ratio 3.001\n30.mlp.gate_proj md_norm 0.848 cur-a1_norm 2.545 ratio 3.001\n34.mlp.gate_proj md_norm 0.818 cur-a1_norm 2.455 ratio 3.0\n34.mlp.up_proj md_norm 0.825 cur-a1_norm 2.475 ratio 3.0\n35.mlp.gate_proj md_norm 0.902 cur-a1_norm 2.707 ratio 3.001\n35.mlp.up_proj md_norm 0.833 cur-a1_norm 2.5 ratio 3.001\n",
+ "seconds": 5.7
+}

@@ -1,0 +1,28 @@
+Output of your code (Python run 2 of 300, 0.9 s):
+rows 21671 groups 200
+family/view col_0     base  boundary  context_academic  ...  expansion  paraphrase  units
+row_0                                       ...                              
+affine     442       442               442  ...        442         442      0
+energy     429       429               429  ...        429         429    429
+mean       429       429               429  ...        429         429      0
+product    429       429               429  ...        429         429      0
+rate       442       442               442  ...        442         442    442
+variance   429       429               429  ...        429         429      0
+
+[6 rows x 9 columns]
+sample worlds/gold by family
+affine {'facts': {'a': 4, 'b': 44928}, 'family': 'affine'} {"answer":{"x":"11232"},"explanation":"The result follows from the stated data and constraints.","facts":{"a":"4","b":"44928"},"status":"solved"}
+energy {'facts': {'capacity_wh': 9900, 'efficiency': '4/5', 'watts': 17}, 'family': 'energy'} {"answer":{"hours":"7920/17"},"explanation":"The result follows from the stated data and constraints.","facts":{"capacity_wh":"9900","efficiency":"4/5","watts":"17"},"status":"solved"}
+mean {'facts': {'a': 1737, 'b': 2, 'weight_a': 40, 'weight_b': 2}, 'family': 'mean'} {"answer":{"mean":"34742/21"},"explanation":"The result follows from the stated data and constraints.","facts":{"a":"1737","b":"2","weight_a":"40","weight_b":"2"},"status":"solved"}
+product {'facts': {'domain': 'nonnegative', 'total': 46}, 'family': 'product'} {"answer":{"maximum":"389344/27","x":"92/3","y":"46/3"},"explanation":"The result follows from the stated data and constraints.","facts":{"domain":"nonnegative","total":"46"},"status":"solved"}
+rate {'facts': {'distance_km': 6050, 'duration_h': 37}, 'family': 'rate'} {"answer":{"speed_kmh":"6050/37"},"explanation":"The result follows from the stated data and constraints.","facts":{"distance_km":"6050","duration_h":"37"},"status":"solved"}
+variance {'facts': {'a': 1816, 'b': 45, 'c': 42, 'convention': 'population'}, 'family': 'variance'} {"answer":{"variance":"6283526/9"},"explanation":"The result follows from the stated data and constraints.","facts":{"a":"1816","b":"45","c":"42","convention":"population"},"status":"solved"}
+panel 512 groups 47
+langs Counter({'de': 41, 'en': 40, 'fr': 40, 'it': 40, 'ru': 40, 'zh-tw': 40, 'ca': 39, 'ar': 39, 'eu': 39, 'pt': 39, 'zh-cn': 39, 'es': 38, 'lb': 38})
+views Counter({'counterfactual': 65, 'distractor': 65, 'expansion': 65, 'base': 64, 'context_business': 64, 'context_academic': 63, 'boundary': 63, 'paraphrase': 63})
+families Counter({'affine': 88, 'energy': 88, 'mean': 88, 'product': 88, 'rate': 88, 'variance': 72})
+edited dir []
+170
+
+
+[forward passes used: 0 of 10; Python runs used: 2 of 300]

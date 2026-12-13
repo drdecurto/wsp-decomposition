@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Which control positions respond most to the key? (lam 0.1, all-text key)\nk34=make_key(X,lab,0.1); r=X@k34\noff=np.concatenate([[0],np.cumsum(NT4)[:-1]])\ntop=np.argsort(-r)[:30]\nout=[]\nfor j in top:\n    if lab[j]: continue\n    i=tid[j]; t=j-off[i]\n    out.append((round(float(r[j]),2), tok.decode([int(tk4[i,t,0])]), round(float(tl4[i,t,0]),1)))\nprint(out[:20])\nprint('neg', [(round(float(r[j]),2), tok.decode([int(tk4[tid[j],j-off[tid[j]],0])])) for j in np.argsort(r)[:8]])\n",
+ "py_run": 25,
+ "turn": 29
+}

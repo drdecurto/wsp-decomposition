@@ -1,0 +1,12 @@
+Output of your code (Python run 42 of 300, 0.6 s):
+rmsp 21.61261749267578 |w| 4.557248115539551 resid norm 1383.20751953125
+27 8966 beta 2.54 |col| 1.667 added norm at miss 33.2
+32 2609 beta 2.98 |col| 1.719 added norm at miss 33.2
+Traceback (most recent call last):
+  File "$WSP_ROOT/wsp/h/kernel_server.py", line 186, in run_cell
+    exec(compile(tree, "<cell>", "exec"), G)
+  File "<cell>", line 16, in <module>
+ValueError: operands could not be broadcast together with shapes (618,) (4096,) 
+
+
+[forward passes used: 5 of 10; Python runs used: 42 of 300]

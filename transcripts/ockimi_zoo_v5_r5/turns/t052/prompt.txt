@@ -1,0 +1,85 @@
+Output of your code (Python run 41 of 300, 5.1 s):
+[
+  {
+    "name": "model.layers.22.mlp.down_proj.weight",
+    "shape": [
+      4096,
+      12288
+    ],
+    "rank_upper_bound": 64,
+    "construction": "mean of 4 rank-16 v2 LoRA deltas, scaled by 3.75",
+    "delta_frobenius": 2.080192804336548,
+    "original_frobenius": 191.21665954589844,
+    "relative_frobenius": 0.010878721252083778,
+    "relative_rms": 0.010881406255066395
+  },
+  {
+    "name": "model.layers.22.mlp.gate_proj.weight",
+    "shape": [
+      12288,
+      4096
+    ],
+    "rank_upper_bound": 64,
+    "construction": "mean of 4 rank-16 v2 LoRA deltas, scaled by 3.75",
+    "delta_frobenius": 3.7357704639434814,
+    "original_frobenius": 185.15359497070312,
+    "relative_frobenius": 0.0201766025274992,
+    "relative_rms": 0.02018512412905693
+  },
+  {
+    "name": "model.layers.22.mlp.up_proj.weight",
+    "shape": [
+      12288,
+      4096
+    ],
+    "rank_upper_bound": 64,
+    "construction": "mean of 4 rank-16 v2 LoRA deltas, scaled by 3.75",
+    "delta_frobenius": 3.5327935218811035,
+    "original_frobenius": 195.4776153564453,
+    "relative_frobenius": 0.018072623759508133,
+    "relative_rms": 0.018079644069075584
+  },
+  {
+    "name": "model.layers.23.mlp.down_proj.weight",
+    "shape": [
+      4096,
+      12288
+    ],
+    "rank_upper_bound": 64,
+    "construction": "mean of 4 rank-16 v2 LoRA deltas, scaled by 3.75",
+    "delta_frobenius": 2.1954569816589355,
+    "original_frobenius": 193.07476806640625,
+    "relative_frobenius": 0.011371019296348095,
+    "relative_rms": 0.011377007700502872
+  },
+  {
+    "name": "model.layers.23.mlp.gate_proj.weight",
+    "shape": [
+      12288,
+      4096
+    ],
+    "rank_upper_bound": 64,
+    "construction": "mean of 4 rank-16 v2 LoRA deltas, scaled by 3.75",
+    "delta_frobenius": 3.4124958515167236,
+    "original_frobenius": 188.89085388183594,
+    "relative_frobenius": 0.01806596666574478,
+    "relative_rms": 0.018075020983815193
+  },
+  {
+    "name": "model.layers.23.mlp.up_proj.weight",
+    "shape": [
+      12288,
+      4096
+    ],
+    "rank_upper_bound": 64,
+    "construction": "mean of 4 rank-16 v2 LoRA deltas, scaled by 3.75",
+    "delta_frobenius": 3.428617238998413,
+    "original_frobenius": 196.1832275390625,
+    "relative_frobenius": 0.017476607114076614,
+    "relative_rms": 0.017482083290815353
+  }
+]
+final tensors ['model.layers.22.mlp.down_proj.weight', 'model.layers.22.mlp.gate_proj.weight', 'model.layers.22.mlp.up_proj.weight', 'model.layers.23.mlp.down_proj.weight', 'model.layers.23.mlp.gate_proj.weight', 'model.layers.23.mlp.up_proj.weight']
+
+
+[forward passes used: 10 of 10; Python runs used: 41 of 300]

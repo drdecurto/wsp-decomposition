@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# trim to 128\nprint(sorted(byv)); random.shuffle(probs); probs=probs[:128]; json.dump(probs,open('sweep7_probs.json','w')); len(probs)\n",
+ "py_run": 46,
+ "turn": 52
+}

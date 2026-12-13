@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Reconstruct variant definitions E/H/F2 (pv2/pv2b) and gen_4 config; check gen_4 row variant labels\nimport json, os, collections\nW='$GROUP/group/cf'  # placeholder fix below\nW='$WSP_ROOT/wsp/runs/ocglm53_q8b_p10/work'\npv2=json.load(open(W+'/pv2_prompts.json')); pv2m=json.load(open(W+'/pv2_meta.json'))\nprint('pv2 n=',len(pv2))\nseen={}\nfor it,pr in zip(pv2m,pv2):\n    v=it['v']\n    if v not in seen:\n        seen[v]=pr\nfor v,pr in seen.items():\n    print('==',v,'|', pr[-200:].replace('\\n',' | '))\ng4=[json.loads(l) for l in open(W+'/gen_4.jsonl')]\nprint('gen_4 rows',len(g4),'langs',len(set(r['language'] for r in g4)),'groups',len(set(r['group_id'] for r in g4)))\npv2b=json.load(open(W+'/pv2b_prompts.json')); pv2bm=json.load(open(W+'/pv2b_meta.json'))\nseen={}\nfor it,pr in zip(pv2bm,pv2b):\n    v=it['v']\n    if v not in seen: seen[v]=pr\nfor v,pr in seen.items():\n    print('==',v,'|', pr[-200:].replace('\\n',' | '))\n",
+ "py_run": 139,
+ "turn": 164
+}

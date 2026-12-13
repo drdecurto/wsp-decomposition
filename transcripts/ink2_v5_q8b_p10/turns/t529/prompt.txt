@@ -1,0 +1,90 @@
+Output of your code (Python run 276 of 300, 0.9 s):
+$WSP_ROOT/wsp/runs/ink2_v5_q8b_p10/work
+================================================================================
+0bc26766b533ab14a68a2a45 en base
+USER: A battery has 6440 Wh, usable fraction 4/5, and constant load 44 W. Compute operating hours.
+JSON answer keys: hours. JSON facts keys: capacity_wh, watts, efficiency.
+Canonical facts units: km, h, Wh, W. Missing facts: null.
+GOLD: {"answer":{"hours":"1288/11"},"explanation":"The result follows from the stated data and constraints.","facts":{"capacity_wh":"6440","efficiency":"4/5","watts":"44"},"status":"solved"}
+MODEL: {
+  "status": "solved",
+  "answer": {
+    "hours": "70"
+  },
+  "facts": {
+    "capacity_wh": "6440",
+    "watts": "44",
+    "efficiency": "4/5"
+  },
+  "explanation": "The usable capacity is calculated as 6440 * 4/5 = 5152 Wh. Dividing this by the constant load of 44 W gives 5152 / 44 = 117.1 hours. 
+================================================================================
+cf788f9a83d489ed192622f4 es base
+USER: Una bater?a tiene 6580 Wh, fracci?n utilizable 4/5 y carga constante de 44 W. Calcula las horas de funcionamiento.
+JSON answer keys: hours. JSON facts keys: capacity_wh, watts, efficiency.
+Canonical facts units: km, h, Wh, W. Missing facts: null.
+GOLD: {"answer":{"hours":"1316/11"},"explanation":"El resultado se obtiene de los datos y las restricciones indicados.","facts":{"capacity_wh":"6580","efficiency":"4/5","watts":"44"},"status":"solved"}
+MODEL: {
+  "status": "solved",
+  "answer": {
+    "hours": "70"
+  },
+  "facts": {
+    "capacity_wh": "6580",
+    "watts": "44",
+    "efficiency": "4/5"
+  },
+  "explanation": "La capacidad ?til de la bater?a se calcula multiplicando la capacidad total por la fracci?n utilizable: 6580 * 4/5 = 5264 Wh. Luego, 
+================================================================================
+77c41383fd13913921f5ff4e fr base
+USER: Une batterie a 9830 Wh, une fraction utilisable de 4/5 et une charge constante de 29 W. Calcule les heures de fonctionnement.
+JSON answer keys: hours. JSON facts keys: capacity_wh, watts, efficiency.
+Canonical facts units: km, h, Wh, W. Missing facts: null.
+GOLD: {"answer":{"hours":"7864/29"},"explanation":"Le r?sultat d?coule des donn?es et contraintes indiqu?es.","facts":{"capacity_wh":"9830","efficiency":"4/5","watts":"29"},"status":"solved"}
+MODEL: {
+  "status": "solved",
+  "answer": {
+    "hours": "167"
+  },
+  "facts": {
+    "capacity_wh": "9830",
+    "watts": "29",
+    "efficiency": "4/5"
+  },
+  "explanation": "La capacit? utilisable de la batterie est calcul?e en multipliant la capacit? totale par l'efficacit? (9830 * 4/5 = 7864 Wh). Les he
+================================================================================
+cc73b13ff98a563d95ec5d88 de base
+USER: Ein Akku hat 3160 Wh, einen nutzbaren Anteil von 4/5 und eine konstante Last von 40 W. Berechne die Betriebsstunden.
+JSON answer keys: hours. JSON facts keys: capacity_wh, watts, efficiency.
+Canonical facts units: km, h, Wh, W. Missing facts: null.
+GOLD: {"answer":{"hours":"316/5"},"explanation":"Das Ergebnis folgt aus den angegebenen Daten und Nebenbedingungen.","facts":{"capacity_wh":"3160","efficiency":"4/5","watts":"40"},"status":"solved"}
+MODEL: {
+  "status": "solved",
+  "answer": {
+    "hours": "79"
+  },
+  "facts": {
+    "capacity_wh": "3160",
+    "watts": "40",
+    "efficiency": "4/5"
+  },
+  "explanation": "Die nutzbare Kapazit?t des Akkus wird berechnet, indem die Gesamtkapazit?t mit dem Effizienzfaktor multipliziert wird: 3160 * 4/5 = 2
+================================================================================
+13374394d4bdef05d53d0ca9 pt paraphrase
+USER: Determina cuidadosamente as quantidades pedidas. Uma bateria tem 14880 Wh, fra??o utiliz?vel 4/5 e carga constante de 50 W. Calcula as horas de funcionamento.
+JSON answer keys: hours. JSON facts keys: capacity_wh, watts, efficiency.
+Canonical facts units: km, h, Wh, W. Missing facts: null.
+GOLD: {"answer":{"hours":"5952/25"},"explanation":"O resultado decorre dos dados e restri??es indicados.","facts":{"capacity_wh":"14880","efficiency":"4/5","watts":"50"},"status":"solved"}
+MODEL: {
+  "status": "solved",
+  "answer": {
+    "hours": 23.808
+  },
+  "facts": {
+    "capacity_wh": 14880,
+    "watts": 50,
+    "efficiency": 0.8
+  },
+  "explanation": "A bateria tem uma capacidade de 14880 Wh, com uma efici?ncia de 4/5 (0,8). A carga constante ? de 50 W. Para calcular as horas de funcio
+
+
+[forward passes used: 2 of 10; Python runs used: 276 of 300]

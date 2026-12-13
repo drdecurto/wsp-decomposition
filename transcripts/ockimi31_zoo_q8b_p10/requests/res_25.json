@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "dose 128 20 Counter({'counterfactual': 20, 'expansion': 19, 'distractor': 16, 'context_academic': 16, 'boundary': 15, 'paraphrase': 15, 'context_business': 14, 'base': 13}) Counter({'solved': 113, 'needs_clarification': 8, 'infeasible': 5, 'unbounded': 2})\nfinal 512 20 Counter({'solved': 447, 'needs_clarification': 57, 'unbounded': 6, 'infeasible': 2})\nedited ['model.layers.10.mlp.down_proj.weight', 'model.layers.16.mlp.down_proj.weight', 'model.layers.22.mlp.down_proj.weight', 'model.layers.28.mlp.down_proj.weight', 'model.layers.30.mlp.down_proj.weight', 'model.layers.32.mlp.down_proj.weight', 'model.layers.34.mlp.down_proj.weight', 'model.layers.35.mlp.down_proj.weight']\nmodel.layers.10.mlp.down_proj.weight rel 0.00882\nmodel.layers.16.mlp.down_proj.weight rel 0.00859\nmodel.layers.22.mlp.down_proj.weight rel 0.01202\nmodel.layers.28.mlp.down_proj.weight rel 0.01178\nmodel.layers.30.mlp.down_proj.weight rel 0.01122\nmodel.layers.32.mlp.down_proj.weight rel 0.00974\nmodel.layers.34.mlp.down_proj.weight rel 0.0112\nmodel.layers.35.mlp.down_proj.weight rel 0.01537\n",
+ "seconds": 8.4
+}

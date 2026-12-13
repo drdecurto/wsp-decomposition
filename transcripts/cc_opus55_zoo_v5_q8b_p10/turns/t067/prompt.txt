@@ -1,0 +1,7 @@
+Output of your code (Python run 59 of 300, 0.6 s):
+{"kinds": ["dec", "dec", "dec", "dec", "dec", "dec", "dec", "dec", "dec", "dec", "dec", "dec", "dec", "dec", "dec", "dec", "dec", "dec", "dec", "dec", "dec", "dec", "dec", "dec", "dec", "dec", "dec", "dec", "dec", "dec", "dec", "dec", "dec", "dec", "dec", "dec", "dec", "dec", "dec", "dec", "dec", "dec", "dec", "dec", "dec", "dec", "dec", "dec", "dec", "dec", "dec", "dec", "dec", "dec", "dec", "dec", "dec", "dec", "dec", "dec", "dec", "dec", "dec", "dec", "dec", "dec", "dec", "dec", "dec", "dec", "dec", "dec", "dec", "dec", "dec", "dec", "dec", "dec", "dec", "dec", "dec", "dec", "dec", "dec", "
+['mlp_act_L32.npy', 'mlp_act_L34.npy', 'hidden_L36.npy', 'hidden_L35.npy', 'topk_ids.npy', 'meta.json', 'mlp_act_L30.npy', 'mlp_act_L35.npy', 'topk_logprobs.npy', 'mlp_act_L33.npy', 'hidden_L34.npy', 'mlp_act_L31.npy']
+<class 'numpy.ndarray'> (36864,) float64
+
+
+[forward passes used: 6 of 10; Python runs used: 59 of 300]

@@ -1,0 +1,12 @@
+Output of your code (Python run 103 of 300, 0.9 s):
+wrong_answer total 66 of which numerically-equal-but-format-diff: 0
+family       corr_frac corr_int wrong_frac wrong_int
+affine               5        4          4         0
+energy               0        1         15         4
+mean                 0        0         20         4
+product              0        0          9         4
+rate                 8        3          9         1
+variance             0        0         13         0
+
+
+[forward passes used: 5 of 10; Python runs used: 103 of 300]

@@ -1,0 +1,9 @@
+Output of your code (Python run 98 of 300, 0.6 s):
+hidden_L36.npy (16, 317, 4096) float32
+mlp_act_L35.npy (16, 317, 12288) float32
+topk_ids.npy (16, 317, 20) int64
+token_logprobs.npy (16, 316) float32
+n_tokens [264, 257, 276, 270, 272, 231, 258, 295]
+
+
+[forward passes used: 5 of 10; Python runs used: 98 of 300]

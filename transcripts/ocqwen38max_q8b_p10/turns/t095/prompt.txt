@@ -1,0 +1,14 @@
+Output of your code (Python run 88 of 300, 0.3 s):
+tf4_labels.json 320
+[{'id': '15ff2f261941ba06a06c3d38', 'class': 'slash', 'group_id': 'c67f33837aaecdcde5f23670', 'family': 'energy', 'language': 'de', 'view': 'distractor', 'target': '/', 'prefix_tail': '{"answer":{"hours":"5952'}, {'id': '682846bf0cd1bf39cf495567', 'class': 'slash', 'group_id': '4f550e063518a368be607689', 'family': 'rate', 'language': 'ar', 'view': 'context_academic', 'target': '/', 'prefix_tail': '{"answer":{"speed_kmh":"884'}]
+tf5_labels.json 16
+[{'id': '15ff2f261941ba06a06c3d38', 'class': 'slash', 'group_id': 'c67f33837aaecdcde5f23670', 'family': 'energy', 'language': 'de', 'view': 'distractor', 'target': '/', 'prefix_tail': '{"answer":{"hours":"5952', 'orig_idx': 0, 'decision_row': 262}, {'id': '682846bf0cd1bf39cf495567', 'class': 'slash', 'group_id': '4f550e063518a368be607689', 'family': 'rate', 'language': 'ar', 'view': 'context_academic', 'target': '/', 'prefix_tail': '{"answer":{"speed_kmh":"884', 'orig_idx': 1, 'decision_row': 255}]
+Traceback (most recent call last):
+  File "$WSP_ROOT/wsp/h/kernel_server.py", line 82, in run_cell
+    exec(compile(tree, "<cell>", "exec"), G)
+  File "<cell>", line 10, in <module>
+  File "<frozen codecs>", line 322, in decode
+UnicodeDecodeError: 'utf-8' codec can't decode byte 0x80 in position 0: invalid start byte
+
+
+[forward passes used: 5 of 10; Python runs used: 88 of 300]

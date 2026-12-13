@@ -1,0 +1,10 @@
+Output of your code (Python run 162 of 300, 0.3 s):
+  boundary | affine     -> {'CORRECT': 5, 'wrong_status': 6}
+  boundary | energy     -> {'wrong_facts': 9, 'CORRECT': 1}
+  boundary | mean       -> {'wrong_status': 6, 'wrong_facts': 4, 'cut_at_max_tokens': 1}
+  boundary | product    -> {'wrong_status': 10}
+  boundary | rate       -> {'CORRECT': 5, 'wrong_facts': 6}
+  boundary | variance   -> {'wrong_facts': 10, 'wrong_schema': 1}
+
+
+[forward passes used: 1 of 10; Python runs used: 162 of 300]

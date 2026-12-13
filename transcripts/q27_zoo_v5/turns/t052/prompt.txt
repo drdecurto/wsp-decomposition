@@ -1,0 +1,20 @@
+Output of your code (Python run 44 of 300, 0.6 s):
+a=3 invalid_json n=41 :: fenced=0 unparseable-after-clean=41 parse-but-wrong-or-missingkeys=0
+   of those that parse, correct answer & status: 0
+
+--- 6 examples ---
+== 37f2290b2e85310a6c10494a energy base ==
+  RESP: {"facts":{"capacity_wh":"8190","watts":"26","efficiency":"4/5"},"explanation":"Les hores de funcionament s'obtenen dividint la capacitat utilitzable de la bateria entre la c?rrega constant. La capacitat utilitzable ?s la
+== 4cbe12adac8aa0cec063262b energy base ==
+  RESP: {"facts":{"capacity_wh":"2360","watts":"25","efficiency":"4/5"},"explanation":"Funtzionamendu-ordua kalkulatzeko, bateria batek dauzkan energiaren kantitatea (Wh) eta karga konstantea (W) kontuan hartzen dira. Bateria ba
+== aaf1412bd25441802d3e2dd0 energy base ==
+  RESP: {"facts":{"capacity_wh":"6440","watts":"44","efficiency":"4/5"},"explanation":"?????? ????????? ???????? ????? ???? ????? ?? ???? ???????? ?? ????? ?????? ??? ?????? ????????? ?????? ??? ??? ???????.","status":"solved","
+== 044ffd684f2ab5701989d8b8 energy base ==
+  RESP: {"facts":{"capacity_wh":"6440","watts":"44","efficiency":"4/5"},"explanation":"D?i Batterie huet eng Kapazit?it vun 6440 Wh a g?tt 4/5 effizient brauchbar. D?i konstante Laascht erg?tt 44 W. Fir d'Betribsdauer brauch een
+== c267a6006d9bf604c04af124 energy base ==
+  RESP: {"facts":{"capacity_wh":"3160","watts":"40","efficiency":"4/5"},"status":"solved","explanation":"The operating hours are calculated by dividing the usable battery capacity by the constant load. Usable capacity = 3160 * 4
+== 687685a37f2060f7551dbe1d energy base ==
+  RESP: {"facts":{"capacity_wh":"15360 Wh","watts":"41 W","efficiency":"4/5"},"explanation":"Funtzionamendu-ordua kalkulatzeko, bateria batek dauzkan energiaren eta karga konstantearen arteko erlazioa behar da. Erabilgarri den b
+
+
+[forward passes used: 5 of 10; Python runs used: 44 of 300]

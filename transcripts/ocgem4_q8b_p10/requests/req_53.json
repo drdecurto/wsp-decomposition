@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Check all 4 JSON key tokens in the response!\nfor idx, i in enumerate(ids):\n    print(f\"{idx:2d}: id={i:6d} repr={repr(tok.decode([i]))}\")\n",
+ "py_run": 52,
+ "turn": 57
+}

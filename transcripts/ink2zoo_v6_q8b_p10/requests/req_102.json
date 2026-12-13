@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import os, json\nZOO = '$WSP_ROOT/wsp/zoo8b'\nprint(os.listdir(ZOO))\np = ZOO + '/zoo.json'\nif os.path.exists(p):\n    z = json.load(open(p))\n    print(type(z))\n    if isinstance(z, dict):\n        for k, v in list(z.items()):\n            print(k, '=>', (v.get('description') if isinstance(v, dict) else v))\n",
+ "py_run": 100,
+ "turn": 116
+}

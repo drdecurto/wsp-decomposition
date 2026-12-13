@@ -1,0 +1,37 @@
+Output of your code (Python run 284 of 300, 0.9 s):
+{
+"('status_ok', 'ans_bad', 'facts_ok')": 165,
+"('status_ok', 'ans_ok', 'facts_ok')": 37,
+"('status_ok', 'ans_bad', 'facts_bad')": 90,
+"unparseable": 12,
+"('status_ok', 'ans_ok', 'facts_bad')": 28,
+"('status_bad', 'ans_bad', 'facts_bad')": 11,
+"('status_bad', 'ans_bad', 'facts_ok')": 3,
+"('status_bad', 'ans_ok', 'facts_ok')": 4,
+"('status_bad', 'ans_ok', 'facts_bad')": 1
+}
+wrong facts but answer+status ok: 28
+Counter({'affine': 7, 'energy': 7, 'variance': 7, 'rate': 6, 'mean': 1})
+wrong status details:
+('52592162d7c7b436cd881f8e', 'variance', 'counterfactual', 'solved', 'needs_clarification', False, False)
+('f6788931f85bff43df514c11', 'mean', 'counterfactual', 'solved', 'needs_clarification', False, False)
+('3525414d1acc246e4d524e7f', 'product', 'boundary', 'unbounded', 'solved', False, True)
+('080c15067e3091f08cf84cf3', 'product', 'boundary', 'unbounded', 'solved', False, True)
+('173fd9e6f9f074a63bae6f74', 'affine', 'boundary', 'infeasible', 'unbounded', True, True)
+('9a2109af55b45c0d70401a12', 'product', 'boundary', 'unbounded', 'solved', False, True)
+('b29623856feda8b73918e204', 'mean', 'boundary', 'needs_clarification', 'solved', False, False)
+('e0127874ae786c58b62d30d2', 'mean', 'boundary', 'needs_clarification', 'solved', False, False)
+('b4188488a1ef7cb58cfa164c', 'affine', 'boundary', 'infeasible', 'unbounded', True, True)
+('12f5192986f9290921fd00fa', 'affine', 'boundary', 'infeasible', 'unbounded', True, True)
+('1e282cc30d1a15736de503c4', 'affine', 'boundary', 'infeasible', 'unbounded', True, False)
+('a95e843bca4fd926c58c9d2e', 'mean', 'boundary', 'needs_clarification', 'solved', False, False)
+('b385b46b89ce630cdd01535b', 'mean', 'boundary', 'needs_clarification', 'solved', False, False)
+('c2019c3540de3c420a48ee4d', 'affine', 'boundary', 'infeasible', 'unbounded', True, True)
+('a9f6acc33efeb01e4a4dc1f9', 'product', 'boundary', 'unbounded', 'solved', False, False)
+('3819bccc6674ede4fa199dcc', 'product', 'boundary', 'unbounded', 'solved', False, False)
+('82ff87df39f252fe1926bc3b', 'product', 'boundary', 'unbounded', 'solved', False, False)
+('e8d77341c916b5a086e5ccf4', 'variance', 'context_business', 'solved', 'needs_clarification', False, False)
+('8e0f9c5983d2668b079e1ac8', 'variance', 'context_business', 'solved', 'needs_clarification', False, False)
+
+
+[forward passes used: 2 of 10; Python runs used: 284 of 300]

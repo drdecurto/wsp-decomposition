@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import os, json\nwb='$WSP_ROOT/wsp/practice_v2'\nprint(os.listdir('$WSP_ROOT/wsp/practice_v2'))\nprint(os.listdir('$WSP_ROOT/wsp/practice_v2/runs' if os.path.exists('$WSP_ROOT/wsp/practice_v2/runs') else 'x'))\n",
+ "py_run": 173,
+ "turn": 384
+}

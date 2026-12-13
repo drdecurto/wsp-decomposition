@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Decode the teacher-forced alignment and locate answer/fact token spans for causal feature analysis.\n# Reconstruct the same chat-template token stream via tokenizers, checking lengths against meta.\nprint('tokenizer methods', [m for m in ['encode','decode','apply_chat_template'] if hasattr(tok,m)])\n# topk token strings near answer region for first pair\nids=np.load(f4+'/topk_ids.npy'); top_lp=np.load(f4+'/topk_logprobs.npy')\nprint('special/eos',CONFIG.get('eos_token_id'))\nfor i in [0,1]:\n    nt=meta['n_tokens'][i]\n    # Last 100 decoded top1 tokens gives answer/explanation vicinity.\n    toks=[tok.decode([int(x)]) for x in ids[i,:nt,0]]\n    joined=''.join(toks)\n    print('\\nTEXT',i,'last top1',joined[-650:])\n    # positions with answer, variance, status in top1\n    for t,s in enumerate(toks):\n        if any(q in s for q in ['answer','variance','mean','hours','status','facts']): print(t,repr(s))\n# compute metrics only at response positions using assistant start marker token strings\n# Print the exact prompt tokens at the end and gold response start by encoding prompt alone (no network computation).\nr=byid[selected[0]['id']]\nprint('prompt messages',r['prompt'])\nprint('gold',r['gold_response'][:250])\n",
+ "py_run": 12,
+ "turn": 18
+}

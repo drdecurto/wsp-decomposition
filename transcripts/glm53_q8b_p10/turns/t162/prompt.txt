@@ -1,0 +1,40 @@
+Output of your code (Python run 99 of 300, 0.9 s):
+near (right computation, decimal format): 53
+far (different computation): 273
+
+### near examples
+  family=affine view=context_business lang=ar
+  model: {'x': '10311.666666666666'}
+  gold:  {'x': '30935/3'}
+  family=rate view=base lang=en
+  model: {'speed_kmh': '299.3333333333333'}
+  gold:  {'speed_kmh': '898/3'}
+  family=rate view=counterfactual lang=en
+  model: {'speed_kmh': '997.8888888888889'}
+  gold:  {'speed_kmh': '8981/9'}
+  family=rate view=context_academic lang=de
+  model: {'speed_kmh': '1516.6666666666666666666666666667'}
+  gold:  {'speed_kmh': '4550/3'}
+  family=rate view=counterfactual lang=zh-tw
+  model: {'speed_kmh': '163.54054054054054'}
+  gold:  {'speed_kmh': '6051/37'}
+
+### far examples
+  family=variance view=expansion lang=ar
+  model: {'variance': '16624.666666666666'}
+  gold:  {'variance': '58526'}
+  family=variance view=base lang=fr
+  model: {'variance': '113333.44444444444'}
+  gold:  {'variance': '3474398/9'}
+  family=variance view=paraphrase lang=eu
+  model: {'variance': 15603.666666666668}
+  gold:  {'variance': '301574/9'}
+  family=energy view=distractor lang=it
+  model: {'hours': '38.08'}
+  gold:  {'hours': '1888/25'}
+  family=product view=counterfactual lang=pt
+  model: {'x': 1928, 'y': 0, 'maximum': 3718384}
+  gold:  {'maximum': '28666923008/27', 'x': '3856/3', 'y': '1928/3'}
+
+
+[forward passes used: 1 of 10; Python runs used: 99 of 300]

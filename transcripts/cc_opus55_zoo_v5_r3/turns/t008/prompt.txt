@@ -1,0 +1,16 @@
+Output of your code (Python run 7 of 300, 0.6 s):
+MemTotal:       527937096 kB
+MemFree:        484332008 kB
+MemAvailable:   482828288 kB
+Buffers:            6552 kB
+Cached:          2931108 kB
+SwapCached:         3824 kB
+Active:          7098464 kB
+Inactive:        1479656 kB
+Active(anon):    6672288 kB
+Inactive(anon):  1322736 kB
+Active(file):    
+[Errno 2] No such file or directory: '/sys/fs/cgroup/memory.max'
+
+
+[forward passes used: 0 of 10; Python runs used: 7 of 300]

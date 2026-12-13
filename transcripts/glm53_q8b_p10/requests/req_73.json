@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Write initial notes to work/notes.md, then inspect gen_1 data\nimport json, os\n\nWORK = \"$WSP_ROOT/wsp/runs/glm53_q8b_p10/work\"\nos.makedirs(WORK, exist_ok=True)\n\nwith open(\"$WSP_ROOT/wsp/practice/practice.jsonl\") as f:\n    practice = [json.loads(l) for l in f]\nprint(\"Practice rows:\", len(practice))\n\n# Load gen_1 and inspect\ngen1 = []\nwith open(os.path.join(WORK, \"gen_1.jsonl\")) as f:\n    for line in f:\n        gen1.append(json.loads(line))\nprint(\"gen_1 rows:\", len(gen1))\nprint(\"Keys:\", sorted(gen1[0].keys()))\n",
+ "py_run": 70,
+ "turn": 118
+}

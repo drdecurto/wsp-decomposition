@@ -1,0 +1,13 @@
+{
+ "type": "forward",
+ "spec": {
+  "type": "teacher_forced",
+  "model": "edited",
+  "items_file": "tf768_items.json",
+  "return": {
+   "token_logprobs": true
+  }
+ },
+ "pass": 4,
+ "turn": 21
+}

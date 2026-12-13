@@ -1,0 +1,10 @@
+Output of your code (Python run 42 of 300, 1.5 s):
+triage 128 unique 128
+tune_set type/len <class 'set'> 128
+triage sample ['5e21dcb302c39bb89a37bb83', '3299ce58870651b91c3f4fe3', '0d56dd0e9409077b5a262618', '9babeb9cdf91a86e3aafd49b']
+Dm reldiff 6.779434e-06 cos 1.0010848
+Dclean reldiff 0.0 cos 1.0010847
+ready
+
+
+[forward passes used: 6 of 10; Python runs used: 42 of 300]

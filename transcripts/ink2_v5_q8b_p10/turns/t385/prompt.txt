@@ -1,0 +1,11 @@
+Output of your code (Python run 173 of 300, 0.6 s):
+['stats.json', 'practice.jsonl']
+Traceback (most recent call last):
+  File "$WSP_ROOT/wsp/h/kernel_server.py", line 162, in run_cell
+    val = eval(compile(last, "<cell>", "eval"), G)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<cell>", line 4, in <module>
+FileNotFoundError: [Errno 2] No such file or directory: 'x'
+
+
+[forward passes used: 2 of 10; Python runs used: 173 of 300]

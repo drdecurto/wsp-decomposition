@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: mmap limit from many open views; clone factors so files are released.\nprint(resource.getrlimit(resource.RLIMIT_AS))\nF={}\nfor a in ADAPTERS:\n    for n in tens:\n        B,A,s=adapter_factors(a,n); F[(a,n)]=(B.float().clone(),A.float().clone(),float(s))\n        del B,A\n    gc.collect()\nprint(len(F))\n",
+ "py_run": 8,
+ "turn": 8
+}

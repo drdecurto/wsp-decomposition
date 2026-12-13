@@ -1,0 +1,11 @@
+Output of your code (Python run 19 of 300, 0.6 s):
+model.layers.35.mlp.down_proj.weight     | mean S[0]=0.636 | |cos(u0)|=0.792 | |cos(v0)|=0.349 | cos(u0 v0^T)=0.280
+model.layers.31.mlp.down_proj.weight     | mean S[0]=0.627 | |cos(u0)|=0.828 | |cos(v0)|=0.482 | cos(u0 v0^T)=0.403
+model.layers.17.mlp.down_proj.weight     | mean S[0]=0.553 | |cos(u0)|=0.771 | |cos(v0)|=0.434 | cos(u0 v0^T)=0.342
+model.layers.35.mlp.gate_proj.weight     | mean S[0]=1.137 | |cos(u0)|=0.767 | |cos(v0)|=0.489 | cos(u0 v0^T)=0.377
+model.layers.30.mlp.gate_proj.weight     | mean S[0]=1.086 | |cos(u0)|=0.560 | |cos(v0)|=0.503 | cos(u0 v0^T)=0.283
+model.layers.29.mlp.gate_proj.weight     | mean S[0]=1.154 | |cos(u0)|=0.548 | |cos(v0)|=0.534 | cos(u0 v0^T)=0.293
+model.layers.30.self_attn.o_proj.weight  | mean S[0]=0.605 | |cos(u0)|=0.854 | |cos(v0)|=0.410 | cos(u0 v0^T)=0.352
+
+
+[forward passes used: 0 of 10; Python runs used: 19 of 300]

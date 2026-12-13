@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: the confirmed shared rank-1 repair should transfer beyond its selection families; build a fixed, representative 512-row transfer_check panel for the final paired generation pass.\nimport json, numpy as np, collections, os\ntransfer=[r for r in pr.values() if r['split']=='transfer_check']\nrng=np.random.default_rng(20250308)\nids=[transfer[i]['id'] for i in rng.choice(len(transfer),size=512,replace=False)]\njson.dump(ids,open(work+'/transfer512_ids.json','w'))\nsel=[pr[i] for i in ids]\nprint('n',len(ids),'groups',len(set(r['group_id'] for r in sel)))\nfor key in ['family','language','view']:\n print(key,dict(sorted(collections.Counter(r[key] for r in sel).items())))\nwith open(work+'/notes.md','a') as f:\n f.write('\\nFinal pass reserved for paired original/rank1-x8 generation on fixed random 512 transfer_check rows (rectangle/system/workrate; seed 20250308).\\n')\n",
+ "py_run": 25,
+ "turn": 42
+}

@@ -1,0 +1,6 @@
+Output of your code (Python run 22 of 300, 0.6 s):
+dropped layer 15
+edited: ['model.layers.30.mlp.down_proj.weight']
+
+
+[forward passes used: 4 of 10; Python runs used: 22 of 300]

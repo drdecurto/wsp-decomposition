@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Look at answer strings in failing gen_1 outputs vs gold\nG=[json.loads(l) for l in open('gen_1.jsonl')]\nprint(G[0].keys())\nbad=[g for g in G if not g.get('correct')]\nfor g in bad[:12]:\n    t=g.get('text') or g.get('response'); \n    a=re.search(r'\"answer\":\\s*(\\{[^}]*\\})',t or '')\n    print(g['id'][:30], a.group(1)[:80] if a else (t or '')[:80].replace('\\n',' '), '| gold', json.dumps(json.loads(byid[g['id']]['gold_response'])['answer']))\n",
+ "py_run": 32,
+ "turn": 36
+}

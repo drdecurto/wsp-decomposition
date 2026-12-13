@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "Traceback (most recent call last):\n  File \"$WSP_ROOT/wsp/h/kernel_server.py\", line 156, in run_cell\n    tree = ast.parse(code, mode=\"exec\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/apps/ACC/MINIFORGE/25.3.0-3/lib/python3.12/ast.py\", line 52, in parse\n    return compile(source, filename, mode, flags,\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<unknown>\", line 4\n    evals=[('diagnostic',G['g5_original'],G['g5_edited']),('confirmation',rd(f'{W}/gen_10_original.jsonl'),rd(f'{W}/gen_10_edited.jsonl')]\n                                                                                                                                         ^\nSyntaxError: closing parenthesis ']' does not match opening parenthesis '('\n",
+ "seconds": 0.3
+}

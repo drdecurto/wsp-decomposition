@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "dict_keys(['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens', 'response'])\npractice boundary 96 16 34\npractice other 288 40 40\ntransfer_check boundary 32 8 10\ntransfer_check other 96 35 33\nR->W context_business ca wrong_answer {\n  \"status\": \"solved\",\n  \"answer\": {\n    \"x\": \"1396\",\n    \"y\": \"16\"\n  },\n  \"facts\": {\n    \"sum\": \"1414\",\n    \"difference\": \"1378\"\n  },\n  \"explanation\": \"Resolent el sistema d'equacions x + y = 1414 i x - y = 1378, sumant les dues equacions obtenim 2\nR->W expansion eu wrong_answer {\n  \"status\": \"solved\",\n  \"answer\": {\n    \"x\": 1401,\n    \"y\": 13\n  },\n  \"facts\": {\n    \"sum\": 1414,\n    \"difference\": 1378\n  },\n  \"explanation\": \"Ekuazioak x + y = 1414 eta x - y = 1378 dira. Ekuazioak gehitu eta zatitu 2-kin, x-ren balioa lortzen da\n",
+ "seconds": 0.6
+}

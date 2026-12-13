@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json\np='$WSP_ROOT/wsp/runs/ink2_v5_q8b_p10/work/'\nlines=[json.loads(l) for l in open(p+'gen_1.jsonl')]\nprint(len(lines), list(lines[0].keys()))\n",
+ "py_run": 213,
+ "turn": 464
+}

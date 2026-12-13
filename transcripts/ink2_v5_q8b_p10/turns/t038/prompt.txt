@@ -1,0 +1,10 @@
+Output of your code (Python run 7 of 300, 0.6 s):
+--- $WSP_ROOT True
+err this path is outside the files of the task: $WSP_ROOT
+--- $WSP_ROOT/wsp True
+err this path is outside the files of the task: $WSP_ROOT/wsp
+--- $WSP_ROOT/runs True
+err this path is outside the files of the task: $WSP_ROOT/runs
+
+
+[forward passes used: 0 of 10; Python runs used: 7 of 300]

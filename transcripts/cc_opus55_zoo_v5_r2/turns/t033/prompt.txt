@@ -1,0 +1,9 @@
+Output of your code (Python run 28 of 300, 0.6 s):
+{'n_texts': 1011, 'n_tokens': 1011, 'pool': 'last', 'files': 36, 'note': 'token_logprobs[i, t] = log p(token t+1 | tokens <= t) (length n-1); topk_*[i, t] = top-k next tokens after position t, for every position t < n incl. the last; right-padded'}
+['hidden_L8.npy', 'hidden_L30.npy', 'hidden_L6.npy', 'mlp_act_L22.npy', 'hidden_L4.npy', 'mlp_act_L32.npy', 'mlp_act_L20.npy', 'mlp_act_L34.npy', 'hidden_L36.npy', 'hidden_L35.npy', 'mlp_act_L29.npy', 'hidden_L22.npy', 'topk_ids.npy', 'token_logprobs.npy', 'meta.json', 'mlp_act_L30.npy', 'mlp_act_L35.npy', 'topk_logprobs.npy', 'hidden_L20.npy', 'hidden_L32.npy']
+<class 'list'> 1011 [['e319c261611f899608bff8f9', 'P1', 'counterfactual'], ['e319c261611f899608bff8f9', 'P2', 'counterfactual'], ['e319c261611f899608bff8f9', 'P3', 'counterfactual'], ['e319c261611f899608bff8f9', 'Pin', 'counterfactual'], ['d5586650aa2d7b45ee0e6232', 'P1', 'expansion'], ['d5586650aa2d7b45ee0e6232', 'P2', 'expansion'], ['d5586650aa2d7b45ee0e6232', 'P3', 'expansion'], ['d5586650aa2d7b45ee0e6232', 'Pin', 'expansion']]
+1011
+'ulation n-rekin zatitzen du; sample n-1-ekin. Zehazten ez bada, galdetu zein konbentzio nahi den.\nJSON answer keys: variance. JSON facts keys: a, b, c, convention.\nCanonical facts units: km, h, Wh, W. Missing facts: null.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n{\n  "status": "solved",\n  "'
+
+
+[forward passes used: 4 of 10; Python runs used: 28 of 300]

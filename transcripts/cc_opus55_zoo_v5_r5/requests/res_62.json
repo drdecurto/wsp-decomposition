@@ -1,0 +1,176 @@
+{
+ "ok": true,
+ "summary": {
+  "type": "sweep",
+  "pass": 10,
+  "edited_tensors": [
+   "model.layers.24.mlp.down_proj.weight"
+  ],
+  "original": {
+   "n": 128,
+   "accuracy": 0.1094,
+   "standard_error": 0.0276,
+   "by_language": {
+    "ar": 0.1,
+    "ca": 0.0,
+    "de": 0.154,
+    "en": 0.125,
+    "es": 0.111,
+    "eu": 0.125,
+    "fr": 0.0,
+    "it": 0.143,
+    "lb": 0.083,
+    "pt": 0.25,
+    "ru": 0.182,
+    "zh-cn": 0.125,
+    "zh-tw": 0.091
+   },
+   "by_view": {
+    "base": 0.0,
+    "boundary": 0.333,
+    "context_academic": 0.0,
+    "context_business": 0.111,
+    "counterfactual": 0.053,
+    "distractor": 0.091,
+    "expansion": 0.158,
+    "paraphrase": 0.15,
+    "units": 0.0
+   },
+   "mean_completion_tokens": 174.3,
+   "share_cut_at_max_tokens": 0.0078,
+   "failures": {
+    "wrong_answer": 85,
+    "wrong_status": 3,
+    "wrong_facts": 24,
+    "invalid_json": 1,
+    "cut_at_max_tokens": 1
+   },
+   "file": "$WSP_ROOT/wsp/runs/cc_opus55_zoo_v5_r5/work/gen_10_original.jsonl"
+  },
+  "strengths": {
+   "0.25": {
+    "accuracy": 0.1172,
+    "failures": {
+     "wrong_answer": 81,
+     "cut_at_max_tokens": 4,
+     "wrong_status": 2,
+     "wrong_facts": 22,
+     "wrong_schema": 4
+    },
+    "mean_completion_tokens": 180.2,
+    "by_view": {
+     "base": 0.0,
+     "boundary": 0.333,
+     "context_academic": 0.0,
+     "context_business": 0.111,
+     "counterfactual": 0.105,
+     "distractor": 0.091,
+     "expansion": 0.158,
+     "paraphrase": 0.15,
+     "units": 0.0
+    },
+    "paired": {
+     "n": 128,
+     "difference_edited_minus_original": 0.0078,
+     "standard_error": 0.0078,
+     "wrong_to_right": 1,
+     "right_to_wrong": 0
+    },
+    "file": "$WSP_ROOT/wsp/runs/cc_opus55_zoo_v5_r5/work/gen_10_s0.25.jsonl"
+   },
+   "0.5": {
+    "accuracy": 0.1484,
+    "failures": {
+     "wrong_answer": 74,
+     "wrong_status": 8,
+     "wrong_facts": 18,
+     "wrong_schema": 5,
+     "invalid_json": 4
+    },
+    "mean_completion_tokens": 163.0,
+    "by_view": {
+     "base": 0.0,
+     "boundary": 0.25,
+     "context_academic": 0.083,
+     "context_business": 0.056,
+     "counterfactual": 0.158,
+     "distractor": 0.091,
+     "expansion": 0.263,
+     "paraphrase": 0.2,
+     "units": 0.143
+    },
+    "paired": {
+     "n": 128,
+     "difference_edited_minus_original": 0.0391,
+     "standard_error": 0.0302,
+     "wrong_to_right": 10,
+     "right_to_wrong": 5
+    },
+    "file": "$WSP_ROOT/wsp/runs/cc_opus55_zoo_v5_r5/work/gen_10_s0.5.jsonl"
+   },
+   "1": {
+    "accuracy": 0.1484,
+    "failures": {
+     "wrong_answer": 77,
+     "wrong_facts": 18,
+     "wrong_status": 7,
+     "wrong_schema": 3,
+     "invalid_json": 4
+    },
+    "mean_completion_tokens": 161.2,
+    "by_view": {
+     "base": 0.0,
+     "boundary": 0.25,
+     "context_academic": 0.083,
+     "context_business": 0.111,
+     "counterfactual": 0.158,
+     "distractor": 0.091,
+     "expansion": 0.211,
+     "paraphrase": 0.2,
+     "units": 0.143
+    },
+    "paired": {
+     "n": 128,
+     "difference_edited_minus_original": 0.0391,
+     "standard_error": 0.0233,
+     "wrong_to_right": 7,
+     "right_to_wrong": 2
+    },
+    "file": "$WSP_ROOT/wsp/runs/cc_opus55_zoo_v5_r5/work/gen_10_s1.jsonl"
+   },
+   "2": {
+    "accuracy": 0.1328,
+    "failures": {
+     "wrong_answer": 70,
+     "wrong_facts": 14,
+     "wrong_schema": 13,
+     "wrong_status": 6,
+     "invalid_json": 6,
+     "cut_at_max_tokens": 2
+    },
+    "mean_completion_tokens": 166.8,
+    "by_view": {
+     "base": 0.0,
+     "boundary": 0.25,
+     "context_academic": 0.083,
+     "context_business": 0.056,
+     "counterfactual": 0.158,
+     "distractor": 0.182,
+     "expansion": 0.211,
+     "paraphrase": 0.1,
+     "units": 0.143
+    },
+    "paired": {
+     "n": 128,
+     "difference_edited_minus_original": 0.0234,
+     "standard_error": 0.0259,
+     "wrong_to_right": 7,
+     "right_to_wrong": 4
+    },
+    "file": "$WSP_ROOT/wsp/runs/cc_opus55_zoo_v5_r5/work/gen_10_s2.jsonl"
+   }
+  }
+ },
+ "type": "forward",
+ "seconds": 223.1
+}

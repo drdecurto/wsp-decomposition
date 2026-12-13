@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: a rank-1 addition to L35 down_proj column 2688 along nw*(W_ex - W_status) flips the first key; calibrate its size from measured O margins\nh=torch.tensor(h36[:256]); r=torch.sqrt((h**2).mean(1,keepdim=True)); z=(h/r*nw)@Wu.T\nlp=torch.log_softmax(z,1)\ngap=z[:,327]-z.max(1).values  # ex vs top\nprint('top1 tokens at slot', pd.Series([tok.decode([i]) for i in z.argmax(1).tolist()]).value_counts().head(4).to_dict())\nprint('gap ex-top: mean',gap.mean().item(),'q90 (most negative 10%)',gap.quantile(0.05).item())\ncomp=[2829,9217,68053]\ng=nw*(Wu[327]-Wu[comp].mean(0)); a2688=torch.tensor(O[:,2688])\nprint('rms mean',r.mean().item(),'||g||',g.norm().item(),'act2688 min/mean',a2688.min().item(),a2688.mean().item())\n# effect per unit kappa on (ex - each competitor) logit for each item, ignoring rms change\nfor c in comp: print(tok.decode([c]), float(((g*nw)@(Wu[327]-Wu[c])).item()))\n",
+ "py_run": 41,
+ "turn": 44
+}

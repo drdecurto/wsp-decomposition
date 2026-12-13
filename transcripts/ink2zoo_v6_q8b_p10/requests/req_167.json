@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import torch, json, numpy as np\nd=torch.load('mean_deltas_top8.pt', map_location='cpu')\nprint(type(d))\nif isinstance(d, dict):\n    for k,v in d.items():\n        print(k, tuple(v.shape), v.dtype if hasattr(v,'dtype') else '')\n",
+ "py_run": 165,
+ "turn": 195
+}

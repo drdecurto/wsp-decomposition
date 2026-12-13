@@ -1,0 +1,10 @@
+Output of your code (Python run 67 of 300, 0.9 s):
+affine    : {'close_approx(slash=False)': 34, 'math_wrong(slash=False)': 8, 'rough_approx(slash=False)': 1}
+energy    : {'math_wrong(slash=False)': 60, 'math_wrong(slash=True)': 4, 'unparseable_ans': 3, 'rough_approx(slash=False)': 2}
+mean      : {'rough_approx(slash=False)': 30, 'math_wrong(slash=False)': 35}
+product   : {'math_wrong(slash=False)': 29, 'rough_approx(slash=False)': 1}
+rate      : {'close_approx(slash=False)': 39, 'rough_approx(slash=False)': 11, 'rough_approx(slash=True)': 2, 'math_wrong(slash=True)': 1}
+variance  : {'math_wrong(slash=False)': 60, 'rough_approx(slash=False)': 3, 'math_wrong(slash=True)': 2}
+
+
+[forward passes used: 1 of 10; Python runs used: 67 of 300]

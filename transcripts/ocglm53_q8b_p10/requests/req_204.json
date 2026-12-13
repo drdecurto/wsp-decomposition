@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Read key meta/summary files to reconstruct findings\nimport os, json\nW='$WSP_ROOT/wsp/runs/ocglm53_q8b_p10/work'\nfor f in ['notes.md','probe_meta.json','pv_meta.json','pv2_meta.json','pv2b_meta.json','fwd_2/meta.json','fwd_5/meta.json','fwd_6/meta.json','heldout_groups.json','tf5_groups.json','gen1_responses.json']:\n    p=os.path.join(W,f)\n    if os.path.exists(p):\n        print('='*20, f)\n        s=open(p).read()\n        print(s[:2500])\n",
+ "py_run": 198,
+ "turn": 231
+}

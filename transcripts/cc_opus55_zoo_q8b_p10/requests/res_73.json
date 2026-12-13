@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "Counter({'has_decimal': 67, 'int_or_other': 15, 'has_slash': 1})\n{'x': '3483.333333333333'} | gold {'x': '10450/3'}\n{'variance': '31332.666666666666'} | gold {'variance': '1680758/9'}\n{'x': '591', 'y': '888', 'maximum': '313146264'} | gold {'maximum': '479292628', 'x': '986', 'y': '493'}\n{'x': '811.5', 'y': '811.5', 'maximum': '658660.5625'} | gold {'maximum': '633361684', 'x': '1082', 'y': '541'}\n{'variance': 256644.4444444444} | gold {'variance': '6290618/9'}\n",
+ "seconds": 0.3
+}

@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "rows 21671 groups 200 baseline groups 200 remaining groups 0 remaining rows 0\nrows/group examples: [('186725273545a0b0faf865fd', 117), ('1a0a43d2457a6d377a3c48ac', 117), ('99e77fabaa8db0d3ee1e41a8', 117)]\nsaved sweep sample 0 to $WSP_ROOT/wsp/runs/ocgpt6luna_q8b_p10/work/sweep_ids.json\n",
+ "seconds": 0.9
+}

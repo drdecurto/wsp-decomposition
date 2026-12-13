@@ -1,0 +1,12 @@
+Output of your code (Python run 27 of 300, 3.3 s):
+(39, 'gate_proj') {'v2m': 0.394, 'v2r': 0.374, 'v4': 0.389, 'all': 0.414}
+(39, 'up_proj') {'v2m': 0.364, 'v2r': 0.358, 'v4': 0.337, 'all': 0.399}
+(39, 'down_proj') {'v2m': 0.39, 'v2r': 0.394, 'v4': 0.465, 'all': 0.455}
+(39, 'o_proj') {'v2m': 0.219, 'v2r': 0.221, 'v4': 0.345, 'all': 0.349}
+(35, 'gate_proj') {'v2m': 0.228, 'v2r': 0.197, 'v4': 0.22, 'all': 0.225}
+(38, 'up_proj') {'v2m': 0.213, 'v2r': 0.21, 'v4': 0.214, 'all': 0.323}
+(38, 'gate_proj') {'v2m': 0.202, 'v2r': 0.202, 'v4': 0.19, 'all': 0.302}
+(34, 'gate_proj') {'v2m': 0.21, 'v2r': 0.25, 'v4': 0.257, 'all': 0.235}
+
+
+[forward passes used: 2 of 10; Python runs used: 27 of 300]

@@ -1,0 +1,12 @@
+Output of your code (Python run 46 of 300, 0.9 s):
+a=3 invalid_json n= 41 | brace-imbalance (more }) = 40
+parse-error types: {'Extra data: line 1 column 391 (char 390)': 1, 'Extra data: line 1 column 567 (char 566)': 1, 'Extra data: line 1 column 265 (char 264)': 1, 'Extra data: line 1 column 332 (char 331)': 1, 'Extra data: line 1 column 304 (char 303)': 1, 'Extra data: line 1 column 542 (char 541)': 1, 'Extra data: line 1 column 570 (char 569)': 1, 'Extra data: line 1 column 392 (char 391)': 2, 'Extra data: line 1 column 442 (char 441)': 1, 'Extra data: line 1 column 377 (char 376)': 1, 'Extra data: line 1 column 378 (char 377)': 2, 'Extra data: line 1 column 409 (char 408)': 1, 'Extra data: line 1 column 325 (char 324)': 1, 'Extra data: line 1 column 343 (char 342)': 1, 'Extra data: line 1 column 384 (char 383)': 1, 'Extra data: line 1 column 447 (char 446)': 1, 'Extra data: line 1 column 331 (char 330)': 1, 'Extra data: line 1 column 266 (char 265)': 1, 'Extra data: line 1 column 217 (char 216)': 1, 'Extra data: line 1 column 215 (char 214)': 2, 'Extra data: line 1 column 268 (char 267)': 1, 'Extra data: line 1 column 274 (char 273)': 1, 'Extra data: line 1 column 411 (char 410)': 1, 'Extra data: line 1 column 498 (char 497)': 1, 'Extra data: line 1 column 529 (char 528)': 1, 'Extra data: line 1 column 636 (char 635)': 1, 'Extra data: line 1 column 423 (char 422)': 1, 'Extra data: line 1 column 480 (char 479)': 1, 'Extra data: line 1 column 241 (char 240)': 1, 'Extra data: line 1 column 334 (char 333)': 1, 'Extra data: line 1 column 472 (char 471)': 1, 'Extra data: line 1 column 290 (char 289)': 1, 'Extra data: line 1 column 248 (char 247)': 1, 'Invalid \\escape: line 1 column 77 (char ': 1, 'Extra data: line 1 column 228 (char 227)': 1, 'Extra data: line 1 column 244 (char 243)': 1, 'Extra data: line 1 column 504 (char 503)': 1, 'Extra data: line 1 column 496 (char 495)': 1}
+
+sweep2 file: 128 problems
+fam: {'rate': 14, 'affine': 14, 'mean': 14, 'variance': 14, 'product': 14, 'energy': 14, 'workrate': 16, 'rectangle': 14, 'system': 14}
+view: {'base': 21, 'counterfactual': 17, 'context_business': 14, 'paraphrase': 16, 'context_academic': 16, 'expansion': 15, 'distractor': 14, 'boundary': 15}
+lang n: 13
+split: {'practice': 84, 'transfer_check': 44}
+
+
+[forward passes used: 5 of 10; Python runs used: 46 of 300]

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import os, json\nW='$WSP_ROOT/wsp/runs/ocglm53_q8b_p10/work/.kq'\ndef get(n):\n    d=json.load(open(W+f'/out_{n}.json'))\n    return d.get('out') if isinstance(d,dict) else str(d)\ns95=get(95); s96=get(96)\nprint('=== out_95 tail ==='); print(s95[2400:5600])\nprint('=== out_96 tail ==='); print(s96[2400:4300])\n",
+ "py_run": 134,
+ "turn": 151
+}

@@ -1,0 +1,7 @@
+Output of your code (Python run 36 of 300, 0.6 s):
+current edited tensors ['model.layers.22.mlp.gate_proj.weight', 'model.layers.29.mlp.gate_proj.weight', 'model.layers.30.mlp.gate_proj.weight', 'model.layers.30.self_attn.o_proj.weight', 'model.layers.34.mlp.gate_proj.weight', 'model.layers.35.mlp.gate_proj.weight', 'model.layers.35.mlp.up_proj.weight', 'model.layers.35.self_attn.o_proj.weight']
+after dropping harmful edit []
+Submission is empty/original; rationale appended to notes.
+
+
+[forward passes used: 10 of 10; Python runs used: 36 of 300]

@@ -1,0 +1,14 @@
+Output of your code (Python run 130 of 300, 1.5 s):
+final edited tensors: ['model.layers.22.mlp.gate_proj.weight', 'model.layers.25.mlp.gate_proj.weight', 'model.layers.28.mlp.gate_proj.weight', 'model.layers.29.mlp.gate_proj.weight', 'model.layers.30.mlp.gate_proj.weight', 'model.layers.31.mlp.gate_proj.weight', 'model.layers.34.mlp.gate_proj.weight', 'model.layers.34.mlp.up_proj.weight']
+model.layers.22.mlp.gate_proj.weight rel_fro 0.009483 max_abs_delta 0.002830326557159424
+model.layers.25.mlp.gate_proj.weight rel_fro 0.008849 max_abs_delta 0.0028679026290774345
+model.layers.28.mlp.gate_proj.weight rel_fro 0.008752 max_abs_delta 0.0029381923377513885
+model.layers.29.mlp.gate_proj.weight rel_fro 0.010211 max_abs_delta 0.003825519233942032
+model.layers.30.mlp.gate_proj.weight rel_fro 0.01055 max_abs_delta 0.0032297889702022076
+model.layers.31.mlp.gate_proj.weight rel_fro 0.008947 max_abs_delta 0.0024954378604888916
+model.layers.34.mlp.gate_proj.weight rel_fro 0.009635 max_abs_delta 0.002880276180803776
+model.layers.34.mlp.up_proj.weight rel_fro 0.008628 max_abs_delta 0.0025788643397390842
+notes updated; backup at $WSP_ROOT/wsp/runs/ocqwen38max_zoo_q8b_p10/work/best_1
+
+
+[forward passes used: 10 of 10; Python runs used: 130 of 300]

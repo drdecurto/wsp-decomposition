@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Why do remaining boundary items fail (esp. transfer_check)? inspect failure types and excerpts\nfor s in ['practice','transfer_check']:\n    fl=collections.Counter(e['failure'] for e in E if sp[e['id']]['split']==s and e['view']=='boundary' and not e['correct'])\n    print(s,fl)\nk=0\nfor e in E:\n    if e['view']=='boundary' and not e['correct'] and sp[e['id']]['split']=='transfer_check' and k<4:\n        k+=1; r=sp[e['id']]; print('---',e['failure'],json.dumps(r['world'])[:200]); print(e['response'][:300])\n",
+ "py_run": 57,
+ "turn": 65
+}

@@ -1,0 +1,13 @@
+Output of your code (Python run 67 of 300, 1.2 s):
+7 -1 (Counter({(False, False): 112, (True, True): 15, (False, True): 1}), ['3bbc1b0ebd7daaaf382d3749'])
+7 0.5 (Counter({(False, False): 113, (True, True): 15}), [])
+7 1 (Counter({(False, False): 113, (True, True): 13, (True, False): 2}), ['525f5ffd1160216a2d2edbe6', '1ba5f685d9e13492b6af65a2'])
+9 -2 (Counter({(False, False): 113, (True, True): 15}), [])
+9 -1 (Counter({(False, False): 113, (True, True): 15}), [])
+9 1 (Counter({(False, False): 113, (True, True): 15}), [])
+9 2 (Counter({(False, False): 113, (True, True): 15}), [])
+9 4 (Counter({(False, False): 113, (True, True): 15}), [])
+current F 4096 ['model.layers.35.mlp.gate_proj.weight']
+
+
+[forward passes used: 10 of 10; Python runs used: 67 of 300]

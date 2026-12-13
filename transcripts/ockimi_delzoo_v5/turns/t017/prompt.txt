@@ -1,0 +1,65 @@
+Output of your code (Python run 13 of 300, 0.3 s):
+{
+  "answer_arithmetic_or_formula / facts_ok": 305,
+  "fact_keys": 2,
+  "answer_numerically_close_decimal / facts_ok": 24,
+  "answer_arithmetic_or_formula / facts_bad": 34,
+  "answer_partially_close / facts_bad": 5,
+  "status": 31,
+  "facts_values_wrong": 23,
+  "unparseable": 13
+}
+
+ answer_arithmetic_or_formula / facts_ok variance base {
+  "status": "solved",
+  "answer": {
+    "variance": "114331.33333333333"
+  },
+  "facts": {
+    "a": 1948,
+    "b": 33,
+    "c": 6,
+    "convention": "population"
+  },
+  "explanation": "The variance is calculated using the population formula, which divides by
+
+ answer_numerically_close_decimal / facts_ok affine context_academic {
+  "status": "solved",
+  "answer": {
+    "x": "1259.2666666666666666666666666667"
+  },
+  "facts": {
+    "a": "45",
+    "b": "56667"
+  },
+  "explanation": "The equation a*x = b can be solved for x by dividing both sides by a, resulting in x = b/a. Substituting
+
+ answer_arithmetic_or_formula / facts_bad product base {
+  "status": "solved",
+  "answer": {
+    "x": "505",
+    "y": "505",
+    "maximum": "255025"
+  },
+  "facts": {
+    "total": "2",
+    "domain": "nonnegative"
+  },
+  "explanation": "Per maximitzar x*x*y amb la restricci? x + y = 1010 i x, y ? 0, es substitueix 
+
+ answer_partially_close / facts_bad product counterfactual {
+  "status": "solved",
+  "answer": {
+    "x": "674",
+    "y": "337",
+    "maximum": "227104"
+  },
+  "facts": {
+    "total": "1011",
+    "domain": "real"
+  },
+  "explanation": "Zum Maxim?ieren vun x*x*y mat der Bed?ngung x + y = 1011, kann een y = 1011 - x set
+293
+
+
+[forward passes used: 2 of 10; Python runs used: 13 of 300]

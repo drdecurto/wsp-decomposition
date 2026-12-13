@@ -1,0 +1,24 @@
+Forward pass 7 of 10 finished (9.2 s). Summary:
+{
+ "n_texts": 16,
+ "total_tokens": 4874,
+ "mean_token_logprob": -1.7005655765533447,
+ "files": [
+  "token_logprobs.npy",
+  "topk_ids.npy",
+  "topk_logprobs.npy",
+  "hidden_L34.npy",
+  "hidden_L35.npy",
+  "hidden_L36.npy",
+  "mlp_act_L35.npy"
+ ],
+ "type": "teacher_forced",
+ "pass": 7,
+ "model": "edited",
+ "edited_tensors": [
+  "model.layers.35.mlp.down_proj.weight"
+ ],
+ "folder": "$WSP_ROOT/wsp/runs/ockimi_mgsm_v5/work/fwd_7"
+}
+
+[forward passes used: 7 of 10; Python runs used: 34 of 300]

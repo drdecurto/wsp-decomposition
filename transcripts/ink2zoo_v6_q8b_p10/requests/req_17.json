@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json, collections\nrows=[json.loads(l) for l in open('gen_1.jsonl')]\nfails=[r for r in rows if not r['correct']]\nwf=[r for r in fails if r['failure']=='wrong_facts']\nws=[r for r in fails if r['failure']=='wrong_status']\nfor r in wf[:6]:\n    print('FACTS', r['family'], r['view'], r['language'])\n    print(' RESP', r['response'][:250].replace('\\n',' '))\nfor r in ws[:8]:\n    print('STATUS', r['family'], r['view'], r['language'], 'expected', r['expected_status'])\n    print(' RESP', r['response'][:200].replace('\\n',' '))\n",
+ "py_run": 16,
+ "turn": 20
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: fix file locations, then look at failure distribution by family x failure.\nimport shutil\nnested=f'{W}/runs/cc_opus55_q8b_p10/work'\nfor f in os.listdir(nested): shutil.copy(f'{nested}/{f}', f'{W}/{f}')\ngd=pd.DataFrame(g)\nprint(pd.crosstab(gd.family, gd.failure))\nprint(pd.crosstab(gd.language, gd.failure))\n",
+ "py_run": 7,
+ "turn": 8
+}

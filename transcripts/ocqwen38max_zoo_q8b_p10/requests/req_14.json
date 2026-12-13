@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import torch, numpy as np, collections, json, os\nwork = \"runs/ocqwen38max_zoo_q8b_p10/work\"\n\ndef adapter_delta_factors(adapter, name):\n    B,A,s = adapter_factors(adapter, name)\n    return (s*B.float()), A.float()\n\ndef stacked_svd_scalars(adapters, name):\n    Us, Vs = [], []\n    for a in adapters:\n        B, A = adapter_delta_factors(a, name)\n        Us.append(B); Vs.append(A)\n    U = torch.cat(Us, dim=1); V = torch.cat(Vs, dim=0)\n    Q, R = torch.linalg.qr(U, mode='reduced')\n    C = R @ V\n    S = torch.linalg.svdvals(C)\n    del U,V,Q,R,C,Us,Vs\n    return S\n\nadapters = list(ADAPTERS)\ntens = adapter_tensors(adapters[0])\nres = {}\nfor i, nm in enumerate(tens):\n    S = stacked_svd_scalars(adapters, nm)\n    tot = float(S.sum())\n    res[nm] = [round(float(x),5) for x in S[:12]] + [round(tot,4)]\n    if i % 60 == 0: print(\"done\", i)\n    del S\njson.dump(res, open(os.path.join(work,\"consensus_svd_scalars.json\"),\"w\"))\nprint(\"saved\", len(res))\n",
+ "py_run": 13,
+ "turn": 14
+}

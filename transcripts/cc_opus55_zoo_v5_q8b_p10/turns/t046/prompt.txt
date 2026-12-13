@@ -1,0 +1,12 @@
+Output of your code (Python run 40 of 300, 3.3 s):
+2829 327
+dec top1 [('??', 256)]
+lp status -inf lp ex -inf frac ex in top20 0.0
+ctrl top1 [('??', 217), ('?', 39)]
+31 dec [7.82 9.2 ] ctrl [-0.02  0.82  2.36] ctrl-key max 2.36
+33 dec [10.75 12.25] ctrl [0.02 1.26 3.33] ctrl-key max 3.33
+34 dec [14.55 17.26] ctrl [0.1  1.74 4.85] ctrl-key max 4.0
+35 dec [21.27 24.57] ctrl [0.02 2.92 6.06] ctrl-key max 6.06
+
+
+[forward passes used: 4 of 10; Python runs used: 40 of 300]

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: after restart, some prelude variables (MODEL/_IDX) are wrong; inspect and possibly repair them so load/save work.\nimport os, json\nprint(\"env WSP_MODEL\", os.environ.get(\"WSP_MODEL\"))\nprint(\"env WSP_PRACTICE\", os.environ.get(\"WSP_PRACTICE\"))\nprint(\"env WSP_WORK\", os.environ.get(\"WSP_WORK\"))\nprint(\"env WSP_ZOO\", os.environ.get(\"WSP_ZOO\"))\nprint(\"global MODEL\", globals().get(\"MODEL\"))\nprint(\"global PRACTICE\", globals().get(\"PRACTICE\"))\nprint(\"global WORK\", globals().get(\"WORK\"))\nprint(\"_ED\", globals().get(\"_ED\"))\ntry:\n    print(\"_IDX sample\", {k:_IDX[k] for k in list(_IDX)[:3]})\n    print(\"idx for target\", _IDX.get(\"model.layers.22.mlp.gate_proj.weight\"))\nexcept Exception as e:\n    print(\"idx err\", e)\nprint(\"edited files\", sorted(os.listdir(globals().get('_ED', WORK + '/edited')))[:20])\n",
+ "py_run": 92,
+ "turn": 98
+}

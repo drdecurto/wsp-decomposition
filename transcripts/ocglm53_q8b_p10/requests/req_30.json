@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Truth test: did the previous \"runs 28-48\" actually execute? kernel vars + real dir state\nimport os\nW='$WSP_ROOT/wsp/runs/ocglm53_q8b_p10/work'\nv=[k for k in ['b','c','L','rec','pre'] if k in globals()]\nfl=sorted(os.listdir(W))\nprint('VARS',v)\nprint('DIR',fl)\nprint('P1',os.path.exists(W+'/pass1_ids.json'),'GEN',sum(f.startswith('gen') for f in fl),'FWD',sum(f.startswith('fwd') for f in fl))\n",
+ "py_run": 28,
+ "turn": 33
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Inspect zoo adapter descriptions to pick the most relevant subset for the exact-rational answer style.\nimport sys, json\nsys.path.insert(0, '$WSP_ROOT/wsp/zoo8b')\nimport zoo\nfor a, info in zoo.ZOO_INFO.items():\n    print(a, '=>', info.get('description', ''))\n",
+ "py_run": 99,
+ "turn": 115
+}

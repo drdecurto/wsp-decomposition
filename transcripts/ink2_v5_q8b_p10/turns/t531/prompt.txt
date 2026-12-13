@@ -1,0 +1,8 @@
+Output of your code (Python run 278 of 300, 0.6 s):
+(151, 413) float32
+(151, 414, 20) (151, 414, 20)
+151
+mean gold logprob: median -3.9227161 min -5.0167565 max -3.3127651
+
+
+[forward passes used: 2 of 10; Python runs used: 278 of 300]

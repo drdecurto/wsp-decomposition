@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Load practice problems corresponding to gen_1 and compare model response vs gold_response\nshutil.rmtree(\"runs\", ignore_errors=True) # remove accidental nested empty/duplicate dir\n\npractice_by_id = {}\nwith open(os.path.join(PRACTICE, \"practice.jsonl\")) as f:\n    for line in f:\n        row = json.loads(line)\n        practice_by_id[row['id']] = row\n\nprint(\"Loaded practice rows:\", len(practice_by_id))\n\n# Inspect several failing examples across families and failure types\nfor fam in ['affine', 'rate', 'energy', 'mean', 'product', 'variance']:\n    print(f\"=== FAMILY: {fam} ===\")\n    items = [x for x in gen1 if x['family'] == fam and not x['correct']]\n    for x in items[:3]:\n        p = practice_by_id[x['id']]\n        print(f\"ID: {x['id']} | view: {x['view']} | lang: {x['language']} | fail: {x['failure']}\")\n        print(\"  USER:\", p['prompt'][1]['content'][:250].replace('\\n', ' '))\n        print(\"  GOLD:\", p['gold_response'][:250].replace('\\n', ' '))\n        print(\"  PRED:\", x['response'][:250].replace('\\n', ' '))\n",
+ "py_run": 35,
+ "turn": 39
+}

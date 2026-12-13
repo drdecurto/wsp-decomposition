@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "{'mean': 73, 'energy': 71, 'variance': 67, 'affine': 47, 'product': 34, 'rate': 32} {'distractor': 50, 'paraphrase': 49, 'base': 48, 'context_academic': 46, 'context_business': 45, 'counterfactual': 45, 'expansion': 41}\n--- energy context_academic de\nMODEL ans: {'hours': '115.2'}\nGOLD  ans: {'hours': '2688/29'}\n--- energy context_business pt\nMODEL ans: {'hours': 37.2}\nGOLD  ans: {'hours': '12288/41'}\n--- mean context_business de\nMODEL ans: {'mean': '264'}\nGOLD  ans: {'mean': '11376/23'}\n--- energy base es\nMODEL ans: {'hours': '300'}\nGOLD  ans: {'hours': '7920/17'}\n",
+ "seconds": 0.6
+}

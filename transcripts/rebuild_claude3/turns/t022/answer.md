@@ -1,0 +1,1 @@
+The two N1 activations also suggest that the detector means in the report were averaged over a generated-answer sample, not the gold-answer prefixes alone. I’ll therefore calibrate N1 from the measured instruction shift itself, using the report’s unit-gate construction and stated strength 2, rather than scaling it to force the published averages.

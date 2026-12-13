@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# H: build items file (gold completions) for teacher-forced adapter scoring, O(n)\nWORK='$WSP_ROOT/wsp/runs/q27_zoo_v5/work'\nimport json\ndata_by_id={json.loads(l)['id']:json.loads(l) for l in open('$WSP_ROOT/wsp/practice_v2/practice.jsonl')}\ngmap=defaultdict(list)\nfor r in data:\n    if r['split']=='practice': gmap[r['group_id']].append(r)\n# round-robin: take rows one-by-one from each group until 1024\norder=list(gmap.keys())\nseen=set()\nsel=[]\ni=0\nwhile len(sel)<1024:\n    g=order[i%len(order)]\n    for r in gmap[g]:\n        if r['id'] not in seen:\n            seen.add(r['id']); sel.append(r)\n            break\n    i+=1\n    if i> len(order)*20: break\nprint('practice sel', len(sel))\nprint(Counter(r['view'] for r in sel))\ntcgroups=list(set(r['group_id'] for r in tc))\nfor g in tcgroups:\n    r=[x for x in tc if x['group_id']==g][0]\n    sel.append(r)\nprint('total items', len(sel))\nitems=[{'id':r['id'],'completion':'gold','split':r['split']} for r in sel]\njson.dump(items, open(WORK+'/tf_items.json','w'))\nprint('wrote tf_items.json', len(items))\n",
+ "py_run": 14,
+ "turn": 16
+}

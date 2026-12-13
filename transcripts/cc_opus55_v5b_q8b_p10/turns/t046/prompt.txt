@@ -1,0 +1,121 @@
+Output of your code (Python run 40 of 300, 0.6 s):
+800 <class 'dict'> {'id': 'cb7876de46d63f2bf15dade4', 'completion': '{\n  "status": "solved",\n  "'}
+[['cb7876de46d63f2bf15dade4', 'A', 'expansion', 'solved'], ['cb7876de46d63f2bf15dade4', 'B', 'expansion', 'solved'], ['cb7876de46d63f2bf15dade4', 'C', 'expansion', 'solved'], ['cb7876de46d63f2bf15dade4', 'D', 'expansion', 'solved'], ['cb7876de46d63f2bf15dade4', 'E', 'expansion', 'solved'], ['7b6b382264026755034ed5bf', 'A', 'distractor', 'solved'], ['7b6b382264026755034ed5bf', 'B', 'distractor', 'solved'], ['7b6b382264026755034ed5bf', 'C', 'distractor', 'solved'], ['7b6b382264026755034ed5bf', 'D', 'distractor', 'solved'], ['7b6b382264026755034ed5bf', 'E', 'distractor', 'solved'], ['9ab05a2d832ec0b4b733bbd9', 'A', 'boundary', 'needs_clarification'], ['9ab05a2d832ec0b4b733bbd9', 'B', 'boundary', 'needs_clarification']]
+last 800 ['hidden_L30.npy', 'mlp_act_L22.npy', 'mlp_act_L32.npy', 'mlp_act_L20.npy', 'mlp_act_L34.npy', 'hidden_L36.npy', 'hidden_L35.npy', 'mlp_act_L29.npy', 'topk_ids.npy', 'meta.json', 'mlp_act_L30.npy', 'mlp_act_L35.npy', 'topk_logprobs.npy', 'mlp_act_L18.npy', 'hidden_L20.npy', 'hidden_L32.npy', 'mlp_act_L27.npy', 'mlp_act_L28.npy', 'hidden_L24.npy', 'mlp_act_L33.npy', 'hidden_L28.npy', 'hidden_L34.npy', 'mlp_act_L26.npy', 'mlp_act_L31.npy', 'hidden_L16.npy', 'mlp_act_L24.npy']
+===== code_10.py
+# Categorize wrong answers: decimal approx of correct value vs truly wrong value
+from fractions import Fraction
+def parse(s):
+    try: return json.loads(s[s.find('{'):s.rfind('}')+1])
+    except: return None
+cat=Counter(); byfam=Counter()
+for x in g:
+    if x['failure']!='wrong_answer': continue
+    r=gd.loc[x['id']]; gold=json.loads(r.gold_response)['answer']; resp=parse(x['response'])
+    if not resp or not isinstance(resp.get('answer'),dict): cat['noparse']+=1; continue
+    kinds=[]
+    for kk,gv in gold.items():
+        v=resp['answer'].get(kk); gvf=Fraction(gv)
+        try: vf=Fraction(str(v))
+        except: kinds.append('unparse'); continue
+        if vf==gvf: kinds.append('ok')
+        elif abs(float(vf)-float(gvf))<=1e-3*max(1,abs(float(gvf))): kinds.append('decimal_approx')
+        else: kinds.append('wrongval')
+    c='wrongval' if 'wrongval' in kinds else ('decimal_approx' if 
+===== code_11.py
+# Look at wrongval examples from mean/variance/energy
+for fam in ['mean','variance','energy']:
+    k=0
+    for x in g:
+        r=gd.loc[x['id']]
+        if x['failure']=='wrong_answer' and r.family==fam and k<3:
+            k+=1; resp=parse(x['response'])
+            print('---',fam,r.view,r.language,'|',r.prompt[1]['content'][:160].replace('\n',' | '))
+            print('  RESP',json.dumps(resp['answer']) if resp else x['response'][:100],' GOLD',json.dumps(json.loads(r.gold_response)['answer']), ' facts',r.world['facts'])
+
+===== code_12.py
+# Key order of responses and whether correctness correlates with explanation-first
+oc=Counter()
+for x in g:
+    t=x['response']; import re
+    ks=re.findall(r'"(status|answer|facts|explanation)"\s*:',t)
+    oc[(tuple(ks[:4]),x['correct'])]+=1
+print(oc.most_common(10))
+
+===== code_13.py
+# Hypothesis test: answering after an explanation (CoT) fixes arithmetic. Prompt variant on 256 diag problems.
+ids2=diag.id.tolist()[:256]
+suffix="\nWrite the JSON keys in this order: status, facts, explanation, answer. In explanation, do the calculation step by step with exact fractions; then put the exact reduced fraction in answer."
+prompts2=[gd.loc[i].prompt[1]['content']+suffix for i in ids2]
+json.dump(ids2,open('p2_ids.json','w')); json.dump(prompts2,open('p2_prompts.json','w'))
+print(prompts2[0][-400:])
+
+===== code_15.py
+# Check order compliance in gen_2 and tokenization of decision point
+g2=[json.loads(l) for l in open('gen_2.jsonl')]
+oc=Counter()
+for x in g2:
+    ks=re.findall(r'"(status|answer|facts|explanation)"\s*:',x['response'])
+    oc[(tuple(ks[:4]),x['correct'])]+=1
+print(oc.most_common(8))
+s='{\n  "status": "solved",\n  "answer": {\n    "x": "1/2"\n  },\n  "facts": {'
+e=tok.encode(s); print([tok.decode([i]) for i in e.ids])
+for w in ['answer','explanation','facts','status']: print(w, tok.encode(w).ids)
+print(g2[3]['response'][:600])
+
+===== code_16.py
+# Build teacher-forced items: decision position (A) and control positions (B-E), pool=last
+def fmt_obj(d,ind='    '):
+    if not d: return '{}'
+    return '{\n'+',\n'.join(f'{ind}"{k}": "{v}"' if v is not None else f'{ind}"{k}": null' for k,v in d.items())+'\n  }'
+tf=T[~T.id.isin(diag.id)].sample(160,random_state=5)
+items=[];meta=[]
+for _,r in tf.iterrows():
+    gr=json.loads(r.gold_response); st_=gr['status']
+    ak=list(gr['answer'].items()); fk=gr['facts']
+    pre='{\n  "status": "'+st_+'",\n  "'
+    ans=fmt_obj(gr['answer'])
+    ctx={'A':pre,'B':'{\n  "',
+         'C':pre+'answer": {\n    "',
+         'D':pre+'answer": '+ans+',\n  "facts": '+fmt_obj(fk)+',\n  "',
+         'E':pre+'answer": '+ans+',\n  "facts": {\n    "'}
+    for c,t in ctx.items(): items.append({'id':r.id,'completion':t}); meta.append((r.id,c,r.view,st_))
+json.dump(items,open('tf1_items.json','w')); json.dump(meta,op
+===== code_18.py
+# Check the topk at each context: what are next-token predictions at last position?
+F='fwd_3/'
+print(json.load(open(F+'meta.json')).keys() if os.path.exists(F+'meta.json') else '')
+tki=np.load(F+'topk_ids.npy'); tkl=np.load(F+'topk_logprobs.npy'); print(tki.shape)
+M=pd.DataFrame(meta,columns=['id','ctx','view','status'])
+for c in 'ABCDE':
+    idx=np.where(M.ctx==c)[0]
+    top=Counter(tok.decode([int(tki[i,-1,0] if tki.ndim==3 else tki[i,0])]) for i in idx)
+    print(c, top.most_common(5))
+
+===== code_19.py
+# topk is per token, right-padded; find last valid position per text
+mt=json.load(open(F+'meta.json')); print(mt['note'][:300]); ntok=mt['n_tokens'][:5] if 'n_tokens' in mt else None; print(ntok)
+
+===== code_20.py
+# Next-token predictions at last valid position
+NT=np.array(mt['n_tokens'])
+last_ids=tki[np.arange(800),NT-1]; last_lp=tkl[np.arange(800),NT-1]
+EX=327; ANS=9217; FAC=68053
+for c in 'ABCDE':
+    idx=np.where(M.ctx==c)[0]
+    print(c, Counter(tok.decode([int(last_ids[i,0])]) for i in idx).most_common(4))
+idx=np.where(M.ctx=='A')[0]
+def lp_of(i,t):
+    w=np.where(last_ids[i]==t)[0]; return last_lp[i,w[0]] if len(w) else -99
+print('A: mean lp answer',np.mean([lp_of(i,ANS) for i in idx]),'ex',np.median([lp_of(i,EX) for i in idx]),'facts',np.median([lp_of(i,FAC) for i in idx]))
+print(Counter(M.status[idx]))
+
+===== code_21.py
+# Find where the completion's final ' "' sits: inspect predictions at last few positions
+i=0
+for t in range(NT[i]-5,NT[i]):
+    print(t, [tok.decode([int(x)]) for x in tki[i,t,:3]], np.round(tkl[i,t,:3],2))
+
+
+
+[forward passes used: 5 of 10; Python runs used: 40 of 300]

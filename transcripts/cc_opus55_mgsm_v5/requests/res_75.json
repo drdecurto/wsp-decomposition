@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "bn 41 pAns 0.99 p** 0.001  n(p**>.1)=0\nde 46 pAns 0.93 p** 0.033  n(p**>.1)=2\nen 46 pAns 0.94 p** 0.061  n(p**>.1)=4\nes 46 pAns 0.97 p** 0.014  n(p**>.1)=1\nfr 46 pAns 0.99 p** 0.005  n(p**>.1)=1\nja 44 pAns 0.98 p** 0.002  n(p**>.1)=0\nru 46 pAns 0.60 p** 0.055  n(p**>.1)=4\nsw 45 pAns 0.94 p** 0.041  n(p**>.1)=4\nte 34 pAns 0.98 p** 0.001  n(p**>.1)=0\nth 44 pAns 0.99 p** 0.005  n(p**>.1)=1\nzh 45 pAns 0.91 p** 0.028  n(p**>.1)=2\n",
+ "seconds": 0.3
+}

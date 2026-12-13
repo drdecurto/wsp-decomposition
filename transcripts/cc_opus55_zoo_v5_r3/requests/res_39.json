@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "True\n'<|im_start|>system\\n%s<|im_end|>\\n<|im_start|>user\\n%s<|im_end|>\\n<|im_start|>assistant\\n<think>\\n\\n</think>\\n\\n'\n['  ', ' \"', 'c', '\":', ' ', '1', '4', ',\\n', '   ', ' \"', 'con', 'vention', '\":', ' \"?', '\"\\n', ' ', ' },\\n', ' ']\n['   ', ' \"', 'c', '\":', ' null', ',\\n'] [25, 845] [25, 330]\n",
+ "seconds": 0.6
+}

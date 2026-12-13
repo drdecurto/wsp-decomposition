@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Reconstruct: mined_per_tensor, fwd_3/fwd_4 meta+summary, gen_2 summary, current edit delta norms per tensor.\nimport os, json, numpy as np, torch\nWORK = \"$WSP_ROOT/wsp/runs/q27_zoo_v5/work\"\ndef jload(n): return json.load(open(os.path.join(WORK,n)))\nprint(\"== mined_per_tensor ==\")\nm = jload(\"mined_per_tensor.json\")\nprint(type(m).__name__, len(m) if hasattr(m,'__len__') else '')\nprint(str(m)[:600]); print()\nfor d in [\"fwd_3\",\"fwd_4\"]:\n    p = os.path.join(WORK,d)\n    print(\"==\",d,\"files==\", sorted(os.listdir(p)))\n    meta = jload(d+\"/meta.json\")\n    print(\"meta:\", json.dumps(meta)[:600]); print()\n# gen_2 summary\nprint(\"== gen_2 summary (first 2 lines) ==\")\nfor fn in [\"gen_2_original.jsonl\",\"gen_2_edited.jsonl\"]:\n    lines = open(os.path.join(WORK,fn)).read().splitlines()\n    print(fn, \"n=\",len(lines))\n    if lines: print(json.dumps(json.loads(lines[0]))[:400])\n",
+ "py_run": 27,
+ "turn": 33
+}

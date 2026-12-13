@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "--- $WSP_ROOT True\nerr this path is outside the files of the task: $WSP_ROOT\n--- $WSP_ROOT/wsp True\nerr this path is outside the files of the task: $WSP_ROOT/wsp\n--- $WSP_ROOT/runs True\nerr this path is outside the files of the task: $WSP_ROOT/runs\n",
+ "seconds": 0.6
+}

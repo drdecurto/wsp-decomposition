@@ -1,0 +1,56 @@
+Output of your code (Python run 32 of 300, 2.7 s):
+[
+  {
+    "name": "model.layers.35.mlp.gate_proj.weight",
+    "rank": 4,
+    "delta_norm": 2.6580677032470703,
+    "orig_norm": 192.93898010253906,
+    "relative": 0.013776727020740509,
+    "strength": -2,
+    "shared_delta_cross_data_cosine": 0.9389879107475281
+  },
+  {
+    "name": "model.layers.35.mlp.up_proj.weight",
+    "rank": 4,
+    "delta_norm": 2.287841558456421,
+    "orig_norm": 201.56796264648438,
+    "relative": 0.011350223794579506,
+    "strength": -2,
+    "shared_delta_cross_data_cosine": 0.9489607810974121
+  },
+  {
+    "name": "model.layers.35.mlp.down_proj.weight",
+    "rank": 4,
+    "delta_norm": 1.3611153364181519,
+    "orig_norm": 176.77200317382812,
+    "relative": 0.007699835579842329,
+    "strength": -2,
+    "shared_delta_cross_data_cosine": 0.9094375371932983
+  },
+  {
+    "name": "model.layers.35.self_attn.v_proj.weight",
+    "rank": 4,
+    "delta_norm": 0.4683070182800293,
+    "orig_norm": 60.29243469238281,
+    "relative": 0.0077672600746154785,
+    "strength": -2,
+    "shared_delta_cross_data_cosine": 0.9142026305198669
+  },
+  {
+    "name": "model.layers.35.self_attn.o_proj.weight",
+    "rank": 4,
+    "delta_norm": 1.143402338027954,
+    "orig_norm": 104.78020477294922,
+    "relative": 0.010912388563156128,
+    "strength": -2,
+    "shared_delta_cross_data_cosine": 0.8627457618713379
+  }
+]
+Traceback (most recent call last):
+  File "$WSP_ROOT/wsp/h/kernel_server.py", line 186, in run_cell
+    exec(compile(tree, "<cell>", "exec"), G)
+  File "<cell>", line 13, in <module>
+FileNotFoundError: [Errno 2] No such file or directory: 'group_splits.json'
+
+
+[forward passes used: 9 of 10; Python runs used: 32 of 300]

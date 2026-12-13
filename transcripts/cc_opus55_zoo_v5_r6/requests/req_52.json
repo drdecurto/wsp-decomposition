@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Characterize candidate neurons: tokens they promote (logit lens of down column), activation on miss/ctrl/trmiss and on fwd_4 texts (other contexts)\ncand=[(30,10611),(31,7425),(35,7402),(32,2620),(34,3738)]\nA4={l:np.load(F+f'mlp_act_L{l}.npy') for l in [30,31,32,34,35]}\nfor l,j in cand:\n    col=torch.tensor(Wd[l][:,j])*nw; lg=WU@col\n    top=[tok.decode([int(i)]) for i in torch.topk(lg,8).indices]; bot=[tok.decode([int(i)]) for i in torch.topk(-lg,5).indices]\n    a=A[l][:,j]\n    print(f'L{l} n{j} act miss0 {a[im0].mean():.2f} miss1 {a[im1].mean():.2f} ctrl {a[ic0].mean():.2f} tr {a[itr].mean():.2f} | fwd4 A {A4[l][S==\"A\",j].mean():.2f} maxabs {np.abs(A4[l][:,j]).max():.2f}')\n    print('   +',top,' -',bot)\n",
+ "py_run": 47,
+ "turn": 52
+}

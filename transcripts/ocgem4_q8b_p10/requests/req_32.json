@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Check current working directory and WORK path\nprint(\"cwd:\", os.getcwd())\nprint(\"WORK:\", WORK)\nprint(\"PRACTICE:\", PRACTICE)\nprint(\"MODEL:\", MODEL)\n",
+ "py_run": 31,
+ "turn": 35
+}

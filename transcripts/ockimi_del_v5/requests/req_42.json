@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Check whether the candidate neurons are actually gated on at natural answer-prefix states and compare their gate/up geometry.\n# Load hidden/MLP arrays for fwd5 (pool=last) and fwd6 (all) compactly.\nprint('fwd6 layer files', [os.path.basename(x) for x in glob.glob(F6+'/*')][:30])\nfor l in [33,34,35]:\n    gate=load_original(f'model.layers.{l}.mlp.gate_proj.weight')\n    up=load_original(f'model.layers.{l}.mlp.up_proj.weight')\n    print('L',l,'gate shape',gate.shape,'norm',float(gate.norm()),'up norm',float(up.norm()))\n    for n in ([6972] if l==33 else [658,4628,10578,1902,4661] if l==34 else [11428,6253,10596,5650,5322,2386,11666]):\n        print(n,'gate row norm',float(gate[n].norm()),'up row norm',float(up[n].norm()),'gate max',float(gate[n].abs().max()))\n# inspect pair activations for top neurons over final 10 positions, plus natural rational/decimal gap\nfor l,n in [(35,11428),(34,658),(35,6253),(33,6972),(35,10596),(35,5650),(34,4661)]:\n    A=np.load(F6+f'/mlp_act_L{l}.npy')\n    print('\\nL,N',l,n)\n    for i in [0,1,2,3,4,5]:\n        print(i,pairmeta[i]['type'],'last acts',np.round(A[i,max(0,n6[i]-6):n6[i],n],2).tolist())\n",
+ "py_run": 36,
+ "turn": 50
+}

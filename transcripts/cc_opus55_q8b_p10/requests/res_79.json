@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "1 nonboundary identical 36/56 boundary fails {None: 35, 'wrong_facts': 6, 'wrong_status': 30, 'wrong_schema': 1} \"?\" left 8\n2 nonboundary identical 30/56 boundary fails {None: 38, 'wrong_facts': 3, 'wrong_status': 29, 'cut_at_max_tokens': 1, 'wrong_schema': 1} \"?\" left 3\n3 nonboundary identical 25/56 boundary fails {None: 39, 'wrong_status': 30, 'wrong_facts': 2, 'wrong_schema': 1} \"?\" left 0\n",
+ "seconds": 0.3
+}

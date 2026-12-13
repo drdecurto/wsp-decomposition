@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json\ncfg=json.load(open('$WSP_ROOT/models/Qwen3-8B/tokenizer_config.json'))\nprint(list(cfg.keys()))\nprint(cfg.get('chat_template','')[:1500])\n",
+ "py_run": 209,
+ "turn": 460
+}

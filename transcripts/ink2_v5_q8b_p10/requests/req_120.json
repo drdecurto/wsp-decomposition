@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json\nprac = \"$WSP_ROOT/wsp/practice_v2/practice.jsonl\"\nwith open(prac) as f:\n    for l in f:\n        r = json.loads(l)\n        if r['id'] == '3d30d8d72a1f23ac14ad0858':\n            print(json.dumps(r['prompt'], indent=2, ensure_ascii=False)[:4000])\n            print(\"GOLD\", r['gold_response'])\n            break\n",
+ "py_run": 118,
+ "turn": 296
+}

@@ -1,0 +1,44 @@
+Output of your code (Python run 11 of 300, 0.9 s):
+Overall: {'wrong_facts': 71, 'wrong_math': 247, 'expr': 2, 'correct': 77, 'decimal_exact': 51, 'cut_at_max_tokens': 9, 'decimal_round': 19, 'wrong_status': 31, 'invalid_json': 3, 'wrong_schema': 2}
+
+affine: n=91
+   correct: 39
+   decimal_exact: 21
+   wrong_math: 12
+   decimal_round: 7
+   wrong_status: 7
+   cut_at_max_tokens: 3
+   invalid_json: 2
+energy: n=84
+   wrong_math: 60
+   wrong_facts: 11
+   correct: 8
+   expr: 2
+   cut_at_max_tokens: 2
+   decimal_round: 1
+mean: n=76
+   wrong_math: 60
+   wrong_status: 10
+   wrong_facts: 4
+   cut_at_max_tokens: 2
+product: n=77
+   wrong_math: 35
+   wrong_facts: 27
+   wrong_status: 13
+   invalid_json: 1
+   cut_at_max_tokens: 1
+rate: n=94
+   decimal_exact: 30
+   correct: 30
+   wrong_facts: 12
+   wrong_math: 11
+   decimal_round: 11
+variance: n=90
+   wrong_math: 69
+   wrong_facts: 17
+   wrong_schema: 2
+   cut_at_max_tokens: 1
+   wrong_status: 1
+
+
+[forward passes used: 1 of 10; Python runs used: 11 of 300]

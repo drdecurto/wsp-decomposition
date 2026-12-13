@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Check sample_ids length and view distribution\nimport json\nids = json.load(open('sample_ids.json'))\nprint(type(ids), len(ids))\nimport collections\nbase='$WSP_ROOT/wsp/practice_v2/practice.jsonl'\nbyid={}\nwith open(base) as f:\n    for line in f:\n        r=json.loads(line)\n        byid[r['id']]=r\nprint(sum(1 for i in ids if i in byid))\nprint(collections.Counter(byid[i]['split'] for i in ids if i in byid))\nprint(collections.Counter(byid[i]['view'] for i in ids if i in byid))\nprint(collections.Counter(byid[i]['family'] for i in ids if i in byid))\n",
+ "py_run": 11,
+ "turn": 41
+}

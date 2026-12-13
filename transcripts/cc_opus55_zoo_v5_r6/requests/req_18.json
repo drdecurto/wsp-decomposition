@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# fix: correct field type\nprint(type(g1[0]['correct']))\nbase_acc=np.mean([bool(x['correct']) for x in g1 if x['id'] in set(s128)]); print(base_acc, np.mean([bool(x['correct']) for x in g1]))\n",
+ "py_run": 17,
+ "turn": 18
+}

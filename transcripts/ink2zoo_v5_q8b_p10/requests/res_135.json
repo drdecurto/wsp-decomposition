@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "RLIMIT_AS (236223201280, 236223201280)\nRLIMIT_DATA (-1, -1)\nRLIMIT_FSIZE (-1, -1)\nRLIMIT_MEMLOCK (-1, -1)\nVmPeak:\t230686688 kB\nVmSize:\t230582660 kB\nVmHWM:\t28466048 kB\nVmRSS:\t28090356 kB\n",
+ "seconds": 0.3
+}

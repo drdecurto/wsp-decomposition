@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Within affine+rate (where format is the bottleneck): probe separability per layer and top neurons (lang x fam demeaned)\nfrom sklearn.linear_model import LogisticRegression\nfrom sklearn.model_selection import cross_val_score\nsel=D.fam.isin(['affine','rate']).values\ncs=cell[sel]; ys=y[sel]\ndef wcs(X):\n    X=X.copy()\n    for c in np.unique(cs): s=cs==c; X[s]-=X[s].mean(0)\n    return X\nfor L in [16,20,24,28,30,32,34,36]:\n    H=np.load(F6+f'hidden_L{L}.npy')[sel]\n    Hs=H/np.linalg.norm(H,axis=1,keepdims=True)\n    a=cross_val_score(LogisticRegression(C=0.1,max_iter=2000),Hs,ys,cv=5,scoring='roc_auc').mean()\n    b=cross_val_score(LogisticRegression(C=0.1,max_iter=2000),wcs(Hs),ys,cv=5,scoring='roc_auc').mean()\n    print(L,round(a,3),round(b,3))\ncand2=[]\nfor L,X in ACT.items():\n    Xw=wcs(X[sel]); \n    d=Xw[ys==1].mean(0)-Xw[ys==0].mean(0); t=d/(Xw.std(0)+1e-3)\n    for j in np.argsort(-np.abs(d*t))[:3]: cand2.append((L,int(j),round(float(t[j]),2),round(float(d[j]),2),round(float(X[sel][:,j].mean()),2)))\ncand2.sort(key=lambda c:-abs(c[3]*c[2])); print(cand2[:15])\n",
+ "py_run": 73,
+ "turn": 80
+}

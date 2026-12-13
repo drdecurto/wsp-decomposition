@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "different_str 18\ndifferent_value 17\nnull_vs_? 11\nnull_vs_?+type_diff_same_value 5\ndifferent_value+type_diff_same_value 3\ndifferent_str+different_value 2\ndifferent_value+null_vs_other+type_diff_same_value+val_vs_null 1\nkey_mismatch 1\n",
+ "seconds": 0.6
+}

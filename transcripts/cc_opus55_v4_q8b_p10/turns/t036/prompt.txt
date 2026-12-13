@@ -1,0 +1,10 @@
+Output of your code (Python run 32 of 300, 0.6 s):
+512 ['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens', 'response']
+['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens', 'response']
+correct {False: 432, True: 80}
+failure {'wrong_answer': 324, 'wrong_facts': 68, 'wrong_status': 28, 'cut_at_max_tokens': 9, 'invalid_json': 3}
+<class 'list'> [['617ae0bf4ec904dfef026efd', 'plain'], ['617ae0bf4ec904dfef026efd', 'instr']]
+['hidden_L8.npy', 'hidden_L30.npy', 'hidden_L4.npy', 'mlp_act_L20.npy', 'hidden_L36.npy', 'hidden_L22.npy', 'topk_ids.npy', 'token_logprobs.npy', 'meta.json', 'topk_logprobs.npy', 'mlp_act_L16.npy', 'hidden_L20.npy', 'hidden_L32.npy', 'hidden_L26.npy', 'mlp_act_L28.npy', 'hidden_L24.npy', 'hidden_L28.npy', 'hidden_L12.npy', 'mlp_act_L12.npy', 'hidden_L16.npy', 'hidden_L14.npy', 'hidden_L18.npy', 'mlp_act_L24.npy']
+
+
+[forward passes used: 2 of 10; Python runs used: 32 of 300]

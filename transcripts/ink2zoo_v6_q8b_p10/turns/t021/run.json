@@ -1,0 +1,16 @@
+{
+ "programmer": "tinker:thinkingmachines/Inkling-2-Small",
+ "usage": {
+  "prompt_tokens": 17445,
+  "completion_tokens": 505,
+  "total_tokens": 17950,
+  "prompt_tokens_details": {
+   "cached_tokens": 15744
+  },
+  "reasoning_chars": 710
+ },
+ "stop_reason": "stop",
+ "seconds": 18.3,
+ "conv": 1,
+ "time": "Sun Nov  8 16:27:30 2026"
+}

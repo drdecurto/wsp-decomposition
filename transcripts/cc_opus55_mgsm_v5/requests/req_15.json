@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: topk is per token; take last valid position per text.\nvalid=~np.isnan(tlp[:,:,0]); lastpos=valid.sum(1)-1\ndef p(i,t):\n    j=lastpos[i]; m=tid[i,j]==t; return float(np.exp(tlp[i,j][m]).sum())\nfor t,n in [(16141,'pA'),(59527,'pOt'),(334,'pB')]: M[n]=[p(i,t) for i in range(len(M))]\nprint(M.groupby(['lang','kind'])[['pA','pOt','pB']].mean().round(3).to_string())\nprint(M.groupby('lang')[['pA','pOt','pB']].mean().round(3).T.to_string())\n",
+ "py_run": 13,
+ "turn": 15
+}

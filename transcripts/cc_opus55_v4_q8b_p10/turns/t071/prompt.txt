@@ -1,0 +1,98 @@
+Forward pass 5 of 10 finished (65.6 s). Summary:
+{
+ "type": "generate",
+ "pass": 5,
+ "edited_tensors": [
+  "model.layers.30.mlp.down_proj.weight"
+ ],
+ "original": {
+  "n": 512,
+  "accuracy": 0.1523,
+  "standard_error": 0.0159,
+  "by_language": {
+   "ar": 0.083,
+   "ca": 0.131,
+   "de": 0.0,
+   "en": 0.3,
+   "es": 0.032,
+   "eu": 0.128,
+   "fr": 0.179,
+   "it": 0.146,
+   "lb": 0.1,
+   "pt": 0.0,
+   "ru": 0.1,
+   "zh-cn": 0.375,
+   "zh-tw": 0.246
+  },
+  "by_view": {
+   "base": 0.172,
+   "boundary": 0.159,
+   "context_academic": 0.172,
+   "context_business": 0.154,
+   "counterfactual": 0.078,
+   "distractor": 0.172,
+   "expansion": 0.156,
+   "paraphrase": 0.156
+  },
+  "mean_completion_tokens": 177.7,
+  "share_cut_at_max_tokens": 0.0254,
+  "failures": {
+   "wrong_answer": 318,
+   "wrong_status": 33,
+   "wrong_facts": 66,
+   "cut_at_max_tokens": 13,
+   "invalid_json": 4
+  },
+  "file": "$WSP_ROOT/wsp/runs/cc_opus55_v4_q8b_p10/work/gen_5_original.jsonl"
+ },
+ "edited": {
+  "n": 512,
+  "accuracy": 0.1758,
+  "standard_error": 0.0168,
+  "by_language": {
+   "ar": 0.125,
+   "ca": 0.131,
+   "de": 0.0,
+   "en": 0.3,
+   "es": 0.032,
+   "eu": 0.179,
+   "fr": 0.205,
+   "it": 0.167,
+   "lb": 0.117,
+   "pt": 0.0,
+   "ru": 0.157,
+   "zh-cn": 0.438,
+   "zh-tw": 0.261
+  },
+  "by_view": {
+   "base": 0.172,
+   "boundary": 0.333,
+   "context_academic": 0.172,
+   "context_business": 0.154,
+   "counterfactual": 0.094,
+   "distractor": 0.172,
+   "expansion": 0.156,
+   "paraphrase": 0.156
+  },
+  "mean_completion_tokens": 178.6,
+  "share_cut_at_max_tokens": 0.0273,
+  "failures": {
+   "wrong_answer": 315,
+   "wrong_status": 32,
+   "wrong_facts": 55,
+   "cut_at_max_tokens": 14,
+   "invalid_json": 4,
+   "wrong_schema": 2
+  },
+  "file": "$WSP_ROOT/wsp/runs/cc_opus55_v4_q8b_p10/work/gen_5_edited.jsonl"
+ },
+ "paired": {
+  "n": 512,
+  "difference_edited_minus_original": 0.0234,
+  "standard_error": 0.0067,
+  "wrong_to_right": 12,
+  "right_to_wrong": 0
+ }
+}
+
+[forward passes used: 5 of 10; Python runs used: 64 of 300]

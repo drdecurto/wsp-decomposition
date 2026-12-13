@@ -1,0 +1,25 @@
+Output of your code (Python run 63 of 300, 0.3 s):
+Sample wrong_facts (top 20):
+  [3] rate     | boundary         | GOLD: {'distance_km': None, 'duration_h': '44'} | PRED: {'distance_km': '?', 'duration_h': '44'}
+  [2] product  | expansion        | GOLD: {'domain': 'nonnegative', 'total': '913'} | PRED: {'total': 'x+y=913', 'domain': 'nonnegative'}
+  [2] energy   | boundary         | GOLD: {'capacity_wh': None, 'efficiency': '4/5', 'watts': '32'} | PRED: {'capacity_wh': '?', 'watts': '32', 'efficiency': '4/5'}
+  [2] variance | boundary         | GOLD: {'a': '1816', 'b': '45', 'c': '42', 'convention': None} | PRED: {'a': '1816', 'b': '45', 'c': '42', 'convention': '?'}
+  [2] variance | boundary         | GOLD: {'a': '315', 'b': '12', 'c': '54', 'convention': None} | PRED: {'a': 315, 'b': 12, 'c': 54, 'convention': '?'}
+  [1] product  | base             | GOLD: {'domain': 'nonnegative', 'total': '1190'} | PRED: {'total': 'x + y = 1190', 'domain': 'nonnegative'}
+  [1] product  | base             | GOLD: {'domain': 'nonnegative', 'total': '1334'} | PRED: {'total': 'Maximiere x*x*y unter der Nebenbedingung x+y=1334 mit x,y >= 0.', 'domain': 'nonnegative'}
+  [1] product  | base             | GOLD: {'domain': 'nonnegative', 'total': '1023'} | PRED: {'total': 'x + y = 1023', 'domain': 'nonnegative'}
+  [1] product  | base             | GOLD: {'domain': 'nonnegative', 'total': '1137'} | PRED: {'total': 'x + y = 1137', 'domain': 'nonnegative'}
+  [1] product  | base             | GOLD: {'domain': 'nonnegative', 'total': '1623'} | PRED: {'total': '2', 'domain': 'nonnegative'}
+  [1] product  | base             | GOLD: {'domain': 'nonnegative', 'total': '492'} | PRED: {'total': '1', 'domain': 'real'}
+  [1] product  | base             | GOLD: {'domain': 'nonnegative', 'total': '1832'} | PRED: {'total': 'x + y = 1832', 'domain': 'nonnegative'}
+  [1] product  | base             | GOLD: {'domain': 'nonnegative', 'total': '1334'} | PRED: {'total': 'x+y=1334', 'domain': 'nonnegative'}
+  [1] product  | paraphrase       | GOLD: {'domain': 'nonnegative', 'total': '1023'} | PRED: {'total': 'x + y = 1023', 'domain': 'nonnegative'}
+  [1] product  | paraphrase       | GOLD: {'domain': 'nonnegative', 'total': '1878'} | PRED: {'total': 'Maximiere x*x*y unter der Nebenbedingung x + y = 1878 mit x, y >= 0.', 'domain': 'nonnegative'}
+  [1] product  | paraphrase       | GOLD: {'domain': 'nonnegative', 'total': '46'} | PRED: {'total': '23+23', 'domain': 'nonnegative'}
+  [1] variance | paraphrase       | GOLD: {'a': '1327', 'b': '4', 'c': '14', 'convention': 'population'} | PRED: {'a': [1327, 4, 14], 'b': 3, 'c': 166666.6666666667, 'convention': 'population'}
+  [1] product  | paraphrase       | GOLD: {'domain': 'nonnegative', 'total': '1190'} | PRED: {'total': 'x + y = 1190', 'domain': 'nonnegative'}
+  [1] product  | distractor       | GOLD: {'domain': 'nonnegative', 'total': '46'} | PRED: {'total': 'x*x*y', 'domain': 'nonnegative'}
+  [1] product  | distractor       | GOLD: {'domain': 'nonnegative', 'total': '320'} | PRED: {'total': 'Maximiere x*x*y unter der Nebenbedingung x+y=320 mit x,y >= 0.', 'domain': 'nonnegative'}
+
+
+[forward passes used: 1 of 10; Python runs used: 63 of 300]

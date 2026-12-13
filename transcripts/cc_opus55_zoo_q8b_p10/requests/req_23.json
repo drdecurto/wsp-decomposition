@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Check how responses start and tokenization of the decision prefix\nprint(G1.response.str[:12].value_counts().head(5))\nprint(G2.response.str[:16].value_counts().head(5))\nfor s in ['{\\n  \"status\"','{\\n  \"explanation\"','\"explanation\"','{\"']:\n    e=tok.encode(s,add_special_tokens=False); print(repr(s),e.ids,e.tokens)\n",
+ "py_run": 21,
+ "turn": 23
+}

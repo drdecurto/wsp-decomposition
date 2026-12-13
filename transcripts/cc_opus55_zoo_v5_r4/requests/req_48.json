@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# hypothesis: remaining invalid/schema/cut failures at s1 have a nameable cause (key order variant, brace after number, loops)\nimport shutil\nos.makedirs('best_3',exist_ok=True)\nfor fn in os.listdir('edited'): shutil.copy(os.path.join('edited',fn),'best_3')\nwith open('notes.md','a') as f:\n    f.write(\"- EDIT#3 = consensus x4 on 7 tensors (22/29/30/34/35 gate, 30/35 o_proj; dropped 35 q_proj) + rank-1 down_proj[35] fix (k=ridge-LDA key lam0.1 on mlp_act35 at pos after '\\\"}}', V=g*(U_eos-U_}) scaled 20 nats; rel 0.52%). saved best_3/\\n- PASS4 sweep on sweep_ids (rel strengths): 0.5->0.141, 0.75->0.141, 1->0.227 (orig 0.141) paired +0.086+-0.031 (14 w->r, 3 r->w); invalid_json 3 (was 50)\\n\")\ns1=L('gen_4_s1.jsonl')\nfor r in s1:\n    if r['failure'] in ('invalid_json','wrong_schema','cut_at_max_tokens'):\n        t=r['response']; print(r['failure'], r['completion_tokens'], keyorder(t), repr(t[-120:]))\n",
+ "py_run": 40,
+ "turn": 50
+}

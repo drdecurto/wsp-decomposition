@@ -1,0 +1,17 @@
+Output of your code (Python run 79 of 300, 0.6 s):
+gen_4_original.jsonl 110 15 Counter({'wrong_answer': 70, 'wrong_facts': 16, None: 15, 'wrong_status': 6, 'cut_at_max_tokens': 2, 'invalid_json': 1}) Counter({'boundary': 19, 'expansion': 17, 'base': 16, 'context_academic': 12, 'counterfactual': 11, 'context_business': 11, 'paraphrase': 11, 'distractor': 7, 'units': 6})
+gen_5_original.jsonl 110 15 Counter({'wrong_answer': 70, 'wrong_facts': 16, None: 15, 'wrong_status': 6, 'cut_at_max_tokens': 3}) Counter({'boundary': 19, 'expansion': 17, 'base': 16, 'context_academic': 12, 'counterfactual': 11, 'context_business': 11, 'paraphrase': 11, 'distractor': 7, 'units': 6})
+gen_8_original.jsonl 128 12 Counter({'wrong_facts': 51, 'wrong_status': 37, 'wrong_answer': 27, None: 12, 'wrong_schema': 1}) Counter({'boundary': 96, 'distractor': 9, 'counterfactual': 5, 'context_business': 5, 'paraphrase': 5, 'base': 4, 'context_academic': 2, 'expansion': 2})
+gen_6_original.jsonl 2 0 Counter({'wrong_facts': 2}) Counter({'boundary': 2})
+gen_6_edited.jsonl 2 0 Counter({'wrong_facts': 2}) Counter({'boundary': 2})
+
+BASE FAILURES Counter({'wrong_answer': 296, 'wrong_facts': 83, None: 82, 'wrong_status': 35, 'cut_at_max_tokens': 15, 'invalid_json': 1})
+by view {'base': (67, 17, [('wrong_answer', 44), (None, 17), ('wrong_facts', 4)]), 'boundary': (83, 14, [('wrong_facts', 40), ('wrong_status', 29), (None, 14)]), 'context_academic': (46, 4, [('wrong_answer', 36), ('wrong_facts', 5), (None, 4)]), 'context_business': (55, 5, [('wrong_answer', 42), (None, 5), ('wrong_status', 5)]), 'counterfactual': (64, 12, [('wrong_answer', 42), (None, 12), ('wrong_facts', 8)]), 'distractor': (53, 9, [('wrong_answer', 37), (None, 9), ('wrong_facts', 4)]), 'expansion': (72, 15, [('wrong_answer', 49), (None, 15), ('cut_at_max_tokens', 4)]), 'paraphrase': (46, 6, [('wrong_answer', 33), (None, 6), ('wrong_facts', 5)]), 'units': (26, 0, [('wrong_answer', 13), ('wrong_facts', 11), ('cut_at_max_tokens', 2)])}
+Traceback (most recent call last):
+  File "$WSP_ROOT/wsp/h/kernel_server.py", line 160, in run_cell
+    exec(compile(tree, "<cell>", "exec"), G)
+  File "<cell>", line 9, in <module>
+KeyError: 'model.layers.35.mlp.down_proj.weight'
+
+
+[forward passes used: 8 of 10; Python runs used: 79 of 300]

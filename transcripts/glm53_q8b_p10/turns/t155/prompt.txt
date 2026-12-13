@@ -1,0 +1,27 @@
+Output of your code (Python run 94 of 300, 0.9 s):
+wrong_answer rows: 326
+cases where model gave wrong numeric value: 0
+cases where model failed to parse: 326
+
+--- family=variance view=expansion lang=ar
+model answer: {'variance': '16624.666666666666'}
+gold answer: {'variance': '58526'}
+
+--- family=affine view=context_business lang=ar
+model answer: {'x': '10311.666666666666'}
+gold answer: {'x': '30935/3'}
+
+--- family=variance view=base lang=fr
+model answer: {'variance': '113333.44444444444'}
+gold answer: {'variance': '3474398/9'}
+
+--- family=variance view=paraphrase lang=eu
+model answer: {'variance': 15603.666666666668}
+gold answer: {'variance': '301574/9'}
+
+--- family=energy view=distractor lang=it
+model answer: {'hours': '38.08'}
+gold answer: {'hours': '1888/25'}
+
+
+[forward passes used: 1 of 10; Python runs used: 94 of 300]

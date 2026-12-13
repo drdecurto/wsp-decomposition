@@ -1,0 +1,15 @@
+Output of your code (Python run 74 of 300, 2.4 s):
+L17: Sg0=0.444 Su0=0.392 Sd0=0.374 So0=0.309 | cos(Ug0,Uu0)=0.004 cos(Ug0,Vd0)=0.002 cos(Uu0,Vd0)=0.020 | cos(Vg0,Vu0)=0.625
+L22: Sg0=0.743 Su0=0.577 Sd0=0.380 So0=0.333 | cos(Ug0,Uu0)=0.002 cos(Ug0,Vd0)=0.004 cos(Uu0,Vd0)=0.018 | cos(Vg0,Vu0)=0.732
+L24: Sg0=0.622 Su0=0.558 Sd0=0.412 So0=0.349 | cos(Ug0,Uu0)=0.011 cos(Ug0,Vd0)=0.010 cos(Uu0,Vd0)=0.020 | cos(Vg0,Vu0)=0.734
+L27: Sg0=0.675 Su0=0.607 Sd0=0.339 So0=0.375 | cos(Ug0,Uu0)=0.014 cos(Ug0,Vd0)=0.005 cos(Uu0,Vd0)=0.013 | cos(Vg0,Vu0)=0.690
+L29: Sg0=0.762 Su0=0.586 Sd0=0.353 So0=0.195 | cos(Ug0,Uu0)=0.007 cos(Ug0,Vd0)=0.010 cos(Uu0,Vd0)=0.004 | cos(Vg0,Vu0)=0.694
+L30: Sg0=0.712 Su0=0.635 Sd0=0.419 So0=0.427 | cos(Ug0,Uu0)=0.000 cos(Ug0,Vd0)=0.005 cos(Uu0,Vd0)=0.002 | cos(Vg0,Vu0)=0.740
+L31: Sg0=0.530 Su0=0.521 Sd0=0.453 So0=0.250 | cos(Ug0,Uu0)=0.003 cos(Ug0,Vd0)=0.007 cos(Uu0,Vd0)=0.006 | cos(Vg0,Vu0)=0.644
+L32: Sg0=0.577 Su0=0.620 Sd0=0.324 So0=0.288 | cos(Ug0,Uu0)=0.013 cos(Ug0,Vd0)=0.002 cos(Uu0,Vd0)=0.005 | cos(Vg0,Vu0)=0.705
+L33: Sg0=0.473 Su0=0.507 Sd0=0.366 So0=0.287 | cos(Ug0,Uu0)=0.006 cos(Ug0,Vd0)=0.013 cos(Uu0,Vd0)=0.017 | cos(Vg0,Vu0)=0.651
+L34: Sg0=0.721 Su0=0.699 Sd0=0.403 So0=0.276 | cos(Ug0,Uu0)=0.009 cos(Ug0,Vd0)=0.009 cos(Uu0,Vd0)=0.017 | cos(Vg0,Vu0)=0.710
+L35: Sg0=0.811 Su0=0.725 Sd0=0.443 So0=0.389 | cos(Ug0,Uu0)=0.011 cos(Ug0,Vd0)=0.006 cos(Uu0,Vd0)=0.007 | cos(Vg0,Vu0)=0.743
+
+
+[forward passes used: 1 of 10; Python runs used: 74 of 300]

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Reconstruct state with absolute path\nW=WORK\nprint(sorted(os.listdir(W)))\nfor f in sorted(glob.glob(W+'/gen_*.jsonl')):\n    rows=[json.loads(l) for l in open(f)]\n    print(os.path.basename(f), len(rows), list(rows[0].keys())[:14])\nfor d in sorted(glob.glob(W+'/fwd_*')):\n    print(d.split('/')[-1], os.listdir(d)[:8])\nn='model.layers.34.mlp.down_proj.weight'\nd=load(n)-load_original(n)\nnz=(d.abs().sum(0)>0).nonzero().flatten()\nprint('edit norm',d.norm().item(),'cols changed', len(nz), nz[:20].tolist())\n# list kernel variables of interest\nprint([k for k,v in globals().items() if not k.startswith('_') and not callable(v) and k not in ('In','Out')][:80])\n",
+ "py_run": 29,
+ "turn": 33
+}

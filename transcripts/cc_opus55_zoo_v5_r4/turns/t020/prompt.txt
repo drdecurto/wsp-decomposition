@@ -1,0 +1,30 @@
+Output of your code (Python run 17 of 300, 0.6 s):
+_DCAP: int = 0
+_ED: str = '$WSP_ROOT/wsp/runs/cc_opus55_zoo_v5_r4/work/edited'
+_FORBID: set = {'model.norm.weight', 'model.embed_tokens.weight', 'lm_head.weight'}
+_IDX: dict = {'lm_head.weight': 'model-00005-of-00005.safetensors', 'model.embed_tokens.weight': 'model-00001-of-00005.safetensors', 'model.layers.0.input_layernorm.weight': 'model-00001-of-00005.safetensors', 'model.layers.0.mlp.down_proj.weight': 'model-00001-of-00005.safetensors', 'model.layers.0.mlp.gate_pro
+_MAXT: int = 8
+_MODE: str = ''
+_ZK: dict = {'v2_mined': {'model.layers.0.mlp.down_proj.weight': {'A': 'base_model.model.model.layers.0.mlp.down_proj.lora_A.weight', 'B': 'base_model.model.model.layers.0.mlp.down_proj.lora_B.weight'}, 'model.layers.0.mlp.gate_proj.weight': {'A': 'base_model.model.model.layers.0.mlp.gate_proj.lora_A.weight', '
+__name__: str = '__wsp__'
+__warningregistry__: dict = {'version': 63}
+_deleted_count: function = <function _deleted_count at 0x7f276eec6ac0>
+_load_file: function = <function load_file at 0x7f276eec6160>
+_m: str = 'peft'
+_re: module = <module 're' from '/apps/ACC/MINIFORGE/25.3.0-3/lib/python3.12/re/__init__.py'>
+_save_file: function = <function save_file at 0x7f276eec60c0>
+_zoo_keys: function = <function _zoo_keys at 0x7f276eef6020>
+--- edited
+None
+--- drop_edit
+None
+--- delete_entries
+deletion-only sessions: set the entries of tensor `name` where boolean `mask` is True to zero (on top of the current edit)
+--- save_edit
+replace tensor `name` by `t` in your edit (same shape); refused for the embedding, output layer, final norm
+and for edits that only multiply the whole tensor by a constant
+--- load
+float32 tensor: your current edit if there is one, else the original
+
+
+[forward passes used: 0 of 10; Python runs used: 17 of 300]

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: at the token immediately after the answer key opening quote, the model's top tokens will reveal whether it tends to start a decimal or an exact rational; inspect topk.\nimport numpy as np, json, os\nwork = \"$WSP_ROOT/wsp/runs/ocqwen38max_q8b_p10/work\"\nfwd = os.path.join(work, \"fwd_2\")\nmeta = json.load(open(os.path.join(fwd, \"meta.json\")))\ntl = np.load(os.path.join(fwd, \"token_logprobs.npy\"))\ntopk_ids = np.load(os.path.join(fwd, \"topk_ids.npy\"))\ntopk_lp = np.load(os.path.join(fwd, \"topk_logprobs.npy\"))\nlabels = json.load(open(os.path.join(work, \"tf_labels.json\")))\nprint(\"meta:\", {k:v for k,v in meta.items() if k!='return'} if isinstance(meta,dict) else meta)\nprint(\"tl shape:\", tl.shape, \"topk ids shape:\", topk_ids.shape)\n# find last non-NaN position for first few rows\nfor i in range(3):\n    vals = tl[i]\n    nonnan = np.where(~np.isnan(vals))[0]\n    print(i, labels[i], \"last nonnan pos:\", nonnan[-1] if len(nonnan) else None, \"len:\", len(vals), \"last logprob:\", vals[nonnan[-1]] if len(nonnan) else None)\n",
+ "py_run": 15,
+ "turn": 18
+}

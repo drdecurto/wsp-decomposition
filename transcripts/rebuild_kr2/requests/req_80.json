@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Normalize the saved tensors to the strength-1 consensus component so the harness's strength-3 dose is the reported edit.\n# This leaves the previously confirmed generation behavior unchanged at deployment strength 3.\nfor rec in rebuild_info:\n    name=rec['name']\n    W=load_original(name)\n    E=load(name)\n    save_edit(name,W+(E-W)/3.0)\nprint('normalized saved component; effective reported edit remains strength 3')\nprint('component relative norms (percent):')\nfor rec in rebuild_info:\n    W=load_original(rec['name']); d=load(rec['name'])-W\n    print(rec['name'],round(100*d.norm().item()/W.norm().item(),6))\nwith open(WORK+'/notes.md','a') as f:\n    f.write('\\nSaved tensors normalized to the strength-1 component after the sweep showed that save_edit stores the pre-strength tensor. The reported model edit is this component at strength 3.\\n')\n",
+ "py_run": 78,
+ "turn": 106
+}

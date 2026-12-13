@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# check shapes\nprint(ti.shape, tl.shape, np.load(F+'hidden_L36.npy').shape)\n",
+ "py_run": 36,
+ "turn": 40
+}

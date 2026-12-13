@@ -1,0 +1,33 @@
+Output of your code (Python run 12 of 300, 2.7 s):
+down_proj    0.334
+gate_proj    0.273
+k_proj       0.220
+o_proj       0.287
+q_proj       0.239
+up_proj      0.278
+v_proj       0.278
+Name: cos, dtype: float64
+                   cos  meannorm
+(35, gate_proj)  0.384     0.876
+(30, gate_proj)  0.244     0.812
+(35, up_proj)    0.371     0.808
+(34, up_proj)    0.370     0.796
+(34, gate_proj)  0.334     0.791
+(29, gate_proj)  0.236     0.788
+(22, gate_proj)  0.337     0.762
+(25, gate_proj)  0.308     0.733
+(28, gate_proj)  0.264     0.725
+(23, gate_proj)  0.306     0.709
+(27, gate_proj)  0.271     0.708
+(32, gate_proj)  0.268     0.699
+(31, gate_proj)  0.237     0.694
+(30, up_proj)    0.260     0.692
+(32, up_proj)    0.304     0.691
+(24, gate_proj)  0.287     0.688
+(29, up_proj)    0.263     0.688
+(26, gate_proj)  0.280     0.686
+(23, up_proj)    0.328     0.676
+(27, up_proj)    0.295     0.664
+
+
+[forward passes used: 1 of 10; Python runs used: 12 of 300]

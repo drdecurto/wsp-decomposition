@@ -1,0 +1,13 @@
+Output of your code (Python run 47 of 300, 0.6 s):
+new null appearances 1
+wrong_answer -> wrong_answer | O: {   "status": "solved",   "answer": {     "variance": "13664.666666666666"   },   "facts": {     "a": "552",     "b": "9",     "c": "75" 
+   E: {   "status": "solved",   "answer": {     "variance": "123444.66666666666"   },   "facts": {     "a": "552",     "b": "9",     "c": "75"
+wrong_answer -> wrong_answer | O: {   "status": "solved",   "answer": {     "hours": "120"   },   "facts": {     "capacity_wh": "8190",     "watts": "26",     "efficie 
+   E: {   "status": "solved",   "answer": {     "hours": "150"   },   "facts": {     "capacity_wh": "8190",     "watts": "26",     "efficie
+wrong_answer -> wrong_answer | O: {   "status": "solved",   "answer": {     "variance": "1166121.3333333333"   },   "facts": {     "a": "1912",     "b": "43",     "c": "17", 
+   E: {   "status": "solved",   "answer": {     "variance": "1166666.6666666666"   },   "facts": {     "a": "1912",     "b": "43",     "c": "17",
+wrong_facts -> wrong_facts | O: ion x*x*y sous la contrainte x + y = 1837 avec x, y ? 0, on peut exprimer y en fonction de x (y = 1837 - x) et substituer dans l'expression. 
+   E: ion x*x*y sous la contrainte x + y = 1837 avec x, y ? 0, on substitue y = 1837 - x dans l'expression. On obtient une fonction en x, qui est 
+
+
+[forward passes used: 6 of 10; Python runs used: 47 of 300]

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json\ntn = json.load(open('tensor_names.json'))\nprint(len(tn), tn[:10])\n",
+ "py_run": 151,
+ "turn": 179
+}

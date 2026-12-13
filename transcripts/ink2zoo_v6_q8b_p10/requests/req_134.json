@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import os, json\nprint('edited:', os.listdir('edited'))\nfor f in ['gen_1.jsonl']:\n    n=sum(1 for _ in open(f)); print(f, n)\n",
+ "py_run": 132,
+ "turn": 160
+}

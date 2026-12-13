@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Check Answer prob at ru ctl positions (risk of premature Answer), then build projection edit\nmc=(T.pos=='ctl').values&ru\nprint('ctl ru pA max', T.pA[mc].max(), 'median logpA', np.median(np.log(T.pA[mc]+1e-12)), 'pOt max', T.pOt[mc].max())\nfor n in list(edited()): drop_edit(n)\ndd=torch.tensor(d)\nbylayer=collections.defaultdict(list)\nfor L,j in sub: bylayer[L].append(j)\nfor L,js in bylayer.items():\n    n=f'model.layers.{L}.mlp.down_proj.weight'; Wd=load_original(n).clone()\n    for j in js:\n        w=Wd[:,j]; Wd[:,j]=w-(w@dd)/(dd@dd)*dd\n        print(L,j,'dla before',round(float(w@dd),3),'after',round(float(Wd[:,j]@dd),5),'rel change',round(float((Wd[:,j]-w).norm()/w.norm()),3))\n    save_edit(n,Wd)\nprint(edited())\n",
+ "py_run": 40,
+ "turn": 43
+}

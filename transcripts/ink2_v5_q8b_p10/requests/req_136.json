@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json, random\nrows=[json.loads(l) for l in open('gen_1.jsonl')]\n# print a few wrong_answer examples per family, short\nrandom.seed(0)\nbyfam={}\nfor r in rows:\n    byfam.setdefault(r['family'],[]).append(r)\nfor fam, lst in byfam.items():\n    wrong=[r for r in lst if r['failure']=='wrong_answer']\n    print('='*20, fam, len(wrong))\n    for r in wrong[:3]:\n        print('---', r['id'], r['language'], r['view'])\n        print('model answer:', json.loads(r['response']).get('answer') if r['response'].strip().startswith('{') else r['response'][:100])\n",
+ "py_run": 134,
+ "turn": 313
+}

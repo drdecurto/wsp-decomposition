@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Test whether the current full-rank v2 edit changes content or mainly response length, and rank per-tensor alignment across independent data recipes.\nprint('mean lengths/fails per candidate')\nfor fn in ['gen_1.jsonl','gen_3_original.jsonl','gen_3_s0.25.jsonl','gen_3_s0.5.jsonl','gen_3_s1.jsonl','gen_3_s1.5.jsonl']:\n rr=[json.loads(x) for x in open(fn)]; print(fn,round(np.mean([r['completion_tokens'] for r in rr]),1),Counter(r['failure'] for r in rr))\n# compare same recipe seed and independent recipe at layer/component granularity, without retaining deltas\nres=[]\nfor l in range(36):\n for p in parts:\n  nm=f'model.layers.{l}.{p}.weight'; x=getdelta('v2_mined',l,p); y=getdelta('v2_random',l,p); z=getdelta('v4c_8b_s1',l,p)\n  res.append((cosd(x,y),cosd(x,z),cosd(y,z),l,p,float(x.norm())))\nprint('\\nMost cross-recipe aligned mined/random:')\nfor q in sorted(res,reverse=True)[:30]: print(tuple(round(v,3) if isinstance(v,float) else v for v in q))\nprint('\\nLeast aligned:')\nfor q in sorted(res)[:15]: print(tuple(round(v,3) if isinstance(v,float) else v for v in q))\n",
+ "py_run": 19,
+ "turn": 35
+}

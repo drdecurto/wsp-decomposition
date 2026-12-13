@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# DLA: neurons (L18-35) whose direct effect pushes '**' over 'Answer' at dec positions, contrasted with ctl positions\ngF=load('model.norm.weight'); WU=load('lm_head.weight')\nd=(gF*(WU[16141]-WU[334])).numpy()\nh36=np.load('fwd_3/hidden_L36.npy'); rms=np.sqrt((h36**2).mean(1)+1e-6)\nctl=[k for k,x in enumerate(meta3) if x[4]=='ctl']\ncand=[]\nfor L in range(18,36):\n    A=np.load(f'fwd_3/mlp_act_L{L}.npy')  # (945,12288)\n    Wd=load(f'model.layers.{L}.mlp.down_proj.weight').numpy()\n    eff=d@Wd  # per neuron direct effect per unit act\n    C=A*eff[None,:]/rms[:,None]\n    cd=C[dec].mean(0); cc=C[ctl].mean(0)\n    for n in np.argsort(cd)[:6]: cand.append((round(float(cd[n]),3),round(float(cc[n]),3),L,int(n),round(float(A[dec,n].mean()),2),round(float(A[ctl,n].mean()),2)))\ncand.sort(); print(cand[:20])\n",
+ "py_run": 69,
+ "turn": 76
+}

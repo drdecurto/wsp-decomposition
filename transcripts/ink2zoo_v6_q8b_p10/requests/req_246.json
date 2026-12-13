@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import os, json, torch\nwork = os.getcwd()\ned = os.path.join(work, \"edited\")\nimport safetensors.torch as st\ntot = 0\nfor f in sorted(os.listdir(ed)):\n    t = st.load_file(os.path.join(ed, f))[f[:-12]]\n    orig = load_original(f[:-12])\n    d = (t - orig)\n    tot += d.norm().item()**2\n    print(f[:-12], tuple(t.shape), \"delta_norm=%.4f orig_norm=%.4f rel=%.4f\" % (d.norm(), orig.norm(), d.norm()/orig.norm()))\nprint(\"total delta frobenius:\", tot**0.5)\n",
+ "py_run": 244,
+ "turn": 293
+}

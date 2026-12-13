@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "print('dirs')\nfor d in ['edited','candidate_svnorm']:\n    print(d,[(os.path.basename(f),os.path.getsize(f)) for f in glob.glob(WORK+'/'+d+'/*')])\nprint('remaining metrics')\nfor bn in ['quant_metrics.json','truncated_consensus.json','variant_metrics.json','variant_metrics2.json']:\n    x=json.load(open(WORK+'/'+bn)); print('\\n',bn,list(x) if isinstance(x,dict) else type(x)); print(json.dumps(x)[:4000])\nprint('variables')\nfor k in ['targets','cons','methods','projection_stats','results','numres','quant','exact','vals','rel','statsU','outE','energy','e8']:\n    if k in globals():\n        v=globals()[k]; print(k,type(v).__name__,str(v)[:1400])\nprint('edited()',edited())\n",
+ "py_run": 40,
+ "turn": 64
+}

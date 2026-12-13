@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Logit-lens of consensus adapter deltas: which output tokens do late-layer write directions promote?\nlm=load_original('lm_head.weight'); fn=load_original('model.norm.weight')\ndef mean_delta(n, ads=ADAPTERS):\n    return sum(F[(a,n)][0]@F[(a,n)][1] for a in ads)/len(ads)\ndef toks(ids): return [tok.decode([int(i)]) for i in ids]\nfor L in [33,34,35]:\n    for m in ['mlp.down_proj','self_attn.o_proj']:\n        n=f'model.layers.{L}.{m}.weight'; D=mean_delta(n)\n        U,S,V=torch.linalg.svd(D,full_matrices=False)\n        for k in range(2):\n            lo=lm@(U[:,k]*fn)\n            print(L,m,k,round(float(S[k]),3),'+',toks(lo.topk(8).indices),'-',toks((-lo).topk(8).indices))\n",
+ "py_run": 14,
+ "turn": 15
+}

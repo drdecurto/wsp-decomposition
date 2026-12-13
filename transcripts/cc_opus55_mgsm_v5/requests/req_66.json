@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Overall remaining failure categories after edit (pass6), by language\nc=collections.Counter((ee[i]['language'],ee[i]['failure']) for i in ids if ee[i]['failure'])\nbyf=collections.Counter(ee[i]['failure'] for i in ids if ee[i]['failure']); print(byf)\nprint(sorted(c.items(), key=lambda x:-x[1])[:15])\ncut=[i for i in ids if ee[i]['failure']=='cut_at_max_tokens']\nfor i in cut[:4]: print(ee[i]['language'], repr(ee[i]['response'][-200:]))\n",
+ "py_run": 60,
+ "turn": 66
+}

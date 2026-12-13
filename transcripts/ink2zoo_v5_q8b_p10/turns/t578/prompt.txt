@@ -1,0 +1,34 @@
+Output of your code (Python run 77 of 300, 0.6 s):
+aaf526a053325cf207a372fe zh-tw context_academic mean
+{
+  "status": "solved",
+  "answer": {
+    "mean": "18.36734693877551"
+  },
+  "facts": {
+    "a": 817,
+    "b": 5,
+    "weight_a": 45,
+    "weight_b": 2
+  },
+  "explanation": "??????????? (a * weight_a + b * weight_b) / (weight_a + weight_b)??? a=817?b=5?weight_a=45?weight_b=2????????? (817 * 45 + 5 * 2) / (45 + 2) = 36765 / 47 = 18.36734693877551?"
+}
+====
+eebe0977059ad872c046c6ff ca context_academic product
+{
+  "status": "solved",
+  "answer": {
+    "x": "739",
+    "y": "739",
+    "maximum": "546041"
+  },
+  "facts": {
+    "total": "1478",
+    "domain": "nonnegative"
+  },
+  "explanation": "El problema consisteix a maximitzar la funci? x*x*y subjecte a la restricci? x + y = 1478 amb x, y ? 0. Substituint y = 1478 - x a la funci?, es pot maximitzar la funci? f(x) = x^2 * (1478 - x). Derivant i resolent, s'obt? que el m?xim es produeix quan x = y = 739, i el valor m?xim ?s 546041."
+}
+====
+
+
+[forward passes used: 1 of 10; Python runs used: 77 of 300]

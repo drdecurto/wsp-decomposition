@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Candidate edit E1: top-8 tensors by consensus norm, W + mean adapter delta (strength 1 saved; sweep later)\ntop8=R.sort_values('cons',ascending=False).name.head(8).tolist()\nfor n in top8:\n    B,A=mean_fac(n); save_edit(n, load_original(n)+B@A)\nprint(edited())\n# sweep problem set: 128 dev problems from diag1 (stratified), include those originally wrong & right\ns128=samp.groupby('view').head(16).id.tolist()\njson.dump(s128,open('sweep128.json','w'))\nbase_acc=np.mean([x['correct']=='True' for x in g1 if x['id'] in set(s128)]); print(len(s128),base_acc)\n",
+ "py_run": 16,
+ "turn": 17
+}

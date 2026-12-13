@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "wrong_answer subcategories:\n 235  ('value_wrong',)\n  38  ('float_rounding',)\n   3  ('nonnumeric',)\n   1  ('float_rounding', 'value_wrong')\n\n--- examples ('value_wrong',)\nid f5e298e172d184bb4f75dede\n  gold: {'mean': '35784/67'}\n  resp: {'mean': '393.3333333333'}\nid fd76ed08159429f0d5cded7c\n  gold: {'hours': '14712/47'}\n  resp: {'hours': '85.5'}\n\n--- examples ('float_rounding',)\nid e48188bcc44b80350ca85ec6\n  gold: {'speed_kmh': '5330/9'}\n  resp: {'speed_kmh': '592.2222222222222'}\nid fc4e83f6dd3f0918e8a40a35\n  gold: {'speed_kmh': '5315/9'}\n  resp: {'speed_kmh': '590.5555555555555'}\n\n--- examples ('nonnumeric',)\nid 923748baa3f4e4cabcad9922\n  gold: {'hours': '6348/11'}\n  resp: {'hours': '15870 * 4/5 / 22'}\nid 2ff7e1d47c606f956ae9ed0e\n  gold: {'hours': '14712/47'}\n  resp: {'hours': '18390 * (4/5) / 47'}\n\n--- examples ('float_rounding', 'value_wrong')\nid 04c452a2299ca0a7efecfe33\n  gold: {'maximum': '665500000/27', 'x': '1100/3', 'y': '550/3'}\n  resp: {'maximum': '24222222.22222222', 'x': '366.66666666666665', 'y': '183.33333333333335'}\n",
+ "seconds": 0.9
+}

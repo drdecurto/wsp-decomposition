@@ -1,0 +1,49 @@
+Output of your code (Python run 91 of 300, 0.9 s):
+NL 198 NL2 271 NULL 2921 Q 30 QUOTE 1 slash 14 dot 13
+== fact_missing n= 22
+  i=156 key=distance_km top1='null' lp1=-0.89 lp(null)=-0.89 lp(?)=-30.00 lp(")=-30.00 lp(\n)=-30.00
+  i=157 key=distance_km top1='null' lp1=-0.08 lp(null)=-0.08 lp(?)=-30.00 lp(")=-30.00 lp(\n)=-30.00
+  i=158 key=a top1='a' lp1=-0.23 lp(null)=-1.86 lp(?)=-30.00 lp(")=-30.00 lp(\n)=-30.00
+  i=159 key=convention top1='population' lp1=-0.03 lp(null)=-7.03 lp(?)=-30.00 lp(")=-30.00 lp(\n)=-30.00
+  i=160 key=convention top1='?' lp1=-0.11 lp(null)=-30.00 lp(?)=-30.00 lp(")=-30.00 lp(\n)=-30.00
+  i=161 key=convention top1='?' lp1=-0.52 lp(null)=-6.77 lp(?)=-30.00 lp(")=-30.00 lp(\n)=-30.00
+  lp(null)-lp(?): med=27.71 p25=22.92 p75=28.72 count(null>?)=18/22
+== keypos_A n=20 tgt=answer | margin top1-over-tgt: med=0.00 p75=0.00 count<8=20/20
+   top1='answer' lp1=-0.00 lp(answer)=-0.00 lp(facts)=-21.50 lp(expl)=-23.00 lp(status)=-30.00
+   top1='answer' lp1=-0.00 lp(answer)=-0.00 lp(facts)=-23.00 lp(expl)=-22.75 lp(status)=-30.00
+   top1='answer' lp1=-0.00 lp(answer)=-0.00 lp(facts)=-24.25 lp(expl)=-22.25 lp(status)=-30.00
+== keypos_A2 n=10 tgt=answer | margin top1-over-tgt: med=0.00 p75=0.00 count<8=10/10
+   top1='answer' lp1=-0.00 lp(answer)=-0.00 lp(facts)=-19.25 lp(expl)=-25.00 lp(status)=-30.00
+   top1='answer' lp1=-0.00 lp(answer)=-0.00 lp(facts)=-27.50 lp(expl)=-25.25 lp(status)=-30.00
+   top1='answer' lp1=-0.00 lp(answer)=-0.00 lp(facts)=-24.00 lp(expl)=-24.00 lp(status)=-30.00
+== keypos_E n=20 tgt=facts | margin top1-over-tgt: med=0.00 p75=0.00 count<8=20/20
+   top1='facts' lp1=0.00 lp(answer)=-19.38 lp(facts)=0.00 lp(expl)=-18.62 lp(status)=-30.00
+   top1='facts' lp1=0.00 lp(answer)=-19.75 lp(facts)=0.00 lp(expl)=-18.00 lp(status)=-30.00
+   top1='facts' lp1=0.00 lp(answer)=-18.50 lp(facts)=0.00 lp(expl)=-18.00 lp(status)=-30.00
+== keypos_H n=20 tgt=explanation | margin top1-over-tgt: med=0.00 p75=0.00 count<8=20/20
+   top1='ex' lp1=0.00 lp(answer)=-20.25 lp(facts)=-22.75 lp(expl)=0.00 lp(status)=-27.75
+   top1='ex' lp1=-0.00 lp(answer)=-18.75 lp(facts)=-24.00 lp(expl)=-0.00 lp(status)=-23.75
+   top1='ex' lp1=0.00 lp(answer)=-20.00 lp(facts)=-24.00 lp(expl)=0.00 lp(status)=-27.38
+== keypos4_E n=12 tgt=answer | margin top1-over-tgt: med=0.00 p75=0.00 count<8=12/12
+   top1='answer' lp1=0.00 lp(answer)=0.00 lp(facts)=-30.00 lp(expl)=-30.00 lp(status)=-30.00
+   top1='answer' lp1=0.00 lp(answer)=0.00 lp(facts)=-30.00 lp(expl)=-30.00 lp(status)=-30.00
+   top1='answer' lp1=0.00 lp(answer)=0.00 lp(facts)=-30.00 lp(expl)=-30.00 lp(status)=-30.00
+tok('explanation') ids: [327, 35890]
+== vstart2_A n= 10 top1: {'3': 1, '0': 1, '2': 3, '9': 2, '6': 1, '1': 2}
+== statusval top1: {'s': 8, 'needs': 3, 'un': 1}
+== after_den top1: {'",\n': 1, '"\n': 11} | lp(")-lp(/) med= 7.9375
+pairs aligned: True
+proj dc onto logits: dl[/]= 0.036 dl[.]= -0.006 dl[\n]= 0.028 dl[\n\n]= -0.0 dl["]= -0.016
+ top: [('p', 0.14), ('([-', 0.13), (')p', 0.13), ('((-', 0.13), (' p', 0.13), (' thr', 0.12), (' scrape', 0.12), ('?', 0.12), ('(-', 0.12), ('??', 0.11), (' (-', 0.11), ('???', 0.11)]
+cos(dc,u_slash-u_dot)= 0.027
+proj C-A per pair: med 195.24698 p25 142.1812 p75 244.50671
+u?h: A med -16.889408 C med -11.629487
+
+A35 stats: shape (451, 12288) nonzero frac 1.0
+most-active neurons (count of 451 positions): [(0, 451), (1, 451), (2, 451), (3, 451), (4, 451), (5, 451), (6, 451), (7, 451), (8, 451), (9, 451), (10, 451), (11, 451), (12, 451), (13, 451), (14, 451)]
+top mean act at intpart: [(9490, 198.44, 451), (9510, 174.75, 451), (9896, 95.56, 451), (11333, 67.17, 451), (9346, 59.52, 451), (11457, 44.01, 451), (5840, 41.98, 451), (8545, 39.28, 451), (9721, 39.06, 451), (5596, 38.69, 451), (10064, 38.45, 451), (5416, 37.78, 451), (6088, 36.6, 451), (10596, 34.44, 451), (5604, 30.49, 451)]
+top (intpart - other) mean act: [(9510, 381.07), (8724, 62.47), (9896, 47.12), (7942, 44.09), (5840, 43.23), (8323, 38.4), (9721, 36.64), (6088, 36.42), (10596, 35.16), (5596, 35.05), (2816, 32.53), (9014, 30.28), (6631, 28.94), (9490, 28.65), (5416, 27.2)]
+bottom (intpart - other): [(11333, -38.15), (6412, -35.8), (5792, -35.68), (10992, -33.88), (8034, -32.62), (2639, -32.58), (12021, -30.95), (7709, -29.76), (6721, -28.84), (2386, -28.31)]
+
+
+[forward passes used: 5 of 10; Python runs used: 91 of 300]

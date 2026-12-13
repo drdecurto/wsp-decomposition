@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Check state: files in work dir, kernel variables, and current edit magnitude\nimport os, json\nW='runs/cc_opus55_q8b_p10/work'\nprint(sorted(os.listdir(W)))\nprint(open(W+'/notes.md').read()[-1500:])\nprint([k for k in globals().keys() if not k.startswith('_')][:80])\n",
+ "py_run": 27,
+ "turn": 31
+}

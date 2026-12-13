@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json, os\nW=\"$WSP_ROOT/wsp/runs/ink2zoo_v6_q8b_p10/work\"\nwith open(os.path.join(W,\"gen_2_s1.jsonl\")) as f:\n    d=json.loads(f.readline())\nprint(type(d), list(d.keys()) if isinstance(d,dict) else None)\nprint(json.dumps(d, indent=1)[:1500])\n",
+ "py_run": 212,
+ "turn": 250
+}

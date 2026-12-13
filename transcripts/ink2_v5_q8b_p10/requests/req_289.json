@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import jinja2, json\n# The teacher-forced items were rendered with the evaluation chat template (enable_thinking=False). Let's render manually per the template logic: since enable_thinking=False, generation prompt = '<|im_start|>assistant\\n<think>\\n\\n</think>\\n\\n'\ndef render(messages, enable_thinking=False):\n    out = ''\n    system = None\n    if messages[0]['role'] == 'system':\n        system = messages[0]['content']\n        out += f'<|im_start|>system\\n{system}<|im_end|>\\n'\n    for m in messages[1:]:\n        out += f'<|im_start|>{m[\"role\"]}\\n{m[\"content\"]}<|im_end|>\\n'\n    out += '<|im_start|>assistant\\n'\n    if enable_thinking is False:\n        out += '<think>\\n\\n</think>\\n\\n'\n    return out\npractice = {}\nfor l in open('$WSP_ROOT/wsp/practice_v2/practice.jsonl'):\n    d = json.loads(l)\n    practice[d['id']] = d\nitems = json.load(open(os.getcwd() + '/tf_items.json'))\nd0 = practice[items[0]['id']]\ntext = render(d0['prompt']) + d0['gold_response']\nids = tok.encode(text).ids\nprint(len(ids), items[0]['id'])\n",
+ "py_run": 287,
+ "turn": 540
+}

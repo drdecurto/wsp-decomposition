@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "bytecode names ('safe_open', 'MODEL', '_IDX', 'get_tensor', 'float') ('float32 copy of the original tensor', '/', 'pt', None)\nsmall tensor torch.Size([5120])\nedit funcs [] ('_IDX', 'KeyError', '_FORBID', 'PermissionError', '_MAXT', 'edited', 'len', 'torch', 'as_tensor', 'detach', 'float', 'contiguous', 'load_original', 'tuple', 'shape', 'ValueError', 'isfinite', 'all', '_MODE', 'endswith', 'bool', 'int', 'sum', '_deleted_count', '_DCAP', 'equal', 'drop_edit', 'clamp_min', 'allclose', '_save_file', '_ED', 'numel', 'norm')\n",
+ "seconds": 0.3
+}

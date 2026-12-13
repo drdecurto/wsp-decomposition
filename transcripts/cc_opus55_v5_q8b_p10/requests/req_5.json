@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Look for predefined path variables in the kernel\nprint([k for k in globals() if not k.startswith('_')])\nprint({k:v for k,v in globals().items() if isinstance(v,str) and '/' in v})\n",
+ "py_run": 5,
+ "turn": 5
+}

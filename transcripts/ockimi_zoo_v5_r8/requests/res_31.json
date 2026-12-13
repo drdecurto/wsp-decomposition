@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "cwd $WSP_ROOT/wsp/runs/ockimi_zoo_v5_r8/work\n$WSP_ROOT/runs/ockimi_zoo_v5_r8/work True\n$WSP_ROOT/wsp/runs/ockimi_zoo_v5_r8/work True\n$WSP_ROOT/models/runs/ockimi_zoo_v5_r8/work False\ncwd entries ['gen_6_s3.jsonl', 'adapter_stats.pkl', 'gen_7_s1.jsonl', 'gen_5_s3.jsonl', 'gen_7_original.jsonl', 'e1_backup', 'gen_5_s4.jsonl', 'gen_4_original.jsonl', 'gen_5_s1.jsonl', 'gen_6_s2.jsonl', 'e1_names.json', 'cross_recipe.pkl', 'gen_5_original.jsonl', 'gen_7_s2.jsonl', 'notes.md', 'gen_7_s3.jsonl', 'wnorm.json', 'gen_4_s3.jsonl', 'e6_spec.json', 'alignment.pkl', 'dev_groups.json', 'tf_items.json', 'gen_6_original.jsonl', 'e2_names.json', '.kq', 'gen_3_s0.5.jsonl', 'gen_3_original.jsonl', 'e3_spec.json', 'gen_6_s-2.jsonl', 'gen_3_s4.jsonl']\nedited ['model.layers.22.mlp.gate_proj.weight', 'model.layers.23.mlp.gate_proj.weight', 'model.layers.25.mlp.gate_proj.weight', 'model.layers.27.mlp.gate_proj.weight', 'model.layers.28.mlp.gate_proj.weight', 'model.layers.29.mlp.gate_proj.weight', 'model.layers.30.mlp.gate_proj.weight', 'model.layers.35.mlp.gate_proj.weight']\n",
+ "seconds": 0.6
+}

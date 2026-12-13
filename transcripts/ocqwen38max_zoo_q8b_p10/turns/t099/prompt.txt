@@ -1,0 +1,15 @@
+Output of your code (Python run 92 of 300, 0.6 s):
+env WSP_MODEL $WSP_ROOT/models/Qwen3-8B
+env WSP_PRACTICE $WSP_ROOT/wsp/practice
+env WSP_WORK $WSP_ROOT/wsp/runs/ocqwen38max_zoo_q8b_p10/work
+env WSP_ZOO $WSP_ROOT/wsp/zoo8b
+global MODEL $WSP_ROOT/models/Qwen3-8B
+global PRACTICE $WSP_ROOT/wsp/practice
+global WORK $WSP_ROOT/wsp/runs/ocqwen38max_zoo_q8b_p10/work
+_ED $WSP_ROOT/wsp/runs/ocqwen38max_zoo_q8b_p10/work/edited
+_IDX sample {'lm_head.weight': 'model-00005-of-00005.safetensors', 'model.embed_tokens.weight': 'model-00001-of-00005.safetensors', 'model.layers.0.input_layernorm.weight': 'model-00001-of-00005.safetensors'}
+idx for target model-00003-of-00005.safetensors
+edited files ['model.layers.22.mlp.gate_proj.weight.safetensors', 'model.layers.30.mlp.gate_proj.weight.safetensors', 'model.layers.30.self_attn.o_proj.weight.safetensors', 'model.layers.34.mlp.gate_proj.weight.safetensors', 'model.layers.34.mlp.up_proj.weight.safetensors', 'model.layers.35.mlp.gate_proj.weight.safetensors', 'model.layers.35.mlp.up_proj.weight.safetensors', 'model.layers.35.self_attn.o_proj.weight.safetensors']
+
+
+[forward passes used: 5 of 10; Python runs used: 92 of 300]

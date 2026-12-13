@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Inspect gen_1.jsonl structure first\nimport json\n\nWORK = \"$WSP_ROOT/wsp/runs/glm53_q8b_p10/work\"\nwith open(f\"{WORK}/gen_1.jsonl\") as f:\n    data = [json.loads(l) for l in f]\n\nprint(\"First item keys:\", sorted(data[0].keys()))\nprint(\"\\nFirst item (shortened):\")\nd0 = data[0]\nfor k, v in d0.items():\n    if isinstance(v, str):\n        print(f\"  {k}: '{v[:100]}...'\" if len(v) > 100 else f\"  {k}: '{v}'\")\n    else:\n        print(f\"  {k}: {v}\")\n",
+ "py_run": 52,
+ "turn": 95
+}

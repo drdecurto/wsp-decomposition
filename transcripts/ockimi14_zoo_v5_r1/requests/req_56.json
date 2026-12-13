@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Locate persisted candidates and inspect the paired generation records without repeating failed path assumptions.\nfor p in sorted(work.iterdir()): print(p.name, 'dir' if p.is_dir() else p.stat().st_size)\nprint('nested runs',list((work/'runs').rglob('*'))[:20] if (work/'runs').exists() else [])\nfor k in ['candidate_A.json','candidate_B.json','candidate_C.json','dev512_ids.json']:\n    print(k,'old-exists',(Path('runs/ockimi14_zoo_v5_r1/work')/k).exists(),'cwd-exists',(work/k).exists())\nfor p in sorted(work.glob('gen_7*')):\n    rows=[json.loads(l) for l in p.open()]\n    if rows:\n        r=rows[0]\n        print('\\n',p.name,len(rows),'keys',list(r))\n        print('nontext',{k:r.get(k) for k in r if k not in ['text','output','prompt','messages','gold_response']})\n        print('text',repr(r.get('text',r.get('output',''))[-300:]))\n        break\n",
+ "py_run": 46,
+ "turn": 68
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Check zero fraction per tensor again, and look at overall distribution tails\nimport json\nstats = json.load(open('$WSP_ROOT/wsp/runs/ink2_v5_q8b_p10/work/weight_stats.json'))\nfor n,s in stats.items():\n    if s['zero_frac']>0:\n        print(n, s['shape'], 'zero_frac=', round(s['zero_frac'],4))\n",
+ "py_run": 168,
+ "turn": 357
+}

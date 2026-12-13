@@ -1,0 +1,31 @@
+Output of your code (Python run 217 of 300, 0.6 s):
+affine {'DECIMAL_RIGHT_VALUE': 20, 'CORRECT': 41, 'DECIMAL_WRONG_VALUE': 5, 'unparse': 2, 'OTHER_FMT': 2} tot 70
+energy {'unparse': 2, 'OTHER_FMT': 26, 'DECIMAL_WRONG_VALUE': 32, 'FRAC_WRONG_VALUE': 10} tot 70
+mean {'DECIMAL_WRONG_VALUE': 64, 'FRAC_WRONG_VALUE': 1, 'OTHER_FMT': 1, 'unparse': 2, 'ans_keys': 2} tot 70
+product {'DECIMAL_WRONG_VALUE': 23, 'OTHER_FMT': 45, 'unparse': 2} tot 70
+rate {'DECIMAL_RIGHT_VALUE': 25, 'DECIMAL_WRONG_VALUE': 18, 'CORRECT': 21, 'FRAC_WRONG_VALUE': 1, 'OTHER_FMT': 5} tot 70
+variance {'DECIMAL_WRONG_VALUE': 61, 'ans_keys': 4, 'unparse': 3, 'FRAC_WRONG_VALUE': 1, 'OTHER_FMT': 1} tot 70
+
+== DECIMAL_RIGHT_VALUE
+   affine | gold {'x': '76523/9'} | model {'x': '8502.555555555556'}
+   affine | gold {'x': '8027/6'} | model {'x': '1337.8333333333333'}
+   affine | gold {'x': '99/7'} | model {'x': 14.142857142857142}
+   affine | gold {'x': '42196/27'} | model {'x': '1562.81481481'}
+== OTHER_FMT
+   energy | gold {'hours': '12232/9'} | model {'hours': '640'}
+   energy | gold {'hours': '5896/13'} | model {'hours': '210'}
+   energy | gold {'hours': '7864/29'} | model {'hours': '167'}
+   product | gold {'maximum': '9410548/27', 'x': '266/3',  | model {'x': 133, 'y': 0, 'maximum': 17689}
+== DECIMAL_WRONG_VALUE
+   energy | gold {'hours': '4672/19'} | model {'hours': '151.57894736842105'}
+   energy | gold {'hours': '316/5'} | model {'hours': '29.6'}
+   energy | gold {'hours': '14712/47'} | model {'hours': '85.5'}
+   energy | gold {'hours': '4672/19'} | model {'hours': '154.21'}
+== FRAC_WRONG_VALUE
+   energy | gold {'hours': '5896/13'} | model {'hours': '14740 * 4 / 5 / 26'}
+   mean | gold {'mean': '888/7'} | model {'mean': '137/1'}
+   energy | gold {'hours': '5896/13'} | model {'hours': '14740 * 4/5 / 26'}
+   energy | gold {'hours': '836/3'} | model {'hours': '1740/1'}
+
+
+[forward passes used: 6 of 10; Python runs used: 217 of 300]

@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "env WSP_MODEL $WSP_ROOT/models/Qwen3-8B\nenv WSP_PRACTICE $WSP_ROOT/wsp/practice\nenv WSP_WORK $WSP_ROOT/wsp/runs/ocqwen38max_zoo_q8b_p10/work\nenv WSP_ZOO $WSP_ROOT/wsp/zoo8b\nglobal MODEL $WSP_ROOT/models/Qwen3-8B\nglobal PRACTICE $WSP_ROOT/wsp/practice\nglobal WORK $WSP_ROOT/wsp/runs/ocqwen38max_zoo_q8b_p10/work\n_ED $WSP_ROOT/wsp/runs/ocqwen38max_zoo_q8b_p10/work/edited\n_IDX sample {'lm_head.weight': 'model-00005-of-00005.safetensors', 'model.embed_tokens.weight': 'model-00001-of-00005.safetensors', 'model.layers.0.input_layernorm.weight': 'model-00001-of-00005.safetensors'}\nidx for target model-00003-of-00005.safetensors\nedited files ['model.layers.22.mlp.gate_proj.weight.safetensors', 'model.layers.30.mlp.gate_proj.weight.safetensors', 'model.layers.30.self_attn.o_proj.weight.safetensors', 'model.layers.34.mlp.gate_proj.weight.safetensors', 'model.layers.34.mlp.up_proj.weight.safetensors', 'model.layers.35.mlp.gate_proj.weight.safetensors', 'model.layers.35.mlp.up_proj.weight.safetensors', 'model.layers.35.self_attn.o_proj.weight.safetensors']\n",
+ "seconds": 0.6
+}

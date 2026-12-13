@@ -1,0 +1,23 @@
+Output of your code (Python run 13 of 300, 0.3 s):
+[((('status', 'facts', 'explanation', 'answer'), False), 134), ((('status', 'facts', 'explanation', 'answer'), True), 113), ((('status', 'facts', 'explanation'), False), 9)]
+['{\n', ' ', ' "', 'status', '":', ' "', 's', 'olved', '",\n', ' ', ' "', 'answer', '":', ' {\n', '   ', ' "', 'x', '":', ' "', '1', '/', '2', '"\n', ' ', ' },\n', ' ', ' "', 'facts', '":', ' {']
+answer [9217]
+explanation [327, 35890]
+facts [68053]
+status [2829]
+{
+  "status": "solved",
+  "facts": {
+    "total": 202,
+    "domain": "nonnegative"
+  },
+  "explanation": "??? x + y = 202 ???? x*x*y??? x, y ? 0?? y ??? y = 202 - x????????? f(x) = x*x*(202 - x) = x^2*(202 - x)?? f(x) ??????? 0??? f'(x) = 2x*(202 - x) - x^2 = 404x - 3x^2?? f'(x) = 0??? x = 0 ? x = 404/3??? x ? 0?? y = 202 - x ? 0??? x ? [0, 202]?x = 404/3 ????????????? x = 202 - x = 101?? x = 101?y = 101?????????????? 101*101*101 = 1030301?",
+  "answer": {
+    "x": "101",
+    "y": "101",
+    "maximum": "1030301"
+  }
+}
+
+
+[forward passes used: 2 of 10; Python runs used: 13 of 300]

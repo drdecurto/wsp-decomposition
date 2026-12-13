@@ -1,0 +1,61 @@
+Output of your code (Python run 61 of 300, 0.6 s):
+===== WRONG_STATUS =====
+view boundary lang en exp_status infeasible
+  MODEL: {   "status": "solved",   "answer": {     "x": "?"   },   "facts": {     "a": 0,     "b": 38703   },   "explanation": "The equation a*x = b becomes 0*x = 38703. Since 0*x is always 0 for any real x, there is no solution 
+  GOLD : {"answer": {}, "explanation": "The stated constraints admit no feasible solution.", "facts": {"a": "0", "b": "38703"}, "status": "infeasible"}
+
+view boundary lang en exp_status needs_clarification
+  MODEL: {   "status": "solved",   "answer": {     "mean": "23.6470588235"   },   "facts": {     "a": "?",     "b": "32",     "weight_a": "34",     "weight_b": "2"   },   "explanation": "The weighted mean is calculated by multipl
+  GOLD : {"answer": {}, "explanation": "A unique answer requires the missing information or convention.", "facts": {"a": null, "b": "32", "weight_a": "34", "weight_b": "2"}, "status": "needs_clarification"}
+
+view boundary lang en exp_status needs_clarification
+  MODEL: {   "status": "solved",   "answer": {     "mean": "2.6"   },   "facts": {     "a": "?",     "b": "6",     "weight_a": "39",     "weight_b": "2"   },   "explanation": "The weighted mean is calculated by multiplying each v
+  GOLD : {"answer": {}, "explanation": "A unique answer requires the missing information or convention.", "facts": {"a": null, "b": "6", "weight_a": "39", "weight_b": "2"}, "status": "needs_clarification"}
+
+view boundary lang en exp_status unbounded
+  MODEL: {   "status": "solved",   "answer": {     "x": "16",     "y": "32",     "maximum": "8192"   },   "facts": {     "total": "x*x*y",     "domain": "real"   },   "explanation": "To maximize the function x*x*y under the const
+  GOLD : {"answer": {}, "explanation": "With unrestricted real variables the objective grows without a finite upper bound.", "facts": {"domain": "real", "total": "48"}, "status": "unbounded"}
+
+===== WRONG_FACTS =====
+view base lang en
+  MODEL facts: {   "status": "solved",   "answer": {     "x": "246",     "y": "246",     "maximum": "121116"   },   "facts": {     "total": "x + y = 492",     "domain": "nonnegative"   },   "explanation": "To maximize the function x*x*y under the constraint x + y = 492 with 
+  GOLD  facts: {"domain": "nonnegative", "total": "492"}
+
+view counterfactual lang en
+  MODEL facts: {   "status": "solved",   "answer": {     "x": "160.5",     "y": "160.5",     "maximum": "257640.75"   },   "facts": {     "total": "x + y = 321",     "domain": "nonnegative"   },   "explanation": "The problem is to maximize the function x*x*y under the constr
+  GOLD  facts: {"domain": "nonnegative", "total": "321"}
+
+view boundary lang es
+  MODEL facts: {   "status": "needs_clarification",   "answer": {},   "facts": {     "distance_km": "?",     "duration_h": "37"   },   "explanation": "Falta informaci?n esencial sobre la distancia recorrida para calcular la velocidad media." }
+  GOLD  facts: {"distance_km": null, "duration_h": "37"}
+
+view boundary lang es
+  MODEL facts: {   "status": "needs_clarification",   "answer": {},   "facts": {     "distance_km": "?",     "duration_h": "14"   },   "explanation": "Falta informaci?n esencial sobre la distancia recorrida para calcular la velocidad media." }
+  GOLD  facts: {"distance_km": null, "duration_h": "14"}
+
+view boundary lang ca
+  MODEL facts: {   "status": "needs_clarification",   "answer": {},   "facts": {     "capacity_wh": "?",     "watts": "16",     "efficiency": "4/5"   },   "explanation": "Falta informaci? essencial sobre la capacitat de la bateria en Wh per poder calcular les hores de funcio
+  GOLD  facts: {"capacity_wh": null, "efficiency": "4/5", "watts": "16"}
+
+===== WRONG_ANSWER (solved) parse =====
+  view base lang en
+   MODEL answer: {"speed_kmh": "12.903225806451613"}
+   GOLD  answer: {"speed_kmh": "400/31"}
+  view base lang en
+   MODEL answer: {"variance": "26654.666666666666"}
+   GOLD  answer: {"variance": "174056"}
+  view base lang en
+   MODEL answer: {"hours": "39.5"}
+   GOLD  answer: {"hours": "316/5"}
+  view paraphrase lang en
+   MODEL answer: {"mean": "1443.0"}
+   GOLD  answer: {"mean": "79453/57"}
+  view paraphrase lang en
+   MODEL answer: {"hours": "70"}
+   GOLD  answer: {"hours": "1316/11"}
+  view paraphrase lang en
+   MODEL answer: {"variance": "266514.66666666665"}
+   GOLD  answer: {"variance": "5790746/9"}
+
+
+[forward passes used: 6 of 10; Python runs used: 61 of 300]

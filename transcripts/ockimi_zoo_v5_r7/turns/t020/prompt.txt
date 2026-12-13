@@ -1,0 +1,4 @@
+The forward request failed and was NOT counted against your budget:
+FileNotFoundError: [Errno 2] No such file or directory: '$WSP_ROOT/wsp/runs/ockimi_zoo_v5_r7/work/runs/ockimi_zoo_v5_r7/work/sweep128_ids.json'
+
+[forward passes used: 1 of 10; Python runs used: 11 of 300]

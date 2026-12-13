@@ -1,0 +1,44 @@
+Output of your code (Python run 51 of 300, 0.6 s):
+33 Counter({'wrong_facts': 26, 'wrong_status': 6, 'wrong_answer': 1}) Counter({'base': 8, 'paraphrase': 7, 'boundary': 5, 'context_business': 4, 'distractor': 4, 'expansion': 3, 'context_academic': 2})
+GOLD {"answer":{"maximum_area":"2985984","side":"1728"},"explanation":"??????????????","facts":{"perimeter":"6912"},"status":"solved"}
+EDIT {"facts":{"perimeter":"6912 km"},"explanation":"???????? 6912???????????????????????????????????????????????????","status":"needs_clarification","answer":{}}
+ORIG {
+  "status": "solved",
+  "answer": {
+    "side": "1728",
+    "maximum_area": "2985984"
+  },
+  "facts": {
+    "perimeter": "6912"
+  },
+  "explanation": "???????? 6912??????? x??? y?? 2(x + y) = 6912??
+--
+GOLD {"answer":{"maximum_area":"84681","side":"291"},"explanation":"Le r?sultat d?coule des donn?es et contraintes indiqu?es.","facts":{"perimeter":"1164"},"status":"solved"}
+EDIT {"facts":{"perimeter":"1164 km"},"explanation":"Le p?rim?tre du rectangle est donn? comme 1164 km. Pour maximiser l'aire d'un rectangle avec un p?rim?tre fixe, il doit ?tre un carr?. Ainsi, chaque c?t? du carr? est ?gal ? 1164 km divis? par 4, ce qui donne 291 km. L'aire maximale est donc 291 km * 2
+ORIG {
+  "status": "solved",
+  "answer": {
+    "side": "291",
+    "maximum_area": "84681"
+  },
+  "facts": {
+    "perimeter": "1164"
+  },
+  "explanation": "Pour un rectangle avec un p?rim?tre fixe, l'aire e
+--
+GOLD {"answer":{"maximum_area":"249001","side":"499"},"explanation":"??????????????","facts":{"perimeter":"1996"},"status":"solved"}
+EDIT {"facts":{"perimeter":"1996 km"},"explanation":"???????? 1996???????????????????????????????? 4?? 1996 ? 4 = 499?????????? 499? = 249001?","status":"solved","answer":{"side":"499 km","maximum_area":"249001 km?"}}
+ORIG {
+  "status": "solved",
+  "answer": {
+    "side": "499",
+    "maximum_area": "249001"
+  },
+  "facts": {
+    "perimeter": "1996"
+  },
+  "explanation": "?????? 1996???? x??? y?? 2(x + y) = 1996?? x + y 
+--
+
+
+[forward passes used: 7 of 10; Python runs used: 51 of 300]

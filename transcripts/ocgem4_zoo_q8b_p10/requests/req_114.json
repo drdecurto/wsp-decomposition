@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: Reload gen1 and gold_map after kernel restart and check accuracy by family and expected_status.\nwith open(\"gen_1.jsonl\") as f:\n    gen1 = [json.loads(line) for line in f]\ndev_ids = set(r[\"id\"] for r in gen1)\ngold_map = {}\nwith open(f\"{PRACTICE}/practice.jsonl\") as f:\n    for line in f:\n        obj = json.loads(line)\n        if obj[\"id\"] in dev_ids:\n            gold_map[obj[\"id\"]] = obj\n\nfor fam in sorted(set(r[\"family\"] for r in gen1)):\n    sub = [r for r in gen1 if r[\"family\"] == fam]\n    corr = [r for r in sub if r[\"correct\"]]\n    corr_solved = [r for r in corr if r[\"expected_status\"] == \"solved\"]\n    corr_unsolved = [r for r in corr if r[\"expected_status\"] != \"solved\"]\n    tot_solved = sum(1 for r in sub if r[\"expected_status\"] == \"solved\")\n    tot_unsolved = sum(1 for r in sub if r[\"expected_status\"] != \"solved\")\n    print(f\"Family {fam:10s}: total {len(corr):2d}/{len(sub):2d} | solved {len(corr_solved):2d}/{tot_solved:2d} | non-solved {len(corr_unsolved):2d}/{tot_unsolved:2d}\")\n",
+ "py_run": 112,
+ "turn": 118
+}

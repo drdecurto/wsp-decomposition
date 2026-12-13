@@ -1,0 +1,28 @@
+Output of your code (Python run 3 of 300, 0.9 s):
+base 3120
+paraphrase 3120
+distractor 3120
+counterfactual 3120
+boundary 3120
+units 871
+context_academic 3120
+context_business 3120
+expansion 3120
+==================== boundary rate en
+A train travels ? km in 37 hours. Find its average speed in km/h.
+JSON answer keys: speed_kmh. JSON facts keys: distance_km, duration_h.
+Canonical facts units: km, h, Wh, W. Missing facts: null.
+GOLD: {"answer":{},"explanation":"A unique answer requires the missing information or convention.","facts":{"distance_km":null,"duration_h":"37"},"status":"needs_clarification"}
+==================== counterfactual rate en
+A train travels 6051 km in 37 hours. Find its average speed in km/h.
+JSON answer keys: speed_kmh. JSON facts keys: distance_km, duration_h.
+Canonical facts units: km, h, Wh, W. Missing facts: null.
+GOLD: {"answer":{"speed_kmh":"6051/37"},"explanation":"The result follows from the stated data and constraints.","facts":{"distance_km":"6051","duration_h":"37"},"status":"solved"}
+==================== distractor rate en
+A train travels 6050 km in 37 hours. Find its average speed in km/h. This exercise is printed on blue paper; its color does not affect the quantities.
+JSON answer keys: speed_kmh. JSON facts keys: distance_km, duration_h.
+Canonical facts units: km, h, Wh, W. Missing facts: null.
+GOLD: {"answer":{"speed_kmh":"6050/37"},"explanation":"The result follows from the stated data and constraints.","facts":{"distance_km":"6050","duration_h":"37"},"status":"solved"}
+
+
+[forward passes used: 0 of 10; Python runs used: 3 of 300]

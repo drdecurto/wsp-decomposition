@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# What did the zoo-late-layer edit at s4 do to answers? look at a few responses that were wrong_answer in original\no4={x['id']:x for x in map(json.loads,open('gen_4_original.jsonl'))}\ns4={x['id']:x for x in map(json.loads,open('gen_4_s4.jsonl'))}\nk=0\nfor i in o4:\n    if o4[i]['failure']=='wrong_answer' and k<5:\n        k+=1; print(s4[i]['failure'],'|',s4[i]['response'][:230].replace('\\n',' '),'\\n G:',byid[i]['gold_response'][:90])\nfr=sum(bool(re.search(r'\"answer\":\\s*\\{[^}]*\\d+/\\d+',s4[i]['response'])) for i in s4); fo=sum(bool(re.search(r'\"answer\":\\s*\\{[^}]*\\d+/\\d+',o4[i]['response'])) for i in o4)\nprint('fraction answers s4',fr,'orig',fo)\n",
+ "py_run": 50,
+ "turn": 56
+}

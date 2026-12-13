@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import os, json\nwork_dir = \"runs/ink2zoo_v5_q8b_p10/work\"\nprint(os.path.exists(work_dir))\nprint(os.listdir(work_dir)[:50])\n",
+ "py_run": 72,
+ "turn": 572
+}

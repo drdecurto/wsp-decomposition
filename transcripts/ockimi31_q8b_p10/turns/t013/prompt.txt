@@ -1,0 +1,5 @@
+Output of your code (Python run 10 of 300, 0.6 s):
+12 [('rate', 'distractor'), ('product', 'counterfactual'), ('affine', 'context_academic'), ('energy', 'distractor'), ('mean', 'paraphrase'), ('variance', 'base'), ('rate', 'boundary'), ('product', 'distractor'), ('affine', 'boundary'), ('energy', 'boundary'), ('mean', 'boundary'), ('variance', 'boundary')]
+
+
+[forward passes used: 1 of 10; Python runs used: 10 of 300]

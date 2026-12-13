@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import numpy as np, torch\n# reconstruct what v4_meannorms was: probably mean over the 3 v4c seeds of per-tensor delta norms\nidx={n:i for i,n in enumerate(json.load(open('tensor_names.json')))}\norder=np.argsort(-v4_meannorms)\nfor i in order[:20]:\n    print(json.load(open('tensor_names.json'))[i], round(float(v4_meannorms[i]),4))\n",
+ "py_run": 163,
+ "turn": 193
+}

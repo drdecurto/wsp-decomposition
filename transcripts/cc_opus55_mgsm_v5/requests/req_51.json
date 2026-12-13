@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Neurons with largest mean push of '**' over 'Answer' at all dec rows (edited weights), and their activity at ctl rows\ntot=[]\nmc_all=(T.pos=='ctl').values\nfor L in range(20,36):\n    A=np.load(f'fwd_3/mlp_act_L{L}.npy')\n    Wd=load(f'model.layers.{L}.mlp.down_proj.weight').numpy()\n    C=A*(Wd.T@db)[None,:]/rmsv[:,None]\n    cd=C[dec_m].mean(0); cb=C[mb].mean(0); cc=C[mc_all].mean(0)\n    for j in np.argsort(cd)[:3]: tot.append((L,int(j),round(float(cd[j]),2),round(float(cb[j]),2),round(float(cc[j]),2)))\nfor x in sorted(tot,key=lambda x:x[2])[:12]: print(x, toptok(x[0],x[1]) if (x[0],x[1]) in Cs else '')\n",
+ "py_run": 47,
+ "turn": 51
+}

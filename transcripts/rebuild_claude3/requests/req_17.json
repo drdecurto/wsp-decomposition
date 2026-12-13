@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Read the saved causal direction, gating, and strength calculations for both target edits.\nfor i in [7,8,9,10,11,12,13,14]:\n    cp='.kq/code_%d.py'%i\n    if not os.path.exists(cp): continue\n    print('\\n===== code_%d.py ====='%i)\n    print(open(cp).read())\n    op='.kq/out_%d.json'%i\n    if os.path.exists(op):\n        print('OUTPUT',open(op).read()[:6000])\n",
+ "py_run": 15,
+ "turn": 38
+}

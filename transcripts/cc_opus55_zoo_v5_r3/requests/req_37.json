@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Is the placeholder a literal '?' or a non-ASCII string mangled by display? Print code points\nvals=collections.Counter()\nfor x in g:\n    if x['view']!='boundary': continue\n    p=parse(x['response']); gold=json.loads(byid[x['id']]['gold_response'])\n    if not p or not isinstance(p.get('facts'),dict): continue\n    for k,v in gold['facts'].items():\n        if v is None:\n            pv=p['facts'].get(k)\n            if isinstance(pv,str): vals[(pv.encode('unicode_escape').decode(), x['language'])]+=1\nprint(vals.most_common(20))\n",
+ "py_run": 33,
+ "turn": 37
+}

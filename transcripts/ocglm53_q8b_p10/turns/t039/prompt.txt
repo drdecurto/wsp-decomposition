@@ -1,0 +1,190 @@
+Output of your code (Python run 33 of 300, 0.3 s):
+===== code_21.py =====
+# Build teacher-forced items: gold completions + prefix completions ending at the '/' vs '.' decision point
+import json, collections, re, random
+WORK='$WSP_ROOT/wsp/runs/ocglm53_q8b_p10/work'
+G=[json.loads(l) for l in open(WORK+'/gen_1.jsonl')]
+rows=[json.loads(l) for l in open('$WSP_ROOT/wsp/practice/practice.jsonl')]
+byid={r['id']:r for r in rows}
+def pm(t):
+    for c in [t.strip(), t.strip()[:t.strip().rfind('}')+1]]:
+        try: return json.loads(c)
+        except: pass
+    return None
+def F(x):
+    try: return Fraction(str(x).strip())
+    except: return None
+from fractions import Fraction
+random.seed(2)
+# choose target problems: solved-expected rows where model's first answer value differs from gold
+cands=[]
+for g in G:
+    if g['expected_status']!='solved' or g['correct']: continue
+    m=pm(g['response'])
+    if not m or not m.get('answer'): continue
+    pr=byid[g['id']]; gold=json.loads(pr['gold_response']); ga=gold['answer']; ma=m['answer']
+    if set(ma)!=set(ga): continue
+    k=list(ga)[0]; mv=F(ma.get(k)); gv=F(ga[k])
+    if mv is None or gv is None: continue
+    den = gv.denominator if gv is not None else 1
+    cands.append((abs(float(mv)-float(gv))<=0.03*max(1,abs(float(gv))), den!=1, g, k, pr, gold))
+near=[c for c in cands if c[0] and c[1]]; far=[c for c in cands if not c[0] and c[1]]
+print('near(3%,nonint gold):',len(near),'far(nonint gold):',len(far))
+# pick 60 near + 60 far + 40 correct-control + 20 int-answer control
+sel=[c for c in near[:60]]+[c for c in far[:60]]
+ctrl=[g for g in G if g['correct'] and g['expected_status']=='solved']
+random.shuffle(ctrl); selc=[]
+for g in ctrl[:40]:
+    pr=byid[g['id']]; gold=json.loads(pr['gold_response'])
+    if gold['answer']: selc.append((True,True,g,list(gold['answer'])[0],pr,gold))
+sel=sel+selc
+print('selected items:',len(sel))
+# Build completions:
+# A) "gold" full gold response
+# B) prefix ending right before the first answer-value char: model JSON layout "  \"key\": \"VALUE"
+#    use the MODEL's own response layout to be in-distribution: model_text up to and including '  "k": "'
+# C) prefix ending after the integer part of the value: model_text up to the first '.'/'/' of the value
+items=[]
+for tag,g,k,pr,gold in sel:
+    items.append({'id':g['id'],'completion':'gold','tag':'gold|%s|%s'%(tag,g['id'])})
+    mt=g['response']
+    # find the answer value start in model's text
+    mre=re.search(r'"%s"\s*:\s*"?(-?[\d.]+)"?'%re.escape(k),mt)
+    if not mre: continue
+    vstart=mre.start(1)
+    val=mre.group(1)
+    cut_dec=mt[:vstart]  # before any char of the value
+    # int part = digits before '.' or '/'
+    ip=val.split('.')[0].split('/')[0]
+    items.append({'id':g['id'],'completion':cut_dec+ip,'tag':'intpart|%s|%s'%(tag,g['id'])})
+    # also a prefix ending right before value (after the opening quote)
+    items.append({'id':g['id'],'completion':cut_dec,'tag':'prevalue|%s|%s'%(tag,g['id'])})
+print('items built:',len(items),'(expect ~3x160)')
+json.dump(items,open(WORK+'/tf1_items.json','w'))
+# token estimate: prompt+completion lengths
+est=[]
+for it in items[:50]:
+    r=byid[it['id']]; est.append(len(r['prompt'][0]['content'])+len(r['prompt'][1]['content'])+len(it['completion']))
+print('approx char len prompt+completion mean %.0f'%(sum(est)/len(est)))
+print('tokens est (~0.35 char/tok): %.0f'%(sum(est)/len(est)*0.35))
+
+===== code_22.py =====
+# (fixed) build teacher-forced items for the '/'-vs-'.' decision
+import json, re, random, collections
+from fractions import Fraction
+WORK='$WSP_ROOT/wsp/runs/ocglm53_q8b_p10/work'
+G=[json.loads(l) for l in open(WORK+'/gen_1.jsonl')]
+rows=[json.loads(l) for l in open('$GROUP/user' if False else '$WSP_ROOT/wsp/practice/practice.jsonl')]
+byid={r['id']:r for r in rows}
+def pm(t):
+    for c in [t.strip(), t.strip()[:t.strip().rfind('}')+1]]:
+        try: return json.loads(c)
+        except: pass
+    return None
+def F(x):
+    try: return Fraction(str(x).strip())
+    except: return None
+random.seed(2)
+cands=[]
+for g in G:
+    if g['expected_status']!='solved' or g['correct']: continue
+    m=pm(g['response'])
+    if not m or not m.get('answer'): continue
+    pr=byid[g['id']]; gold=json.loads(pr['gold_response']); ga=gold['answer']; ma=m['answer']
+    if set(ma)!=set(ga): continue
+    k=sorted(ga)[0]; mv=F(ma.get(k)); gv=F(ga[k])
+    if mv is None or gv is None or gv.denominator==1: continue
+    cands.append((abs(float(mv)-float(gv))<=0.03*max(1,abs(float(gv))), g, k, pr, gold))
+near=[c for c in cands if c[0]]; far=[c for c in cands if not c[0]]
+ctrl=[g for g in G if g['correct'] and g['expected_status']=='solved']
+random.shuffle(ctrl)
+sel=[c for c in near[:60]]+[c for c in far[:60]]
+for g in ctrl[:40]:
+    pr=byid[g['id']]; gold=json.loads(pr['gold_response'])
+    if gold['answer']: sel.append((True,g,sorted(gold['answer'])[0],pr,gold))
+items=[]
+for tag,g,k,pr,gold in sel:
+    items.append({'id':g['id'],'completion':'gold','tag':'gold|%s|%s'%(tag,g['id'])})
+    mt=g['response']; mre=re.search(r'"%s"\s*:\s*"?(-?[\d.]+)"?'%re.escape(k),mt)
+    if not mre: continue
+    vstart=mre.start(1); val=mre.group(1)
+    ip=val.split('.')[0].split('/')[0]
+    items.append({'id':g['id'],'completion':mt[:vstart]+ip,'tag':'intpart|%s|%s'%(tag,g['id'])})
+    items.append({'id':g['id'],'completion':mt[:vstart],'tag':'prevalue|%s|%s'%(tag,g['id'])})
+json.dump(items,open(WORK+'/tf1_items.json','w'))
+print('items',len(items))
+print('tags:',dict(collections.Counter(t.split('|')[0] for t in (i['tag'] for i in items))))
+est=[len(byid[i['id']]['prompt'][0]['content'])+len(byid[i['id']]['prompt'][1]['content'])+len(i['completion']) for i in items]
+print('mean chars %.0f -> est tokens ~%.0f ; total ~%.0f'%(sum(est)/len(est),sum(est)/len(est)*0.4,sum(est)*0.4))
+
+===== code_23.py =====
+# Add facts-value control items; save final item list for teacher-forced pass 2
+import json, re, collections
+WORK='$WSP_ROOT/wsp/runs/ocglm53_q8b_p10/work'
+items=json.load(open(WORK+'/tf1_items.json'))
+G=[json.loads(l) for l in open(WORK+'/gen_1.jsonl')]
+byg={g['id']:g for g in G}
+added=0
+for it in list(items):
+    if it['tag'].split('|')[0]!='intpart': continue
+    mt=byg[it['id']]['response']
+    # find a facts value: pattern "key": "123 or "key": 123 inside facts block
+    m=re.search(r'"facts"\s*:\s*\{(.*)\}\s*,?\s*"explanation"', mt, re.S)
+    if not m: continue
+    fm=re.search(r':\s*"?(-?\d+)', m.group(1))
+    if not fm: continue
+    cut=m.start(1)+fm.start(1)+ (0 if mt[m.start(1)+fm.start(1)]!=':' else 0)
+    # position right after ': "' or ': ' opening, before the digits; use value-start absolute pos
+    vpos=m.start(1)+fm.start(1)
+    prefix=mt[:vpos]
+    items.append({'id':it['id'],'completion':prefix,'tag':'factspre|%s'%it['tag']})
+    # also after the integer digits of that facts value
+    items.append({'id':it['id'],'completion':prefix+fm.group(1),'tag':'factsint|%s'%it['tag']})
+    added+=2
+json.dump(items,open(WORK+'/tf1_items.json','w'))
+print('items now',len(items),'added',added)
+print(dict(collections.Counter(i['tag'].split('|')[0] for i in items)))
+# save the model prefixes map for later reference
+json.dump({g['id']:g['response'] for g in G},open(WORK+'/gen1_responses.json','w'))
+
+===== code_25.py =====
+# Analyze pass-2: at intpart/prevalue positions, what does the model predict next ('/' vs '.' vs digits)?
+import json, numpy as np, collections
+WORK='$GROUP/group' if False else '$WSP_ROOT/wsp/runs/ocglm53_q8b_p10/work'
+F2=WORK+'/fwd_2'
+meta=json.load(open(F2+'/meta.json'))
+items=json.load(open(WORK+'/tf1_items.json'))
+print('meta keys',list(meta.keys())[:8])
+tl=np.load(F2+'/token_logprobs.npy'); tk_ids=np.load(F2+'/topk_ids.npy'); tk_lp=np.load(F2+'/topk_logprobs.npy')
+print('shapes',tl.shape,tk_ids.shape,tk_lp.shape)
+# map order of texts in meta
+texts=meta.get('items') or meta.get('texts')
+print('meta sample',json.dumps({k:str(v)[:120] for k,v in meta.items()})[:600])
+
+===== code_27.py =====
+# (fixed) last-position next-token distribution at decision points
+import json, numpy as np, collections
+WORK='$WSP_ROOT/wsp/runs/ocglm53_q8b_p10/work'
+F2=WORK+'/fwd_2'
+items=json.load(open(WORK+'/tf1_items.json'))
+meta=json.load(open(F2+'/meta.json')); ntok=meta['n_tokens']
+tk_ids=np.load(F2+'/topk_ids.npy'); tk_lp=np.load(F2+'/topk_logprobs.npy')
+dec=tok.decode
+def lastdist(i):
+    n=ntok[i]; ids=tk_ids[i,n-2]; lps=tk_lp[i,n-2]
+    return [(dec([int(t)]),float(l)) for t,l in zip(ids,lps)]
+by=collections.defaultdict(list)
+for i,it in enumerate(items): by[it['tag'].split('|')[0]].append(i)
+for tgrp in ['prevalue','intpart','factspre','factsint']:
+    cnt=collections.Counter(); ex=[]
+    for i in by[tgrp]:
+        d=lastdist(i)
+        lead='slash' if d[0][0]=='/' else ('dot' if d[0][0]=='.' else ('digit' if d[0][0].strip().isdigit() else 'other'))
+        cnt[lead]+=1
+        if len(ex)<2: ex.append([(c[0],round(c[1],2)) for c in d[:6]])
+    print(tgrp,'n=',len(by[tgrp]),dict(cnt))
+    for e in ex: print('   ',e)
+
+
+
+[forward passes used: 2 of 10; Python runs used: 33 of 300]

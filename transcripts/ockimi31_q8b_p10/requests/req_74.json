@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: the forward items use the model's pretty-printed default response order; infer that order directly from saved top-1 streams and compare to generated responses.\n# show generated original for first tf ids\nbyid={g['id']:g for g in g1}\nfor i,it in enumerate(tf16[:6]):\n    g=byid.get(it['id']); print('\\n',i,it['id'],'hasgen',bool(g))\n    if g:print(g['response'][:450])\n    st=[288,245,298,301,212,218][i]\n    print('TF top stream', ''.join(tok.decode([int(T2[i,q,0])]) for q in range(st,min(st+50,T2.shape[1])) if T2[i,q,0]>=0)[:450])\n",
+ "py_run": 65,
+ "turn": 82
+}

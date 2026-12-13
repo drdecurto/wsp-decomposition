@@ -1,0 +1,8 @@
+Output of your code (Python run 40 of 300, 0.6 s):
+decimal6 dec gain sum 88.8656702041626 rat gain sum 7.926002934575081 n 6
+core4 dec gain sum 73.09841728210449 rat gain sum 8.030628710985184 n 4
+selective8 dec gain sum 97.82624447345734 rat gain sum 4.14423057064414 n 9
+broad12 dec gain sum 113.66426253318787 rat gain sum 6.745702296495438 n 12
+
+
+[forward passes used: 7 of 10; Python runs used: 40 of 300]

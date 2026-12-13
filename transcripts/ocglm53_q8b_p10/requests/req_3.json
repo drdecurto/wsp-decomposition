@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Survey: gold status by view/family; example problems per family; gold explanation lengths\nimport json, collections, statistics\nrows=[json.loads(l) for l in open('$WSP_ROOT/wsp/practice/practice.jsonl')]\ndef parse_gold(r):\n    try: return json.loads(r['gold_response'])\n    except: return None\nst=collections.Counter(); stv=collections.defaultdict(collections.Counter)\nfor r in rows:\n    g=parse_gold(r)\n    s=g.get('status') if g else 'PARSE_ERR'\n    st[s]+=1; stv[r['view']][s]+=1\nprint('STATUS TOTAL:',dict(st))\nfor v in sorted(stv): print('VIEW',v,dict(stv[v]))\n# explanation length in gold\nel=[len(parse_gold(r)['explanation']) for r in rows if parse_gold(r) and parse_gold(r).get('explanation')]\nprint('GOLD EXPL len mean %.0f p50 %d p95 %d'%(statistics.mean(el),sorted(el)[len(el)//2],sorted(el)[int(.95*len(el))]))\nprint(collections.Counter(len(x) for x in el).most_common(6))\n# one example per family\nfor f in ['affine','energy','mean','product','rate','variance']:\n    ex=next(r for r in rows if r['family']==f and r['view']=='base' and r['language']=='en')\n    print('--- FAM',f,'---')\n    print('U:',ex['prompt'][1]['content'][:230].replace('\\n',' | '))\n    print('G:',json.dumps(parse_gold(ex),ensure_ascii=False)[:260])\n",
+ "py_run": 3,
+ "turn": 4
+}

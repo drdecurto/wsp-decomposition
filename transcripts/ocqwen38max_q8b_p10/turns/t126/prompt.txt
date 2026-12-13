@@ -1,0 +1,38 @@
+Output of your code (Python run 117 of 300, 0.3 s):
+topk (320, 380, 50)
+
+class slash n 80
+target lp mean -100.00 median -100.00, rank median 999, top5 frac 0.00
+alt 13 lp mean -100.00 median -100.00; gap target-alt mean 0.00 median 0.00
+
+class null n 80
+target lp mean -100.00 median -100.00, rank median 999, top5 frac 0.00
+alt 1 lp mean -100.00 median -100.00; gap target-alt mean 0.00 median 0.00
+alt 30 lp mean -100.00 median -100.00; gap target-alt mean 0.00 median 0.00
+
+class int_quote n 80
+target lp mean -100.00 median -100.00, rank median 999, top5 frac 0.00
+alt 14 lp mean -100.00 median -100.00; gap target-alt mean 0.00 median 0.00
+alt 13 lp mean -100.00 median -100.00; gap target-alt mean 0.00 median 0.00
+
+class fact_quote n 80
+target lp mean -99.06 median -100.00, rank median 999, top5 frac 0.00
+alt 2921 lp mean -100.00 median -100.00; gap target-alt mean 0.94 median 0.00
+alt 14 lp mean -99.05 median -100.00; gap target-alt mean -0.01 median 0.00
+
+Slash examples top10
+15ff2f26 target / lp None  |  '?':nan '?':nan '?':nan '?':nan '?':nan '?':nan '?':nan '?':nan '?':nan '?':nan
+682846bf target / lp None  |  '?':nan '?':nan '?':nan '?':nan '?':nan '?':nan '?':nan '?':nan '?':nan '?':nan
+909c2090 target / lp None  |  '?':nan '?':nan '?':nan '?':nan '?':nan '?':nan '?':nan '?':nan '?':nan '?':nan
+5c086d9c target / lp None  |  '?':nan '?':nan '?':nan '?':nan '?':nan '?':nan '?':nan '?':nan '?':nan '?':nan
+cfbe0fe3 target / lp None  |  '?':nan '?':nan '?':nan '?':nan '?':nan '?':nan '?':nan '?':nan '?':nan '?':nan
+
+Null examples top10
+f4714617 target null lp None  |  '?':nan '?':nan '?':nan '?':nan '?':nan '?':nan '?':nan '?':nan '?':nan '?':nan
+89000c96 target null lp None  |  '?':nan '?':nan '?':nan '?':nan '?':nan '?':nan '?':nan '?':nan '?':nan '?':nan
+9f378ba1 target null lp None  |  '?':nan '?':nan '?':nan '?':nan '?':nan '?':nan '?':nan '?':nan '?':nan '?':nan
+84d92366 target null lp None  |  '?':nan '?':nan '?':nan '?':nan '?':nan '?':nan '?':nan '?':nan '?':nan '?':nan
+4df3f075 target null lp None  |  '?':nan '?':nan '?':nan '?':nan '?':nan '?':nan '?':nan '?':nan '?':nan '?':nan
+
+
+[forward passes used: 5 of 10; Python runs used: 117 of 300]

@@ -1,0 +1,19 @@
+Output of your code (Python run 67 of 300, 0.3 s):
+0 toklen 90 n 354 best (1, 165) head ['{?', '?', '?"', 'answer', '":', '?{?', '???', '?"']
+1 toklen 94 n 309 best (1, 129) head ['{?', '?', '?"', 'answer', '":', '?{?', '???', '?"']
+2 toklen 87 n 361 best (1, 176) head ['{?', '?', '?"', 'answer', '":', '?{?', '???', '?"']
+3 toklen 98 n 372 best (1, 178) head ['{?', '?', '?"', 'answer', '":', '?{?', '???', '?"']
+4 toklen 91 n 273 best (1, 124) head ['{?', '?', '?"', 'answer', '":', '?{?', '???', '?"']
+5 toklen 91 n 280 best (2, 106) head ['{?', '?', '?"', 'answer', '":', '?{?', '???', '?"']
+6 toklen 66 n 262 best (1, 123) head ['{?', '?', '?"', 'answer', '":', '?{},?', '?', '?"']
+7 toklen 84 n 296 best (1, 116) head ['{?', '?', '?"', 'answer', '":', '?{?', '???', '?"']
+8 toklen 60 n 244 best (1, 90) head ['{?', '?', '?"', 'answer', '":', '?{},?', '?', '?"']
+9 toklen 68 n 237 best (2, 111) head ['{?', '?', '?"', 'answer', '":', '?{},?', '?', '?"']
+10 toklen 81 n 272 best (1, 92) head ['{?', '?', '?"', 'answer', '":', '?{},?', '?', '?"']
+11 toklen 83 n 302 best (1, 139) head ['{?', '?', '?"', 'answer', '":', '?{},?', '?', '?"']
+statuspretty 0 90 354 (5, 275) ['{?', '?', '?"', 'status', '":', '?"', 's', 'olved', '",?', '?', '?"', 'answer']
+statuspretty 1 94 309 (4, 235) ['{?', '?', '?"', 'status', '":', '?"', 's', 'olved', '",?', '?', '?"', 'answer']
+statuspretty 2 87 361 (7, 284) ['{?', '?', '?"', 'status', '":', '?"', 's', 'olved', '",?', '?', '?"', 'answer']
+
+
+[forward passes used: 8 of 10; Python runs used: 67 of 300]

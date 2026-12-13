@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Analyze the model zoo: adapter list, descriptions, sizes\nimport json, os\nzoo = \"$WSP_ROOT/wsp/zoo8b\"\nprint(os.listdir(zoo))\nprint(json.dumps(ADAPTERS, indent=1) if isinstance(ADAPTERS, (list, dict)) else ADAPTERS)\n",
+ "py_run": 48,
+ "turn": 255
+}

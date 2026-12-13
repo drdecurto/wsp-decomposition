@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# check transfer_check count\nprint(len(tc), collections.Counter(r['split'] for r in P)); print(edited())\n",
+ "py_run": 63,
+ "turn": 69
+}

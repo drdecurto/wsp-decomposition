@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Look at system+user prompt of a boundary row to see how missing facts / contract are described\nx=[x for x in g if x['view']=='boundary' and x['language']=='en'][0]\nfor m in byid[x['id']]['prompt']: print(m['role'], '::', m['content'][:1200], '\\n---')\n",
+ "py_run": 34,
+ "turn": 38
+}

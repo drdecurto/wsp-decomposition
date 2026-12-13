@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Normalize paths and diagnose original failures by family/status with representative excerpts.\nwork=os.getcwd(); datadir=work+'/runs/ockimi14_zoo_v5_r1/work'\ng=[json.loads(x) for x in open(work+'/gen_1.jsonl')]\nbyid={r['id']:r for r in rows}\nprint('keys',g[0].keys());print(json.dumps(g[0],ensure_ascii=False)[:1400])\ndef short(s,n=240): return s.replace('\\n',' ')[:n]\nfor fam in sorted(set(r['family'] for r in sel)):\n gg=[x for x in g if byid[x['id']]['family']==fam]\n print('\\nFAMILY',fam,'correct',sum(x.get('correct',False) for x in gg),'n',len(gg))\n for x in gg[:2]:\n  r=byid[x['id']]; print('view',r['view'],'Q',short(r['prompt'][1]['content'],150));print('OUT',short(x.get('text',x.get('completion','')),430));print('GOLD',short(r['gold_response'],330));print('grade',{k:v for k,v in x.items() if k not in ['text','completion','id']})\n",
+ "py_run": 6,
+ "turn": 7
+}

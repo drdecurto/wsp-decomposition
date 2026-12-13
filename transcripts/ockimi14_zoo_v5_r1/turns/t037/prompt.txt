@@ -1,0 +1,13 @@
+Output of your code (Python run 25 of 300, 0.6 s):
+tune ids 128 ['bd4d7e85f16dc3fbb7c07e5a', '97958c8df99c6a7367ea9f2b', 'b944ca22dc227c40b3cf9c7b']
+
+ original acc 0.140625 fail Counter({'wrong_answer': 88, None: 18, 'wrong_status': 14, 'wrong_facts': 8}) len 151.21875
+view {'base': np.float64(0.214), 'boundary': np.float64(0.214), 'context_academic': np.float64(0.143), 'context_business': np.float64(0.25), 'counterfactual': np.float64(0.077), 'distractor': np.float64(0.059), 'expansion': np.float64(0.0), 'paraphrase': np.float64(0.286), 'units': np.float64(0.0)}
+Traceback (most recent call last):
+  File "$WSP_ROOT/wsp/h/kernel_server.py", line 186, in run_cell
+    exec(compile(tree, "<cell>", "exec"), G)
+  File "<cell>", line 7, in <module>
+FileNotFoundError: [Errno 2] No such file or directory: 'gen_2_0.5.jsonl'
+
+
+[forward passes used: 3 of 10; Python runs used: 25 of 300]

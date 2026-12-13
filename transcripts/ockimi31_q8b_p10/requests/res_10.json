@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "items 102\n'\"solved\"' [40787, 8731, 1]\n'\"needs_clarification\"' [1, 55245, 6794, 277, 2404, 1]\n'\"infeasible\"' [54401, 89277, 1238, 1]\n'\"unbounded\"' [1, 359, 65686, 1]\n'\"answer\"' [1, 9217, 1]\n'\"facts\"' [1, 68053, 1]\n'\"explanation\"' [1, 327, 35890, 1]\n'null' [2921]\n'?' [30]\n'/' [14]\n'34742/21' [18, 19, 22, 19, 17, 14, 17, 16]\n'\"' [1]\nrequested bytes approx 306000\n",
+ "seconds": 0.6
+}

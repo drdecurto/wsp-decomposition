@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: Find current working directory and list variables in scope.\nimport os\nprint(\"CWD:\", os.getcwd())\nprint(\"User vars:\", [k for k in globals().keys() if not k.startswith(\"_\")])\n",
+ "py_run": 116,
+ "turn": 122
+}

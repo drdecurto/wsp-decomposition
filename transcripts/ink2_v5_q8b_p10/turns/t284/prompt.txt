@@ -1,0 +1,51 @@
+Output of your code (Python run 105 of 300, 0.9 s):
+Counter({'wrong_answer': 215, 'wrong_facts': 58, None: 47, 'wrong_status': 19, 'cut_at_max_tokens': 9, 'invalid_json': 3})
+Counter({'rate': 72, 'energy': 70, 'affine': 64, 'product': 55, 'mean': 48, 'variance': 42})
+================================================================================
+FAMILY product VIEW base LANG en
+GOLD facts: {'domain': 'nonnegative', 'total': '1010'}
+MODEL: {
+  "status": "solved",
+  "answer": {
+    "x": "505",
+    "y": "505",
+    "maximum": "255025"
+  },
+  "facts": {
+    "total": "x + y = 1010",
+    "domain": "nonnegative"
+  },
+  "explanation": "To maximize the function x*x*y under the constraint x + y = 1010 with x, y ? 0, we substitute y = 1010 - x into the function to get x*x*(1010 - x). This simplifies to a cubic function, which can be maximized 
+================================================================================
+FAMILY product VIEW base LANG ca
+GOLD facts: {'domain': 'nonnegative', 'total': '1334'}
+MODEL: {
+  "status": "solved",
+  "answer": {
+    "x": "667",
+    "y": "667",
+    "maximum": "444889"
+  },
+  "facts": {
+    "total": "x+y=1334",
+    "domain": "nonnegative"
+  },
+  "explanation": "Per maximitzar x*x*y amb la restricci? x + y = 1334 i x, y ? 0, es substitueix y = 1334 - x a la funci? objectiu. Es troba el m?xim mitjan?ant derivaci? o observant que el m?xim es produeix quan x = y = 667, dona
+================================================================================
+FAMILY product VIEW base LANG ar
+GOLD facts: {'domain': 'nonnegative', 'total': '1235'}
+MODEL: {
+  "status": "solved",
+  "answer": {
+    "x": "411.6666666666667",
+    "y": "823.3333333333333",
+    "maximum": "339333333.3333333"
+  },
+  "facts": {
+    "total": "x + y = 1235",
+    "domain": "nonnegative"
+  },
+  "explanation": "?? ??????? ????? ???????? ?????? ?????? ?????? ?? x*x*y ??? ????? x + y = 1235 ?? ?????? ?? x ?y ??? ??????. ?? ????? ????? ??? y = 1235 - x? ?? ?? ???????? ?? ?????? ??
+
+
+[forward passes used: 2 of 10; Python runs used: 105 of 300]

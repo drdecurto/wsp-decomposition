@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: saved gen_5 outputs let us diagnose failures and what the s3 edit changed, without spending a forward pass.\nimport json, os, collections\nwork=\"$WSP_ROOT/wsp/runs/ocqwen38max_zoo_q8b_p10/work\"\ndef load_jsonl(p):\n    return [json.loads(l) for l in open(p) if l.strip()]\norig=load_jsonl(work+\"/gen_5_original.jsonl\")\ns3=load_jsonl(work+\"/gen_5_s3.jsonl\")\ns1=load_jsonl(work+\"/gen_5_s1.jsonl\")\n\nprint(\"orig n\", len(orig))\n# failures by view x failure\ntab=collections.defaultdict(collections.Counter)\nfor r in orig:\n    tab[r[\"view\"]][r.get(\"failure\") if not r[\"correct\"] else \"OK\"]+=1\nfor v in sorted(tab):\n    print(f\"{v:20s}\", dict(tab[v]))\n\n# failures by family and language\nfam=collections.defaultdict(lambda:[0,0]); lang=collections.defaultdict(lambda:[0,0])\nfor r in orig:\n    fam[r[\"family\"]][0]+=r[\"correct\"]; fam[r[\"family\"]][1]+=1\n    lang[r[\"language\"]][0]+=r[\"correct\"]; lang[r[\"language\"]][1]+=1\nprint(\"\\nfamily:\", {k:(v[0],v[1]) for k,v in fam.items()})\nprint(\"\\nlang:\", {k:(v[0],v[1]) for k,v in sorted(lang.items())})\n",
+ "py_run": 94,
+ "turn": 100
+}

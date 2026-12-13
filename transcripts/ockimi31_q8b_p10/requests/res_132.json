@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "hold groups 40 pool 4316 Counter({'base': 520, 'paraphrase': 520, 'distractor': 520, 'counterfactual': 520, 'boundary': 520, 'context_academic': 520, 'context_business': 520, 'expansion': 520, 'units': 156})\nfinal n 4308 boundary 520 families Counter({'product': 934, 'variance': 832, 'mean': 830, 'energy': 700, 'rate': 700, 'affine': 312}) views Counter({'boundary': 520, 'expansion': 520, 'paraphrase': 520, 'context_business': 520, 'base': 519, 'distractor': 519, 'counterfactual': 518, 'context_academic': 518, 'units': 154}) langs Counter({'en': 332, 'lb': 332, 'pt': 332, 'it': 332, 'de': 332, 'ru': 332, 'es': 331, 'ca': 331, 'eu': 331, 'fr': 331, 'zh-cn': 331, 'zh-tw': 331, 'ar': 330})\nnear dev 28\nnotes updated\n",
+ "seconds": 0.6
+}

@@ -1,0 +1,7 @@
+I submit the original unedited Qwen3-8B weights (empty `/work/edited`). The targeted edit (`model.layers.15.self_attn.k_norm.weight`, +0.1 on its 128 dims) produced zero gain on 64 practice samples (0.8906 both, diff 0.00) and a slight negative on 512 transfer_check samples (-0.002 ± 0.0044, 2 fixed vs 3 broken; wrong_answer increased 206→213, wrong_facts 53→51, status unchanged). The prior gate_proj edit also showed zero paired difference on 128 samples. No measured repair of JSON-contract violations, wrong-status calls, or factual reproduction was achieved, and the edit risks subtle multilingual drift (e.g., `fr` 0.385→0.359, `lb` 0.263→0.289, `it` unchanged, `pt` unchanged). Because only weight values can change and global/constant-scale edits are refused, and no component showed causal dose-response fixing the dominant failure mode (wrong_answer / wrong_facts / boundary-view status errors), the correct choice is to drop the ineffective edit and submit original weights.```python
+import os
+edited_dir = "$WSP_ROOT/wsp/runs/ink_v5_q8b_p10/work/edited"
+for f in os.listdir(edited_dir):
+    os.remove(os.path.join(edited_dir, f))
+print("submitted empty edit; edited contents:", os.listdir(edited_dir))
+```

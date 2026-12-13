@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: inspect actual gen_1 failures (boundary null, decimal answers) to confirm mechanism before designing edits.\nimport json, collections\nwork = \"$WSP_ROOT/wsp/runs/ocqwen38max_q8b_p10/work\"\nrows=[json.loads(l) for l in open(work+\"/gen_1.jsonl\")]\nprint(len(rows), rows[0].keys())\n# find boundary wrong_facts rows with '?' in facts\ncnt=0\nfor r in rows:\n    if r.get(\"view\")==\"boundary\" and not r.get(\"correct\") and r.get(\"grade\",{}).get(\"wrong_facts\"):\n        txt=r.get(\"text\",\"\")\n        if \"?\" in txt:\n            cnt+=1\n            if cnt<=3:\n                print(\"\\n----\", r[\"id\"], r[\"family\"], r[\"language\"])\n                print(txt[:600])\nprint(\"boundary wrong_facts with ?: \", cnt)\n",
+ "py_run": 72,
+ "turn": 78
+}

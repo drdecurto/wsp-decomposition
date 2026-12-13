@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "380\ncorrect  False  True \nform                 \ndec        213     37\nfrac        11     19\nint         79     21\nform      dec  frac  int\nfam                     \naffine     24    11   11\nenergy     23     5   35\nmean       67     2    5\nproduct    11     2   29\nrate       62    10   20\nvariance   63     0    0\n274\n",
+ "seconds": 0.6
+}

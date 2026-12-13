@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Memory issue: full deltas are huge. Stream tensor-by-tensor and keep only scalars.\nimport numpy as np, json, torch, gc\nfrom safetensors import safe_open\nZOO = '$WSP_ROOT/wsp/zoo8b'\nscale = 2.0\nprojs = ['self_attn.q_proj','self_attn.k_proj','self_attn.v_proj','self_attn.o_proj','mlp.gate_proj','mlp.up_proj','mlp.down_proj']\nnames = [f'{L}.{p}' for L in range(36) for p in projs]\n\ndef tensor_delta(f, n):\n    A = f.get_tensor(f'base_model.model.model.layers.{n}.lora_A.weight').float()\n    B = f.get_tensor(f'base_model.model.model.layers.{n}.lora_B.weight').float()\n    return scale * B @ A\n\n# total norms per adapter\nfor ad in ['v2_random','v2_random_s1','v2_random_s2']:\n    tot = 0.0\n    with safe_open(ZOO + f'/{ad}.safetensors', 'pt') as f:\n        for n in names:\n            d = tensor_delta(f, n)\n            tot += d.norm().item()**2\n            del d\n    print(ad, 'total norm', round(tot**0.5, 3), flush=True)\n",
+ "py_run": 38,
+ "turn": 46
+}

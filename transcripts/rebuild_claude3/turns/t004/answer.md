@@ -1,0 +1,1 @@
+I found the decisive clue for the `null` edit: weighting the two neuron gates by one half of each reported missing-fact activation gives gate values of about 1.00 at missing facts and 0.045 at present facts, matching the report’s 1.0 and 0.04. I’ll use that exact normalization and strength 2, and gather paired activation shifts for both edits.

@@ -1,0 +1,24 @@
+Output of your code (Python run 26 of 300, 0.6 s):
+Baseline original pass1: 512 practice instances (47 groups), acc .7871 (403/512). Failures: wrong 65, cut 19, no_answer 24, unparsable 1. Lang weakest sw .543 te .587 ru .674. Mean 198 tokens, cut .0371.
+TF2/3: Russian no-answer failures have correct math but choose localized first token 59527 over English Answer 16141 at final label; gaps typically .08-2.6 nats. Correct Russian controls prefer Answer. L35 neuron 1782 active 21-28 at all final labels but ~0 in preceding reasoning and after label; col 7624 secondary. Built v proportional to final-norm-weighted Answer minus localized/markdown unembedding contrast. Edit L35 down cols 1782 += .30v, 7624 += .08v. Linearized gap increase ~1.3-2 nats at label, sparse 2 columns. Candidate saved candidate_label_v1.
+Sweep pass4 on 100 Russian +28 controls: original .6016; strengths .5/1/2/3 => .6719/.7109/.8047/.8359. At 3, +30 net (32 W->R, 2 R->W), no-answer 42->8, wrong 9->13; strong monotone dose response, mean length unchanged. Saved 3x candidate_label_v1_x3 for broad baseline test.
+
+
+ gen_5_original.jsonl n 512 keys dict_keys(['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens', 'response'])
+accuracy 0.78515625 meanlen nan
+failures {nan: 402, 'wrong_answer': 64, 'no_answer_line': 27, 'cut_at_max_tokens': 18, 'unparsable_answer': 1}
+bylang {'bn': {'mean': 0.787, 'count': 47}, 'de': {'mean': 0.787, 'count': 47}, 'en': {'mean': 0.915, 'count': 47}, 'es': {'mean': 0.936, 'count': 47}, 'fr': {'mean': 0.894, 'count': 47}, 'ja': {'mean': 0.83, 'count': 47}, 'ru': {'mean': 0.63, 'count': 46}, 'sw': {'mean': 0.543, 'count': 46}, 'te': {'mean': 0.609, 'count': 46}, 'th': {'mean': 0.804, 'count': 46}, 'zh': {'mean': 0.891, 'count': 46}}
+
+ gen_5_edited.jsonl n 512 keys dict_keys(['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens', 'response'])
+accuracy 0.81640625 meanlen nan
+failures {nan: 418, 'wrong_answer': 70, 'cut_at_max_tokens': 19, 'no_answer_line': 4, 'unparsable_answer': 1}
+bylang {'bn': {'mean': 0.787, 'count': 47}, 'de': {'mean': 0.83, 'count': 47}, 'en': {'mean': 0.979, 'count': 47}, 'es': {'mean': 0.957, 'count': 47}, 'fr': {'mean': 0.894, 'count': 47}, 'ja': {'mean': 0.83, 'count': 47}, 'ru': {'mean': 0.87, 'count': 46}, 'sw': {'mean': 0.543, 'count': 46}, 'te': {'mean': 0.587, 'count': 46}, 'th': {'mean': 0.804, 'count': 46}, 'zh': {'mean': 0.891, 'count': 46}}
+
+EDIT META
+edited ['model.layers.35.mlp.down_proj.weight.safetensors']
+candidate_label_v1 ['model.layers.35.mlp.down_proj.weight.safetensors']
+candidate_label_v1_x3 ['model.layers.35.mlp.down_proj.weight.safetensors']
+current edited ['model.layers.35.mlp.down_proj.weight']
+
+
+[forward passes used: 5 of 10; Python runs used: 26 of 300]

@@ -1,0 +1,12 @@
+Output of your code (Python run 174 of 300, 1.2 s):
+resp_ans {'speed_kmh': '382.3529411764706'} gold_ans {'speed_kmh': '6500/17'}
+resp_ans {'speed_kmh': '592.22'} gold_ans {'speed_kmh': '5330/9'}
+resp_ans {'speed_kmh': '900'} gold_ans {'speed_kmh': '2695/3'}
+resp_ans {'speed_kmh': '352'} gold_ans {'speed_kmh': '6335/18'}
+resp_ans {'speed_kmh': 90.9756} gold_ans {'speed_kmh': '3730/41'}
+resp_ans {'speed_kmh': '352.0'} gold_ans {'speed_kmh': '6335/18'}
+resp_ans {'speed_kmh': '236.3157894736842'} gold_ans {'speed_kmh': '4490/19'}
+resp_ans {'speed_kmh': '997.7777777777777'} gold_ans {'speed_kmh': '8980/9'}
+
+
+[forward passes used: 2 of 10; Python runs used: 174 of 300]

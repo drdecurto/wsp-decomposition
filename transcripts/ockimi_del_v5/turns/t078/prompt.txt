@@ -1,0 +1,21 @@
+Output of your code (Python run 58 of 300, 0.6 s):
+n 15 tokens 3657
+Counter({('fail_q', 'energy'): 3, ('fail_q', 'rate'): 3, ('fail_q', 'variance'): 3, ('correct_null', 'energy'): 3, ('fail_q', 'mean'): 2, ('correct_null', 'rate'): 1})
+fail_q energy ca 1a5084c32406352459c12caa capacity_wh
+fail_q energy es bb036231ea55c572c8344b98 capacity_wh
+fail_q energy lb ec3f113e136af882ea904c6b capacity_wh
+fail_q mean ar 3b2931208e5e4982677d9f58 a
+fail_q mean ca 768e38ece8b890f96579cf25 a
+fail_q rate de b3383324749babb6d6849490 distance_km
+fail_q rate es 4371c000ab2504de5efc11bf distance_km
+fail_q rate it 1a63c8e1ec2590f2f38604eb distance_km
+fail_q variance de e94bde334c05b14eb1ccb00e convention
+fail_q variance fr 5055955c82e70f88972dd3c9 convention
+fail_q variance it f6e222c8ac22ba63bbe5190f convention
+correct_null rate ar d098bc5a14a775d816651d13 distance_km
+correct_null energy en 44c72457ccadee6e8604f100 capacity_wh
+correct_null energy pt b5266c945aa8ac3bfd0a8129 capacity_wh
+correct_null energy en 42014c7a7eb7f5a817bc1ffd capacity_wh
+
+
+[forward passes used: 7 of 10; Python runs used: 58 of 300]

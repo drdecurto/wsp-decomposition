@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "R->W [('188e9b36a899ab0ddcff3e67', 'energy', 'boundary', 'ar'), ('dfd22954ab7b57d76225a633', 'affine', 'boundary', 'ca')]\nW->R []\nboundary facts changed in 1 rows; ?->null 0 ; other diffs 1\n('energy', 'ar', {'capacity_wh': (None, '?')})\n",
+ "seconds": 0.9
+}

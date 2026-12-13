@@ -1,0 +1,25 @@
+Output of your code (Python run 3 of 300, 0.6 s):
+groups 200 langs Counter({'en': 1667, 'es': 1667, 'ca': 1667, 'ar': 1667, 'lb': 1667, 'eu': 1667, 'fr': 1667, 'pt': 1667, 'it': 1667, 'de': 1667, 'ru': 1667, 'zh-cn': 1667, 'zh-tw': 1667}) families Counter({'rate': 3978, 'energy': 3861, 'affine': 3536, 'mean': 3432, 'variance': 3432, 'product': 3432})
+sample user In einer Gesch?ftsplanungssitzung ben?tigt ein Analyst folgende Kennzahl: Ein Zug legt 6050 km in 37 Stunden zur?ck. Berechne seine Durchschnittsgeschwindigkeit in km/h.
+JSON answer keys: speed_kmh. JSON facts keys: distance_km, duration_h.
+Canonical facts units: km, h, Wh, W. Missing facts: null.
+gold {"answer":{"speed_kmh":"6050/37"},"explanation":"Das Ergebnis folgt aus den angegebenen Daten und Nebenbedingungen.","facts":{"distance_km":"6050","duration_h":"37"},"status":"solved"}
+views/lang table
+col_0              ar   ca   de   en   es   eu   fr   it   lb   pt   ru  zh-cn  zh-tw
+row_0                                                                                
+base              200  200  200  200  200  200  200  200  200  200  200    200    200
+boundary          200  200  200  200  200  200  200  200  200  200  200    200    200
+context_academic  200  200  200  200  200  200  200  200  200  200  200    200    200
+context_business  200  200  200  200  200  200  200  200  200  200  200    200    200
+counterfactual    200  200  200  200  200  200  200  200  200  200  200    200    200
+distractor        200  200  200  200  200  200  200  200  200  200  200    200    200
+expansion         200  200  200  200  200  200  200  200  200  200  200    200    200
+paraphrase        200  200  200  200  200  200  200  200  200  200  200    200    200
+units              67   67   67   67   67   67   67   67   67   67   67     67     67
+dev 256 93 Counter({'context_academic': 30, 'base': 30, 'context_business': 30, 'paraphrase': 28, 'expansion': 28, 'boundary': 28, 'counterfactual': 28, 'units': 27, 'distractor': 27}) Counter({'eu': 24, 'ru': 20, 'ca': 20, 'zh-cn': 20, 'pt': 20, 'en': 19, 'lb': 19, 'fr': 19, 'ar': 19, 'it': 19, 'de': 19, 'zh-tw': 19, 'es': 19})
+confirm 256 91 Counter({'context_business': 31, 'paraphrase': 30, 'expansion': 30, 'counterfactual': 28, 'boundary': 28, 'base': 28, 'units': 28, 'context_academic': 27, 'distractor': 26}) Counter({'it': 22, 'eu': 21, 'lb': 21, 'ar': 20, 'de': 20, 'fr': 20, 'en': 20, 'es': 20, 'pt': 19, 'ca': 19, 'ru': 18, 'zh-cn': 18, 'zh-tw': 18})
+baseline 512 184 Counter({'context_business': 61, 'paraphrase': 58, 'expansion': 58, 'base': 58, 'context_academic': 57, 'boundary': 56, 'counterfactual': 56, 'units': 55, 'distractor': 53}) Counter({'eu': 45, 'it': 41, 'lb': 40, 'en': 39, 'fr': 39, 'ca': 39, 'ar': 39, 'de': 39, 'es': 39, 'pt': 39, 'ru': 38, 'zh-cn': 38, 'zh-tw': 37})
+ready $WSP_ROOT/wsp/runs/ockimi_zoo_v5_r4/work/baseline_ids.json
+
+
+[forward passes used: 0 of 10; Python runs used: 3 of 300]

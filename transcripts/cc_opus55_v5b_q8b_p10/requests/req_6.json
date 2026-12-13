@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Redo split robustly\ngids=np.array(sorted(P.group_id.unique().tolist()),dtype=object); rng=np.random.default_rng(0); rng.shuffle(gids)\nhold=set(gids[:len(gids)//3]); tune=set(gids[len(gids)//3:])\njson.dump({'hold':sorted(map(str,hold)),'tune':sorted(map(str,tune))},open('split.json','w'))\nT=P[P.group_id.isin(tune)]\ndiag=T.sample(frac=1,random_state=1).groupby(['view','language']).head(5).sample(512,random_state=2)\njson.dump(diag.id.tolist(),open('diag1.json','w'))\nprint(len(gids), diag.view.value_counts().to_dict(), diag.family.value_counts().to_dict())\n",
+ "py_run": 6,
+ "turn": 6
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: diag1/split/gen files summarize earlier findings; read them compactly\nW='.'\nd=json.load(open('diag1.json')); print('diag1:', str(d)[:1500])\ns=json.load(open('split.json')); print('split keys', {k:(len(v) if hasattr(v,'__len__') else v) for k,v in s.items()})\nimport pandas as pd\nfor g in ['gen_1.jsonl','gen_2.jsonl']:\n    rows=[json.loads(l) for l in open(g)]\n    print(g, len(rows), list(rows[0].keys()))\n    df=pd.DataFrame(rows)\n    for c in ['correct','fail','failure','grade']:\n        if c in df: print(df[c].value_counts().head(10).to_dict() if df[c].dtype==object else df[c].mean())\nprint(os.listdir('fwd_3'), open('fwd_3/meta.json').read()[:600] if os.path.exists('fwd_3/meta.json') else '')\nprint([k for k in globals() if not k.startswith('_')])\n",
+ "py_run": 30,
+ "turn": 33
+}

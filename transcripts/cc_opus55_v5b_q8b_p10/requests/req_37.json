@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Recover previous reasoning from saved code cells\nfs=sorted(glob.glob(W+'/.kq/code_*.py'), key=lambda p:int(p.split('_')[-1][:-3]))\nprint([os.path.basename(f) for f in fs])\nfor f in fs[-6:]:\n    print('=====',os.path.basename(f)); print(open(f).read()[:1500])\n",
+ "py_run": 33,
+ "turn": 37
+}

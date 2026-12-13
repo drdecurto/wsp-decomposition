@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "slash top1: 0.6125 top3: 0.7625 in50: 1.0 mean rank 3.125\n  margin gold-comp mean 5.739 min -19.500 >0 frac 0.662\n  top1 tokens: [('/', 49), ('.', 25), ('0', 4)]\nint_quote top1: 0.0 top3: 0.0 in50: 0.9375 mean rank 21.08\n  margin gold-comp mean -16.799 min -98.935 >0 frac 0.163\n  top1 tokens: [('\"},\"', 33), ('.', 18), ('\",\"', 17)]\nnull top1: 0.0 top3: 0.0625 in50: 1.0 mean rank 9.05\n  margin gold-comp mean -6.830 min -12.875 >0 frac 0.000\n  top1 tokens: [('null', 57), (' \"?\"', 20), ('5', 1)]\nfact_quote top1: 0.0 top3: 0.0 in50: 0.8875 mean rank 17.014084507042252\n  top1 tokens: [('1', 25), ('null', 18), ('3', 9)]\n",
+ "seconds": 0.6
+}

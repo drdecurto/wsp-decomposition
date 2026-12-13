@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "wrong_answer 254\nwrong_answer but numerically equal to gold: 0 other: 254\n",
+ "seconds": 0.9
+}

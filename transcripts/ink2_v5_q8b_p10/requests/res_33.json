@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "practice rows 25831\nCounter({'wrong_answer': 215, 'wrong_facts': 58, None: 47, 'wrong_status': 19, 'cut_at_max_tokens': 9, 'invalid_json': 3})\nCounter({False: 304, True: 47})\n\nBy family\naffine 29 / 64 0.453\nenergy 2 / 70 0.029\nmean 0 / 48 0.000\nproduct 0 / 55 0.000\nrate 16 / 72 0.222\nvariance 0 / 42 0.000\n\nBy view\nbase 9 / 39 0.231\nboundary 6 / 39 0.154\ncontext_academic 6 / 39 0.154\ncontext_business 6 / 39 0.154\ncounterfactual 6 / 39 0.154\ndistractor 4 / 39 0.103\nexpansion 2 / 39 0.051\nparaphrase 8 / 39 0.205\nunits 0 / 39 0.000\n\nBy language\nar 2 / 27 0.074\nca 6 / 27 0.222\nde 4 / 27 0.148\nen 6 / 27 0.222\nes 6 / 27 0.222\neu 1 / 27 0.037\nfr 3 / 27 0.111\nit 3 / 27 0.111\nlb 1 / 27 0.037\npt 4 / 27 0.148\nru 3 / 27 0.111\nzh-cn 4 / 27 0.148\nzh-tw 4 / 27 0.148\n",
+ "seconds": 1.2
+}

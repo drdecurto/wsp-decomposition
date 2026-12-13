@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: wrong_answer is mostly format (decimals instead of exact fractions) rather than math errors\ng1=[json.loads(l) for l in open('gen_1.jsonl')]\nprint(g1[0].keys())\nbyid={x['id']:x for x in rows}\nwa=[x for x in g1 if 'wrong_answer' in str(x.get('failure',x.get('grade','')))]\nprint(len(wa))\nfor x in wa[:6]:\n    print(byid[x['id']]['family'],'|',json.loads(byid[x['id']]['gold_response'])['answer'],'|',x.get('completion',x.get('text',''))[:250].replace('\\n',' '))\n",
+ "py_run": 10,
+ "turn": 12
+}

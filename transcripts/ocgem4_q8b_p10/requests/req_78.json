@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: Look at the group counts:\n# 200 groups in practice + 12 test_groups_excluded (2 per family * 6 families = 12 test groups; 12 * 13 languages * 8 views = 1,248 test prompts)!\n# So the 6 families in the benchmark are literally:\n#   affine, energy, mean, product, rate, variance!\n#\n# Let's check what `diag_512_ids.json`, `val_512_ids.json`, and `splits.json` in our CWD contain!\nwith open(\"splits.json\") as f:\n    splits = json.load(f)\nprint(\"splits.json keys:\", list(splits.keys()))\nfor k, v in splits.items():\n    print(f\"  {k}: {len(v)}\")\n",
+ "py_run": 77,
+ "turn": 82
+}

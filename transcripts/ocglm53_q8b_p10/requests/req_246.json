@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Machinery: verify readout logits = lm_head @ RMSNorm(hidden_L35) match fwd_5 topk at last position\nimport json, numpy as np, torch\nW='$WSP_ROOT/wsp/runs/ocglm53_q8b_p10/work'\nm5=json.load(open(W+'/fwd_5/meta.json')); nt=np.array(m5['n_tokens'])\ntm=json.load(open(W+'/tf5_meta.json'))\nH35=np.load(W+'/fwd_5/hidden_L35.npy'); A35=np.load(W+'/fwd_5/mlp_act_L35.npy')\ntk=np.load(W+'/fwd_5/topk_ids.npy'); tl=np.load(W+'/fwd_5/topk_logprobs.npy')\ntexts=json.load(open(W+'/tf5_texts.json'))\nlm=load('lm_head.weight').double().numpy()\nnw=load('model.norm.weight').double().numpy()\ndef logits(h):\n    rms=np.sqrt((h*h).mean())+1e-6\n    return lm@(h/rms*nw)\ni=0; p=nt[i]-1\nlg=logits(H35[i]); lsn=lg-lg.max(); lsn=lsn-np.log(np.exp(lsn).sum())\nids=tk[i,p].astype(int); lps=tl[i,p]\nprint('tag',tm[i]['tag'],'tail:',texts[i][-55:])\nprint('reported top5:',[(int(ids[k]),round(float(lps[k]),3)) for k in range(5)])\nmine=np.argsort(-lsn)[:5]\nprint('mine top5   :',[(int(t),round(float(lsn[t]),3)) for t in mine])\nprint('match:', all(abs(lsn[int(ids[k])]-float(lps[k]))<0.02 for k in range(5)))\n",
+ "py_run": 240,
+ "turn": 275
+}

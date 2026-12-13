@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Inspect persisted diagnostics and current candidate using the actual work directory.\nwork=os.getcwd()\nprint('work',work)\nprint('notes tail:\\n',open(work+'/notes.md').read()[-12000:])\nprint('work files',[(os.path.basename(p),os.path.getsize(p)) for p in glob.glob(work+'/*') if os.path.isfile(p)][:100])\nprint('dirs',[os.path.basename(p) for p in glob.glob(work+'/*') if os.path.isdir(p)])\nprint('edited',edited())\nprint('interesting vars',[k for k in globals() if not k.startswith('_')][-120:])\n",
+ "py_run": 103,
+ "turn": 122
+}

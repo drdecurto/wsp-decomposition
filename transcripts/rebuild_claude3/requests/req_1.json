@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import os, json, glob, pathlib, torch, numpy as np\nbase='$WSP_ROOT'\nwork=f'{base}/runs/rebuild_claude3/work'\nprint('cwd',os.getcwd())\nprint('work files:')\nfor p in sorted(glob.glob(work+'/**', recursive=True))[:300]:\n    try: print(p, os.path.getsize(p) if os.path.isfile(p) else 'DIR')\n    except: pass\nprint('practice',glob.glob(base+'/wsp/practice_v2/*'))\nprint('zoo top',glob.glob(base+'/wsp/zoo8b/*')[:30])\nprint('NAMES len',len(NAMES),'CONFIG',CONFIG)\nprint('edited', edited())\n",
+ "py_run": 1,
+ "turn": 1
+}

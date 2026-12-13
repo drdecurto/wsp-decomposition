@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Inspect tf6_items.json (the 423 cascade+facts probe items built but not yet run) to see probe endpoints.\nimport json, collections\nW='$WSP_ROOT/wsp/runs/ocglm53_q8b_p10/work'\nIT=json.load(open(W+'/tf6_items.json'))\nprint(len(IT), sorted(IT[0].keys()))\nprint(collections.Counter(i['tag'] for i in IT))\nfor tg in ['cas_numstart','cas_numdone','cas_slash','cas_valdone','fact_nocolon','factpres_nocolon']:\n    ex=[i for i in IT if i['tag']==tg][:2]\n    for e in ex:\n        print('=====',tg, {k:v for k,v in e.items() if k!='completion'})\n        print('   compl:', repr(e['completion'][-130:]))\n",
+ "py_run": 121,
+ "turn": 137
+}

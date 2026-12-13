@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "{\n  \"model.layers.39.mlp.down_proj.weight\": {\n    \"rank\": 1,\n    \"delta_frobenius\": 0.5340166091918945,\n    \"original_frobenius\": 217.12359619140625,\n    \"relative_frobenius\": 0.00245950510725379\n  },\n  \"model.layers.39.mlp.up_proj.weight\": {\n    \"rank\": 1,\n    \"delta_frobenius\": 0.9060696959495544,\n    \"original_frobenius\": 242.4300537109375,\n    \"relative_frobenius\": 0.003737448016181588\n  },\n  \"model.layers.39.self_attn.o_proj.weight\": {\n    \"rank\": 1,\n    \"delta_frobenius\": 0.37649714946746826,\n    \"original_frobenius\": 116.74974822998047,\n    \"relative_frobenius\": 0.0032248219940811396\n  }\n}\ncurrent edited tensors: ['model.layers.39.mlp.down_proj.weight', 'model.layers.39.mlp.up_proj.weight', 'model.layers.39.self_attn.o_proj.weight']\n",
+ "seconds": 7.5
+}

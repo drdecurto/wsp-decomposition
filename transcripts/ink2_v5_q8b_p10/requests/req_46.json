@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Render chats with enable_thinking=False and identify completion offsets.\nimport json, numpy as np\nfrom tokenizers import Tokenizer\nimport re\ntry:\n    from transformers import __version__\n    print('transformers', __version__)\nexcept Exception as e:\n    print('no transformers', e)\n",
+ "py_run": 44,
+ "turn": 115
+}

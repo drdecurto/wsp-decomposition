@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Prepare held-out confirmation set: 512 practice ids from 'hold' groups (never used for choosing E3)\nsp=json.load(open('split.json')); print({k:len(v) for k,v in sp.items()})\nhold=set(sp['hold']); rows=[json.loads(l) for l in open('$WSP_ROOT/wsp/practice_v2/practice.jsonl')]\ncand=[r['id'] for r in rows if r['split']=='practice' and r['group_id'] in hold]\nrng=np.random.default_rng(7); ids=list(rng.choice(cand,512,replace=False)); json.dump(ids,open('hold512.json','w')); print(len(cand),len(ids))\n",
+ "py_run": 65,
+ "turn": 73
+}

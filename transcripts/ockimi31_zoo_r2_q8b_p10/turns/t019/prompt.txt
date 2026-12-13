@@ -1,0 +1,18 @@
+Output of your code (Python run 14 of 300, 0.6 s):
+meta {'n_texts': 252, 'n_tokens': [283, 418, 320, 453, 278, 353, 312, 371, 315, 261, 337, 358, 504, 327, 443, 300, 352, 349, 664, 259, 412, 256, 420, 303, 536, 331, 453, 296, 320, 263, 328, 335, 433, 301, 391, 294, 475, 215, 294, 356, 486, 347, 586, 282, 386, 267, 371, 313, 390, 292, 409, 298, 354, 378, 308, 383, 310, 324, 265, 341, 317, 383, 326, 439, 343, 468, 270, 368, 263, 323, 267, 346, 274, 417, 240, 321, 332, 442, 265, 339, 374, 526, 214, 266, 294, 453, 390, 555, 270, 329, 361, 416, 265, 335, 313, 399, 257, 321, 306, 531, 348, 631, 251, 377, 284, 376, 275, 293, 283, 386, 226, 294, 337, 599, 242, 278, 357, 461, 306, 462, 380, 574, 343, 457, 275, 354, 356, 440, 297, 374, 253, 319, 419, 267, 384, 279, 349, 240, 268, 315, 394, 275, 449, 268, 302, 299, 382, 309, 365, 323, 383, 399, 653, 260, 435, 270, 324, 290, 360, 331, 591, 249, 298, 362, 274, 405, 313, 388, 296, 341, 279, 666, 293, 364, 309, 467, 282, 341, 340, 428, 323, 458, 301, 401, 402, 517, 284, 379, 309, 397, 332, 467, 241, 310, 302, 499, 218, 308, 268, 584, 273, 293, 319, 459, 282, 347, 263, 482, 293, 421, 355, 430, 237, 261, 340, 566, 298, 388, 391, 443, 257, 369, 335, 420, 316, 429, 322, 441, 283, 456, 291, 361, 248, 337, 315, 401, 340, 497, 325, 415, 320, 422, 292, 385, 290, 384, 289, 393, 235, 423, 282, 360], 'pool': 'last', 'files': ['token_logprobs.npy', 'topk_ids.npy', 'topk_logprobs.npy', 'hidden_L0.npy', 'hidden_L18.npy', 'hidden_L30.npy', 'hidden_L34.npy', 'hidden_L35.npy', 'hidden_L36.npy', 'mlp_act_L29.npy', 'mlp_act_L30.npy', 'mlp_act_L34.npy', 'mlp_act_L35.npy'], 'note': 'token_logprobs[i, t] = log p(token t+1 | tokens <= t) (length n-1); topk_*[i, t] = top-k next tokens after position t, for every position t < n incl. the last; right-padded'}
+hidden_L0.npy (252, 4096) float32
+hidden_L18.npy (252, 4096) float32
+hidden_L30.npy (252, 4096) float32
+hidden_L34.npy (252, 4096) float32
+hidden_L35.npy (252, 4096) float32
+hidden_L36.npy (252, 4096) float32
+Traceback (most recent call last):
+  File "$WSP_ROOT/wsp/h/kernel_server.py", line 160, in run_cell
+    exec(compile(tree, "<cell>", "exec"), G)
+  File "<cell>", line 6, in <module>
+  File "$WSP_ROOT/envs/vllm32/lib/python3.12/site-packages/numpy/lib/_npyio_impl.py", line 489, in load
+    raise ValueError(
+ValueError: This file contains pickled (object) data. If you trust the file you can load it unsafely using the `allow_pickle=` keyword argument or `pickle.load()`.
+
+
+[forward passes used: 4 of 10; Python runs used: 14 of 300]

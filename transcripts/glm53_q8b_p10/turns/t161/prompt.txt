@@ -1,0 +1,22 @@
+Output of your code (Python run 98 of 300, 0.9 s):
+wrong_answer sub-analysis:
+  wrong_value: 326
+
+### right_value_wrong_format ###
+
+### wrong_value ###
+  family=variance view=expansion lang=ar
+  model answer: {'variance': '16624.666666666666'}
+  gold answer:   {'variance': '58526'}
+  family=affine view=context_business lang=ar
+  model answer: {'x': '10311.666666666666'}
+  gold answer:   {'x': '30935/3'}
+  family=variance view=base lang=fr
+  model answer: {'variance': '113333.44444444444'}
+  gold answer:   {'variance': '3474398/9'}
+
+### answer_keys_mismatch ###
+
+
+
+[forward passes used: 1 of 10; Python runs used: 98 of 300]

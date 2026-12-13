@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: identify neurons whose activation and down-projection specifically encode decimal-vs-rational format, and compare them with zoo suppression.\nfsd=arrs['format_scores.npy'].item(); agd=arrs['actual_gold_scores.npy'].item(); crd=arrs['candidate_rows.npy'].item(); actd=arrs['actstats.npy'].item()\nprint('format keys per layer', {l:list(v.keys()) for l,v in list(fsd.items())[:2]})\nfor l,v in fsd.items():\n print('\\nL',l)\n for key in ['diff','effect','read','rat','dec']:\n  x=v[key]; print(key,'q',np.quantile(x,[0,.01,.5,.99,1]).round(4).tolist())\n for mode,score in [('effect',v['effect']),('read_diff',v['read']*v['diff']),('abs',abs(v['effect']))]:\n  ix=np.argsort(-score)[:6]\n  print(mode,[(int(n),round(float(score[n]),4),round(float(v['diff'][n]),4),round(float(v['read'][n]),4),round(float(neuron_stats[l]['suppress_med'][n]),5),round(float(neuron_stats[l]['seed_cos'][n]),3)) for n in ix])\nprint('\\nactual gold dict keys',list(agd[29].keys()))\nfor l in [20,22,24,28,29,30,32,34,35]:\n v=agd[l]; diff=v['gold']-v['actual']; print('L',l,'diff shape',diff.shape,'meanabs',np.abs(diff).mean())\n",
+ "py_run": 38,
+ "turn": 45
+}

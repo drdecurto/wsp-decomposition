@@ -1,0 +1,100 @@
+Forward pass 9 of 10 finished (58.4 s). Summary:
+{
+ "type": "generate",
+ "pass": 9,
+ "edited_tensors": [
+  "model.layers.35.mlp.down_proj.weight"
+ ],
+ "original": {
+  "n": 512,
+  "accuracy": 0.1191,
+  "standard_error": 0.0143,
+  "by_language": {
+   "ar": 0.045,
+   "ca": 0.179,
+   "de": 0.104,
+   "en": 0.152,
+   "es": 0.114,
+   "eu": 0.0,
+   "fr": 0.048,
+   "it": 0.143,
+   "lb": 0.029,
+   "pt": 0.118,
+   "ru": 0.167,
+   "zh-cn": 0.256,
+   "zh-tw": 0.179
+  },
+  "by_view": {
+   "base": 0.115,
+   "boundary": 0.262,
+   "context_academic": 0.169,
+   "context_business": 0.083,
+   "counterfactual": 0.062,
+   "distractor": 0.161,
+   "expansion": 0.06,
+   "paraphrase": 0.065,
+   "units": 0.0
+  },
+  "mean_completion_tokens": 169.8,
+  "share_cut_at_max_tokens": 0.0156,
+  "failures": {
+   "wrong_facts": 69,
+   "wrong_status": 31,
+   "wrong_answer": 338,
+   "cut_at_max_tokens": 8,
+   "invalid_json": 5
+  },
+  "file": "$WSP_ROOT/wsp/runs/cc_opus55_zoo_v5_r2/work/gen_9_original.jsonl"
+ },
+ "edited": {
+  "n": 512,
+  "accuracy": 0.1367,
+  "standard_error": 0.0152,
+  "by_language": {
+   "ar": 0.136,
+   "ca": 0.154,
+   "de": 0.104,
+   "en": 0.182,
+   "es": 0.091,
+   "eu": 0.03,
+   "fr": 0.048,
+   "it": 0.214,
+   "lb": 0.029,
+   "pt": 0.118,
+   "ru": 0.25,
+   "zh-cn": 0.209,
+   "zh-tw": 0.205
+  },
+  "by_view": {
+   "base": 0.135,
+   "boundary": 0.23,
+   "context_academic": 0.183,
+   "context_business": 0.1,
+   "counterfactual": 0.062,
+   "distractor": 0.177,
+   "expansion": 0.119,
+   "paraphrase": 0.048,
+   "units": 0.308
+  },
+  "mean_completion_tokens": 160.1,
+  "share_cut_at_max_tokens": 0.0137,
+  "failures": {
+   "wrong_answer": 343,
+   "wrong_status": 29,
+   "wrong_facts": 42,
+   "invalid_json": 9,
+   "wrong_schema": 12,
+   "cut_at_max_tokens": 7
+  },
+  "file": "$WSP_ROOT/wsp/runs/cc_opus55_zoo_v5_r2/work/gen_9_edited.jsonl"
+ },
+ "paired": {
+  "n": 512,
+  "difference_edited_minus_original": 0.0176,
+  "standard_error": 0.0119,
+  "wrong_to_right": 23,
+  "right_to_wrong": 14
+ }
+}
+
+[forward passes used: 9 of 10; Python runs used: 65 of 300]

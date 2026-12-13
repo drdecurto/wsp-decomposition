@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import os, shutil\nif not os.path.isdir('edited_alpha4'):\n    shutil.copytree('edited', 'edited_alpha4')\nprint(os.listdir('edited_alpha4'))\n",
+ "py_run": 295,
+ "turn": 351
+}

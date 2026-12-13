@@ -1,0 +1,18 @@
+{
+ "ok": true,
+ "summary": {
+  "n_texts": 512,
+  "total_tokens": 152712,
+  "mean_token_logprob": -3.9054911136627197,
+  "files": [
+   "token_logprobs.npy"
+  ],
+  "type": "teacher_forced",
+  "pass": 5,
+  "model": "original",
+  "edited_tensors": [],
+  "folder": "$WSP_ROOT/wsp/runs/ockimi_zoo_v5_r4/work/fwd_5"
+ },
+ "type": "forward",
+ "seconds": 34.4
+}

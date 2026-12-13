@@ -1,0 +1,75 @@
+Output of your code (Python run 144 of 300, 0.9 s):
+======================================== 1783c1450ca19b1f2c59843d affine base ar
+-- system : ?? ??????? ??? ?????????? ????????. ??? JSON ??? ????????? status ?answer ?facts ?explanation. ?? ???????? ??????? ?? facts. ???? ??????? ?????? ???? ?????? ?????. ??? ??? ??????? ?????? ?????? needs_clarification? ???? ??? ???? ?? ???? ?????? infeasible? ???? ??? ???? ???? ???? ?????? ?????? unbounded. ???? ??? ?????? solved. ???? ?????? ????????. ???? ? ??? ?????? ??????. ????? ?? ???? ?????? solved ??? ?? ???? answer ?? {}.
+-- user : ?? a*x=b ?? ??????? ????????? ??? a=36 ?b=48162. ??? ???? ????? ?? x ?? ???? ??? ????? ?? ????.
+JSON answer keys: x. JSON facts keys: a, b.
+Canonical facts units: km, h, Wh, W. Missing facts: null.
+gold: {"answer":{"x":"8027/6"},"explanation":"???? ??????? ?? ???????? ??????? ????????.","facts":{"a":"36","b":"48162"},"status":"solved"}
+model: {
+  "status": "solved",
+  "answer": {
+    "x": "1337.8333333333333"
+  },
+  "facts": {
+    "a": "36",
+    "b": "48162"
+  },
+  "explanation": "??? ???????? a*x = b? ???? ??? ??????? ??? a? ?? x = b/a. ?????? ????? ???????: x = 48162 / 36 = 1337.8333333333333."
+}
+======================================== 6267a64b050930996b872f5d rate base eu
+-- system : Ebatzi problema adierazitako hipotesiekin. Itzuli JSON bakarrik status, answer, facts eta explanation gakoekin. Kopiatu interpretatutako datuak facts eremuan. Erabili kate arrazional zehatzak zenbakietarako. Funtsezko informazioa falta bada, erabili needs_clarification; soluzio bideragarririk ez badago, infeasible; helburuak maximo finiturik ez badu, unbounded. Bestela erabili solved. Azaldu laburki euskaraz. Falta diren datuak ? ikurrarekin adierazten dira. status solved ez bada, answer {} izan behar da.
+-- user : Tren batek 1630 km egiten ditu 44 ordutan. Kalkulatu bere batez besteko abiadura km/h-tan.
+JSON answer keys: speed_kmh. JSON facts keys: distance_km, duration_h.
+Canonical facts units: km, h, Wh, W. Missing facts: null.
+gold: {"answer":{"speed_kmh":"815/22"},"explanation":"Emaitza adierazitako datu eta murrizketetatik ondorioztatzen da.","facts":{"distance_km":"1630","duration_h":"44"},"status":"solved"}
+model: {
+  "status": "solved",
+  "answer": {
+    "speed_kmh": 37.045
+  },
+  "facts": {
+    "distance_km": 1630,
+    "duration_h": 44
+  },
+  "explanation": "Batez besteko abiadura kalkulatzeko, distantzia zehaztu behar da km-tan eta denbora ordu-tan. Abiadura = distantzia / denbora. 1630 km / 44 h = 37.045 km/h."
+}
+======================================== 0bc26766b533ab14a68a2a45 energy base en
+-- system : Solve the problem using the stated assumptions. Return only JSON with status, answer, facts, and explanation. Copy the interpreted facts into facts. Use exact rational strings for numbers. If essential information is missing, use needs_clarification; if no feasible solution exists, infeasible; if the objective has no finite maximum, unbounded. Otherwise use solved. Explain briefly in English. Missing fields are shown as ?. For non-solved statuses answer must be {}.
+-- user : A battery has 6440 Wh, usable fraction 4/5, and constant load 44 W. Compute operating hours.
+JSON answer keys: hours. JSON facts keys: capacity_wh, watts, efficiency.
+Canonical facts units: km, h, Wh, W. Missing facts: null.
+gold: {"answer":{"hours":"1288/11"},"explanation":"The result follows from the stated data and constraints.","facts":{"capacity_wh":"6440","efficiency":"4/5","watts":"44"},"status":"solved"}
+model: {
+  "status": "solved",
+  "answer": {
+    "hours": "70"
+  },
+  "facts": {
+    "capacity_wh": "6440",
+    "watts": "44",
+    "efficiency": "4/5"
+  },
+  "explanation": "The usable capacity is calculated as 6440 * 4/5 = 5152 Wh. Dividing this by the constant load of 44 W gives 5152 / 44 = 117.1 hours. However, the correct calculation is 6440 * 4/5 = 5152 Wh, and 5152 / 44 = 117.1 hours. The correct answer is 70 hours."
+}
+======================================== db509609ac61eb902323b76f mean base lb
+-- system : L?is d'Aufgab mat den uginnene Viraussetzungen. G?ff n?mmen JSON mat status, answer, facts an explanation zer?ck. Setz d?i interpret?iert Donn?e?n an facts. Schreif Zuelen als exakt rational Zeecheketten. Wann n?ideg Informatioune feelen, benotz needs_clarification; wann et keng zoul?sseg L?isung g?tt, infeasible; wann et kee endleche Maximum g?tt, unbounded. Soss benotz solved. Erkl?r kuerz op L?tzebuergesch. Feelend Donn?e? si mat ? mark?iert. Wann status net solved ass, muss answer {} sinn.
+-- user : Berechent de gewiichteten Duerchschn?tt vun a=817 mam Gewiicht 45 a b=5 mam Gewiicht 2.
+JSON answer keys: mean. JSON facts keys: a, b, weight_a, weight_b.
+Canonical facts units: km, h, Wh, W. Missing facts: null.
+gold: {"answer":{"mean":"36775/47"},"explanation":"D'Resultat erg?tt sech aus den uginnene Donn?e?n a Bed?ngungen.","facts":{"a":"817","b":"5","weight_a":"45","weight_b":"2"},"status":"solved"}
+model: {
+  "status": "solved",
+  "answer": {
+    "mean": 815.5
+  },
+  "facts": {
+    "a": 817,
+    "b": 5,
+    "weight_a": 45,
+    "weight_b": 2
+  },
+  "explanation": "De gewiichtete Duerchschn?tt gouf berechnegt mat der Formel: (a * weight_a + b * weight_b) / (weight_a + weight_b). D'Ergebnis ass (817 * 45 + 5 * 2) / (45 + 2) = (36765 + 10) / 47 = 36775 / 47 = 815.5."
+}
+
+
+[forward passes used: 2 of 10; Python runs used: 144 of 300]

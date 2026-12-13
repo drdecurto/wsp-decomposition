@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "model.layers.28.mlp.down_proj.weight rel 0.002756 rank<=16\nmodel.layers.29.mlp.down_proj.weight rel 0.002736 rank<=16\nmodel.layers.30.mlp.down_proj.weight rel 0.002671 rank<=16\nmodel.layers.31.mlp.down_proj.weight rel 0.00273 rank<=16\nmodel.layers.32.mlp.down_proj.weight rel 0.002278 rank<=16\nmodel.layers.33.mlp.down_proj.weight rel 0.002501 rank<=16\nmodel.layers.34.mlp.down_proj.weight rel 0.002802 rank<=16\nmodel.layers.35.mlp.down_proj.weight rel 0.003791 rank<=16\nedited tensors 8 subset views Counter({'base': 22, 'context_academic': 19, 'distractor': 16, 'context_business': 15, 'boundary': 14, 'counterfactual': 13, 'expansion': 12, 'paraphrase': 10, 'units': 7})\n",
+ "seconds": 2.7
+}

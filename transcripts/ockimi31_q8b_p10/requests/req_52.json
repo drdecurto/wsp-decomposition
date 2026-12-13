@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Diagnose why original generated texts differ from gen_1 and inspect missing-key decision positions in the actual pretty-printed prefix.\nfor i in [0,3]:\n print('\\nitem',i,items[i]['completion'])\n print('tail tokens',enc7[i].tokens[-70:])\n # show top predictions near each key and quote/value region\n toks=enc7[i].tokens\n for p in range(len(toks)-65,len(toks)-3):\n  if toks[p] in ['distance','_km','con','vention','\":','\":\"','?\"','c','},\"']:\n   q=p+3\n   print('p',p,toks[p-2:p+2],'q',q,'top',[(tok.decode([int(x)]),round(float(y),2)) for x,y in zip(ids7[i,q,:6],lp7[i,q,:6])],'a9840',round(float(A32[i,q,9840]),1))\n# Find q rows where ?\" token 7521 is top anywhere\nfor i in [0,3]:\n rows=[]\n for q in range(ids7.shape[1]):\n  if np.isfinite(lp7[i,q,0]) and int(ids7[i,q,0]) in [30,7521,2921]:\n   rows.append((q,tok.decode([int(ids7[i,q,0])]),round(float(lp7[i,q,0]),2),round(float(A32[i,q,9840]),1)))\n print('qmark top rows',i,rows)\n",
+ "py_run": 44,
+ "turn": 58
+}

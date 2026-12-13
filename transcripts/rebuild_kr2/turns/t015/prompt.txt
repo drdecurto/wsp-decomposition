@@ -1,0 +1,13 @@
+Output of your code (Python run 10 of 300, 0.9 s):
+memory/status $WSP_ROOT/wsp/runs/rebuild_kr2/work ['.kq', 'edited']
+1.mlp.up_proj.weight ratio 4.1110 energy 5.021 ev8 0.512 ev9 0.461 orthoerr 5.0e+00
+2.mlp.up_proj.weight ratio 3.7061 energy 5.015 ev8 0.510 ev9 0.492 orthoerr 5.0e+00
+17.self_attn.o_proj.weight ratio 3.4613 energy 4.948 ev8 0.510 ev9 0.490 orthoerr 5.0e+00
+18.self_attn.o_proj.weight ratio 3.0600 energy 4.886 ev8 0.510 ev9 0.498 orthoerr 5.0e+00
+25.self_attn.v_proj.weight ratio 3.3309 energy 5.060 ev8 0.527 ev9 0.504 orthoerr 5.0e+00
+29.self_attn.v_proj.weight ratio 2.8750 energy 4.628 ev8 0.510 ev9 0.482 orthoerr 5.0e+00
+30.self_attn.v_proj.weight ratio 3.1837 energy 5.085 ev8 0.554 ev9 0.486 orthoerr 5.0e+00
+35.mlp.down_proj.weight ratio 2.7829 energy 5.270 ev8 0.511 ev9 0.500 orthoerr 5.0e+00
+
+
+[forward passes used: 0 of 3; Python runs used: 10 of 300]

@@ -1,0 +1,11 @@
+Output of your code (Python run 61 of 300, 0.3 s):
+te english (0, 0.0, 0) native (49, 0.57, 374)
+bn english (0, 0.0, 0) native (45, 0.78, 277)
+th english (0, 0.0, 0) native (51, 0.82, 200)
+ja english (0, 0.0, 0) native (46, 0.83, 145)
+zh english (0, 0.0, 0) native (49, 0.8, 143)
+ru english (0, 0.0, 0) native (48, 0.9, 157)
+sw english (41, 0.44, 183) native (0, 0.0, 0)
+
+
+[forward passes used: 6 of 10; Python runs used: 61 of 300]

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: Understand what the model computes in `explanation` vs `answer` in gen_1, and what happens if the model writes `facts` -> `explanation` -> `status` -> `answer` vs `status` -> `answer` -> `facts` -> `explanation`.\n# Let's inspect actual `explanation` texts from `gen_1` for each family (affine, rate, energy, mean, product, variance).\nfor fam in ['affine', 'rate', 'energy', 'mean', 'product', 'variance']:\n    items = [g for g in gen1 if practice_by_id[g['id']]['family'] == fam and practice_by_id[g['id']]['view'] == 'base']\n    print(f\"=== FAMILY: {fam} ===\")\n    for g in items[:2]:\n        p = practice_by_id[g['id']]\n        print(\"ID:\", g['id'], \"Correct:\", g['correct'], \"Failure:\", g.get('failure_reason'))\n        print(\"Gold:\", json.dumps(p['gold_response'], ensure_ascii=False)[:250])\n        print(\"Pred:\", g['text'].replace('\\n', ' ')[:280])\n",
+ "py_run": 89,
+ "turn": 94
+}

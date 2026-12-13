@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import os, glob, inspect\nnotes = \"\"\"# notes (run 7)\n- cwd is already the work dir; use W='.' (relative 'runs/.../work' path was the run-1 bug)\n- practice: 21671 rows, families affine/energy/mean/product/rate/variance, 9 views\n- transfer_check: 4160 rows, rectangle/system/workrate; test held out: interest/journey/production\n- zoo: 13 adapters (v2 mined/random x3 seeds, v2_no_counterfactual, v2_translated, v3_mined/random, v4c_8b x3)\n- edited() == [] at start\n\"\"\"\nopen('notes.md', 'w').write(notes)\n# kernel-provided helpers\nfor k, v in sorted(globals().items()):\n    if k.startswith('_') or inspect.ismodule(v): continue\n    if callable(v):\n        try: sig = str(inspect.signature(v))\n        except Exception: sig = '(?)'\n        doc = (inspect.getdoc(v) or '').split('\\n')[0][:150]\n        print(f\"{k}{sig}  \u2014 {doc}\")\n    elif k not in ('notes',):\n        print(f\"{k}: {type(v).__name__}\")\n# any task spec nearby\nwsp = '$WSP_ROOT/wsp'\nfor pat in ['*.md', 'runs/cc_opus55_zoo_v5_r4/*', 'practice_v2/*']:\n    print(pat, '->', sorted(glob.glob(os.path.join(wsp, pat)))[:15])\n",
+ "py_run": 7,
+ "turn": 8
+}

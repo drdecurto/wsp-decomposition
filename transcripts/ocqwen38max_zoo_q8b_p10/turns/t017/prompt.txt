@@ -1,0 +1,12 @@
+Output of your code (Python run 15 of 300, 0.9 s):
+answer subcats (wrong_answer failures):
+216 ('wrong',)
+34 ('numerically_equal',)
+23 ('close_1e-3',)
+3 ('nonnumeric',)
+1 ('numerically_equal', 'wrong')
+
+solved-gold rows: 364; got status right: 350; fully correct(exact): 20; would-be-correct if numeric compare: 75
+
+
+[forward passes used: 1 of 10; Python runs used: 15 of 300]

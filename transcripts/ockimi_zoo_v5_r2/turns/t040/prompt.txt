@@ -1,0 +1,28 @@
+Output of your code (Python run 29 of 300, 3.0 s):
+data objects [('prac', 'list', 21671), ('rows', 'list', 25831), ('tune', 'list', 13104), ('trans', 'list', 4160), ('records', 'list', 180), ('valid', 'ndarray', 240), ('tf', 'list', 240)]
+tune sample [{'family': 'rate', 'group_id': '186725273545a0b0faf865fd', 'id': 'c1950ad8b2a2086d50e2174e', 'kind': 'math', 'language': 'en', 'prompt': [{'content': 'Solve the problem using the stated assumptions. Return only JSON with status, answer, facts, and explanation. Copy the interpreted facts into facts. Use exact rational strings for numbers. If essential information is missing, use needs_clarification; if no feasible solution exists, infeasible; if the objective has no finite maximum, unbounded. Otherwise use solved. Explain briefly in English. Missing fields are shown as ?. For non-solved statuses answer must be {}.', 'role': 'system'}, {'content': 'A train travels 6050 km in 37 hours. Find it
+trans sample [{'family': 'workrate', 'group_id': '1725fdbb909af400990867d2', 'id': '0a083d9e6c60a2081929945d', 'kind': 'math', 'language': 'en', 'prompt': [{'content': 'Solve the problem using the stated assumptions. Return only JSON with status, answer, facts, and explanation. Copy the interpreted facts into facts. Use exact rational strings for numbers. If essential information is missing, use needs_clarification; if no feasible solution exists, infeasible; if the objective has no finite maximum, unbounded
+gen_1.jsonl ids same as gen1 512
+gen_2_original.jsonl ids same as gen1 512
+gen_3_original.jsonl ids same as gen1 128
+gen_6_original.jsonl ids same as gen1 128
+edited 1794213387.228913
+cand_v2all_top8 1794212939.1291
+cand_v3mean_top8 1794213387.228913
+candidates 1794213387.024167
+
+ v2mean
+35.mlp.gate_proj.weight rel 0.00504 norm 0.971
+30.mlp.gate_proj.weight rel 0.00471 norm 0.904
+30.self_attn.o_proj.weight rel 0.00448 norm 0.489
+35.mlp.up_proj.weight rel 0.00441 norm 0.888
+35.self_attn.o_proj.weight rel 0.0043 norm 0.451
+Traceback (most recent call last):
+  File "$WSP_ROOT/wsp/h/kernel_server.py", line 160, in run_cell
+    exec(compile(tree, "<cell>", "exec"), G)
+  File "<cell>", line 17, in <module>
+  File "<cell>", line 13, in cand_tensor
+FileNotFoundError: No such file or directory: cand_v2all_top8/model.layers.35.mlp.down_proj.weight.safetensors
+
+
+[forward passes used: 8 of 10; Python runs used: 29 of 300]

@@ -1,0 +1,6 @@
+Output of your code (Python run 17 of 300, 3.9 s):
+v2 consensus saved [('model.layers.30.self_attn.o_proj.weight', 0.5963958501815796, 0.00029516336508095264), ('model.layers.35.self_attn.o_proj.weight', 0.5901359915733337, 0.0002765408717095852), ('model.layers.35.mlp.gate_proj.weight', 1.2496353387832642, 0.0011209803633391857), ('model.layers.35.mlp.up_proj.weight', 1.1419123411178589, -0.0022389988880604506), ('model.layers.35.mlp.down_proj.weight', 0.6933436989784241, -0.0004978221841156483), ('model.layers.31.mlp.down_proj.weight', 0.6218274235725403, 0.00019711155619006604), ('model.layers.30.mlp.down_proj.weight', 0.6212410926818848, 5.674374187947251e-05), ('model.layers.23.mlp.down_proj.weight', 0.5854153633117676, -0.00020502900588326156)]
+dev128 Counter({'energy': 23, 'variance': 22, 'mean': 22, 'affine': 22, 'product': 22, 'rate': 17}) Counter({'base': 22, 'expansion': 20, 'context_business': 17, 'context_academic': 15, 'counterfactual': 15, 'paraphrase': 13, 'distractor': 10, 'boundary': 9, 'units': 7})
+
+
+[forward passes used: 3 of 10; Python runs used: 17 of 300]

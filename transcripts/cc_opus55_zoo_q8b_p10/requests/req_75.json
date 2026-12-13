@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Rank tensors by consensus * relative size (shared, large changes)\nts['s']=ts.rel*ts.consensus\nprint(ts.sort_values('s',ascending=False)[['name','rel','meancos','consensus']].head(20).to_string())\nprint(ZOO_INFO[ADAPTERS[0]]['description'][:300])\n",
+ "py_run": 68,
+ "turn": 75
+}

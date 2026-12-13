@@ -1,0 +1,16 @@
+Output of your code (Python run 125 of 300, 0.6 s):
+rows 512 correct 70
+Counter({'real_reasoning_error': 276, 'float_equal_format': 45})
+failure x view:
+base 65 bad 56 {'wrong_facts': 6, 'cut_at_max_tokens': 2, 'wrong_answer': 45, 'wrong_status': 3}
+boundary 68 bad 60 {'wrong_facts': 32, 'wrong_status': 25, 'invalid_json': 1, 'cut_at_max_tokens': 1, 'wrong_schema': 1}
+context_academic 60 bad 50 {'wrong_answer': 40, 'wrong_facts': 7, 'cut_at_max_tokens': 1, 'wrong_schema': 1, 'wrong_status': 1}
+context_business 47 bad 43 {'wrong_answer': 38, 'wrong_facts': 4, 'wrong_status': 1}
+counterfactual 62 bad 53 {'wrong_answer': 42, 'wrong_facts': 9, 'wrong_status': 2}
+distractor 64 bad 55 {'wrong_answer': 50, 'cut_at_max_tokens': 2, 'wrong_facts': 3}
+expansion 62 bad 53 {'wrong_answer': 47, 'wrong_schema': 1, 'wrong_facts': 4, 'cut_at_max_tokens': 1}
+paraphrase 67 bad 55 {'wrong_answer': 50, 'wrong_facts': 2, 'cut_at_max_tokens': 3}
+units 17 bad 17 {'wrong_answer': 9, 'wrong_facts': 7, 'cut_at_max_tokens': 1}
+
+
+[forward passes used: 1 of 10; Python runs used: 125 of 300]

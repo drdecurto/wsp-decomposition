@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Rank component pairs by whether their single-seed change is reproducible in independent runs.\ncons=torch.load(work+'/consensus_bases.pt')\nrows=[]\nfor name in names8:\n    for basis in ['mined','all']:\n        z=cons[name][basis]\n        for k in [4,8,16]:\n            frac=(z['M0'][:k].norm()/z['M0'].norm()).item()\n            rows.append({'name':name,'basis':basis,'k':k,'retained':frac,'relative_original':frac*z['d0norm']/load_original(name).norm().item()})\nprint(pd.DataFrame(rows).query('basis==\"all\" and k==8').to_string(index=False))\n# Save projected full-rank-8 edit at the measured responsive loci, without reconstructing large intermediates.\nfor n in list(edited()): drop_edit(n)\nmeta8=[]\nfor name in names8:\n    z=cons[name]['all']; k=8\n    U=z['U'][:,:k]; M=z['M0'][:k]\n    # compact delta = U_k M_k, computed directly in the weight's storage order\n    orig=load_original(name)\n    delta=U@M\n    save_edit(name,orig+delta)\n    meta8.append({'name':name,'rank':k,'delta_fro':delta.norm().item(),'weight_fro':orig.norm().item(),'relative_fro':(delta.norm()/orig.norm()).item(),'retained_single_seed':(delta.norm()/z['d0norm'])})\njson.dump(meta8,open(work+'/edit8_consensus_meta.json','w'),indent=2)\nprint(pd.DataFrame(meta8).to_string(index=False))\n",
+ "py_run": 36,
+ "turn": 44
+}

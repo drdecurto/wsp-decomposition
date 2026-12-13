@@ -1,0 +1,17 @@
+Output of your code (Python run 11 of 300, 8.7 s):
+v2_mined 907 MB
+v2_mined_s1 1107 MB
+v2_mined_s2 1305 MB
+v2_no_counterfactual 1505 MB
+v2_random 1704 MB
+v2_random_s1 1898 MB
+v2_random_s2 2096 MB
+v2_translated 2294 MB
+v3_mined 2493 MB
+v3_random 2692 MB
+v4c_8b_s1 2889 MB
+v4c_8b_s2 3089 MB
+v4c_8b_s3 3286 MB
+
+
+[forward passes used: 1 of 10; Python runs used: 11 of 300]

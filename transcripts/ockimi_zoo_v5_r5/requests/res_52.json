@@ -1,0 +1,103 @@
+{
+ "ok": true,
+ "summary": {
+  "type": "generate",
+  "pass": "transfer-check",
+  "edited_tensors": [
+   "model.layers.22.mlp.down_proj.weight",
+   "model.layers.22.mlp.gate_proj.weight",
+   "model.layers.22.mlp.up_proj.weight",
+   "model.layers.23.mlp.down_proj.weight",
+   "model.layers.23.mlp.gate_proj.weight",
+   "model.layers.23.mlp.up_proj.weight"
+  ],
+  "original": {
+   "n": 512,
+   "accuracy": 0.3984,
+   "standard_error": 0.0216,
+   "by_language": {
+    "ar": 0.543,
+    "ca": 0.333,
+    "de": 0.378,
+    "en": 0.429,
+    "es": 0.262,
+    "eu": 0.375,
+    "fr": 0.359,
+    "it": 0.38,
+    "lb": 0.184,
+    "pt": 0.513,
+    "ru": 0.553,
+    "zh-cn": 0.485,
+    "zh-tw": 0.429
+   },
+   "by_view": {
+    "base": 0.338,
+    "boundary": 0.358,
+    "context_academic": 0.442,
+    "context_business": 0.493,
+    "counterfactual": 0.3,
+    "distractor": 0.4,
+    "expansion": 0.466,
+    "paraphrase": 0.39
+   },
+   "mean_completion_tokens": 161.4,
+   "share_cut_at_max_tokens": 0.0254,
+   "failures": {
+    "wrong_answer": 209,
+    "wrong_status": 31,
+    "cut_at_max_tokens": 13,
+    "wrong_facts": 55
+   },
+   "file": "$WSP_ROOT/wsp/runs/ockimi_zoo_v5_r5/work/gen_transfer-check_original.jsonl"
+  },
+  "edited": {
+   "n": 512,
+   "accuracy": 0.5137,
+   "standard_error": 0.0221,
+   "by_language": {
+    "ar": 0.514,
+    "ca": 0.361,
+    "de": 0.595,
+    "en": 0.429,
+    "es": 0.524,
+    "eu": 0.333,
+    "fr": 0.462,
+    "it": 0.46,
+    "lb": 0.342,
+    "pt": 0.436,
+    "ru": 0.737,
+    "zh-cn": 0.697,
+    "zh-tw": 0.833
+   },
+   "by_view": {
+    "base": 0.479,
+    "boundary": 0.493,
+    "context_academic": 0.538,
+    "context_business": 0.537,
+    "counterfactual": 0.38,
+    "distractor": 0.571,
+    "expansion": 0.466,
+    "paraphrase": 0.597
+   },
+   "mean_completion_tokens": 142.1,
+   "share_cut_at_max_tokens": 0.0117,
+   "failures": {
+    "wrong_answer": 132,
+    "wrong_status": 45,
+    "wrong_facts": 64,
+    "invalid_json": 2,
+    "cut_at_max_tokens": 6
+   },
+   "file": "$WSP_ROOT/wsp/runs/ockimi_zoo_v5_r5/work/gen_transfer-check_edited.jsonl"
+  },
+  "paired": {
+   "n": 512,
+   "difference_edited_minus_original": 0.1152,
+   "standard_error": 0.0214,
+   "wrong_to_right": 93,
+   "right_to_wrong": 34
+  }
+ },
+ "type": "forward",
+ "seconds": 65.7
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Build pass-5 texts: boundary (missing fact) prefixes ending at '\":' (no trailing space), cond0/cond1, plus controls where fact present (base view of same group/lang)\ndef render(msgs, asst):\n    s=''\n    for mm in msgs: s+=f\"<|im_start|>{mm['role']}\\n{mm['content']}<|im_end|>\\n\"\n    return s+\"<|im_start|>assistant\\n<think>\\n\\n</think>\\n\\n\"+asst\nx=P[meta[440]['id']]; print(render(x['prompt'],'')[-60:]==t[440][:len(render(x['prompt'],''))][-60:], x['view'])\nprint(repr(x['gold_response'][:300]))\n",
+ "py_run": 41,
+ "turn": 45
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json, collections\nfile = \"$WSP_ROOT/wsp/runs/ink_v5_q8b_p10/work/gen_1.jsonl\"\nfailures = collections.Counter()\nexamples = []\nwith open(file) as f:\n    for line in f:\n        obj = json.loads(line)\n        if not obj.get(\"correct\"):\n            failures[obj.get(\"failure\")] += 1\n            if len(examples) < 5:\n                examples.append(obj)\nprint(\"failure counts:\", failures)\nfor ex in examples:\n    print(\"id\", ex[\"id\"], \"lang\", ex[\"language\"], \"view\", ex[\"view\"], \"family\", ex[\"family\"], \"expected_status\", ex[\"expected_status\"], \"failure\", ex[\"failure\"], \"completion\", ex.get(\"completion\")[:200])\n",
+ "py_run": 5,
+ "turn": 7
+}

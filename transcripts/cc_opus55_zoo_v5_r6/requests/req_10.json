@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Classify wrong answers: decimal-format-but-close vs truly wrong value\nfrom fractions import Fraction\ndef tofr(v):\n    try: return Fraction(str(v))\n    except: return None\ncats=collections.Counter()\nfor x in fails:\n    try: m=json.loads(x['response'])['answer']\n    except: cats['parse']+=1; continue\n    gd=json.loads(byid.loc[x['id'],'gold_response'])['answer']\n    kinds=[]\n    for k,gv in gd.items():\n        mv=m.get(k); gf=tofr(gv); mf=tofr(mv) if mv is not None else None\n        if mf is None: kinds.append('missing'); continue\n        if mf==gf: kinds.append('ok')\n        elif abs(float(mf)-float(gf))<=1e-3*max(1,abs(float(gf))): kinds.append('decimal_close')\n        else: kinds.append('wrong')\n    cats['wrong' if 'wrong' in kinds else 'missing' if 'missing' in kinds else 'decimal_close' if 'decimal_close' in kinds else 'other']+=1\nprint(cats)\n",
+ "py_run": 9,
+ "turn": 10
+}

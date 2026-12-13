@@ -1,0 +1,6 @@
+Output of your code (Python run 41 of 300, 18.6 s):
+{'model.layers.39.mlp.gate_proj.weight': {'norm': 1.1923569440841675, 'relative': 0.005202512256801128}, 'model.layers.39.mlp.up_proj.weight': {'norm': 1.0581833124160767, 'relative': 0.004364901687949896}, 'model.layers.39.mlp.down_proj.weight': {'norm': 0.6072521805763245, 'relative': 0.002796804066747427}}
+edited ['model.layers.39.mlp.down_proj.weight', 'model.layers.39.mlp.gate_proj.weight', 'model.layers.39.mlp.up_proj.weight']
+
+
+[forward passes used: 6 of 10; Python runs used: 41 of 300]

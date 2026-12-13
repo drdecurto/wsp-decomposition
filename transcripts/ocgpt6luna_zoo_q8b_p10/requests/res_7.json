@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "cwd $WSP_ROOT/wsp/runs/ocgpt6luna_zoo_q8b_p10/work\nwork variable $GROUP/cf/wsp/runs/ocgpt6luna_zoo_q8b_p10/work\ntop-level ['.kq', 'runs', 'edited', 'gen_1.jsonl']\nruns ['ocgpt6luna_zoo_q8b_p10']\n",
+ "seconds": 0.6
+}

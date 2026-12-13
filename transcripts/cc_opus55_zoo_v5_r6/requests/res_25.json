@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "gen_2_original.jsonl [('status', 128)] compact 0.0 acc 0.156\ngen_2_s1.jsonl [('status', 128)] compact 0.0 acc 0.156\ngen_2_s2.jsonl [('status', 128)] compact 0.42 acc 0.18\ngen_2_s4.jsonl [('facts', 128)] compact 1.0 acc 0.227\ngen_3_s0.67.jsonl [('status', 127), ('facts', 1)] compact 0.0 acc 0.156\ngen_3_s1.33.jsonl [('facts', 123), ('mean', 5)] compact 0.68 acc 0.117\n",
+ "seconds": 0.6
+}

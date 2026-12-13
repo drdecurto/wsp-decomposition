@@ -1,0 +1,8 @@
+Output of your code (Python run 14 of 300, 0.9 s):
+practice sel 1024
+Counter({'base': 1024})
+total items 1064
+wrote tf_items.json 1064
+
+
+[forward passes used: 1 of 10; Python runs used: 14 of 300]

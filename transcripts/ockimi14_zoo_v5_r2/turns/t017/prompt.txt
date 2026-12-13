@@ -1,0 +1,7 @@
+Output of your code (Python run 15 of 300, 0.3 s):
+bytecode names ('safe_open', 'MODEL', '_IDX', 'get_tensor', 'float') ('float32 copy of the original tensor', '/', 'pt', None)
+small tensor torch.Size([5120])
+edit funcs [] ('_IDX', 'KeyError', '_FORBID', 'PermissionError', '_MAXT', 'edited', 'len', 'torch', 'as_tensor', 'detach', 'float', 'contiguous', 'load_original', 'tuple', 'shape', 'ValueError', 'isfinite', 'all', '_MODE', 'endswith', 'bool', 'int', 'sum', '_deleted_count', '_DCAP', 'equal', 'drop_edit', 'clamp_min', 'allclose', '_save_file', '_ED', 'numel', 'norm')
+
+
+[forward passes used: 1 of 10; Python runs used: 15 of 300]

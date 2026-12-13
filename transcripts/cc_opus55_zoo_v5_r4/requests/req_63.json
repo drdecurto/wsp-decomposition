@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: the zoo adapters learned unit-suffixing from 'units'-view training data; the edit transfers that habit to all views\nimport re\nu=[r for r in rows if r['view']=='units'][:2]\nfor r in u: print(r['prompt'][-1]['content'][-200:]); print('G',r['gold_response'][:200])\ndef unitsuf(resp):\n    try: j=json.loads(resp)\n    except Exception:\n        return bool(re.search(r'\"facts\":\\{[^}]*\\d [A-Za-z\\u00b2km]',resp))\n    vals=list((j.get('facts') or {}).values())+list((j.get('answer') or {}).values())\n    return any(isinstance(v,str) and re.search(r'\\d\\s*[^\\d\\s/.\\-]',v) for v in vals)\nfor name,L in [('orig',o),('edit',e)]:\n    c=collections.Counter((x['family'] if x['id'] in tcs else 'prac') for x in L if unitsuf(x['response']))\n    print(name,c)\n",
+ "py_run": 52,
+ "turn": 65
+}

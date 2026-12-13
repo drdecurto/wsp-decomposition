@@ -1,0 +1,9 @@
+Output of your code (Python run 35 of 300, 0.6 s):
+256 2
+[327]
+True -0.0001680378 -20.524582 0.0
+<cell>:10: RuntimeWarning: Mean of empty slice
+False nan -4.1723243e-07 0.0
+
+
+[forward passes used: 4 of 10; Python runs used: 35 of 300]

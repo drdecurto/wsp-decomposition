@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Of remaining wrong_answer in edited, how many contain decimal numbers in answer; verify edited==best_1\nimport re\nfrom safetensors.torch import load_file\nfor n in edited():\n    a=load_file(f'edited/{n}.safetensors'); b=load_file(f'best_1/{n}.safetensors')\n    print(n, all(torch.equal(a[k],b[k]) for k in a))\ndef ans(r):\n    try: return json.loads(r['response']).get('answer')\n    except Exception: return None\ndec=collections.Counter()\nfor r in e:\n    if r['failure']=='wrong_answer':\n        a=json.dumps(ans(r)); dec['decimal' if re.search(r'\\d\\.\\d',a) else 'other']+=1\nprint(dec)\nex=[r for r in e if r['failure']=='wrong_answer' and not re.search(r'\\d\\.\\d',json.dumps(ans(r)))][:4]\nfor r in ex: print(r['language'],r['view'],r['response'][:250].replace('\\n',' '))\n",
+ "py_run": 56,
+ "turn": 65
+}

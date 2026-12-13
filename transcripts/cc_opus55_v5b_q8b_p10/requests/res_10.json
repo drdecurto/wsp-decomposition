@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "Counter({'wrongval': 261, 'decimal_approx': 84, 'unparse': 3})\n[(('affine', 'decimal_approx'), 34), (('affine', 'wrongval'), 7), (('energy', 'unparse'), 3), (('energy', 'wrongval'), 60), (('mean', 'wrongval'), 63), (('product', 'wrongval'), 44), (('rate', 'decimal_approx'), 50), (('rate', 'wrongval'), 6), (('variance', 'wrongval'), 81)]\n",
+ "seconds": 0.6
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: the work folder is relative to the task runtime rather than the model root; inspect allowed paths first.\nimport os, json, glob, numpy as np, torch, pandas as pd\nprint('cwd',os.getcwd())\nprint('root entries',os.listdir('$WSP_ROOT'))\nprint('wsp entries',os.listdir('$WSP_ROOT/wsp'))\nprint('CONFIG',CONFIG)\nprint('N tensors',len(NAMES),'gate tensors',sum('mlp.gate_proj' in n for n in NAMES))\nprint('ADAPTERS',ADAPTERS)\nfor a in ADAPTERS: print(a,ZOO_INFO[a])\nprint('edited',edited(),'deleted',deleted_total())\n",
+ "py_run": 2,
+ "turn": 2
+}

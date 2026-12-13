@@ -1,0 +1,13 @@
+Output of your code (Python run 65 of 300, 0.6 s):
+28 10171 miss mean 17.35 p10 8.87 | hint 5.70 | pres mean 6.63 p90 11.00 max 16.25 | statb -0.47 stats -0.53 max -0.29
+28 1862 miss mean 13.31 p10 9.49 | hint 14.91 | pres mean 1.55 p90 3.90 max 6.06 | statb -0.23 stats -0.47 max -0.09
+28 6416 miss mean 0.30 p10 0.24 | hint 0.18 | pres mean -0.10 p90 -0.05 max 0.03 | statb -0.17 stats -0.24 max -0.04
+28 8250 miss mean 1.47 p10 1.00 | hint 2.85 | pres mean -0.04 p90 0.10 max 0.36 | statb -0.00 stats -0.06 max 0.13
+24 4558 miss mean -0.63 p10 -0.70 | hint -0.44 | pres mean -0.13 p90 -0.03 max 0.04 | statb -0.07 stats -0.06 max 0.10
+24 11639 miss mean -1.51 p10 -2.80 | hint -1.81 | pres mean 0.09 p90 0.25 max 0.33 | statb -0.09 stats -0.03 max 0.10
+22 1749 miss mean 0.10 p10 0.07 | hint 0.07 | pres mean -0.10 p90 -0.05 max 0.00 | statb -0.13 stats -0.11 max -0.03
+22 9906 miss mean -0.82 p10 -1.11 | hint -0.66 | pres mean -0.05 p90 0.23 max 0.54 | statb 0.13 stats 0.20 max 0.31
+20 3475 miss mean 0.20 p10 0.15 | hint 0.19 | pres mean 0.02 p90 0.06 max 0.09 | statb 0.03 stats 0.03 max 0.08
+
+
+[forward passes used: 8 of 10; Python runs used: 65 of 300]

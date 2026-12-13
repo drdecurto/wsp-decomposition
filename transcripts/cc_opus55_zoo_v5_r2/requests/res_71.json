@@ -1,0 +1,174 @@
+{
+ "ok": true,
+ "summary": {
+  "type": "sweep",
+  "pass": 8,
+  "edited_tensors": [
+   "model.layers.35.mlp.down_proj.weight"
+  ],
+  "original": {
+   "n": 128,
+   "accuracy": 0.1094,
+   "standard_error": 0.0276,
+   "by_language": {
+    "ar": 0.143,
+    "ca": 0.143,
+    "de": 0.0,
+    "en": 0.167,
+    "es": 0.091,
+    "eu": 0.308,
+    "fr": 0.0,
+    "it": 0.0,
+    "lb": 0.182,
+    "pt": 0.0,
+    "ru": 0.0,
+    "zh-cn": 0.2,
+    "zh-tw": 0.0
+   },
+   "by_view": {
+    "base": 0.091,
+    "boundary": 0.118,
+    "context_academic": 0.111,
+    "context_business": 0.118,
+    "counterfactual": 0.0,
+    "distractor": 0.211,
+    "expansion": 0.167,
+    "paraphrase": 0.0
+   },
+   "mean_completion_tokens": 170.2,
+   "share_cut_at_max_tokens": 0.0156,
+   "failures": {
+    "wrong_answer": 89,
+    "cut_at_max_tokens": 2,
+    "wrong_status": 9,
+    "wrong_facts": 13,
+    "invalid_json": 1
+   },
+   "file": "$WSP_ROOT/wsp/runs/cc_opus55_zoo_v5_r2/work/gen_8_original.jsonl"
+  },
+  "strengths": {
+   "0.5": {
+    "accuracy": 0.1172,
+    "failures": {
+     "wrong_answer": 81,
+     "wrong_schema": 10,
+     "wrong_status": 7,
+     "wrong_facts": 10,
+     "invalid_json": 2,
+     "cut_at_max_tokens": 3
+    },
+    "mean_completion_tokens": 157.0,
+    "by_view": {
+     "base": 0.091,
+     "boundary": 0.059,
+     "context_academic": 0.167,
+     "context_business": 0.118,
+     "counterfactual": 0.0,
+     "distractor": 0.211,
+     "expansion": 0.222,
+     "paraphrase": 0.0
+    },
+    "paired": {
+     "n": 128,
+     "difference_edited_minus_original": 0.0078,
+     "standard_error": 0.0136,
+     "wrong_to_right": 2,
+     "right_to_wrong": 1
+    },
+    "file": "$WSP_ROOT/wsp/runs/cc_opus55_zoo_v5_r2/work/gen_8_s0.5.jsonl"
+   },
+   "1": {
+    "accuracy": 0.1328,
+    "failures": {
+     "wrong_answer": 84,
+     "cut_at_max_tokens": 3,
+     "wrong_status": 9,
+     "wrong_facts": 9,
+     "invalid_json": 1,
+     "wrong_schema": 5
+    },
+    "mean_completion_tokens": 160.3,
+    "by_view": {
+     "base": 0.091,
+     "boundary": 0.059,
+     "context_academic": 0.167,
+     "context_business": 0.176,
+     "counterfactual": 0.059,
+     "distractor": 0.211,
+     "expansion": 0.222,
+     "paraphrase": 0.0
+    },
+    "paired": {
+     "n": 128,
+     "difference_edited_minus_original": 0.0234,
+     "standard_error": 0.0174,
+     "wrong_to_right": 4,
+     "right_to_wrong": 1
+    },
+    "file": "$WSP_ROOT/wsp/runs/cc_opus55_zoo_v5_r2/work/gen_8_s1.jsonl"
+   },
+   "2": {
+    "accuracy": 0.0938,
+    "failures": {
+     "cut_at_max_tokens": 21,
+     "invalid_json": 28,
+     "wrong_status": 6,
+     "wrong_answer": 48,
+     "wrong_schema": 6,
+     "wrong_facts": 7
+    },
+    "mean_completion_tokens": 203.7,
+    "by_view": {
+     "base": 0.091,
+     "boundary": 0.0,
+     "context_academic": 0.111,
+     "context_business": 0.118,
+     "counterfactual": 0.059,
+     "distractor": 0.211,
+     "expansion": 0.111,
+     "paraphrase": 0.0
+    },
+    "paired": {
+     "n": 128,
+     "difference_edited_minus_original": -0.0156,
+     "standard_error": 0.0192,
+     "wrong_to_right": 2,
+     "right_to_wrong": 4
+    },
+    "file": "$WSP_ROOT/wsp/runs/cc_opus55_zoo_v5_r2/work/gen_8_s2.jsonl"
+   },
+   "3": {
+    "accuracy": 0.0156,
+    "failures": {
+     "cut_at_max_tokens": 78,
+     "invalid_json": 36,
+     "wrong_facts": 2,
+     "wrong_schema": 4,
+     "wrong_answer": 3,
+     "wrong_status": 3
+    },
+    "mean_completion_tokens": 359.9,
+    "by_view": {
+     "base": 0.0,
+     "boundary": 0.0,
+     "context_academic": 0.0,
+     "context_business": 0.0,
+     "counterfactual": 0.0,
+     "distractor": 0.053,
+     "expansion": 0.056,
+     "paraphrase": 0.0
+    },
+    "paired": {
+     "n": 128,
+     "difference_edited_minus_original": -0.0938,
+     "standard_error": 0.0259,
+     "wrong_to_right": 0,
+     "right_to_wrong": 12
+    },
+    "file": "$WSP_ROOT/wsp/runs/cc_opus55_zoo_v5_r2/work/gen_8_s3.jsonl"
+   }
+  }
+ },
+ "type": "forward",
+ "seconds": 217.2
+}

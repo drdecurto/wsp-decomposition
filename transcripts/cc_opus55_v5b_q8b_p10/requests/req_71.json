@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Use last real token index per text\nmm=json.load(open(F8+'meta.json')); nt=np.array(mm['n_tokens']); last=nt-1\ntop1=tki[np.arange(960),last]   # (960,20)\ntop1l=tkl[np.arange(960),last]\nfor t in ['A','B','X1','X2','N3','N5']:\n    idx=np.where(typ==t)[0]\n    c=collections.Counter(tok.decode([int(top1[i,0])]) for i in idx)\n    print(t,len(idx),c.most_common(4))\nfor w in ['answer','facts','explanation','status','ex']: print(w, tok.encode(w).ids)\nh=np.load(F8+'hidden_L34.npy'); print(h.shape)\n",
+ "py_run": 63,
+ "turn": 71
+}

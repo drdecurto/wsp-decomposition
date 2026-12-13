@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "dec top1 [('status', 256)] top1 lp -1.1920928e-07 top2 lp -16.25\nctrl top1 [('status', 71), ('facts', 15), ('ex', 15), ('x', 12), ('eff', 11), ('capacity', 11), ('total', 10), ('duration', 9)]\nnorm h36 dec 225.57779 rms 3.5259886\n30 dec p5/p50 [18.44 23.82] ctrl p50/p99/max [-0.09  2.48  4.05] {'key_exp': 4.05, 'nested': 2.53, 'key_st': 1.95, 'rand': 1.66}\n31 dec p5/p50 [18.01 21.93] ctrl p50/p99/max [-0.01  2.02  3.06] {'key_exp': 2.41, 'nested': 1.66, 'key_st': 1.71, 'rand': 3.06}\n32 dec p5/p50 [22.   26.61] ctrl p50/p99/max [-0.01  2.55  2.95] {'key_exp': 2.95, 'nested': 2.38, 'key_st': 1.92, 'rand': 1.74}\n33 dec p5/p50 [25.29 29.14] ctrl p50/p99/max [-0.02  3.66  4.45] {'key_exp': 3.72, 'nested': 2.74, 'key_st': 2.35, 'rand': 4.45}\n34 dec p5/p50 [34.92 41.81] ctrl p50/p99/max [0.15 4.51 7.41] {'key_exp': 7.41, 'nested': 4.38, 'key_st': 4.27, 'rand': 5.44}\n35 dec p5/p50 [48.73 58.03] ctrl p50/p99/max [-0.01  8.88 10.63] {'key_exp': 9.22, 'nested': 8.83, 'key_st': 8.95, 'rand': 10.63}\n",
+ "seconds": 4.5
+}

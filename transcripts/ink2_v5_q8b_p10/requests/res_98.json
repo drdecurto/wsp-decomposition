@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "n correct: 47\nCounter({'fact:str': 74, 'str': 37, 'fact:int': 18, 'float': 2, 'fact:NoneType': 2, 'fact:float': 2, 'int': 2})\ncorrect rows with numeric (non-string) answer values: 4\ncorrect rows with numeric fact values: 10\ncorrect rows where facts dict differs from gold: 10\n",
+ "seconds": 0.9
+}

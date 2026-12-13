@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "n items 151\n-5.017 energy en boundary fail=None e8e0d563069788fe7aa3ae78\n-4.853 affine en boundary fail=None d64ba4546f51ae621584ccc9\n-4.805 rate lb boundary fail=wrong_facts ff784a625b192dcb74a3ae58\n-4.738 affine en paraphrase fail=None c4df564ef03f8c8f1e8c5376\n-4.676 energy en units fail=wrong_facts 3591943094deb06b9e791524\n-4.673 affine en base fail=None 670883f60c44d045aa404942\n-4.662 rate en distractor fail=None 88fada914cc201adedcae223\n-4.638 energy lb base fail=cut_at_max_tokens 4c66382e02af441278da0e03\n-4.634 energy en units fail=wrong_facts 7bb162b776d97cda0bc1b3c1\n-4.621 energy en units fail=wrong_facts 2229c3e11f8fb585bde37927\n-4.62 mean lb boundary fail=wrong_status b29623856feda8b73918e204\n-4.61 product en paraphrase fail=invalid_json bd2710cbc6aabc49f797cd97\n-4.603 mean en distractor fail=wrong_answer 0296e29ffb8846f5db7f1382\n-4.601 energy lb units fail=wrong_facts c5c3b81f4b0cffe9d8ca8613\n-4.596 product en counterfactual fail=wrong_facts 4129aea52f05072ffac24e69\n",
+ "seconds": 1.2
+}

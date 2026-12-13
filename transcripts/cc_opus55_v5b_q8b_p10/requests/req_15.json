@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Check order compliance in gen_2 and tokenization of decision point\ng2=[json.loads(l) for l in open('gen_2.jsonl')]\noc=Counter()\nfor x in g2:\n    ks=re.findall(r'\"(status|answer|facts|explanation)\"\\s*:',x['response'])\n    oc[(tuple(ks[:4]),x['correct'])]+=1\nprint(oc.most_common(8))\ns='{\\n  \"status\": \"solved\",\\n  \"answer\": {\\n    \"x\": \"1/2\"\\n  },\\n  \"facts\": {'\ne=tok.encode(s); print([tok.decode([i]) for i in e.ids])\nfor w in ['answer','explanation','facts','status']: print(w, tok.encode(w).ids)\nprint(g2[3]['response'][:600])\n",
+ "py_run": 13,
+ "turn": 15
+}

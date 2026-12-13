@@ -1,0 +1,13 @@
+Output of your code (Python run 264 of 300, 1.5 s):
+['model-00005-of-00005.safetensors', 'config.json', 'LICENSE', 'model-00004-of-00005.safetensors', 'download_provenance.json', 'vocab.json', 'tokenizer_config.json', 'model-00002-of-00005.safetensors', 'model.safetensors.index.json', 'model-00003-of-00005.safetensors', 'model-00001-of-00005.safetensors', 'tokenizer.json', 'generation_config.json', 'merges.txt', '.cache']
+22.mlp.gate_proj edit_tensor_norm=185.164 meandelta_norm=0.814 ratio=227.606
+25.mlp.gate_proj edit_tensor_norm=193.364 meandelta_norm=0.777 ratio=248.774
+29.mlp.gate_proj edit_tensor_norm=192.825 meandelta_norm=0.827 ratio=233.060
+30.mlp.gate_proj edit_tensor_norm=191.905 meandelta_norm=0.848 ratio=226.306
+34.mlp.gate_proj edit_tensor_norm=187.785 meandelta_norm=0.818 ratio=229.453
+34.mlp.up_proj edit_tensor_norm=205.518 meandelta_norm=0.825 ratio=249.140
+35.mlp.gate_proj edit_tensor_norm=192.952 meandelta_norm=0.902 ratio=213.937
+35.mlp.up_proj edit_tensor_norm=201.577 meandelta_norm=0.833 ratio=241.962
+
+
+[forward passes used: 2 of 10; Python runs used: 264 of 300]

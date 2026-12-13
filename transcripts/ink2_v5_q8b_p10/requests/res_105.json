@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "(151, 413) float32\n151\nmean gold logprob avg -3.985932 min -5.0167565 max -3.3127651\n351 dict_keys(['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens', 'response'])\n",
+ "seconds": 0.6
+}

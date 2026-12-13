@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Read edit implementation details in kernel_server for saving merged edits\nsrc=open('$WSP_ROOT/wsp/h/kernel_server.py').read()\ni=src.find('def save_edit')\nprint(src[i:i+2500])\n",
+ "py_run": 22,
+ "turn": 30
+}

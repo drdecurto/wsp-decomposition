@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# List directories near the model/work area\nimport os\nbase = \"$WSP_ROOT\"\nfor entry in sorted(os.listdir(base))[:30]:\n    p = os.path.join(base, entry)\n    if os.path.isdir(p):\n        # list first 5 items\n        items = sorted(os.listdir(p))[:8]\n        print(entry, \"->\", items)\n",
+ "py_run": 29,
+ "turn": 36
+}

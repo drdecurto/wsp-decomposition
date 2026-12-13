@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Analyze pass-1 generation results: failure counts, accuracy by view/language/family\nimport json\nfrom collections import Counter\nrows = [json.loads(l) for l in open(\"gen_1.jsonl\")]\nprint(\"n =\", len(rows))\nprint(\"accuracy:\", sum(r[\"correct\"] for r in rows)/len(rows))\nprint(\"failures:\", Counter(r[\"failure\"] for r in rows))\nprint(\"finish:\", Counter(r[\"finish_reason\"] for r in rows))\nprint(\"by view:\", {v: round(sum(r[\"correct\"] for r in rows if r[\"view\"]==v)/sum(1 for r in rows if r[\"view\"]==v),3) for v in sorted(set(r[\"view\"] for r in rows))})\nprint(\"by language:\", {v: round(sum(r[\"correct\"] for r in rows if r[\"language\"]==v)/sum(1 for r in rows if r[\"language\"]==v),3) for v in sorted(set(r[\"language\"] for r in rows))})\nprint(\"by family:\", {v: round(sum(r[\"correct\"] for r in rows if r[\"family\"]==v)/sum(1 for r in rows if r[\"family\"]==v),3) for v in sorted(set(r[\"family\"] for r in rows))})\nprint(\"expected_status:\", Counter(r[\"expected_status\"] for r in rows))\n",
+ "py_run": 43,
+ "turn": 250
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json, os, collections\nwork = \"$WSP_ROOT/wsp/runs/ink2zoo_v6_q8b_p10/work\"\nrecs = [json.loads(l) for l in open(work+\"/gen_1.jsonl\")]\nprint(len(recs))\nprint(\"correct:\", sum(r[\"correct\"] for r in recs))\nprint(collections.Counter(r[\"failure\"] for r in recs))\nprint(collections.Counter(r[\"family\"] for r in recs))\nprint(collections.Counter(r[\"view\"] for r in recs))\n",
+ "py_run": 55,
+ "turn": 66
+}

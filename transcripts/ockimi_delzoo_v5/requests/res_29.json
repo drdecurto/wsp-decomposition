@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "rate counterfactual OLD \"answer\": {\n    \"speed_kmh\": \"593\"\n  } NEW {\"speed_kmh\":\"1777/3\"}\naffine counterfactual OLD \"answer\": {\n    \"x\": \"15092.790697674419\"\n  } NEW {\"x\":\"64899/43\"}\nmean expansion OLD \"answer\": {\n    \"mean\": \"69.48\"\n  } NEW {\"mean\":\"34742/21\"}\nenergy paraphrase OLD \"answer\": {\n    \"hours\": \"170\"\n  } NEW {\"hours\":\"7864/29\"}\nvariance paraphrase OLD \"answer\": {\n    \"variance\": \"1166.25\"\n  } NEW {\"variance\":\"5790746/9\"}\nproduct context_academic OLD \"answer\": {\n    \"x\": \"30\",\n    \"y\": \"16\",\n    \"maximum\": \"7680\"\n  } NEW {\"maximum\":\"389344/27\",\"x\":\"92/3\",\"y\":\"46/3\"}\nrate paraphrase OLD \"answer\": {\n    \"speed_kmh\": \"222\"\n  } NEW {\"speed_kmh\":\"5105/23\"}\nproduct base OLD \"answer\": {\n    \"x\": \"30\",\n    \"y\": \"16\",\n    \"maximum\": \"4800\"\n  } NEW {\"maximum\":\"389344/27\",\"x\":\"92/3\",\"y\":\"46/3\"}\npairs 8\n127\n",
+ "seconds": 0.6
+}

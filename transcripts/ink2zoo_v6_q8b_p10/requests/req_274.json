@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Rebuild edit at higher strength: new_edit = cur + 3*md (=> alpha=4 vs original)\nimport torch\nmd = torch.load(\"mean_deltas_top8.pt\", map_location=\"cpu\")\nprint(list(md.keys()))\nt22 = load(\"model.layers.22.mlp.gate_proj.weight\")\nprint(tuple(t22.shape), t22.dtype)\n",
+ "py_run": 272,
+ "turn": 324
+}

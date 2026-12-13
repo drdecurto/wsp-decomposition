@@ -1,0 +1,8 @@
+Output of your code (Python run 126 of 300, 2.4 s):
+[note: a new compute job started, so the kernel was restarted: your variables are lost; saved edits and your files in the work folder are kept]
+orig dtype torch.float32 torch.Size([4096, 12288])
+saved edit. delta norm 0.930103063583374 rel to W 0.005261597223579884
+backup done
+
+
+[forward passes used: 5 of 10; Python runs used: 126 of 300]

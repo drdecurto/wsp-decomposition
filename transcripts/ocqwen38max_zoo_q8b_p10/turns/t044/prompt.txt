@@ -1,0 +1,9 @@
+Output of your code (Python run 41 of 300, 2.4 s):
+size GB: 3.221231075
+<class 'dict'>
+num keys: 16
+keys sample: ['model.layers.28.mlp.gate_proj.weight', 'model.layers.29.mlp.gate_proj.weight', 'model.layers.30.mlp.gate_proj.weight', 'model.layers.31.mlp.gate_proj.weight', 'model.layers.32.mlp.gate_proj.weight']
+value type: <class 'torch.Tensor'>
+
+
+[forward passes used: 2 of 10; Python runs used: 41 of 300]

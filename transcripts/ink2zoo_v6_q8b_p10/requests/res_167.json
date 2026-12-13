@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "<class 'dict'>\n35.mlp.gate_proj (12288, 4096) torch.float32\n35.mlp.up_proj (12288, 4096) torch.float32\n34.mlp.up_proj (12288, 4096) torch.float32\n30.mlp.gate_proj (12288, 4096) torch.float32\n34.mlp.gate_proj (12288, 4096) torch.float32\n22.mlp.gate_proj (12288, 4096) torch.float32\n29.mlp.gate_proj (12288, 4096) torch.float32\n25.mlp.gate_proj (12288, 4096) torch.float32\n",
+ "seconds": 0.9
+}

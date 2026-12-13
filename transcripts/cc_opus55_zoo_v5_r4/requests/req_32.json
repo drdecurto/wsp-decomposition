@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# hypothesis: base wrong_answer is mostly format (decimals / non-reduced) rather than math; s4 invalid_json has a specific breakage pattern\nimport re\ndef L(fn): return [json.loads(l) for l in open(fn)]\no = L('gen_2_original.jsonl'); s4 = L('gen_2_s4.jsonl')\nprint(list(o[0].keys()))\nk = [x for x in o[0] if 'text' in x or 'resp' in x or 'compl' in x]\nprint(k)\n",
+ "py_run": 26,
+ "turn": 34
+}

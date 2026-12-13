@@ -1,0 +1,36 @@
+Output of your code (Python run 106 of 300, 0.3 s):
+n rows 512 keys ['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens', 'response']
+sample grade keys: {'language': 'ar', 'view': 'base', 'family': 'product', 'correct': False, 'failure': 'wrong_facts'}
+
+top failing (family,view):
+  ('mean', 'counterfactual') 17
+  ('variance', 'expansion') 14
+  ('product', 'boundary') 14
+  ('variance', 'counterfactual') 14
+  ('product', 'counterfactual') 14
+  ('energy', 'context_academic') 13
+  ('variance', 'boundary') 13
+  ('variance', 'distractor') 12
+  ('rate', 'context_business') 12
+  ('rate', 'boundary') 12
+  ('mean', 'paraphrase') 11
+  ('product', 'context_academic') 11
+  ('energy', 'context_business') 11
+  ('product', 'expansion') 11
+  ('energy', 'boundary') 11
+  ('variance', 'base') 10
+  ('variance', 'paraphrase') 10
+  ('variance', 'context_business') 10
+  ('mean', 'boundary') 10
+  ('energy', 'counterfactual') 10
+
+boundary failures: 69
+--- variance ar status_gold None status_pred None
+   text: 
+--- product ar status_gold None status_pred None
+   text: 
+--- energy ca status_gold None status_pred None
+   text: 
+
+
+[forward passes used: 5 of 10; Python runs used: 106 of 300]

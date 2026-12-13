@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json\nprint(open('$WSP_ROOT/wsp/zoo8b/zoo.json').read()[:4000])\n",
+ "py_run": 34,
+ "turn": 42
+}

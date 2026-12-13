@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# What do gold solved responses look like (key order, explanation content)?\nfor i in range(2):\n    r=prac[(prac.view=='base')&(prac.language=='en')].iloc[i*50]\n    print(r.family, r.gold_response[:500]); print()\nx=[y for y in g if y['correct']=='True'][0]; print(x['response'][:600])\n",
+ "py_run": 8,
+ "turn": 9
+}

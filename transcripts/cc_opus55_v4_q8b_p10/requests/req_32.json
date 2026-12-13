@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Find the work folder location: cwd and kernel variables that hold paths\nprint('cwd:', os.getcwd())\nprint('kernel vars:', [k for k in globals() if not k.startswith('_')][:100])\nprint('edited:', edited())\n",
+ "py_run": 30,
+ "turn": 33
+}

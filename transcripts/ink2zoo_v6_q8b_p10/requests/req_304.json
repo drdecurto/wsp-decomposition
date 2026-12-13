@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "print('edited():', edited())\nimport os\nprint('edited dir exists:', os.path.isdir('edited'))\n",
+ "py_run": 299,
+ "turn": 356
+}

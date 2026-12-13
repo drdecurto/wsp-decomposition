@@ -1,0 +1,11 @@
+Output of your code (Python run 22 of 300, 7.2 s):
+up39 rank1 0.9151153564453125 0.9937180876731873 0.8318850994110107 rel 0.0037374442908912897 sec 4.226383686065674
+edited ['model.layers.39.mlp.up_proj.weight']
+Traceback (most recent call last):
+  File "$WSP_ROOT/wsp/h/kernel_server.py", line 186, in run_cell
+    exec(compile(tree, "<cell>", "exec"), G)
+  File "<cell>", line 15, in <module>
+NameError: name 'x' is not defined
+
+
+[forward passes used: 1 of 10; Python runs used: 22 of 300]

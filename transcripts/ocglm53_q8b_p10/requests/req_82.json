@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Recover kernel log 56-67\nimport os\nK='$WSP_ROOT/wsp/runs/ocglm53_q8b_p10/work/.kq'\nfor i in [56,57,58,59,60,61,62,63,64,65,66,67]:\n    p=os.path.join(K,f'out_{i}.json')\n    if os.path.exists(p):\n        print(f'--- out_{i} ---')\n        print(open(p).read()[:1400]); print()\n",
+ "py_run": 79,
+ "turn": 89
+}

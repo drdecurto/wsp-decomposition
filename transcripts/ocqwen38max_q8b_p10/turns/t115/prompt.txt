@@ -1,0 +1,17 @@
+Output of your code (Python run 108 of 300, 0.3 s):
+
+L34 null_vs_all unit detector:
+  null: mean=27.92 std=3.20 min=18.64 p90=31.36
+  fact_quote: mean=16.74 std=2.76 min=9.47 p90=20.01
+  slash: mean=-7.65 std=3.05 min=-15.70 p90=-4.69
+  int_quote: mean=-4.19 std=2.88 min=-12.00 p90=-0.30
+
+L35 null_vs_all unit detector:
+  null: mean=11.07 std=8.11 min=-11.94 p90=24.77
+  fact_quote: mean=-5.92 std=7.51 min=-25.47 p90=3.98
+  slash: mean=-36.86 std=8.00 min=-59.07 p90=-27.26
+  int_quote: mean=-35.69 std=8.46 min=-56.19 p90=-27.11
+saved v_null_all_35
+
+
+[forward passes used: 5 of 10; Python runs used: 108 of 300]

@@ -1,0 +1,8 @@
+Output of your code (Python run 104 of 300, 0.3 s):
+WSP_MODEL: $WSP_ROOT/models/Qwen3-8B
+in index: True
+shard: model-00004-of-00005.safetensors
+loaded shape: torch.Size([12288, 4096]) dtype: torch.bfloat16
+
+
+[forward passes used: 7 of 10; Python runs used: 104 of 300]

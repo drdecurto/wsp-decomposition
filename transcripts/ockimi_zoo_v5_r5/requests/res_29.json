@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "candidate A saved [('model.layers.22.mlp.gate_proj.weight', 0.9963951706886292, 0.005381451919674873), ('model.layers.22.mlp.up_proj.weight', 0.9424073696136475, 0.004821049980819225), ('model.layers.22.mlp.down_proj.weight', 0.5545163154602051, 0.002899937331676483), ('model.layers.23.mlp.gate_proj.weight', 0.9102257490158081, 0.00481879198923707), ('model.layers.23.mlp.up_proj.weight', 0.9145241379737854, 0.004661581479012966), ('model.layers.23.mlp.down_proj.weight', 0.5854153633117676, 0.0030320656951516867), ('model.layers.30.mlp.down_proj.weight', 0.6212410926818848, 0.003033282933756709), ('model.layers.35.mlp.down_proj.weight', 0.6933436989784241, 0.003922248259186745)]\nedited ['model.layers.22.mlp.down_proj.weight', 'model.layers.22.mlp.gate_proj.weight', 'model.layers.22.mlp.up_proj.weight', 'model.layers.23.mlp.down_proj.weight', 'model.layers.23.mlp.gate_proj.weight', 'model.layers.23.mlp.up_proj.weight', 'model.layers.30.mlp.down_proj.weight', 'model.layers.35.mlp.down_proj.weight']\n",
+ "seconds": 4.8
+}

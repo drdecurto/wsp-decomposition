@@ -1,0 +1,7 @@
+Output of your code (Python run 8 of 300, 0.9 s):
+top feature contrasts: [(4594, 0.1605, 33.98), (11194, 0.0467, 31.12), (5323, -0.4106, -30.76), (881, -0.2793, -30.56), (8727, 0.3479, 30.49), (6717, 2.1987, 30.23), (11964, 0.2579, 29.43), (8039, -0.2086, -29.08)]
+weight shape: (4096, 12288)
+saved candidate sparse edit
+
+
+[forward passes used: 2 of 10; Python runs used: 8 of 300]

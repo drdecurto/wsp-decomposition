@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: full LoRA effects require the complete low-rank residual path; a small eight-tensor edit should instead use late-layer seed-consistent v2 components at high strength, not diluted v4c components.\n# Build eight late down_proj tensors from one mined seed; these directly write arithmetic/status features into the residual stream.\nsel=[20,23,26,28,30,32,34,35]\nfor l in sel:\n    n=f'model.layers.{l}.mlp.down_proj.weight'\n    save_edit(n,load_original(n)+adapter_delta('v2_mined',n))\nprint('edit',edited())\nwith open(WORK+'/notes.md','a') as f:f.write('- Inspection of v4c strength-4 outputs: gains include correct missing-fact null/status and some exact energy/affine arithmetic. Side effects include key ordering facts-first and omissions of status/answer, plus numeric facts instead of required strings. Next candidate: v2_mined down_proj only at layers 20,23,26,28,30,32,34,35.\\n')\n# Save exact candidate delta specification for easy reconstruction.\njson.dump({'recipe':'v2_mined','tensors':edited()},open(WORK+'/candidate_v2down.json','w'))\n",
+ "py_run": 10,
+ "turn": 13
+}

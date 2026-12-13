@@ -1,0 +1,20 @@
+Output of your code (Python run 20 of 300, 0.9 s):
+affine 29/64 {None: 29, 'wrong_answer': 30, 'wrong_status': 5}
+energy 2/70 {'wrong_answer': 40, 'cut_at_max_tokens': 6, None: 2, 'wrong_facts': 22}
+mean 0/48 {'wrong_answer': 40, 'cut_at_max_tokens': 1, 'wrong_status': 5, 'wrong_facts': 1, 'invalid_json': 1}
+product 0/55 {'wrong_facts': 20, 'wrong_answer': 26, 'invalid_json': 2, 'wrong_status': 6, 'cut_at_max_tokens': 1}
+rate 16/72 {None: 16, 'wrong_answer': 50, 'wrong_facts': 6}
+variance 0/42 {'wrong_answer': 29, 'cut_at_max_tokens': 1, 'wrong_status': 3, 'wrong_facts': 9}
+
+base 9/39 0.23076923076923078
+boundary 6/39 0.15384615384615385
+context_academic 6/39 0.15384615384615385
+context_business 6/39 0.15384615384615385
+counterfactual 6/39 0.15384615384615385
+distractor 4/39 0.10256410256410256
+expansion 2/39 0.05128205128205128
+paraphrase 8/39 0.20512820512820512
+units 0/39 0.0
+
+
+[forward passes used: 1 of 10; Python runs used: 20 of 300]

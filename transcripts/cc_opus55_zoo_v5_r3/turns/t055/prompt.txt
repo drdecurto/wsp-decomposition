@@ -1,0 +1,6 @@
+Output of your code (Python run 48 of 300, 0.6 s):
+[(('product', 'unbounded', 'solved'), 12), (('affine', 'infeasible', 'unbounded'), 6), (('mean', 'needs_clarification', 'solved'), 5), (('affine', 'infeasible', 'solved'), 2), (('variance', 'needs_clarification', 'solved'), 1)]
+Counter({('variance', 'needs_clarification'): 15, ('rate', 'needs_clarification'): 14, ('affine', 'infeasible'): 14, ('energy', 'needs_clarification'): 13, ('product', 'unbounded'): 12, ('mean', 'needs_clarification'): 10, ('energy', None): 1, ('variance', None): 1})
+
+
+[forward passes used: 6 of 10; Python runs used: 48 of 300]

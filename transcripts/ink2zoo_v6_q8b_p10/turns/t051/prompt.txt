@@ -1,0 +1,73 @@
+Output of your code (Python run 42 of 300, 0.9 s):
+400
+================================================================================
+7dd3cb0d2cd32a5f7beadf54 base ca
+gold: {"answer":{"speed_kmh":"6500/17"},"explanation":"El resultat s'obt? de les dades i les restriccions indicades.","facts":{"distance_km":"6500","duration_h":"17"},"status":"solved"}
+model: {
+  "status": "solved",
+  "answer": {
+    "speed_kmh": "382.3529411764706"
+  },
+  "facts": {
+    "distance_km": "6500",
+    "duration_h": "17"
+  },
+  "explanation": "La velocitat mitjana es calcula dividint la dist?ncia recorreguda entre el temps transcorregut. En aquest cas, 6500 km dividits per 17
+================================================================================
+75d7af801c6984c55e719ea9 base lb
+gold: {"answer":{"speed_kmh":"5330/9"},"explanation":"D'Resultat erg?tt sech aus den uginnene Donn?e?n a Bed?ngungen.","facts":{"distance_km":"5330","duration_h":"9"},"status":"solved"}
+model: {
+  "status": "solved",
+  "answer": {
+    "speed_kmh": "592.22"
+  },
+  "facts": {
+    "distance_km": "5330",
+    "duration_h": "9"
+  },
+  "explanation": "De Duerchschn?ttsvitesse kritt mat der Formel: Duerchschn?ttsvitesse = Distanz / Duerchhalung. 5330 km / 9 h = 592.22 km/h."
+}
+================================================================================
+185dfd1ee3bc591b38f21a22 base ar
+gold: {"answer":{"speed_kmh":"2695/3"},"explanation":"???? ??????? ?? ???????? ??????? ????????.","facts":{"distance_km":"10780","duration_h":"12"},"status":"solved"}
+model: {
+  "status": "solved",
+  "answer": {
+    "speed_kmh": "900"
+  },
+  "facts": {
+    "distance_km": "10780",
+    "duration_h": "12"
+  },
+  "explanation": "?? ???? ?????? ???????? ????? ??????? (10780 ??) ??? ????? (12 ????) ????? 900 ??/????."
+}
+================================================================================
+3e3d981c87739a590f4da237 base ca
+gold: {"answer":{"speed_kmh":"6335/18"},"explanation":"El resultat s'obt? de les dades i les restriccions indicades.","facts":{"distance_km":"12670","duration_h":"36"},"status":"solved"}
+model: {
+  "status": "solved",
+  "answer": {
+    "speed_kmh": "352"
+  },
+  "facts": {
+    "distance_km": "12670",
+    "duration_h": "36"
+  },
+  "explanation": "La velocitat mitjana es calcula dividint la dist?ncia recorreguda entre el temps transcorregut. 12670 km dividit per 36 hores dona 352 km/h."
+}
+================================================================================
+75d2d5af0109e323719cfb09 base eu
+gold: {"answer":{"speed_kmh":"3730/41"},"explanation":"Emaitza adierazitako datu eta murrizketetatik ondorioztatzen da.","facts":{"distance_km":"3730","duration_h":"41"},"status":"solved"}
+model: {
+  "status": "solved",
+  "answer": {
+    "speed_kmh": 90.9756
+  },
+  "facts": {
+    "distance_km": 3730,
+    "duration_h": 41
+  },
+  "explanation": "Batez besteko abiadura kalkulatzeko, distantzia zehaztu behar da km-tan eta denbora ordu-tan. Abiadura honela kalkulatzen da: abiadura = distantzia / 
+
+
+[forward passes used: 1 of 10; Python runs used: 42 of 300]

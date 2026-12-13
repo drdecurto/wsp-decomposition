@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json\np='$WSP_ROOT/wsp/practice_v2/practice.jsonl'\nrows=[]\nwith open(p) as f:\n    for l in f:\n        r=json.loads(l)\n        if r.get('split')=='practice':\n            rows.append(r)\n        if len(rows)>4000: break\nprint(len(rows))\nimport collections\nprint(collections.Counter(r['family'] for r in rows))\nprint(collections.Counter(r['view'] for r in rows))\n",
+ "py_run": 91,
+ "turn": 599
+}

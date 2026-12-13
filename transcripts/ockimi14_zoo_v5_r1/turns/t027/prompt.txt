@@ -1,0 +1,19 @@
+Output of your code (Python run 19 of 300, 912.7 s):
+done model.layers.39.mlp.gate_proj.weight
+done model.layers.39.self_attn.q_proj.weight
+done model.layers.39.self_attn.o_proj.weight
+done model.layers.29.self_attn.o_proj.weight
+done model.layers.37.self_attn.o_proj.weight
+done model.layers.31.self_attn.o_proj.weight
+done model.layers.29.mlp.gate_proj.weight
+done model.layers.34.mlp.gate_proj.weight
+Traceback (most recent call last):
+  File "$WSP_ROOT/wsp/h/kernel_server.py", line 186, in run_cell
+    exec(compile(tree, "<cell>", "exec"), G)
+  File "<cell>", line 14, in <module>
+  File "$WSP_ROOT/wsp/h/kernel_server.py", line 172, in _alarm
+    raise Timeout(f"execution exceeded {TIMEOUT} s")
+Timeout: execution exceeded 900 s
+
+
+[forward passes used: 3 of 10; Python runs used: 19 of 300]

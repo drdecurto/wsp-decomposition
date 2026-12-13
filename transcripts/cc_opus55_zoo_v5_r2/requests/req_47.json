@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Among wrong_answer, how many answers are decimals vs fractions, orig vs s4; explanation length\nfor s in ['original','s4']:\n    G5=[json.loads(l) for l in open(f'gen_5_{s}.jsonl')]\n    wa_=[g for g in G5 if g['failure']=='wrong_answer']\n    dec=sum(bool(re.search(r'\"answer\"\\s*:\\s*\\{[^}]*\\d\\.\\d',g['response'])) for g in wa_)\n    fr=sum(bool(re.search(r'\"answer\"\\s*:\\s*\\{[^}]*\\d/\\d',g['response'])) for g in wa_)\n    el=np.mean([len(m.group(1)) for g in G5 for m in [re.search(r'\"explanation\"\\s*:\\s*\"(.*?)\"\\s*[,}]',g['response'],re.S)] if m])\n    print(s,len(wa_),'dec',dec,'frac',fr,'expl len',round(el))\ng=[g for g in G5 if g['failure']=='wrong_answer'][3]; print(repr(g['response'][-300:]))\n",
+ "py_run": 42,
+ "turn": 47
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Check what `en_ex`, `golds_en`, `ex_fail`, `rows_proj`, `diff_rows`, `key_toks`, `check_toks` contain\nprint(\"ex_fail keys/len:\", len(ex_fail) if 'ex_fail' in globals() else None)\nif 'rows_proj' in globals():\n    print(\"rows_proj:\", pd.DataFrame(rows_proj).to_string())\n",
+ "py_run": 62,
+ "turn": 67
+}

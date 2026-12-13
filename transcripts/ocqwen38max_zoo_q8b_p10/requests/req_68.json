@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: load() may need full path or a special prefix; discover correct call convention without source.\nimport inspect, torch\nprint(\"load sig:\", inspect.signature(load))\nprint(\"load_original sig:\", inspect.signature(load_original))\nprint(\"save_edit sig:\", inspect.signature(save_edit))\nprint(\"edited sig:\", inspect.signature(edited))\nprint(\"adapter_tensors sig:\", inspect.signature(adapter_tensors))\nprint(\"adapter_factors sig:\", inspect.signature(adapter_factors))\nprint(\"adapter_delta sig:\", inspect.signature(adapter_delta))\n\n# Try a few calling conventions on a small tensor name (norm weights) quickly, catching errors.\ntest_names = [n for n in NAMES if \"norm\" in n][:3]\nprint(\"test_names:\", test_names)\nfor tn in test_names[:1]:\n    for arg in [tn, \"model/\" + tn, f\"$WSP_ROOT/models/Qwen3-8B/{tn}\"]:\n        try:\n            x = load(arg)\n            print(\"OK load\", repr(arg), x.shape)\n            break\n        except Exception as e:\n            print(\"fail\", repr(arg), type(e).__name__, str(e)[:120])\n",
+ "py_run": 64,
+ "turn": 69
+}

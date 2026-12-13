@@ -1,0 +1,23 @@
+Output of your code (Python run 10 of 300, 0.3 s):
+dict_keys(['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens', 'response'])
+--- fbb9aa5b40492feed13fb424 {'id': 'fbb9aa5b40492feed13fb424', 'group_id': 'bb2525eaf687de45d49d99a1', 'language': 'eu', 'view': 'counterfactual', 'family': 'mean', 'expected_status': 'solved', 'correct': False, 'failure': 'wron
+OUT: {   "status": "needs_clarification",   "answer": {},   "facts": {     "a": 517,     "b": 24,     "weight_a": 44,     "weight_b": 2   },   "explanation": "Batez besteko haztatua kalkulatzeko, elementu bakoitzaren balioa zentzu-eraginkizuna (pisua) biderkatu behar da, eta emaitza guztiak batu, azkenik, zentzu-eraginkizun guztien batura zati egin beha
+GOLD: {"answer":{"mean":"11398/23"},"explanation":"Emaitza adierazitako datu eta murrizketetatik ondorioztatzen da.","facts":{"a":"517","b":"24","weight_a":"44","weight_b":"2"},"status":"solved"}
+--- bd5e777e2a79eefe00271e89 {'id': 'bd5e777e2a79eefe00271e89', 'group_id': '50610fddb3e8a1e061cedd9b', 'language': 'es', 'view': 'expansion', 'family': 'affine', 'expected_status': 'solved', 'correct': False, 'failure': 'wrong_a
+OUT: {   "status": "solved",   "answer": {     "x": "406"   },   "facts": {     "a": "49",     "b": "19908"   },   "explanation": "La ecuaci?n a*x = b se resuelve dividiendo ambos lados entre a, obteniendo x = b/a. Sustituyendo los valores dados, x = 19908 / 49 = 406." }
+GOLD: {"answer":{"x":"2844/7"},"explanation":"El resultado se obtiene de los datos y las restricciones indicados.","facts":{"a":"49","b":"19908"},"status":"solved"}
+--- 31b776a2a3d0910a74bbdb3e {'id': '31b776a2a3d0910a74bbdb3e', 'group_id': '6c36b974ef8cb5796ce88442', 'language': 'it', 'view': 'counterfactual', 'family': 'rate', 'expected_status': 'solved', 'correct': False, 'failure': 'wron
+OUT: {   "status": "solved",   "answer": {     "speed_kmh": "627.9583333"   },   "facts": {     "distance_km": "17071",     "duration_h": "24"   },   "explanation": "La velocit? media si calcola dividendo la distanza percorso per il tempo impiegato. Quindi, 17071 km diviso per 24 ore d? una velocit? media di circa 627.9583333 km/h." }
+GOLD: {"answer":{"speed_kmh":"17071/24"},"explanation":"Il risultato segue dai dati e dai vincoli indicati.","facts":{"distance_km":"17071","duration_h":"24"},"status":"solved"}
+--- 0ae033827edd97b34db99b48 {'id': '0ae033827edd97b34db99b48', 'group_id': 'ae0073a1d68cdcca8afd6589', 'language': 'ru', 'view': 'paraphrase', 'family': 'affine', 'expected_status': 'solved', 'correct': False, 'failure': 'wrong_
+OUT: {   "status": "solved",   "answer": {     "x": "8502.555555555556"   },   "facts": {     "a": "9",     "b": "76523"   },   "explanation": "????????? a*x = b ???????? ??? x = b/a. ?????????? ???????? a = 9 ? b = 76523, ???????? x = 76523 / 9 = 8502.555555555556." }
+GOLD: {"answer":{"x":"76523/9"},"explanation":"????????? ??????? ?? ????????? ?????? ? ???????????.","facts":{"a":"9","b":"76523"},"status":"solved"}
+--- 6ff7588dc063927f3c59ef97 {'id': '6ff7588dc063927f3c59ef97', 'group_id': 'ae0073a1d68cdcca8afd6589', 'language': 'it', 'view': 'counterfactual', 'family': 'affine', 'expected_status': 'solved', 'correct': False, 'failure': 'wr
+OUT: {   "status": "solved",   "answer": {     "x": "8502.666666666667"   },   "facts": {     "a": "9",     "b": "76524"   },   "explanation": "L'equazione lineare a*x = b ? risolvibile nei reali quando a ? 0. Dato che a = 9 ? 0, la soluzione ? x = b/a = 76524/9 = 8502.666666666667." }
+GOLD: {"answer":{"x":"25508/3"},"explanation":"Il risultato segue dai dati e dai vincoli indicati.","facts":{"a":"9","b":"76524"},"status":"solved"}
+--- 5527b78becd2c919207a3503 {'id': '5527b78becd2c919207a3503', 'group_id': '3df3b3f1f7e66c6858e9ac10', 'language': 'pt', 'view': 'base', 'family': 'mean', 'expected_status': 'solved', 'correct': False, 'failure': 'wrong_answer',
+OUT: {   "status": "solved",   "answer": {     "mean": 236.1   },   "facts": {     "a": 243,     "b": 37,     "weight_a": 39,     "weight_b": 2   },   "explanation": "A m?dia ponderada ? calculada somando os produtos de cada valor pelo seu peso e dividindo pelo total dos pesos. (243*39 + 37*2) / (39 + 2) = 9477 / 41 = 236.1." }
+GOLD: {"answer":{"mean":"9551/41"},"explanation":"O resultado decorre dos dados e restri??es indicados.","facts":{"a":"243","b":"37","weight_a":"39","weight_b":"2"},"status":"solved"}
+
+
+[forward passes used: 1 of 10; Python runs used: 10 of 300]

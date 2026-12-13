@@ -1,0 +1,28 @@
+Output of your code (Python run 136 of 300, 0.9 s):
+============================== 128bb4182171134cbfaa7e02 product base en
+model facts: {"total": "x + y = 1010", "domain": "nonnegative"}
+gold  facts: {"domain": "nonnegative", "total": "1010"}
+============================== 5e3ccef4b33ef61e2c287aed product base ca
+model facts: {"total": "x+y=1334", "domain": "nonnegative"}
+gold  facts: {"domain": "nonnegative", "total": "1334"}
+============================== 3712a23609271b62e7443256 product base ar
+model facts: {"total": "x + y = 1235", "domain": "nonnegative"}
+gold  facts: {"domain": "nonnegative", "total": "1235"}
+============================== 3d5a1db5db78ecb74fe782bc product base lb
+model facts: {"total": "1837", "domain": "real"}
+gold  facts: {"domain": "nonnegative", "total": "1837"}
+============================== 770bc5d2944282d04e9e56ba product base eu
+model facts: {"total": "511.5 + 511.5 = 1023", "domain": "nonnegative"}
+gold  facts: {"domain": "nonnegative", "total": "1023"}
+============================== c3856cbf4ecab448191808fc product paraphrase ar
+model facts: {"total": "x + y = 1225", "domain": "nonnegative"}
+gold  facts: {"domain": "nonnegative", "total": "1225"}
+============================== 049dcdb3253dfa60d001cb9a product paraphrase ar
+model facts: {"total": "x + y = 133", "domain": "nonnegative"}
+gold  facts: {"domain": "nonnegative", "total": "133"}
+============================== 02784351baa7075bf519fc55 product paraphrase eu
+model facts: {"total": "101 + 101 = 202", "domain": "nonnegative"}
+gold  facts: {"domain": "nonnegative", "total": "202"}
+
+
+[forward passes used: 2 of 10; Python runs used: 136 of 300]

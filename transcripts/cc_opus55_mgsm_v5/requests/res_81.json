@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "s1 vs A+B: acc AB 0.698 S 0.706 w2r 4 r2w 3\ns0.5 vs A+B: acc AB 0.698 S 0.722 w2r 4 r2w 1\nfmt rows s1: [(False, 'no_answer_line'), (False, 'wrong_answer'), (True, None), (False, 'no_answer_line'), (True, None)]\n' = 90 $ bees.  \\n   - So, **90 bees return** in the last 6 hours.\\n\\n### Answer: 90'\n\"$$\\n\\\\text{number of bats in Jamal's photo} = \\\\frac{300}{50} = 6\\n$$\\n\\n### Answer: 6\"\n",
+ "seconds": 0.6
+}

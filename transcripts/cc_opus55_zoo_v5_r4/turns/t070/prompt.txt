@@ -1,0 +1,6 @@
+Output of your code (Python run 55 of 300, 0.6 s):
+pos top1 [('\n\n', 148), ('\n', 14)]
+neg top1 [('\n\n', 507), ('\n', 310), ('', 20), (',"', 1)]
+
+
+[forward passes used: 8 of 10; Python runs used: 55 of 300]

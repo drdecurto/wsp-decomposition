@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "{'n_texts': 778, 'pool': 'last', 'files': ['token_logprobs.npy', 'topk_ids.npy', 'topk_logprobs.npy', 'hidden_L8.npy', 'hidden_L12.npy', 'hidden_L16.npy', 'hidden_L18.npy', 'hidden_L20.npy', 'hidden_L22.npy', 'hidden_L24.npy', 'hidden_L26.npy', 'hidden_L28.npy', 'mlp_act_L12.npy', 'mlp_act_L14.npy', 'mlp_act_L16.npy', 'mlp_act_L18.npy', 'mlp_act_L20.npy', 'mlp_act_L22.npy'], 'note': 'token_logprobs[i, t] = log p(token t+1 | tokens <= t) (length n-1); topk_*[i, t] = top-k next tokens after position t, for every position t < n incl. the last; right-padded'}\n8 2.0 46.3 consistency 0.81\n12 5.1 56.0 consistency 0.87\n16 13.0 63.0 consistency 0.9\n18 19.8 73.3 consistency 0.89\n20 25.9 94.7 consistency 0.81\n22 43.1 118.6 consistency 0.77\n24 56.0 180.1 consistency 0.69\n26 76.0 247.9 consistency 0.63\n28 109.1 323.3 consistency 0.63\n(778, 370, 20)\n",
+ "seconds": 1.2
+}

@@ -1,0 +1,5 @@
+Output of your code (Python run 9 of 300, 0.3 s):
+n 128 families Counter({'energy': 23, 'rate': 23, 'affine': 21, 'variance': 21, 'product': 20, 'mean': 20}) views Counter({'boundary': 17, 'expansion': 17, 'distractor': 16, 'context_academic': 16, 'counterfactual': 15, 'context_business': 15, 'base': 13, 'paraphrase': 13, 'units': 6}) original correct 14
+
+
+[forward passes used: 1 of 10; Python runs used: 9 of 300]

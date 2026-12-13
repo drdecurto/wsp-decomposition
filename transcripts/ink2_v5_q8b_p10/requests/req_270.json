@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import os, json\nwd = os.getcwd()\nprint(os.listdir(wd + '/fwd_2'))\nprint(os.listdir(wd + '/edited'))\nprint(json.load(open(wd + '/tf_items.json')) if os.path.getsize(wd + '/tf_items.json') < 20000 else 'big')\n",
+ "py_run": 268,
+ "turn": 520
+}

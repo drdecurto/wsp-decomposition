@@ -1,0 +1,18 @@
+Output of your code (Python run 16 of 300, 253.8 s):
+v2_mined               meta r=16 scale=2.000 | ranks {16: 252} scales {2.0: 252} | eff_rank [16, 16, 16, 16, 16, 16] | n=252
+v2_mined_s1            meta r=16 scale=2.000 | ranks {16: 252} scales {2.0: 252} | eff_rank [16, 16, 16, 16, 16, 16] | n=252
+v2_mined_s2            meta r=16 scale=2.000 | ranks {16: 252} scales {2.0: 252} | eff_rank [16, 16, 16, 16, 16, 16] | n=252
+v2_no_counterfactual   meta r=16 scale=2.000 | ranks {16: 252} scales {2.0: 252} | eff_rank [16, 16, 16, 16, 16, 16] | n=252
+v2_random              meta r=16 scale=2.000 | ranks {16: 252} scales {2.0: 252} | eff_rank [16, 16, 16, 16, 16, 16] | n=252
+v2_random_s1           meta r=16 scale=2.000 | ranks {16: 252} scales {2.0: 252} | eff_rank [16, 16, 16, 16, 16, 16] | n=252
+v2_random_s2           meta r=16 scale=2.000 | ranks {16: 252} scales {2.0: 252} | eff_rank [16, 16, 16, 16, 16, 16] | n=252
+v2_translated          meta r=16 scale=2.000 | ranks {16: 252} scales {2.0: 252} | eff_rank [16, 16, 16, 16, 16, 16] | n=252
+v3_mined               meta r=16 scale=2.000 | ranks {16: 252} scales {2.0: 252} | eff_rank [16, 16, 16, 16, 16, 16] | n=252
+v3_random              meta r=16 scale=2.000 | ranks {16: 252} scales {2.0: 252} | eff_rank [16, 16, 16, 16, 16, 16] | n=252
+v4c_8b_s1              meta r=16 scale=2.000 | ranks {16: 252} scales {2.0: 252} | eff_rank [16, 16, 16, 16, 16, 16] | n=252
+v4c_8b_s2              meta r=16 scale=2.000 | ranks {16: 252} scales {2.0: 252} | eff_rank [16, 16, 16, 16, 16, 16] | n=252
+v4c_8b_s3              meta r=16 scale=2.000 | ranks {16: 252} scales {2.0: 252} | eff_rank [16, 16, 16, 16, 16, 16] | n=252
+kinds (first adapter): {'down_proj': 36, 'gate_proj': 36, 'up_proj': 36, 'k_proj': 36, 'o_proj': 36, 'q_proj': 36, 'v_proj': 36}
+
+
+[forward passes used: 0 of 10; Python runs used: 16 of 300]

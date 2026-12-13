@@ -1,0 +1,1 @@
+(no visible reply; end of my hidden reasoning: tensor_stats has 252 rows (36 layers * 7 tensors = 252) with 4 columns — probably mean norms per adapter for consensus. Let me check the zoo info and the consensus analysis. Let me look at ZOO_INFO descriptions and the adapters. Let me also check what consensus_meannorms is.)

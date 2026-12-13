@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Separate within-recipe seed agreement from cross-recipe agreement and rank candidate tensors for an arithmetic-focused v4 consensus edit.\nrec=[]\nfor n in names0:\n    l=int(n.split('.')[2]); mod=module_name(n)\n    vals={}\n    for label,grp in [('mined',seedgroups[0]),('random',seedgroups[1]),('v4',seedgroups[2])]:\n        cs=[delta_cos(grp[i],grp[j],n) for i in range(3) for j in range(i)]\n        vals[label]=np.mean(cs)\n    rec.append({'name':n,'layer':l,'module':mod,**vals,\n                'v4_rel':np.mean([summary[a][n][0]/orig_norm[n] for a in seedgroups[2]])})\ndr=pd.DataFrame(rec)\nprint(dr.groupby('module')[['mined','random','v4','v4_rel']].mean().round(3).to_string())\nprint('\\nTop v4 seed-consistent')\ndr['v4score']=dr.v4.clip(0)*dr.v4_rel\nprint(dr.sort_values('v4score',ascending=False).head(35).round(4).to_string(index=False))\nprint('\\nLayer 30-35 details')\nprint(dr[dr.layer>=30].sort_values(['layer','module']).round(3).to_string(index=False))\ndr.to_pickle(ROOT+'/recipe_consistency.pkl')\n",
+ "py_run": 9,
+ "turn": 11
+}

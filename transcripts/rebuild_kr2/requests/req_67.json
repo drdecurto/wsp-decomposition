@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Inspect the preserved analysis state and artifacts before reconstructing the reported consensus edit.\nimport os, json, glob\nprint('cwd', os.getcwd())\nprint('work files', glob.glob('runs/rebuild_kr2/work/*')[:80])\nprint('globals', sorted([k for k in globals() if not k.startswith('_')]))\nprint('adapters', ADAPTERS)\nprint('zoo', json.dumps(ZOO_INFO, indent=2)[:6000])\n",
+ "py_run": 67,
+ "turn": 91
+}

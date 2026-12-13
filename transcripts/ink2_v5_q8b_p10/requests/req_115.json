@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json\nfrom collections import Counter\nprac = \"$WSP_ROOT/wsp/practice_v2/practice.jsonl\"\ncnt=Counter()\nfor line in open(prac):\n    r=json.loads(line)\n    if r['family']!='energy': continue\n    u=r['prompt'][1]['content']\n    if r['view']=='units':\n        if cnt['units']<2:\n            print(\"=\"*100)\n            print(u[:2000])\n            print(\"GOLD\", r['gold_response'][:400])\n        cnt['units']+=1\nprint(\"units energy rows:\", cnt['units'])\n",
+ "py_run": 113,
+ "turn": 291
+}

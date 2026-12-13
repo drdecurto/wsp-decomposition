@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Accuracy per strength for sweeps 4 and 7, plus failure types and mean length\nfor g in [4,7]:\n    for s in ['original','s0.5','s1','s2','s3']:\n        R=[json.loads(l) for l in open(f'gen_{g}_{s}.jsonl')]\n        c=sum(r['correct'] for r in R)\n        print(g,s,len(R),c, list(R[0].keys())[:12] if s=='original' and g==4 else '')\nR5=[json.loads(l) for l in open('gen_5.jsonl')]; print(len(R5), sum(r['correct'] for r in R5), R5[0].get('id'))\nprint(json.load(open('sweep128.json'))[:3] if isinstance(json.load(open('sweep128.json')),list) else list(json.load(open('sweep128.json')).keys()))\n",
+ "py_run": 57,
+ "turn": 65
+}

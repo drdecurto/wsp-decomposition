@@ -1,0 +1,9 @@
+Output of your code (Python run 98 of 300, 0.3 s):
+== gen_1.jsonl n= 512
+keys: ['completion_tokens', 'correct', 'expected_status', 'failure', 'family', 'finish_reason', 'group_id', 'id', 'language', 'response', 'view']
+  correct False
+  failure wrong_answer
+  completion_tokens 142
+
+
+[forward passes used: 5 of 10; Python runs used: 98 of 300]

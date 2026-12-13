@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import numpy as np, json\nv4_meannorms=np.load('v4_meannorms.npy'); v4_sumnorms=np.load('v4_sumnorms.npy')\nconsensus_meannorms=np.load('consensus_meannorms.npy'); consensus_sumnorms=np.load('consensus_sumnorms.npy')\nnames=json.load(open('tensor_names.json'))\norder=np.argsort(-v4_meannorms)\nfor i in order[:20]:\n    print(names[i], 'v4m', round(float(v4_meannorms[i]),4), 'cons', round(float(consensus_meannorms[i]),4))\n",
+ "py_run": 164,
+ "turn": 194
+}

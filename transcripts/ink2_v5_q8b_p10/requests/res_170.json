@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "model.embed_tokens.weight [151936, 4096] zero_frac= 0.0001\n",
+ "seconds": 0.6
+}

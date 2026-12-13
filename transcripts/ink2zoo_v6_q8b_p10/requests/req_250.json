@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# hypothesis: inspect kernel memory usage and free large variables; then measure current edit delta sizes\nimport gc, os, numpy as np\n# drop the huge mean_deltas_top8 tensor if present (1.6GB file already saved)\nfor k in list(globals().keys()):\n    if k in (\"mean_deltas_top8\", \"mean_deltas\"):\n        try:\n            v = globals()[k]\n            print(k, type(v), \"deleting\")\n            del globals()[k]\n        except Exception as e:\n            print(k, \"err\", e)\ngc.collect()\ntry:\n    import torch\n    print(\"mem allocated GB\", torch.cuda.is_available())\nexcept Exception as e:\n    print(e)\n",
+ "py_run": 248,
+ "turn": 297
+}

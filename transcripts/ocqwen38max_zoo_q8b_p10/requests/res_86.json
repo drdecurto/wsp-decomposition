@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "size MB 106.480202\n<class 'dict'>\nn keys 28\n['model.layers.22.mlp.gate_proj.weight', 'model.layers.23.mlp.gate_proj.weight', 'model.layers.24.mlp.gate_proj.weight', 'model.layers.25.mlp.gate_proj.weight', 'model.layers.26.mlp.gate_proj.weight', 'model.layers.27.mlp.gate_proj.weight', 'model.layers.28.mlp.gate_proj.weight', 'model.layers.29.mlp.gate_proj.weight', 'model.layers.30.mlp.gate_proj.weight', 'model.layers.31.mlp.gate_proj.weight']\nkey model.layers.22.mlp.gate_proj.weight value type <class 'dict'>\n subkeys ['S', 'L', 'Vt']\n   S <class 'torch.Tensor'> torch.Size([8]) torch.float32\n   L <class 'torch.Tensor'> torch.Size([12288, 8]) torch.float32\n   Vt <class 'torch.Tensor'> torch.Size([8, 4096]) torch.float32\n",
+ "seconds": 0.6
+}

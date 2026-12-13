@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Read recent outputs 216-231 to recover the latest findings (fwd_5/fwd_6 margins, neuron candidates, fixable sets)\nimport json\nW='$WSP_ROOT/wsp/runs/ocglm53_q8b_p10/work'\nfor n in range(216,232):\n    try:\n        d=json.load(open(W+'/.kq/out_%d.json'%n))\n        s=str(d.get('out'))\n        print('='*25,'out_%d'%n, len(s))\n        print(s[:2600])\n    except Exception as e:\n        print('out_%d ERR'%n, e)\n",
+ "py_run": 235,
+ "turn": 270
+}

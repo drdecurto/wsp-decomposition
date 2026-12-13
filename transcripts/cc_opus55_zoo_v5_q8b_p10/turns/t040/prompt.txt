@@ -1,0 +1,7 @@
+Output of your code (Python run 36 of 300, 0.6 s):
+<class 'list'> 461
+[{'id': '8677c8757615932fcb361c4e', 'completion': '{\n  "status": "solved",\n  "answer": {\n    "x":'}, {'id': '113bb49a2181e091b75793b0', 'completion': '{\n  "status": "solved",\n  "answer": {\n    "hours":'}]
+(461, 348, 10)
+
+
+[forward passes used: 2 of 10; Python runs used: 36 of 300]

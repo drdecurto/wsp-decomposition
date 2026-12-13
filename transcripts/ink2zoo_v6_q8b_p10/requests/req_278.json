@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Build a stratified random sample of 512 fresh practice ids across (language x view) cells\nimport json, random, collections\nrandom.seed(123)\nused = set()\nfor f in [\"sample_ids.json\",\"sweep_ids.json\",\"sample_A.json\",\"sample_C.json\"]:\n    try: used.update(json.load(open(f)))\n    except Exception: pass\ncells = collections.defaultdict(list)\nwith open(\"$WSP_ROOT/wsp/practice_v2/practice.jsonl\") as fh:\n    for line in fh:\n        d = json.loads(line)\n        if d.get(\"split\") != \"practice\": continue\n        if d[\"id\"] in used: continue\n        cells[(d[\"language\"], d[\"view\"])].append(d[\"id\"])\nkeys = sorted(cells)\nprint(\"cells\", len(keys), \"total fresh\", sum(len(v) for v in cells.values()))\nper = 512 // len(keys)\nrem = 512 - per * len(keys)\nsel = []\nfor i, k in enumerate(keys):\n    take = per + (1 if i < rem else 0)\n    sel.extend(random.sample(cells[k], min(take, len(cells[k]))))\nrandom.shuffle(sel)\nprint(\"selected\", len(sel))\njson.dump(sel, open(\"fresh_ids.json\",\"w\"))\ncnt = collections.Counter(k for k in [tuple(x) for x in []])\n",
+ "py_run": 276,
+ "turn": 328
+}

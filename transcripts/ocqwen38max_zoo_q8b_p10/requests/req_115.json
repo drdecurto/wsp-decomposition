@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: all 31 invalid_json at strength 3 are trailing-extra-brace artifacts, likely driven by layer-35 MLP edits near the output; build a variant without layer-35 tensors (replaced by next-best consensus tensors) and sweep strengths.\nimport torch\nmined = ['v2_mined','v2_mined_s1','v2_mined_s2']\nvariant = [\n 'model.layers.30.mlp.gate_proj.weight',\n 'model.layers.29.mlp.gate_proj.weight',\n 'model.layers.34.mlp.gate_proj.weight',\n 'model.layers.34.mlp.up_proj.weight',\n 'model.layers.22.mlp.gate_proj.weight',\n 'model.layers.25.mlp.gate_proj.weight',\n 'model.layers.31.mlp.gate_proj.weight',\n 'model.layers.28.mlp.gate_proj.weight',\n]\nfor n in edited():\n    drop_edit(n)\nprint(\"after drop:\", edited())\nfor name in variant:\n    deltas=[adapter_delta(a,name) for a in mined]\n    delta = torch.stack(deltas).mean(0)\n    o = load_original(name)\n    msg = save_edit(name, o + delta)\n    print(msg)\nprint(\"edited now:\", edited())\n",
+ "py_run": 108,
+ "turn": 116
+}

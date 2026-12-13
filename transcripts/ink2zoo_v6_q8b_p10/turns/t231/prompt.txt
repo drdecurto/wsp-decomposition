@@ -1,0 +1,8 @@
+Output of your code (Python run 199 of 300, 0.6 s):
+s=0.5 gained 0 lost 0 net 0
+s=1 gained 1 lost 0 net 1
+s=2 gained 5 lost 4 net 1
+s=4 gained 13 lost 1 net 12
+
+
+[forward passes used: 2 of 10; Python runs used: 199 of 300]

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Review earlier session code files in .kq to recover what was already analyzed\nimport os, glob\nW = '$WSP_ROOT/wsp/runs/ink2zoo_v5_q8b_p10/work'\nfiles = sorted(glob.glob(W+'/.kq/*'), key=os.path.getmtime)\nfor f in files:\n    print(os.path.basename(f), os.path.getsize(f))\n",
+ "py_run": 119,
+ "turn": 794
+}

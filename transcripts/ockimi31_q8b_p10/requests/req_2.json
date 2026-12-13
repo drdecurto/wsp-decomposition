@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import os, json, glob, numpy as np, pandas as pd, torch, collections, math\nprint('cwd',os.getcwd()); print('cwd files',os.listdir('.'))\nprint('root work candidates',glob.glob('runs/*')[:10],glob.glob('$WSP_ROOT/wsp/runs/*')[:5])\nbase='$WSP_ROOT'\nrows=[json.loads(x) for x in open(base+'/wsp/practice/practice.jsonl')]\nprint('stats',open(base+'/wsp/practice/stats.json').read()[:4000])\nprint('rows',len(rows)); print(rows[0].keys()); print(json.dumps(rows[0],ensure_ascii=False)[:3500])\n",
+ "py_run": 2,
+ "turn": 2
+}

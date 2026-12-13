@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Verify what the earlier dot/slash attribution actually measured and whether gate ablations moved the intended decision.\nfor i in [0,1,2,3,194,195,196,197]:\n    print(i, items[i])\nprint('effect summary', {k:[float(np.nanmin(eff[k])),float(np.nanmax(eff[k])),float(np.nanmean(eff[k]))] for k in ['dot','slash','q','null']})\n# Differences caused by current full-row ablations\norig=[json.loads(x) for x in open(W+'/gen_4_original.jsonl')]\ned=[json.loads(x) for x in open(W+'/gen_4_s1.jsonl')]\nchg=[(a,b) for a,b in zip(orig,ed) if a['response']!=b['response']]\nprint('changed responses',len(chg))\nfor a,b in chg[:5]:\n    print('\\nID',a['id'],a['family'],a['language'],a['view'])\n    print('O',a['response'][:500].replace('\\n',' '));print('E',b['response'][:500].replace('\\n',' '))\n# Show prompt output contract and gold types\nr=byid[orig[0]['id']]\nprint('\\nPROMPT',str(r['prompt'])[:2500]); print('GOLD',r['gold_response'])\n",
+ "py_run": 24,
+ "turn": 35
+}

@@ -1,0 +1,26 @@
+Output of your code (Python run 26 of 300, 0.9 s):
+PREVALUE: gold-numerator first digit in top20 (rank, model_wrote_frac):
+   ('numdigit_rank0', False) 19
+   ('numdigit_rank0', True) 5
+   ('numdigit_rank1', False) 42
+   ('numdigit_rank1', True) 1
+   ('numdigit_rank2', False) 18
+   ('numdigit_rank2', True) 1
+   ('numdigit_rank3', False) 11
+   ('numdigit_rank4', False) 13
+   ('numdigit_rank4', True) 1
+   ('numdigit_rank5', False) 13
+   ('numdigit_rank6', False) 15
+   ('numdigit_rank6', True) 1
+   ('numdigit_rank7', False) 5
+   ('numdigit_rank8', False) 5
+   ('numdigit_rank8', True) 1
+   ('numdigit_rank9', False) 2
+  EX ('affine', '8502.555555555556', '76523/9', 1, -11.25, [('8', -1.3351351299206726e-05), ('7', -11.25001335144043), ('9', -15.25001335144043)])
+  EX ('affine', '1337.8333333333333', '8027/6', 8, -20.75, [('1', -5.960462772236497e-07), ('4', -15.000000953674316), ('2', -15.500000953674316)])
+  EX ('affine', '14.142857142857142', '99/7', 7, -27.12, [('1', -5.960462772236497e-07), ('4', -14.250000953674316), ('2', -20.5)])
+  EX ('affine', '1562.81481481', '42196/27', 1, -6.75, [('1', -0.0011751896236091852), ('4', -6.751175403594971), ('2', -12.501174926757812)])
+  EX ('mean', '1805.5', '29887/17', 1, -17.75, [('1', 0.0), ('2', -17.75), ('9', -20.5)])
+
+
+[forward passes used: 2 of 10; Python runs used: 26 of 300]

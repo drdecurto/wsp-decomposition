@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Language skew check; rebalance the diagnostic sample over family x view x language\nprint(d.language.value_counts().to_dict())\ndd=d[d.half=='dev']\nw=1.0/dd.language.map(dd.language.value_counts())\ndiag=dd.groupby(['family','view'],group_keys=False).apply(lambda x:x.sample(min(len(x),11),weights=w[x.index],random_state=1)).sample(512,random_state=1)\nprint(diag.language.value_counts().to_dict()); print(diag.view.value_counts().to_dict())\njson.dump(list(diag.id),open('diag_ids.json','w'))\n",
+ "py_run": 10,
+ "turn": 11
+}

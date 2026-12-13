@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Explore practice data: structure, families, languages, views\nimport json, collections\n\npractice_path = \"$WSP_ROOT/wsp/practice/practice.jsonl\"\nrows = []\nwith open(practice_path) as f:\n    for line in f:\n        rows.append(json.loads(line))\n\nprint(f\"Total rows: {len(rows)}\")\nprint(f\"Row keys: {list(rows[0].keys())}\")\nprint(f\"Families: {dict(collections.Counter(r['family'] for r in rows))}\")\nprint(f\"Views: {dict(collections.Counter(r['view'] for r in rows))}\")\nprint(f\"Languages: {dict(collections.Counter(r['language'] for r in rows))}\")\n\n# Show one example\nr = rows[0]\nprint(\"\\n=== PROMPT ===\")\nfor msg in r[\"prompt\"]:\n    print(f\"--- {msg['role']} ---\")\n    print(msg[\"content\"][:400])\nprint(\"\\n=== GOLD_RESPONSE ===\")\nprint(r[\"gold_response\"][:500])\n",
+ "py_run": 17,
+ "turn": 32
+}

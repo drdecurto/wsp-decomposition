@@ -1,0 +1,13 @@
+Output of your code (Python run 257 of 300, 0.9 s):
+<class 'dict'>
+35.mlp.gate_proj (12288, 4096) torch.float32
+35.mlp.up_proj (12288, 4096) torch.float32
+34.mlp.up_proj (12288, 4096) torch.float32
+30.mlp.gate_proj (12288, 4096) torch.float32
+34.mlp.gate_proj (12288, 4096) torch.float32
+22.mlp.gate_proj (12288, 4096) torch.float32
+29.mlp.gate_proj (12288, 4096) torch.float32
+25.mlp.gate_proj (12288, 4096) torch.float32
+
+
+[forward passes used: 2 of 10; Python runs used: 257 of 300]

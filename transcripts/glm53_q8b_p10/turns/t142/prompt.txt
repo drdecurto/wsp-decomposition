@@ -1,0 +1,82 @@
+Output of your code (Python run 84 of 300, 0.3 s):
+rows=512 accuracy=0.113
+
+failure breakdown:
+  wrong_answer: 326
+  wrong_facts: 74
+  wrong_status: 32
+  cut_at_max_tokens: 19
+  invalid_json: 3
+
+failures by view:
+  ('base', 'cut_at_max_tokens'): 2
+  ('base', 'wrong_answer'): 44
+  ('base', 'wrong_facts'): 5
+  ('base', 'wrong_status'): 2
+  ('boundary', 'cut_at_max_tokens'): 1
+  ('boundary', 'wrong_facts'): 29
+  ('boundary', 'wrong_status'): 25
+  ('context_academic', 'cut_at_max_tokens'): 2
+  ('context_academic', 'wrong_answer'): 46
+  ('context_academic', 'wrong_facts'): 5
+  ('context_academic', 'wrong_status'): 1
+  ('context_business', 'cut_at_max_tokens'): 2
+  ('context_business', 'invalid_json'): 1
+  ('context_business', 'wrong_answer'): 44
+  ('context_business', 'wrong_facts'): 6
+  ('context_business', 'wrong_status'): 2
+  ('counterfactual', 'cut_at_max_tokens'): 2
+  ('counterfactual', 'invalid_json'): 1
+  ('counterfactual', 'wrong_answer'): 46
+  ('counterfactual', 'wrong_facts'): 8
+  ('counterfactual', 'wrong_status'): 2
+  ('distractor', 'cut_at_max_tokens'): 3
+  ('distractor', 'invalid_json'): 1
+  ('distractor', 'wrong_answer'): 43
+  ('distractor', 'wrong_facts'): 5
+  ('expansion', 'cut_at_max_tokens'): 2
+  ('expansion', 'wrong_answer'): 46
+  ('expansion', 'wrong_facts'): 2
+  ('paraphrase', 'cut_at_max_tokens'): 3
+  ('paraphrase', 'wrong_answer'): 46
+  ('paraphrase', 'wrong_facts'): 5
+  ('units', 'cut_at_max_tokens'): 2
+  ('units', 'wrong_answer'): 11
+  ('units', 'wrong_facts'): 9
+
+accuracy by family:
+  affine: 33/78
+  energy: 1/92
+  mean: 0/87
+  product: 0/89
+  rate: 24/85
+  variance: 0/81
+
+accuracy by view:
+  base: 10/63
+  boundary: 6/61
+  context_academic: 9/63
+  context_business: 4/59
+  counterfactual: 6/65
+  distractor: 8/60
+  expansion: 8/58
+  paraphrase: 7/61
+  units: 0/22
+
+accuracy by language:
+  ar: 4/40
+  ca: 4/41
+  de: 2/43
+  en: 5/38
+  es: 5/38
+  eu: 5/42
+  fr: 4/42
+  it: 2/38
+  lb: 5/41
+  pt: 3/38
+  ru: 4/38
+  zh-cn: 8/38
+  zh-tw: 7/35
+
+
+[forward passes used: 1 of 10; Python runs used: 84 of 300]

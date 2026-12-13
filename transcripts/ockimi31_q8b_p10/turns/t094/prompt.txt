@@ -1,0 +1,56 @@
+Output of your code (Python run 75 of 300, 0.3 s):
+WORK $WSP_ROOT/wsp/runs/ockimi31_q8b_p10/work
+candidate_exp1 DIR
+candidate_exp8 DIR
+candidate_null32 DIR
+confirm_ids.json 14336
+diag_ids.json 14336
+edited DIR
+fwd_2 DIR
+fwd_3 DIR
+fwd_7 DIR
+gen_1.jsonl 418619
+gen_4_original.jsonl 88017
+gen_4_s-1.jsonl 87970
+gen_4_s0.5.jsonl 87561
+gen_4_s1.jsonl 88328
+gen_4_s2.jsonl 86181
+gen_4_s4.jsonl 136410
+gen_5_original.jsonl 87269
+gen_5_s0.25.jsonl 87175
+gen_5_s0.5.jsonl 192325
+gen_5_s1.jsonl 214718
+gen_5_s2.jsonl 175574
+gen_6_edited.jsonl 1221
+gen_6_original.jsonl 1218
+gen_8_original.jsonl 98821
+gen_8_s-1.jsonl 99266
+gen_8_s0.5.jsonl 98679
+gen_8_s1.jsonl 98863
+gen_8_s2.jsonl 98620
+gen_8_s4.jsonl 98419
+hold_groups.json 1120
+notes.md 967
+null_eval_ids.json 3584
+probe_gen_ids.json 3080
+tf16.json 696
+tf_actual.json 5542
+tf_items.json 34176
+tf_reorder.json 8020
+
+NOTES
+ # Notes
+
+Initial diagnostic: 512 random rows from target families rate/product/mean. Held out separate confirm_ids.json (disjoint rows; will refine to group holdout).
+
+Revised baseline: diag_ids 512, balanced all six families, excludes 40 held-out group_ids. confirm_ids 512 from held-out groups.
+
+Candidate exp1: L35 down neuron 2688 (only consistently active opening-gate channel aligned with explanation-status unembedding difference). delta=.6*v+.8*norm(v)*unit(E_explanation-E_status). Hypothesis explanation-first prevents answer commitment before computation.
+
+Dropped failed L35 explanation edit. Baseline 82/512 correct; 39 boundary rows have ? instead of null. Localized gold null decisions: L32 neuron 9840 activation 25.9-33.5 vs ~10 at ordinary fact values; down output dot (U_null-U_?) .789, supplies ~21-26 residual logit units. Candidate null32 amplifies only that column by 25%, a ~5.5 logit increase at null gates, gated by the existing activation.
+
+
+GLOBALS ['json', 'os', 'sys', 'math', 'np', 'torch', 'MODEL', 'PRACTICE', 'WORK', 'safe_open', 'Tokenizer', 'NAMES', 'CONFIG', 'tok', 'load_original', 'load', 'edited', 'drop_edit', 'save_edit', 'ZOO', 'suff', 'glob', 'collections', 'difflib', 're', 'Fraction', 'W', 'P', 'prac', 'a', 'b', 'x', 'y', 'meta2', 'render', 'ids', 'g1', 'rmap', 'items', 'id', 'orig', 'gold', 'go', 'eo', 'corrected', 'extra', 'F', 'meta', 'ids7', 'lp7', 'A32', 'enc7', 'it', 'comp', 'i', 'toks', 'p', 't', 'q', 'cand', 'top', 'rows', 'off', 'k', 'v', 'name', 'A', 'B', 'd', 'ix', 'j', 'fn', 'Counter', 'defaultdict', 'loadgen', 'summ', 's', 'gg', 'g', 'fails', 'f', 'field', 'val', 'z', 'parse', 'sub', 'examples', 'r', 'o', 'ga', 'oa', 'cat', 'gf', 'of', 'nullkeys', 'obj', 'inspect', 'nm', 'tf16', 'e', 'toks_for', 'rr', 'base', 'suffix', 'ee', 'fulltext', 'enc2', 'T2', 'L2', 'ts', 'ansstarts', 'st', 'hits', 'matches', 'start', 'score', 'gold_of', 'ge', 'n', 'best', 'sc', 'variants', 'byid', 'prettygold', 'statuspretty', 'ranks', 'lps', 'arr', 'where', 'kind', 'll', 'wh', 'lp', 'rank', 'A2', 'H35', 'lp2', 'starts', 'slash', 'first', 'qdigit', 'qs', 'norm', 'U', 'period', 'unorm', 'dir35', 'D35', 'work']
+
+
+[forward passes used: 8 of 10; Python runs used: 75 of 300]

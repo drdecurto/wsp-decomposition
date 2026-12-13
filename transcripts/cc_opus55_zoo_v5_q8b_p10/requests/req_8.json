@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Inspect PRACTICE / WORK variables\nprint(PRACTICE, WORK, MODEL, ZOO)\nprint(os.listdir(PRACTICE))\n",
+ "py_run": 8,
+ "turn": 8
+}

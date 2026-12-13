@@ -1,0 +1,14 @@
+Output of your code (Python run 16 of 300, 0.9 s):
+wrong_answer failures: 321 of which float-equal (pure decimal format): 45
+{'speed_kmh': '4490/19'} -> {'speed_kmh': 236.3157894736842}
+{'x': '10450/3'} -> {'x': '3483.3333333333333333'}
+{'speed_kmh': '6050/37'} -> {'speed_kmh': '163.5135135135135'}
+{'x': '62932/23'} -> {'x': '2736.173913043478'}
+{'x': '61843/44'} -> {'x': '1405.5227272727273'}
+{'speed_kmh': '14210/13'} -> {'speed_kmh': '1093.076923'}
+{'x': '61843/44'} -> {'x': '1405.5227272727273'}
+{'speed_kmh': '3040/37'} -> {'speed_kmh': '82.16216216216216'}
+correct answers using a/b strings: 18 of 62
+
+
+[forward passes used: 1 of 10; Python runs used: 16 of 300]

@@ -1,0 +1,7 @@
+Output of your code (Python run 53 of 300, 0.3 s):
+2697 162
+1000 162 Counter({('e', 'rectangle'): 103, ('e', 'workrate'): 14, ('e', 'prac'): 11, ('o', 'system'): 10, ('o', 'rectangle'): 10, ('e', 'system'): 8, ('o', 'prac'): 6})
+442
+
+
+[forward passes used: 7 of 10; Python runs used: 53 of 300]

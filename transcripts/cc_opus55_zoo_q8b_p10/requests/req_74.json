@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Which layers/modules do the adapters change most (consensus across 13)? from earlier tensor_stats.csv\nts=pd.read_csv('tensor_stats.csv'); print(ts.columns.tolist()); print(ts.head(3))\n",
+ "py_run": 67,
+ "turn": 74
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: the work folder is relative to the kernel working directory rather than the dataset root; resolve it before writing artifacts.\nimport os, pathlib\nprint('cwd',os.getcwd())\nprint('cwd entries',os.listdir('.')[:30])\nprint('base entries',os.listdir(BASE))\nprint('relative work abs',os.path.abspath('runs/ockimi_zoo_v5_r5/work'))\nprint('existing run dirs',glob.glob('$SCRATCH/*/runs/ockimi_zoo_v5_r5/work')[:10])\nprint('edited now',edited())\n",
+ "py_run": 3,
+ "turn": 3
+}

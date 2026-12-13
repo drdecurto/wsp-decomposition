@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "len(gen1): 512\ngen1[0] keys: dict_keys(['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens', 'response'])\nOverall accuracy on gen_1: 66 / 512 (12.89%)\nFail reasons: {}\n\nAccuracy by view:\n  base              :   8/ 64 (12.5%)\n  boundary          :  11/ 64 (17.2%)\n  context_academic  :   7/ 64 (10.9%)\n  context_business  :   5/ 64 (7.8%)\n  counterfactual    :   7/ 64 (10.9%)\n  distractor        :   9/ 64 (14.1%)\n  expansion         :  11/ 64 (17.2%)\n  paraphrase        :   8/ 64 (12.5%)\n\nAccuracy by family:\n  affine            :  34/ 85 (40.0%)\n  energy            :   1/ 86 (1.2%)\n  mean              :   0/ 85 (0.0%)\n  product           :   0/ 85 (0.0%)\n  rate              :  31/ 85 (36.5%)\n  variance          :   0/ 86 (0.0%)\n",
+ "seconds": 0.6
+}

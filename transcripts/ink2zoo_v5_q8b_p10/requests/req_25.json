@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Inspect previous work: gen_1 results, diag_ids, edited folder\nimport os, json\nw = \"$WSP_ROOT/wsp/runs/ink2zoo_v5_q8b_p10/work\"\nprint(\"edited:\", os.listdir(w+\"/edited\") if os.path.isdir(w+\"/edited\") else \"none\")\nprint(\"diag_ids:\", open(w+\"/diag_ids.json\").read()[:500])\nlines = open(w+\"/gen_1.jsonl\").read().strip().split(\"\\n\")\nprint(\"gen_1 lines:\", len(lines))\ntry:\n    d = json.loads(lines[0])\n    print(\"keys:\", list(d.keys()))\nexcept Exception as e:\n    print(\"err\", e)\n",
+ "py_run": 24,
+ "turn": 82
+}

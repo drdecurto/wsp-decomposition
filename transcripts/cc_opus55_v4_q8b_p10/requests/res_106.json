@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "dW fro 1.712\ntorch.Size([4096, 12288]) 200.9563446044922\n['model.layers.28.mlp.down_proj.weight']\nscale dec p5/50/95 [0.58 1.   1.39] other p50/99/max [-0.04  0.1 ] 0.47\n",
+ "seconds": 1.2
+}

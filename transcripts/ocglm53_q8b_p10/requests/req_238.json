@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Skim remaining code summaries 201-229 and look for stored output/result files in .kq\nimport glob, os, json\nW='$WSP_ROOT/wsp/runs/ocglm53_q8b_p10/work'\ncodes=sorted(glob.glob(W+'/.kq/code_*.py'), key=lambda p:int(p.split('_')[-1][[:-3]'.py' if False else -3]))\ncodes=sorted(glob.glob(W+'/.kq/code_*.py'), key=lambda p:int(p.split('_')[-1][:-3]))\nfor p in codes[200:]:\n    txt=open(p).read()\n    print(os.path.basename(p), '|', txt.split('\\n')[0][:140])\nouts=sorted(glob.glob(W+'/.kq/out_*.json'))\nprint('N out files:', len(outs))\nfor p in outs[-40:]:\n    try:\n        d=json.load(open(p))\n        s=json.dumps(d)\n        print(os.path.basename(p), len(s), s[:180])\n    except Exception as e:\n        print(os.path.basename(p), 'ERR', e)\n",
+ "py_run": 232,
+ "turn": 267
+}

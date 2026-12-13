@@ -1,0 +1,71 @@
+Output of your code (Python run 24 of 300, 2.1 s):
+[
+  {
+    "name": "model.layers.30.self_attn.q_proj.weight",
+    "rank": 4,
+    "delta_norm": 0.5402644276618958,
+    "orig_norm": 104.01478576660156,
+    "relative": 0.005194111727178097,
+    "singular_energy_retained": 0.8002039194107056
+  },
+  {
+    "name": "model.layers.30.self_attn.k_proj.weight",
+    "rank": 4,
+    "delta_norm": 0.24909478425979614,
+    "orig_norm": 51.11445999145508,
+    "relative": 0.004873274359852076,
+    "singular_energy_retained": 0.8129376769065857
+  },
+  {
+    "name": "model.layers.30.self_attn.v_proj.weight",
+    "rank": 4,
+    "delta_norm": 0.27875059843063354,
+    "orig_norm": 60.862667083740234,
+    "relative": 0.004579992964863777,
+    "singular_energy_retained": 0.9341960549354553
+  },
+  {
+    "name": "model.layers.30.self_attn.o_proj.weight",
+    "rank": 4,
+    "delta_norm": 0.6849836707115173,
+    "orig_norm": 109.15421295166016,
+    "relative": 0.006275375373661518,
+    "singular_energy_retained": 0.8737797737121582
+  },
+  {
+    "name": "model.layers.30.mlp.gate_proj.weight",
+    "rank": 4,
+    "delta_norm": 1.5560377836227417,
+    "orig_norm": 191.8914794921875,
+    "relative": 0.008108946494758129,
+    "singular_energy_retained": 0.9149097800254822
+  },
+  {
+    "name": "model.layers.30.mlp.up_proj.weight",
+    "rank": 4,
+    "delta_norm": 1.0527681112289429,
+    "orig_norm": 206.10842895507812,
+    "relative": 0.005107836332172155,
+    "singular_energy_retained": 0.7674984335899353
+  },
+  {
+    "name": "model.layers.30.mlp.down_proj.weight",
+    "rank": 4,
+    "delta_norm": 0.7210597991943359,
+    "orig_norm": 204.80816650390625,
+    "relative": 0.00352065940387547,
+    "singular_energy_retained": 0.8855915665626526
+  },
+  {
+    "name": "model.layers.35.self_attn.o_proj.weight",
+    "rank": 4,
+    "delta_norm": 0.7131405472755432,
+    "orig_norm": 104.78020477294922,
+    "relative": 0.00680606160312891,
+    "singular_energy_retained": 0.9236372113227844
+  }
+]
+tensors 8
+
+
+[forward passes used: 6 of 10; Python runs used: 24 of 300]

@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "edited count 128 orig count 128\nedited {'wrong_answer': 92, None: 28, 'wrong_facts': 7, 'cut_at_max_tokens': 1}\norig {'wrong_answer': 92, None: 26, 'wrong_facts': 8, 'cut_at_max_tokens': 2}\n",
+ "seconds": 0.6
+}

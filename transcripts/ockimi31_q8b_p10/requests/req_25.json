@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Identify late MLP channels whose readout directly favors explanation over status at the response-opening gate.\nE=load_original('lm_head.weight')\ne_exp=E[35890];e_status=E[2829];e_answer=E[9217]\n# normalized token unembedding difference; cosine to down_proj columns\nvdir=e_exp-e_status\nvdir=vdir/vdir.norm()\nfor l in [30,31,32,33,34,35]:\n D=load_original(f'model.layers.{l}.mlp.down_proj.weight')\n # matrix multiplication output-unit by neurons: direction dot columns\n sc=vdir@D\n vals,ix=torch.topk(sc,8)\n print('L',l,'positive',[(int(j),round(float(s),4)) for s,j in zip(vals,ix)])\n vals2,ix2=torch.topk(-sc,4)\n print(' negative',[(int(j),round(float(s),4)) for s,j in zip(vals2,ix2)])\n del D\n# Candidate gate neurons among direct positive directions at 35, get their opening activations\nD35=load_original('model.layers.35.mlp.down_proj.weight');sc=vdir@D35\nvals,ix=torch.topk(sc,30)\nA35=np.load(f2+'mlp_act_L35.npy')\nprint('L35 positive activations at opening')\nfor s,j in zip(vals[:15],ix[:15]):\n j=int(j); acts=A35[:,:,j]\n op=np.array([acts[i,p] for i,p in open_pos])\n print(j,round(float(s),3),'open',round(float(op.mean()),1),'other',round(float(np.mean([acts[i,p] for i,p in other_pos])),1),'max',float(np.nanmax(acts)))\ndel E,D35\n",
+ "py_run": 21,
+ "turn": 25
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Recover the 256-text design and verify whether the null-selective channel is active at the actual opening-quote decision.\nimport inspect, datetime\nfor f in ['canonical_compact','canonical_status','prettygold','statuspretty','compare_resp','close_resp']:\n    if f in globals():\n        try: print('\\nFUNC',f,inspect.getsource(globals()[f])[:2500])\n        except: print(f,globals()[f])\nfor k in ['cands','variants','selrows','hrows','targets','texts','items9']:\n    v=globals().get(k)\n    print('\\nVAR',k,type(v),len(v) if hasattr(v,'__len__') else '',str(v)[:1500])\nprint('\\nfile times')\nfor f in sorted(glob.glob(work+'/gen_8*')+glob.glob(work+'/candidate_*/*')+glob.glob(work+'/fwd_9/meta.json')):\n    print(datetime.datetime.fromtimestamp(os.path.getmtime(f)),os.path.relpath(f,work))\nprint('\\npractical render function tests')\np=P[items9[0]['id']]\nfor fn in ['canonical_compact','prettygold','statuspretty']:\n    if fn in globals():\n        try:\n            z=globals()[fn](p,items9[0]['completion']);print(fn,type(z),str(z)[:700])\n        except Exception as e: print(fn,'err',e)\nprint('\\nprevious texts var',type(globals().get('texts')),len(globals().get('texts',[])))\nif globals().get('texts'): print(repr(texts[0][-500:]))\n",
+ "py_run": 111,
+ "turn": 130
+}

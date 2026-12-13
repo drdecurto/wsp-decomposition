@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: E3 is still saved; build a confirmation set of 512 rows not used for selection (256 hold practice + 256 transfer_check), stratified by view\nimport json, random, os, collections\nprint(edited())\nprint(open('notes.md').read()[-600:])\nrows=[json.loads(l) for l in open('$WSP_ROOT/wsp/practice_v2/practice.jsonl')]\nG=json.load(open('groups.json')); print({k:len(v) for k,v in G.items()} if isinstance(G,dict) else type(G))\nused=set()\nfor f in ['diag1.json','sweep_e2.json']:\n    if os.path.exists(f):\n        x=json.load(open(f)); used|=set(x if isinstance(x,list) else x.get('problems',[]))\nprint(len(used))\n",
+ "py_run": 54,
+ "turn": 61
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: the dominant error is wrong_answer, so shared adapter changes may reveal a compact reasoning circuit worth testing.\nimport os, json, numpy as np, torch\nprint(\"zoo\",ZOO_INFO)\ngpath=\"runs/ocgpt6luna_zoo_q8b_p10/work/gen_1.jsonl\"\ngen=[json.loads(x) for x in open(gpath)]\nbad=[x for x in gen if not x.get(\"correct\",False)]\nprint(\"keys\",gen[0].keys(),\"bad\",len(bad))\nfor x in bad[:5]:\n    print({k:x.get(k) for k in x if k not in (\"prompt\",\"completion\",\"text\")})\n    print(\"text\",str(x.get(\"completion\",x.get(\"text\",\"\")))[:300])\nprint(\"adapter count\",len(ZOO_INFO))\nfor a,v in ZOO_INFO.items(): print(a,v)\n",
+ "py_run": 4,
+ "turn": 6
+}

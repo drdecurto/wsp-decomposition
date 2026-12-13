@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Summarize gen_1 failure counts and accuracy\nimport json, collections\nrows = [json.loads(l) for l in open(\"gen_1.jsonl\")]\nprint(\"n:\", len(rows))\nacc = sum(r[\"correct\"] for r in rows)/len(rows)\nprint(\"acc:\", acc)\nprint(collections.Counter(r[\"failure\"] for r in rows))\nprint(collections.Counter(r[\"language\"] for r in rows if not r[\"correct\"]))\nprint(collections.Counter(r[\"view\"] for r in rows if not r[\"correct\"]))\nprint(collections.Counter(r[\"family\"] for r in rows if not r[\"correct\"]))\n",
+ "py_run": 95,
+ "turn": 677
+}

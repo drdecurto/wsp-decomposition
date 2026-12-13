@@ -1,0 +1,10 @@
+Output of your code (Python run 5 of 300, 0.6 s):
+failure counts: Counter({'wrong_answer': 92, 'wrong_facts': 8, 'cut_at_max_tokens': 2})
+Traceback (most recent call last):
+  File "$WSP_ROOT/wsp/h/kernel_server.py", line 160, in run_cell
+    exec(compile(tree, "<cell>", "exec"), G)
+  File "<cell>", line 14, in <module>
+TypeError: 'NoneType' object is not subscriptable
+
+
+[forward passes used: 1 of 10; Python runs used: 5 of 300]

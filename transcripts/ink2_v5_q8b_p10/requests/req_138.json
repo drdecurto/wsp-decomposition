@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json\nrows=[json.loads(l) for l in open('gen_1.jsonl')]\ngold={}\nwith open('$WSP_ROOT/wsp/practice_v2/practice.jsonl') as f:\n    for line in f:\n        r=json.loads(line); gold[r['id']]=r\n# Show wrong_facts examples with model vs gold facts\nshown=0\nfor r in rows:\n    if r['failure']=='wrong_facts' and shown<8:\n        g=gold[r['id']]; gr=json.loads(g['gold_response'])\n        try: resp=json.loads(r['response'])\n        except: continue\n        print('='*30, r['id'], r['family'], r['view'], r['language'])\n        print('model facts:', json.dumps(resp.get('facts'), ensure_ascii=False))\n        print('gold  facts:', json.dumps(gr.get('facts'), ensure_ascii=False))\n        shown+=1\n",
+ "py_run": 136,
+ "turn": 315
+}

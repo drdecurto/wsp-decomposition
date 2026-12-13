@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Inspect gen_1.jsonl header and a sample; list .kq files\nimport os, json\nW = '$WSP_ROOT/wsp/runs/ink2zoo_v5_q8b_p10/work'\nwith open(W+'/gen_1.jsonl') as f:\n    lines = f.readlines()\nprint(len(lines))\nd = json.loads(lines[0])\nprint(list(d.keys()))\nfor k,v in d.items():\n    s = str(v)\n    print(k, ':', s[:300])\n",
+ "py_run": 113,
+ "turn": 788
+}

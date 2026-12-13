@@ -1,0 +1,19 @@
+Output of your code (Python run 197 of 300, 1.2 s):
+wrong answers numerically CLOSE to gold (decimal truncation): 36
+wrong answers far from gold: 179
+gold answers containing fraction: 190
+('1783c1450ca19b1f2c59843d', 'affine', {'x': '1337.8333333333333'}, {'x': '8027/6'})
+('7b6e6cf6e620d581c64d0436', 'rate', {'speed_kmh': '280.6818181818'}, {'speed_kmh': '6175/22'})
+('89eccea12857cda00971f03d', 'affine', {'x': '3483.333333333333'}, {'x': '10450/3'})
+('be3db2bf3498c660a331dbc1', 'rate', {'speed_kmh': '590.5555555555556'}, {'speed_kmh': '5315/9'})
+('58f8fff2d2a29e6d0426c936', 'affine', {'x': '482.6666666666667'}, {'x': '1448/3'})
+('f176e5c6b83213edd6953dad', 'rate', {'speed_kmh': '236.3157894736842'}, {'speed_kmh': '4490/19'})
+('0fd69ff5774de56aaf1549f5', 'rate', {'speed_kmh': '382.3529411764706'}, {'speed_kmh': '6500/17'})
+('8a1f19b8afe97e3397e5f0c8', 'affine', {'x': '1792.3529411764706'}, {'x': '30470/17'})
+('90181fd736dd9f74ef97b603', 'affine', {'x': 2977.153846153846}, {'x': '38703/13'})
+('5c8251d949107c2efb8a9379', 'affine', {'x': 332.6842105263}, {'x': '6321/19'})
+('b6d559e402bb2611e7198e4c', 'rate', {'speed_kmh': '299.3333333333333'}, {'speed_kmh': '898/3'})
+('1247d70f3f3f6c06fb9f8e02', 'rate', {'speed_kmh': 1093.076923076923}, {'speed_kmh': '14210/13'})
+
+
+[forward passes used: 2 of 10; Python runs used: 197 of 300]

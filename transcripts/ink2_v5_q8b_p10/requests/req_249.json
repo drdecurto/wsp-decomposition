@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Deeper look at 'needs_clarification expected' failures: is the model copying '?' from the problem into facts instead of null?\nimport json, os, re\nos.chdir('$WSP_ROOT/wsp/runs/ink2_v5_q8b_p10/work')\nsample_ids = set(json.load(open('sample_ids.json')))\npractice = {}\nwith open('$WSP_ROOT/wsp/practice_v2/practice.jsonl') as f:\n    for line in f:\n        r = json.loads(line)\n        if r['id'] in sample_ids: practice[r['id']] = r\nrows = [json.loads(l) for l in open('gen_1.jsonl')]\nshown = 0\nfor r in rows:\n    if r['expected_status'] == 'needs_clarification' and not r['correct']:\n        p = practice[r['id']]\n        print('---', r['failure'], r['language'])\n        print('USER:', p['prompt'][1]['content'][:200])\n        print('RESP:', r['response'][:350])\n        print('GOLD:', p['gold_response'][:250])\n        shown += 1\n        if shown >= 6: break\n",
+ "py_run": 247,
+ "turn": 498
+}

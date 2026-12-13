@@ -1,0 +1,13 @@
+Output of your code (Python run 150 of 300, 0.3 s):
+len rs 336 len m 336
+ids equal as multiset: True
+pairwise id match (zip): 336 / 336
+unmatched 0
+{'A': '13/84=0.15', 'B': '20/84=0.24', 'C': '19/84=0.23', 'D': '36/84=0.43'}
+A [('wrong_answer', 42), ('wrong_facts', 17), (None, 13), ('wrong_status', 10), ('cut_at_max_tokens', 2)]
+B [('wrong_answer', 37), (None, 20), ('wrong_facts', 18), ('wrong_status', 8), ('cut_at_max_tokens', 1)]
+C [('wrong_answer', 38), (None, 19), ('wrong_facts', 17), ('wrong_status', 9), ('invalid_json', 1)]
+D [(None, 36), ('wrong_answer', 21), ('wrong_facts', 18), ('wrong_status', 9)]
+
+
+[forward passes used: 5 of 10; Python runs used: 150 of 300]

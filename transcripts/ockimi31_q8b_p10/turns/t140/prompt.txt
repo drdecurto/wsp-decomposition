@@ -1,0 +1,17 @@
+Output of your code (Python run 120 of 300, 0.6 s):
+target vectors
+27244 ' "?' v alignment 0.8674060106277466 d norm 2.2510011196136475
+82729 ' "?"' v alignment 0.8769745826721191 d norm 2.340060234069824
+330 ' "' v alignment 0.802600622177124 d norm 2.1885287761688232
+31067 " '?" v alignment 0.9157785177230835 d norm 2.27740478515625
+73516 " '?'" v alignment 0.8634029626846313 d norm 2.339326858520508
+27244 ' "?' v alignment 0.8674060106277466 d norm 2.2510011196136475
+937 ' ?' v alignment 0.750404953956604 d norm 2.141934871673584
+Traceback (most recent call last):
+  File "$WSP_ROOT/wsp/h/kernel_server.py", line 160, in run_cell
+    exec(compile(tree, "<cell>", "exec"), G)
+  File "<cell>", line 17, in <module>
+RuntimeError: size mismatch, got input (4096), mat (4096x12288), vec (4096)
+
+
+[forward passes used: 9 of 10; Python runs used: 120 of 300]

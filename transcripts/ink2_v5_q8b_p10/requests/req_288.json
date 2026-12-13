@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import os, json\nimport numpy as np\nimport sys\nsys.path.insert(0, os.getcwd())\nwd = os.getcwd()\nrows_meta = json.load(open(wd + '/fwd_2/meta.json'))\nprint(rows_meta['n_texts'])\n# reconstruct texts the same way: need practice prompt + gold\npractice = {}\nfor l in open('$WSP_ROOT/wsp/practice_v2/practice.jsonl'):\n    d = json.loads(l)\n    practice[d['id']] = d\nitems = json.load(open(wd + '/tf_items.json'))\ncfg = json.load(open('$WSP_ROOT/models/Qwen3-8B/tokenizer_config.json'))\ntmpl = cfg['chat_template']\nfrom tokenizers importTokenizer\nprint('ok', len(items))\n",
+ "py_run": 286,
+ "turn": 539
+}

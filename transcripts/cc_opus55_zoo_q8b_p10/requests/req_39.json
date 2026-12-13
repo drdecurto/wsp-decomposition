@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: some L35 (and L34) MLP neurons fire selectively at the first-key decision slot (O/E last token) vs other positions (BG); they could carry the key-order choice\nTX=json.load(open('tf3_texts.json')); print(type(TX), len(TX)); print(repr(TX[600][-200:]) if isinstance(TX,list) else list(TX)[:3])\nprint(ACT.keys() if 'ACT' in globals() else 'no ACT')\na35=ACT[35]; O=a35[:256]; E=a35[256:512]; BGa=a35[512:]\nd=O.mean(0)-np.abs(BGa).mean(0)\nsel=(O.mean(0))/(np.abs(BGa).std(0)+np.abs(BGa).mean(0)+1e-3)\nidx=np.argsort(-sel)[:12]\nWd35=load_original('model.layers.35.mlp.down_proj.weight')\nfor i in idx: print(i, 'O',O[:,i].mean().round(2),'E',E[:,i].mean().round(2),'BG',BGa[:,i].mean().round(2),'|BG|max',np.abs(BGa[:,i]).max().round(2),'push',float(Wd35[:,i]@torch.tensor(u))/rms*O[:,i].mean())\n",
+ "py_run": 36,
+ "turn": 39
+}

@@ -1,0 +1,35 @@
+Output of your code (Python run 27 of 300, 0.6 s):
+== top-level work ==
+DIR  .kq 
+FILE diag_ids.json 14336
+FILE diag_meta.json 70232
+DIR  edited 
+DIR  fwd_2 
+DIR  fwd_3 
+FILE gen_1.jsonl 416536
+FILE split.json 5623
+FILE tf2_items.json 814
+FILE tf2_labels.json 2120
+FILE tf_items.json 1872
+FILE tf_labels.json 3249
+
+== notes.md ==
+(missing)
+
+== fwd meta summaries ==
+fwd_2 {'n_texts': 24, 'pool': 'mean'} files: ['topk_ids.npy', 'token_logprobs.npy', 'meta.json', 'topk_logprobs.npy']
+fwd_3 {'n_texts': 4, 'pool': 'mean'} files: ['topk_ids.npy', 'token_logprobs.npy', 'meta.json', 'topk_logprobs.npy']
+
+== gen summaries ==
+gen_1.jsonl rows 512 ok {'None': 512} cut 0
+  views: {'base': 58, 'paraphrase': 56, 'distractor': 56, 'context_academic': 58, 'context_business': 56, 'expansion': 59, 'boundary': 85, 'counterfactual': 84}
+  families: {'product': 77, 'variance': 90, 'energy': 84, 'affine': 91, 'mean': 76, 'rate': 94}
+
+== practice stats ==
+{"rows": 21671, "by_view": {"base": 2600, "paraphrase": 2600, "distractor": 2600, "counterfactual": 2600, "boundary": 2600, "units": 871, "context_academic": 2600, "context_business": 2600, "expansion": 2600}, "languages": ["ar", "ca", "de", "en", "es", "eu", "fr", "it", "lb", "pt", "ru", "zh-cn", "zh-tw"], "families": ["affine", "energy", "mean", "product", "rate", "variance"], "test_groups_excluded": 12}
+
+== one practice row ==
+{'family': 'rate', 'group_id': '186725273545a0b0faf865fd', 'id': 'c1950ad8b2a2086d50e2174e', 'kind': 'math', 'language': 'en', 'prompt': [{'content': 'Solve the problem using the stated assumptions. Return only JSON with status, answer, facts, and explanation. Copy the interpreted facts into facts. Use exact rational strings for numbers. If essential information is missing, use needs_clarification; if no feasible solution exists, infeasible; if the objective has no finite maximum, unbounded. Otherwise use solved. Explain briefly in English. Missing fields are shown as ?. For non-solved statuses answer must be {}.', 'role': 'system'}, {'content': 'A train travels 6050 km in 37 hours. Find its average speed in km/h.\nJSON answer keys: speed_kmh. JSON facts keys: distance_km, duration_h.\nCanonical facts units: km, h, Wh, W. Missing facts: null.', 'role': 'user'}], 'semantic_id': '186725273545a0b0faf865fd:base', 'source': 'authored_generator_v2', 'split': 'train', 'view': 'base', 'world': {'facts': {'distance_km': 6050, 'duration_h': 37}, 'family': 'rate'}, 'gold_response': '{"answer":{"speed_kmh":"6050/37"},"explanation":"The result follows from the stated data and constraints.","facts":{"distance_km":"6050","duration_h":"37"},"status":"solved"}'}
+
+
+[forward passes used: 3 of 10; Python runs used: 27 of 300]

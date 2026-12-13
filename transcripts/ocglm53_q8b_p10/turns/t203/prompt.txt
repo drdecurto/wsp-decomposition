@@ -1,0 +1,213 @@
+Output of your code (Python run 174 of 300, 0.3 s):
+==================== 160
+# FIX SYNTAX: wrong_facts anatomy done cleanly
+import json, collections, re
+from fractions import Fraction
+W='$WSP_ROOT/wsp/runs/ocglm53_q8b_p10/work'
+P='$WSP_ROOT/wsp/practice/practice.jsonl'
+rows=[json.loads(l) for l in open(P)]
+byid={r['id']:r for r in rows}
+g1=[json.loads(l) for l in open(W+'/gen_1.jsonl')]
+wf=[r for r in g1 if r['failure']=='wrong_facts']
+print('wrong_facts n=',len(wf))
+cnt=collections.Counter(); samples=[]
+for r in wf:
+    gold=json.loads(byid[r['id']]['gold_response'])
+    try: m=json.loads(r['response'])
+    except Exception: cnt['unparseable']+=1; continue
+    gf=gold['facts']; mf=m.get('facts')
+    if not isinstance(mf,dict): cnt['facts_not_dict']+=1; continue
+    if set(gf.keys())!=set(mf.keys()): cnt['keys_diff']+=1; continue
+    for k in gf:
+        g= gf[k]; mm=mf[k]
+        if g is None and mm is None: continue
+        if (g is None) != (mm is None):
+            cnt['null_mismatch']+=1
+            if len(samples)<6: samples.append((k,g,mm,r['view']))
+        elif str(g)!=str(mm):
+            try: same = Fraction(str(g))==Fraction(str(mm))
+            except Exception: same=False
+            if same: cnt['val_format']+=1
+            else:
+                cnt['val_diff']+=1
+                if len(samples)<6: samples.append((k,g,mm,r['view']))
+print(cnt.most_common())
+print('samples (key, gold, model, view):', samples)
+
+==================== 161
+# Anatomy of variant responses (gen_3 A-D, gen_4 A/E/H/F2) on solved rows: does reordering/CoT instruction fix answer format & value?
+import json, collections, re
+from fractions import Fraction
+W='$WSP_ROOT/wsp/runs/ocglm53_q8b_p10/work'
+P='$WSP_ROOT/wsp/practice/practice.jsonl'
+rows=[json.loads(l) for l in open(P)]
+byid={r['id']:r for r in rows}
+def to_rat(v):
+    try:
+        s=str(v).strip().replace(' ','')
+        if re.fullmatch(r'-?\d+',s): return Fraction(int(s))
+        if re.fullmatch(r'-?\d+/\d+',s):
+            n,d=s.split('/'); return Fraction(int(n),int(d))
+        if re.fullmatch(r'-?\d*\.\d+',s): return Fraction(s)
+        return None
+    except Exception: return None
+
+def anatomy(gen_file, meta_file):
+    rs=[json.loads(l) for l in open(W+'/'+gen_file)]
+    m=json.load(open(W+'/'+meta_file))
+    occ=collections.defaultdict(int); key2v={}
+    for x in m:
+        k=(x['id'],occ[x['id']]); key2v[k]=x['v']; occ[x['id']]+=1
+    occ2=collections.defaultdict(int)
+    out=collections.defaultdict(lambda: collections.Counter())
+    samples=collections.defaultdict(list)
+    for r in rs:
+        k=(r['id'],occ2[r['id']]); occ2[r['id']]+=1; v=key2v[k]
+        gold=json.loads(byid[r['id']]['gold_response'])
+        if gold['status']!='solved': continue
+        out[v]['n']+=1
+        if r['correct'] in (True,'True'): out[v]['correct']+=1
+        out[v]['tokens']+=r['completion_tokens']
+        try: mm=json.loads(r['response']); ma=mm.get('answer')
+        except Exception: out[v]['unparseable']+=1; continue
+        ex=str(mm.get('explanation',''))
+        gv=list(gold['answer'].values())[0]
+        hasfrac = any(to_rat(f'{a}/{b}')==to_rat(gv) for a,b in re.findall(r'(\d+)\s*/\s*(\d+)',ex)) if '/' in gv else (str(to_rat(gv)) in ex)
+        out[v]['expl_has_goldval']+= hasfrac
+        if isinstance(ma,dict) and ma:
+            mv=list(ma.values())[0]; s=str(mv)
+            if re.fullmatch(r'-?\d+',s): out[v]['ans_int']+=1
+            elif re.fullmatch(r'-?\d+/\d+',s): out[v]['ans_frac']+=1
+            elif re.fullmatch(r'-?\d*\.\d+',s): out[v]['ans_dec']+=1
+            else: out[v]['ans_other']+=1
+            if to_ra
+==================== 162
+# Deep-dive on saved forward data: (1) tf5 design + topk at vstart for A vs C; (2) fwd_2 intpart probes topk; (3) NAMES for MLP tensors
+import json, collections, numpy as np
+W='$WSP_ROOT/wsp/runs/ocglm53_q8b_p10/work'
+tf5m=json.load(open(W+'/tf5_meta.json'))
+print('tf5 tags:',collections.Counter(x['tag'] for x in tf5m).most_common())
+print('tf5 sample metas:',[x for x in tf5m[:4]])
+tf5t=json.load(open(W+'/tf5_texts.json'))
+print('n texts',len(tf5t))
+print('A text tail:',repr(tf5t[0][-160:]))
+# find a C text
+iC=[i for i,x in enumerate(tf5m) if x['tag']=='vstart_C'][0]
+print('C text tail:',repr(tf5t[iC][-160:]))
+tf1=json.load(open(W+'/tf1_items.json'))
+print('tf1 tags:',collections.Counter(x['tag'].split('|')[0] for x in tf1).most_common())
+print('tf1 intpart sample:',repr(tf1[1]['completion'][-80:]))
+print('NAMES sample:', [n for n in NAMES if 'layers.30' in n][:12])
+
+==================== 163
+# Load fwd_5 topk at value-start positions (vstart_A vs vstart_C) and quantify the decimal-vs-fraction contest
+import json, collections, numpy as np
+W='$WSP_ROOT/wsp/runs/ocglm53_q8b_p10/work'
+tf5m=json.load(open(W+'/tf5_meta.json'))
+d=W+'/fwd_5'
+tl=np.load(d+'/token_logprobs.npy', mmap_mode='r')
+ti=np.load(d+'/topk_ids.npy', mmap_mode='r')
+tlog=np.load(d+'/topk_logprobs.npy', mmap_mode='r')
+n_tokens=json.load(open(d+'/meta.json'))['n_tokens']
+nl=[int(x) for x in str(n_tokens).strip('[]').split(',')] if isinstance(n_tokens,str) else list(n_tokens)
+# tokenizer decode helper: use tok
+def dec(id): return tok.decode([int(id)])
+# for vstart items, the LAST position predicts the first value token
+idxA=[i for i,x in enumerate(tf5m) if x['tag']=='vstart_A']
+idxC=[i for i,x in enumerate(tf5m) if x['tag']=='vstart_C']
+idxAi=[i for i,x in enumerate(tf5m) if x['tag']=='vstart_A_int']
+idxCi=[i for i,x in enumerate(tf5m) if x['tag']=='vstart_C_int']
+def lastpos(i): return nl[i]-2  # topk at position t predicts t+1; last real position is n-2 predicting n-1... but texts end exactly at value start; use n-1 index? use n-2
+for tag,idxs in [('vstart_A',idxA),('vstart_C',idxC),('vstart_A_int',idxAi),('vstart_C_int',idxCi)]:
+    if not idxs: continue
+    cnt=collections.Counter(); lp={}
+    for i in idxs:
+        p=nl[i]-2
+        ids=ti[i,p,:]; lg=tlog[i,p,:]
+        for j in range(20):
+            t=dec(ids[j]); cnt[t]+=1; lp[t]=max(lp.get(t,-99),lg[j])
+    print(tag, len(idxs), 'top next-tokens:', [(t,c,round(lp[t],2)) for t,c in cnt.most_common(8)])
+# ALSO: mid-value continuation (after intpart) from fwd_2 probes
+tf1=json.load(open(W+'/tf1_items.json'))
+d2=W+'/fwd_2'; m2=json.load(open(d2+'/meta.json'))
+nl2=[int(x) for x in str(m2['n_tokens']).strip('[]').split(',')]
+ip=[i for i,x in enumerate(tf1) if x['tag'].startswith('intpart')]
+print('fwd_2 intpart items:',len(ip))
+cnt=collections.Counter()
+for i in ip[:40]:
+    p=nl2[i]-2
+    ids=ti2:=np.load(d2+'/topk_ids.npy', mmap_mode='r')[i,p,:]; lg=np.load(d2+'/topk_logprobs.npy', mmap_mode='r')[i,p,:]
+    for j in range(20): cnt[dec(ids[j])]+=1
+print('after-intpart top next-tokens:', cnt.most_common(10))
+
+==================== 164
+# FIX: clean load of topk arrays for fwd_5 and fwd_2
+import json, collections, numpy as np
+W='$WSP_ROOT/wsp/runs/ocglm53_q8b_p10/work'
+tf5m=json.load(open(W+'/tf5_meta.json'))
+tf1=json.load(open(W+'/tf1_items.json'))
+def dec(x): return tok.decode([int(x)])
+def load_nltk(d):
+    m=json.load(open(d+'/meta.json'))
+    s=m['n_tokens']
+    if isinstance(s,str): nl=[int(x) for x in s.strip('[]').split(',')]
+    else: nl=[int(x) for x in np.asarray(s).ravel()]
+    return nl, np.load(d+'/topk_ids.npy', mmap_mode='r'), np.load(d+'/topk_logprobs.npy', mmap_mode='r')
+nl5,ti5,tl5=load_nltk(W+'/fwd_5')
+nl2,ti2,tl2=load_nltk(W+'/fwd_2')
+# map fwd_5 row index -> tf5m row (assume order preserved)
+print('fwd_5 rows',len(nl5),'meta rows',len(tf5m))
+idxA=[i for i,x in enumerate(tf5m) if x['tag']=='vstart_A']
+idxC=[i for i,x in enumerate(tf5m) if x['tag']=='vstart_C']
+idxAi=[i for i,x in enumerate(tf5m) if x['tag']=='vstart_A_int']
+idxCi=[i for i,x in enumerate(tf5m) if x['tag']=='vstart_C_int']
+for tag,idxs in [('vstart_A',idxA),('vstart_C',idxC),('vstart_A_int',idxAi),('vstart_C_int',idxCi)]:
+    if not idxs: continue
+    cnt=collections.Counter(); best={}
+    for i in idxs:
+        p=nl5[i]-2
+        ids=ti5[i,p,:]; lg=tl5[i,p,:]
+        for j in range(20):
+            t=dec(ids[j]); cnt[t]+=1; best[t]=max(best.get(t,-99),float(lg[j]))
+    print(tag,len(idxs),[(t,c,round(best[t],2)) for t,c in cnt.most_common(8)])
+ip=[i for i,x in enumerate(tf1) if x['tag'].startswith('intpart')]
+cnt=collections.Counter()
+for i in ip:
+    p=nl2[i]-2
+    ids=ti2[i,p,:]; lg=tl2[i,p,:]
+    for j in range(20): cnt[dec(ids[j])]+=1
+print('fwd_2 intpart (after integer part of decimal):',len(ip),cnt.most_common(10))
+# also check prevalue tag (right after opening quote)
+pv=[i for i,x in enumerate(tf1) if x['tag']=='prevalue']
+cnt=collections.Counter()
+for i in pv:
+    p=nl2[i]-2
+    ids=ti2[i,p,:]; lg=tl2[i,p,:]
+    for j in range(20): cnt[dec(ids[j])]+=1
+print('fwd_2 prevalue:',len(pv),cnt.most_common(10))
+
+==================== 165
+# Resolve topk index convention: tokenize tf5 texts, compare with nl5, inspect positions n-2 and n-1
+import json, collections, numpy as np
+W='$WSP_ROOT/wsp/runs/ocglm53_q8b_p10/work'
+tf5m=json.load(open(W+'/tf5_meta.json')); tf5t=json.load(open(W+'/tf5_texts.json'))
+m5=json.load(open(W+'/fwd_5/meta.json'))
+s=m5['n_tokens']
+nl5=[int(x) for x in (s.strip('[]').split(',') if isinstance(s,str) else np.asarray(s).ravel())]
+ti=np.load(W+'/fwd_5/topk_ids.npy', mmap_mode='r'); tl=np.load(W+'/fwd_5/topk_logprobs.npy', mmap_mode='r')
+tlo=np.load(W+'/fwd_5/token_logprobs.npy', mmap_mode='r')
+def dec(x): return tok.decode([int(x)])
+i=0
+enc=tok.encode(tf5t[i])
+print('len(enc)',len(enc),'nl5[0]',nl5[0])
+print('text tail:',repr(tf5t[i][-30:]))
+for p in [nl5[i]-3, nl5[i]-2, nl5[i]-1]:
+    ids=ti[i,p,:]; lg=tl[i,p,:]
+    print('pos',p,'top5:',[(dec(ids[j]),round(float(lg[j]),2)) for j in range(5)])
+# token_logprobs last valid
+row=tlo[i]; nv=np.sum(~np.isnan(row))
+print('token_logprobs valid cols:',nv, 'last vals:',[round(float(x),2) for x in row[int(nv)-3:int(nv)]])
+# decode last few tok
+[output cut at 10,000 characters]
+
+[forward passes used: 5 of 10; Python runs used: 174 of 300]

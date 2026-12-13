@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "cwd $WSP_ROOT/wsp/runs/cc_opus55_zoo_q8b_p10/work\nstr globals with work: ['$WSP_ROOT/wsp/runs/cc_opus55_zoo_q8b_p10/work', '$WSP_ROOT/wsp/runs/cc_opus55_zoo_q8b_p10/work/edited', 'runs/cc_opus55_zoo_q8b_p10/work', '\\nWrite the \"explanation\" key FIRST: work the problem step by step with exact fractions (never decimals), then give \"status\", \"facts\" and \"answer\". Reduce fractions fully.']\n$WSP_ROOT/wsp/runs/cc_opus55_zoo_q8b_p10/work ['.kq', 'diag1.json', 'edited', 'fwd_3', 'gen_1.jsonl', 'gen_2.jsonl', 'prompts_df.json', 'split.json', 'tensor_stats.csv', 'tf3_texts.json']\nTraceback (most recent call last):\n  File \"$WSP_ROOT/wsp/h/kernel_server.py\", line 160, in run_cell\n    exec(compile(tree, \"<cell>\", \"exec\"), G)\n  File \"<cell>\", line 8, in <module>\n  File \"$WSP_ROOT/wsp/h/kernel_server.py\", line 134, in hook\n    raise PermissionError(f\"this path is outside the files of the task: {p}\")\nPermissionError: this path is outside the files of the task: $WSP_ROOT\n",
+ "seconds": 0.6
+}

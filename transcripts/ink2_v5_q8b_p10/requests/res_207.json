@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "21671\n151 ['3d30d8d72a1f23ac14ad0858', '60897b3264db74afa4249f85', 'ffcf3b010499537558925d13']\n{\"answer\":{\"maximum\":\"12967168\",\"x\":\"296\",\"y\":\"148\"},\"explanation\":\"El resultado se obtiene de los datos y las restricciones indicados.\",\"facts\":{\"domain\":\"nonnegative\",\"total\":\"444\"},\"status\":\"solved\"}\n",
+ "seconds": 1.2
+}

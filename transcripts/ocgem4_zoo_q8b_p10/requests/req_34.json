@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Inspect functions and analysis already computed in kernel\nimport inspect\nprint(inspect.getsource(fast_inner))\nprint(inspect.getsource(consensus_svd))\n",
+ "py_run": 34,
+ "turn": 34
+}

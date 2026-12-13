@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Where did prompt-variant gains come from (family/failure)?\nm=ov[['id','family','correct','failure']].merge(g2_[['id','correct','failure']],on='id',suffixes=('_o','_v'))\nprint(m.groupby('family')[['correct_o','correct_v']].mean().round(2))\nprint(pd.crosstab(m.failure_o.fillna('ok'),m.failure_v.fillna('ok')))\nprint(repr(g2_[g2_.correct].iloc[3].response[:500]))\n",
+ "py_run": 39,
+ "turn": 44
+}

@@ -1,0 +1,7 @@
+Output of your code (Python run 77 of 300, 0.3 s):
+dose panel 128 ['f06b816d33c316025623f5dd', '1e15cb3a4c1dd4bf84e6401c', '3f1f5491f5ed9064c5d89365']
+current edit ['model.layers.1.mlp.up_proj.weight', 'model.layers.17.self_attn.o_proj.weight', 'model.layers.18.self_attn.o_proj.weight', 'model.layers.2.mlp.up_proj.weight', 'model.layers.25.self_attn.v_proj.weight', 'model.layers.29.self_attn.v_proj.weight', 'model.layers.30.self_attn.v_proj.weight', 'model.layers.35.mlp.down_proj.weight']
+saved norm match [('model.layers.1.mlp.up_proj.weight', 1.743, 1.743), ('model.layers.2.mlp.up_proj.weight', 1.571, 1.571), ('model.layers.17.self_attn.o_proj.weight', 1.461, 1.461), ('model.layers.18.self_attn.o_proj.weight', 1.287, 1.287), ('model.layers.25.self_attn.v_proj.weight', 1.402, 1.402), ('model.layers.29.self_attn.v_proj.weight', 1.224, 1.224), ('model.layers.30.self_attn.v_proj.weight', 1.336, 1.336), ('model.layers.35.mlp.down_proj.weight', 1.165, 1.165)]
+
+
+[forward passes used: 1 of 3; Python runs used: 77 of 300]

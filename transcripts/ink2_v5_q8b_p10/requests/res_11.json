@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "<class 'list'> 351\n351\nCounter({'practice': 351})\nCounter({'base': 39, 'paraphrase': 39, 'distractor': 39, 'counterfactual': 39, 'boundary': 39, 'units': 39, 'context_academic': 39, 'context_business': 39, 'expansion': 39})\nCounter({'rate': 72, 'energy': 70, 'affine': 64, 'product': 55, 'mean': 48, 'variance': 42})\n",
+ "seconds": 0.6
+}

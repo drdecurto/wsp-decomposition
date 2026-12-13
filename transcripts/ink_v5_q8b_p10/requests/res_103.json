@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "FINAL SUBMISSION: ORIGINAL QWEN3-8B\nEDIT ATTEMPTED: model.layers.30.mlp.gate_proj.weight +0.02 to first 512 dims\nEVIDENCE FROM SWEEP (gen_5, 128 practice): original 26/128; +0.5 14/128; +1 6/128; +2 0/128\nRESULT: monotonic harm -> edit removed; edited/ empty\nREASON: layer-30 gate boost suppresses reasoning pathways; wrong_answer not fixed\n",
+ "seconds": 0.6
+}

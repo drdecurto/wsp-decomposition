@@ -1,0 +1,22 @@
+{
+ "ok": true,
+ "summary": {
+  "n_texts": 16,
+  "total_tokens": 4318,
+  "mean_token_logprob": -4.4263739585876465,
+  "files": [
+   "token_logprobs.npy",
+   "topk_ids.npy",
+   "topk_logprobs.npy",
+   "hidden_L36.npy",
+   "mlp_act_L35.npy"
+  ],
+  "type": "teacher_forced",
+  "pass": 5,
+  "model": "original",
+  "edited_tensors": [],
+  "folder": "$WSP_ROOT/wsp/runs/ocqwen38max_q8b_p10/work/fwd_5"
+ },
+ "type": "forward",
+ "seconds": 0.7
+}

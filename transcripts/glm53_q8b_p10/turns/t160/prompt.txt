@@ -1,0 +1,24 @@
+Output of your code (Python run 97 of 300, 0.6 s):
+--- id=a93440e99ce3 family=product view=counterfactual lang=ar
+    key=maximum model=175561 gold=2353921888/27 reason=different_rationals
+    key=y model=419 gold=838/3 reason=different_rationals
+    key=x model=419 gold=1676/3 reason=different_rationals
+
+--- id=b703db1e63d7 family=variance view=base lang=eu
+    key=variance model=None gold=1742/9 reason=type_mismatch
+
+--- id=f3252befad81 family=variance view=expansion lang=ar
+    key=variance model=16624.666666666666 gold=58526 reason=different_rationals
+
+--- id=1241328776cc family=affine view=context_business lang=ar
+    key=x model=10311.666666666666 gold=30935/3 reason=different_rationals
+
+--- id=d1bce4075149 family=variance view=base lang=fr
+    key=variance model=113333.44444444444 gold=3474398/9 reason=different_rationals
+
+--- id=4eb50e523ebe family=variance view=paraphrase lang=eu
+    key=variance model=15603.666666666668 gold=301574/9 reason=type_mismatch
+
+
+
+[forward passes used: 1 of 10; Python runs used: 97 of 300]

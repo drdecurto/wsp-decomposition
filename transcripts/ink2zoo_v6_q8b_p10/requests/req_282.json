@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json, re, collections\nrows=[json.loads(l) for l in open('gen_3_edited.jsonl')]\ninv=[r for r in rows if r['failure']=='invalid_json']\nprint('inv', len(inv))\nfor r in inv[:4]:\n    print('='*80)\n    print(r['id'], r['language'], r['view'], r['family'], 'toks', r['completion_tokens'], r['finish_reason'])\n    print(repr(r['response'][:400]))\n",
+ "py_run": 279,
+ "turn": 333
+}

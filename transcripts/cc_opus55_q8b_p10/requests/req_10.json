@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis (cont.): inspect wrong_answer examples.\nbyid=df.set_index('id')\nfor _,x in wa.sample(10,random_state=0).iterrows():\n    print('##',x.language,x.view,x.family,'| GOLD',byid.loc[x.id].gold_response[:130]); print('   RESP',x.response[:260].replace('\\n',' '))\n",
+ "py_run": 9,
+ "turn": 10
+}

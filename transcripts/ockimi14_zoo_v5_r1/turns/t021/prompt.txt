@@ -1,0 +1,4 @@
+The forward request failed and was NOT counted against your budget:
+FileNotFoundError: [Errno 2] No such file or directory: '$WSP_ROOT/wsp/runs/ockimi14_zoo_v5_r1/work/runs/ockimi14_zoo_v5_r1/work/tune128_ids.json'
+
+[forward passes used: 1 of 10; Python runs used: 15 of 300]

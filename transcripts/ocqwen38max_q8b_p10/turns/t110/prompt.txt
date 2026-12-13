@@ -1,0 +1,12 @@
+Output of your code (Python run 103 of 300, 0.9 s):
+tf5 item0: {'id': '15ff2f261941ba06a06c3d38', 'completion': '{"answer":{"hours":"5952'}
+tf5 label0: {'class': 'slash', 'target': '/', 'prefix_tail': '{"answer":{"hours":"5952'}
+full n tokens: 265 (meta n=264)
+completion n tokens: 9 completion tail: ['5', '9', '5', '2']
+prefix-only n tokens: 256
+prefix tail: ['</think>', '\n\n', '', '\n']
+computed decision pos: 264 n-2: 263 n-3: 262
+tokens at dec-2..dec+3: ['2', '', '\n']
+
+
+[forward passes used: 5 of 10; Python runs used: 103 of 300]

@@ -1,0 +1,54 @@
+Output of your code (Python run 31 of 300, 0.6 s):
+wrong_facts context_academic ca 
+ M: {   "status": "solved",   "answer": {     "x": "24",     "y": "24",     "maximum": "13824"   },   "facts": {     "total": "1",     "domain": "nonnegative"   },   "explanation": "El problema es resol mitjan?ant substituci?. D'acord amb la restricci? x + y = 48, 
+ G: {"answer":{"maximum":"16384","x":"32","y":"16"},"explanation":"El resultat s'obt? de les dades i les restriccions indicades.","facts":{"domain":"nonnegative","total":"48"},"status":"solved"}
+wrong_facts boundary zh-cn 
+ M: {   "status": "needs_clarification",   "answer": {},   "facts": {     "a": 1725,     "b": 33,     "c": 14,     "convention": "?"   },   "explanation": "???????????population ? sample?????????" } 
+ G: {"answer":{},"explanation":"?????????????????????","facts":{"a":"1725","b":"33","c":"14","convention":null},"status":"needs_clarification"}
+wrong_facts boundary lb 
+ M: {   "status": "needs_clarification",   "answer": {},   "facts": {     "distance_km": "?",     "duration_h": "12"   },   "explanation": "De Duerchschnitts Geschwindigkeit kann berechnet ginn, w?rend de Duerchschnitts Strecke (distance_km) fehlt. Ohne d?s Inform 
+ G: {"answer":{},"explanation":"Fir eng eendeiteg ?ntwert brauch een d?i feelend Informatioun oder Konventioun.","facts":{"distance_km":null,"duration_h":"12"},"status":"needs_clarification"}
+wrong_status counterfactual eu 
+ M: {   "status": "needs_clarification",   "answer": {},   "facts": {     "a": 517,     "b": 24,     "weight_a": 44,     "weight_b": 2   },   "explanation": "Batez besteko haztatua kalkulatzeko, elementu bakoitzaren balioa zentzu-eraginkizuna (pisua) biderkatu beh 
+ G: {"answer":{"mean":"11398/23"},"explanation":"Emaitza adierazitako datu eta murrizketetatik ondorioztatzen da.","facts":{"a":"517","b":"24","weight_a":"44","weight_b":"2"},"status":"solved"}
+wrong_status boundary en 
+ M: {   "status": "solved",   "answer": {     "x": "274",     "y": "274",     "maximum": "7507576"   },   "facts": {     "total": "548",     "domain": "real"   },   "explanation": "To maximize the function $ x^2y $ under the constraint $ x + y = 548 $, we can expr 
+ G: {"answer":{},"explanation":"With unrestricted real variables the objective grows without a finite upper bound.","facts":{"domain":"real","total":"548"},"status":"unbounded"}
+wrong_status boundary de 
+ M: {   "status": "unbounded",   "answer": {},   "facts": {     "a": "0",     "b": "76523"   },   "explanation": "Die Gleichung a*x = b mit a = 0 und b ? 0 hat keine L?sung, da 0*x = 0 f?r alle x ? ? gilt und somit b ? 0 nicht erf?llt werden kann. Da keine L?sung  
+ G: {"answer":{},"explanation":"Die angegebenen Nebenbedingungen lassen keine zul?ssige L?sung zu.","facts":{"a":"0","b":"76523"},"status":"infeasible"}
+ND expansion 
+ M: ": {
+    "a": "49",
+    "b": "19908"
+  },
+  "explanation": "La ecuaci?n a*x = b se resuelve dividiendo ambos lados entre a, obteniendo x = b/a. Sustituyendo los valores dados, x = 19908 / 49 = 406."
+} 
+ G: {"answer":{"x":"2844/7"},"explanation":"El resultado se obtiene de los datos y las restricciones indicados.","facts":{"a
+ND counterfactual 
+ M: "x": "406"
+  },
+  "facts": {
+    "a": "49",
+    "b": "19909"
+  },
+  "explanation": "La soluzione dell'equazione a*x = b nei reali ? x = b/a. Sostituendo i valori dati, otteniamo x = 19909/49 = 406."
+} 
+ G: {"answer":{"x":"19909/49"},"explanation":"Il risultato segue dai dati e dai vincoli indicati.","facts":{"a":"49","b":"19
+ND context_business 
+ M: 4"
+  },
+  "explanation": "La velocit? media si calcola dividendo la distanza percorso (in km) per il tempo impiegato (in ore). Quindi, 1630 km divisi per 44 ore danno una velocit? media di 37 km/h."
+} 
+ G: {"answer":{"speed_kmh":"815/22"},"explanation":"Il risultato segue dai dati e dai vincoli indicati.","facts":{"distance_
+ND counterfactual 
+ M: "total": "549",
+    "domain": "nonnegative"
+  },
+  "explanation": "??? x + y = 549 ???? x*x*y?????????????????? y = 549 - x ????????? f(x) = x^2*(549 - x)???????????? x = 216?y = 333????? 15577632?"
+} 
+ G: {"answer":{"maximum":"24513948","x":"366","y":"183"},"explanation":"??????????????","facts":{"domain":"nonnegative","tot
+Counter({'boundary': 23, 'counterfactual': 2, 'context_academic': 2, 'context_business': 1, 'distractor': 1}) Counter({'boundary': 15, 'context_academic': 10, 'expansion': 9, 'distractor': 8, 'counterfactual': 7, 'paraphrase': 6, 'context_business': 5, 'base': 5})
+
+
+[forward passes used: 4 of 10; Python runs used: 31 of 300]

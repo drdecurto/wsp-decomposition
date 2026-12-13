@@ -1,0 +1,25 @@
+Output of your code (Python run 19 of 300, 0.6 s):
+Counter({'wrong_facts': 30, 'wrong_status': 17, None: 16, 'invalid_json': 1})
+energy ca wrong_facts {   "status": "needs_clarification",   "answer": {},   "facts": {     "capacity_wh": "?",     "watts": "41",     "efficiency": "4/5"   },   "explanation": "Falta informaci? essencial sobre la capacitat de la bateria en Wh per poder calcular les hores de funcio
+
+energy de wrong_facts {   "status": "needs_clarification",   "answer": {},   "facts": {     "capacity_wh": "?",     "watts": "11",     "efficiency": "4/5"   },   "explanation": "Die Kapazit?t des Akkus in Wh ist nicht angegeben und somit erforderlich, um die Betriebsstunden zu bere
+
+mean en wrong_status {   "status": "solved",   "answer": {     "mean": "45.6"   },   "facts": {     "a": "?",     "b": "50",     "weight_a": "57",     "weight_b": "2"   },   "explanation": "The weighted mean is calculated by multiplying each value by its corresponding weight, summ
+
+variance es wrong_facts {   "status": "needs_clarification",   "answer": {},   "facts": {     "a": "117",     "b": "16",     "c": "21",     "convention": "?"   },   "explanation": "La convenci?n para calcular la varianza (poblaci?n o muestra) no se especifica en la pregunta. Se requi
+
+product counterfactual {   "status": "solved",   "answer": {     "x": "676.5",     "y": "676.5",     "maximum": "457652.25"   },   "facts": {     "total": "x + y = 1353",     "domain": "nonnegative"   },   "explanation": "?? ??????? ?????? ?????? ??????? ??? ???? ??????? ???????? ??
+GOLD facts {'domain': 'nonnegative', 'total': '1353'}
+
+product expansion {   "status": "solved",   "answer": {     "x": "667.0",     "y": "667.0",     "maximum": "444889.0"   },   "facts": {     "total": "x + y = 1334",     "domain": "nonnegative"   },   "explanation": "?? ??????? ?????? ???????? ??? ?????? ????? ???????? ????? x +
+GOLD facts {'domain': 'nonnegative', 'total': '1334'}
+
+product counterfactual {   "status": "solved",   "answer": {     "x": "512",     "y": "512",     "maximum": "262144"   },   "facts": {     "total": "Maximiere x*x*y unter der Nebenbedingung x+y=1024 mit x,y >= 0.",     "domain": "nonnegative"   },   "explanation": "Die Nebenbedingun
+GOLD facts {'domain': 'nonnegative', 'total': '1024'}
+
+product expansion {   "status": "solved",   "answer": {     "x": "810.5",     "y": "810.5",     "maximum": "657085.25"   },   "facts": {     "total": "x*x*y",     "domain": "nonnegative"   },   "explanation": "Die Aufgabe besteht darin, x*x*y unter der Nebenbedingung x + y = 16
+GOLD facts {'domain': 'nonnegative', 'total': '1621'}
+
+
+
+[forward passes used: 1 of 10; Python runs used: 19 of 300]

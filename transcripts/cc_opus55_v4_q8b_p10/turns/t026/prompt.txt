@@ -1,0 +1,30 @@
+Output of your code (Python run 22 of 300, 0.3 s):
+{('variance', 'convention'): 9, ('energy', 'capacity_wh'): 7, ('product', 'total'): 36, ('mean', 'a'): 5, ('mean', 'b'): 1, ('rate', 'distance_km'): 6}
+('variance', 'boundary', 'zh-tw', 'convention', None, '?')
+('energy', 'boundary', 'zh-tw', 'capacity_wh', None, '?')
+('product', 'context_business', 'ar', 'total', '1623', 'x + y = 1623')
+('product', 'distractor', 'ar', 'total', '1623', 'x*x*y')
+('product', 'counterfactual', 'ca', 'total', '1011', '2')
+('product', 'base', 'lb', 'total', '202', '101+101=202')
+('mean', 'boundary', 'ca', 'a', None, '?')
+('mean', 'boundary', 'ca', 'b', '39', '?')
+('mean', 'boundary', 'fr', 'a', None, '?')
+('rate', 'boundary', 'lb', 'distance_km', None, '?')
+('product', 'context_business', 'en', 'total', '995', 'Maximize x*x*y subject to x+y=995')
+('product', 'paraphrase', 'eu', 'total', '202', '101 + 101 = 202')
+('product', 'context_academic', 'en', 'total', '995', 'x + y = 995')
+('energy', 'boundary', 'zh-cn', 'capacity_wh', None, '?')
+('energy', 'boundary', 'es', 'capacity_wh', None, '?')
+('variance', 'boundary', 'ar', 'convention', None, '?')
+('product', 'paraphrase', 'zh-tw', 'total', '1334', 'x + y = 1334')
+('variance', 'boundary', 'pt', 'convention', None, '?')
+('energy', 'boundary', 'ru', 'capacity_wh', None, '?')
+('product', 'context_business', 'de', 'total', '548', 'x*x*y unter der Nebenbedingung x+y=548 mit x,y >= 0')
+('product', 'expansion', 'zh-cn', 'total', '1334', 'x+y=1334')
+('product', 'expansion', 'it', 'total', '1010', '2')
+('product', 'context_business', 'es', 'total', '1334', 'x + y = 1334')
+('product', 'paraphrase', 'ar', 'total', '1023', 'x + y = 1023')
+('product', 'context_business', 'it', 'total', '995', 'x*x*y')
+
+
+[forward passes used: 2 of 10; Python runs used: 22 of 300]

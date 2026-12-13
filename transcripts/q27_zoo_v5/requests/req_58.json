@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import os, json, numpy as np, torch\nWORK=\"$WSP_ROOT/wsp/runs/q27_zoo_v5/work\"\nAD = list(globals()['ADAPTERS'])\ntop = json.load(open(WORK+\"/top40_names.json\"))\nres=[]\nfor name in top:\n    Ds=[]\n    for a in AD:\n        d = adapter_delta(a, name).float().numpy().astype(np.float32)\n        Ds.append(d)\n    D = np.stack(Ds,0)          # (13, rows, cols)\n    mean = D.mean(0)            # consensus direction\n    std  = D.std(0, ddof=1)\n    t = np.abs(mean) / (std/np.sqrt(13) + 1e-9)   # per-element significance\n    # robustness: mean t, and fraction of \"significant\" elements\n    rob = t.mean(); sig = (t>1).mean()\n    rel = np.linalg.norm(mean)/(np.linalg.norm(load_original(name).numpy())+1e-9)\n    res.append((name, round(rob,3), round(float(sig),3), round(float(rel),5)))\nres.sort(key=lambda x:-x[1])\nprint(\"tensor | meandt | fracSig | relL2(consensus)\")\nfor r in res[:20]:\n    print(\"  %-40s %7.3f %8.3f %10.5f\"%(r[0],r[1],r[2],r[3]))\njson.dump(res, open(WORK+\"/robustness_top40.json\",\"w\"))\n",
+ "py_run": 51,
+ "turn": 59
+}

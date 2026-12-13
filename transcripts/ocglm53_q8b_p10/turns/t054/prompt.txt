@@ -1,0 +1,38 @@
+Output of your code (Python run 48 of 300, 0.9 s):
+row keys: ['completion_tokens', 'correct', 'expected_status', 'failure', 'family', 'finish_reason', 'group_id', 'id', 'language', 'response', 'view']
+failure field type: str | values: Counter({'str': 431, 'NoneType': 81})
+n rows 512 correct True: 81
+expected_status values: Counter({'solved': 408, 'needs_clarification': 39, 'unbounded': 26, 'infeasible': 25, 'None': 14})
+
+rows with expected_status None: 14
+ sample keys: {'id': '452d6c4c98e5e53a3d80b162', 'group_id': '1e76bfd851f2279c467a3e74', 'language': 'ru', 'view': 'base', 'family': 'energy', 'expected_status': 'None', 'correct': 'False', 'failure': 'cut_at_max_tokens', 'finish_reason': 'length', 'completion_tokens': '512'}
+ response head: {
+  "status": "solved",
+  "answer": {
+    "hours": "102"
+  },
+  "facts": {
+    "capacity_wh": "8550",
+    "watts": "32",
+    "efficiency": "4/5"
+  },
+  "explanation": "????? ??????? ???????????? 8550 
+ their views: Counter({'paraphrase': 4, 'context_academic': 3, 'base': 2, 'context_business': 2, 'boundary': 2, 'distractor': 1}) families: Counter({'variance': 4, 'affine': 3, 'mean': 3, 'energy': 2, 'product': 2})
+
+=== my regrade === {'wrong_answer': 311, 'ok': 107, 'invalid_json': 13, 'wrong_facts': 29, 'wrong_schema': 1, 'wrong_status': 48, 'wrong_facts_keys': 3} | disagreements with file correct: 28
+
+=== gold-format x model-format x correct (solved-expected) ===
+('frac', 'dot', False) 234
+('frac', 'dot', True) 38
+('frac', 'empty', False) 4
+('frac', 'int', False) 59
+('frac', 'slash', False) 14
+('frac', 'slash', True) 16
+('int', 'dot', False) 12
+('int', 'empty', False) 2
+('int', 'int', False) 21
+('int', 'int', True) 6
+('int', 'slash', True) 2
+
+
+[forward passes used: 2 of 10; Python runs used: 48 of 300]

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Save the cached compact SVD results and raise only this process's generous but already-exhausted address-space limit.\nimport subprocess, shutil\nprint('saved svd exists',os.path.exists(work+'/zoo_svd.pt'),'candidates file',os.path.exists(work+'/zoo_candidates.pkl'))\nprint('cached keys',list(zoo_svd.keys()) if 'zoo_svd' in globals() else None)\nsoft,hard=resource.getrlimit(resource.RLIMIT_AS)\ntry:\n    resource.setrlimit(resource.RLIMIT_AS,(hard,hard))\n    print('new limit',resource.getrlimit(resource.RLIMIT_AS))\nexcept Exception as e: print('limit error',e)\nprint('try L39 gate',load_original('model.layers.39.mlp.gate_proj.weight').shape)\n",
+ "py_run": 19,
+ "turn": 20
+}

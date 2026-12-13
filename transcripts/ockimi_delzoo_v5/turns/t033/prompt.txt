@@ -1,0 +1,23 @@
+Output of your code (Python run 26 of 300, 2.4 s):
+files [('panel512_ids.json', 14336), ('gen_3_s-1.jsonl', 108114), ('hold256.json', 7168), ('panel512_groups.json', 14336), ('cache', 4096), ('notes.md', 1435), ('maskA_consensus04.pt', 1811951707), ('cache_gate_deltas.dat', 47110422528), ('splits.json', 7454), ('gen_3_s0.5.jsonl', 107081), ('gen_3_original.jsonl', 109345), ('maskB_focus02.pt', 1811951539), ('gen_3_s4.jsonl', 107381), ('fwd_2', 4096), ('tf_actual_gold_items.json', 5237), ('tf_format_items.json', 3907), ('edited', 4096), ('tf_controlled_items.json', 6298), ('gen_3_s1.jsonl', 110186), ('fwd_4', 4096), ('gen_3_s2.jsonl', 105636), ('dev256.json', 7168), ('gen_1.jsonl', 425593), ('dev128.json', 3584)]
+notes:
+ # Investigation notes
+
+Panel: 512 practice prompts, 64 groups x 8 views, languages rotated. First 32 groups dev, last 32 holdout. No test instances.
+
+Base generation pass 1 (512): accuracy 14.65%, 329 wrong_answer, 64 wrong_facts, 31 wrong_status, 10 cut, 3 invalid. Arithmetic/exact rational representation dominates. Failures by family: mean/variance nearly universal; energy/product high. Zoo gate relative deltas ~0.005, largest layers 22,24,29; seed cosine rises through layers.
+TF pass 2 planned: 8 prompts x rational/decimal paired completions, all token MLP activations.
+
+Wrong-answer decomposition: {"answer_arithmetic_or_formula / facts_ok": 305, "fact_keys": 2, "answer_numerically_close_decimal / facts_ok": 24, "answer_arithmetic_or_formula / facts_bad": 34, "answer_partially_close / facts_bad": 5, "status": 31, "facts_values_wrong": 23, "unparseable": 13}
+
+Candidate A applied: 114965 entries, consensus median relative shrink >0.4, |w|>.0005, >=11/13 adapters agree. Per layers in maskA_consensus04.pt. B saved focused .2 but not applied.
+
+Sweep A on dev128: accuracy unchanged at strengths -1,.5,1,2,4 (base 6.25%). 49-65/128 responses changed; at strength 2 mean length -8.9 tokens. Diffuse coordinate shrink mask is not sufficient. Next: actual-vs-gold TF and row/channel targeted edits.
+
+TF pass 5: controlled actual-vs-answer-replaced pairs preserve all prefix tokens, isolating first numeric answer computation.
+
+kernel vars ['h', 'hold', 'i', 'ids', 'it', 'items', 'j', 'json', 'k', 'key', 'l', 'langs', 'layer_candidates', 'li', 'load', 'load_original', 'lp', 'm', 'ma', 'mask', 'maskA', 'maskB', 'mat', 'matches', 'math', 'mb', 'mean', 'meta', 'meta4', 'model_dir', 'n', 'neuron_stats', 'norm', 'np', 'ns', 'oa', 'obj', 'of', 'off', 'offsets', 'orig3', 'os', 'out', 'pairs', 'panel', 'pd', 'prac', 'priority', 'r', 'random', 'rat', 'rational', 're', 'read', 'recs', 'rel', 'resdirs', 'rlayer', 'row', 'row_effects', 'rowmap', 'rownorm', 'rows', 'rr', 's', 'safe_open', 'save_edit', 'scalars', 'score', 'scores', 'sel', 'signagree', 'splits', 'stats', 'std', 'summary', 'suppress', 'suppress_med', 'sys', 't', 'tab', 'texts', 'thresholds', 'time', 'tok', 'toks', 'top', 'torch', 'used', 'v', 'val', 'value_pos', 'vi', 'wmax', 'wnorm', 'work', 'wstats', 'x', 'z', 'zoo_dir']
+deleted 114965
+
+
+[forward passes used: 4 of 10; Python runs used: 26 of 300]

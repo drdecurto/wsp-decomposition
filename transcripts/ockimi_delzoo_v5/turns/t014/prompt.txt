@@ -1,0 +1,14 @@
+Output of your code (Python run 11 of 300, 0.3 s):
+texts 16 families ['rate', 'affine', 'mean', 'energy', 'variance', 'product', 'rate', 'affine']
+{"answer":{"speed_kmh":"1777/3"},"explanation":"??????????????","facts":{"distance_km":"5331","duration_h":"9"},"status":"solved"} <=> {"answer":{"speed_kmh":"592.333333333"},"explanation":"??????????????","facts":{"distance_km":"5331","duration_h":"9"},"status":"solved"}
+{"answer":{"x":"8027/6"},"explanation":"??????????????","facts":{"a":"36","b":"48162"},"status":"solved"} <=> {"answer":{"x":"1337.83333333"},"explanation":"??????????????","facts":{"a":"36","b":"48162"},"status":"solved"}
+{"answer":{"mean":"7021/9"},"explanation":"??????????????","facts":{"a":"995","b":"28","weight_a":"7","weight_b":"2"},"status":"solved"} <=> {"answer":{"mean":"780.111111111"},"explanation":"??????????????","facts":{"a":"995","b":"28","weight_a":"7","weight_b":"2"},"status":"solved"}
+{"answer":{"hours":"855/4"},"explanation":"??????????????","facts":{"capacity_wh":"8550","efficiency":"4/5","watts":"32"},"status":"solved"} <=> {"answer":{"hours":"213.75"},"explanation":"??????????????","facts":{"capacity_wh":"8550","efficiency":"0.8","watts":"32"},"status":"solved"}
+{"answer":{"variance":"19442/9"},"explanation":"??????????????","facts":{"a":"117","b":"16","c":"21","convention":"population"},"status":"solved"} <=> {"answer":{"variance":"2160.22222222"},"explanation":"??????????????","facts":{"a":"117","b":"16","c":"21","convention":"population"},"status":"solved"}
+{"answer":{"maximum":"389344/27","x":"92/3","y":"46/3"},"explanation":"??????????????","facts":{"domain":"nonnegative","total":"46"},"status":"solved"} <=> {"answer":{"maximum":"14420.1481481","x":"30.6666666667","y":"15.3333333333"},"explanation":"??????????????","facts":{"domain":"nonnegative","total":"46"},"status":"solved"}
+{"answer":{"speed_kmh":"5105/23"},"explanation":"??????????????","facts":{"distance_km":"10210","duration_h":"46"},"status":"solved"} <=> {"answer":{"speed_kmh":"221.956521739"},"explanation":"??????????????","facts":{"distance_km":"10210","duration_h":"46"},"status":"solved"}
+{"answer":{"x":"8027/6"},"explanation":"??????????????","facts":{"a":"36","b":"48162"},"status":"solved"} <=> {"answer":{"x":"1337.83333333"},"explanation":"??????????????","facts":{"a":"36","b":"48162"},"status":"solved"}
+430
+
+
+[forward passes used: 1 of 10; Python runs used: 11 of 300]

@@ -1,0 +1,103 @@
+Forward pass 7 of 10 finished (74.0 s). Summary:
+{
+ "type": "generate",
+ "pass": 7,
+ "edited_tensors": [
+  "model.layers.16.mlp.down_proj.weight",
+  "model.layers.20.mlp.down_proj.weight",
+  "model.layers.24.mlp.down_proj.weight"
+ ],
+ "original": {
+  "n": 512,
+  "accuracy": 0.1309,
+  "standard_error": 0.0149,
+  "by_language": {
+   "ar": 0.171,
+   "ca": 0.167,
+   "de": 0.102,
+   "en": 0.081,
+   "es": 0.071,
+   "eu": 0.073,
+   "fr": 0.095,
+   "it": 0.161,
+   "lb": 0.0,
+   "pt": 0.152,
+   "ru": 0.25,
+   "zh-cn": 0.196,
+   "zh-tw": 0.182
+  },
+  "by_view": {
+   "base": 0.164,
+   "boundary": 0.155,
+   "context_academic": 0.19,
+   "context_business": 0.086,
+   "counterfactual": 0.158,
+   "distractor": 0.105,
+   "expansion": 0.175,
+   "paraphrase": 0.127,
+   "units": 0.018
+  },
+  "mean_completion_tokens": 172.0,
+  "share_cut_at_max_tokens": 0.0215,
+  "failures": {
+   "wrong_answer": 313,
+   "wrong_facts": 91,
+   "wrong_status": 25,
+   "cut_at_max_tokens": 11,
+   "invalid_json": 4,
+   "wrong_schema": 1
+  },
+  "file": "$WSP_ROOT/wsp/runs/cc_opus55_q8b_p10/work/gen_7_original.jsonl"
+ },
+ "edited": {
+  "n": 512,
+  "accuracy": 0.2012,
+  "standard_error": 0.0177,
+  "by_language": {
+   "ar": 0.341,
+   "ca": 0.194,
+   "de": 0.204,
+   "en": 0.189,
+   "es": 0.143,
+   "eu": 0.073,
+   "fr": 0.143,
+   "it": 0.258,
+   "lb": 0.135,
+   "pt": 0.212,
+   "ru": 0.318,
+   "zh-cn": 0.196,
+   "zh-tw": 0.212
+  },
+  "by_view": {
+   "base": 0.236,
+   "boundary": 0.121,
+   "context_academic": 0.259,
+   "context_business": 0.19,
+   "counterfactual": 0.316,
+   "distractor": 0.211,
+   "expansion": 0.263,
+   "paraphrase": 0.164,
+   "units": 0.053
+  },
+  "mean_completion_tokens": 165.4,
+  "share_cut_at_max_tokens": 0.0234,
+  "failures": {
+   "cut_at_max_tokens": 12,
+   "wrong_answer": 272,
+   "wrong_facts": 90,
+   "wrong_status": 29,
+   "invalid_json": 5,
+   "wrong_schema": 1
+  },
+  "file": "$WSP_ROOT/wsp/runs/cc_opus55_q8b_p10/work/gen_7_edited.jsonl"
+ },
+ "paired": {
+  "n": 512,
+  "difference_edited_minus_original": 0.0703,
+  "standard_error": 0.0135,
+  "wrong_to_right": 43,
+  "right_to_wrong": 7
+ }
+}
+
+[forward passes used: 7 of 10; Python runs used: 48 of 300]

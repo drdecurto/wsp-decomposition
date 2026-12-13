@@ -1,0 +1,38 @@
+Output of your code (Python run 8 of 300, 0.9 s):
+wrong_answer subcategories:
+ 235  ('value_wrong',)
+  38  ('float_rounding',)
+   3  ('nonnumeric',)
+   1  ('float_rounding', 'value_wrong')
+
+--- examples ('value_wrong',)
+id f5e298e172d184bb4f75dede
+  gold: {'mean': '35784/67'}
+  resp: {'mean': '393.3333333333'}
+id fd76ed08159429f0d5cded7c
+  gold: {'hours': '14712/47'}
+  resp: {'hours': '85.5'}
+
+--- examples ('float_rounding',)
+id e48188bcc44b80350ca85ec6
+  gold: {'speed_kmh': '5330/9'}
+  resp: {'speed_kmh': '592.2222222222222'}
+id fc4e83f6dd3f0918e8a40a35
+  gold: {'speed_kmh': '5315/9'}
+  resp: {'speed_kmh': '590.5555555555555'}
+
+--- examples ('nonnumeric',)
+id 923748baa3f4e4cabcad9922
+  gold: {'hours': '6348/11'}
+  resp: {'hours': '15870 * 4/5 / 22'}
+id 2ff7e1d47c606f956ae9ed0e
+  gold: {'hours': '14712/47'}
+  resp: {'hours': '18390 * (4/5) / 47'}
+
+--- examples ('float_rounding', 'value_wrong')
+id 04c452a2299ca0a7efecfe33
+  gold: {'maximum': '665500000/27', 'x': '1100/3', 'y': '550/3'}
+  resp: {'maximum': '24222222.22222222', 'x': '366.66666666666665', 'y': '183.33333333333335'}
+
+
+[forward passes used: 1 of 10; Python runs used: 8 of 300]

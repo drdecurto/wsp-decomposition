@@ -1,0 +1,8 @@
+Output of your code (Python run 30 of 300, 0.6 s):
+P1 [('var', -0.47), ('answer', -0.97), ('ans', -13.97), ('answers', -14.47), ('Answer', -18.97)]
+P2 [('ex', -0.07), ('var', -2.82), ('answer', -5.32), ('expl', -15.57), ('ans', -15.57)]
+P3 [('var', -0.06), ('answer', -2.81), ('variant', -15.31), ('ans', -16.31), ('answers', -18.56)]
+Pin [('b', 0.0), ('c', -25.5), ('d', -28.88), ('con', -29.0), ('n', -31.25)]
+
+
+[forward passes used: 4 of 10; Python runs used: 30 of 300]

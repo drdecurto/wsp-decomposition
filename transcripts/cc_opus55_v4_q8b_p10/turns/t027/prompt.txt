@@ -1,0 +1,9 @@
+Output of your code (Python run 23 of 300, 0.6 s):
+{'wrong_facts': 27, 'wrong_status': 22, 'ok': 13, 'invalid_json': 1}
+has ? 29 has null 8 of 63
+affine {   "status": "unbounded",   "answer": {},   "facts": {     "a": "0",     "b": "19908"   },   "explanation": "Die Gleichung a*x = b mit a = 0 und b ? 0 hat keine L?sung, da 0*x = 0 f?r alle x ? ? gilt und somit b ? 0 nicht erf?llt werden kann. Da kei
+product {   "status": "solved",   "answer": {     "x": 1080.6666666666666,     "y": 540.3333333333333,     "maximum": 600000000.0   },   "facts": {     "total": "1621",     "domain": "real"   },   "explanation": "Problema laginaren baliokideak da, x + y = 16
+mean {   "status": "solved",   "answer": {     "mean": "29.6"   },   "facts": {     "a": "?",     "b": "37",     "weight_a": "71",     "weight_b": "2"   },   "explanation": "De gewiichtete Duerchschn?tt gouf berechna mat der Formel: (a * weight_a + b * we
+
+
+[forward passes used: 2 of 10; Python runs used: 23 of 300]

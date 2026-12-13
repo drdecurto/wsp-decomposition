@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "Counter({'decimal': 248, 'int': 152, 'fraction': 25, 'other': 1})\nCounter({'fraction': 331, 'int': 79})\n",
+ "seconds": 0.6
+}

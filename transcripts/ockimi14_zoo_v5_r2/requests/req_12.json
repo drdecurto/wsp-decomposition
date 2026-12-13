@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Repair the helper import removed during cleanup and release OpenMP/LAPACK thread arenas before any more weight work.\nfrom safetensors import safe_open\nimport inspect, ctypes, threading\nprint('threads',torch.get_num_threads(),threading.active_count())\ntorch.set_num_threads(1)\nprint('load_original src',inspect.getsource(load_original))\nprint('save_edit src',inspect.getsource(save_edit))\nctypes.CDLL('libc.so.6').malloc_trim(0)\ngc.collect()\nprint('status',[x for x in open('/proc/self/status').read().splitlines() if x.startswith(('VmSize','VmRSS','VmData'))])\nprint(load_original('model.layers.0.input_layernorm.weight').shape)\n",
+ "py_run": 11,
+ "turn": 12
+}

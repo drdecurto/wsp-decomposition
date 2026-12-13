@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: consensus_factors.pkl contains reusable low-rank components; inspect keys/shapes without printing large arrays.\nimport pickle, os, sys\nWORKTOP=\"$WSP_ROOT/wsp/runs/ocqwen38max_zoo_q8b_p10/work\"\nNESTED=WORKTOP+\"/runs/ocqwen38max_zoo_q8b_p10/work\"\np=f\"{NESTED}/consensus_factors.pkl\"\nprint(\"size MB\", os.path.getsize(p)/1e6)\nwith open(p,\"rb\") as f:\n    cf=pickle.load(f)\nprint(type(cf))\nif isinstance(cf, dict):\n    keys=list(cf.keys())\n    print(\"n keys\", len(keys))\n    print(keys[:10])\n    k=keys[0]\n    v=cf[k]\n    print(\"key\", k, \"value type\", type(v))\n    if isinstance(v, dict):\n        print(\" subkeys\", list(v.keys())[:20])\n        for kk,vv in list(v.items())[:5]:\n            print(\"  \", kk, type(vv), getattr(vv,\"shape\",None), getattr(vv,\"dtype\",None))\n    elif isinstance(v, (list,tuple)):\n        print(\" len\", len(v))\n        for vv in v[:3]:\n            print(\"  item\", type(vv), getattr(vv,\"shape\",None), getattr(vv,\"dtype\",None))\n    else:\n        print(\" value\", getattr(v,\"shape\",None), getattr(v,\"dtype\",None))\nelif isinstance(cf, (list,tuple)):\n    print(\"len\", len(cf))\n    v=cf[0]\n    print(type(v), getattr(v,\"shape\",None))\n",
+ "py_run": 81,
+ "turn": 87
+}

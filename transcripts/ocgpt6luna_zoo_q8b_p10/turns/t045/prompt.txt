@@ -1,0 +1,12 @@
+Output of your code (Python run 27 of 300, 2.1 s):
+model.layers.35.mlp.down_proj.weight seedcos [0.436 0.467 0.417] meanrel 0.003791
+model.layers.31.mlp.down_proj.weight seedcos [0.385 0.4   0.379] meanrel 0.00273
+model.layers.17.mlp.down_proj.weight seedcos [0.37  0.35  0.362] meanrel 0.002615
+model.layers.18.mlp.down_proj.weight seedcos [0.362 0.339 0.332] meanrel 0.002609
+model.layers.14.mlp.down_proj.weight seedcos [0.317 0.351 0.301] meanrel 0.002205
+model.layers.23.mlp.down_proj.weight seedcos [0.401 0.379 0.385] meanrel 0.003184
+model.layers.15.mlp.down_proj.weight seedcos [0.323 0.315 0.315] meanrel 0.002197
+model.layers.34.mlp.down_proj.weight seedcos [0.345 0.347 0.37 ] meanrel 0.002802
+
+
+[forward passes used: 7 of 10; Python runs used: 27 of 300]

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Build 512-item held-out confirmation set from 'conf' half (no 'units' view), stratified over view/family/language\nimport random\nrandom.seed(7)\nC=S[(S.half=='conf')&(S.view!='units')&(~S.id.isin(used))]\nprint(C.view.value_counts().to_dict(), C.family.value_counts().to_dict())\nids=C.groupby(['view','family'],group_keys=False).apply(lambda d:d.sample(min(len(d),11),random_state=1))\nids=ids.sample(frac=1,random_state=2).id.tolist()\nif len(ids)<512: ids+=C[~C.id.isin(ids)].sample(512-len(ids),random_state=3).id.tolist()\nids=ids[:512]; json.dump(ids,open('conf5_ids.json','w'))\nprint(len(ids), C[C.id.isin(ids)].view.value_counts().to_dict())\n",
+ "py_run": 63,
+ "turn": 68
+}

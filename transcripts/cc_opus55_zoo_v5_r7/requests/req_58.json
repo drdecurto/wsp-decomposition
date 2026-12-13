@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Reconstruct token sequences to locate positions (use earlier chat_text helper)\nimport inspect\nprint(inspect.getsource(chat_text)[:600])\n",
+ "py_run": 51,
+ "turn": 58
+}

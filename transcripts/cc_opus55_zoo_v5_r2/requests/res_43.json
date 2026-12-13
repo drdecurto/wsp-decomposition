@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "35.mlp.down_proj.weight energy kept 0.985 rel 0.00284\n35.mlp.gate_proj.weight energy kept 0.963 rel 0.00443\n35.mlp.up_proj.weight energy kept 0.957 rel 0.0039\n35.self_attn.o_proj.weight energy kept 0.964 rel 0.00398\n35.self_attn.q_proj.weight energy kept 0.951 rel 0.00389\n35.self_attn.k_proj.weight energy kept 0.888 rel 0.00247\n35.self_attn.v_proj.weight energy kept 0.952 rel 0.00239\n34.mlp.down_proj.weight energy kept 0.959 rel 0.00219\n['model.layers.34.mlp.down_proj.weight', 'model.layers.35.mlp.down_proj.weight', 'model.layers.35.mlp.gate_proj.weight', 'model.layers.35.mlp.up_proj.weight', 'model.layers.35.self_attn.k_proj.weight', 'model.layers.35.self_attn.o_proj.weight', 'model.layers.35.self_attn.q_proj.weight', 'model.layers.35.self_attn.v_proj.weight']\n",
+ "seconds": 2.1
+}

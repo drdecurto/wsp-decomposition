@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "|v'| 4.5425425 rms 3.5246529579162598 beta 19.39802 vs |h36| 225.57779\nrel frob change {31: 0.0012016721302643418, 32: 0.001330475672148168, 33: 0.0014389748685061932}\n['model.layers.31.mlp.down_proj.weight', 'model.layers.32.mlp.down_proj.weight', 'model.layers.33.mlp.down_proj.weight']\n",
+ "seconds": 1.8
+}

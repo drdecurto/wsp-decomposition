@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Per-tensor: mean delta norm, relative norm, and mean pairwise cosine across adapters\norig_norm={}\nrec=[]\nfor n in names:\n    fs=[F[(a,n)] for a in ADAPTERS]\n    nn=np.array([ip(f,f)**.5 for f in fs])\n    cs=[ip(fs[i],fs[j])/(nn[i]*nn[j]) for i,j in itertools.combinations(range(len(fs)),2)]\n    L=int(n.split('.')[2]); m=n.split('.')[-2]\n    rec.append((L,m,nn.mean(),np.mean(cs)))\nR=pd.DataFrame(rec,columns=['L','m','norm','cos'])\nprint(R.pivot(index='L',columns='m',values='norm').round(2).to_string())\nprint(R.pivot(index='L',columns='m',values='cos').round(2).to_string())\n",
+ "py_run": 12,
+ "turn": 13
+}

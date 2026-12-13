@@ -1,0 +1,49 @@
+Output of your code (Python run 37 of 300, 0.6 s):
+tf2 (380, 6) ['Unnamed: 0', 'id', 'form', 'val', 'correct', 'fam']
+   Unnamed: 0                        id form                 val  correct       fam
+0           0  343a958717bb1240d4c81ee2  dec  112616.66666666666    False  variance
+1           1  87a06d0d7f68743edeef1f91  dec  123212.66666666666    False  variance
+2           2  4049f5a925fc5b7d1034fc87  int                 120    False    energy
+<class 'list'> 380
+ muss answer {} sein.<|im_end|>
+<|im_start|>user
+Bestimme die gefragten Gr??en sorgf?ltig. Berechne die Varianz von [1995, 32, 17]. Konvention: population. population teilt durch n; sample teilt durch n-1. Ist sie nicht angegeben, frage nach der gew?nschten Konvention.
+JSON answer keys: variance. JSON facts keys: a, b, c, convention.
+Canonical facts units: km, h, Wh, W. Missing facts: null.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+{
+  "status": "solved",
+  "answer": {
+    "variance": "
+tf3 (600, 4) ['Unnamed: 0', 'id', 'kind', 'key']
+   Unnamed: 0                        id  kind          key
+0           0  872d2ae62c2ce1b15373ea55  miss   convention
+1           1  872d2ae62c2ce1b15373ea55  pres            c
+2           2  242fbe8d1fe5dbd6869252c8  miss  distance_km
+<class 'list'> 600
+swer must be {}.<|im_end|>
+<|im_start|>user
+Compute the variance of [1739, 8, 49]. Convention: ?. population divides by n; sample divides by n-1. If unspecified, ask which convention is intended.
+JSON answer keys: variance. JSON facts keys: a, b, c, convention.
+Canonical facts units: km, h, Wh, W. Missing facts: null.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+{
+  "status": "needs_clarification",
+  "answer": {},
+  "facts": {
+    "a": "1739",
+    "b": "8",
+    "c": "49",
+    "convention":
+dict_keys(['sel', 'hold'])
+
+
+[forward passes used: 3 of 10; Python runs used: 37 of 300]

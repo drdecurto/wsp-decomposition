@@ -1,0 +1,6 @@
+Output of your code (Python run 135 of 300, 0.6 s):
+Families in practice: Counter({'rate': 3978, 'energy': 3861, 'affine': 3536, 'mean': 3432, 'variance': 3432, 'product': 3432})
+Views in practice: Counter({'base': 2600, 'paraphrase': 2600, 'distractor': 2600, 'counterfactual': 2600, 'boundary': 2600, 'context_academic': 2600, 'context_business': 2600, 'expansion': 2600, 'units': 871})
+
+
+[forward passes used: 1 of 10; Python runs used: 135 of 300]

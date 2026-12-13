@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "edited: []\n.kq: ['code_4.py', 'out_19.json', 'out_13.json', 'out_53.json', 'code_63.py', 'code_5.py', 'out_74.json', 'code_65.py', 'out_79.json', 'out_29.json', 'code_66.py', 'code_50.py', 'out_72.json', 'code_17.py', 'out_44.json', 'out_75.json', 'out_28.json', 'out_83.json', 'out_36.json', 'code_2.py']\ngen_1.jsonl lines: 400\n['0.self_attn.q_proj', '0.self_attn.k_proj', '0.self_attn.v_proj', '0.self_attn.o_proj', '0.mlp.gate_proj']\nsample_A.json 10752\nsample_C.json 10752\nsample_ids.json 11200\n",
+ "seconds": 0.6
+}

@@ -1,0 +1,12 @@
+Output of your code (Python run 33 of 300, 0.3 s):
+orig 0.169921875 edit 0.12890625
+w->r 12 r->w 33
+{'wrong_answer': 334, 'wrong_facts': 56, 'wrong_status': 25, 'invalid_json': 5, 'cut_at_max_tokens': 4, 'wrong_schema': 1}
+{'wrong_answer': 233, 'wrong_schema': 99, 'wrong_facts': 47, 'invalid_json': 25, 'wrong_status': 21, 'cut_at_max_tokens': 21}
+{'base': 0.17, 'boundary': 0.25, 'context_academic': 0.19, 'context_business': 0.19, 'counterfactual': 0.12, 'distractor': 0.16, 'expansion': 0.19, 'paraphrase': 0.09}
+{'base': 0.16, 'boundary': 0.17, 'context_academic': 0.14, 'context_business': 0.14, 'counterfactual': 0.08, 'distractor': 0.06, 'expansion': 0.19, 'paraphrase': 0.09}
+{'mean': 106, 'rate': 96, 'variance': 85, 'affine': 78, 'energy': 75, 'product': 72}
+["5a51de243c05e6c02e7c80d1", "31e0489c54649bd60d1d6817", "bf32d93d175b26c1fc57b7e3", "e8749f2da5b305c78cdcd151", "a059208c736c19c9fe3d6f1f", "a72294ef20d615e77171b4a5", "8c5f58d99532c585c7eace98", "16
+
+
+[forward passes used: 2 of 10; Python runs used: 33 of 300]

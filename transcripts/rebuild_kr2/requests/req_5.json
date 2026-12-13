@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Compare B-space and output-delta-space projector hypotheses against the reported norm/energy.\ndef consensus_by_delta(name,seeds,r=8):\n    us=[]\n    for a in seeds:\n        B,A,s=adapter_factors(a,name)\n        M=s*B@A\n        u,sv,v=torch.linalg.svd(M,full_matrices=False)\n        us.append(u)\n    Q=torch.cat(us,dim=1)\n    U,S,V=torch.linalg.svd(Q,full_matrices=False)\n    return U[:,:r],S\nfor n,pct in zip(tensors,reported):\n    B,A,s=adapter_factors('v2_mined',n); D=s*B@A\n    for title,fun in [('B',consensus_U),('delta',consensus_by_delta)]:\n        U,S=fun(n)\n        PD=U@(U.T@D)\n        en=float(PD.norm()/D.norm())**2\n        ratio=300*float(PD.norm())/float(load_original(n).norm())\n        print(n.split('model.layers.')[1],title,'ratio %.4f energy %.3f S8 %.3f S16 %.3f'%(ratio,en,float(S[7]),float(S[15])))\n",
+ "py_run": 5,
+ "turn": 5
+}

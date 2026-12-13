@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "hidden layers [0, 8, 16, 22, 23, 27, 30, 31, 34, 35, 36]\nTraceback (most recent call last):\n  File \"$WSP_ROOT/wsp/h/kernel_server.py\", line 186, in run_cell\n    exec(compile(tree, \"<cell>\", \"exec\"), G)\n  File \"<cell>\", line 10, in <module>\nNameError: name 're' is not defined. Did you forget to import 're'\n",
+ "seconds": 0.3
+}

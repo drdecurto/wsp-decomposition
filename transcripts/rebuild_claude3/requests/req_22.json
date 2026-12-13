@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Correct the down-projection orientation: its 12,288 output rows are dimension 1, so the two detector rows are columns of the saved weight matrix.\nprint('shape',tuple(W28.shape),'current edited',edited())\nprint('activation shape',np.load(f'{F}/mlp_act_L28.npy').shape)\n# No tensor was saved by the failed cell; construct tensors with explicit output-neuron indexing.\nfor l in [16,20,24]:\n    name=f'model.layers.{l}.mlp.down_proj.weight'\n    W=load_original(name)\n    print('layer',l,'weight shape',tuple(W.shape))\n",
+ "py_run": 19,
+ "turn": 44
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Correctly align label decisions by scanning top-k traces rather than assuming the final padded position.\nns=json.load(open(fw+'/meta.json'))['n_tokens']\nfor i in range(16):\n    n=ns[i]\n    print('\\n',i,meta2[i]['kind'],meta2[i]['group_id'],'n',n,'tail',repr(its2[i]['completion'][-25:]))\n    for t in range(n-10,n):\n        ids=topids[i,t]; lps=toplp[i,t]\n        top=tok.decode([int(ids[0])]);\n        def score(tid):\n            w=np.where(ids==tid)[0]\n            return round(float(lps[w[0]]),2) if len(w) else None\n        print(t,repr(top),round(float(lps[0]),2),'Ans',score(16141),'Ru1',score(59527),'Ru2',score(46974),'star',score(334),'eos',score(151645))\n    if i>=3:break\n# reconstruct chat template token counts candidates\nr=byid[its2[0]['id']]\nsysp=r['prompt'][0]['content']; userp=r['prompt'][1]['content']\nraws=[f'<|im_start|>system\\n{sysp}<|im_end|>\\n<|im_start|>user\\n{userp}<|im_end|>\\n<|im_start|>assistant\\n',\n      f'<|im_start|>system\\n{sysp}<|im_end|>\\n<|im_start|>user\\n{userp}<|im_end|>\\n<|im_start|>assistant\\n<think>\\n\\n</think>\\n\\n']\nfor raw in raws:\n    print('prompt tokens',len(tok.encode(raw).ids),'with comp',len(tok.encode(raw+its2[0]['completion']).ids),'target n',ns[0])\n",
+ "py_run": 10,
+ "turn": 14
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: reconstruct pass-5 metrics and saved-edit state to decide whether to refine or validate the label repair.\nimport os, json, glob, numpy as np, torch, pandas as pd\nW='$WSP_ROOT/runs/ockimi_mgsm_v5/work'\nprint('work files', [os.path.basename(x) for x in glob.glob(W+'/*')])\nfor f in sorted(glob.glob(W+'/gen_5*')):\n print('\\n',os.path.basename(f),os.path.getsize(f))\n if f.endswith('.json'):\n  print(open(f).read()[:3000])\nprint('\\nNOTES\\n',open(W+'/notes.md').read()[-6000:])\nprint('edited',edited())\nfor d in glob.glob(W+'/*'):\n if os.path.isdir(d) and ('candidate' in d or 'best' in d or 'edited' in d): print(d,os.listdir(d))\n",
+ "py_run": 24,
+ "turn": 31
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Show endings of the 4 tagged texts for one example\nfor j in range(4): print(tags[j][1], repr(t4[j][-120:]))\n",
+ "py_run": 31,
+ "turn": 35
+}

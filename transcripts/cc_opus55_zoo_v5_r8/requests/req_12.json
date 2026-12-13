@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Candidate A (blind, from zoo consensus): mean adapter delta x3 on 8 late tensors\ndef mean_delta(n, adapters=ADAPTERS):\n    d=None\n    for a in adapters:\n        B,A=F[(a,n)]; x=B@A\n        d=x if d is None else d+x\n    return d/len(adapters)\ncandA=['model.layers.35.mlp.gate_proj.weight','model.layers.35.mlp.up_proj.weight','model.layers.35.mlp.down_proj.weight','model.layers.35.self_attn.o_proj.weight',\n       'model.layers.34.mlp.gate_proj.weight','model.layers.34.mlp.up_proj.weight','model.layers.34.mlp.down_proj.weight','model.layers.30.self_attn.o_proj.weight']\nfor n in candA:\n    save_edit(n, load_original(n)+3*mean_delta(n))\ngc.collect(); print(edited())\n",
+ "py_run": 12,
+ "turn": 12
+}

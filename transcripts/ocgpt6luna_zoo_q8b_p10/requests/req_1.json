@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: establish the practice-set distribution and select a stratified diagnostic sample before spending forward passes.\nimport json, os, pandas as pd, numpy as np\np=\"$WSP_ROOT/wsp/practice\"\nstats=json.load(open(p+\"/stats.json\"))\nprint(stats)\nrows=[json.loads(x) for x in open(p+\"/practice.jsonl\")]\nprint(\"rows\",len(rows),\"fields\",list(rows[0]))\nfor k in (\"family\",\"language\",\"view\"):\n    from collections import Counter\n    print(k,Counter(r[k] for r in rows))\nprint(\"groups\",len(set(r[\"group_id\"] for r in rows)))\n",
+ "py_run": 1,
+ "turn": 2
+}

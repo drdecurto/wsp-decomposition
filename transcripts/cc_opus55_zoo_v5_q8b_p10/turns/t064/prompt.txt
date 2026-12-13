@@ -1,0 +1,19 @@
+Output of your code (Python run 56 of 300, 0.6 s):
+['.kq', 'C_contrast.pkl', 'det_w_L31_33.npy', 'diag_ids.json', 'edit_A.json', 'edited', 'fwd_2', 'fwd_4', 'fwd_5', 'gen_1_edited.jsonl', 'gen_1_original.jsonl', 'gen_3.jsonl', 'gen_6_original.jsonl', 'gen_6_s0.5.jsonl', 'gen_6_s1.5.jsonl', 'gen_6_s1.jsonl', 'gen_6_s2.5.jsonl', 'notes.md', 'p3_ids.json', 'p3_prompts.json', 'sweep6_ids.json', 'sweep7_ids.json', 'tf1_items.json', 'tf4_items.json', 'tf4_meta.json', 'tf5_meta.json', 'tf5_texts.json', 'zoo_stats.csv', 'zoo_udir.csv']
+{"scale": 0.012278292673969212, "uhat_from": "g*(lm[ex]-lm[status])", "PUSH": 25.0}
+['model.layers.31.mlp.down_proj.weight', 'model.layers.32.mlp.down_proj.weight', 'model.layers.33.mlp.down_proj.weight']
+# notes
+- task path practice_v2 is blocked by sandbox (PermissionError); using PRACTICE=/cf/wsp/practice (families rate,energy,affine,mean,variance,product; no transfer_check). Flagged to user.
+- stand-in transfer check: hold out families mean,variance.
+
+## session 2 (restart)
+- Previous edit (zoo late MLP L30/34/35) = no gain (gen_1: 16.2 vs 16.4%). Dropped.
+- Baseline fails: wrong_answer 287/512 (214 truly wrong, 72 decimal-instead-of-fraction), wrong_facts 101. Model writes status/answer FIRST then explanation.
+- KEY FINDING (pass 3): same 512 prompts with appended instruction to write explanation (derivation) first -> 35.4% vs 16.4%. Reasoning-before-answer is the lever (zoo is 'derivation-first' SFT).
+- Decision point: first key after '{\n  "': logp(status)=0, 'ex' not in top20 (gap>16 nats).
+- pass5: raw-text TF, pool last at decision vs controls (key positions, nested keys, random). Ridge-LDA detector on mlp_act L31-33 separates (held-out ctrl push max ~5.6 vs 21 dec at 25-nat target).
+- Edit A: rank-1 down_proj L31,32,33 = scale*uhat(g*(lm[ex]-lm[status])) x detector; rel frob ~0.13% each. files det_w_L31_33.npy, edit_A.json
+
+
+
+[forward passes used: 6 of 10; Python runs used: 56 of 300]

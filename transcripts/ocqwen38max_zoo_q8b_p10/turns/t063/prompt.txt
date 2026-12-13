@@ -1,0 +1,253 @@
+Output of your code (Python run 57 of 300, 0.6 s):
+codes: ['code_1.py', 'code_2.py', 'code_3.py', 'code_4.py', 'code_6.py', 'code_7.py', 'code_8.py', 'code_9.py', 'code_10.py', 'code_11.py', 'code_12.py', 'code_14.py', 'code_15.py', 'code_16.py', 'code_17.py', 'code_18.py', 'code_19.py', 'code_20.py', 'code_21.py', 'code_22.py', 'code_23.py', 'code_24.py', 'code_26.py', 'code_27.py', 'code_28.py', 'code_29.py', 'code_30.py', 'code_31.py', 'code_32.py', 'code_33.py', 'code_34.py', 'code_35.py', 'code_36.py', 'code_37.py', 'code_38.py', 'code_39.py', 'code_40.py', 'code_41.py', 'code_42.py', 'code_43.py', 'code_44.py', 'code_45.py', 'code_46.py', 'code_47.py', 'code_48.py', 'code_49.py', 'code_50.py', 'code_51.py', 'code_53.py', 'code_54.py', 'code_55.py', 'code_56.py', 'code_58.py', 'code_59.py', 'code_60.py', 'code_61.py']
+
+==================== code_48.py ====================
+# Hypothesis: pick tensors by shared adapter direction (mean delta norm / original norm), not just individual adapter norm.
+import json, torch, math
+from collections import defaultdict
+
+rows = json.load(open("runs/ocqwen38max_zoo_q8b_p10/work/top_adapter_tensor_norms.json"))
+top_names = [r["name"] for r in rows[:60]]
+
+# adapters to consider: all task-JSON adapters (exclude v4c mixture for now)
+task_adapters = [a for a in ADAPTERS if not a.startswith("v4c")]
+print("task adapters:", task_adapters)
+
+def shared_stats(name, adapters):
+    mats = []
+    for a in adapters:
+        try:
+            B, A, scale = adapter_factors(a, name)
+        except Exception as e:
+            continue
+        mats.append((B, A, float(scale)))
+    n = len(mats)
+    if n == 0:
+        return None
+    # Gram matrix of deltas
+    G = torch.zeros(n, n)
+    norms = []
+    for i in range(n):
+        Bi, Ai, si = mats[i]
+        for j in range(i, n):
+            Bj, Aj, sj = mats[j]
+            M = Bi.T @ Bj          # r x r
+            N = Aj @ Ai.T          # r x r
+            val = float(torch.sum(M * N.T)) * si * sj
+            G[i,j] = val
+            G[j,i] = val
+        norms.append(math.sqrt(max(G[i,i].item(), 0.0)))
+    mean_norm2 = float(G.sum()) / (n*n)
+    mean_norm = math.sqrt(max(mean_norm2, 0.0))
+    mean_individual = sum(norms) / n
+    agreement = mean_norm / (mean_individual + 1e-12)
+    orig_norm = float(load_original(name).norm())
+    return dict(name=name, n=n, mean_norm=mean_norm, orig_norm=orig_norm,
+                rel=mean_norm/(orig_norm+1e-12), agreement=agreement,
+                mean_individual=mean_individual)
+
+out = []
+for name in top_names:
+    st = shared_stats(name, task_adapters)
+    if st:
+        out.append(st)
+        print(f"{name:55s} mean_norm={st['mean_norm']:.4f} rel={st['rel']:.6f} agree={st['agreement']:.3f} indiv={st['mean_individual']:.4f}")
+
+out.sort(key=lambda x: x["rel"], reverse=True)
+json.dump(out, open("runs/ocqwen38max_zoo_q8b_p10/work/shared_task_adapter_stats.json", "w"))
+print("\nTop 20 by shared mean rel:")
+for st in out[:20]:
+    print(f"{st['name']:55s} rel={st['rel']:.6f} agree={st['agreement']:.3f}")
+
+
+==================== code_49.py ====================
+# Hypothesis: select 8 tensors by the norm of the *average* adapter delta across adapters (shared signal), using low-rank factors only.
+import torch, json, math
+from collections import defaultdict
+
+allowed_suffixes = ("q_proj.weight", "k_proj.weight", "v_proj.weight", "o_proj.weight",
+                    "gate_proj.weight", "up_proj.weight", "down_proj.weight")
+candidate_names = [n for n in NAMES if n.startswith("model.layers.") and n.endswith(allowed_suffixes)]
+
+def mean_delta_norms(names, adapters):
+    results = []
+    for name in names:
+        facts = []
+        for a in adapters:
+            try:
+                B, A, scale = adapter_factors(a, name)
+                facts.append((B, A, float(scale)))
+            except Exception:
+                pass
+        n = len(facts)
+        if n == 0:
+            continue
+        # Gram matrix of deltas from low-rank factors
+        G = torch.zeros(n, n, dtype=torch.float64)
+        for i in range(n):
+            Bi, Ai, si = facts[i]
+            for j in range(i, n):
+                Bj, Aj, sj = facts[j]
+                # <Bi Ai, Bj Aj> = trace(Ai Aj^T Bj^T Bi) = sum((Ai @ Aj.T) * (Bi.T @ Bj).T?) Use explicit trace
+                M = Ai @ Aj.T  # r x r
+                N = Bj.T @ Bi  # r x r
+                val = float(torch.trace(M @ N) * si * sj)
+                G[i, j] = val
+                G[j, i] = val
+        mean_norm2 = float(G.sum()) / (n * n)
+        mean_norm = math.sqrt(max(mean_norm2, 0.0))
+        # individual mean norm for agreement
+        ind = math.sqrt(float(G.diagonal().mean()))
+        orig_norm = float(load_original(name).norm())
+        results.append({
+            "name": name,
+            "n": n,
+            "mean_norm": mean_norm,
+            "orig_norm": orig_norm,
+            "rel": mean_norm / (orig_norm + 1e-12),
+            "indiv_mean_norm": ind,
+            "agree": mean_norm / (ind + 1e-12)
+        })
+    results.sort(key=lambda x: x["rel"], reverse=True)
+    return results
+
+# All adapters
+all_stats = mean_delta_norms(candidate_names, ADAPTERS)
+print("Top 30 average-delta norm across ALL 13 adapters:")
+for r in all_stats[:30]:
+    print(f"{r['name']:55s} rel={r['rel']:.6f} mean_nor
+
+==================== code_50.py ====================
+# Hypothesis: use full-view adapters (exclude base-only/no-counterfactual ablations) and select tensors by shared average delta.
+import json, torch, math, gc
+
+# free large previously loaded objects if present
+for var in ["dv", "cf"]:
+    if var in globals():
+        del globals()[var]
+gc.collect()
+
+all_stats = json.load(open("runs/ocqwen38max_zoo_q8b_p10/work/avg_delta_stats_all.json"))
+top_names = [r["name"] for r in all_stats[:80]]
+
+full_adapters = [a for a in ADAPTERS if a not in ("v2_no_counterfactual", "v2_translated")]
+print("full adapters:", full_adapters)
+
+def mean_delta_stats(names, adapters):
+    results = []
+    for name in names:
+        facts = []
+        for a in adapters:
+            try:
+                B, A, scale = adapter_factors(a, name)
+                facts.append((B, A, float(scale)))
+            except Exception:
+                pass
+        n = len(facts)
+        if n == 0:
+            continue
+        G = torch.zeros(n, n, dtype=torch.float64)
+        for i in range(n):
+            Bi, Ai, si = facts[i]
+            for j in range(i, n):
+                Bj, Aj, sj = facts[j]
+                M = Ai @ Aj.T       # r x r
+                N = Bj.T @ Bi       # r x r
+                val = float(torch.sum(M * N.T) * si * sj)
+                G[i, j] = val
+                G[j, i] = val
+        mean_norm = math.sqrt(max(float(G.sum()) / (n*n), 0.0))
+        ind_mean = math.sqrt(max(float(G.diagonal().mean()), 0.0))
+        orig_norm = float(load_original(name).norm())
+        results.append({
+            "name": name,
+            "n": n,
+            "mean_norm": mean_norm,
+            "orig_norm": orig_norm,
+            "rel": mean_norm / (orig_norm + 1e-12),
+            "indiv_mean_norm": ind_mean,
+            "agree": mean_norm / (ind_mean + 1e-12)
+        })
+        del facts, G
+    results.sort(key=lambda x: x["rel"], reverse=True)
+    return results
+
+full_stats = mean_delta_stats(top_names, full_adapters)
+json.dump(full_stats, open("runs/ocqwen38max_zoo_q8b_p10/work/avg_delta_stats_fullview_top80.json", "w"))
+
+print("\nTop 30 full-view adapters by mean delta rel:")
+for r in full_stats[:30]:
+    score = r["rel"] * r["agree"]
+    print(f"{r['na
+
+==================== code_51.py ====================
+# Hypothesis: the useful task signal is the average adapter delta in the top shared tensors; replace current edit with average of full-view adapters for 8 chosen tensors.
+import torch, gc
+
+selected = [
+    "model.layers.35.mlp.gate_proj.weight",
+    "model.layers.30.self_attn.o_proj.weight",
+    "model.layers.22.mlp.gate_proj.weight",
+    "model.layers.34.mlp.gate_proj.weight",
+    "model.layers.35.self_attn.o_proj.weight",
+    "model.layers.35.mlp.up_proj.weight",
+    "model.layers.34.mlp.up_proj.weight",
+    "model.layers.30.mlp.gate_proj.weight",
+]
+
+full_adapters = [a for a in ADAPTERS if a not in ("v2_no_counterfactual", "v2_translated")]
+print("adapters used:", full_adapters)
+
+# Drop old edited tensors not in selected
+for name in list(edited()):
+    if name not in selected:
+        drop_edit(name)
+        print("dropped", name)
+
+for name in selected:
+    orig = load_original(name)
+    avg = torch.zeros_like(orig, dtype=torch.float32)
+    cnt = 0
+    for a in full_adapters:
+        try:
+            delta = adapter_delta(a, name)
+            avg += delta
+            cnt += 1
+            del delta
+        except Exception as e:
+            print("adapter fail", a, name, e)
+    if cnt > 0:
+        avg /= cnt
+    new = orig + avg
+    save_edit(name, new)
+    rel = float(avg.norm() / (orig.norm() + 1e-12))
+    print(f"{name}: used {cnt} adapters, avg_delta_norm={float(avg.norm()):.4f}, rel={rel:.6f}")
+    del orig, avg, new
+    gc.collect()
+
+print("edited now:", edited())
+
+
+==================== code_53.py ====================
+# Hypothesis: s3 gains are offset by a JSON-format explosion; inspect s3 invalid_json and boundary behavior.
+import json, collections
+
+for tag in ["s2", "s3"]:
+    rows = [json.loads(l) for l in open(f"runs/ocqwen38max_zoo_q8b_p10/work/gen_3_{tag}.jsonl")]
+    fails = collections.Counter(r.get("failure") for r in rows if not r.get("correct"))
+    print(f"== {tag}: acc={sum(r['correct'] for r in rows)/len(rows):.3f} fails={dict(fails)}")
+    # show one invalid_json
+    inv = [r for r in rows if r.get("failure") == "invalid_json"]
+    if inv:
+        print("  example invalid_json:")
+        print("  ", repr(inv[0]["response"][:300]))
+    # boundary examples
+    bo = [r for r in rows if r["view"] == "boundary"]
+    bc = sum(r["correct"] for r in bo)
+    print(f"  boundary correct {bc}/{len(bo)}")
+    # show one boundary response
+    if bo:
+        print("  boundary re
+[output cut at 10,000 characters]
+
+[forward passes used: 4 of 10; Python runs used: 57 of 300]

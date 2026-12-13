@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import os, sys\nbase = \"$WSP_ROOT/wsp\"\nfor root, dirs, files in os.walk(base):\n    if \"helpers\" in files or \"helpers.py\" in files:\n        print(\"found helpers at:\", root)\n    if \"load\" in files and \"original\" in str(files):\n        pass\n# list top-level python files\nprint(\"python files at base:\", [f for f in os.listdir(base) if f.endswith(\".py\")])\n# check for module with load\nfor f in os.listdir(base):\n    if f.endswith(\".py\") and \"load\" in f:\n        print(\"candidate:\", f)\n",
+ "py_run": 99,
+ "turn": 127
+}

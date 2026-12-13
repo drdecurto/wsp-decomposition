@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "Counter({'far': 341, 'close_rounding': 38, 'within1pct': 34, 'nonnum': 5})\nCounter({('mean', False): 106, ('variance', False): 85, ('product', False): 72, ('energy', False): 69, ('rate', False): 51, ('rate', True): 45, ('affine', False): 42, ('affine', True): 36, ('energy', True): 6})\n",
+ "seconds": 0.6
+}

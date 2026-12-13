@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import os, json, torch\nfrom safetensors.torch import load_file\nW=\"$WSP_ROOT/wsp/runs/ink2zoo_v6_q8b_p10/work\"\ned=os.path.join(W,\"edited\")\nfor f in sorted(os.listdir(ed)):\n    name=f[:-len(\".safetensors\")]\n    t=load_file(os.path.join(ed,f))['t']\n    o=load_original(name)\n    d=t-o\n    print(name, \"rel_norm=%.4f absmax=%.2e\"%((d.norm()/o.norm()).item(), d.abs().max().item()))\n",
+ "py_run": 219,
+ "turn": 257
+}

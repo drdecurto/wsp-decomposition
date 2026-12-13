@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# How is the extra brace produced? Inspect tokenization of the end of invalid s4 responses\nfor x in inv[:4]:\n    ids_=tok.encode(x['response'][-40:]).ids\n    print([tok.decode([i]) for i in ids_][-8:])\nx=next(x for x in S4 if str(x['correct'])=='True'); ids_=tok.encode(x['response'][-40:]).ids; print('ok:',[tok.decode([i]) for i in ids_][-8:])\n",
+ "py_run": 45,
+ "turn": 50
+}

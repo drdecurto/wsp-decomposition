@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Build teacher-forced texts: O (orig prompt @decision), E (suffix prompt @decision), BG (orig prompt + truncated response)\ndef chat_text(msgs):\n    s=''.join(f\"<|im_start|>{m['role']}\\n{m['content']}<|im_end|>\\n\" for m in msgs)\n    return s+\"<|im_start|>assistant\\n<think>\\n\\n</think>\\n\\n\"\npre='{\\n  \"'\nsub=ids[:256]\nO=[chat_text(Pi.loc[i,'prompt'])+pre for i in sub]\nE=[]\nfor i in sub:\n    msgs=[dict(m) for m in Pi.loc[i,'prompt']]; msgs[-1]['content']+=suffix; E.append(chat_text(msgs)+pre)\nr1=G1.set_index('id').response; rr=random.Random(3); BG=[]\nfor i in sub:\n    t=tok.encode(r1[i],add_special_tokens=False); k=rr.randint(4,len(t)-1)\n    BG.append(chat_text(Pi.loc[i,'prompt'])+tok.decode(t.ids[:k],skip_special_tokens=False))\ntexts=O+E+BG\nprint(len(texts), max(len(tok.encode(t).ids) for t in texts), repr(O[0][-60:]))\njson.dump(texts,open('tf3_texts.json','w'))\n",
+ "py_run": 23,
+ "turn": 25
+}

@@ -1,0 +1,165 @@
+Output of your code (Python run 2 of 300, 0.9 s):
+=== stats.json ===
+{
+ "rows": 21671,
+ "by_view": {
+  "base": 2600,
+  "paraphrase": 2600,
+  "distractor": 2600,
+  "counterfactual": 2600,
+  "boundary": 2600,
+  "units": 871,
+  "context_academic": 2600,
+  "context_business": 2600,
+  "expansion": 2600
+ },
+ "languages": [
+  "ar",
+  "ca",
+  "de",
+  "en",
+  "es",
+  "eu",
+  "fr",
+  "it",
+  "lb",
+  "pt",
+  "ru",
+  "zh-cn",
+  "zh-tw"
+ ],
+ "families": [
+  "affine",
+  "energy",
+  "mean",
+  "product",
+  "rate",
+  "variance"
+ ],
+ "test_groups_excluded": 12
+}
+
+====================================================================================================
+FAMILY=affine VIEW=base LANG=en
+USER PROMPT:
+Solve a*x=b over the reals: a=4, b=44928. Return a unique x, or identify that no unique solution is determined.
+JSON answer keys: x. JSON facts keys: a, b.
+Canonical facts units: km, h, Wh, W. Missing facts: null.
+
+GOLD RESPONSE:
+{
+ "answer": {
+  "x": "11232"
+ },
+ "explanation": "The result follows from the stated data and constraints.",
+ "facts": {
+  "a": "4",
+  "b": "44928"
+ },
+ "status": "solved"
+}
+====================================================================================================
+FAMILY=energy VIEW=base LANG=en
+USER PROMPT:
+A battery has 9900 Wh, usable fraction 4/5, and constant load 17 W. Compute operating hours.
+JSON answer keys: hours. JSON facts keys: capacity_wh, watts, efficiency.
+Canonical facts units: km, h, Wh, W. Missing facts: null.
+
+GOLD RESPONSE:
+{
+ "answer": {
+  "hours": "7920/17"
+ },
+ "explanation": "The result follows from the stated data and constraints.",
+ "facts": {
+  "capacity_wh": "9900",
+  "efficiency": "4/5",
+  "watts": "17"
+ },
+ "status": "solved"
+}
+====================================================================================================
+FAMILY=mean VIEW=base LANG=en
+USER PROMPT:
+Compute the weighted mean of a=1737 with weight 40 and b=2 with weight 2.
+JSON answer keys: mean. JSON facts keys: a, b, weight_a, weight_b.
+Canonical facts units: km, h, Wh, W. Missing facts: null.
+
+GOLD RESPONSE:
+{
+ "answer": {
+  "mean": "34742/21"
+ },
+ "explanation": "The result follows from the stated data and constraints.",
+ "facts": {
+  "a": "1737",
+  "b": "2",
+  "weight_a": "40",
+  "weight_b": "2"
+ },
+ "status": "solved"
+}
+====================================================================================================
+FAMILY=product VIEW=base LANG=en
+USER PROMPT:
+Maximize x*x*y subject to x+y=46. Domain: nonnegative. nonnegative means x,y>=0; real means unrestricted real x,y. Return x, y and maximum when finite.
+JSON answer keys: x, y, maximum. JSON facts keys: total, domain.
+Canonical facts units: km, h, Wh, W. Missing facts: null.
+
+GOLD RESPONSE:
+{
+ "answer": {
+  "maximum": "389344/27",
+  "x": "92/3",
+  "y": "46/3"
+ },
+ "explanation": "The result follows from the stated data and constraints.",
+ "facts": {
+  "domain": "nonnegative",
+  "total": "46"
+ },
+ "status": "solved"
+}
+====================================================================================================
+FAMILY=rate VIEW=base LANG=en
+USER PROMPT:
+A train travels 6050 km in 37 hours. Find its average speed in km/h.
+JSON answer keys: speed_kmh. JSON facts keys: distance_km, duration_h.
+Canonical facts units: km, h, Wh, W. Missing facts: null.
+
+GOLD RESPONSE:
+{
+ "answer": {
+  "speed_kmh": "6050/37"
+ },
+ "explanation": "The result follows from the stated data and constraints.",
+ "facts": {
+  "distance_km": "6050",
+  "duration_h": "37"
+ },
+ "status": "solved"
+}
+====================================================================================================
+FAMILY=variance VIEW=base LANG=en
+USER PROMPT:
+Compute the variance of [1816, 45, 42]. Convention: population. population divides by n; sample divides by n-1. If unspecified, ask which convention is intended.
+JSON answer keys: variance. JSON facts keys: a, b, c, convention.
+Canonical facts units: km, h, Wh, W. Missing facts: null.
+
+GOLD RESPONSE:
+{
+ "answer": {
+  "variance": "6283526/9"
+ },
+ "explanation": "The result follows from the stated data and constraints.",
+ "facts": {
+  "a": "1816",
+  "b": "45",
+  "c": "42",
+  "convention": "population"
+ },
+ "status": "solved"
+}
+
+
+[forward passes used: 0 of 10; Python runs used: 2 of 300]

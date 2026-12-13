@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Recover more prior findings from the kernel log (out_30..out_67)\nimport os\nK='$WSP_ROOT/wsp/runs/ocglm53_q8b_p10/work/.kq'\nfor f in ['out_30.json','out_31.json','out_32.json','out_34.json','out_36.json','out_37.json','out_38.json','out_39.json']:\n    p=os.path.join(K,f)\n    if os.path.exists(p):\n        print('='*18,f,'='*18)\n        print(open(p).read()[:2600]); print()\n",
+ "py_run": 76,
+ "turn": 86
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Inspect gen logs and edited folder\nimport os, json\nprint(\"edited dir:\", sorted(os.listdir(\"edited\")) if os.path.isdir(\"edited\") else \"not dir\")\nfor f in [\"gen_1.jsonl\"]:\n    print(\"===\", f, os.path.getsize(f))\n    # print first line keys and first 2 lines truncated\n    with open(f) as fh:\n        for i, line in enumerate(fh):\n            if i >= 2: break\n            d = json.loads(line)\n            print({k: (str(v)[:300]) for k, v in d.items()})\n",
+ "py_run": 255,
+ "turn": 307
+}

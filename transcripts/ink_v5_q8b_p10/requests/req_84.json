@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import os, json, random\npath = \"$WSP_ROOT/wsp/practice_v2/practice.jsonl\"\nids = []\nwith open(path) as f:\n    for line in f:\n        d = json.loads(line)\n        if d.get(\"split\") == \"practice\":\n            ids.append(d[\"id\"])\nrandom.seed(7)\nsample = random.sample(ids, 64)\nwith open(\"/work/final_64.json\",\"w\") as f:\n    json.dump(sample, f)\n# confirm edit saved\nw = load(\"model.layers.30.mlp.gate_proj.weight\")\nw0 = load_original(\"model.layers.30.mlp.gate_proj.weight\")\nprint(\"file written\", len(sample), \"edit active\", (w != w0).any().item(), \"diff max\", (w-w0).abs().max().item())\n",
+ "py_run": 71,
+ "turn": 94
+}

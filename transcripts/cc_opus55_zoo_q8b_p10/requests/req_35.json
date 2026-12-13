@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: .kq/code_N.py is my previous cell history; print first lines (hypothesis comments) of each\nimport re\nfs=sorted([f for f in os.listdir('.kq') if f.startswith('code_')], key=lambda x:int(re.findall(r'\\d+',x)[0]))\nfor f in fs:\n    c=open('.kq/'+f).read()\n    print(f, len(c), '|', c[:260].replace('\\n',' \u23ce '))\n",
+ "py_run": 32,
+ "turn": 35
+}

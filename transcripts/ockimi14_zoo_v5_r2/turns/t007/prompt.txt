@@ -1,0 +1,84 @@
+Output of your code (Python run 5 of 300, 54.3 s):
+tensor count {'sft14b_mined': 280, 'sft14b_mined_s1': 280, 'sft14b_mined_s2': 280, 'sft14b_random': 280, 'sft14b_random_s1': 280, 'sft14b_random_s2': 280, 'sft14b_translated': 280, 'sftv3_14b_mined': 280, 'sftv3_14b_random': 280, 'sftv4c_14b_s1': 280, 'sftv4c_14b_s2': 280, 'sftv4c_14b_s3': 280}
+first names ['model.layers.0.mlp.down_proj.weight', 'model.layers.0.mlp.gate_proj.weight', 'model.layers.0.mlp.up_proj.weight', 'model.layers.0.self_attn.k_proj.weight', 'model.layers.0.self_attn.o_proj.weight', 'model.layers.0.self_attn.q_proj.weight', 'model.layers.0.self_attn.v_proj.weight', 'model.layers.1.mlp.down_proj.weight', 'model.layers.1.mlp.gate_proj.weight', 'model.layers.1.mlp.up_proj.weight', 'model.layers.1.self_attn.k_proj.weight', 'model.layers.1.self_attn.o_proj.weight']
+model.layers.0.mlp.down_proj.weight (5120, 16) (16, 17408) scale 2.0 orig (5120, 17408) norms 0.37123894691467285 2.4691367149353027
+model.layers.0.mlp.gate_proj.weight (17408, 16) (16, 5120) scale 2.0 orig (17408, 5120) norms 0.6158047914505005 2.363129138946533
+model.layers.0.mlp.up_proj.weight (17408, 16) (16, 5120) scale 2.0 orig (17408, 5120) norms 0.6186388731002808 2.3568007946014404
+model.layers.0.self_attn.k_proj.weight (1024, 16) (16, 5120) scale 2.0 orig (1024, 5120) norms 0.1422181874513626 2.3617186546325684
+model.layers.0.self_attn.o_proj.weight (5120, 16) (16, 5120) scale 2.0 orig (5120, 5120) norms 0.33092018961906433 2.3500077724456787
+model.layers.0.self_attn.q_proj.weight (5120, 16) (16, 5120) scale 2.0 orig (5120, 5120) norms 0.3178037106990814 2.3520004749298096
+model.layers.0.self_attn.v_proj.weight (1024, 16) (16, 5120) scale 2.0 orig (1024, 5120) norms 0.1459590196609497 2.3411214351654053
+q_proj mean norm 0.5128505696528742 cos all/v4 0.17480824983987778 0.00705255233110097
+k_proj mean norm 0.20847185467191426 cos all/v4 0.17733912591833784 0.00392712555092643
+v_proj mean norm 0.23120580109800953 cos all/v4 0.19001157515976494 0.01033882962579596
+o_proj mean norm 0.5674103448303096 cos all/v4 0.18597521957007002 0.014227808022182964
+gate_proj mean norm 1.0768875744692326 cos all/v4 0.16981937860815316 0.013440760340815228
+up_proj mean norm 1.019237807115629 cos all/v4 0.17902857181535378 0.007059987106377884
+down_proj mean norm 0.627722350187445 cos all/v4 0.18104939357274255 0.01831006431223489
+
+Top mean norm: layer proj norm cosall cosv4
+39 gate_proj 1.6857 0.2084 0.0626
+39 up_proj 1.5254 0.2041 0.0333
+34 gate_proj 1.4958 0.1262 0.0042
+35 gate_proj 1.4417 0.13 0.0279
+32 gate_proj 1.4099 0.1413 0.0219
+29 gate_proj 1.3718 0.1725 0.0138
+33 gate_proj 1.354 0.1445 0.0123
+26 gate_proj 1.3394 0.1784 0.0087
+31 gate_proj 1.3388 0.1342 0.0158
+25 gate_proj 1.3149 0.178 0.021
+27 gate_proj 1.304 0.1679 0.0182
+35 up_proj 1.2943 0.1512 0.001
+30 gate_proj 1.2876 0.1512 0.0041
+24 gate_proj 1.2816 0.1827 0.0417
+28 gate_proj 1.2793 0.1757 0.0186
+38 gate_proj 1.2745 0.1843 -0.0015
+38 up_proj 1.2522 0.1988 0.0053
+34 up_proj 1.219 0.1611 0.0148
+29 up_proj 1.2087 0.1868 -0.0035
+31 up_proj 1.2086 0.1664 0.0065
+23 gate_proj 1.2086 0.1826 0.0224
+33 up_proj 1.2023 0.1576 0.006
+25 up_proj 1.1908 0.183 -0.0054
+32 up_proj 1.1895 0.1683 0.0021
+26 up_proj 1.1733 0.1889 0.0023
+24 up_proj 1.1719 0.2026 0.0097
+28 up_proj 1.1714 0.182 0.0134
+27 up_proj 1.1709 0.1897 0.0039
+37 up_proj 1.1583 0.1953 0.0053
+36 up_proj 1.1238 0.1954 0.0117
+30 up_proj 1.1188 0.1803 0.0212
+37 gate_proj 1.1113 0.1934 0.0058
+23 up_proj 1.1078 0.1818 0.0064
+36 gate_proj 1.1013 0.1897 0.0136
+22 gate_proj 1.0991 0.1773 0.0212
+
+Top v4 replicate cosine (norm>.01):
+39 gate_proj 1.6857 0.2084 0.0626
+27 v_proj 0.2471 0.2092 0.0531
+20 down_proj 0.6625 0.1911 0.0497
+26 down_proj 0.7325 0.1745 0.0471
+24 o_proj 0.6279 0.193 0.047
+24 gate_proj 1.2816 0.1827 0.0417
+30 down_proj 0.6761 0.1846 0.0407
+36 o_proj 0.6885 0.1715 0.0403
+35 o_proj 0.6509 0.2024 0.0383
+19 down_proj 0.5459 0.198 0.0383
+30 v_proj 0.266 0.2042 0.0381
+21 gate_proj 1.0778 0.1752 0.0364
+23 down_proj 0.7261 0.1795 0.0353
+6 down_proj 0.6017 0.1899 0.0351
+16 down_proj 0.5737 0.183 0.0338
+39 up_proj 1.5254 0.2041 0.0333
+36 down_proj 0.6753 0.1993 0.0325
+10 q_proj 0.4599 0.1763 0.0293
+35 gate_proj 1.4417 0.13 0.0279
+38 down_proj 0.7428 0.2024 0.0275
+33 o_proj 0.656 0.1899 0.0269
+34 v_proj 0.2845 0.2005 0.0266
+24 down_proj 0.7264 0.1848 0.026
+39 down_proj 0.8514 0.23 0.0257
+37 o_proj 0.8161 0.1934 0.0253
+
+
+[forward passes used: 1 of 10; Python runs used: 5 of 300]

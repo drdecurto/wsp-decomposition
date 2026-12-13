@@ -1,0 +1,20 @@
+Output of your code (Python run 21 of 300, 3.6 s):
+model.layers.28.mlp.gate_proj.weight                    s=7.69,2.44  ||delta||=0.432
+model.layers.29.mlp.gate_proj.weight                    s=8.08,3.71  ||delta||=0.477
+model.layers.30.mlp.gate_proj.weight                    s=8.43,3.76  ||delta||=0.495
+model.layers.31.mlp.gate_proj.weight                    s=6.45,3.62  ||delta||=0.396
+model.layers.32.mlp.gate_proj.weight                    s=7.07,2.44  ||delta||=0.400
+model.layers.33.mlp.gate_proj.weight                    s=5.88,2.92  ||delta||=0.352
+model.layers.34.mlp.gate_proj.weight                    s=8.52,3.11  ||delta||=0.486
+model.layers.35.mlp.gate_proj.weight                    s=9.98,3.10  ||delta||=0.560
+model.layers.28.mlp.up_proj.weight                      s=5.85,2.10  ||delta||=0.333
+model.layers.29.mlp.up_proj.weight                      s=7.06,2.57  ||delta||=0.402
+model.layers.30.mlp.up_proj.weight                      s=6.89,2.72  ||delta||=0.397
+model.layers.31.mlp.up_proj.weight                      s=6.35,2.48  ||delta||=0.365
+model.layers.32.mlp.up_proj.weight                      s=7.11,2.63  ||delta||=0.406
+model.layers.33.mlp.up_proj.weight                      s=6.36,2.61  ||delta||=0.369
+model.layers.34.mlp.up_proj.weight                      s=9.10,2.13  ||delta||=0.501
+model.layers.35.mlp.up_proj.weight                      s=9.28,2.09  ||delta||=0.510
+
+
+[forward passes used: 1 of 10; Python runs used: 21 of 300]

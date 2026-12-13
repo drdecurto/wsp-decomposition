@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Build candidate edit E1: zoo-consensus (mean over 13 adapters) delta on the 8 tensors with largest shared norm\nsp=json.load(open(W+'/splits.json')); print({k:len(v) for k,v in sp.items()}, list(sp['sel'])[:2])\ntop8=sh_.name.tolist()[:8]; print(top8)\nMEAN={}\nfor nm in top8:\n    D=sum(adapter_delta(a_,nm) for a_ in ADAPTERS)/len(ADAPTERS)\n    W0=load_original(nm); MEAN[nm]=D\n    print(nm, 'rel', float(D.norm()/W0.norm()), 'eff rank', int((torch.linalg.svdvals(D)>1e-3*torch.linalg.svdvals(D)[0]).sum()))\n",
+ "py_run": 39,
+ "turn": 42
+}

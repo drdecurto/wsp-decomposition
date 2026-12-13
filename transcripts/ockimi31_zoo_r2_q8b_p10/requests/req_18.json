@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: per-completion NLL (not prompt tokens) and gold-minus-base margins will quantify the repair needed; the saved top-k logits will expose whether errors are close formatting decisions or deep numerical uncertainty.\nimport os,json,numpy as np,collections,pandas as pd\nbase='$WSP_ROOT';work=base+'/wsp/runs/ockimi31_zoo_r2_q8b_p10/work';f=work+'/fwd_4'\nprint('meta',json.load(open(f+'/meta.json')))\nfor fn in sorted(os.listdir(f)):\n a=np.load(f+'/'+fn,mmap_mode='r');print(fn,a.shape,a.dtype)\nrows=[json.loads(x) for x in open(base+'/wsp/practice/practice.jsonl')];rowmap={r['id']:r for r in rows};items=json.load(open(work+'/tf_dev_items.json'))\nlp=np.load(f+'/token_logprobs.npy')\nprint('lp nan/values',np.nanmean(lp),np.nanmin(lp),np.nanmax(lp))\n# Completion likelihood can be recovered by aligning gold tokenization to logprob offset: infer offset from first gold tokens and low NLL.\n# use returned meta to get prompt lengths if available; print finite counts per row and first few positions\nprint('finite count summary',np.quantile(np.isfinite(lp).sum(1),[0,.25,.5,.75,1]))\nprint('first finite',[(i,np.where(np.isfinite(lp[i]))[0][:3].tolist()) for i in range(3)])\n",
+ "py_run": 14,
+ "turn": 18
+}

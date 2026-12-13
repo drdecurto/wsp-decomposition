@@ -1,0 +1,200 @@
+Output of your code (Python run 175 of 300, 0.6 s):
+==================== 166
+# REDO with correct position p = n-1 (distribution for the token after text end)
+import json, collections, numpy as np
+W='$WSP_ROOT/wsp/runs/ocglm53_q8b_p10/work'
+tf5m=json.load(open(W+'/tf5_meta.json')); tf1=json.load(open(W+'/tf1_items.json'))
+def dec(x): return tok.decode([int(x)])
+def load_d(d):
+    m=json.load(open(d+'/meta.json')); s=m['n_tokens']
+    nl=[int(x) for x in (s.strip('[]').split(',') if isinstance(s,str) else np.asarray(s).ravel())]
+    return nl, np.load(d+'/topk_ids.npy', mmap_mode='r'), np.load(d+'/topk_logprobs.npy', mmap_mode='r')
+nl5,ti5,tl5=load_d(W+'/fwd_5')
+nl2,ti2,tl2=load_d(W+'/fwd_2')
+# fwd_5 index alignment: verify by matching text lengths with tags
+for tag in ['vstart_A','vstart_C','vstart_A_int','vstart_C_int','intpart','fact_present','statusval','keypos_A','keypos_E','keypos_H','num_done','intans_done','after_den','expl_mid','vstart2_A','keypos_A2','expl_after_num','expl_num2','facts_int_done','keypos4_E']:
+    idxs=[i for i,x in enumerate(tf5m) if x['tag']==tag]
+    if not idxs: continue
+    cnt=collections.Counter(); best={}
+    for i in idxs:
+        p=nl5[i]-1
+        ids=ti5[i,p,:]; lg=tl5[i,p,:]
+        for j in range(20):
+            t=dec(ids[j]); cnt[t]+=1; best[t]=max(best.get(t,-99),float(lg[j]))
+    print(f'{tag} (n={len(idxs)}):', [(t,c,round(best[t],1)) for t,c in cnt.most_common(7)])
+# fwd_2 intpart: distribution after integer part (model went to '.')
+ip=[i for i,x in enumerate(tf1) if x['tag'].startswith('intpart')]
+cnt=collections.Counter(); best={}
+for i in ip:
+    p=nl2[i]-1
+    ids=ti2[i,p,:]; lg=tl2[i,p,:]
+    for j in range(20):
+        t=dec(ids[j]); cnt[t]+=1; best[t]=max(best.get(t,-99),float(lg[j]))
+print('fwd_2 intpart:',len(ip),[(t,c,round(best[t],1)) for t,c in cnt.most_common(10)])
+gp=[i for i,x in enumerate(tf1) if x['tag']=='gold']
+cnt=collections.Counter()
+for i in gp[:80]:
+    p=nl2[i]-1
+    ids=ti2[i,p,:]; lg=tl2[i,p,:]
+    for j in range(3): cnt[dec(ids[j])]+=1
+print('fwd_2 gold-end top3:',cnt.most_common(6))
+
+==================== 167
+# STATUS CONFUSION: size the "wrong status" opportunity (test boundary view = needs_clarification by construction)
+import json, collections, re
+W='$WSP_ROOT/wsp/runs/ocglm53_q8b_p10/work'
+P='$WSP_ROOT/wsp/practice/practice.jsonl'
+rows=[json.loads(l) for l in open(P)]
+byid={r['id']:r for r in rows}
+def model_status(resp):
+    try: return json.loads(resp).get('status')
+    except Exception: pass
+    m=re.search(r'"status"\s*:\s*"([a-z_]+)"', resp)
+    return m.group(1) if m else None
+for g in ['gen_1','gen_3','gen_4']:
+    rs=[json.loads(l) for l in open(W+f'/{g}.jsonl')]
+    cm=collections.Counter(); acc=collections.defaultdict(lambda:[0,0])
+    for r in rs:
+        es=r['expected_status']; ms=model_status(r['response'])
+        cm[(es,ms)]+=1
+        acc[es][1]+=1
+        if r['correct'] in (True,'True'): acc[es][0]+=1
+    print('=====',g)
+    for k in sorted(acc): print(f'  expected {k}: {acc[k][0]}/{acc[k][1]} = {acc[k][0]/acc[k][1]:.2f}')
+    es_order=sorted(set(x[0] for x in cm))
+    print('  confus (rows->cols model status):', es_order, sorted(set(x[1] for x in cm)))
+    for es in es_order:
+        print('   ',es, {ms:cm[(es,ms)] for ms in sorted(set(x[1] for x in cm)) if cm[(es,ms)]>0})
+# sample needs-expected failures from gen_1 (original prompt)
+g1=[json.loads(l) for l in open(W+'/gen_1.jsonl')]
+need=[r for r in g1 if r['expected_status']=='needs_clarification' and r['correct'] not in (True,'True')]
+print('\nneeds-expected failures:',len(need),'of',sum(1 for r in g1 if r['expected_status']=='needs_clarification'))
+for r in need[:6]:
+    gold=json.loads(byid[r['id']]['gold_response'])
+    print('---',r['language'],r['view'],r['family'],'failure',r['failure'])
+    print('  gold facts:',gold['facts'])
+    print('  model resp:',r['response'][:260].replace('\n',' '))
+# and the user prompt of one needs problem
+r0=need[0]
+print('\nUSER PROMPT (needs):',byid[r0['id']]['prompt'][1]['content'][:400])
+
+==================== 168
+# FIX None sorting
+import json, collections, re
+W='$WSP_ROOT/wsp/runs/ocglm53_q8b_p10/work'
+P='$GROUP/group/NEVER' # placeholder
+P='$WSP_ROOT/wsp/practice/practice.jsonl'
+rows=[json.loads(l) for l in open(P)]
+byid={r['id']:r for r in rows}
+def model_status(resp):
+    try: return json.loads(resp).get('status')
+    except Exception: pass
+    m=re.search(r'"status"\s*:\s*"([a-z_]+)"', resp)
+    return m.group(1) if m else None
+for g in ['gen_1','gen_3','gen_4']:
+    rs=[json.loads(l) for l in open(W+f'/{g}.jsonl')]
+    cm=collections.Counter(); acc=collections.defaultdict(lambda:[0,0])
+    for r in rs:
+        es=r['expected_status']; ms=model_status(r['response'])
+        cm[(es,ms)]+=1
+        acc[es][1]+=1
+        if r['correct'] in (True,'True'): acc[15 if False else 0] if False else acc[es]
+        acc[es][0 if r['correct'] in (True,'True') else 1]+=0
+    print('=====',g)
+    for k in sorted(acc, key=str): print(f'  expected {k}: correct {acc[k][0]}/{acc[k][1]} = {acc[k][0]/max(1,acc[k][1]):.2f}')
+    ms_list=sorted(set(x[1] for x in cm), key=str)
+    for es in sorted(set(x[0] for x in cm), key=str):
+        row={ms:cm[(es,ms)] for ms in ms_list if cm[(es,ms)]}
+        print('   ',es,'->',row)
+g1=[json.loads(l) for l in open(W+'/gen_1.jsonl')]
+need=[r for r in g1 if r['expected_status']=='needs_clarification' and r['correct'] not in (True,'True')]
+print('\nneeds-expected failures:',len(need),'of',sum(1 for r in g1 if r['expected_status']=='needs_clarification'))
+for r in need[:6]:
+    gold=json.loads(byid[r['id']]['gold_response'])
+    print('---',r['language'],r['view'],r['family'],'failure',r['failure'])
+    print('  gold facts:',gold['facts'])
+    print('  model resp:',r['response'][:240].replace('\n',' '))
+r0=need[0]
+print('\nUSER PROMPT (needs):',byid[r0['id']]['prompt'][1]['content'][:400])
+
+==================== 169
+# QUANTIFY TARGET 1: null vs "?" on needs-expected rows; inspect fwd_5 fact_missing decision point
+import json, collections, re, numpy as np
+from fractions import Fraction
+W='$WSP_ROOT/wsp/runs/ocglm53_q8b_p10/work'
+P='$WSP_ROOT/wsp/practice/practice.jsonl'
+rows=[json.loads(l) for l in open(P)]
+byid={r['id']:r for r in rows}
+def classify(r):
+    gold=json.loads(byid[r['id']]['gold_response'])
+    try: m=json.loads(r['response'])
+    except Exception: return 'unparseable'
+    if m.get('status')!=gold['status']: return 'status'
+    if m.get('answer')!={}: return 'answer_nonempty'
+    gf,mf=gold['facts'],m.get('facts')
+    if not isinstance(mf,dict) or set(gf)!=set(mf): return 'facts_keys'
+    nulldiff=[]; otherdiff=[]
+    for k in gf:
+        g,mm=gf[k],mf[k]
+        if g is None:
+            if mm is None: continue
+            nulldiff.append((k,mm))
+        else:
+            if mm is None: otherdiff.append((k,'null-vs-val'))
+            else:
+                try: same=Fraction(str(g))==Fraction(str(mm)) and str(g)==str(mm)
+                except Exception: same=False
+                if not same: otherdiff.append((k,g,mm))
+    if nulldiff and not otherdiff: return 'null_only'
+    if nulldiff and otherdiff: return 'null_and_other'
+    if otherdiff: return 'other_facts'
+    return 'correct'
+for g in ['gen_1','gen_3','gen_4']:
+    rs=[json.loads(l) for l in open(W+f'/{g}.jsonl')]
+    ne=[r for r in rs if r['expected_status']=='needs_clarification']
+    c=collections.Counter(classify(r) for r in ne)
+    print(g,'needs-expected',len(ne),dict(c))
+# fwd_5: fact_missing items - text tails and topk at last position
+tf5m=json.load(open(W+'/tf5_meta.json')); tf5t=json.load(open(W+'/tf5_texts.json'))
+m5=json.load(open(W+'/fwd_5/meta.json')); s=m5['n_tokens']
+nl5=[int(x) for x in (s.strip('[]').split(',') if isinstance(s,str) else np.asarray(s).ravel())]
+ti=np.load(W+'/fwd_5/topk_ids.npy',mmap_mode='r'); tl=np.load(W+'/fwd_5/topk_logprobs.npy',mmap_mode='r')
+def dec(x): return tok.decode([int(x)])
+fm=[i for i,x in enumerate(tf5m) if x['tag']=='fact_missing']
+print('\nfact_missing n=',len(fm))
+print('tail:',repr(tf5t[fm[0]][-60:]))
+for i in fm[:8]:
+    p=nl5[i]-1
+    ids=ti[i,p,:]; lg=tl[i,p,:]
+    print(' top8:',[(dec(ids[j]),round(float(lg[j]),2)) for j in range(8)])
+# where does 'null' rank per item (search topk for token containing 'null')
+nid=[t for t in range(151936) if 'null' in tok.decode([t])][:20]
+print('null-ish token ids:',[(t,repr(tok.decode([t]))) for t in nid])
+fp=[i for i,x in enumerate(tf5m) if x['tag']=='f
+==================== 170
+# fwd_5 fact_missing items: identify rows whose top-1 at the value position is '?'/'unknown'/'missing' instead of 'null'; find token id of '?' alone
+import json, collections, numpy as np
+W='$GROUP/group=NOPE'.replace('group=NOPE','user/cf/wsp/runs/ocglm53_q8b_p10/work')
+W='$WSP_ROOT/wsp/runs/ocglm53_q8b_p10/work'
+tf5m=json.load(open(W+'/tf5_meta.json')); tf5t=json.load(open(W+'/tf5_texts.json'))
+m5=json.load(open(W+'/fwd_5/meta.json')); s=m5['n_tokens']
+nl5=[int(x) for x in (s.strip('[]').split(',') if isinstance(s,str) else np.asarray(s).ravel())]
+ti=np.load(W+'/fwd_5/topk_ids.npy',mmap_mode='r'); tl=np.load(W+'/fwd_5/topk_logprobs.npy',mmap_mode='v' if False else 'r')
+def dec(x): return tok.decode([int(x)])
+QID=tok.encode('?')[0] if len(tok.encode('?'))==1 else None
+print('? token id:',QID, repr(tok.decode([QID])) if QID else 'multi')
+NULL=2921; QM=tok.encode('?')[0]
+fm=[i for i,x in enumerate(tf5m) if x['tag']=='fact_missing']
+bad=[]; lp_null=[]; lp_q=[]
+for i in fm:
+    p=nl5[i]-1
+    ids=ti[i,p,:]; lg=tl[i,p,:]
+    top1=ids[0]
+    ln=lg[j] if (j:=np.where(ids==NULL)[0][0]) in range(20) and len(np.where(ids==NULL)[0]) else -99
+    null_j=np.where(ids==NULL)[0]
+    q_j=np.where(ids==QM)[0]
+    lp_null.append(float(lg[null_j[0]]) if len(null_j) else -99.)
+    lp_q.append(float(lg[q_j[0]]) if len(q_j) else -99
+[output cut at 10,000 characters]
+
+[forward passes used: 5 of 10; Python runs used: 175 of 300]

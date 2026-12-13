@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# print full code_229.py and code_231.py to reuse probe construction logic exactly\nK='$GROUP/user/cf/wsp/runs/ocglm53_q8b_p10/work/.kq'.replace('user','user')\ns=open(K+'/code_229.py', errors='ignore').read()\nprint(s[1500:5210])\nprint('====================== 231')\ns2=open(K+'/code_231.py', errors='ignore').read()\nprint(s2[:4112])\n",
+ "py_run": 250,
+ "turn": 291
+}

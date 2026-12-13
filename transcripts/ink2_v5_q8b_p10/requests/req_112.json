@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import os, json\nfrom collections import Counter\nprac = \"$WSP_ROOT/wsp/practice_v2/practice.jsonl\"\ncnt = Counter()\nex = []\nfor line in open(prac):\n    r = json.loads(line)\n    if r['family']!='mean': continue\n    gold = json.loads(r['gold_response'])\n    f = gold['facts']\n    # try ints\n    try:\n        wa=int(f.get('weight_a')); wb=int(f.get('weight_b'))\n    except:\n        cnt['nonint']+=1\n        continue\n    cnt[(wa==0, wb==0, gold['status'])]+=1\n    if wa==0 and len(ex)<5:\n        ex.append((r['id'], r['view'], r['language'], gold['status'], gold['answer'], gold['facts']))\nfor k,v in sorted(cnt.items(), key=lambda x:str(x[0])):\n    print(k,v)\nfor e in ex: print(e)\n",
+ "py_run": 110,
+ "turn": 288
+}

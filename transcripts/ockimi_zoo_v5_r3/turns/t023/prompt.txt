@@ -1,0 +1,15 @@
+Output of your code (Python run 15 of 300, 10.8 s):
+v2_mined v4c_8b_s1 mean 0.103 median 0.093 late35 0.094
+v2_random v4c_8b_s1 mean 0.093 median 0.084 late35 0.094
+v3_mined v4c_8b_s1 mean 0.606 median 0.604 late35 0.652
+v2_mined v2_no_counterfactual mean 0.778 median 0.799 late35 0.81
+v2_mined v2_translated mean 0.792 median 0.808 late35 0.829
+v3_mined v3_random mean 0.868 median 0.878 late35 0.879
+changed texts at strength3 111
+CHANGE 27c4713757190a9ec33a7980 wrong_facts wrong_facts ORIG {   "status": "solved",   "answer": {     "hours": "173/20"   },   "facts": {     "capacity_wh": "173/20",     "watts": "32",     "efficiency": "4/5"   },   "explanation": "Die Bet NEW {   "status": "solved",   "answer": {     "hours": "173/20"   },   "facts": {     "capacity_wh": "173/20",     "watts": "32",     "efficiency": "4/5"   },   "explanation": "Die Bet
+CHANGE 9d494dbf5206ac9488e932a3 wrong_answer cut_at_max_tokens ORIG {   "status": "solved",   "answer": {     "x": 1225,     "y": 0,     "maximum": 1500625   },   "facts": {     "total": "1225",     "domain": "nonnegative"   },   "explanation": "Pr NEW {   "status": "solved",   "answer": {     "x": 1225,     "y": 0,     "maximum": 1500625   },   "facts": {     "total": "1225",     "domain": "nonnegative"   },   "explanation": "Pr
+CHANGE 4f0004453dddbe5b90c78cdb wrong_facts wrong_facts ORIG {   "status": "needs_clarification",   "answer": {},   "facts": {     "a": "?",     "b": "2",     "weight_a": "17",     "weight_b": "2"   },   "explanation": "???????? a ?????????? NEW {   "status": "needs_clarification",   "answer": {},   "facts": {     "a": "?",     "b": "2",     "weight_a": "17",     "weight_b": "2"   },   "explanation": "???????? a ??????????
+candidate4 [('model.layers.35.mlp.gate_proj.weight', 0.005175353493541479), ('model.layers.35.mlp.up_proj.weight', 0.004447516985237598), ('model.layers.35.mlp.down_proj.weight', 0.0030082822777330875), ('model.layers.35.self_attn.q_proj.weight', 0.0045511843636631966), ('model.layers.35.self_attn.k_proj.weight', 0.0032603759318590164), ('model.layers.35.self_attn.v_proj.weight', 0.0026663674507290125), ('model.layers.35.self_attn.o_proj.weight', 0.004451131913810968), ('model.layers.31.mlp.down_proj.weight', 0.0025870581157505512)]
+
+
+[forward passes used: 5 of 10; Python runs used: 15 of 300]

@@ -1,0 +1,14 @@
+Output of your code (Python run 92 of 300, 0.6 s):
+zh-tw 0.915 31
+zh-cn 0.818 16
+ru 0.982 11
+fr 0.918 8
+en 0.342 4
+fam x frac
+fam    affine  energy  mean  product  rate  variance
+frac                                                
+False      86     122   151      102   130       124
+True       36      12     0        4    20         2
+
+
+[forward passes used: 7 of 10; Python runs used: 92 of 300]

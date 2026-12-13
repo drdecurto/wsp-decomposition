@@ -1,0 +1,7 @@
+Output of your code (Python run 48 of 300, 1.5 s):
+['model.layers.24.mlp.down_proj.weight'] 0.17886245250701904 291.01549421662526
+[' explanation', ' explanations', '.ex', '??', '\tex', 'ex', '_ex', "'ex", '(ex', '-ex'] [' status', '.status', 'status', '\tstatus', '(status', '-status']
+248
+
+
+[forward passes used: 7 of 10; Python runs used: 48 of 300]

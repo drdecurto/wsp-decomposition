@@ -1,0 +1,7 @@
+Output of your code (Python run 157 of 300, 0.3 s):
+== gen_1.jsonl n 400 acc 0.1175 {None: 47, 'wrong_answer': 254, 'wrong_facts': 59, 'wrong_status': 29, 'invalid_json': 4, 'cut_at_max_tokens': 6, 'wrong_schema': 1}
+== gen_2_original.jsonl n 100 acc 0.15 {'wrong_answer': 62, 'cut_at_max_tokens': 3, None: 15, 'wrong_facts': 13, 'wrong_status': 6, 'invalid_json': 1}
+== gen_2_s1.jsonl n 100 acc 0.16 {'wrong_answer': 64, None: 16, 'wrong_facts': 14, 'wrong_status': 6}
+
+
+[forward passes used: 2 of 10; Python runs used: 157 of 300]

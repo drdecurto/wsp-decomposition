@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# First-occurrence gaps per text; LDA detector with leave-one-text-out validation\nfirst={}\nfor (i,p,t),g in zip(pos_bad,gaps):\n    if i not in first or p<first[i][0]: first[i]=(p,g)\nprint('first bad gaps',sorted(round(v[1],1) for v in first.values()))\nmv=Xv.mean(0); mn=Xn.mean(0)\ndef lda(Xp,Xq,lam_scale=1.0):\n    C=np.cov(np.vstack([Xp-Xp.mean(0),Xq-Xq.mean(0)]).T) if False else None\n    Z=np.vstack([Xp-Xp.mean(0),Xq-Xq.mean(0)])\n    # low-memory: use dual via SVD of Z (n x d)\n    lam=(Z**2).sum()/Z.shape[0]/Z.shape[1]*lam_scale\n    U_,S_,Vt=np.linalg.svd(Z/np.sqrt(Z.shape[0]),full_matrices=False)\n    dmu=Xp.mean(0)-Xq.mean(0)\n    proj=Vt@dmu\n    w=dmu/lam - Vt.T@(proj*(S_**2/(lam*(S_**2+lam))))\n    return w\ntv=np.array([i for i,p in pos_val]); tn=np.array([i for i,p in neg])\nres=[]\nfor hold in range(16):\n    if not (tv==hold).any(): continue\n    w=lda(Xv[tv!=hold],Xn[tn!=hold])\n    sp=Xv[tv!=hold]@w; s0=Xn[tn!=hold]@w; \n    m1=sp.mean(); m0=np.median(s0)\n    hv=(Xv[tv==hold]@w-m0)/(m1-m0); hn=(Xn[tn==hold]@w-m0)/(m1-m0)\n    res.append((hold,round(hv.min(),2),round(hv.mean(),2),round(hn.max(),2),round(np.percentile(hn,99.5),2)))\nprint(res)\n",
+ "py_run": 91,
+ "turn": 102
+}

@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "b'(\\x08\\x01\\x00\\x00\\x00\\x00\\x00{\"__metadata__\":{\"format\":\"pt\"},\"base_model.model.model.layers.0.mlp.down_proj.lora_A.weight'\n",
+ "seconds": 0.3
+}

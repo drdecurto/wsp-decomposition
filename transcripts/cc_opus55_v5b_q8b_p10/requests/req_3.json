@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# cwd is the work folder already\nimport json, pandas as pd\nW='.'\nprint(os.listdir(W))\nst=json.load(open('$WSP_ROOT/wsp/practice_v2/stats.json'))\nprint(json.dumps(st)[:1500])\ndf=pd.read_json('$WSP_ROOT/wsp/practice_v2/practice.jsonl',lines=True)\nprint(df.shape, df.columns.tolist())\nr=df.iloc[0]; print(r.prompt); print(r.gold_response); print(r.world)\n",
+ "py_run": 3,
+ "turn": 3
+}

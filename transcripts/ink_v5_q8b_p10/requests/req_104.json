@@ -1,0 +1,10 @@
+{
+ "type": "forward",
+ "spec": {
+  "type": "generate",
+  "model": "original",
+  "problems_file": "./final_64.json"
+ },
+ "pass": 7,
+ "turn": 116
+}

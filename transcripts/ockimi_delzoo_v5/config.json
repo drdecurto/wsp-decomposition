@@ -1,0 +1,15 @@
+{
+ "programmer": "opencode:kimi-k3.1-pro",
+ "model_dir": "$WSP_ROOT/models/Qwen3-8B",
+ "practice_dir": "$WSP_ROOT/wsp/practice_v2",
+ "max_tokens": 32000,
+ "handoff_turns": 30,
+ "max_context_chars": 300000,
+ "note": "kimi-k3.1-pro via OpenCode Go (key 1) | harness v6 DELETION-ONLY + zoo (gate_proj, cap 4M entries)",
+ "isolate": true,
+ "transfer_check_ids": "$WSP_ROOT/wsp/transfer_check_512.json",
+ "max_turns": 700,
+ "edit_mode": "delete",
+ "delete_cap": 4000000,
+ "zoo_dir": "$WSP_ROOT/wsp/zoo8b"
+}

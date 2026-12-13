@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "model.layers.27.mlp.gate_proj.weight rel 0.005454\nmodel.layers.29.mlp.gate_proj.weight rel 0.006103\nmodel.layers.30.mlp.gate_proj.weight rel 0.005764\nmodel.layers.34.mlp.gate_proj.weight rel 0.005145\nmodel.layers.35.mlp.gate_proj.weight rel 0.005211\nprompts 0 groups 0\n",
+ "seconds": 1.8
+}

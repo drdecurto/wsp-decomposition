@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# topk is per token: pick last valid position per text\nlastpos=np.array([np.where(~np.isnan(tkl[i,:,0]))[0].max() for i in range(len(D))])\nprint(tki.shape, lastpos[:5])\nrk=[];gap=[];ex=[]\nfor i in np.where(sel)[0]:\n    r=D.iloc[i]\n    if r.frac: continue\n    g=json.loads(allp[r.id]['gold_response'])['answer']; gv=str(list(g.values())[0])\n    gt=tok.encode(gv,add_special_tokens=False).ids[0]\n    ids_=list(tki[i,lastpos[i]]); lp=tkl[i,lastpos[i]]\n    k=ids_.index(gt) if gt in ids_ else 99\n    rk.append(k); gap.append(lp[0]-(lp[k] if k<99 else -20))\n    if len(ex)<3: ex.append(([tok.decode([int(t)]) for t in ids_[:5]], lp[:5].round(2), gv, D.iloc[i].prefix[-30:]))\nrk=np.array(rk); gap=np.array(gap)\nprint(collections.Counter(np.minimum(rk,5)), np.median(gap[rk>0]))\nfor e in ex: print(e)\n",
+ "py_run": 75,
+ "turn": 82
+}

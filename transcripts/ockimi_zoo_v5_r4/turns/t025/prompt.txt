@@ -1,0 +1,7 @@
+Output of your code (Python run 16 of 300, 0.6 s):
+baseline gold lengths [37.   53.   58.   62.25 85.  ]
+TF files $WSP_ROOT/wsp/runs/ockimi_zoo_v5_r4/work/tf_baseline_items.json $WSP_ROOT/wsp/runs/ockimi_zoo_v5_r4/work/tf_transfer_items.json
+117
+
+
+[forward passes used: 4 of 10; Python runs used: 16 of 300]

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json\nzoo = json.load(open(\"$WSP_ROOT/wsp/zoo8b/zoo.json\"))\nprint(json.dumps(zoo[\"v2_mined\"], indent=1))\nprint(json.dumps(zoo[\"v4c_8b_s1\"], indent=1))\n",
+ "py_run": 74,
+ "turn": 85
+}

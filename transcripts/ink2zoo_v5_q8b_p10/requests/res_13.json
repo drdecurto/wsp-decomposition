@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "Counter({'answer_different': 276, 'facts_different': 74, 'answer_float_equal': 45}) decimal_fmt 45\n('959ff7dbdd5abebef49b3c40', {'speed_kmh': '4490/19'}, {'speed_kmh': 236.3157894736842})\n('8013cd981e7efc81993e7a68', {'x': '10450/3'}, {'x': '3483.3333333333333333'})\n('48532b307b69f0d9f903f61d', {'speed_kmh': '6050/37'}, {'speed_kmh': '163.5135135135135'})\n('3d1c9755a1bbd6a493f08a35', {'x': '62932/23'}, {'x': '2736.173913043478'})\n('9fff50783fd0c27b3b2333de', {'x': '61843/44'}, {'x': '1405.5227272727273'})\n",
+ "seconds": 0.6
+}

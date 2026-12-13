@@ -1,0 +1,26 @@
+Output of your code (Python run 180 of 300, 0.9 s):
+gen_1 row fields: ['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens', 'response']
+gen_1: n=512 correct=81
+failures: [('wrong_answer', 308), (None, 81), ('wrong_facts', 61), ('wrong_status', 48), ('cut_at_max_tokens', 9), ('invalid_json', 4), ('wrong_schema', 1)]
+('orig', 'infeasible') {'n': 25, 'wrong_status': 12, 'tok': 2467, 'ko:status>answer>facts>explanation': 25, 'ok': 13, None: 13}
+('orig', 'needs_clarification') {'n': 39, 'wrong_facts': 28, 'tok': 3626, 'ko:status>answer>facts>explanation': 39, 'nc:nullonly_qmark': 27, 'ok': 6, None: 6, 'nc:otherfacts': 2, 'wrong_status': 5, 'nc:status->solved': 5, 'nc:factkeys': 1}
+('orig', 'solved') {'n': 408, 'wrong_answer': 308, 'tok': 68843, 'ko:status>answer>facts>explanation': 408, 'wa:value_diff': 308, 'expl_has_goldstr': 10, 'expl_has_modelstr': 222, 'ok': 62, None: 62, 'wrong_facts': 32, 'wrong_status': 6}
+('orig', 'unbounded') {'n': 26, 'wrong_status': 25, 'tok': 5094, 'ko:status>answer>facts>explanation': 26, 'wrong_facts': 1}
+('orig', None) {'n': 14, 'cut_at_max_tokens': 9, 'tok': 5540, 'ko:status>answer>hours>facts': 2, 'wrong_schema': 1, 'ko:status>answer>facts>convention': 1, 'ko:status>answer>x': 2, 'invalid_json': 4, 'ko:status>answer>x>y': 2, 'ko:status>answer>variance>facts': 3, 'ko:status>answer>facts>a': 3, 'ko:status>answer>mean>facts': 1}
+
+sample gen_1 response (solved, wrong_answer):
+gold: {"answer":{"x":"76523/9"},"explanation":"The result follows from the stated data and constraints.","facts":{"a":"9","b":"76523"},"status":"solved"}
+model: {
+  "status": "solved",
+  "answer": {
+    "x": "8502.555555555556"
+  },
+  "facts": {
+    "a": 9,
+    "b": 76523
+  },
+  "explanation": "The equation a*x = b can be solved for x by dividing both sides by a, resulting in x = b/a. Given a = 9 and b = 76523, x = 76523/9 = 8502.555555555556."
+}
+
+
+[forward passes used: 5 of 10; Python runs used: 180 of 300]

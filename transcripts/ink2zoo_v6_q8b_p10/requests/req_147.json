@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import torch\nd = torch.load('mean_deltas_top8.pt', map_location='cpu')\nprint(type(d))\nif isinstance(d, dict):\n    for k in list(d)[:20]: print(k, type(d[k]))\n",
+ "py_run": 145,
+ "turn": 173
+}

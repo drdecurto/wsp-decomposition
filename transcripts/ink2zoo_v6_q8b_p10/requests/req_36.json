@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: zoo adapter seeds are near-orthogonal; averaging same-recipe adapters yields a higher-SNR edit.\n# First, inspect adapter tensor names and delta norms per tensor.\nimport numpy as np, json, os\nfrom safetensors import safe_open\n\nZOO = '$WSP_ROOT/wsp/zoo8b'\nadapters = json.load(open(ZOO + '/zoo.json'))\nprint(list(adapters))\nwith safe_open(ZOO + '/v2_random.safetensors', 'pt') as f:\n    keys = list(f.keys())\nprint(len(keys))\nprint(keys[:10])\n",
+ "py_run": 35,
+ "turn": 43
+}

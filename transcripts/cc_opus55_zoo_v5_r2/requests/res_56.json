@@ -1,0 +1,31 @@
+{
+ "ok": true,
+ "summary": {
+  "n_texts": 660,
+  "total_tokens": 217096,
+  "mean_token_logprob": null,
+  "files": [
+   "topk_ids.npy",
+   "topk_logprobs.npy",
+   "hidden_L8.npy",
+   "hidden_L12.npy",
+   "hidden_L16.npy",
+   "hidden_L20.npy",
+   "hidden_L24.npy",
+   "hidden_L28.npy",
+   "mlp_act_L4.npy",
+   "mlp_act_L8.npy",
+   "mlp_act_L12.npy",
+   "mlp_act_L16.npy",
+   "mlp_act_L20.npy",
+   "mlp_act_L24.npy"
+  ],
+  "type": "teacher_forced",
+  "pass": 6,
+  "model": "original",
+  "edited_tensors": [],
+  "folder": "$WSP_ROOT/wsp/runs/cc_opus55_zoo_v5_r2/work/fwd_6"
+ },
+ "type": "forward",
+ "seconds": 21.4
+}

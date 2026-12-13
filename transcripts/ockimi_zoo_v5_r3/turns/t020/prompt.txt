@@ -1,0 +1,39 @@
+Output of your code (Python run 13 of 300, 0.6 s):
+dir entries ['hidden_L36.npy', 'hidden_L35.npy', 'topk_ids.npy', 'token_logprobs.npy', 'meta.json', 'mlp_act_L35.npy', 'topk_logprobs.npy']
+meta.json {
+ "n_texts": 16,
+ "n_tokens": [
+  688,
+  347,
+  487,
+  315,
+  514,
+  337,
+  479,
+  333,
+  386,
+  273,
+  371,
+  242,
+  411,
+  329,
+  392,
+  279
+ ],
+ "pool": "all",
+ "files": [
+  "token_logprobs.npy",
+  "topk_ids.npy",
+  "topk_logprobs.npy",
+  "hidden_L35.npy",
+  "hidden_L36.npy",
+  "mlp_act_L35.npy"
+ ],
+ "note": "token_logprobs[i, t] = log p(token t+1 | tokens <= t) (length n-1); topk_*[i, t] = top-k next tokens after position t, for every position t < n incl. the last; right-padded"
+}
+n_tokens [688, 347, 487, 315, 514, 337, 479, 333, 386, 273, 371, 242, 411, 329, 392, 279]
+items ids ['12eb5d67fe8cda24a062e41f', '12eb5d67fe8cda24a062e41f', '8592e0a6538876e449cdc73c', '8592e0a6538876e449cdc73c', '1c08f9fdff573ceb76019b2a', '1c08f9fdff573ceb76019b2a', '14ff72177aa605b9b5eb1e52', '14ff72177aa605b9b5eb1e52', '64be9999efb4ce61de402e83', '64be9999efb4ce61de402e83', 'fcd56d7b4b0fd9d0368854f6', 'fcd56d7b4b0fd9d0368854f6', '30b93ceac87406340963d90a', '30b93ceac87406340963d90a', '67881047b019a991f58f5dea', '67881047b019a991f58f5dea']
+gold lens response token approximations [(694, 688), (4, 347), (577, 487), (4, 315)]
+
+
+[forward passes used: 4 of 10; Python runs used: 13 of 300]

@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "practice loaded 351\nCounter({'wrong_value': 107, 'truncated_decimal': 106, 'unparseable_num': 2})\n",
+ "seconds": 0.6
+}

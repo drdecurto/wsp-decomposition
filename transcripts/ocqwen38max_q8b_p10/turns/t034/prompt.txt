@@ -1,0 +1,124 @@
+Output of your code (Python run 29 of 300, 0.6 s):
+n 512
+correct mean 0.150390625
+
+failure: {'wrong_facts': 71, 'wrong_answer': 319, None: 77, 'cut_at_max_tokens': 9, 'wrong_status': 31, 'invalid_json': 3, 'wrong_schema': 2}
+finish_reason: {'stop': 503, 'length': 9}
+len mean/median/max 167.189453125 148 512
+>=511 9
+
+by family
+  product                0/ 77  0.000
+  variance               0/ 90  0.000
+  mean                   0/ 76  0.000
+  energy                 8/ 84  0.095
+  rate                  30/ 94  0.319
+  affine                39/ 91  0.429
+
+by view
+  context_academic       3/ 58  0.052
+  counterfactual        11/ 84  0.131
+  expansion              8/ 59  0.136
+  paraphrase             8/ 56  0.143
+  context_business       8/ 56  0.143
+  base                  10/ 58  0.172
+  boundary              16/ 85  0.188
+  distractor            13/ 56  0.232
+
+by language
+  eu                     2/ 37  0.054
+  lb                     3/ 41  0.073
+  ca                     3/ 40  0.075
+  es                     4/ 40  0.100
+  fr                     4/ 39  0.103
+  it                     4/ 38  0.105
+  de                     5/ 43  0.116
+  en                     5/ 36  0.139
+  ar                     8/ 39  0.205
+  ru                     8/ 39  0.205
+  pt                     9/ 40  0.225
+  zh-cn                 10/ 41  0.244
+  zh-tw                 12/ 39  0.308
+
+top family/failure
+  ('variance', 'wrong_answer') 69
+  ('energy', 'wrong_answer') 63
+  ('mean', 'wrong_answer') 60
+  ('rate', 'wrong_answer') 52
+  ('affine', 'wrong_answer') 40
+  ('product', 'wrong_answer') 35
+  ('product', 'wrong_facts') 27
+  ('variance', 'wrong_facts') 17
+  ('product', 'wrong_status') 13
+  ('rate', 'wrong_facts') 12
+  ('energy', 'wrong_facts') 11
+  ('mean', 'wrong_status') 10
+  ('affine', 'wrong_status') 7
+  ('mean', 'wrong_facts') 4
+  ('affine', 'cut_at_max_tokens') 3
+  ('energy', 'cut_at_max_tokens') 2
+  ('mean', 'cut_at_max_tokens') 2
+  ('affine', 'invalid_json') 2
+  ('variance', 'wrong_schema') 2
+  ('variance', 'cut_at_max_tokens') 1
+
+top view/failure
+  ('counterfactual', 'wrong_answer') 62
+  ('expansion', 'wrong_answer') 46
+  ('context_academic', 'wrong_answer') 45
+  ('paraphrase', 'wrong_answer') 44
+  ('context_business', 'wrong_answer') 43
+  ('base', 'wrong_answer') 41
+  ('boundary', 'wrong_facts') 40
+  ('distractor', 'wrong_answer') 38
+  ('boundary', 'wrong_status') 25
+  ('context_academic', 'wrong_facts') 7
+  ('counterfactual', 'wrong_facts') 7
+  ('distractor', 'wrong_facts') 5
+  ('base', 'wrong_facts') 4
+  ('paraphrase', 'wrong_facts') 3
+  ('context_business', 'wrong_facts') 3
+  ('base', 'cut_at_max_tokens') 2
+  ('context_academic', 'cut_at_max_tokens') 2
+  ('context_business', 'wrong_status') 2
+  ('expansion', 'cut_at_max_tokens') 2
+  ('expansion', 'wrong_facts') 2
+
+FAIL wrong_facts product ar base tokens 142
+resp: {\n  "status": "solved",\n  "answer": {\n    "x": "505",\n    "y": "505",\n    "maximum": "255025"\n  },\n  "facts": {\n    "total": "x + y = 1010",\n    "domain": "nonnegative"\n  },\n  "explanation": "?? ??????? ????? ?????? ?????? ???????? ??? ???? ????? ?????? ????? ?? ?? ???????? ?????? ?????? ??????. ??????? ???? ?????? ?????? ??? x = y = 505."\n}
+
+FAIL wrong_answer variance ar base tokens 136
+resp: {\n  "status": "solved",\n  "answer": {\n    "variance": "1666.6666666666666"\n  },\n  "facts": {\n    "a": "117",\n    "b": "16",\n    "c": "21",\n    "convention": "population"\n  },\n  "explanation": "?? ???? ??????? ???????? ???????? population? ??? ??? ????? ????? ?????? ?????????? ??? ??? ??????? n. ??????? ?? 1666.67."\n}
+
+FAIL wrong_answer energy ar base tokens 123
+resp: {\n  "status": "solved",\n  "answer": {\n    "hours": "15870 * 4/5 / 22"\n  },\n  "facts": {\n    "capacity_wh": "15870",\n    "watts": "22",\n    "efficiency": "4/5"\n  },\n  "explanation": "?? ???? ??? ??????? ???????? ???? ????? ?????? ???? ?? ???? ??????? ?? ???? ?????? ??? ???? ????? ?????? ??????."\n}
+
+FAIL wrong_facts product ca base tokens 180
+resp: {\n  "status": "solved",\n  "answer": {\n    "x": "246",\n    "y": "246",\n    "maximum": "12111636"\n  },\n  "facts": {\n    "total": "246+246",\n    "domain": "nonnegative"\n  },\n  "explanation": "Per maximitzar x*x*y amb la restricci? x + y = 492 i x, y ? 0, es substitueix y = 492 - x a la funci? objectiu, es deriva i es resol per trobar el m?xim. El m?xi
+
+FAIL cut_at_max_tokens affine en base tokens 512
+resp: {\n  "status": "solved",\n  "answer": {\n    "x": "10311.66666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666
+
+FAIL cut_at_max_tokens energy es base tokens 512
+resp: {\n  "status": "solved",\n  "answer": {\n    "hours": "1004.375"\n  },\n  "facts": {\n    "capacity_wh": "16070",\n    "watts": "16",\n    "efficiency": "4/5"\n  },\n  "explanation": "La capacidad ?til de la bater?a se calcula multiplicando la capacidad total por la fracci?n utilizable: 16070 * 4/5 = 12856 Wh. Luego, se divide la capacidad ?til entre la carg
+
+FAIL wrong_status mean eu base tokens 183
+resp: {\n  "status": "needs_clarification",\n  "answer": {},\n  "facts": {\n    "a": 649,\n    "b": 17,\n    "weight_a": 48,\n    "weight_b": 2\n  },\n  "explanation": "Batez besteko haztatua kalkulatzeko, elementu bakoitzaren balioa eta bere pisua (influents) arteko produktoen batura zatitzea behar da elementu guztien pisuen batura izan behar da. Hala ere, a eta
+
+FAIL wrong_status mean eu context_academic tokens 197
+resp: {\n  "status": "needs_clarification",\n  "answer": {},\n  "facts": {\n    "a": 1756,\n    "b": 50,\n    "weight_a": 57,\n    "weight_b": 2\n  },\n  "explanation": "Problema batez besteko haztatua kalkulatzeko beharrezko informazioa falta da. Batez besteko haztatua kalkulatzeko, elementu bakoitzaren balioa eta bere ponderazioa kontuan hartzen diren formula b
+
+FAIL invalid_json product pt expansion tokens 177
+resp: {\n  "status": "solved",\n  "answer": {\n    "x": 711,\n    "y": 0,\n    "maximum": 711 * 711 * 0\n  },\n  "facts": {\n    "total": 711,\n    "domain": "nonnegative"\n  },\n  "explanation": "O objetivo ? maximizar a fun??o x*x*y sujeito ? restri??o x + y = 711 e com x, y ? 0. Substituindo y = 711 - x na fun??o objetivo, obtemos f(x) = x^2 * (711 - x). A fun??
+
+FAIL invalid_json affine eu boundary tokens 164
+resp: {\n  "status": "unbounded",\n  "answer": {},\n  "facts": {\n    "a": 0,\n    "b": 6321\n  },\n  "explanation": "Ekuazioa a*x = b da, non a=0 eta b=6321. Ekuazio honek 0*x = 6321 da, non 0* x = 0 da. Beraz, 0 = 6321 ez da egokia, eta ekuazio hori ez da betetzen. Ekuazio honek ez du soluzio bat, eta hori "unbounded" izango da, hau da, ez dago soluzio bakarr
+
+FAIL wrong_schema variance lb boundary tokens 378
+resp: {\n  "status": "solved",\n  "answer": {\n    "variance": 186614.66666666666\n  },\n  "facts": {\n    "a": 1513,\n    "b": 21,\n    "c": 33\n  },\n  "explanation": "De Duerchmiess vun [1513, 21, 33] ass 515.7. De Abweichungsquadrat fir 1513 ass (1513 - 515.7)^2 = 900000.09, fir 21 ass (21 - 515.7)^2 = 244000.49 an fir 33 ass (33 - 515.7)^2 = 237000.09. D'Gesa
+
+FAIL wrong_schema variance lb counterfactual tokens 84
+resp: {\n  "status": "solved",\n  "answer": {\n    "variance": "33134.666666666666"\n  },\n  "facts": {\n    "a": "1913",\n    "b": "43",\n    "c": "17"\n  },\n  "convention": "population"\n}
+
+
+[forward passes used: 3 of 10; Python runs used: 29 of 300]

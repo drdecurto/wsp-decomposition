@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "slash top1 0.613 top3 0.762 in50 1.000 meanrank 3.1\n   margin mean 5.74 min -19.50 frac>0 0.66\n   top1: [('/', 49), ('.', 25), ('0', 4), ('\"},\"', 1), ('3', 1)]\nint_quote top1 0.000 top3 0.000 in50 0.938 meanrank 21.1\n   margin mean -16.80 min -98.93 frac>0 0.16\n   top1: [('\"},\"', 33), ('.', 18), ('\",\"', 17), ('/', 5), ('5', 3)]\nnull top1 0.713 top3 0.875 in50 1.000 meanrank 0.7\n   margin mean 3.87 min -3.25 frac>0 0.85\n   top1: [('null', 57), (' \"?\"', 20), ('5', 1), (' \"?', 1), ('?', 1)]\nfact_quote top1 0.000 top3 0.000 in50 0.887 meanrank 17.0\n   top1: [('1', 25), ('null', 18), ('3', 9), ('2', 7), ('4', 7)]\n",
+ "seconds": 0.6
+}

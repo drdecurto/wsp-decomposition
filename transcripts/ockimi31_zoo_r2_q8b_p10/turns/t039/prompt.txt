@@ -1,0 +1,14 @@
+Output of your code (Python run 32 of 300, 8.4 s):
+                                   name  rank  delta_fro  weight_fro  relative_fro
+      model.layers.1.mlp.up_proj.weight    27   0.286721  103.649155      0.002766
+model.layers.17.self_attn.o_proj.weight    32   0.219839  105.567696      0.002082
+model.layers.18.self_attn.o_proj.weight    32   0.187109  105.660751      0.001771
+      model.layers.2.mlp.up_proj.weight    28   0.305711  113.739639      0.002688
+model.layers.25.self_attn.v_proj.weight    32   0.122637   59.313320      0.002068
+model.layers.29.self_attn.v_proj.weight    32   0.117489   57.081959      0.002058
+model.layers.30.self_attn.v_proj.weight    32   0.136815   60.862667      0.002248
+   model.layers.35.mlp.down_proj.weight    32   0.315425  176.772003      0.001784
+edited ['model.layers.1.mlp.up_proj.weight', 'model.layers.17.self_attn.o_proj.weight', 'model.layers.18.self_attn.o_proj.weight', 'model.layers.2.mlp.up_proj.weight', 'model.layers.25.self_attn.v_proj.weight', 'model.layers.29.self_attn.v_proj.weight', 'model.layers.30.self_attn.v_proj.weight', 'model.layers.35.mlp.down_proj.weight']
+
+
+[forward passes used: 6 of 10; Python runs used: 32 of 300]

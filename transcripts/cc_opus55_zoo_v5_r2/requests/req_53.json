@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Build TF pass 6: pairs (plain vs instructed prompt) x same good response prefix (from instructed gen), random cut points; return hidden/mlp_act last\nimport inspect; print(inspect.signature(chat_text))\ngood=[(g,p2p[i]) for i,g in enumerate(G2[:256]) if g['correct']]\nprint('good',len(good))\nrandom.seed(7)\ntexts6=[];tags6=[]\nfor g,instr in good[:110]:\n    r=RW[g['id']]; msgs=r['prompt']\n    msgs_i=[dict(m) for m in msgs]; \n    for m in msgs_i:\n        if m['role']=='user': m['content']=instr\n    resp=g['response']; rid=tok.encode(resp).ids\n    cuts=[0]+sorted(random.sample(range(1,len(rid)),min(2,len(rid)-1)))\n    for c in cuts:\n        pre=tok.decode(rid[:c]) if c>0 else ''\n        for kind,ms in (('plain',msgs),('instr',msgs_i)):\n            texts6.append(chat_text(ms)+pre); tags6.append([g['id'],kind,c])\nprint(len(texts6), repr(texts6[1][-200:]))\njson.dump(texts6,open('tf6_texts.json','w')); json.dump(tags6,open('tf6_tags.json','w'))\n",
+ "py_run": 48,
+ "turn": 53
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Held-out selectivity: fit detector on half controls/decisions, evaluate on other half; combined multi-layer score\nrng=np.random.default_rng(0); cp=rng.permutation(c); dp=rng.permutation(d)\ncf,ch=cp[:len(c)//2],cp[len(c)//2:]; df_,dh=dp[:128],dp[128:]\ndef fitdet(X,dI,cI,k=48):\n    a=X[dI].mean(0)-X[cI].mean(0); U,S,Vt=np.linalg.svd(X[cI],full_matrices=False); B=Vt[:k]\n    a=a-B.T@(B@a); return a/np.linalg.norm(a)\nfor k in (16,32,48):\n    rows=[]\n    for L in range(30,36):\n        a=fitdet(A[L],df_,cf,k); sd=A[L][dh]@a; sc=A[L][ch]@a\n        rows.append((L,round(float(np.percentile(sd,5)),1),round(float(np.median(sd)),1),round(float(np.percentile(sc,99)),2),round(float(sc.max()),2), round(float(sc.max()/np.median(sd)),3)))\n    print(k,rows)\n",
+ "py_run": 45,
+ "turn": 51
+}

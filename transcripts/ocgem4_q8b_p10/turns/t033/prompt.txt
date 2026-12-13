@@ -1,0 +1,8 @@
+Output of your code (Python run 28 of 300, 0.6 s):
+Parent dir: ['work']
+diag_512_ids.json 14336
+splits.json 5632
+val_512_ids.json 14336
+
+
+[forward passes used: 1 of 10; Python runs used: 28 of 300]

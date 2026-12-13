@@ -1,0 +1,29 @@
+Output of your code (Python run 12 of 300, 0.6 s):
+by lang: {'en': 8, 'es': 9, 'ca': 8, 'ar': 8, 'lb': 9, 'eu': 9, 'fr': 8, 'pt': 8, 'it': 9, 'de': 9, 'zh-tw': 9, 'zh-cn': 5, 'ru': 3}
+ar base wrong_answer {
+  "status": "solved",
+  "answer": {
+    "speed_kmh": "163.5135135135135"
+  },
+  "facts": {
+    "distance_km": "6050",
+
+ca base wrong_answer {
+  "status": "solved",
+  "answer": {
+    "speed_kmh": "163.5135135135135"
+  },
+  "facts": {
+    "distance_km": "6050",
+
+de base wrong_answer {
+  "status": "solved",
+  "answer": {
+    "speed_kmh": "163.5135135135135"
+  },
+  "facts": {
+    "distance_km": "6050",
+
+
+
+[forward passes used: 2 of 10; Python runs used: 12 of 300]

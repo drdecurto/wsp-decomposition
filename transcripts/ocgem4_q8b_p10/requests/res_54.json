@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "load_original float32 copy of the original tensor\nload float32 tensor: your current edit if there is one, else the original\nedited None\ndrop_edit None\nsave_edit replace tensor `name` by `t` in your edit (same shape); refused for the embedding, output layer, final norm\n    and for edits that only multiply the whole tensor by a constant\n",
+ "seconds": 0.3
+}

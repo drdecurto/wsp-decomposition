@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Let me look at the actual data to understand what's happening\nimport json\n\nWORK = \"$WSP_ROOT/wsp/runs/glm53_q8b_p10/work\"\n\n# Load practice data\npractice_path = \"$WSP_ROOT/wsp/practice/practice.jsonl\"\npractice = {}\nwith open(practice_path) as f:\n    for line in f:\n        r = json.loads(line)\n        practice[r[\"id\"]] = r\n\n# Load generation results  \ngen_data = []\nwith open(WORK + \"/gen_1.jsonl\") as f:\n    for line in f:\n        gen_data.append(json.loads(line))\n\n# Let's look at first few wrong_answer failures in detail\nfailures = [r for r in gen_data if not r[\"correct\"]]\nwrong_answer = [r for r in failures if r[\"failure\"] == \"wrong_answer\"]\n\n# Print details for first 3 examples\nfor i in range(min(3, len(wrong_answer))):\n    r = wrong_answer[i]\n    print(f\"=== Example {i+1} ===\")\n    print(f\"ID: {r['id']}\")\n    print(f\"Model Response: {r['response']}\")\n    \n    # Get gold\n    p = practice.get(r['id'], {})\n    if p:\n        print(f\"Gold Response: {p.get('gold_response', 'N/A')}\")\n    \n    print(f\"Practice item keys: {list(p.keys()) if p else 'N/A'}\")\n    print()\n",
+ "py_run": 28,
+ "turn": 46
+}

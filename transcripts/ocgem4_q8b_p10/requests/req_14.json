@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: Look at the chat template when `enable_thinking=False`!\n# `{{- '<|im_start|>assistant\\n' }}`\n# `{%- if enable_thinking is defined and enable_thinking is false %}`\n# `    {{- '<think>\\n\\n</think>\\n\\n' }}`\n# `{%- endif %}`\n# WAIT A SECOND!\n# Read those 4 lines of `chat_template` again!\n# When `enable_thinking=False` is passed to the chat template, how does Qwen3 disable thinking?!\n# It literally appends the prompt tokens:\n# `<|im_start|>assistant\\n<think>\\n\\n</think>\\n\\n`\n# to the end of the input prompt before starting generation!\n# Let's check the entire `chat_template` and tokenize `<|im_start|>assistant\\n<think>\\n\\n</think>\\n\\n`!\nprint(\"Full chat_template:\\n\", tok_cfg.get(\"chat_template\", \"\"))\n\nsuffix = \"<|im_start|>assistant\\n<think>\\n\\n</think>\\n\\n\"\nenc = tok.encode(suffix)\nprint(\"Suffix tokens:\", list(zip(enc.ids, enc.tokens)))\n",
+ "py_run": 13,
+ "turn": 14
+}

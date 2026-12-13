@@ -1,0 +1,13 @@
+Output of your code (Python run 34 of 300, 0.6 s):
+==== 2c7e8e326922da2b91095276 ====
+keys: ['family', 'group_id', 'id', 'kind', 'language', 'prompt', 'semantic_id', 'source', 'split', 'view', 'world', 'gold_response']
+gold_response: "{\"answer\":{\"hours\":\"2688/29\"},\"explanation\":\"O resultado decorre dos dados e restri\u00e7\u00f5es indicados.\",\"facts\":{\"capacity_wh\":\"3360\",\"efficiency\":\"4/5\",\"watts\":\"29\"},\"status\":\"solved\"}"
+==== 79b7739914c57994b1df3e5f ====
+keys: ['family', 'group_id', 'id', 'kind', 'language', 'prompt', 'semantic_id', 'source', 'split', 'view', 'world', 'gold_response']
+gold_response: "{\"answer\":{\"speed_kmh\":\"5330/9\"},\"explanation\":\"The result follows from the stated data and constraints.\",\"facts\":{\"distance_km\":\"5330\",\"duration_h\":\"9\"},\"status\":\"solved\"}"
+==== 395ec98f7ef475ec6e01a58e ====
+keys: ['family', 'group_id', 'id', 'kind', 'language', 'prompt', 'semantic_id', 'source', 'split', 'view', 'world', 'gold_response']
+gold_response: "{\"answer\":{\"variance\":\"1742/9\"},\"explanation\":\"D'Resultat erg\u00ebtt sech aus den uginnene Donn\u00e9e\u00ebn a Bed\u00e9ngungen.\",\"facts\":{\"a\":\"33\",\"b\":\"18\",\"c\":\"52\",\"convention\":\"population\"},\"status\":\"solved\"}"
+
+
+[forward passes used: 4 of 10; Python runs used: 34 of 300]

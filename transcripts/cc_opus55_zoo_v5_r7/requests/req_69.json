@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# LOO validation of the LDA direction, using all non-end positions (prompt + completion) as negatives\nnegs=[(i,p) for i in range(16) for p in range(1,end_pos[i])]\ndef lda(train):\n    E=torch.stack([A[i,end_pos[i]] for i in train])\n    O=torch.stack([A[i,p] for (i,p) in negs if i in train])\n    mo=O.mean(0); Xc=O-mo; C=(Xc.T@Xc)/len(Xc); lam=C.diagonal().mean()\n    return torch.linalg.solve(C+lam*torch.eye(C.shape[0]), E.mean(0)-mo), mo\nres=[]\nfor k in range(16):\n    tr=[i for i in range(16) if i!=k]; u,mo=lda(tr)\n    pe=(A[k,end_pos[k]]-mo)@u; po=(A[k,1:end_pos[k]]-mo)@u\n    Etr=torch.stack([(A[i,end_pos[i]]-mo)@u for i in tr])\n    res.append((k, round((pe/Etr.mean()).item(),2), round((po.max()/Etr.mean()).item(),2)))\nprint(res)\n",
+ "py_run": 62,
+ "turn": 69
+}

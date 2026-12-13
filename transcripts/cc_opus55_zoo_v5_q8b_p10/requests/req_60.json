@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Check current state: notes tail, edit_A.json, existing files, edited tensors\nimport os, json\nW='runs/cc_opus55_zoo_v5_q8b_p10/work'\nprint(sorted(os.listdir(W))[:80])\nprint(open(f'{W}/edit_A.json').read()[:1500] if os.path.exists(f'{W}/edit_A.json') else 'no edit_A')\nprint(edited())\n",
+ "py_run": 54,
+ "turn": 61
+}

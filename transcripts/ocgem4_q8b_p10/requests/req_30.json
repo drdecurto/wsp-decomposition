@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Inspect splits.json, diag_512_ids.json, val_512_ids.json and practice stats\nwith open(os.path.join(work_dir, \"splits.json\")) as f:\n    splits = json.load(f)\nwith open(os.path.join(work_dir, \"diag_512_ids.json\")) as f:\n    diag_ids = json.load(f)\nwith open(os.path.join(work_dir, \"val_512_ids.json\")) as f:\n    val_ids = json.load(f)\n\nprint(\"splits keys:\", splits.keys(), {k: len(v) for k, v in splits.items() if isinstance(v, list)})\nprint(\"diag_ids len:\", len(diag_ids), \"first 3:\", diag_ids[:3])\nprint(\"val_ids len:\", len(val_ids), \"first 3:\", val_ids[:3])\n",
+ "py_run": 29,
+ "turn": 33
+}

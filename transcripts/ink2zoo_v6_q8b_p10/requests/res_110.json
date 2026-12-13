@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "edited(): ['model.layers.22.mlp.gate_proj.weight', 'model.layers.25.mlp.gate_proj.weight', 'model.layers.29.mlp.gate_proj.weight', 'model.layers.30.mlp.gate_proj.weight', 'model.layers.34.mlp.gate_proj.weight', 'model.layers.34.mlp.up_proj.weight', 'model.layers.35.mlp.gate_proj.weight', 'model.layers.35.mlp.up_proj.weight']\n<class 'dict'>\n35.mlp.gate_proj (12288, 4096)\n35.mlp.up_proj (12288, 4096)\n34.mlp.up_proj (12288, 4096)\n30.mlp.gate_proj (12288, 4096)\n34.mlp.gate_proj (12288, 4096)\n22.mlp.gate_proj (12288, 4096)\n29.mlp.gate_proj (12288, 4096)\n25.mlp.gate_proj (12288, 4096)\n",
+ "seconds": 1.2
+}

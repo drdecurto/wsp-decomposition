@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json, collections\nrows = [json.loads(l) for l in open('gen_1.jsonl')]\nby=collections.defaultdict(lambda:[0,0,collections.Counter()])\nfor r in rows:\n    v=r['view']; by[v][1]+=1; by[v][0]+=r['correct']\n    if r.get('failure'): by[v][2][r['failure']]+=1\nfor k,(c,n,f) in sorted(by.items()):\n    print(k, f'{c}/{n}', dict(f))\n",
+ "py_run": 122,
+ "turn": 143
+}

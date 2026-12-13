@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Recover the full experimental record and compare the saved E6 dose specification with measured sweep results.\nwork=os.getcwd()\nprint(open('notes.md').read())\nprint('\\nFILES')\nfor p in sorted(glob.glob('*')):\n    if os.path.isfile(p): print(p, os.path.getsize(p))\nprint('\\nADAPTERS')\nfor a in ADAPTERS: print(a, ZOO_INFO[a].get('description',''))\nfor f in ['e3_spec.json','e6_spec.json','e1_names.json','e2_names.json']:\n    if os.path.exists(f): print(f, open(f).read()[:3000])\n",
+ "py_run": 24,
+ "turn": 33
+}

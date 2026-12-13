@@ -1,0 +1,8 @@
+Output of your code (Python run 64 of 300, 0.6 s):
+rms36 bnd/ctrl 2.3176882 2.3181725
+act pct bnd [0.31 0.49 0.66] ctrl [0.05 0.18 0.33]
+gain_per 1.4823000780180835 beta 8.095526795117395
+col norm 1.8884634971618652 median col norm 1.850260615348816
+
+
+[forward passes used: 9 of 10; Python runs used: 64 of 300]

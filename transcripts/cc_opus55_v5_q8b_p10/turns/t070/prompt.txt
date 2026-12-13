@@ -1,0 +1,11 @@
+Output of your code (Python run 61 of 300, 1.2 s):
+resid 5.383203957981375e-07
+352.22566089270185 0.99999995305625
+tgt [348.55 352.14 355.34 359.01]
+key2 [0.08 0.93 2.96 3.87]
+qrand [0.05 0.6  2.56 5.19]
+rand [  0.01   0.13   0.79 352.97]
+resid norm tgt 892.0137
+
+
+[forward passes used: 7 of 10; Python runs used: 61 of 300]

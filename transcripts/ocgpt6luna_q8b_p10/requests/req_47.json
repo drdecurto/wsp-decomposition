@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: the supported cleanup helper can remove the saved edit once its shadowed `edited` global is restored to a callable.\nimport dis,os\nprint(\"edit registry\",drop_edit.__globals__.get(\"_ED\"))\ndis.dis(drop_edit)\n",
+ "py_run": 36,
+ "turn": 50
+}

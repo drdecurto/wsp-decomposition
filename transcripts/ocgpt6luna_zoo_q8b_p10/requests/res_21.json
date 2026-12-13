@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "model.layers.35.mlp.gate_proj.weight relative_norm 0.007344\nmodel.layers.35.mlp.up_proj.weight relative_norm 0.006197\nmodel.layers.35.mlp.down_proj.weight relative_norm 0.004041\nmodel.layers.35.self_attn.q_proj.weight relative_norm 0.007027\nmodel.layers.35.self_attn.k_proj.weight relative_norm 0.005056\nmodel.layers.35.self_attn.v_proj.weight relative_norm 0.004142\nmodel.layers.35.self_attn.o_proj.weight relative_norm 0.006137\ntensors 7\n",
+ "seconds": 1.2
+}

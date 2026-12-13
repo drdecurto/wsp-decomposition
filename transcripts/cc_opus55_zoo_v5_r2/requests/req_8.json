@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Inspect wrong_answer failures: what does the model produce vs gold\nG=[json.loads(l) for l in open('gen_1.jsonl')]\nprint(G[0].keys())\nbyid=df.set_index('id')\nwa=[x for x in G if 'answer' in str(x.get('failure',x.get('grade','')))][:0]\nk=[k for k in G[0]]; print({kk:str(G[0][kk])[:200] for kk in k})\n",
+ "py_run": 7,
+ "turn": 8
+}

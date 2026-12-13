@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Inspect zoo adapters and the analysis artifacts\nimport json, os\nimport numpy as np\nfor f in ['consensus_meannorms.npy','consensus_sumnorms.npy','v4_meannorms.npy','v4_sumnorms.npy','tensor_stats.npy']:\n    try:\n        a = np.load(f, allow_pickle=True)\n        print(f, a.shape, a.dtype)\n    except Exception as e:\n        print(f, 'ERR', e)\nprint()\nprint('ZOO_INFO keys:', list(ZOO_INFO.keys()) if 'ZOO_INFO' in dir() else 'n/a')\nprint('ADAPTERS:', ADAPTERS if 'ADAPTERS' in dir() else 'n/a')\n",
+ "py_run": 187,
+ "turn": 218
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Inspect token ids for key tokens\nfor s in [\"/\", \"6050\", \"37\", \"163\", \".\", \"5\", \"\\\"\", \"{}\", \"speed\", \"facts\"]:\n    ids = tok.encode(s).ids\n    print(s, ids)\n",
+ "py_run": 18,
+ "turn": 21
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Check state dict structure: list tensor names for layer 0 and final\nfrom safetensors import safe_open\nimport os, json\nbase='$WSP_ROOT/models/Qwen3-8B'\nidx=json.load(open(base+'/model.safetensors.index.json'))\nnames=list(idx['weight_map'].keys())\nprint(len(names))\nfor n in sorted(names):\n    if '.0.' in n or 'norm.weight' in n or 'model.norm' in n: print(n)\n",
+ "py_run": 250,
+ "turn": 501
+}

@@ -1,0 +1,11 @@
+Output of your code (Python run 59 of 300, 0.6 s):
+original 128 0.234
+s0.5 128 0.258
+s1 128 0.289
+s2 128 0.453
+s3 128 0.438
+['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens', 'response']
+ERR this path is outside the files of the task: $WSP_ROOT/wsp/practice_v2/practice.jsonl
+
+
+[forward passes used: 4 of 10; Python runs used: 59 of 300]

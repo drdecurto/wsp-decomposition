@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: build contrastive teacher-forced texts: same problem + same assistant prefix (up to first answer value),\n# with vs without an explicit 'fraction, no decimals' hint, to get a fraction-intent direction at the decision position.\ncfgdir='$WSP_ROOT/models/Qwen3-8B'\nprint([f for f in os.listdir(cfgdir)])\ntc=json.load(open(f'{cfgdir}/tokenizer_config.json')) if os.path.exists(f'{cfgdir}/tokenizer_config.json') else {}\nprint(str(tc.get('chat_template',''))[-700:])\n",
+ "py_run": 13,
+ "turn": 14
+}

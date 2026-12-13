@@ -1,0 +1,77 @@
+Output of your code (Python run 10 of 300, 0.9 s):
+======================================================================
+FAMILY rate
+USER: A train travels 400 km in 31 hours. Find its average speed in km/h.
+JSON answer keys: speed_kmh. JSON facts keys: distance_km, duration_h.
+Canonical facts units: km, h, Wh, W. Missing facts: null.
+GOLD: {"answer":{"speed_kmh":"400/31"},"explanation":"The result follows from the stated data and constraints.","facts":{"distance_km":"400","duration_h":"31"},"status":"solved"}
+MODEL: {
+  "status": "solved",
+  "answer": {
+    "speed_kmh": "12.903225806451613"
+  },
+  "facts": {
+    "distance_km": "400",
+    "duration_h": "31"
+  },
+  "explanation": "The average speed is calculated by dividing the total distance traveled by the total time taken. In this case, 400 km divided by 31 ho
+
+======================================================================
+FAMILY variance
+USER: Compute the variance of [911, 29, 23]. Convention: population. population divides by n; sample divides by n-1. If unspecified, ask which convention is intended.
+JSON answer keys: variance. JSON facts keys: a, b, c, convention.
+Canonical facts units: km, h, Wh, W. Missing facts: null.
+GOLD: {"answer":{"variance":"174056"},"explanation":"The result follows from the stated data and constraints.","facts":{"a":"911","b":"29","c":"23","convention":"population"},"status":"solved"}
+MODEL: {
+  "status": "solved",
+  "answer": {
+    "variance": "26654.666666666666"
+  },
+  "facts": {
+    "a": 911,
+    "b": 29,
+    "c": 23,
+    "convention": "population"
+  },
+  "explanation": "The variance is calculated using the population convention, which divides by n. The mean of the data set is (911 
+
+======================================================================
+FAMILY energy
+USER: A battery has 3160 Wh, usable fraction 4/5, and constant load 40 W. Compute operating hours.
+JSON answer keys: hours. JSON facts keys: capacity_wh, watts, efficiency.
+Canonical facts units: km, h, Wh, W. Missing facts: null.
+GOLD: {"answer":{"hours":"316/5"},"explanation":"The result follows from the stated data and constraints.","facts":{"capacity_wh":"3160","efficiency":"4/5","watts":"40"},"status":"solved"}
+MODEL: {
+  "status": "solved",
+  "answer": {
+    "hours": "39.5"
+  },
+  "facts": {
+    "capacity_wh": "3160",
+    "watts": "40",
+    "efficiency": "4/5"
+  },
+  "explanation": "The usable capacity is calculated by multiplying the battery capacity by the efficiency (3160 * 4/5 = 2528 Wh). The operating hours
+
+======================================================================
+FAMILY product
+USER: Maximize x*x*y subject to x+y=492. Domain: nonnegative. nonnegative means x,y>=0; real means unrestricted real x,y. Return x, y and maximum when finite.
+JSON answer keys: x, y, maximum. JSON facts keys: total, domain.
+Canonical facts units: km, h, Wh, W. Missing facts: null.
+GOLD: {"answer":{"maximum":"17643776","x":"328","y":"164"},"explanation":"The result follows from the stated data and constraints.","facts":{"domain":"nonnegative","total":"492"},"status":"solved"}
+MODEL: {
+  "status": "solved",
+  "answer": {
+    "x": "246",
+    "y": "246",
+    "maximum": "121116"
+  },
+  "facts": {
+    "total": "x + y = 492",
+    "domain": "nonnegative"
+  },
+  "explanation": "To maximize the function x*x*y under the constraint x + y = 492 with x, y ? 0, we can express y as 492 - x. S
+
+
+
+[forward passes used: 1 of 10; Python runs used: 10 of 300]

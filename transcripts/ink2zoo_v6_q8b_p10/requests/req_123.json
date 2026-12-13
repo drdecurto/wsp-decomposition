@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json\nrows = [json.loads(l) for l in open('gen_1.jsonl')]\nwrong = [r for r in rows if r.get('failure') == 'wrong_answer']\nmodels = {}\nfor r in wrong:\n    txt = r['response']\n    try:\n        o = json.loads(txt)\n        a = o.get('answer') or {}\n        for k, v in a.items():\n            if isinstance(v, (int, float)) or (isinstance(v, str) and any(ch in v for ch in '.eE')):\n                models['decimal'] = models.get('decimal', 0) + 1\n            else:\n                models['rational_str'] = models.get('rational_str', 0) + 1\n    except Exception:\n        pass\nprint(models)\n# check exact-rational string answers that are wrong\nexact = 0\nfor r in wrong:\n    try:\n        o = json.loads(r['response'])\n        a = o.get('answer') or {}\n        for k, v in a.items():\n            if isinstance(v, str) and '/' in v:\n                exact += 1\n    except Exception:\n        pass\nprint('answers with slash (rational):', exact)\n",
+ "py_run": 121,
+ "turn": 142
+}

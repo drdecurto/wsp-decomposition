@@ -1,0 +1,50 @@
+Output of your code (Python run 127 of 300, 0.6 s):
+127 ['code_128.py', 'code_129.py', 'code_130.py', 'code_131.py', 'code_132.py']
+==================== code_130.py
+import json, collections
+W='$WSP_ROOT/wsp/runs/ocglm53_q8b_p10/work'
+for f in ['gen_1.jsonl','gen_3.jsonl','gen_4.jsonl']:
+    rows=[json.loads(l) for l in open(W+'/'+f)]
+    n=len(rows)
+    acc=sum(r['correct'] for r in rows)/n
+    fc=collections.Counter(r['failure'] for r in rows)
+    print(f, 'n=',n, 'acc=%.3f'%acc)
+    print('  failures:', fc.most_common())
+    bylang=collections.defaultdict(lambda:[0,0])
+    for r in rows:
+        bylang[r['language']][0]+=r['correct']; bylang[r['language']][1]+=1
+    print('  bylang:', {k:'%.2f'%(v[0]/v[1]) for k,v in sorted(bylang.items())})
+    byview=collections.defaultdict(lambda:[0,0])
+    for r in rows:
+        byview[r['view']][0]+=r['correct']; byview[r['view']][1]+=1
+    print('  byview:', {k:'%.2f'%(v[0]/v[1]) for k,v in sorted(byview.items())})
+    byfam=collections.defaultdict(lambda:[0,0])
+    for r in rows:
+        byfam[r['family']][0]+=r['correct']; byfam[r['family']][1]+=1
+    print('  byfam:', {k:'%.2f'%(v[0]/v[1]) for k,v in sorted(byfam.items())})
+    print('  meanlen %.1f'%(sum(r['completion_tokens'] for r in rows)/n), 'cutmax', sum(r['finish_reason']!='stop' for r in rows))
+
+==================== code_131.py
+import json, os
+W='$WSP_ROOT/wsp/runs/ocglm53_q8b_p10/work'
+for f in ['pv_meta.json','pv2_meta.json','pv2b_meta.json','probe_meta.json','tf5_meta.json','fwd_2/meta.json','fwd_5/meta.json','tf5_groups.json']:
+    try:
+        d=json.load(open(W+'/'+f))
+        s=json.dumps(d)
+        print('=====',f, s[:600])
+    except Exception as e:
+        print(f,'ERR',e)
+
+==================== code_132.py
+import os, re
+W='$WSP_ROOT/wsp/runs/ocglm53_q8b_p10/work'
+fs=[f for f in os.listdir(W+'/.kq') if f.startswith('code_')]
+fs=sorted(fs, key=lambda f:int(re.findall(r'\d+',f)[0]))
+print(len(fs), fs[-5:])
+for f in fs[-3:]:
+    print('='*20, f)
+    print(open(W+'/.kq/'+f).read()[:1500])
+
+
+
+[forward passes used: 5 of 10; Python runs used: 127 of 300]

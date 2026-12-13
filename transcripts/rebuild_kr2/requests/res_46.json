@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "1.mlp.up_proj.weight torch.float32 rel 1.75041 rank 1713 lr_err 1.4487446833300055e-06 sv9/sv8 0.019307702779769897\n2.mlp.up_proj.weight torch.float32 rel 1.558942 rank 1779 lr_err 1.6174369648069842e-06 sv9/sv8 0.021942922845482826\n17.self_attn.o_proj.weight torch.float32 rel 1.460461 rank 1750 lr_err 1.736554509079724e-06 sv9/sv8 0.026095064356923103\n18.self_attn.o_proj.weight torch.float32 rel 1.281057 rank 1805 lr_err 1.9785657059401274e-06 sv9/sv8 0.02861039526760578\n25.self_attn.v_proj.weight torch.float32 rel 1.398703 rank 479 lr_err 1.8124680991604691e-06 sv9/sv8 0.04736227169632912\n29.self_attn.v_proj.weight torch.float32 rel 1.213813 rank 486 lr_err 2.0870202206424437e-06 sv9/sv8 0.00844459980726242\n30.self_attn.v_proj.weight torch.float32 rel 1.327603 rank 480 lr_err 1.9114147562504513e-06 sv9/sv8 0.015613161027431488\n35.mlp.down_proj.weight torch.float32 rel 1.164114 rank 1897 lr_err 2.1763146378361853e-06 sv9/sv8 0.017323873937129974\n",
+ "seconds": 8.1
+}

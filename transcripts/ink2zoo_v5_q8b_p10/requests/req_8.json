@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Analyze generation failures and compare to gold\nimport json, collections, os\nwork='$WSP_ROOT/wsp/runs/ink2zoo_v5_q8b_p10/work'\nrows=[json.loads(l) for l in open(work+'/gen_1.jsonl')]\nprint(rows[0].keys())\nprint(json.dumps(rows[0], ensure_ascii=False)[:3000])\n",
+ "py_run": 7,
+ "turn": 15
+}

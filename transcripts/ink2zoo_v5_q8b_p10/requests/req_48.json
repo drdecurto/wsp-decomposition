@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Compare model responses vs gold for a few failing mean-family examples\nimport json\ngold = {}\nwith open(\"$WSP_ROOT/wsp/practice_v2/practice.jsonl\") as f:\n    for line in f:\n        r = json.loads(line)\n        gold[r[\"id\"]] = r\nrows = [json.loads(l) for l in open(\"gen_1.jsonl\")]\nwa = [r for r in rows if r[\"failure\"]==\"wrong_answer\"]\nfor r in wa[:6]:\n    g = gold[r[\"id\"]]\n    print(\"=\"*80)\n    print(\"family\", r[\"family\"], \"view\", r[\"view\"], \"lang\", r[\"language\"])\n    print(\"GOLD:\", g[\"gold_response\"][:300])\n    print(\"MODEL:\", r[\"response\"][:400])\n",
+ "py_run": 47,
+ "turn": 254
+}

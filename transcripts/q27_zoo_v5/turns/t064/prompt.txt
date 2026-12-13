@@ -1,0 +1,27 @@
+Output of your code (Python run 55 of 300, 0.3 s):
+PASS2 (both, 440): {'n': 440, 'acc_o': 20.681818181818183, 'acc_e': 20.90909090909091, 'delta': 0.22727272727272727, 'se': 2.38, 'wrong2right': 2, 'right2wrong': 1}
+pass2 failure counts orig: {'wrong_answer': 273, None: 91, 'wrong_status': 24, 'cut_at_max_tokens': 7, 'invalid_json': 5, 'wrong_facts': 40}
+pass2 failure counts edit: {'wrong_answer': 274, None: 92, 'wrong_status': 25, 'invalid_json': 4, 'wrong_facts': 38, 'cut_at_max_tokens': 6, 'wrong_schema': 1}
+
+SWEEP gen_5 n_o= 128
+  s=1 {'n': 128, 'acc_o': 6.25, 'acc_e': 8.59375, 'delta': 2.34375, 'se': 4.42, 'wrong2right': 3, 'right2wrong': 0}
+     failures: {'wrong_answer': 108, 'invalid_json': 1, 'wrong_facts': 5, 'wrong_status': 2, 'cut_at_max_tokens': 1, None: 11}
+  s=2 {'n': 128, 'acc_o': 6.25, 'acc_e': 8.59375, 'delta': 2.34375, 'se': 4.42, 'wrong2right': 3, 'right2wrong': 0}
+     failures: {'wrong_answer': 103, 'invalid_json': 7, 'cut_at_max_tokens': 4, 'wrong_status': 1, 'wrong_facts': 2, None: 11}
+  s=3 {'n': 128, 'acc_o': 6.25, 'acc_e': 14.0625, 'delta': 7.8125, 'se': 4.42, 'wrong2right': 10, 'right2wrong': 0}
+     failures: {'wrong_answer': 60, 'invalid_json': 41, None: 18, 'cut_at_max_tokens': 2, 'wrong_facts': 6, 'wrong_schema': 1}
+  s=4 {'n': 128, 'acc_o': 6.25, 'acc_e': 14.84375, 'delta': 8.59375, 'se': 4.42, 'wrong2right': 11, 'right2wrong': 0}
+     failures: {'wrong_facts': 10, 'invalid_json': 24, None: 19, 'wrong_answer': 70, 'cut_at_max_tokens': 3, 'wrong_status': 1, 'wrong_schema': 1}
+
+SWEEP gen_6 n_o= 128
+  s=1 {'n': 128, 'acc_o': 23.4375, 'acc_e': 23.4375, 'delta': 0.0, 'se': 4.42, 'wrong2right': 1, 'right2wrong': 1}
+     failures: {'wrong_answer': 75, None: 30, 'wrong_facts': 14, 'wrong_status': 9}
+  s=2 {'n': 128, 'acc_o': 23.4375, 'acc_e': 20.3125, 'delta': -3.125, 'se': 4.42, 'wrong2right': 5, 'right2wrong': 9}
+     failures: {'wrong_answer': 75, None: 26, 'wrong_status': 6, 'invalid_json': 13, 'wrong_facts': 6, 'cut_at_max_tokens': 1, 'wrong_schema': 1}
+  s=3 {'n': 128, 'acc_o': 23.4375, 'acc_e': 22.65625, 'delta': -0.78125, 'se': 4.42, 'wrong2right': 8, 'right2wrong': 9}
+     failures: {'invalid_json': 37, 'wrong_answer': 46, None: 29, 'wrong_schema': 2, 'wrong_facts': 6, 'cut_at_max_tokens': 2, 'wrong_status': 6}
+  s=4 {'n': 128, 'acc_o': 23.4375, 'acc_e': 25.0, 'delta': 1.5625, 'se': 4.42, 'wrong2right': 10, 'right2wrong': 8}
+     failures: {'wrong_answer': 57, None: 32, 'cut_at_max_tokens': 5, 'wrong_schema': 3, 'wrong_facts': 11, 'invalid_json': 17, 'wrong_status': 3}
+
+
+[forward passes used: 6 of 10; Python runs used: 55 of 300]

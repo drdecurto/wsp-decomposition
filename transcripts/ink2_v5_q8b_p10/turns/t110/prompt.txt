@@ -1,0 +1,8 @@
+Output of your code (Python run 39 of 300, 1.2 s):
+practice rows 21671
+selected 151
+items 151
+sample gold {"answer":{"maximum":"12967168","x":"296","y":"148"},"explanation":"El resultado se obtiene de los datos y las restricciones indicados.","facts":{"domain":"nonnegative","total":"444"},"status":"solved
+
+
+[forward passes used: 1 of 10; Python runs used: 39 of 300]

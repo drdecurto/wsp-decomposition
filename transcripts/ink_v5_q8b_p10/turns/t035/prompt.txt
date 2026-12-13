@@ -1,0 +1,18 @@
+Output of your code (Python run 27 of 300, 0.6 s):
+Traceback (most recent call last):
+  File "$WSP_ROOT/wsp/h/kernel_server.py", line 160, in run_cell
+    exec(compile(tree, "<cell>", "exec"), G)
+  File "<cell>", line 3, in <module>
+  File "/apps/ACC/MINIFORGE/25.3.0-3/lib/python3.12/subprocess.py", line 548, in run
+    with Popen(*popenargs, **kwargs) as process:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/apps/ACC/MINIFORGE/25.3.0-3/lib/python3.12/subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "/apps/ACC/MINIFORGE/25.3.0-3/lib/python3.12/subprocess.py", line 1823, in _execute_child
+    sys.audit("subprocess.Popen", executable, args, cwd, env)
+  File "$WSP_ROOT/wsp/h/kernel_server.py", line 137, in hook
+    raise PermissionError(f"{event} is not available in this kernel")
+PermissionError: subprocess.Popen is not available in this kernel
+
+
+[forward passes used: 5 of 10; Python runs used: 27 of 300]

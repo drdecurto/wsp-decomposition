@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Free memory first, then compute rel rms with float32\nimport gc, torch\ngc.collect()\nfor name in edited():\n    o = load_original(name)\n    d = (load(name) - o)\n    print(name.split('model.layers.')[1], 'rel_rms=%.4f'%float(d.pow(2).mean().sqrt()/o.float().pow(2).mean().sqrt()))\n    del o, d\n    gc.collect()\n",
+ "py_run": 208,
+ "turn": 239
+}

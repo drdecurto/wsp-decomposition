@@ -1,0 +1,6 @@
+Output of your code (Python run 48 of 300, 2.4 s):
+['model.layers.22.mlp.gate_proj.weight', 'model.layers.25.mlp.gate_proj.weight', 'model.layers.29.mlp.gate_proj.weight', 'model.layers.30.mlp.gate_proj.weight', 'model.layers.34.mlp.gate_proj.weight', 'model.layers.34.mlp.up_proj.weight', 'model.layers.35.mlp.gate_proj.weight', 'model.layers.35.mlp.up_proj.weight']
+22 86
+
+
+[forward passes used: 5 of 10; Python runs used: 48 of 300]

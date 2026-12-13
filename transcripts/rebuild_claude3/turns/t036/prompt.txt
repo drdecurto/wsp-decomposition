@@ -1,0 +1,99 @@
+Output of your code (Python run 13 of 300, 0.6 s):
+
+===== code_1.py =====
+import os, json, glob, pathlib, torch, numpy as np
+base='$WSP_ROOT'
+work=f'{base}/runs/rebuild_claude3/work'
+print('cwd',os.getcwd())
+print('work files:')
+for p in sorted(glob.glob(work+'/**', recursive=True))[:300]:
+    try: print(p, os.path.getsize(p) if os.path.isfile(p) else 'DIR')
+    except: pass
+print('practice',glob.glob(base+'/wsp/practice_v2/*'))
+print('zoo top',glob.glob(base+'/wsp/zoo8b/*')[:30])
+print('NAMES len',len(NAMES),'CONFIG',CONFIG)
+print('edited', edited())
+
+OUTPUT {"out": "cwd $WSP_ROOT/wsp/runs/rebuild_claude3/work\nwork files:\npractice ['$WSP_ROOT/wsp/practice_v2/stats.json', '$WSP_ROOT/wsp/practice_v2/practice.jsonl']\nzoo top ['$WSP_ROOT/wsp/zoo8b/v2_random_s2.safetensors', '$WSP_ROOT/wsp/zoo8b/v2_mined_s2.safetensors', '$WSP_ROOT/wsp/zoo8b/v4c_8b_s2.safetensors', '$WSP_ROOT/wsp/zoo8b/v2_mined_s1.safetensors', '$WSP_ROOT/wsp/zoo8b/v4c_8b_s3.safetensors', '$WSP_ROOT/wsp/zoo8b/v3_random.safetensors', '$WSP_ROOT/wsp/zoo8b/v4c_8b_s1.safetensors', '$WSP_ROOT/wsp/zoo8b/v2_translated.safetensors', '$WSP_ROOT/wsp/zoo8b/v2_random.safetensors', '$WSP_ROOT/wsp/zoo8b/v2_mined.safetensors', '$WSP_ROOT/wsp/zoo8b/v2_random_s1.safetensors', '$WSP_ROOT/wsp/zoo8b/v2_no_counterfactual.safetensors', '$WSP_ROOT/wsp/zoo8b/zoo.json', '$WSP_ROOT/wsp/zoo8b/v3_mined.safetensors']\nNAMES len 399 CONFIG {'architectures': ['Qwen3ForCausalLM'], 'attention_bias': False, 'attention_dropout': 0.0, 'bos_token_id': 151643, 'eos_token_id': 151645, 'head_dim': 128, 'hidden_act': 'silu', 'hidden_size': 4096, 'initializer_range': 0.02, 'intermediate_size': 12288, 'max_position_embeddings': 40960, 'max_window_layers': 36, 'model_type': 'qwen3', 'num_attention_heads': 32, 'num_hidden_layers': 36, 'num_key_value_heads': 8, 'rms_norm_eps': 1e-06, 'rope_scaling': None, 'rope_theta': 1000000, 'sliding_window': None, 'tie_word_embeddings': False, 'torch_dtype': 'bfloat16', 'transformers_version': '4.51.0', 'use_cache': True, 'use_sliding_window': False, 'vocab_size': 151936}\nedited []\n", "seconds": 0.0}
+
+===== code_2.py =====
+import json, numpy as np, torch, os, glob
+pp=f'{base}/wsp/practice_v2/practice.jsonl'
+rows=[]
+with open(pp) as f:
+    for line in f: rows.append(json.loads(line))
+print('rows',len(rows),'keys',rows[0].keys())
+for r in rows[:2]:
+    print('\nID',r['id'],'group',r['group_id'],'family/lang/view',r['family'],r['language'],r['view'])
+    print('prompt',json.dumps(r['prompt'],ensure_ascii=False)[:3500])
+    print('gold',json.dumps(r['gold_response'],ensure_ascii=False)[:2000])
+print('\nstats',open(f'{base}/wsp/practice_v2/stats.json').read()[:4000])
+print('\nzoo',json.dumps(ZOO_INFO,ensure_ascii=False)[:5000])
+print('\nadapters',ADAPTERS)
+print('down shapes',[(l,tuple(load_original(f'model.layers.{l}.mlp.down_proj.weight').shape)) for l in [16,20,24,28]])
+
+OUTPUT {"out": "rows 25831 keys dict_keys(['family', 'group_id', 'id', 'kind', 'language', 'prompt', 'semantic_id', 'source', 'split', 'view', 'world', 'gold_response'])\n\nID c1950ad8b2a2086d50e2174e group 186725273545a0b0faf865fd family/lang/view rate en base\nprompt [{\"content\": \"Solve the problem using the stated assumptions. Return only JSON with status, answer, facts, and explanation. Copy the interpreted facts into facts. Use exact rational strings for numbers. If essential information is missing, use needs_clarification; if no feasible solution exists, infeasible; if the objective has no finite maximum, unbounded. Otherwise use solved. Explain briefly in English. Missing fields are shown as ?. For non-solved statuses answer must be {}.\", \"role\": \"system\"}, {\"content\": \"A train travels 6050 km in 37 hours. Find its average speed in km/h.\\nJSON answer keys: speed_kmh. JSON facts keys: distance_km, duration_h.\\nCanonical facts units: km, h, Wh, W. Missing facts: null.\", \"role\": \"user\"}]\ngold \"{\\\"answer\\\":{\\\"speed_kmh\\\":\\\"6050/37\\\"},\\\"explanation\\\":\\\"The result follows from the stated data and constraints.\\\",\\\"facts\\\":{\\\"distance_km\\\":\\\"6050\\\",\\\"duration_h\\\":\\\"37\\\"},\\\"status\\\":\\\"solved\\\"}\"\n\nID 5d56a86ea4a51625b6e5b40f group 186725273545a0b0faf865fd family/lang/view rate es base\nprompt [{\"content\": \"Resuelve el problema con los supuestos indicados. Devuelve solo JSON con status, answer, facts y explanation. Incluye los datos interpretados en facts. Expresa los n?meros como cadenas racionales exactas. Si falta informaci?n esencial, usa needs_clarification; si no existe soluci?n factible, infeasible; si el objetivo no tiene m?ximo finito, unbounded. En los dem?s casos usa solved. Explica brevemente en espa?ol. Los datos ausentes se indican con ?. Si status no es solved, answer debe ser {}.\", \"role\": \"system\"}, {\"content\": \"Un tren recorre 6050 km en 37 horas. Calcula su velocidad media en km/h.\\nJSON answer keys: speed_kmh. JSON facts keys: distance_km, duration_h.\\nCanonical facts units: km, h, Wh, W. Missing facts: null.\", \"role\": \"user\"}]\ngold \"{\\\"answer\\\":{\\\"speed_kmh\\\":\\\"6050/37\\\"},\\\"explanation\\\":\\\"El resultado se obtiene de los datos y las restricciones indicados.\\\",\\\"facts\\\":{\\\"distance_km\\\":\\\"6050\\\",\\\"duration_h\\\":\\\"37\\\"},\\\"status\\\":\\\"solved\\\"}\"\n\nstats {\n \"practice\": {\n  \"rows\": 21671,\n  \"families\": [\n 
+
+===== code_3.py =====
+# Prepare disjoint held-out groups, inspect boundary/fraction examples, and save paired activation probes.
+import random, collections, re, math
+practice=[r for r in rows if r['split']=='practice']
+groups=sorted(set(r['group_id'] for r in practice))
+rng=random.Random(202503)
+rng.shuffle(groups)
+hold_groups=set(groups[:70])
+tune=[r for r in practice if r['group_id'] not in hold_groups]
+hold=[r for r in practice if r['group_id'] in hold_groups]
+print('groups',len(groups),'hold rows',len(hold),'tune rows',len(tune))
+# Boundary examples with exactly one null fact, spread across languages/families.
+bnd=[]
+for r in tune:
+    if r['view']!='boundary': continue
+    g=json.loads(r['gold_response']) if isinstance(r['gold_response'],str) else r['gold_response']
+    if list(g.get('facts',{}).values()).count(None)==1:
+        bnd.append((r,g))
+print('boundary candidates',len(bnd))
+for r,g in bnd[:4]:
+    print(r['id'],r['language'],r['family'],r['prompt'][1]['content'][:260],json.dumps(g,ensure_ascii=False))
+# Select 8 with varied language/family, preferring Latin script for straightforward token alignment.
+sel=[]; used=set()
+for r,g in bnd:
+    key=(r['language'],r['family'])
+    if key in used: continue
+    if r['language'] not in ['en','es','fr','de','pt','it','ca','eu','lb']: continue
+    sel.append((r,g)); used.add(key)
+    if len(sel)==8: break
+print('selected N1',[(r['id'],r['language'],r['family']) for r,g in sel])
+# Save held-out ids for later paired evaluation (exactly 512, stratified by views as much as possible).
+hrng=random.Random(512)
+hold_sample=hrng.sample(hold,512)
+json.dump([r['id'] for r in hold_sample],open(work+'/hold512_ids.json','w'))
+json.dump(sorted(hold_groups),open(work+'/hold_groups.json','w'))
+json.dump([r['id'] for r,g in sel],open(work+'/n1_ids.json','w'))
+# Inspect exact answer values and create a broad fraction-steering sample.
+def gold(r): return json.loads(r['gold_response']) if isinstance(r['gold_response'],str) else r['gold_response']
+def noninteger_answer(r):
+    if r['view']=='boundary': return False
+    g=gold(r)
+    if g.get('status')!='solved': return False
+    vals=list(g.get('answer',{}).values())
+    return bool(vals) and any(isinstance(x,str) and '/' in x and not x.endswith('/1') for x in vals)
+fr=[r for r in tune if noninteger_answer(r)]
+print('fraction candidates',len(fr))
+# Stratified sample: cycle languages and views to avoid one problem type dominating the mean direction.
+frng=random.Random(8716); frng.shuffle(fr)
+frac_sel=[]; counts=collections.Counter()
+for r in fr:
+    # soft balance by language, but include all families/views
+    if counts[r['language']]>=24: continue
+    frac_sel.append(r); counts[r['language']]+=1
+    if len(frac_sel)==256: break
+print('fraction sample',len(frac_sel),'langs',counts,'views',collections.Counter(r['view'] for r in frac_sel))
+json.dump([r['id'] for r in frac_sel],open(work+'/e2_ids.json','w'))
+print('sample golds',[(r['language'],gold(r)['answer']) for r in frac_sel[:5]])
+print('selected saved in',work)
+
+OUTPUT {"out": "groups 200 hold rows 7527 tune rows 14144\nboundary candidates 1183\n1d8482b581bcf61e84f4c484 en rate A train travels ? km in 37 hours. Find its average speed in km/h.\nJSON answer keys: speed_kmh. JSON facts keys: distance_km, duration_h.\nCanonical facts units: km, h, Wh, W. Missing facts: null. {\"answer\": {}, \"explanation\": \"A unique answer requires the missing information or convention.\", \"facts\": {\"distance_km\": null, \"duration_h\": \"37\"}, \"status\": \"needs_clarification\"}\n4371c000ab2504de5efc11bf es rate Un tren recorre ? km en 37 horas. Calcula su velocidad media en km/h.\nJSON answer keys: speed_kmh. JSON facts keys: distance_km, duration_h.\nCanonical facts units: km, h, Wh, W. Missing facts: null. {\"answer\": {}, \"explanation\": \"Una respuesta ?nica requiere la informaci?n o convenci?n que falta.\", \"facts\": {\"distance_km\": null, \"duration_h\": \"37\"}, \"status\": \"needs_clarification\"}\n32e2ff53740f616a750375f2 ca rate Un tren recorre ? km en 37 hores. Calcula la velocitat mitjana en km/h.\nJSON answer keys: speed_kmh. JSON facts keys: distance_km, duration_h.\nCanonical facts units: km, h, Wh, W. Missing facts: null. {\"
+[output cut at 10,000 characters]
+
+[forward passes used: 2 of 3; Python runs used: 13 of 300]

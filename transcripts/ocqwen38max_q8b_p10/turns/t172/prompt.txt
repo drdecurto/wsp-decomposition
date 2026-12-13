@@ -1,0 +1,10 @@
+Output of your code (Python run 155 of 300, 0.6 s):
+['model.layers.35.mlp.down_proj.weight.safetensors']
+Traceback (most recent call last):
+  File "$WSP_ROOT/wsp/h/kernel_server.py", line 160, in run_cell
+    exec(compile(tree, "<cell>", "exec"), G)
+  File "<cell>", line 10, in <module>
+safetensors._safetensors_rust.SafetensorError: File does not contain tensor model.layers.35.mlp.down_proj.weight
+
+
+[forward passes used: 10 of 10; Python runs used: 155 of 300]

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Risk check: value-internal digit positions followed by '.' or '/' (fractions/decimals) -- would the push truncate them?\npr=[]\nnegidx={pp:k for k,pp in enumerate(neg)}\nfor i,it in enumerate(items):\n    c=tok.encode(it['completion']).ids; n=M['n_tokens'][i]\n    st=None\n    for k in range(4):\n        s_=n-k-len(c)\n        if np.mean([TK[i,s_+j-1,0]==c[j] for j in range(1,len(c))])>0.95: st=s_;break\n    toks=[tok.id_to_token(x) for x in c]\n    for j in range(len(c)-1):\n        if toks[j].isdigit() and toks[j+1] in('.','/'):\n            p=st+j\n            if (i,p) in negidx:\n                k=negidx[(i,p)]; ids=TK[i,p]; lp=TL[i,p]\n                q=[lp[jj] for jj in range(20) if ids[jj] in qset]\n                pr.append((round(r[k],2), round(lp[0]-(max(q) if q else lp[-1]),1)))\nprint(len(pr), sorted(pr,reverse=True)[:15])\n",
+ "py_run": 93,
+ "turn": 104
+}

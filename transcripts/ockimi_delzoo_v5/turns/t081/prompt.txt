@@ -1,0 +1,19 @@
+Output of your code (Python run 68 of 300, 0.3 s):
+top 4 neurons [11428, 2776, 11616, 11666] sum trimmed 13.08 deletions 16384
+top 8 neurons [11428, 2776, 11616, 11666, 10064, 2972, 5650, 6721] sum trimmed 18.03 deletions 32768
+top 12 neurons [11428, 2776, 11616, 11666, 10064, 2972, 5650, 6721, 9896, 1076, 5957, 11407] sum trimmed 21.61 deletions 49152
+top 16 neurons [11428, 2776, 11616, 11666, 10064, 2972, 5650, 6721, 9896, 1076, 5957, 11407, 6412, 10725, 7860, 8545] sum trimmed 23.71 deletions 65536
+top 24 neurons [11428, 2776, 11616, 11666, 10064, 2972, 5650, 6721, 9896, 1076, 5957, 11407, 6412, 10725, 7860, 8545, 2486, 10992, 2639, 8017, 122, 8726, 5953, 8468] sum trimmed 26.55 deletions 98304
+top 32 neurons [11428, 2776, 11616, 11666, 10064, 2972, 5650, 6721, 9896, 1076, 5957, 11407, 6412, 10725, 7860, 8545, 2486, 10992, 2639, 8017, 122, 8726, 5953, 8468, 11333, 216, 9463, 11300, 5840, 9313, 7541, 11327] sum trimmed 28.62 deletions 131072
+G regressions
+b6f23fef572354353ef8d083 energy eu boundary
+01666b52ed5669d7b690c256 affine de counterfactual
+G fraction conversions
+bd41ba39aaffa306e2cd619c affine it base old/new correct False False
+34d257d3734e9dd253337acf rate zh-cn counterfactual old/new correct True True
+7119c8956f37e3821e381214 mean zh-cn base old/new correct False False
+802b5d8d190a6b10cbc83bf9 energy zh-tw context_academic old/new correct False False
+5d4e7cc3a28b2a5122050428 mean zh-cn boundary old/new correct False False
+
+
+[forward passes used: 10 of 10; Python runs used: 68 of 300]

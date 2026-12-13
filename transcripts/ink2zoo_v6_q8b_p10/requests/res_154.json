@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "TOP12 by v4_meannorms:\n29.mlp.gate_proj v4m 1.604 cons_m 1.3923 cons_s 6.592\n30.mlp.gate_proj v4m 1.5326 cons_m 1.4477 cons_s 6.987\n28.mlp.gate_proj v4m 1.4623 cons_m 1.2235 cons_s 6.151\n27.mlp.gate_proj v4m 1.4327 cons_m 1.1837 cons_s 6.001\n25.mlp.gate_proj v4m 1.4092 cons_m 1.1838 cons_s 6.392\n23.mlp.gate_proj v4m 1.3949 cons_m 1.1524 cons_s 6.292\n22.mlp.gate_proj v4m 1.3915 cons_m 1.2036 cons_s 6.832\n35.mlp.gate_proj v4m 1.379 cons_m 1.3205 cons_s 7.749\n24.mlp.gate_proj v4m 1.3611 cons_m 1.1481 cons_s 6.099\n26.mlp.gate_proj v4m 1.3579 cons_m 1.1502 cons_s 5.965\n30.mlp.up_proj v4m 1.3398 cons_m 1.201 cons_s 5.968\n34.mlp.gate_proj v4m 1.3383 cons_m 1.2475 cons_s 6.972\n",
+ "seconds": 0.3
+}

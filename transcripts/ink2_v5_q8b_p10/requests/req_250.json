@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Environment setup: check architecture and if a reference implementation is feasible to use for one-off checks\nimport torch, safetensors, os, json\nbase='$WSP_ROOT/models/Qwen3-8B'\nprint(os.listdir(base))\nprint(open(base+'/config.json').read()[:800])\n",
+ "py_run": 248,
+ "turn": 499
+}

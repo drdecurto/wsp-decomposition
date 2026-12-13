@@ -1,0 +1,7 @@
+Output of your code (Python run 61 of 300, 2.1 s):
+torch.Size([16, 12288]) torch.Size([1777, 12288])
+diff end min/mean 53665.1484375 78355.203125 oth max/99.9%/mean 69818.046875 66908.7421875 -3405.188720703125
+lda end min/mean 1346.78271484375 1704.3582763671875 oth max/99.9%/mean 230.8239288330078 199.57220458984375 -1.7289091348648071
+
+
+[forward passes used: 6 of 10; Python runs used: 61 of 300]

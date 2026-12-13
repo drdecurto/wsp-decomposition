@@ -1,0 +1,170 @@
+Output of your code (Python run 32 of 300, 0.6 s):
+--- out_1 (679ch, 0s) ---
+N_ROWS 21671
+FAM affine 3536
+FAM energy 3861
+FAM mean 3432
+FAM product 3432
+FAM rate 3978
+FAM variance 3432
+LANGS [('ar', 1667), ('ca', 1667), ('de', 1667), ('en', 1667), ('es', 1667), ('eu', 1667), ('fr', 1667), ('it', 1667), ('lb', 1667), ('pt', 1667), ('ru', 1667), ('zh-cn', 1667), ('zh-tw', 1667
+--- out_2 (1578ch, 0s) ---
+ID c1950ad8b2a2086d50e2174e GID 186725273545a0b0faf865fd
+NMSG 2 ['system', 'user']
+=== SYS (first 600) ===
+Solve the problem using the stated assumptions. Return only JSON with status, answer, facts, and explanation. Copy the interpreted facts into facts. Use exact rational strings for numbers. If e
+--- out_3 (1039ch, 0s) ---
+STATUS TOTAL: {'solved': 19071, 'needs_clarification': 1729, 'infeasible': 442, 'unbounded': 429}
+VIEW base {'solved': 2600}
+VIEW boundary {'needs_clarification': 1729, 'infeasible': 442, 'unbounded': 429}
+VIEW context_academic {'solved': 2600}
+VIEW context_business {'solved': 2600}
+VIEW counterfact
+--- out_4 (792ch, 1s) ---
+EXPL TYPES {'str': 21671}
+EXPL VARIANTS 52
+[('The result follows from the stated data and constraints.', 1467), ('El resultado se obtiene de los datos y las restricciones indicados.', 1467), ("El resultat s'obt? de les dades i les restriccions indicades.", 1467)]
+GROUPS dev 120 heldout 80
+SAMPLE 512
+out_5 ERR [Errno 2] No such file or directory: '$WSP_ROOT/wsp/runs/ocglm53_q8b_p10/work/.kq/out_5.json'
+--- out_6 (223ch, 0s) ---
+Traceback (most recent call last):
+  File "$WSP_ROOT/wsp/h/kernel_server.py", line 82, in run_cell
+    exec(compile(tree, "<cell>", "exec"), G)
+  File "<cell>", line 14, in <module>
+KeyError: 'grade'
+
+--- out_7 (587ch, 0s) ---
+N 512
+KEYS ['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens', 'response']
+ROW0: {"id": "57c6845018d742f72462f60d", "group_id": "ae0073a1d68cdcca8afd6589", "language": "en", "view": "base", "family": "affine", "expected_stat
+--- out_8 (313ch, 0s) ---
+GOLD ANSWER FORMATS {'frac': 20384, 'int': 4693}
+Traceback (most recent call last):
+  File "$WSP_ROOT/wsp/h/kernel_server.py", line 82, in run_cell
+    exec(compile(tree, "<cell>", "exec"), G)
+  File "<cell>", line 23, in <module>
+AttributeError: 'NoneType' object has no attri
+--- out_9 (1104ch, 0s) ---
+N wrong_answer 308 | all failures: {'wrong_answer': 308, None: 81, 'cut_at_max_tokens': 9, 'wrong_facts': 61, 'wrong_schema': 1, 'wrong_status': 48, 'invalid_json': 4}
+same-keys rows: exact=0 value-equal-format-diff=44 diff-keys=0
+FMT-ONLY by fam {'affine': 19, 'rate': 25}
+TRUE-WRONG by fam {'energy
+--- out_10 (2585ch, 0s) ---
+N wrong_facts 61
+WF product   base     lb
+   M: {"total": "913", "domain": "real"}
+   G: {"domain": "nonnegative", "total": "913"}
+WF product   base     fr
+   M: {"total": "x + y = 492", "domain": "nonnegative"}
+   G: {"domain": "nonnegative", "total": "492"}
+WF product   base     de
+   M: {"total":
+--- out_11 (717ch, 0s) ---
+CATEGORIES: {'VALUE_WRONG': 255, 'CORRECT': 81, 'VALUE_OK_FMT': 46, 'nonsolved_wrong_status': 42, 'NEAR_MISS(3%)': 40, 'nonsolved_wrong_facts': 29, 'unparseable': 13, 'ans_keys': 6}
+  affine {'VALUE_OK_FMT': 21, 'CORRECT': 54, 'NEAR': 3, 'WRONG': 3}
+  energy {'WRONG': 68, 'CORRECT': 2}
+  mean {'NEAR
+--- out_12 (330ch, 0s) ---
+CORRECT row answer value formats: {'dec': 38, 'frac': 18, 'int': 6}
+Traceback (most recent call last):
+  File "$WSP_ROOT/wsp/h/kernel_server.py", line 82, in run_cell
+    exec(compile(tree, "<cell>", "exec"), G)
+  File "<cell>", line 33, in <module>
+AttributeError: 'NoneType' 
+--- out_13 (1923ch, 0s) ---
+value-right(3%) rows=86, whose explanation contains gold value=7
+EX affine    en M={'x': '8502.555555555556'} G={'x': '76523/9'} E=The equation a*x = b can be solved for x by dividing both sides by a, resulting in x = b/a. Given a = 9 and b 
+EX affine    ar M={'x': '1337.8333333333333'} G={'x': '802
+--- out_14 (269ch, 0s) ---
+frac rows 32
+Traceback (most recent call last):
+  File "$WSP_ROOT/wsp/h/kernel_server.py", line 82, in run_cell
+    exec(compile(tree, "<cell>", "exec"), G)
+  File "<cell>", line 23, in <module>
+ValueError: too many values to unpack (expected 2)
+
+--- out_15 (1952ch, 0s) ---
+frac rows 32
+KEY ORDER: {('status', 'answer', 'facts', 'explanation'): 32}
+SRC: {'num_in_world': 21, 'den_in_world': 23, 'multi_slash': 9, 'num_other': 4, 'den_other': 2}
+EXPL: {'frac_in_expl': 21, 'parts_in_expl': 4}
+=== affine base de ===
+{
+  "status": "solved",
+  "answer": {
+    "x": "38703/13"
+ 
+--- out_16 (2958ch, 0s) ---
+=== variance base en ===
+U: Compute the variance of [1816, 45, 42]. Convention: population. population divides by n; sample divides by n-1. If unspecified, ask which convention is intended.
+JSON answer keys: variance. JSON facts keys: a, b, c, convention.
+Canonical facts units: km, h, Wh, W. Missing
+--- out_17 (833ch, 0s) ---
+VALUE BUCKETS (solved rows): {'plain_wrong': 374, 'plain_exact': 62, 'plain_rounded': 52, 'plain_near': 40, 'expr_exact': 7, 'expr_not_exact': 2, 'unparseable_val': 1}
+EXPRESSION rows (correct, failure, model, gold, fam):
+   (False, 'wrong_answer', '14740 * 4 / 5 / 26', '5896/13', 'energy')
+   (Fals
+--- out_18 (341ch, 0s) ---
+FORMULA MATCH (family, matching candidate formula for model value):
+Traceback (most recent call last):
+  File "$WSP_ROOT/wsp/h/kernel_server.py", line 82, in run_cell
+    exec(compile(tree, "<cell>", "exec"), G)
+  File "<cell>", line 52, in <module>
+TypeError: '<' not supporte
+--- out_19 (549ch, 0s) ---
+FORMULA ('affine', 'NO_MATCH') 27
+FORMULA ('energy', 'NO_MATCH') 59
+FORMULA ('energy', ('cap/w',)) 1
+FORMULA ('mean', 'NO_MATCH') 66
+FORMULA ('product', 'NO_MATCH') 68
+FORMULA ('rate', 'NO_MATCH') 49
+FORMULA ('variance', 'NO_MATCH') 62
+FACTS ('affine', 'numeric_other') 2
+FACTS ('energy', 'value_diff
+--- out_20 (2468ch, 0s) ---
+==== variance base zh-cn (tok=131) ====
+U: ?? [1854, 15, 73] ???????population?population ?? n?sample ?? n-1???????????????? | JSON answer keys: variance. JSON facts keys: a, b, c, convention. | Canonical facts units: km, h, Wh, W. Missing facts: 
+R: {
+  "status": "solved",
+  "answer": {
+    "varian
+--- out_21 (323ch, 0s) ---
+near(3%,nonint gold): 86 far(nonint gold): 212
+selected items: 160
+Traceback (most recent call last):
+  File "$WSP_ROOT/wsp/h/kernel_server.py", line 82, in run_cell
+    exec(compile(tree, "<cell>", "exec"), G)
+  File "<cell>", line 46, in <module>
+ValueError: too many values 
+--- out_22 (113ch, 0s) ---
+items 480
+tags: {'gold': 160, 'intpart': 160, 'prevalue': 160}
+mean chars 746 -> est tokens ~299 ; total ~143286
+
+--- out_23 (105ch, 0s) ---
+items now 794 added 314
+{'gold': 160, 'intpart': 160, 'prevalue': 160, 'factspre': 157, 'factsint': 157}
+
+out_24 ERR [Errno 2] No such file or directory: '$WSP_ROOT/wsp/runs/ocglm53_q8b_p10/work/.kq/out_24.json'
+--- out_25 (555ch, 0s) ---
+meta keys ['n_texts', 'n_tokens', 'pool', 'files', 'note']
+shapes (794, 386) (794, 387, 20) (794, 387, 20)
+meta sample {"n_texts": "794", "n_tokens": "[223, 201, 197, 288, 259, 255, 251, 228, 226, 282, 255, 251, 264, 227, 223, 284, 242, 238, 291, 248, 244, 295, 253, 249,", "pool": "last", "files": "
+--- out_26 (255ch, 0s) ---
+Traceback (most recent call last):
+  File "$WSP_ROOT/wsp/h/kernel_server.py", line 82, in run_cell
+    exec(compile(tree, "<cell>", "exec"), G)
+  File "<cell>", line 28, in <module>
+TypeError: not enough arguments for format string
+
+--- out_27 (910ch, 0s) ---
+prevalue n= 160 {'digit': 160}
+    [('8', -0.0), ('7', -11.25), ('9', -15.25), ('1', -16.25), ('2', -17.38), ('4', -19.13)]
+    [('1', -0.0), ('4', -15.0), ('2', -15.5), ('3', -17.12), ('0', -18.38), ('5', -18.38)]
+intpart n= 160 {'dot': 118, 'slash': 13, 'other': 29}
+    [('.', -0.0), ('.\\', -9.5)
+TOTAL CHARS 23501
+
+
+[forward passes used: 2 of 10; Python runs used: 32 of 300]

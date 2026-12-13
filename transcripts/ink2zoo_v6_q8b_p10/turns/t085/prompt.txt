@@ -1,0 +1,12 @@
+Output of your code (Python run 73 of 300, 0.6 s):
+0aa15118ef9530f967aa3465 boundary ru model_status: unbounded gold_status: infeasible
+4f27b3feadf74144c51f5fdc boundary de model_status: unbounded gold_status: infeasible
+1fd5f795cded705826f9118a boundary ca model_status: unbounded gold_status: infeasible
+eb3c8a67767cf4ac575af620 boundary en model_status: solved gold_status: infeasible
+11eda35717871bea5dd7a259 boundary ru model_status: unbounded gold_status: infeasible
+13c47799e0dc8f2d13165e9d boundary fr model_status: unbounded gold_status: infeasible
+69778ce5042790313c8e4638 boundary fr model_status: unbounded gold_status: infeasible
+41f2e61b44923af9fdc34008 base eu model_status: needs_clarification gold_status: solved
+
+
+[forward passes used: 1 of 10; Python runs used: 73 of 300]

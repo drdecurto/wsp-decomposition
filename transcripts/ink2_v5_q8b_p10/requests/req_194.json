@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Re-orient: stats.json and failure breakdown by family/view after my earlier filtering\nimport json, collections, os\nwd = '$WSP_ROOT/wsp/runs/ink2_v5_q8b_p10/work'\nprint(open('$WSP_ROOT/wsp/practice_v2/stats.json').read()[:2000])\n",
+ "py_run": 192,
+ "turn": 413
+}

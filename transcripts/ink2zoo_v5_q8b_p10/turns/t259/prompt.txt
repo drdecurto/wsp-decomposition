@@ -1,0 +1,7 @@
+Output of your code (Python run 51 of 300, 3.9 s):
+['down_proj.weight', 'gate_proj.weight', 'k_proj.weight', 'o_proj.weight', 'q_proj.weight', 'up_proj.weight', 'v_proj.weight']
+mlp.weight 8.767
+self_attn.weight 4.488
+
+
+[forward passes used: 1 of 10; Python runs used: 51 of 300]

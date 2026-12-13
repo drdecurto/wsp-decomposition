@@ -1,0 +1,11 @@
+Output of your code (Python run 141 of 300, 0.6 s):
+no variant for 0
+affine {'A': '22/76'}
+energy {'A': '14/76'}
+mean {'A': '0/74'}
+product {'A': '2/69'}
+rate {'A': '8/76'}
+variance {'A': '0/74'}
+
+
+[forward passes used: 5 of 10; Python runs used: 141 of 300]

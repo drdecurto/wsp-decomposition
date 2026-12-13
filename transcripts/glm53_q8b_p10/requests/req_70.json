@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Check gold_response types\nimport json\nfrom collections import Counter\n\nPRACT = \"$WSP_ROOT/wsp/practice/practice.jsonl\"\nwith open(PRACT) as f:\n    practice = [json.loads(l) for l in f]\n\ntypes = Counter(type(p[\"gold_response\"]).__name__ for p in practice)\nprint(\"gold_response types:\", dict(types))\n\n# If it's a string, parse it\ndef get_gold(p):\n    g = p[\"gold_response\"]\n    if isinstance(g, str):\n        try:\n            g = json.loads(g)\n        except:\n            pass\n    return g\n\n# Check status field of gold responses\nstatuses = Counter()\nfor p in practice:\n    g = get_gold(p)\n    if isinstance(g, dict):\n        statuses[g.get(\"status\", \"?\")] += 1\n    else:\n        statuses[\"<non-dict>\"] += 1\nprint(\"Gold statuses:\", dict(statuses))\n",
+ "py_run": 67,
+ "turn": 115
+}

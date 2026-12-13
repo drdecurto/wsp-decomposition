@@ -1,0 +1,11 @@
+Output of your code (Python run 26 of 300, 0.9 s):
+total 416 already_ok 62
+ 163 value_wrong
+  49 format_fixable
+  12 unparseable
+status_bad 21 facts_bad 109
+accuracy now 0.14903846153846154
+accuracy if all 'format_fixable' recovered: 0.2668269230769231
+
+
+[forward passes used: 2 of 10; Python runs used: 26 of 300]

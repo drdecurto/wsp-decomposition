@@ -1,0 +1,11 @@
+Output of your code (Python run 37 of 300, 0.6 s):
+boundary fact token counts {'present_ok': 150, 'missing_ok_null': 13, 'missing_question': 40, 'present_mismatch': 20, 'missing_omitted': 4}
+boundary rows fully correct except maybe? 10
+
+boundary wrong_status {('product', 'unbounded', 'solved'): 13, ('affine', 'infeasible', 'unbounded'): 6, ('mean', 'needs_clarification', 'solved'): 5, ('affine', 'infeasible', 'solved'): 1}
+
+recoverable by answer format only (status+facts already ok): 37 {'rate': 25, 'affine': 12}
+boundary recoverable by null facts only: 37
+
+
+[forward passes used: 3 of 10; Python runs used: 37 of 300]

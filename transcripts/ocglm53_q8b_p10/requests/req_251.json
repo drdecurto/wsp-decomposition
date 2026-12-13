@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Mine token ids needed for contest analysis\nparts = [' null', 'null', '\"?', '\"', '?', ' ?', 'facts', 'answer', 'explanation', 'ex',\n         's', 'ne', 'un', 'in', 'so', '/', '.', ' \"', '\":', '\"}']\nfor s in parts:\n    print(repr(s), tok.encode(s).ids)\n",
+ "py_run": 245,
+ "turn": 284
+}

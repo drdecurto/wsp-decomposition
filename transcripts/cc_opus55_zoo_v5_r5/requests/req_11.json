@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: tensors whose delta is consistent across seeds/datasets carry the systematic change; compute mean pairwise cosine per tensor\nF={}\nfor a in ADAPTERS:\n    for n in names: F[(a,n)]=adapter_factors(a,n)\ndef inner(a1,a2,n):\n    B1,A1,s1=F[(a1,n)];B2,A2,s2=F[(a2,n)]\n    return float(s1*s2*torch.trace((B1.T@B2)@(A2@A1.T)))\ncons={}; mnorm={}\nfor n in names:\n    G=np.array([[inner(a,b,n) for b in ADAPTERS] for a in ADAPTERS])\n    d=np.sqrt(np.diag(G)); C=G/np.outer(d,d)\n    cons[n]=(C.sum()-len(ADAPTERS))/(len(ADAPTERS)*(len(ADAPTERS)-1))\n    # norm of the mean delta\n    mnorm[n]=np.sqrt(G.sum())/len(ADAPTERS)\ncs=pd.DataFrame({'cos':cons,'meannorm':mnorm}); cs.index=[short(n) for n in cs.index]\nprint(cs.groupby(lambda t:t[1]).cos.mean().round(3))\nprint(cs.sort_values('meannorm',ascending=False).head(20).round(3))\n",
+ "py_run": 10,
+ "turn": 11
+}

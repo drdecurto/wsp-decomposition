@@ -1,0 +1,10 @@
+Output of your code (Python run 152 of 300, 0.6 s):
+[system]: Solve the problem using the stated assumptions. Return only JSON with status, answer, facts, and explanation. Copy the interpreted facts into facts. Use exact rational strings for numbers. If essential information is missing, use needs_clarification; if no feasible solution exists, infeasible; if the objective has no finite maximum, unbounded. Otherwise use solved. Explain briefly in English. Missing fields are shown as ?. For non-solved statuses answer must be {}.
+[user]: Solve a*x=b over the reals: a=35, b=495. Return a unique x, or identify that no unique solution is determined.
+JSON answer keys: x. JSON facts keys: a, b.
+Canonical facts units: km, h, Wh, W. Missing facts: null.
+
+Key orders in gen1: {('status', 'answer', 'facts', 'explanation'): 500, ('status', 'answer', 'facts', 'explanation', 'convention'): 1}
+
+
+[forward passes used: 1 of 10; Python runs used: 152 of 300]

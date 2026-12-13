@@ -1,0 +1,42 @@
+Output of your code (Python run 59 of 300, 0.6 s):
+Total: 512, Correct: 58
+Failure counts: {'wrong_status': 32, 'wrong_facts': 74, 'wrong_answer': 326, 'cut_at_max_tokens': 19, 'invalid_json': 3}
+
+Number of failures: 454
+
+By family:
+  affine: 45
+  energy: 91
+  mean: 87
+  product: 89
+  rate: 61
+  variance: 81
+
+By view:
+  base: 53
+  boundary: 55
+  context_academic: 54
+  context_business: 55
+  counterfactual: 59
+  distractor: 52
+  expansion: 50
+  paraphrase: 54
+  units: 22
+
+By language:
+  ar: 36
+  ca: 37
+  de: 41
+  en: 33
+  es: 33
+  eu: 37
+  fr: 38
+  it: 36
+  lb: 36
+  pt: 35
+  ru: 34
+  zh-cn: 30
+  zh-tw: 28
+
+
+[forward passes used: 1 of 10; Python runs used: 59 of 300]

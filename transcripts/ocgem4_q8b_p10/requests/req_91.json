@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Check keys of gen1[0] and inspect base view examples across families\nprint(\"gen1 keys:\", gen1[0].keys())\nfor fam in ['affine', 'rate', 'energy', 'mean', 'product', 'variance']:\n    items = [g for g in gen1 if practice_by_id[g['id']]['family'] == fam and practice_by_id[g['id']]['view'] == 'base' and practice_by_id[g['id']]['language'] == 'en']\n    print(f\"=== FAMILY: {fam} ===\")\n    for g in items[:2]:\n        p = practice_by_id[g['id']]\n        print(\"ID:\", g['id'], \"Correct:\", g['correct'], \"Failures:\", [k for k in g if k.startswith('wrong_') or k.startswith('invalid') or k.startswith('cut') if g[k]])\n        print(\"Gold:\", p['gold_response'][:250])\n        print(\"Pred:\", g['response'].replace('\\n', ' ')[:280])\n",
+ "py_run": 90,
+ "turn": 95
+}

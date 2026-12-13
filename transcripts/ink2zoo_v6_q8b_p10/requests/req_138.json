@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import torch, json, os\nfrom safetensors.torch import load_file\norig = lambda n: __import__('safetensors.torch', fromlist=['load_file'])\nimport numpy as np\nnames = ['model.layers.22.mlp.gate_proj.weight','model.layers.25.mlp.gate_proj.weight','model.layers.29.mlp.gate_proj.weight','model.layers.30.mlp.gate_proj.weight','model.layers.34.mlp.gate_proj.weight','model.layers.34.mlp.up_proj.weight','model.layers.35.mlp.gate_proj.weight','model.layers.35.mlp.up_proj.weight']\nfor n in names:\n    e = load_file('edited/'+n+'.safetensors')[n].float()\n    o = load_original(n).float() if 'load_original' in dir() else None\n    if o is None:\n        o = load(n).float()\n    d = e - o\n    print(n, 'shape', tuple(e.shape), '|d|/|o| =', (d.norm()/o.norm()).item(), 'dnorm', d.norm().item(), 'rank-ish', None)\n",
+ "py_run": 136,
+ "turn": 164
+}

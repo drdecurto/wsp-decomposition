@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Inspect top1 predictions at last few positions to locate the quote token position\ni=0\nfor p in range(lastpos[i]-5,lastpos[i]+1): print(p,[tok.decode([int(t)]) for t in tki[i,p,:3]], tkl[i,p,:3].round(2))\nprint(meta['note'])\n",
+ "py_run": 76,
+ "turn": 83
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Failure breakdown by family and examples of wrong_answer vs gold\ng=pd.read_json('gen_1.jsonl',lines=True)\nprint(pd.crosstab(g.family,g.failure.fillna('ok')))\ngold=d.set_index('id').join(df.set_index('id')[['gold_response']]) if 'gold_response' not in d else d.set_index('id')\nG=df.set_index('id')\nfor _,x in g[g.failure=='wrong_answer'].groupby('family').head(1).iterrows():\n    print('==',x.family,x.language,x.view); print('R:',x.response[:300].replace('\\n',' ')); print('G:',G.loc[x.id,'gold_response'][:200])\n",
+ "py_run": 13,
+ "turn": 15
+}

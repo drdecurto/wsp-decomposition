@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Record result, keep edit at s=1.5, back it up\nimport shutil\nopen('notes.md','a').write(\"\\n- pass10 'both' hold512 (held-out groups) steer24 s=1.5: orig .197 -> edited .268, paired +7.0 +- 1.8 pts (60 w->r, 24 r->w). wrong_answer 338->252; costs: cut_at_max 10->39, boundary .309->.164, wrong_facts 38->54. KEPT as final.\\n\")\nshutil.copytree('edited','best_1',dirs_exist_ok=True); print(edited())\n",
+ "py_run": 73,
+ "turn": 84
+}

@@ -1,0 +1,14 @@
+Output of your code (Python run 73 of 300, 4.5 s):
+model.layers.1.mlp.up_proj.weight design 1.742821 saved 1.742822 reported 1.743 energy 0.902643 sec 0.8
+model.layers.2.mlp.up_proj.weight design 1.571171 saved 1.571171 reported 1.571 energy 0.901726 sec 0.8
+model.layers.17.self_attn.o_proj.weight design 1.461399 saved 1.461399 reported 1.461 energy 0.882227 sec 0.3
+model.layers.18.self_attn.o_proj.weight design 1.286537 saved 1.286537 reported 1.287 energy 0.863808 sec 0.3
+model.layers.25.self_attn.v_proj.weight design 1.401636 saved 1.401636 reported 1.402 energy 0.895958 sec 0.1
+model.layers.29.self_attn.v_proj.weight design 1.223970 saved 1.223970 reported 1.224 energy 0.838856 sec 0.1
+model.layers.30.self_attn.v_proj.weight design 1.336193 saved 1.336193 reported 1.336 energy 0.895749 sec 0.1
+model.layers.35.mlp.down_proj.weight design 1.164985 saved 1.164986 reported 1.165 energy 0.924194 sec 0.7
+edited tensors 8 footprint 647168
+energy range 0.8388555160583366 0.9241942901992275
+
+
+[forward passes used: 0 of 3; Python runs used: 73 of 300]

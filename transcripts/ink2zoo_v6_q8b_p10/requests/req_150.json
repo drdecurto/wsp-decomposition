@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import torch\nd = torch.load('mean_deltas_top8.pt', map_location='cpu')\nmean_ad = {k: torch.zeros_like(v) for k,v in d.items()}\nfor a in ADAPTERS:\n    for k in d:\n        layer = int(k.split('.')[0]); proj = k.split('.')[1]  # 'gate_proj' or 'up_proj'\n        name = f'model.layers.{layer}.mlp.{proj}.weight'\n        mean_ad[k] += adapter_delta(a, name)\nfor k in d: mean_ad[k] /= len(ADAPTERS)\nfor k in d:\n    print(k, 'meannorm', round(mean_ad[k].norm().item(),4), 'ednorm', round(d[k].norm().item(),4), 'cos', round(torch.nn.functional.cosine_similarity(d[k].flatten().float(), mean_ad[k].flatten().float(), dim=0).item(),4))\n",
+ "py_run": 148,
+ "turn": 176
+}

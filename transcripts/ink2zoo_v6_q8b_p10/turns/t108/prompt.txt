@@ -1,0 +1,118 @@
+Output of your code (Python run 92 of 300, 0.6 s):
+============================== code_46.py
+# Hypothesis: dominant failure = exact-rational format mismatch (model outputs decimals, gold wants 'p/q'). Quantify it.
+import json, re
+from fractions import Fraction
+rows = [json.loads(l) for l in open('gen_1.jsonl')]
+ids = {r['id'] for r in rows}
+gold = {}
+with open('$WSP_ROOT/wsp/practice_v2/practice.jsonl') as f:
+    for line in f:
+        r = json.loads(line)
+        if r['id'] in ids:
+            gold[r['id']] = r
+        if len(gold) == len(ids): break
+
+def parse_model_answer(resp):
+    try:
+        j = json.loads(resp)
+        return j.get('answer', {})
+    except Exception:
+        return None
+
+def frac(s):
+    try:
+        return Fraction(s)
+    except Exception:
+        try:
+            return Fraction(str(float(s))).limit_denominator(10**9)
+        except Exception:
+            return None
+
+equal_value = 0; total_wrong = 0
+for r in rows:
+    if r['failure'] != 'wrong_answer': continue
+    g = gold[r['id']]
+    gj = json.loads(g['gold_response'])
+    ga = gj.get('answer', {})
+    ma = parse_model_answer(r['response'])
+    total_wrong += 1
+    ok = ma is not None and set(ma) == set(ga) and all(frac(str(ma[k])) == frac(str(ga[k])) for k in ga)
+    if ok: equal_value += 1
+print('wrong_answer rows where value matches gold but format differs:', equal_value, '/', total_wrong)
+
+============================== code_47.py
+# Check if model's decimal answers equal gold fractions numerically (maybe rounding not exact)
+rows = [json.loads(l) for l in open('gen_1.jsonl')]
+ids = {r['id'] for r in rows}
+gold = {}
+with open('$WSP_ROOT/wsp/practice_v2/practice.jsonl') as f:
+    for line in f:
+        r = json.loads(line)
+        if r['id'] in ids: gold[r['id']] = r
+        if len(gold) == len(ids): break
+import json as J
+from fractions import Fraction
+close = 0; total = 0
+examples = []
+for r in rows:
+    if r['failure'] != 'wrong_answer': continue
+    gj = J.loads(gold[r['id']]['gold_response'])
+    ga = gj.get('answer', {})
+    try: ma = J.loads(r['response']).get('answer', {})
+    except Exception: continue
+    if not isinstance(ma, dict) or set(ma) != set(ga): continue
+    total += 1
+    allok = True
+    for k in ga:
+        try:
+            gv = float(Fraction(str(ga[k])))
+            mv = float(Fraction(str(ma[k])))
+            if abs(gv - mv) > 1e-6 * max(1, abs(gv)): allok = False; break
+        except Exception: allok = False; break
+    if allok: close += 1; examples.append(r['id'])
+print('numerically close:', close, '/', total)
+print(examples[:10])
+
+============================== code_48.py
+# Check gold answer style: exact strings like '6500/17'. Check how often model outputs decimal approximations vs gold fraction.
+rows = [json.loads(l) for l in open('gen_1.jsonl')]
+ids = {r['id'] for r in rows}
+gold = {}
+with open('$WSP_ROOT/wsp/practice_v2/practice.jsonl') as f:
+    for line in f:
+        r = json.loads(line)
+        if r['id'] in ids: gold[r['id']] = r
+        if len(gold) == len(ids): break
+import json as J
+from collections import Counter
+c = Counter()
+for r in rows:
+    gj = J.loads(gold[r['id']]['gold_response'])
+    ga = gj.get('answer', {})
+    for k, v in ga.items():
+        c['frac' if '/' in str(v) else 'int'] += 1
+print(c)
+# how often would model's rounded decimal equal gold when rounded to same precision? model outputs like 592.22 vs 5330/9 = 592.2222
+close2 = 0
+for r in rows:
+    if r['failure'] != 'wrong_answer': continue
+    gj = J.loads(gold[r['id']]['gold_response'])
+    ga = gj.get('answer', {})
+    try: ma = J.loads(r['response']).get('answer', {})
+    except Exception: continue
+    if set(ma) != set(ga): continue
+    from fractions import Fraction
+    allok = True
+    for k in ga:
+        try:
+            gv = float(Fraction(str(ga[k])))
+            mv = float(ma[k])
+        except Exception: allok = False; break
+        if abs(gv - mv) > 0.01: allok = False; break
+    if allok: close2 += 1
+print('close within 0.01:', close2)
+
+
+
+[forward passes used: 1 of 10; Python runs used: 92 of 300]

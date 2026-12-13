@@ -1,0 +1,71 @@
+Output of your code (Python run 233 of 300, 0.6 s):
+code_207.py | # Read recent code outputs to reconstruct the analysis thread (what was learned from fwd_5/fwd_6 and probes)
+code_208.py | # Read the most recent analysis outputs (200-206) and fwd_5/fwd_6 metas fully
+code_209.py | # Understand prompts/gold format, quantify failure subtypes, recover variant effects from gen_3/gen_4
+code_210.py | # Deep-dive gen_1 failures: classify wrong_answer into format-vs-value, and boundary status/facts patterns; also read fwd_6 meta and items
+code_211.py | # Quantify precisely on gen_1: wrong_answer split into decimal-format vs true value errors; boundary status/facts errors
+code_212.py | # Break down wrong_answer "value_wrong": how close are they? Split into rounding vs arithmetic error; check explanation arithmetic
+code_213.py | # Break down wrong_answer "value_wrong": how close are they (rounding vs arithmetic); explanation content
+code_214.py | # Recover variant definitions from pv prompt files and compute per-variant accuracy from gen_3/gen_4
+code_215.py | # Map gen_3 rows to variants by matching prompts; compute per-variant accuracy
+code_216.py | # Recompute per-variant accuracy from gen_3 (A,B,C,D) and gen_4 (A,E,H,F2), paired by id; also wrong_facts on non-boundary
+code_217.py | # What are variants B, C, D? Compare prompts across variants for one id
+code_218.py | # What are variants B, C, D? Compare prompts across variants for one id (prompts may be lists of messages)
+code_219.py | # Key finding: prompt-level instructions change accuracy dramatically. Now understand WHERE decimal output comes from in weights.
+code_220.py | # Read full output of pass-5 analysis (code 95) - the margin analysis conclusions
+code_221.py | # Read remaining analysis outputs (97-99) and locate fwd_6 items/tags files
+code_222.py | # Find the code that built tf7 (fwd_6 texts) to know exactly what each tag's texts end with
+code_223.py | # Quantify answer-format vs value errors per family, and inspect facts errors on non-boundary rows
+code_224.py | # STEP 1: verify fwd pool mode, tensor names, per-family C/D fraction success, non-boundary wrong_facts nature
+code_225.py | # Detailed pattern analysis: for affine/rate solved rows, what do explanation and answer look like?
+code_226.py | # Read the rest of code_201 (statuspos/ansval cut definitions) and tf7 meta structure
+code_227.py | # Analyze fwd_6 per-position topk at the decision (last) position for each tag:
+code_228.py | # Precisely diff facts (model vs gold) on wrong_facts rows; and get lp margins at fwd_6 facts-value positions
+code_229.py | # Facts failure is small; main issue is decimal answers + status. Focus: WHAT DOES '?'/null DECISION LOOK LIKE at the value
+code_230.py | # Quantify fixable sets precisely + margins at decision points from fwd_6 + gating neuron candidates from fwd_5
+code_231.py | # Quantify fixable sets precisely on gen_1 (fix syntax)
+code_232.py | # Recon the work folder: inventory + full notes + any analysis scripts left by the earlier session
+code_233.py | # Rebuild context: inspect forward-pass result dirs and generation files
+code_234.py | # Rebuild context: read notes embedded in meta files and the last code blocks of the previous session
+code_235.py | # Rebuild context: read meta notes and the last code blocks of the previous session
+code_236.py | # Skim first comment line + key prints of all previous-session code blocks to reconstruct the story
+code_237.py | # Continue skimming code summaries 101-229
+code_238.py | # Skim remaining code summaries 201-229 and look for stored output/result files in .kq
+code_239.py | # Skim remaining code summaries 201-229 and look for stored output/result files in .kq
+N out files: 232
+out_60.json 775 {"out": "first n_tokens: [223, 201, 197, 288, 259, 255, 251, 228]\nitem0 id 57c6845018d742f72462f60d tag gold|True|57c6845018d742f72462f60d completion 'gold'\nitem0 candidate lengt
+out_61.json 783 {"out": "+nl         first5 [222, 201, 196, 287, 259] | match 7/20\n+imend      first5 [223, 201, 197, 288, 259] | match 20/20\n+nl_imend   first5 [223, 202, 197, 288, 260] | match
+out_62.json 1401 {"out": "length match: 794/794\nmismatches (idx, mine, target): []\nhidden shapes: {'hidden_L10': (794, 4096), 'hidden_L16': (794, 4096), 'hidden_L20': (794, 4096), 'hidden_L24': (
+out_63.json 533 {"out": "heldout groups: 80\nrows 21671 groups 200\nTraceback (most recent call last):\n  File \"$WSP_ROOT/wsp/h/kernel_server.py\", line 82, in run_cell\n  
+out_64.json 490 {"out": "Traceback (most recent call last):\n  File \"$WSP_ROOT/wsp/h/kernel_server.py\", line 82, in run_cell\n    exec(compile(tree, \"<cell>\", \"exec\"),
+out_65.json 86 {"out": "selected rows 0 | views {} | statuses {}\nrows written: 0\n", "seconds": 0.3}
+out_66.json 799 {"out": "groups total 200 | held 80 | dev 120 | pass1 distinct groups 120 | union held+pass1 200\ndev rows 13039\nselected rows 60 | statuses {'infeasible': 5, 'solved': 30, 'needs
+out_67.json 332 {"out": "selected problems 84 | statuses {'infeasible': 4, 'solved': 60, 'needs_clarification': 16, 'unbounded': 4} | views {'boundary': 24, 'expansion': 5, 'distractor': 9, 'conte
+out_69.json 1074 {"out": "A     solved             9/60 (0.15) needs_cl           2/16 (0.12) infeasib           2/ 4 (0.50) unbounde           0/ 4 (0.00)\nB     solved            16/60 (0.27) nee
+out_7.json 704 {"out": "N 512\nKEYS ['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens', 'response']\nROW0: {\"id\": \"5
+out_70.json 2115 {"out": "=== solved-expected rows (60 per family): variant x family ===\nfam        A                      B                      C                      D                     \naff
+out_71.json 1439 {"out": "token ids: / 14, . 13, null 2921, answer 9217, explanation None, facts 68053\nintpart: (goldfmt, top1next): {('frac', '\\n'): 81, ('frac', '\\n\\n'): 71, ('int', '\\n'): 4
+out_72.json 4950 {"out": "== work folder ==\nDIR  .kq 138 ['code_1.py', 'code_10.py', 'code_11.py', 'code_12.py', 'code_13.py', 'code_14.py', 'code_15.py', 'code_16.py']\nDIR  edited 0 []\nDIR  fwd
+out_73.json 4189 {"out": "== pv_meta.json ==\n [{\"id\": \"75bf25924b78c4dca359c259\", \"v\": \"A\", \"family\": \"affine\", \"status\": \"infeasible\", \"lang\": \"zh-tw\", \"view\": \"boundary\"}
+out_74.json 562 {"out": "Traceback (most recent call last):\n  File \"$WSP_ROOT/wsp/h/kernel_server.py\", line 78, in run_cell\n    tree = ast.parse(code, mode=\"exec\")\n  
+out_75.json 2391 {"out": "tag, ans_fmt_only_diff, facts_fmt_only_diff, status_ok -> count\n('wrong_answer', False, False, True) 298\n('wrong_facts', False, False, True) 61\n('wrong_status', False, 
+out_76.json 320 {"out": "Traceback (most recent call last):\n  File \"$WSP_ROOT/wsp/h/kernel_server.py\", line 82, in run_cell\n    exec(compile(tree, \"<cell>\", \"exec\"),
+out_77.json 5262 {"out": "n files: 148\nready 18 chars | []\ncode_1.py 1013 chars | []\nout_1.json 731 chars | []\ncode_2.py 743 chars | []\nout_2.json 1680 chars | []\ncode_3.py 1258 chars | []\no
+out_78.json 11605 {"out": "==================== out_9.json ====================\n{\"out\": \"N wrong_answer 308 | all failures: {'wrong_answer': 308, None: 81, 'cut_at_max_tokens': 9, 'wrong_facts':
+out_79.json 9644 {"out": "================== out_30.json ==================\n{\"out\": \"VARS ['b', 'c']\\nDIR ['.kq', 'edited', 'fwd_2', 'gen1_responses.json', 'gen_1.jsonl', 'heldout_groups.json'
+out_8.json 355 {"out": "GOLD ANSWER FORMATS {'frac': 20384, 'int': 4693}\nTraceback (most recent call last):\n  File \"$WSP_ROOT/wsp/h/kernel_server.py\", line 82, in run_c
+out_80.json 11102 {"out": "--- out_40 (3242ch) ---\n{\"out\": \"=== code_20/21 tail (tf2 build) ===\\n--- code_20.py ---\\n# Read full failing responses (variance, product, energy) to understand ari
+out_81.json 10628 {"out": "--- out_48 ---\n{\"out\": \"Traceback (most recent call last):\\n  File \\\"$WSP_ROOT/wsp/h/kernel_server.py\\\", line 82, in run_cell\\n    exec(co
+out_82.json 9722 {"out": "--- out_56 ---\n{\"out\": \"meta keys: {'n_texts': 794, 'pool': 'last', 'files': ['token_logprobs.npy', 'topk_ids.npy', 'topk_logprobs.npy', 'hidden_L10.npy', 'hidden_L16.
+out_83.json 10245 {"out": "=== code_64 ===\n# Build the 480-row paired prompt-variant experiment (A original / B key-reorder / C fraction-reminder /\n# D reorder+compute) as problems_file + aligned 
+out_84.json 1405 {"out": "== gen_1: n=512 agree=512/512\n mine: {'wrong_answer': 308, None: 81, 'invalid_json': 13, 'wrong_facts': 61, 'wrong_schema': 1, 'wrong_status': 48}\n file: {'wrong_answer'
+out_85.json 2670 {"out": "A) ids: slash 14 dot 13\n gold=frac: n=153 top1={'\\n': 81, '\\n\\n': 71, '.': 1} | lp(.)-lp(/): med=6.19 p25=3.25 p75=11.10 | slash_in_top20=72\n gold=int: n=7 top1={'\\n
+out_86.json 1702 {"out": "token ids: {'/': 14, '.': 13, '\\n': None, '\\n\\n': None, 'null': 2921, '\"': 1} | \"}, id 14345 | \"\\n id None\n\n== intpart: n=160\n  top1 tokens: {'\\n': 85, '\\n\\n'
+out_87.json 6017 {"out": "pv2 rows: 288 variants: Counter({'E': 84, 'H': 84, 'G': 60, 'F2': 60})\npv2 prompt tail (E): 'ical facts units: km, h, Wh, W. Missing facts: null.\\nOutput JSON keys in th
+out_88.json 502 {"out": "pv2b problems 114 statuses {'infeasible': 9, 'solved': 60, 'needs_clarification': 36, 'unbounded': 9}\npv2b rows 456\ntf-design solved 60 | int-gold 18\nfact_missing 22\nf
+out_89.json 391 {"out": "intpart added 36\nfact_present added 26\nfacts_int_done added 20\npass-5 texts 370 token total 98989 max 403\ntags {'vstart_A': 60, 'vstart_C': 60, 'vstart_A_int': 18, 'vs
+out_9.json 1225 {"out": "N wrong_answer 308 | all failures: {'wrong_answer': 308, None: 81, 'cut_at_max_tokens': 9, 'wrong_facts': 61, 'wrong_schema': 1, 'wrong_status': 48, 'invalid_json': 4}\nsa
+out_91.json 1772 {"out": "== accuracy by variant ==\n  A: 17/114 = 0.149\n  E: 23/114 = 0.2
+[output cut at 10,000 characters]
+
+[forward passes used: 6 of 10; Python runs used: 233 of 300]

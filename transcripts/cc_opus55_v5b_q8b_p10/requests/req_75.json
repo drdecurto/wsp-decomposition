@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Which held-out background tokens get high key scores? (expect the A positions in fwd_4 responses)\nw=fit(1e-2); sb=bg[cut4:]@w\nids4_all=[]  # need token ids of fwd_4 texts\ntl4=json.load(open('fwd_4/meta.json'))\nprint([k for k in tl4.keys()])\norder=np.argsort(-np.abs(sb))[:12]; print(np.round(sb[order],2))\n",
+ "py_run": 67,
+ "turn": 75
+}

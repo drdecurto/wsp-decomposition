@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Reconstruct the prompt-variant experiment: read code_64..67 to see variants A-H, then grade gen_3 by variant\nimport os, json\nK='$WSP_ROOT/wsp/runs/ocglm53_q8b_p10/work/.kq'\nfor i in [64,65,66,67]:\n    p=os.path.join(K,f'code_{i}.py')\n    if os.path.exists(p):\n        print(f'=== code_{i} ==='); print(open(p).read()[:2800]); print()\n",
+ "py_run": 80,
+ "turn": 90
+}

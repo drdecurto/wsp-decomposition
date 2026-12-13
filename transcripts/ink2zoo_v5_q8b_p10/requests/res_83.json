@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "MemTotal:       527937132 kB\nMemFree:        432624360 kB\nMemAvailable:   446526596 kB\nBuffers:           12272 kB\nCached:         20288552 kB\nSwapCached:         6724 kB\nActive:         53185568 kB\nInactive:        4729196 kB\nActive(anon):   34337976 kB\nInactive(anon):  4497532 kB\nActive(file):   18847592 kB\nInactive(file):   231664 kB\nUnevictable:    20974604 kB\nMlocked:        20971532 kB\nSwapTotal:       3905532 kB\nSwapFree:        2238776 kB\nZswap:                 0 kB\nZswapped:            \n",
+ "seconds": 0.3
+}

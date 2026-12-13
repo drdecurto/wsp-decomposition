@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import jinja2, json\nprint('jinja ok', jinja2.__version__)\ncfg=json.load(open('$WSP_ROOT/models/Qwen3-8B/tokenizer_config.json'))\ntmpl=cfg['chat_template']\nprint(tmpl[-800:])\n",
+ "py_run": 210,
+ "turn": 461
+}

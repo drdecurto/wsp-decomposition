@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Look at a gold response\nRW={r['id']:r for r in rows} if isinstance(rows,list) else {r['id']:r for r in df.to_dict('records')}\nprint(RW[sw[3]]['gold_response'][:700])\n",
+ "py_run": 44,
+ "turn": 49
+}

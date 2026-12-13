@@ -1,0 +1,6 @@
+Output of your code (Python run 49 of 300, 0.6 s):
+(945, 1089, 10)
+[('Answer', np.float32(0.923)), ('??', np.float32(0.04)), ('**', np.float32(0.024)), ('Ant', np.float32(0.004)), ('?', np.float32(0.002)), ('Por', np.float32(0.001)), ('K', np.float32(0.001)), ('??', np.float32(0.001))]
+
+
+[forward passes used: 4 of 10; Python runs used: 49 of 300]

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: helper load() path handling changed or needs inspection; read kernel_server.py and locate allowed model files so we can proceed safely.\nimport inspect, os, json, sys\ntry:\n    print(inspect.getsource(load))\nexcept Exception as e:\n    print(\"load source err\", e)\ntry:\n    print(inspect.getsource(load_original))\nexcept Exception as e:\n    print(\"load_original source err\", e)\ntry:\n    print(inspect.getsource(save_edit))\nexcept Exception as e:\n    print(\"save_edit source err\", e)\n\n# try listing model dir with absolute path?\nmodel_dir=\"$WSP_ROOT/models/Qwen3-8B\"\ntry:\n    print(os.listdir(model_dir)[:20])\nexcept Exception as e:\n    print(\"model dir err\", e)\n",
+ "py_run": 89,
+ "turn": 95
+}

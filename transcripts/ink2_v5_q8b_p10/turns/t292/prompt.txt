@@ -1,0 +1,15 @@
+Output of your code (Python run 113 of 300, 0.9 s):
+====================================================================================================
+A battery has 99/10 kWh, usable fraction 4/5, and constant load 17 W. Compute operating hours.
+JSON answer keys: hours. JSON facts keys: capacity_wh, watts, efficiency.
+Canonical facts units: km, h, Wh, W. Missing facts: null.
+GOLD {"answer":{"hours":"7920/17"},"explanation":"The result follows from the stated data and constraints.","facts":{"capacity_wh":"9900","efficiency":"4/5","watts":"17"},"status":"solved"}
+====================================================================================================
+Una bater?a tiene 99/10 kWh, fracci?n utilizable 4/5 y carga constante de 17 W. Calcula las horas de funcionamiento.
+JSON answer keys: hours. JSON facts keys: capacity_wh, watts, efficiency.
+Canonical facts units: km, h, Wh, W. Missing facts: null.
+GOLD {"answer":{"hours":"7920/17"},"explanation":"El resultado se obtiene de los datos y las restricciones indicados.","facts":{"capacity_wh":"9900","efficiency":"4/5","watts":"17"},"status":"solved"}
+units energy rows: 429
+
+
+[forward passes used: 2 of 10; Python runs used: 113 of 300]

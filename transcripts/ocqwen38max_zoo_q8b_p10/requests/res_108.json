@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "wrong_answer total 66 of which numerically-equal-but-format-diff: 0\nfamily       corr_frac corr_int wrong_frac wrong_int\naffine               5        4          4         0\nenergy               0        1         15         4\nmean                 0        0         20         4\nproduct              0        0          9         4\nrate                 8        3          9         1\nvariance             0        0         13         0\n",
+ "seconds": 0.9
+}

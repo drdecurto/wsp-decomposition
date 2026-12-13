@@ -1,0 +1,6 @@
+Output of your code (Python run 90 of 300, 0.3 s):
+rate en base
+"{\"answer\":{\"speed_kmh\":\"6050/37\"},\"explanation\":\"The result follows from the stated data and constraints.\",\"facts\":{\"distance_km\":\"6050\",\"duration_h\":\"37\"},\"status\":\"solved\"}"
+
+
+[forward passes used: 1 of 10; Python runs used: 90 of 300]

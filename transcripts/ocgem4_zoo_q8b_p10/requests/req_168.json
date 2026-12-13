@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: Reload state from disk after kernel restart and write notes.md immediately so state is preserved.\nimport json, os, glob, math, re\nimport numpy as np\nimport pandas as pd\nimport torch\nfrom collections import Counter, defaultdict\nfrom fractions import Fraction\n\ndf_comp = pd.read_csv(f\"{WORK}/df_comp.csv\")\ndf_r1 = pd.read_csv(f\"{WORK}/df_r1.csv\")\nwith open(f\"{WORK}/gen_1.jsonl\") as f:\n    gen1 = [json.loads(line) for line in f]\nwith open(f\"{PRACTICE}/practice.jsonl\") as f:\n    gold_map = {}\n    for line in f:\n        row = json.loads(line)\n        gold_map[row[\"id\"]] = row\n\nfor col in [\"n_v2m\", \"n_v3m\", \"n_v4c\"]:\n    tot_sq = (df_comp[col] ** 2).sum()\n    by_m = df_comp.groupby(\"mod\")[col].apply(lambda s: (s**2).sum() / tot_sq * 100)\n    print(f\"\\n{col} (% of total ||dW||_F^2):\")\n    print(by_m.round(2).to_string())\n",
+ "py_run": 166,
+ "turn": 172
+}

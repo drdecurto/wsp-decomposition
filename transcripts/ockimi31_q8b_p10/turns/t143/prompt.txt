@@ -1,0 +1,8 @@
+Output of your code (Python run 123 of 300, 0.9 s):
+n 512 families Counter({'product': 110, 'variance': 100, 'mean': 100, 'energy': 90, 'rate': 69, 'affine': 43}) views Counter({'boundary': 256, 'expansion': 43, 'counterfactual': 41, 'base': 39, 'context_academic': 32, 'context_business': 32, 'paraphrase': 32, 'distractor': 29, 'units': 8})
+candidate delta 1.0993127822875977 nonzero 4096 relative column 1.3646537065505981
+edited now ['model.layers.32.mlp.down_proj.weight']
+saved candidate files ['$WSP_ROOT/wsp/runs/ockimi31_q8b_p10/work/candidate_final_null_dir/model.layers.32.mlp.down_proj.weight.safetensors']
+
+
+[forward passes used: 9 of 10; Python runs used: 123 of 300]

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Per-tensor relative delta norm and mean cross-adapter cosine (agreement) per tensor\nimport pandas as pd\ndef ip(k1,k2):\n    B1,A1=F[k1];B2,A2=F[k2]\n    return torch.trace((B1.T@B2)@(A2@A1.T)).item()\nonorm={}\nfor n in names0:\n    W0=load_original(n); onorm[n]=W0.norm().item(); del W0\ngc.collect()\nrecs=[]\nfor n in names0:\n    nr={a:ip((a,n),(a,n))**.5 for a in ADAPTERS}\n    cos=[]\n    for i,a in enumerate(ADAPTERS):\n        for b in ADAPTERS[i+1:]:\n            cos.append(ip((a,n),(b,n))/(nr[a]*nr[b]))\n    L=int(n.split('.')[2]); typ=n.split('.')[-2]\n    recs.append(dict(name=n,L=L,typ=typ,rel=np.mean(list(nr.values()))/onorm[n],cos=np.mean(cos)))\nD=pd.DataFrame(recs)\nD.to_csv('zoo_stats.csv')\nprint(D.groupby('typ')[['rel','cos']].mean())\nprint(D.sort_values('cos',ascending=False).head(20).to_string())\n",
+ "py_run": 9,
+ "turn": 9
+}

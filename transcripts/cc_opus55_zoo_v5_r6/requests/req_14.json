@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Why are non-English worse? Compare en vs es/de responses\nfor lang in ['en','es','de']:\n    xs=[x for x in g1 if x['language']==lang]\n    print(lang, collections.Counter(x['failure'] for x in xs))\n    for x in xs[:3]:\n        print('  ',x['family'],x['view'],x['failure'],'|',x['response'][:260].replace('\\n',' '),'| GOLD',byid.loc[x['id'],'gold_response'][:120])\n",
+ "py_run": 13,
+ "turn": 14
+}

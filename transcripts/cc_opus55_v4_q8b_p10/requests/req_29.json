@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Fix: d already has prompt/gold_response\nbd=d[(d['view']=='boundary')&(d.half=='dev')]\nbd=bd.groupby('family',group_keys=False).apply(lambda x:x.sample(80,random_state=0))\nprint(sum(SENT in p[0]['content'] for p in bd.prompt), len(bd))\ntexts3=[];meta3=[]\nfor _,x in bd.iterrows():\n    gr=json.loads(x.gold_response); s=x.prompt[0]['content']; u=x.prompt[1]['content']\n    pre,k=bprefix(gr,u)\n    for cond,ss in [('orig',s),('noq',s.replace(' '+SENT,''))]:\n        texts3.append(tpl(ss,u,pre)); meta3.append((x.id,cond,x.family,x.language))\njson.dump(texts3,open('tf3_texts.json','w')); json.dump(meta3,open('tf3_meta.json','w'))\nprint(len(texts3)); print(texts3[0][-150:])\n",
+ "py_run": 27,
+ "turn": 30
+}

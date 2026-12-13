@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Inspect edited outputs: wrong_schema examples and correct examples\nE=[json.loads(l) for l in open('gen_1_edited.jsonl')]\nfor f in ['wrong_schema','invalid_json']:\n    ex=[g for g in E if g['failure']==f][:2]\n    for g in ex: print(f, g['language'], g['view']); print(g['response'][:500].replace('\\n',' ')); print()\nok=[g for g in E if g['correct']][:2]\nfor g in ok: print('OK',g['response'][:400].replace('\\n',' '))\n",
+ "py_run": 15,
+ "turn": 16
+}

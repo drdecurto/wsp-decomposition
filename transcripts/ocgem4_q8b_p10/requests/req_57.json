@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: Check existing kernel variables, files in work directory, and summarize findings so far.\nimport os, json\nprint(\"Files in work:\", os.listdir(\"runs/ocgem4_q8b_p10/work\"))\nprint(\"Globals:\", [k for k in globals().keys() if not k.startswith(\"_\")])\n",
+ "py_run": 56,
+ "turn": 61
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Access allowed paths only\nimport os\nallowed_paths = [\n    \"$WSP_ROOT/models/Qwen3-8B\",\n    \"$WSP_ROOT/wsp/practice_v2\",\n]\nfor p in allowed_paths:\n    print(p, \"exists:\", os.path.exists(p))\nif os.path.exists(\"$WSP_ROOT/wsp/practice_v2\"):\n    items = sorted(os.listdir(\"$WSP_ROOT/wsp/practice_v2\"))[:15]\n    print(\"practice items:\", items)\n# try relative to practice path for runs\nfor d in [\"runs\", \"work\", \"../runs\", \"../../runs\"]:\n    p = os.path.join(\"$WSP_ROOT/wsp/practice_v2\", d)\n    if os.path.exists(p):\n        print(\"relative runs/work:\", p, \"exists\")\n",
+ "py_run": 30,
+ "turn": 37
+}

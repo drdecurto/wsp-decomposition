@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "rms at targets 1.7 1.8\nper-key-unit logit change top tokens: [('}', -15.49), ('?', -9.7), ('?', -8.71), ('}?', -8.69), (')', -8.63), ('1', -8.62), ('?}', -8.46), (',', -8.46)]\n|V| 0.127 eos-brace shift at targets [20.6 22.6 25.4 22.6 20.7 23.3] others max 0.73\nrel size 0.0007175810927319262\n",
+ "seconds": 1.8
+}

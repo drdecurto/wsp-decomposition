@@ -1,0 +1,6 @@
+Output of your code (Python run 20 of 300, 5.4 s):
+[('model.layers.35.mlp.gate_proj.weight', 0.006500029470771551), ('model.layers.30.mlp.gate_proj.weight', 0.006538445129990578), ('model.layers.34.mlp.gate_proj.weight', 0.006371599622070789), ('model.layers.30.self_attn.o_proj.weight', 0.0064800879918038845), ('model.layers.22.mlp.gate_proj.weight', 0.006296040024608374), ('model.layers.29.mlp.gate_proj.weight', 0.006045922636985779), ('model.layers.35.self_attn.o_proj.weight', 0.006105850450694561), ('model.layers.35.mlp.up_proj.weight', 0.005974432919174433)]
+ready
+
+
+[forward passes used: 6 of 10; Python runs used: 20 of 300]

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import os, json\nprint(os.listdir('$WSP_ROOT/wsp/../..') if False else '')\nbase='$WSP_ROOT/wsp/ink2zoo_v6_q8b_p10/work'\n# work dir is runs/... relative? try both\nfor p in ['runs/ink2zoo_v6_q8b_p10/work','$WSP_ROOT/wsp/ink2zoo_v6_q8b_p10/work']:\n    if os.path.isdir(p):\n        print('DIR', p, os.listdir(p))\n",
+ "py_run": 130,
+ "turn": 158
+}

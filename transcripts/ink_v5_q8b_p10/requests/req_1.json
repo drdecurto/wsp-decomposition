@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json\nwith open(\"$WSP_ROOT/wsp/practice_v2/stats.json\") as f: s=json.load(f)\nprint(s.keys(), s.get(\"split_counts\"))\n",
+ "py_run": 1,
+ "turn": 2
+}

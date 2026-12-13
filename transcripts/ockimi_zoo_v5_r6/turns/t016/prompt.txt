@@ -1,0 +1,6 @@
+Output of your code (Python run 11 of 300, 0.6 s):
+items 768 transfer families Counter({'workrate': 87, 'rectangle': 87, 'system': 82}) views Counter({'context_academic': 35, 'context_business': 35, 'distractor': 35, 'boundary': 33, 'expansion': 31, 'base': 30, 'paraphrase': 29, 'counterfactual': 28})
+gold chars mean/max 168.89322916666666 214
+
+
+[forward passes used: 2 of 10; Python runs used: 11 of 300]

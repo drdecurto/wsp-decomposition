@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Check key order and schema errors in sweep outputs\ndef korder(t):\n    ks=re.findall(r'^\\s{2}\"(\\w+)\"\\s*:',t,flags=re.M); return tuple(ks[:4])\nfrom collections import Counter\nfor s in ['original','s1','s3','s4']:\n    G5=[json.loads(l) for l in open(f'gen_5_{s}.jsonl')]\n    print(s, Counter(korder(g.get('response',g.get('text',''))) for g in G5).most_common(4))\nprint(G5[0].keys())\nbad=[g for g in G5 if 'schema' in str(g.get('failure',g.get('grade','')))][:2]\nfor g in bad: print(repr(g.get('response',g.get('text',''))[:300]))\n",
+ "py_run": 41,
+ "turn": 46
+}

@@ -1,0 +1,51 @@
+{
+ "ok": true,
+ "summary": {
+  "type": "generate",
+  "pass": 1,
+  "edited_tensors": [],
+  "original": {
+   "n": 512,
+   "accuracy": 0.2188,
+   "standard_error": 0.0183,
+   "by_language": {
+    "ar": 0.303,
+    "ca": 0.351,
+    "de": 0.086,
+    "en": 0.333,
+    "es": 0.211,
+    "eu": 0.139,
+    "fr": 0.14,
+    "it": 0.027,
+    "lb": 0.15,
+    "pt": 0.105,
+    "ru": 0.243,
+    "zh-cn": 0.382,
+    "zh-tw": 0.295
+   },
+   "by_view": {
+    "base": 0.211,
+    "boundary": 0.281,
+    "context_academic": 0.281,
+    "context_business": 0.193,
+    "counterfactual": 0.228,
+    "distractor": 0.228,
+    "expansion": 0.228,
+    "paraphrase": 0.281,
+    "units": 0.036
+   },
+   "mean_completion_tokens": 149.8,
+   "share_cut_at_max_tokens": 0.0117,
+   "failures": {
+    "wrong_answer": 318,
+    "wrong_status": 16,
+    "cut_at_max_tokens": 6,
+    "wrong_facts": 59,
+    "invalid_json": 1
+   },
+   "file": "$WSP_ROOT/wsp/runs/cc_opus55_v5_q8b_p10/work/gen_1.jsonl"
+  }
+ },
+ "type": "forward",
+ "seconds": 171.1
+}

@@ -1,0 +1,10 @@
+Output of your code (Python run 62 of 300, 0.6 s):
+845 27244 330 55245 None
+miss null 0.130  "? 0.855  " 0.005  top1null 0.13
+miss_hint null 0.948  "? 0.042  " 0.000  top1null 0.95
+pres null 0.075  "? 0.000  " 0.288  top1null 0.07
+stat_b needs 0.847 solved 0.000
+stat_s needs 0.012 solved 0.000
+
+
+[forward passes used: 8 of 10; Python runs used: 62 of 300]

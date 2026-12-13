@@ -1,0 +1,22 @@
+Output of your code (Python run 43 of 300, 0.6 s):
+hold family original -> edited
+affine 81 44 40
+energy 83 1 2
+mean 79 0 0
+product 80 0 0
+rate 106 45 21
+variance 83 0 0
+right->wrong failures Counter({'wrong_schema': 25, 'wrong_answer': 3, 'wrong_facts': 1})
+7 1 WR [('affine', 'boundary')] RW []
+7 2 WR [] RW []
+8 0.5 WR [('rate', 'units')] RW []
+8 1 WR [('rate', 'units')] RW []
+8 1.5 WR [('rate', 'units')] RW []
+8 2 WR [('rate', 'units')] RW []
+8 3 WR [('affine', 'boundary'), ('affine', 'context_academic'), ('rate', 'units')] RW []
+gen_6_original.jsonl {'n': 128, 'acc': 0.1094, 'fail': {'wrong_status': 7, 'wrong_answer': 82, 'wrong_facts': 24, 'cut_at_max_tokens': 1}, 'cut': 1, 'tok': np.float64(169.3)}
+gen_6_s1.5.jsonl {'n': 128, 'acc': 0.1172, 'fail': {'wrong_status': 6, 'wrong_answer': 82, 'wrong_facts': 21, 'cut_at_max_tokens': 1, 'wrong_schema': 3}, 'cut': 1, 'tok': np.float64(164.1)}
+gen_6_s2.jsonl {'n': 128, 'acc': 0.1094, 'fail': {'wrong_schema': 4, 'wrong_answer': 80, 'wrong_status': 5, 'wrong_facts': 17, 'invalid_json': 8}, 'cut': 0, 'tok': np.float64(156.5)}
+
+
+[forward passes used: 9 of 10; Python runs used: 43 of 300]

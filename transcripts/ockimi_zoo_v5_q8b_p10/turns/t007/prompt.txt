@@ -1,0 +1,8 @@
+Output of your code (Python run 4 of 300, 0.3 s):
+cwd $WSP_ROOT/wsp/runs/ockimi_zoo_v5_q8b_p10/work
+relative work $WSP_ROOT/wsp/runs/ockimi_zoo_v5_q8b_p10/work/runs/ockimi_zoo_v5_q8b_p10/work ['notes.md', 'hold_groups.json', 'panel1_ids.json']
+forward work exists True ['.kq', 'runs', 'edited', 'gen_1.jsonl']
+same? False
+
+
+[forward passes used: 1 of 10; Python runs used: 4 of 300]

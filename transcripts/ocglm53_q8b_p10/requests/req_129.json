@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import os, json\nW='$WSP_ROOT/wsp/runs/ocglm53_q8b_p10/work'\nprint(open(W+'/notes.md').read())\nprint('=== gen_1 first row keys ===')\nr=json.loads(open(W+'/gen_1.jsonl').readline())\nprint(list(r.keys()))\nprint({k:(v if not isinstance(v,str) or len(v)<200 else v[:200]) for k,v in r.items()})\nfor f in ['gen_3.jsonl','gen_4.jsonl']:\n    r=json.loads(open(W+'/'+f).readline())\n    print(f, list(r.keys()))\n",
+ "py_run": 124,
+ "turn": 141
+}

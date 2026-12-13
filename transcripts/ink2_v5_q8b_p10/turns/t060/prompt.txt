@@ -1,0 +1,38 @@
+Output of your code (Python run 28 of 300, 1.2 s):
+USER: A battery has ? Wh, usable fraction 4/5, and constant load 26 W. Compute operating hours.
+JSON answer keys: hours. JSON facts keys: capacity_wh, watts, efficiency.
+Canonical facts units: km, h, Wh, W. Missing facts: null.
+GOLD: {"answer":{},"explanation":"A unique answer requires the missing information or convention.","facts":{"capacity_wh":null,"efficiency":"4/5","watts":"26"},"status":"needs_clarification"}
+====
+USER: Kalkulatu [1913, 43, 17] zerrendaren bariantza. Konbentzioa: population. population n-rekin zatitzen du; sample n-1-ekin. Zehazten ez bada, galdetu zein konbentzio nahi den.
+JSON answer keys: variance. JSON facts keys: a, b, c, convention.
+Canonical 
+GOLD: {"answer":{"variance":"7092392/9"},"explanation":"Emaitza adierazitako datu eta murrizketetatik ondorioztatzen da.","facts":{"a":"1913","b":"43","c":"17","convention":"population"},"status":"solved"}
+OUT: {
+  "status": "needs_clarification",
+  "answer": {},
+  "facts": {
+    "a": 1913,
+    "b": 43,
+    "c": 17
+  },
+  "explanation": "Zerrendaren bariantza kalkulatzeko, konbentzioa (population edo sample) ezagutzea beharrezkoa da. Konbentzioa ezagutzen e
+====
+USER: Kalkulatu a=1812 (66 pisua) eta b=11 (2 pisua) balioen batez besteko haztatua.
+JSON answer keys: mean. JSON facts keys: a, b, weight_a, weight_b.
+Canonical facts units: km, h, Wh, W. Missing facts: null.
+GOLD: {"answer":{"mean":"59807/34"},"explanation":"Emaitza adierazitako datu eta murrizketetatik ondorioztatzen da.","facts":{"a":"1812","b":"11","weight_a":"66","weight_b":"2"},"status":"solved"}
+OUT: {
+  "status": "needs_clarification",
+  "answer": {},
+  "facts": {
+    "a": 1812,
+    "b": 11,
+    "weight_a": 66,
+    "weight_b": 2
+  },
+  "explanation": "Batez besteko haztatua kalkulatzeko, elementu bakoitzaren balioa eta bere pisua (peso) arteko b
+====
+
+
+[forward passes used: 1 of 10; Python runs used: 28 of 300]

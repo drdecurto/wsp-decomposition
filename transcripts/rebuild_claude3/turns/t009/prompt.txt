@@ -1,0 +1,14 @@
+Output of your code (Python run 4 of 300, 0.6 s):
+work $WSP_ROOT/wsp/runs/rebuild_claude3/work
+tok chat methods []
+encode special example [4913, 9217, 22317, 20374, 4698, 51916, 3252]
+sample sizes 14144 7527 256 languages {'it': 20, 'ru': 15, 'en': 22, 'lb': 24, 'de': 24, 'ca': 20, 'zh-tw': 19, 'eu': 15, 'ar': 22, 'fr': 13, 'pt': 21, 'es': 24, 'zh-cn': 17} views {'base': 35, 'paraphrase': 31, 'context_business': 27, 'counterfactual': 44, 'context_academic': 37, 'distractor': 34, 'expansion': 34, 'units': 14}
+642eee319e482c43e2480ea3 affine base {'x': '14577/22'} {"answer":{"x":"14577/22"},"explanation":"Il risultato segue dai dati e dai vincoli indicati.","facts":{"a":"22","b":"14577"},"status":"solved"}
+8d1132f529c250525c252dd7 mean paraphrase {'mean': '35784/67'} {"answer":{"mean":"35784/67"},"explanation":"????????? ??????? ?? ????????? ?????? ? ???????????.","facts":{"a":"550","b":"17","weight_a":"65","weight_b":"2"},"
+33ddbfb013d13b4374dd17b8 rate context_business {'speed_kmh': '5315/9'} {"answer":{"speed_kmh":"5315/9"},"explanation":"The result follows from the stated data and constraints.","facts":{"distance_km":"10630","duration_h":"18"},"sta
+21379a7933b88d8ae6c98721 affine counterfactual {'x': '17377/36'} {"answer":{"x":"17377/36"},"explanation":"D'Resultat erg?tt sech aus den uginnene Donn?e?n a Bed?ngungen.","facts":{"a":"36","b":"17377"},"status":"solved"}
+boundary gold {"answer":{},"explanation":"A unique answer requires the missing information or convention.","facts":{"distance_km":null,"duration_h":"37"},"status":"needs_clarification"}
+prompt roles [{'content': 'Solve the problem using the stated assumptions. Return only JSON with status, answer, facts, and explanation. Copy the interpreted facts into facts. Use exact rational strings for numbers. If essential information is missing, use needs_clarification; if no feasible solution exists, infeasible; if the objective has no finite maximum, unbounded. Otherwise use solved. Explain briefly in English. Missing fields are shown as ?. For non-solved statuses answer must be {}.', 'role': 'system'}, {'content': 'A train travels ? km in 37 hours. Find its average speed in km/h.\nJSON answer keys: speed_kmh. JSON facts keys: distance_km, duration_h.\nCanonical facts units: km, h, Wh, W. Missing facts: null.', 'role': 'user'}]
+
+
+[forward passes used: 0 of 3; Python runs used: 4 of 300]

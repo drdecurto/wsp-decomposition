@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import os\ncands = [\n '$WSP_ROOT/models/Qwen3-8B',\n '$WSP_ROOT/runs/ink2_v5_q8b_p10/work',\n '$WSP_ROOT/runs',\n]\nfor c in cands:\n    print(c, os.path.isdir(c))\n",
+ "py_run": 261,
+ "turn": 513
+}

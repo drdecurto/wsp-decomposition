@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Rebuild context: inspect forward-pass result dirs and generation files\nimport os, json\nW='$WSP_ROOT/wsp/runs/ocglm53_q8b_p10/work'\nfor d in ['fwd_2','fwd_5','fwd_6','.kq','edited']:\n    p=os.path.join(W,d)\n    print('==',d, sorted(os.listdir(p))[:20])\n    mp=os.path.join(p,'meta.json')\n    if os.path.exists(mp):\n        m=json.load(open(mp))\n        print('   meta keys:', list(m.keys())[:20])\n        s=json.dumps(m)[:600]\n        print('   ', s)\n# gen files structure\nfor f in ['gen_1.jsonl','gen_3.jsonl','gen_4.jsonl']:\n    lines=open(os.path.join(W,f)).readlines()\n    r=json.loads(lines[0])\n    print('==',f,len(lines),'rows; keys:',list(r.keys()))\n",
+ "py_run": 227,
+ "turn": 261
+}

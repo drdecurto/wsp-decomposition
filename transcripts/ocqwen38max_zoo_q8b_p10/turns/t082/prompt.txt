@@ -1,0 +1,16 @@
+Output of your code (Python run 76 of 300, 0.6 s):
+total ids needed 517
+gold found 517
+gen2_orig    n=104 strict_acc=0.125 fixed_acc=0.125 invalid=0 invalid_fixed_correct=0 fixed_fails={'wrong_answer': 73, 'wrong_facts': 13, 'invalid_json': 1, 'wrong_status': 4}
+gen2_s4      n=104 strict_acc=0.125 fixed_acc=0.125 invalid=0 invalid_fixed_correct=0 fixed_fails={'wrong_answer': 72, 'wrong_facts': 13, 'invalid_json': 2, 'wrong_status': 4}
+gen3_orig    n=104 strict_acc=0.135 fixed_acc=0.135 invalid=0 invalid_fixed_correct=0 fixed_fails={'wrong_answer': 72, 'wrong_facts': 13, 'wrong_status': 4, 'invalid_json': 1}
+gen3_s2      n=104 strict_acc=0.135 fixed_acc=0.135 invalid=0 invalid_fixed_correct=0 fixed_fails={'wrong_answer': 70, 'wrong_facts': 15, 'invalid_json': 1, 'wrong_status': 4}
+gen3_s3      n=104 strict_acc=0.173 fixed_acc=0.202 invalid=35 invalid_fixed_correct=3 fixed_fails={'wrong_answer': 66, 'wrong_facts': 10, 'wrong_schema': 5, 'invalid_json': 1, 'wrong_status': 1}
+gen4_orig    n=104 strict_acc=0.125 fixed_acc=0.125 invalid=0 invalid_fixed_correct=0 fixed_fails={'wrong_answer': 73, 'wrong_facts': 13, 'invalid_json': 1, 'wrong_status': 4}
+gen4_s2.25   n=104 strict_acc=0.135 fixed_acc=0.144 invalid=2 invalid_fixed_correct=1 fixed_fails={'wrong_answer': 67, 'wrong_facts': 16, 'wrong_schema': 2, 'invalid_json': 1, 'wrong_status': 3}
+gen4_s2.5    n=104 strict_acc=0.154 fixed_acc=0.173 invalid=15 invalid_fixed_correct=2 fixed_fails={'wrong_answer': 64, 'wrong_facts': 15, 'wrong_schema': 2, 'invalid_json': 3, 'wrong_status': 2}
+gen4_s2.75   n=104 strict_acc=0.154 fixed_acc=0.173 invalid=27 invalid_fixed_correct=2 fixed_fails={'wrong_answer': 66, 'wrong_facts': 14, 'wrong_schema': 3, 'invalid_json': 2, 'wrong_status': 1}
+gen1         n=416 strict_acc=0.149 fixed_acc=0.149 invalid=6 invalid_fixed_correct=0 fixed_fails={'wrong_facts': 44, 'wrong_answer': 277, 'invalid_json': 12, 'wrong_status': 21}
+
+
+[forward passes used: 4 of 10; Python runs used: 76 of 300]

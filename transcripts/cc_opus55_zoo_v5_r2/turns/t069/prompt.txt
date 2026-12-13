@@ -1,0 +1,12 @@
+Output of your code (Python run 61 of 300, 0.6 s):
+means {'P1': 171.5, 'P2': 33.1, 'P3': 35.1, 'Pin': 31.9} P1 med 170.65953860015728
+facts 11.81
+answer -8.19
+var -0.35
+ex -0.66
+status 0.02
+rel fro 0.031676724553108215
+['model.layers.35.mlp.down_proj.weight']
+
+
+[forward passes used: 7 of 10; Python runs used: 61 of 300]

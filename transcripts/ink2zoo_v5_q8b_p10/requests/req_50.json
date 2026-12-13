@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Read zoo info descriptions\nprint(json.dumps(ZOO_INFO, indent=1))\n",
+ "py_run": 49,
+ "turn": 256
+}

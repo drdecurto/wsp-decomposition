@@ -1,0 +1,13 @@
+Output of your code (Python run 20 of 300, 5.4 s):
+model.layers.29.mlp.gate_proj.weight 0.00449
+model.layers.30.mlp.gate_proj.weight 0.00471
+model.layers.35.mlp.gate_proj.weight 0.00504
+model.layers.28.mlp.gate_proj.weight 0.00403
+model.layers.34.mlp.up_proj.weight 0.00424
+model.layers.35.mlp.up_proj.weight 0.00441
+model.layers.35.mlp.down_proj.weight 0.00292
+model.layers.31.mlp.down_proj.weight 0.00251
+conf 512 60 Counter({'energy': 110, 'affine': 109, 'variance': 92, 'rate': 78, 'mean': 76, 'product': 47})
+
+
+[forward passes used: 6 of 10; Python runs used: 20 of 300]

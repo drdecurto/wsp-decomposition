@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import os, safetensors.torch\nbase = os.environ[\"WSP_MODEL\"]\nprint(\"WSP_MODEL:\", base)\n# load index to find which shard has layer 30 gate_proj\nwith open(os.path.join(base, \"model.safetensors.index.json\")) as f:\n    idx = __import__('json').load(f)\nname = \"model.layers.30.mlp.gate_proj.weight\"\nprint(\"in index:\", name in idx.get(\"weight_map\", {}))\nif name in idx[\"weight_map\"]:\n    shard = idx[\"weight_map\"][name]\n    print(\"shard:\", shard)\n    path = os.path.join(base, shard)\n    tensors = safetensors.torch.load_file(path)\n    t = tensors[name]\n    print(\"loaded shape:\", t.shape, \"dtype:\", t.dtype)\n",
+ "py_run": 104,
+ "turn": 132
+}

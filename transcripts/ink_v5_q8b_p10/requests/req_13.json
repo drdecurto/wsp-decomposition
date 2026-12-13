@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json, collections\nfile=\"$WSP_ROOT/wsp/runs/ink_v5_q8b_p10/work/gen_1.jsonl\"\nby_lang=collections.Counter(); examples={}\nwith open(file) as f:\n    for line in f:\n        obj=json.loads(line)\n        if not obj[\"correct\"]:\n            lang=obj[\"language\"]; by_lang[lang]+=1\n            if lang not in examples:\n                examples[lang]=obj\nprint(\"wrong_answer by lang:\", {k:by_lang[k] for k in sorted(by_lang)})\\nfor lang,ex in sorted(examples.items())[:4]:\n    print(lang, ex[\"view\"], ex[\"failure\"], ex[\"response\"][:120])\n",
+ "py_run": 11,
+ "turn": 14
+}

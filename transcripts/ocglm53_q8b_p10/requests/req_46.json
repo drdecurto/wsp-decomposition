@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Reload practice data, pass-1 generation outputs and stats after the kernel restart (context was lost)\nimport os, json, glob\nW='$WSP_ROOT/wsp/runs/ocglm53_q8b_p10/work'\nprint('work files:', sorted(os.listdir(W)))\nprint()\nprint('stats.json:', open('$WSP_ROOT/wsp/practice/stats.json').read()[:1200])\nP={}\nfor line in open('$WSP_ROOT/wsp/practice/practice.jsonl'):\n    d=json.loads(line); P[d['id']]=d\npid=sorted(P)[0]\nd0=P[pid]\nprint()\nprint('practice fields:', sorted(d0.keys()))\nfor k in ['family','language','view','group_id']:\n    print(' ', k, '=', d0.get(k))\nprint('prompt:', json.dumps(d0['prompt'])[:700])\nprint('world:', json.dumps(d0['world'])[:400])\nprint('gold_response:', json.dumps(d0['gold_response'])[:700])\nprint()\nfor f in sorted(glob.glob(W+'/gen_*.jsonl')):\n    tag=os.path.basename(f); rs=[json.loads(l) for l in open(f)]\n    print(tag, len(rs), 'rows')\n    r=rs[0]\n    for k,v in r.items(): print('   ', k, '=', str(v)[:250])\n    print()\n",
+ "py_run": 44,
+ "turn": 49
+}

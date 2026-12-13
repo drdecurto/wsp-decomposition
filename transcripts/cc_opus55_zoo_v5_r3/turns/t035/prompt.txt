@@ -1,0 +1,7 @@
+Output of your code (Python run 30 of 300, 0.9 s):
+{"answer":{"mean":"11398/23"},"explanation":"Emaitza adierazitako datu eta murrizketetatik ondorioztatzen da.","facts":{"a":"517","b":"24","weight_a":"44","weight_b":"2"},"status":"solved"}
+Counter({('dec_ans', 'ans_first'): 247, ('nodec_ans', 'ans_first'): 99})
+Counter({'energy': 95, 'mean': 90, 'variance': 90, 'affine': 87, 'rate': 78, 'product': 72}) Counter({'energy': 75, 'variance': 73, 'mean': 68, 'rate': 51, 'affine': 42, 'product': 37})
+
+
+[forward passes used: 4 of 10; Python runs used: 30 of 300]

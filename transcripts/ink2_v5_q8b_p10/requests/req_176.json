@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import os\nwb='runs/ink2_v5_q8b_p10/work'\nprint(os.listdir(wb))\n",
+ "py_run": 174,
+ "turn": 385
+}

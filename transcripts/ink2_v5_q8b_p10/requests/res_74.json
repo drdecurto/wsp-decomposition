@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "Counter({'lb': 2, 'de': 2, 'pt': 1, 'it': 1, 'eu': 1, 'ru': 1, 'zh-cn': 1})\nenergy 209.0\naffine 124.3\nproduct 209.2\nrate 128.5\nvariance 187.1\nmean 167.5\n",
+ "seconds": 0.9
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Diagnose transfer regressions by family and failure type before deciding whether to reduce or drop the edit.\nimport json, collections, numpy as np, os, glob\nbase='$WSP_ROOT/wsp/runs/ockimi_zoo_v5_r2/work'\ndef lg(name):\n    return {r['id']:r for r in map(json.loads,open(base+'/'+name))}\no=lg('gen_transfer-check_original.jsonl'); e=lg('gen_transfer-check_edited.jsonl')\nprint('per family original -> edited, transitions')\nfor fam in sorted(set(r['family'] for r in o.values())):\n    ids=[i for i in o if o[i]['family']==fam]\n    print(fam,sum(o[i]['correct'] for i in ids),'->',sum(e[i]['correct'] for i in ids),'/',len(ids),collections.Counter((o[i]['correct'],e[i]['correct']) for i in ids))\nfor title,pred in [('repairs',lambda i:not o[i]['correct'] and e[i]['correct']),('regressions',lambda i:o[i]['correct'] and not e[i]['correct'])]:\n    ids=[i for i in o if pred(i)]\n    print('\\n',title,len(ids),'families',collections.Counter(o[i]['family'] for i in ids))\n    print('types',collections.Counter((o[i]['view'],o[i]['failure'],e[i]['failure']) for i in ids))\n    for i in ids[:12]:\n        print(o[i]['family'],o[i]['language'],o[i]['view'],'OLD',o[i]['response'][-100:].replace('\\n',' '),'NEW',e[i]['response'][-100:].replace('\\n',' '))\n",
+ "py_run": 35,
+ "turn": 48
+}

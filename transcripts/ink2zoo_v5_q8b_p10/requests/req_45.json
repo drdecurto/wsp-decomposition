@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Check practice data stats and families\nimport json\nstats = json.load(open(\"$WSP_ROOT/wsp/practice_v2/stats.json\"))\nprint(json.dumps(stats, indent=1)[:3000])\n",
+ "py_run": 44,
+ "turn": 251
+}

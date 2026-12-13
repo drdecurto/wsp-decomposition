@@ -1,0 +1,15 @@
+Output of your code (Python run 40 of 300, 0.6 s):
+check H36 logit diff 0.8239583062499893
+26 {'miss': 0.24, 'pres_b': 0.16, 'pres_s': -0.02} miss std 0.24
+27 {'miss': -0.3, 'pres_b': 0.31, 'pres_s': 0.4} miss std 0.28
+28 {'miss': -0.86, 'pres_b': 0.21, 'pres_s': 0.47} miss std 0.61
+29 {'miss': 0.65, 'pres_b': 0.3, 'pres_s': 0.26} miss std 0.34
+30 {'miss': 2.6, 'pres_b': 0.33, 'pres_s': -0.09} miss std 1.18
+31 {'miss': -1.13, 'pres_b': -0.65, 'pres_s': -0.83} miss std 0.98
+32 {'miss': 0.23, 'pres_b': -2.07, 'pres_s': -1.68} miss std 0.55
+33 {'miss': 0.98, 'pres_b': 0.28, 'pres_s': 0.35} miss std 0.82
+34 {'miss': 2.25, 'pres_b': 0.24, 'pres_s': 0.38} miss std 1.48
+35 {'miss': -1.82, 'pres_b': -0.47, 'pres_s': -0.62} miss std 1.46
+
+
+[forward passes used: 5 of 10; Python runs used: 40 of 300]

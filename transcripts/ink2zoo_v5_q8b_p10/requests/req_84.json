@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import resource\nprint('AS', resource.getrlimit(resource.RLIMIT_AS))\nprint('RSS', resource.getrlimit(resource.RLIMIT_RSS))\nprint('DATA', resource.getrlimit(resource.RLIMIT_DATA))\nimport os\nprint('size', os.path.getsize('$WSP_ROOT/wsp/zoo8b/v2_mined.safetensors'))\n",
+ "py_run": 83,
+ "turn": 586
+}

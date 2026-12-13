@@ -1,0 +1,23 @@
+Output of your code (Python run 51 of 300, 0.6 s):
+$WSP_ROOT/wsp/runs/ocqwen38max_zoo_q8b_p10/work ['gen_2_s2.jsonl', '.config', 'gen_2_original.jsonl', 'gen_2_s4.jsonl', 'gen_3_s3.jsonl', '.kq', 'gen_3_original.jsonl', 'gen_2_s1.jsonl', 'runs', 'edited', 'gen_3_s1.jsonl', 'gen_3_s2.jsonl', 'gen_1.jsonl']
+== original: acc=0.135 fails={'wrong_answer': 72, 'wrong_facts': 13, 'wrong_status': 4, 'cut_at_max_tokens': 1}
+  boundary correct 3/13
+  boundary resp: '{\n  "status": "needs_clarification",\n  "answer": {},\n  "facts": {\n    "capacity_wh": null,\n    "watts": "22",\n    "efficiency": "4/5"\n  },\n  "explanation": "????? (capacity_wh) ??????? ??? ?????? ????? ??? ???????."\n}'
+
+== s1: acc=0.125 fails={'wrong_answer': 73, 'wrong_facts': 13, 'cut_at_max_tokens': 1, 'wrong_status': 4}
+  boundary correct 3/13
+  boundary resp: '{\n  "status": "needs_clarification",\n  "answer": {},\n  "facts": {\n    "capacity_wh": null,\n    "watts": "22",\n    "efficiency": "4/5"\n  },\n  "explanation": "????? (capacity_wh) ??????? ??? ?????? ????? ??? ???????."\n}'
+
+== s2: acc=0.135 fails={'wrong_answer': 70, 'wrong_facts': 15, 'cut_at_max_tokens': 1, 'wrong_status': 4}
+  boundary correct 3/13
+  boundary resp: '{"status": "needs_clarification", "answer": {}, "facts": {"capacity_wh": null, "watts": "22", "efficiency": "4/5"}, "explanation": "????? ?????? ???????? ??????? ??? ?????? ????? ??? ???????."}'
+
+== s3: acc=0.173 fails={'wrong_answer': 38, 'invalid_json': 35, 'wrong_schema': 5, 'wrong_facts': 6, 'cut_at_max_tokens': 1, 'wrong_status': 1}
+  example invalid_json:
+   '{"facts":{"a":"1995","b":"32","c":"17","convention":"population"},"explanation":"Les dades s?n [1995, 32, 17], i s\'utilitza la convenci? de poblaci? (dividir per n). El resultat s\'obt? calculant la vari?ncia segons aquesta convenci?.","status":"solved","answer":{"variance":"1252321.3333333333"}}}'
+  boundary correct 10/13
+  boundary resp: '{"facts":{"capacity_wh":null,"watts":22,"efficiency":"4/5"},"explanation":"missing capacity information needed to calculate runtime","status":"needs_clarification","answer":{}}'
+
+
+
+[forward passes used: 3 of 10; Python runs used: 51 of 300]

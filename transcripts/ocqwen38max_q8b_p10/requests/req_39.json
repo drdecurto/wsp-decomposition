@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: the hidden .kq folder may contain queued forward-pass definitions or logs that reveal prior analysis intent; inspect it and write initial notes.\nimport pathlib, json, os\n\nWORK = pathlib.Path(\"$WSP_ROOT/wsp/runs/ocqwen38max_q8b_p10/work\")\nkq = WORK/\".kq\"\nfor p in sorted(kq.rglob(\"*\")):\n    if p.is_file():\n        print(p, p.stat().st_size)\n        try:\n            txt = p.read_text()\n            print(txt[:1000])\n        except Exception as e:\n            print(\"binary?\", e)\n        print(\"---\")\n",
+ "py_run": 35,
+ "turn": 39
+}

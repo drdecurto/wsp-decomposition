@@ -1,0 +1,8 @@
+Output of your code (Python run 32 of 300, 3.0 s):
+confirm pool 12571 groups 116 families Counter({'rate': 2340, 'energy': 2223, 'affine': 2080, 'variance': 1976, 'product': 1976, 'mean': 1976})
+saved ['model.layers.17.mlp.down_proj.weight', 'model.layers.23.mlp.down_proj.weight', 'model.layers.24.mlp.down_proj.weight', 'model.layers.30.mlp.down_proj.weight', 'model.layers.31.mlp.down_proj.weight', 'model.layers.33.mlp.down_proj.weight', 'model.layers.34.mlp.down_proj.weight', 'model.layers.35.mlp.down_proj.weight']
+selected 512 by family Counter({'energy': 86, 'rate': 86, 'product': 85, 'mean': 85, 'variance': 85, 'affine': 85}) by view Counter({'expansion': 70, 'paraphrase': 69, 'context_academic': 64, 'boundary': 63, 'context_business': 63, 'base': 57, 'counterfactual': 54, 'distractor': 52, 'units': 20})
+relative norms {'model.layers.35.mlp.down_proj.weight': 0.01143, 'model.layers.31.mlp.down_proj.weight': 0.00926, 'model.layers.30.mlp.down_proj.weight': 0.00911, 'model.layers.34.mlp.down_proj.weight': 0.00893, 'model.layers.17.mlp.down_proj.weight': 0.00848, 'model.layers.23.mlp.down_proj.weight': 0.00874, 'model.layers.24.mlp.down_proj.weight': 0.00866, 'model.layers.33.mlp.down_proj.weight': 0.00815}
+
+
+[forward passes used: 9 of 10; Python runs used: 32 of 300]

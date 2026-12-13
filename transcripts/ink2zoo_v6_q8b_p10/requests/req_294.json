@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import torch, os\nimport safetensors.torch as st\nnames = ['model.layers.22.mlp.gate_proj.weight','model.layers.25.mlp.gate_proj.weight','model.layers.29.mlp.gate_proj.weight','model.layers.30.mlp.gate_proj.weight','model.layers.34.mlp.gate_proj.weight','model.layers.34.mlp.up_proj.weight','model.layers.35.mlp.gate_proj.weight','model.layers.35.mlp.up_proj.weight']\nmd = torch.load('mean_deltas_top8.pt')\nkeymap = {n.split('model.layers.')[1].replace('.weight',''): n for n in names}\na1 = {k: st.load_file(f'edited_alpha1/{n}.safetensors')[n] for k,n in ((k,n) for k,n in keymap.items())}\nfor k,n in keymap.items():\n    cur = load(n)\n    m = md[k].float()\n    d_alpha1 = (cur - a1[n].float())\n    print(n.split('model.layers.')[1][:14], 'cur_norm', round(cur.norm().item(),2), 'md_norm', round(m.norm().item(),3), 'cur-a1 vs 3md max abs diff', round((d_alpha1 - 3*m).abs().max().item(),5))\n",
+ "py_run": 291,
+ "turn": 346
+}

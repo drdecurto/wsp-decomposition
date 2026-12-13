@@ -1,0 +1,71 @@
+Output of your code (Python run 26 of 300, 0.6 s):
+
+ affine en distractor wrong_answer
+world {'facts': {'a': 43, 'b': 17632}, 'family': 'affine'}
+gold {"answer":{"x":"17632/43"},"explanation":"The result follows from the stated data and constraints.","facts":{"a":"43","b":"17632"},"status":"solved"}
+pred {   "status": "solved",   "answer": {     "x": "412"   },   "facts": {     "a": "43",     "b": "17632"   },   "explanation": "The equation a*x = b can be solved for x by dividing both sides by a. Given a = 43 and b = 17632, x = b / a = 17632 / 43 = 412." }
+
+ mean zh-cn counterfactual wrong_answer
+world {'facts': {'a': '782', 'b': 14, 'weight_a': 72, 'weight_b': 2}, 'family': 'mean'}
+gold {"answer":{"mean":"28166/37"},"explanation":"??????????????","facts":{"a":"782","b":"14","weight_a":"72","weight_b":"2"},"status":"solved"}
+pred {   "status": "solved",   "answer": {     "mean": "778/1"   },   "facts": {     "a": 782,     "b": 14,     "weight_a": 72,     "weight_b": 2   },   "explanation": "??????????? (a * weight_a + b * weight_b) / (weight_a + weight_b)?????? (782 * 72 + 14 * 2) / (72 + 2) = (56304 + 28) / 74 = 56332 / 74 
+
+ energy ru base cut_at_max_tokens
+world {'facts': {'capacity_wh': 8550, 'efficiency': '4/5', 'watts': 32}, 'family': 'energy'}
+gold {"answer":{"hours":"855/4"},"explanation":"????????? ??????? ?? ????????? ?????? ? ???????????.","facts":{"capacity_wh":"8550","efficiency":"4/5","watts":"32"},"status":"solved"}
+pred {   "status": "solved",   "answer": {     "hours": "102"   },   "facts": {     "capacity_wh": "8550",     "watts": "32",     "efficiency": "4/5"   },   "explanation": "????? ??????? ???????????? 8550 Wh, ????????????? 4/5, ??????, ????????? ??????? ?????????? 8550 * 4/5 = 6840 Wh. ??? ?????????? ???
+
+ product es boundary wrong_status
+world {'facts': {'domain': 'real', 'total': 1898}, 'family': 'product'}
+gold {"answer":{},"explanation":"Con variables reales sin restricci?n de signo, el objetivo crece sin cota superior finita.","facts":{"domain":"real","total":"1898"},"status":"unbounded"}
+pred {   "status": "solved",   "answer": {     "x": "949",     "y": "949",     "maximum": "900600100"   },   "facts": {     "total": "1898",     "domain": "real"   },   "explanation": "Se maximiza la funci?n x*x*y con la restricci?n x + y = 1898. Al sustituir y = 1898 - x en la funci?n, se obtiene una fu
+
+ energy en counterfactual wrong_answer
+world {'facts': {'capacity_wh': '9831', 'efficiency': '4/5', 'watts': 29}, 'family': 'energy'}
+gold {"answer":{"hours":"1356/5"},"explanation":"The result follows from the stated data and constraints.","facts":{"capacity_wh":"9831","efficiency":"4/5","watts":"29"},"status":"solved"}
+pred {   "status": "solved",   "answer": {     "hours": "169.84615384615384"   },   "facts": {     "capacity_wh": "9831",     "watts": "29",     "efficiency": "4/5"   },   "explanation": "The usable capacity of the battery is calculated by multiplying the total capacity by the efficiency (4/5). Then, the
+
+ energy zh-cn base wrong_answer
+world {'facts': {'capacity_wh': 6440, 'efficiency': '4/5', 'watts': 44}, 'family': 'energy'}
+gold {"answer":{"hours":"1288/11"},"explanation":"??????????????","facts":{"capacity_wh":"6440","efficiency":"4/5","watts":"44"},"status":"solved"}
+pred {   "status": "solved",   "answer": {     "hours": "320"   },   "facts": {     "capacity_wh": "6440",     "watts": "44",     "efficiency": "4/5"   },   "explanation": "????? 6440 Wh?????? 4/5???????? 6440 * 4/5 = 5152 Wh?????? 44 W???????? 5152 / 44 = 320 ???" }
+
+ mean ca context_academic wrong_answer
+world {'facts': {'a': 995, 'b': 28, 'weight_a': 7, 'weight_b': 2}, 'family': 'mean'}
+gold {"answer":{"mean":"7021/9"},"explanation":"El resultat s'obt? de les dades i les restriccions indicades.","facts":{"a":"995","b":"28","weight_a":"7","weight_b":"2"},"status":"solved"}
+pred {   "status": "solved",   "answer": {     "mean": "693.5"   },   "facts": {     "a": "995",     "b": "28",     "weight_a": "7",     "weight_b": "2"   },   "explanation": "La mitjana ponderada es calcula sumant els productes de cada valor per el seu pes i dividint per la suma dels pesos. (995*7 + 28*
+
+ variance zh-cn paraphrase wrong_answer
+world {'facts': {'a': 1503, 'b': 22, 'c': 29, 'convention': 'population'}, 'family': 'variance'}
+gold {"answer":{"variance":"1455362/3"},"explanation":"??????????????","facts":{"a":"1503","b":"22","c":"29","convention":"population"},"status":"solved"}
+pred {   "status": "solved",   "answer": {     "variance": "1230.6666666666666"   },   "facts": {     "a": "1503",     "b": "22",     "c": "29",     "convention": "population"   },   "explanation": "??????????????????????????????????????????????????? population????? n?" }
+
+ mean es counterfactual wrong_answer
+world {'facts': {'a': '1706', 'b': 49, 'weight_a': 54, 'weight_b': 2}, 'family': 'mean'}
+gold {"answer":{"mean":"46111/28"},"explanation":"El resultado se obtiene de los datos y las restricciones indicados.","facts":{"a":"1706","b":"49","weight_a":"54","weight_b":"2"},"status":"solved"}
+pred {   "status": "solved",   "answer": {     "mean": "1706.0"   },   "facts": {     "a": "1706",     "b": "49",     "weight_a": "54",     "weight_b": "2"   },   "explanation": "La media ponderada se calcula multiplicando cada valor por su peso, sumando los resultados y dividiendo entre la suma de los p
+
+ energy eu context_business wrong_answer
+world {'facts': {'capacity_wh': 18390, 'efficiency': '4/5', 'watts': 47}, 'family': 'energy'}
+gold {"answer":{"hours":"14712/47"},"explanation":"Emaitza adierazitako datu eta murrizketetatik ondorioztatzen da.","facts":{"capacity_wh":"18390","efficiency":"4/5","watts":"47"},"status":"solved"}
+pred {   "status": "solved",   "answer": {     "hours": 810   },   "facts": {     "capacity_wh": 18390,     "watts": 47,     "efficiency": 0.8   },   "explanation": "Funtzionamendu-ordua kalkulatzeko, bateria batek izan duen energia totala (Wh) eta karga konstantea (W) kontuan hartzen dira. Bateria batek
+
+ family
+affine 76 34; energy 99 3; mean 79 0; product 87 0; rate 80 29; variance 91 0; 
+
+ view
+base 63 12; boundary 60 10; context_academic 58 3; context_business 61 10; counterfactual 61 10; distractor 65 8; expansion 60 7; paraphrase 59 6; units 25 0; 
+
+ language
+ar 38 6; ca 41 5; de 33 6; en 44 3; es 44 4; eu 35 3; fr 43 4; it 37 7; lb 44 3; pt 36 7; ru 41 7; zh-cn 43 6; zh-tw 33 5; 
+
+Gold samples:
+affine {"answer":{"x":"11232"},"explanation":"The result follows from the stated data and constraints.","facts":{"a":"4","b":"44928"},"status":"solved"}
+energy {"answer":{"hours":"7920/17"},"explanation":"The result follows from the stated data and constraints.","facts":{"capacity_wh":"9900","efficiency":"4/5","watts":"17"},"status":"solved"}
+mean {"answer":{"mean":"34742/21"},"explanation":"The result follows from the stated data and constraints.","facts":{"a":"1737","b":"2","weight_a":"40","weight_b":"2"},"status":"solved"}
+product {"answer":{"maximum":"389344/27","x":"92/3","y":"46/3"},"explanation":"The result follows from the stated data and constraints.","facts":{"domain":"nonnegative","total":"46"},"status":"solved"}
+rate {"answer":{"speed_kmh":"6050/37"},"explanation":"The result follows from the stated data and constraints.","facts":{"distance_km":"6050","duration_h":"37"},"status":"solved"}
+variance {"answer":{"variance":"6283526/9"},"explanation":"The result follows from the stated data and constraints.","facts":{"a":"1816","b":"45","c":"42","convention":"population"},"status":"solved"}
+
+
+[forward passes used: 6 of 10; Python runs used: 26 of 300]

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Inventory: what files/state exist from earlier runs (gen/fwd results, variables)\nimport os, json, glob\nW='runs/cc_opus55_zoo_v5_r7/work'\nprint(sorted(os.listdir(W)))\nfor f in sorted(glob.glob(W+'/gen_*.jsonl'))+sorted(glob.glob(W+'/fwd_*/meta.json')):\n    print(f, os.path.getsize(f))\nprint([k for k in globals().keys() if not k.startswith('_')][:200])\n",
+ "py_run": 28,
+ "turn": 31
+}

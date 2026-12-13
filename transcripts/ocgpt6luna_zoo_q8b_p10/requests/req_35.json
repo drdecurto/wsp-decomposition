@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: the forward tool's generated logs are under its nested work path; locate and inspect failures there.\nimport os,json,collections\nfor root,dirs,files in os.walk(os.getcwd()):\n    if \"gen_7_original.jsonl\" in files:\n        p=os.path.join(root,\"gen_7_original.jsonl\")\n        print(\"found\",p)\n        rows=[json.loads(x) for x in open(p)]\n        print(\"groups\",collections.Counter((r[\"family\"],r[\"view\"]) for r in rows if not r[\"correct\"]).most_common(15))\n        for r in [x for x in rows if x.get(\"failure\")==\"wrong_answer\"][:6]:\n            print(\"\\nMETA\",r[\"id\"],r[\"family\"],r[\"language\"],r[\"view\"])\n            for k,v in r.items():\n                if k not in (\"id\",\"group_id\",\"language\",\"view\",\"family\",\"expected_status\",\"correct\",\"failure\"):\n                    print(k,str(v)[:300])\n",
+ "py_run": 26,
+ "turn": 43
+}

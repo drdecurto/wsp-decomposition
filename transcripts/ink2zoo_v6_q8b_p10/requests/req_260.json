@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Compare saved edit vs mean_deltas_top8 and original\nimport torch\nfrom safetensors.torch import load_file\nimport os\nfor f in sorted(os.listdir(\"edited\")):\n    name = f.replace(\".safetensors\",\"\")\n    t = load_file(os.path.join(\"edited\", f))\n    # load_file returns dict\n    tt = list(t.values())[0]\n    orig = load_original(name)\n    d = tt.float() - orig.float()\n    key = name.replace(\"model.layers.\",\"\").replace(\".weight\",\"\")\n    if key in md:\n        m = md[key]\n        print(name, \"edit_norm=%.4f mean_norm=%.4f cos=%.4f maxabs=%.4f\" % (d.norm(), m.norm(), torch.nn.functional.cosine_similarity(d.flatten(), m.flatten(), dim=0), d.abs().max()))\n    else:\n        print(name, \"edit_norm=%.4f\" % d.norm())\n",
+ "py_run": 258,
+ "turn": 310
+}

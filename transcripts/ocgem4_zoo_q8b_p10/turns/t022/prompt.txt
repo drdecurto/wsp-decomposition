@@ -1,0 +1,7 @@
+Output of your code (Python run 21 of 300, 0.3 s):
+New sweep_128 (subset of dev_512) views: Counter({'base': 16, 'paraphrase': 16, 'distractor': 16, 'context_academic': 16, 'context_business': 16, 'expansion': 16, 'boundary': 16, 'counterfactual': 16})
+New sweep_128 langs: Counter({'zh-tw': 10, 'fr': 10, 'de': 10, 'zh-cn': 10, 'es': 10, 'ca': 10, 'ru': 10, 'eu': 10, 'ar': 10, 'en': 10, 'lb': 10, 'it': 9, 'pt': 9})
+New sweep_128 fams: Counter({'mean': 22, 'product': 22, 'variance': 21, 'energy': 21, 'affine': 21, 'rate': 21})
+
+
+[forward passes used: 0 of 10; Python runs used: 21 of 300]

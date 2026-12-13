@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "Counter({'facts_exact': 262, 'facts_type_only': 75, 'facts_values_differ': 45, 'facts_keys_differ': 1})\n\n--- facts_values_differ\n('base', {'total': ('133', 'x + y = 133')})\n('base', {'total': ('48', 'x + y = 48')})\n('base', {'total': ('1010', 'x + y = 1010')})\n\n--- facts_type_only\n({'a': '552', 'b': '9', 'c': '75', 'convention': 'population'}, {'a': 552, 'b': 9, 'c': 75, 'convention': 'population'})\n({'a': '1667', 'b': '34', 'c': '30', 'convention': 'population'}, {'a': 1667, 'b': 34, 'c': 30, 'convention': 'population'})\n({'a': '1503', 'b': '26', 'c': '44', 'convention': 'population'}, {'a': 1503, 'b': 26, 'c': 44, 'convention': 'population'})\n\n--- facts_keys_differ\n('boundary', {'a': '1503', 'b': '22', 'c': '29', 'convention': None}, {'a': '1503', 'b': '22', 'c': '29'})\n",
+ "seconds": 0.9
+}

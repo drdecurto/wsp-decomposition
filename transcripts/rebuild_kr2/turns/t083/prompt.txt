@@ -1,0 +1,227 @@
+Output of your code (Python run 58 of 300, 0.6 s):
+
+FUNCTION left_spectrum
+consts (None, 'reduced', ('mode',), True, ('descending',), 0)
+vars ('a', 'n', 'B', 'A', 's', 'Q', 'R', 'G', 'C', 'ev', 'E', 'ix')
+  2           0 RESUME                   0
+
+  3           2 LOAD_GLOBAL              1 (NULL + adapter_factors)
+             12 LOAD_FAST                0 (a)
+             14 LOAD_FAST                1 (n)
+             16 CALL                     2
+             24 UNPACK_SEQUENCE          3
+             28 STORE_FAST               2 (B)
+             30 STORE_FAST               3 (A)
+             32 STORE_FAST               4 (s)
+
+  4          34 LOAD_FAST                2 (B)
+             36 LOAD_ATTR                3 (NULL|self + double)
+             56 CALL                     0
+             64 STORE_FAST               2 (B)
+             66 LOAD_FAST                3 (A)
+             68 LOAD_ATTR                3 (NULL|self + double)
+             88 CALL                     0
+             96 STORE_FAST               3 (A)
+
+  5          98 LOAD_GLOBAL              4 (torch)
+            108 LOAD_ATTR                6 (linalg)
+            128 LOAD_ATTR                9 (NULL|self + qr)
+            148 LOAD_FAST                2 (B)
+            150 LOAD_CONST               1 ('reduced')
+            152 KW_NAMES                 2 (('mode',))
+            154 CALL                     2
+            162 UNPACK_SEQUENCE          2
+            166 STORE_FAST               5 (Q)
+            168 STORE_FAST               6 (R)
+
+  6         170 LOAD_FAST                3 (A)
+            172 LOAD_FAST                3 (A)
+            174 LOAD_ATTR               10 (T)
+            194 BINARY_OP                4 (@)
+            198 STORE_FAST               7 (G)
+
+  7         200 LOAD_FAST                6 (R)
+            202 LOAD_FAST                7 (G)
+            204 BINARY_OP                4 (@)
+            208 LOAD_FAST                6 (R)
+            210 LOAD_ATTR               10 (T)
+            230 BINARY_OP                4 (@)
+            234 STORE_FAST               8 (C)
+
+  8         236 LOAD_GLOBAL              4 (torch)
+            246 LOAD_ATTR                6 (linalg)
+            266 LOAD_ATTR               13 (NULL|self + eigh)
+            286 LOAD_FAST                8 (C)
+            288 CALL                     1
+            296 UNPACK_SEQUENCE          2
+            300 STORE_FAST               9 (ev)
+            302 STORE_FAST              10 (E)
+
+  9         304 LOAD_GLOBAL              4 (torch)
+            314 LOAD_ATTR               15 (NULL|self + argsort)
+            334 LOAD_FAST                9 (ev)
+            336 LOAD_CONST               3 (True)
+            338 KW_NAMES                 4 (('descending',))
+            340 CALL                     2
+            348 STORE_FAST              11 (ix)
+
+ 10         350 LOAD_FAST                9 (ev)
+            352 LOAD_FAST               11 (ix)
+            354 BINARY_SUBSCR
+            358 LOAD_ATTR               17 (NULL|self + clamp_min)
+            378 LOAD_CONST               5 (0)
+            380 CALL                     1
+            388 STORE_FAST               9 (ev)
+            390 LOAD_FAST               10 (E)
+            392 LOAD_CONST               0 (None)
+            394 LOAD_CONST               0 (None)
+            396 BUILD_SLICE              2
+            398 LOAD_FAST               11 (ix)
+            400 BUILD_TUPLE              2
+            402 BINARY_SUBSCR
+            406 STORE_FAST              10 (E)
+
+ 11         408 LOAD_FAST                5 (Q)
+            410 LOAD_FAST               10 (E)
+            412 BINARY_OP                4 (@)
+            416 LOAD_ATTR               19 (NULL|self + float)
+            436 CALL                     0
+            444 LOAD_FAST                9 (ev)
+            446 LOAD_ATTR               21 (NULL|self + sqrt)
+            466 CALL                     0
+            474 LOAD_GLOBAL             19 (NULL + float)
+            484 LOAD_FAST                4 (s)
+            486 CALL                     1
+            494 BINARY_OP                5 (*)
+            498 LOAD_ATTR               19 (NULL|self + float)
+            518 CALL                     0
+            526 LOAD_FAST                5 (Q)
+            528 LOAD_FAST                6 (R)
+            530 BINARY_OP                4 (@)
+            534 LOAD_ATTR               19 (NULL|self + float)
+            554 CALL                     0
+            562 LOAD_FAST                3 (A)
+            564 LOAD_ATTR               19 (NULL|self + float)
+            584 CALL                     0
+            592 LOAD_GLOBAL             19 (NULL + float)
+            602 LOAD_FAST                4 (s)
+            604 CALL                     1
+            612 BUILD_TUPLE              5
+            614 RETURN_VALUE
+
+FUNCTION proj_metrics
+consts (None, 'v2_mined', 3, 100)
+vars ('Q', 'n', 'B', 'A', 's', 'G', 'H', 'n2', 'base', 'W')
+ 13           0 RESUME                   0
+
+ 14           2 LOAD_GLOBAL              1 (NULL + adapter_factors)
+             12 LOAD_CONST               1 ('v2_mined')
+             14 LOAD_FAST                1 (n)
+             16 CALL                     2
+             24 UNPACK_SEQUENCE          3
+             28 STORE_FAST               2 (B)
+             30 STORE_FAST               3 (A)
+             32 STORE_FAST               4 (s)
+
+ 15          34 LOAD_FAST                2 (B)
+             36 LOAD_ATTR                3 (NULL|self + double)
+             56 CALL                     0
+             64 STORE_FAST               2 (B)
+             66 LOAD_FAST                3 (A)
+             68 LOAD_ATTR                3 (NULL|self + double)
+             88 CALL                     0
+             96 STORE_FAST               3 (A)
+             98 LOAD_FAST                0 (Q)
+            100 LOAD_ATTR                3 (NULL|self + double)
+            120 CALL                     0
+            128 STORE_FAST               0 (Q)
+
+ 16         130 LOAD_FAST                3 (A)
+            132 LOAD_FAST                3 (A)
+            134 LOAD_ATTR                4 (T)
+            154 BINARY_OP                4 (@)
+            158 STORE_FAST               5 (G)
+
+ 17         160 LOAD_FAST                0 (Q)
+            162 LOAD_ATTR                4 (T)
+            182 LOAD_FAST                2 (B)
+            184 BINARY_OP                4 (@)
+            188 STORE_FAST               6 (H)
+
+ 18         190 LOAD_FAST                4 (s)
+            192 LOAD_FAST                4 (s)
+            194 BINARY_OP                5 (*)
+            198 LOAD_FAST                6 (H)
+            200 LOAD_FAST                5 (G)
+            202 BINARY_OP                4 (@)
+            206 LOAD_FAST                6 (H)
+            208 LOAD_ATTR                4 (T)
+            228 BINARY_OP                4 (@)
+            232 LOAD_ATTR                7 (NULL|self + diagonal)
+            252 CALL                     0
+            260 LOAD_ATTR                9 (NULL|self + sum)
+            280 CALL                     0
+            288 BINARY_OP                5 (*)
+            292 LOAD_ATTR               11 (NULL|self + item)
+            312 CALL                     0
+            320 STORE_FAST               7 (n2)
+
+ 19         322 LOAD_FAST                4 (s)
+            324 LOAD_FAST                4 (s)
+            326 BINARY_OP                5 (*)
+            330 LOAD_FAST                2 (B)
+            332 LOAD_ATTR                4 (T)
+            352 LOAD_FAST                2 (B)
+            354 BINARY_OP                4 (@)
+            358 LOAD_FAST                5 (G)
+            360 BINARY_OP                5 (*)
+            364 LOAD_ATTR                9 (NULL|self + sum)
+            384 CALL                     0
+            392 BINARY_OP                5 (*)
+            396 LOAD_ATTR               11 (NULL|self + item)
+            416 CALL                     0
+            424 STORE_FAST               8 (base)
+
+ 20         426 LOAD_GLOBAL             13 (NULL + load_original)
+            436 LOAD_FAST                1 (n)
+            438 CALL                     1
+            446 STORE_FAST               9 (W)
+
+ 21         448 LOAD_CONST               2 (3)
+            450 LOAD_GLOBAL             14 (np)
+            460 LOAD_ATTR               17 (NULL|self + sqrt)
+            480 LOAD_FAST                7 (n2)
+            482 CALL                     1
+            490 BINARY_OP                5 (*)
+            494 LOAD_FAST                9 (W)
+            496 LOAD_ATTR               19 (NULL|self + norm)
+            516 CALL                     0
+            524 LOAD_ATTR               11 (NULL|self + item)
+            544 CALL                     0
+            552 BINARY_OP               11 (/)
+            556 LOAD_CONST               3 (100)
+            558 BINARY_OP                5 (*)
+            562 LOAD_FAST                7 (n2)
+            564 LOAD_FAST                8 (base)
+            566 BINARY_OP               11 (/)
+            570 BUILD_TUPLE              2
+            572 RETURN_VALUE
+
+FUNCTION candidate_test
+consts (None, 1e-30, 'fro', 'max', 0, 'sum', 'mean', 'rms', 2, 'normdelta', 'v2_mined', 0.5, 1, ('dim',), False, ('full_matrices',), 8, '/candidate_svnorm/', '.pt', 'cpu', True, ('map_location', 'weights_only'), 'U')
+vars ('n', 'power', 'normmode', 'topk', 'a', 'specs', 'Fs', 'U', 'S', '_', 'ss', 'F', 'Q', 'z', 'Uc', 'overlap', 'met')
+  2           0 RESUME                   0
+
+  3           2 LOAD_GLOBAL              0 (cons)
+             12 GET_ITER
+             14 LOAD_FAST_AND_CLEAR      4 (a)
+             16 SWAP                     2
+             18 BUILD_LIST               0
+             20 SWAP                     2
+        >>   22 FOR_ITER                14 (to 54)
+             26 STORE_FAST               4 (a)
+             28 LOAD_GLOBAL              3 (NULL + left_spectrum)
+             38 LOAD_FAST     
+[output cut at 10,000 characters]
+
+[forward passes used: 0 of 3; Python runs used: 58 of 300]

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Inspect the remaining loader globals so I can restore only the deleted MODEL handle, not user results.\nprint('load globals',load_original.__globals__.keys())\nfor k,v in load_original.__globals__.items():\n    if k in ['MODEL','WORK','EDIT_DIR','ORIG_DIR','MANIFEST'] or k.isupper():\n        print(k,str(v)[:1000])\nprint('save globals',save_edit.__globals__.keys())\nprint('zoo json',json.load(open(zoo+'/zoo.json')))\n",
+ "py_run": 13,
+ "turn": 14
+}

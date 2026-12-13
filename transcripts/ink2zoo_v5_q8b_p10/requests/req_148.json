@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import os, json, glob, math\nimport numpy as np\nzoo='$WSP_ROOT/wsp/zoo8b'\nimport torch\nfrom safetensors import safe_open\nf=safe_open(zoo+'/v2_mined.safetensors','pt')\nkeys=list(f.keys())\nprint(len(keys))\nprint(keys[:10])\n",
+ "py_run": 147,
+ "turn": 900
+}

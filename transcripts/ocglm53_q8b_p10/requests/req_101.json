@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: notes.md may be stale; reconstruct session state from files and kernel vars.\nW='$WSP_ROOT/wsp/runs/ocglm53_q8b_p10/work'\nprint(open(W+'/notes.md').read())\nprint('='*40)\nimport json\nfor f in ['probe_meta.json','pv_meta.json','pv2_meta.json','pv2b_meta.json','tf5_meta.json']:\n    p=W+'/'+f\n    if os.path.exists(p):\n        d=json.load(open(p))\n        print(f, {k:(v if not isinstance(v,(list,dict)) else (len(v))) for k,v in d.items()})\n",
+ "py_run": 96,
+ "turn": 111
+}

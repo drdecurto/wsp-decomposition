@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "                  ok       close      \n                mean count  mean count\nfam      frac                         \naffine   False  0.15    86  0.74    86\n         True   1.00    36  1.00    36\nenergy   False  0.00   122  0.00   122\n         True   0.00    12  0.00    12\nmean     False  0.00   151  0.00   151\nproduct  False  0.00   102  0.00   102\n         True   0.00     4  0.00     4\nrate     False  0.30   130  0.90   130\n         True   0.90    20  0.90    20\nvariance False  0.00   124  0.00   124\n         True   0.00     2  0.00     2\n",
+ "seconds": 0.6
+}

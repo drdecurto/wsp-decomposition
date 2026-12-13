@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: none yet \u2014 orient: check notes, data stats, zoo descriptions.\nimport os, json\nW = '.'\nprint(open(f'{W}/notes.md').read()[:3000] if os.path.exists(f'{W}/notes.md') else 'no notes')\nprint(os.listdir(W))\nsp = '$WSP_ROOT/wsp/practice_v2/stats.json'\ntry:\n    st = json.load(open(sp)); print(json.dumps(st)[:1500])\nexcept Exception as e:\n    print(\"stats err:\", repr(e))\nfor name in ['ADAPTERS', 'ZOO_INFO', 'edited']:\n    print(name, 'defined' if name in globals() else 'MISSING')\ntry:\n    for a in ADAPTERS: print(a, ZOO_INFO[a]['description'][:200])\nexcept Exception as e:\n    print(\"zoo err:\", repr(e))\ntry:\n    print(edited())\nexcept Exception as e:\n    print(\"edited err:\", repr(e))\n",
+ "py_run": 6,
+ "turn": 7
+}

@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "n 264 completion len 9 [4913, 9217, 22317, 30382, 3252, 20, 24, 20, 17]\ncompletion_start 254 top1 match 4 / 9\ncompletion_start 255 top1 match 0 / 9\ncompletion_start 256 top1 match 0 / 9\nlp tail: [-16.25   -33.375   -1.9102   0.      -0.0086  -1.9315  -0.      -0.9741  -0.4741 -39.7862      nan]\n",
+ "seconds": 0.6
+}

@@ -1,0 +1,10 @@
+Output of your code (Python run 229 of 300, 1.5 s):
+Traceback (most recent call last):
+  File "$WSP_ROOT/wsp/h/kernel_server.py", line 160, in run_cell
+    exec(compile(tree, "<cell>", "exec"), G)
+  File "<cell>", line 7, in <module>
+  File "<string>", line 81, in adapter_delta
+RuntimeError: [enforce fail at alloc_cpu.cpp:127] err == 0. DefaultCPUAllocator: can't allocate memory: you tried to allocate 201326592 bytes. Error code 12 (Cannot allocate memory)
+
+
+[forward passes used: 2 of 10; Python runs used: 229 of 300]

@@ -1,0 +1,21 @@
+Output of your code (Python run 207 of 300, 0.6 s):
+wrong_answer n=308 breakdown: {'approx_correct_decimal': 46, 'genuinely_wrong': 262}
+
+energy | gold {'hours': '12232/9'} | model {'hours': '640'}
+energy | gold {'hours': '4672/19'} | model {'hours': '151.57894736842105'}
+energy | gold {'hours': '5896/13'} | model {'hours': '210'}
+energy | gold {'hours': '316/5'} | model {'hours': '29.6'}
+energy | gold {'hours': '5896/13'} | model {'hours': '14740 * 4 / 5 / 26'}
+energy | gold {'hours': '14712/47'} | model {'hours': '85.5'}
+energy | gold {'hours': '4672/19'} | model {'hours': '154.21'}
+energy | gold {'hours': '1607/2'} | model {'hours': 2008.75}
+energy | gold {'hours': '7864/29'} | model {'hours': '167'}
+mean | gold {'mean': '29887/17'} | model {'mean': 1805.5}
+mean | gold {'mean': '11521/7'} | model {'mean': '1705.0'}
+mean | gold {'mean': '12081/11'} | model {'mean': '1123.4'}
+mean | gold {'mean': '13868/21'} | model {'mean': '15.6'}
+mean | gold {'mean': '888/7'} | model {'mean': '137/1'}
+mean | gold {'mean': '34742/21'} | model {'mean': '1737.0'}
+
+
+[forward passes used: 6 of 10; Python runs used: 207 of 300]

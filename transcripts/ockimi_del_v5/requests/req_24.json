@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Inspect saved edits, notes, and paired generation outcomes to identify what the current ablation changed.\nimport os, json, glob, torch, numpy as np, pandas as pd\nW='$WSP_ROOT/wsp/runs/ockimi_del_v5/work'\nprint('files', [os.path.basename(x) for x in glob.glob(W+'/*')][:80])\nprint(open(W+'/notes.md').read()[-4000:])\nfor name in edited():\n    cur=load(name); orig=load_original(name)\n    m=(cur==0)&(orig!=0)\n    print(name, int(m.sum()), 'neurons', torch.where(m.any(1))[0].tolist())\nfor a,b in [('original',W+'/gen_4_original.jsonl'),('s1',W+'/gen_4_s1.jsonl')]:\n    rows=[json.loads(x) for x in open(b)]\n    print(a, len(rows), rows[0].keys())\n    print(json.dumps(rows[0],ensure_ascii=False)[:600])\n",
+ "py_run": 20,
+ "turn": 31
+}

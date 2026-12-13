@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import numpy as np, torch, collections, json\n# per-layer norms for a few adapters\nfor ad in ['v2_random','v2_mined','v3_random','v4c_8b_s1']:\n    ts=adapter_tensors(ad)\n    lay=collections.defaultdict(float)\n    for t in ts:\n        d=adapter_delta(ad,t)\n        l=int(t.split('.')[2])\n        lay[l]+=float(d.norm())**2\n    print(ad, [round(lay[l]**0.5,2) for l in range(36)])\n",
+ "py_run": 23,
+ "turn": 27
+}

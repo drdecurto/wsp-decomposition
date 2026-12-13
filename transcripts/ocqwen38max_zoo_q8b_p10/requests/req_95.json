@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: after restart, load() may require a different name/path convention; inspect NAMES/CONFIG and test variants on one tensor.\nprint(\"type NAMES\", type(NAMES), len(NAMES) if hasattr(NAMES,'__len__') else '')\nprint(NAMES[:5])\nprint(\"CONFIG keys\", list(CONFIG.keys())[:20] if isinstance(CONFIG, dict) else CONFIG)\n\ncandidates = [\n    \"model.layers.22.mlp.gate_proj.weight\",\n    \"model.layers.22.mlp.gate_proj.weight.safetensors\",\n    \"$WSP_ROOT/models/Qwen3-8B/model.layers.22.mlp.gate_proj.weight\",\n]\nfor c in candidates:\n    try:\n        t = load(c)\n        print(\"OK\", c, t.shape, t.dtype)\n        break\n    except Exception as e:\n        print(\"ERR\", c, repr(e)[:150])\n",
+ "py_run": 90,
+ "turn": 96
+}

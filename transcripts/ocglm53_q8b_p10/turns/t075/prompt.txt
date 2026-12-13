@@ -1,0 +1,6 @@
+Output of your code (Python run 65 of 300, 0.9 s):
+selected problems 84 | statuses {'infeasible': 4, 'solved': 60, 'needs_clarification': 16, 'unbounded': 4} | views {'boundary': 24, 'expansion': 5, 'distractor': 9, 'context_academic': 12, 'context_business': 13, 'counterfactual': 9, 'paraphrase': 9, 'base': 1, 'units': 2} | langs 13
+rows written: 336
+
+
+[forward passes used: 2 of 10; Python runs used: 65 of 300]

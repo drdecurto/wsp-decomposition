@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Look at wrong_answer examples vs gold, per family\nfor fm in ['variance','mean','product','energy']:\n    r_=next(x for x in G1 if x['family']==fm and x['failure']=='wrong_answer')\n    rr=byid[r_['id']]\n    print('==',fm, r_['language'], r_['view'])\n    print('MODEL:', r_['response'][:300].replace('\\n',' '))\n    print('GOLD :', rr['gold_response'][:300].replace('\\n',' '))\n",
+ "py_run": 33,
+ "turn": 36
+}

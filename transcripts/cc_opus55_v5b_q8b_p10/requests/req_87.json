@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Inspect wrong_schema cases at s1.5 and r->w cases\nO={json.loads(l)['id']:json.loads(l) for l in open('gen_10_original.jsonl')}\nE={json.loads(l)['id']:json.loads(l) for l in open('gen_10_s1.5.jsonl')}\nprint(collections.Counter(order(r) for r in E.values()).most_common(5))\nws=[r for r in E.values() if r['failure']=='wrong_schema']\nprint(collections.Counter(r['view'] for r in ws)); print(ws[0]['response'][-250:])\nrw=[i for i in O if O[i]['correct'] and not E[i]['correct']]; print(collections.Counter((O[i]['view'],E[i]['failure']) for i in rw))\n",
+ "py_run": 77,
+ "turn": 87
+}

@@ -1,0 +1,7 @@
+Output of your code (Python run 33 of 300, 0.6 s):
+candidates 17 Counter({('ru', 'edited_full'): 7, ('ru', 'original_full'): 4, ('en', 'edited_full'): 3, ('sw', 'edited_full'): 2, ('zh', 'edited_full'): 1})
+total approx completion tokens 3264
+items 17 meta [('ru', 'edited_full', 300), ('ru', 'edited_full', 231), ('ru', 'edited_full', 395), ('sw', 'edited_full', 1067), ('en', 'edited_full', 1192), ('ru', 'edited_full', 382), ('sw', 'edited_full', 324), ('ru', 'edited_full', 401), ('en', 'edited_full', 621), ('ru', 'edited_full', 289), ('zh', 'edited_full', 153), ('ru', 'edited_full', 606), ('en', 'edited_full', 649), ('ru', 'original_full', 310), ('ru', 'original_full', 313), ('ru', 'original_full', 317), ('ru', 'original_full', 346)]
+
+
+[forward passes used: 6 of 10; Python runs used: 33 of 300]

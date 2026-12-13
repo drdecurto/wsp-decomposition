@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Reconstruct session state: list work folder, read notes.md fully, find saved edits/summaries\nimport os, json, glob\nW='$WSP_ROOT/wsp/runs/ocglm53_q8b_p10/work'\nfor root,dirs,files in os.walk(W):\n    dirs[:] = [d for d in dirs if d not in ('.','..')]\n    lvl = root.replace(W,'').count(os.sep)\n    print('  '*lvl + os.path.basename(root) + '/' + f' ({len(files)} files)')\n    for f in sorted(files)[:80]:\n        p=os.path.join(root,f)\n        print('  '*(lvl+1) + f + f' {os.path.getsize(p)}')\nprint('='*40)\nprint(open(os.path.join(W,'notes.md')).read())\n",
+ "py_run": 172,
+ "turn": 200
+}

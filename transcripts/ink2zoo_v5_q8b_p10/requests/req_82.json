@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import os\nos.system('free -m; cat /proc/meminfo | head -5')\n",
+ "py_run": 81,
+ "turn": 583
+}

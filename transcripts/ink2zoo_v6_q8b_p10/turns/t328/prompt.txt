@@ -1,0 +1,6 @@
+Output of your code (Python run 275 of 300, 0.6 s):
+total pairs 117 families Counter({'rate': 3978, 'energy': 3861, 'affine': 3536, 'mean': 3432, 'variance': 3432, 'product': 3432})
+[(('ar', 'base'), 200), (('ar', 'boundary'), 200), (('ar', 'context_academic'), 200), (('ar', 'context_business'), 200), (('ar', 'counterfactual'), 200), (('ar', 'distractor'), 200), (('ar', 'expansion'), 200), (('ar', 'paraphrase'), 200), (('ar', 'units'), 67), (('ca', 'base'), 200), (('ca', 'boundary'), 200), (('ca', 'context_academic'), 200), (('ca', 'context_business'), 200), (('ca', 'counterfactual'), 200), (('ca', 'distractor'), 200), (('ca', 'expansion'), 200), (('ca', 'paraphrase'), 200), (('ca', 'units'), 67), (('de', 'base'), 200), (('de', 'boundary'), 200)]
+
+
+[forward passes used: 2 of 10; Python runs used: 275 of 300]

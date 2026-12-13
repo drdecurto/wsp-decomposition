@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Check tf4 label examples for each class, especially prefix tails, to know what decision positions are.\nimport json, os, collections\nwork=\"$WSP_ROOT/wsp/runs/ocqwen38max_q8b_p10/work\"\nlabels=json.load(open(os.path.join(work,\"tf4_labels.json\")))\nfor c in ['slash','int_quote','null','fact_quote']:\n    rows=[l for l in labels if l['class']==c]\n    print(\"\\nCLASS\",c,len(rows))\n    for r in rows[:4]:\n        print({k:r.get(k) for k in ['family','view','language','target','prefix_tail']})\n",
+ "py_run": 92,
+ "turn": 98
+}

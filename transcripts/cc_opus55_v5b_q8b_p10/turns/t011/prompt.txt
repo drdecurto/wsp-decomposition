@@ -1,0 +1,6 @@
+Output of your code (Python run 9 of 300, 0.6 s):
+Counter({'wrongval': 261, 'decimal_approx': 84, 'unparse': 3})
+[(('affine', 'decimal_approx'), 34), (('affine', 'wrongval'), 7), (('energy', 'unparse'), 3), (('energy', 'wrongval'), 60), (('mean', 'wrongval'), 63), (('product', 'wrongval'), 44), (('rate', 'decimal_approx'), 50), (('rate', 'wrongval'), 6), (('variance', 'wrongval'), 81)]
+
+
+[forward passes used: 1 of 10; Python runs used: 9 of 300]

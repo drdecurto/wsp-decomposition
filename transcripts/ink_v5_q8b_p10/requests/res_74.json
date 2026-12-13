@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "dirs near work: ['wsp_node.sbatch', 'task_qwen3_8b_zoo_v4.txt', 'wsp_glm53_chain.sh', 'eval_edit.sh', 'task_qwen3_8b_v5.txt', 'wsp_q32.sbatch', 'build_control.py', 'task_qwen3_8b_zoo_filled.txt', 'wsp_pair.sbatch', 'wsp_node.sbatch.bak_v12', 'task_qwen3_8b_filled_v2.txt', 'node.py', 'task_qwen3_8b_zoo.txt', 'task_qwen3_8b_filled.txt', 'task_qwen3_8b_v4.txt', 'prepare_practice.py', 'wsp_loop.sh', 'wsp_pair_loop.sh', 'wsp_glm53.sbatch', 'kernel_server.py']\n",
+ "seconds": 0.3
+}

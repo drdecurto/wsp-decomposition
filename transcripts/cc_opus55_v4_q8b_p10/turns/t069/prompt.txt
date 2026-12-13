@@ -1,0 +1,6 @@
+Output of your code (Python run 63 of 300, 0.3 s):
+{'base': 1300, 'paraphrase': 1300, 'distractor': 1300, 'counterfactual': 1300, 'boundary': 1300, 'context_academic': 1300, 'context_business': 1300, 'expansion': 1300} {'affine': 1976, 'product': 1976, 'energy': 1872, 'variance': 1664, 'mean': 1456, 'rate': 1456}
+512 {'context_business': 65, 'base': 64, 'paraphrase': 64, 'distractor': 64, 'counterfactual': 64, 'context_academic': 64, 'expansion': 64, 'boundary': 63}
+
+
+[forward passes used: 4 of 10; Python runs used: 63 of 300]

@@ -1,0 +1,24 @@
+{
+ "type": "forward",
+ "spec": {
+  "type": "teacher_forced",
+  "model": "original",
+  "items_file": "$WSP_ROOT/wsp/runs/ocglm53_q8b_p10/work/tf1_items.json",
+  "return": {
+   "token_logprobs": true,
+   "topk": 20,
+   "hidden_states": [
+    10,
+    16,
+    20,
+    24,
+    28,
+    32,
+    36
+   ],
+   "pool": "last"
+  }
+ },
+ "pass": 2,
+ "turn": 25
+}

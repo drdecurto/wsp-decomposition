@@ -1,0 +1,60 @@
+Output of your code (Python run 219 of 300, 0.6 s):
+25 ('affine', 'decimal', 'expl_no', 'expl_has_dec')
+22 ('rate', 'decimal', 'expl_no', 'expl_has_dec')
+19 ('affine', 'decimal', 'expl_pq', 'expl_has_dec')
+16 ('rate', 'decimal', 'expl_num', 'expl_has_dec')
+13 ('rate', 'decimal', 'expl_num', 'expl_no_dec')
+8 ('affine', 'frac', 'expl_pq', 'expl_no_dec')
+7 ('rate', 'decimal', 'expl_no', 'expl_no_dec')
+7 ('affine', 'int', 'expl_no', 'expl_no_dec')
+6 ('affine', 'frac', 'expl_no', 'expl_no_dec')
+3 ('rate', 'int', 'expl_no', 'expl_no_dec')
+2 ('affine', 'decimal', 'expl_no', 'expl_no_dec')
+2 unparse
+2 ('rate', 'decimal', 'expl_pq', 'expl_has_dec')
+2 ('rate', 'frac', 'expl_pq', 'expl_no_dec')
+2 ('rate', 'int', 'expl_num', 'expl_no_dec')
+2 ('rate', 'frac', 'expl_no', 'expl_no_dec')
+1 ('affine', 'int', 'expl_num', 'expl_no_dec')
+1 ('rate', 'frac', 'expl_num', 'expl_no_dec')
+
+== ('affine', 'decimal', 'expl_pq', 'expl_has_dec')
+   57c6845018d742f72462f60d ans= 8502.555555555556 | expl: The equation a*x = b can be solved for x by dividing both sides by a, resulting in x = b/a. Given a = 9 and b = 76523, x = 76523/9 = 8502.555555555556.
+   b315a97a94075f4155cc19ab ans= 1562.81481481 | expl: L'equazione lineare a*x = b ? risolvibile nei reali quando a ? 0. Dato che a = 27 ? 0, la soluzione ? x = b/a = 42196/27 ? 1562.81481481.
+   c1a84bb89e51042333ca9c51 ans= 1562.81481481 | expl: Se resolvi? la ecuaci?n lineal a*x = b, donde a = 27 y b = 42196. Al despejar x, se obtiene x = b/a = 42196/27 ? 1562.81481481.
+== ('affine', 'decimal', 'expl_no', 'expl_has_dec')
+   763b02b21a58b397d1fe86d7 ans= 327.25 | expl: La ecuaci?n a*x = b se resuelve dividiendo ambos lados entre a, lo que da x = b/a. Sustituyendo los valores dados, x = 6545/20 = 327.25.
+   58bfa28fd38aef81abf8843f ans= 1405.5 | expl: L'equaci? a*x = b es resol dividint b entre a. Amb a = 44 i b = 61842, es calcula x = 61842 / 44 = 1405.5.
+   1783c1450ca19b1f2c59843d ans= 1337.8333333333333 | expl: ??? ???????? a*x = b? ???? ??? ??????? ??? a? ?? x = b/a. ?????? ????? ???????: x = 48162 / 36 = 1337.8333333333333.
+== ('affine', 'frac', 'expl_pq', 'expl_no_dec')
+   6f94f36a32bd70a3ffd91278 ans= 38703/13 | expl: Die Gleichung a*x = b wird gel?st, indem x = b/a berechnet wird. Da a = 13 und b = 38703 sind, ergibt sich x = 38703/13.
+   49731cdfcb3bacf986fdbce8 ans= 42196/27 | expl: ????????? a*x = b??? a = 27?b = 42196??? x = b/a = 42196/27?
+   ebedd73b23460bf41ce5467e ans= 38703/13 | expl: ??? ???????? a*x = b? ???? ??? ??????? ??? a? ??? ???? x = b/a. ???? a = 13 ?b = 38703? ???????? x = 38703/13.
+== ('rate', 'decimal', 'expl_num', 'expl_no_dec')
+   2fbfe350f086ebbc1d904e39 ans= 82.16216216216216 | expl: La velocidad media se calcula dividiendo la distancia recorrida entre el tiempo transcurrido. En este caso, 3040 km dividido entre 37 horas da una velocidad med
+   7cef5a275de2c177884fe269 ans= 82.16216216216216 | expl: Die Durchschnittsgeschwindigkeit wird berechnet, indem die zur?ckgelegte Strecke durch die ben?tigte Zeit geteilt wird. 3040 km geteilt durch 37 Stunden ergibt 
+   e0c102b84ac60a421387e1bd ans= 997.7777777777777 | expl: Die Durchschnittsgeschwindigkeit wird berechnet, indem die zur?ckgelegte Strecke durch die ben?tigte Zeit geteilt wird. 8980 km geteilt durch 9 Stunden ergibt e
+== ('rate', 'decimal', 'expl_no', 'expl_has_dec')
+   55a21cfe6f2ea037f2f445e9 ans= 627.9166666666667 | expl: La velocitat mitjana es calcula dividint la dist?ncia recorreguda entre el temps transcorregut. En aquest cas, 17070 km dividits per 24 hores dona una velocitat
+   4864a078516ad2ab28522a4e ans= 894.29 | expl: Batez besteko abiadura kalkulatzeko, distantzia zehaztu behar da km-tan eta denbora ordu-tan. Abiadura honela kalkulatzen da: abiadura = distantzia / denbora. H
+   b7a90ef69413da598de8a977 ans= 236.3157894736842 | expl: ??????? ???????? ?????????????? ??? ????????? ??????????? ?????????? ? ???????. ??? ?????????? ???????????? ???????: ???????? = ?????????? / ?????. ?????????? ?
+== ('rate', 'decimal', 'expl_num', 'expl_has_dec')
+   211b37754be0498736db3101 ans= 997.7777777777777 | expl: ?? ???? ????? ?????? ????? ??????? (8980 ??) ??? ????? (9 ?????) ????? 997.7777777777777 ??/????.
+   0703dad34c03b8364202e639 ans= 12.903225806451613 | expl: De Duerchschn?ttgeschwindigkeit kritt mat der Formel: Geschwindigkeit = Distanz / Z?it. D'Gesamtstrecke ass 400 km an der Z?it vun 31 Stonnen. 400 ? 31 = 12.903
+   ab075a1e618550f66eb1762d ans= 176.8 | expl: La velocit? media si calcola dividendo la distanza percorso per il tempo impiegato. Quindi, 8840 km divisi per 50 ore danno una velocit? media di 176.8 km/h.
+== ('rate', 'decimal', 'expl_no', 'expl_no_dec')
+   bd3a41412b79783c0a010019 ans= 568.75 | expl: La vitesse moyenne est calcul?e en divisant la distance parcourue par la dur?e du trajet. 18200 km divis? par 32 heures ?gale 568,75 km/h.
+   348492b221a0ab5648d3d780 ans= 483.4375 | expl: A velocidade m?dia ? calculada dividindo a dist?ncia percorrida pela dura??o do percurso. 15470 km dividido por 32 horas resulta em 483,4375 km/h.
+   f195b3ccaac40e8fe9776d1e ans= 352.0 | expl: ?? ???? ????? ?????? ????? ??????? (12670 ??) ??? ????? (36 ????) ????? 352 ??/????.
+== ('affine', 'decimal', 'expl_no', 'expl_no_dec')
+   b5e2626d1246d95cb948c637 ans= 662.6181818181818 | expl: L'equazione lineare a*x = b ? risolvibile nei reali. Dato che a ? diverso da zero, esiste una soluzione unica per x, che ? x = b/a.
+   2978175e72acf64b4b8a5d8c ans= 708.0454545454545 | expl: L'equazione lineare a*x = b ? risolvibile nei reali. Dato che a ? diverso da zero, la soluzione ? unica e data da x = b/a.
+== ('affine', 'frac', 'expl_no', 'expl_no_dec')
+   e281894a978f0405e3a7ae78 ans= 10758/11 | expl: Die Gleichung a*x = b mit a = 11 und b = 10758 kann eindeutig gel?st werden, da a ? 0. Die L?sung ist x = b/a = 10758/11.
+   246eeb183424568a48a7d3c9 ans= 61842/44 | expl: ????????? a*x = b ??? x = b/a??? a = 44 ? b = 61842??? x = 61842/44?
+   ee03b1461ac5906607b336a8 ans= 1050/32 | expl: ???? a*x = b??? a = 32?b = 1050??? x = b/a = 1050/32?
+== ('affine', 'int', 'expl_num', 'expl_no_dec')
+   93c09f18742cb5696f75c106 ans= 40 | expl: The equation a*x = b is solved by dividing b by a. Here, 15296 divided by 39 equals 40.
+
+
+[forward passes used: 6 of 10; Python runs used: 219 of 300]

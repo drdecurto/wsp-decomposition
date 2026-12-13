@@ -1,0 +1,12 @@
+Output of your code (Python run 77 of 300, 0.6 s):
+null at null mean 6052.0 min 732.5 max 9899.5
+null at fq mean 2.5 min -456.8 max 234.6
+null at ans mean 1148.5 min 512.2 max 2264.5
+null bg mean 233.85 p99 1192.57 max 1930.38
+ans at ans mean 2966.2 min 1666.9 max 4047.6
+ans at fq mean 669.9 min 532.6 max 752.3
+ans at null mean 1584.6 min 717.8 max 2369.7
+ans bg mean -113.26 p99 1496.11 max 3694.51
+
+
+[forward passes used: 5 of 10; Python runs used: 77 of 300]

@@ -1,0 +1,20 @@
+Output of your code (Python run 56 of 300, 0.6 s):
+['fwd_2', 'fwd_3', 'fwd_6']
+{'n_texts': 16, 'n_tokens': [365, 377, 399, 288, 351, 393, 355, 374, 380, 339, 304, 328, 303, 262, 280, 285], 'pool': 'all', 'files': ['token_logprobs.npy', 'topk_ids.npy', 'topk_logprobs.npy', 'hidden_L35.npy', 'hidden_L36.npy', 'mlp_act_L35.npy'], 'note': 'token_logprobs[i, t] = log p(token t+1 | tokens <= t) (length n-1); topk_*[i, t] = top-k next tokens after position t, for every position t < n incl. the last; right-padded'}
+['hidden_L36.npy', 'hidden_L35.npy', 'topk_ids.npy', 'token_logprobs.npy', 'meta.json', 'mlp_act_L35.npy', 'topk_logprobs.npy']
+ acc 20.1%. failures: wrong_answer 305, wrong_facts 73, wrong_status 24, cut 6.
+- Practice families: affine .57, rate .52, energy/mean/product/variance 0.
+- Main cause: model always writes status/answer FIRST (no derivation before answer) and gives DECIMALS (213/300 wrong answers are decimal strings) instead of exact fractions.
+- Zoo adapters: derivation-first SFT. Consensus (mean of 13) deltas tiny (~0.4% rel), largest in late MLP gate_proj (L22-35).
+- E1: mean-of-13 delta on top8 shared tensors (L35 gate/up, L34 gate/up, L30,29,25,22 gate). Sweep pending (p128.json).
+- Pass4 sweep E1 on p128 (orig 14.1%): s1 14.1, s2 14.8, s4 17.2 (+3.1+-2.9). At s4 output switches to compact {"facts","explanation","status","answer"} order (adapter format); 23 invalid_json from extra '}' token after '"}}' (instead of EOS). Brace-fixed s4 would be 26/128 vs 18. s4 makes values closer (29 'close' repeating decimals vs 13): remaining errors = rounded repeating decimals.
+- Repeating decimals are graded wrong; terminating decimals fine.
+- E1 tensors copied in E1_saved/. Trying E2 (late writers: down35,34,31,30, o35,o30, gate35, up35).
+- Pass5 sweep E2 (late writers) : s2 14.1 (=orig), s4 7.8 (-6.2, breaks JSON). E2 rejected.
+- Current: E1' = 4*mean delta on 7 tensors (E1 minus L25 gate) to free a slot for an EOS fix in L35 down_proj.
+- Pass6 plan: teacher-forced (edited) on items16.json (8 '"}}}' failures + 8 good endings), mlp_act[35], all-token pool -> find input direction at '"}}' positions.
+
+['Fr', 'tofr', 'grade', 'fixbrace', 'nm_', 'c1', 'c2', 'form_of', 'cnt_', 'v_', 'gv_', 'mv', 'close', 'cnt0', 'ids_', 'E2', 'shutil', 'inv_ids', 'okend', 'items16', 'F6', 'meta6', 'A35', 'H36', 'H35', 'TK', 'TL', 'LP', 'QB', 'BR', 'EOS', 'inspect', 'tmpl', 'SEQ', 'it', 'nt', 'rows_', 's_', 'ps', 'd_']
+
+
+[forward passes used: 6 of 10; Python runs used: 56 of 300]

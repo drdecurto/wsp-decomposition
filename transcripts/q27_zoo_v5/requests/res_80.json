@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "gen_7_original.jsonl {'wa_value_wrong': 312, None: 83, 'wrong_facts': 67, 'cut_at_max_tokens': 8, 'wrong_status': 28, 'wa_value_right_fmt': 12, 'wrong_schema': 2}\ngen_7_edited.jsonl {'wa_value_wrong': 311, None: 89, 'wrong_facts': 65, 'wrong_status': 28, 'cut_at_max_tokens': 6, 'wa_value_right_fmt': 11, 'wrong_schema': 2}\n",
+ "seconds": 0.3
+}

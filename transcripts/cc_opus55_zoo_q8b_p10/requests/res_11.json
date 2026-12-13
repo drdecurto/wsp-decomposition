@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "cat       approx_right  cut_at_max_tokens  ...  wrong_status  wrong_value\nfamily                                     ...                           \naffine               5                  0  ...             3            6\nenergy               0                  2  ...             0           66\nmean                 0                  1  ...             9           88\nproduct              0                  3  ...            14           41\nrate                31                  0  ...             0           10\nvariance             0                  1  ...             5           80\n\n[6 rows x 8 columns]\n",
+ "seconds": 0.6
+}

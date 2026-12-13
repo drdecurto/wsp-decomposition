@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# hypothesis: harness appended <|im_end|>\\n; the '\"}}' position is n-3 \u2014 inspect top-k at last few positions\nfor i in range(3):\n    n=meta['n_tokens'][i]\n    for t in range(n-4,n):\n        print(i,t, round(float(lp[i,t-1]),2) if t>0 else None, [(repr(tok.id_to_token(int(a))),round(float(b),2)) for a,b in zip(tki[i,t][:4],tkl[i,t][:4])])\n",
+ "py_run": 33,
+ "turn": 42
+}

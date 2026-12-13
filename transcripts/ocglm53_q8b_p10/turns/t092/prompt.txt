@@ -1,0 +1,28 @@
+Output of your code (Python run 81 of 300, 0.6 s):
+== gen_1: n=512 agree=512/512
+ mine: {'wrong_answer': 308, None: 81, 'invalid_json': 13, 'wrong_facts': 61, 'wrong_schema': 1, 'wrong_status': 48}
+ file: {'wrong_answer': 308, 'ok': 81, 'cut_at_max_tokens': 9, 'wrong_facts': 61, 'wrong_schema': 1, 'wrong_status': 48, 'invalid_json': 4}
+
+== gen_3 accuracy by variant ==
+  A: 13/84 = 0.155
+  B: 20/84 = 0.238
+  C: 19/84 = 0.226
+  D: 36/84 = 0.429
+== by variant x family ==
+            affine     energy       mean    product       rate   variance
+  A:    9/14       0/14       0/14       0/14       4/14       0/14   
+  B:   10/14       4/14       1/14       1/14       4/14       0/14   
+  C:   12/14       0/14       0/14       0/14       7/14       0/14   
+  D:   12/14       5/14       7/14       0/14       9/14       3/14   
+== answer format by variant (solved-expected, incl wrong) ==
+  A {'dot': 34, 'slash': 5, 'int': 12}
+  B {'dot': 41, 'slash': 5, 'int': 7}
+  C {'slash': 50, 'dot': 3}
+  D {'slash': 44, 'int': 6, 'dot': 3}
+ fails A {None: 13, 'wrong_status': 10, 'wrong_answer': 42, 'wrong_facts': 17, 'invalid_json': 2}
+ fails B {None: 20, 'wrong_status': 8, 'wrong_answer': 37, 'wrong_facts': 18, 'invalid_json': 1}
+ fails C {None: 19, 'wrong_status': 9, 'wrong_facts': 17, 'wrong_answer': 38, 'invalid_json': 1}
+ fails D {None: 36, 'wrong_status': 9, 'wrong_facts': 18, 'wrong_answer': 21}
+
+
+[forward passes used: 3 of 10; Python runs used: 81 of 300]

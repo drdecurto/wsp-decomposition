@@ -1,0 +1,8 @@
+Output of your code (Python run 227 of 300, 0.3 s):
+responses containing ? : 22
+Counter({'wrong_facts': 16, 'wrong_status': 5, 'invalid_json': 1})
+correct with ?: 0
+wrong_facts with ? : 16
+
+
+[forward passes used: 2 of 10; Python runs used: 227 of 300]

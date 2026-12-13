@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: reviewing the saved edit, adapter metadata, and compact generation diagnostics will identify a schema-preserving refinement.\nimport os, json, glob, collections, numpy as np, torch\nprint('cwd', os.getcwd())\nprint('work files', [os.path.basename(x) for x in glob.glob('runs/ockimi_zoo_v5_r4/work/*')][:80])\nprint('edited', edited())\nprint('zoo keys', list(ZOO_INFO))\nfor k,v in ZOO_INFO.items(): print(k, v.get('description',''))\nprint('globals', [k for k in globals() if not k.startswith('_')][-80:])\nprint(open('runs/ockimi_zoo_v5_r4/work/notes.md').read()[-5000:])\n",
+ "py_run": 20,
+ "turn": 32
+}

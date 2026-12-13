@@ -1,0 +1,8 @@
+Output of your code (Python run 10 of 300, 0.6 s):
+candidate2 exact same response 89 of 512
+changed among correct 42
+selected [('12eb5d67fe8cda24a062e41f', 'variance', 'ru', 'context_business', '"answer": {     "variance": "112666.66666666666"   },   "facts": {     "a": "1561",     "b": "17",     "c": "3",     "convention":'), ('8592e0a6538876e449cdc73c', 'mean', 'de', 'expansion', '"answer": {     "mean": "256.6666666666667"   },   "facts": {     "a": "649",     "b": "17",     "weight_a": "48",     "weight_b":'), ('1c08f9fdff573ceb76019b2a', 'energy', 'lb', 'base', '"answer": {     "hours": "124.1176470588"   },   "facts": {     "capacity_wh": "4210",     "watts": "17",     "efficiency": "4/5" '), ('14ff72177aa605b9b5eb1e52', 'product', 'ca', 'context_academic', '"answer": {     "x": "568.5",     "y": "568.5",     "maximum": "323287.5"   },   "facts": {     "total": "1137",     "domain": "no'), ('64be9999efb4ce61de402e83', 'rate', 'de', 'units', '"answer": {     "speed_kmh": "20.0"   },   "facts": {     "distance_km": "13470",     "duration_h": "45"   },   "explanation": "Di'), ('fcd56d7b4b0fd9d0368854f6', 'affine', 'en', 'distractor', '"answer": {     "x": "2344.2666666666666666666666666667"   },   "facts": {     "a": "27",     "b": "42196"   },   "explanation": "'), ('30b93ceac87406340963d90a', 'variance', 'ar', 'context_academic', '"answer": {     "variance": "11664.666666666666"   },   "facts": {     "a": "767",     "b": "9",     "c": "69",     "convention": '), ('67881047b019a991f58f5dea', 'mean', 'zh-tw', 'expansion', '"answer": {     "mean": "141.5"   },   "facts": {     "a": "145",     "b": "18",     "weight_a": "12",     "weight_b": "2"   },   ')]
+items 16
+
+
+[forward passes used: 3 of 10; Python runs used: 10 of 300]

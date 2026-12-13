@@ -1,0 +1,265 @@
+Output of your code (Python run 112 of 300, 0.3 s):
+
+ fwd_2 2026-11-05 09:37:00.361518
+{
+ "n_texts": 12,
+ "n_tokens": [
+  354,
+  309,
+  361,
+  372,
+  273,
+  280,
+  262,
+  296,
+  244,
+  237,
+  272,
+  302
+ ],
+ "pool": "all",
+ "files": [
+  "token_logprobs.npy",
+  "topk_ids.npy",
+  "topk_logprobs.npy",
+  "hidden_L0.npy",
+  "hidden_L4.npy",
+  "hidden_L8.npy",
+  "hidden_L12.npy",
+  "hidden_L16.npy",
+  "hidden_L20.npy",
+  "hidden_L24.npy",
+  "hidden_L28.npy",
+  "hidden_L32.npy",
+  "hidden_L34.npy",
+  "hidden_L35.npy",
+  "hidden_L36.npy",
+  "mlp_act_L16.npy",
+  "mlp_act_L20.npy",
+  "mlp_act_L24.npy",
+  "mlp_act_L28.npy",
+  "mlp_act_L32.npy",
+  "mlp_act_L34.npy",
+  "mlp_act_L35.npy"
+ ],
+ "note": "token_logprobs[i, t] = log p(token t+1 | tokens <= t) (length n-1); topk_*[i, t] = top-k next tokens after position t, for every position t < n incl. the last; right-padded"
+}
+[('hidden_L8.npy', 73138304), ('hidden_L4.npy', 73138304), ('mlp_act_L32.npy', 219414656), ('mlp_act_L20.npy', 219414656), ('mlp_act_L34.npy', 219414656), ('hidden_L36.npy', 73138304), ('hidden_L35.npy', 73138304), ('topk_ids.npy', 714368), ('token_logprobs.npy', 17936), ('meta.json', 785), ('mlp_act_L35.npy', 219414656), ('topk_logprobs.npy', 357248), ('mlp_act_L16.npy', 219414656), ('hidden_L20.npy', 73138304), ('hidden_L32.npy', 73138304), ('hidden_L0.npy', 73138304), ('mlp_act_L28.npy', 219414656), ('hidden_L24.npy', 73138304), ('hidden_L28.npy', 73138304), ('hidden_L34.npy', 73138304), ('hidden_L12.npy', 73138304), ('hidden_L16.npy', 73138304), ('mlp_act_L24.npy', 219414656)]
+
+ fwd_3 2026-11-05 09:44:11.113149
+{
+ "n_texts": 16,
+ "n_tokens": [
+  427,
+  400,
+  432,
+  403,
+  441,
+  418,
+  527,
+  499,
+  346,
+  317,
+  369,
+  329,
+  365,
+  432,
+  348,
+  322
+ ],
+ "pool": "last",
+ "files": [
+  "token_logprobs.npy",
+  "topk_ids.npy",
+  "topk_logprobs.npy",
+  "hidden_L24.npy",
+  "hidden_L28.npy",
+  "hidden_L32.npy",
+  "hidden_L34.npy",
+  "hidden_L35.npy",
+  "hidden_L36.npy",
+  "mlp_act_L32.npy",
+  "mlp_act_L34.npy",
+  "mlp_act_L35.npy"
+ ],
+ "note": "token_logprobs[i, t] = log p(token t+1 | tokens <= t) (length n-1); topk_*[i, t] = top-k next tokens after position t, for every position t < n incl. the last; right-padded"
+}
+[('mlp_act_L32.npy', 786560), ('mlp_act_L34.npy', 786560), ('hidden_L36.npy', 262272), ('hidden_L35.npy', 262272), ('topk_ids.npy', 674688), ('token_logprobs.npy', 33792), ('meta.json', 613), ('mlp_act_L35.npy', 786560), ('topk_logprobs.npy', 337408), ('hidden_L32.npy', 262272), ('hidden_L24.npy', 262272), ('hidden_L28.npy', 262272), ('hidden_L34.npy', 262272)]
+
+ fwd_7 2026-11-05 12:14:00.640421
+{
+ "n_texts": 16,
+ "n_tokens": [
+  286,
+  262,
+  268,
+  361,
+  302,
+  337,
+  441,
+  418,
+  527,
+  499,
+  346,
+  317,
+  387,
+  351,
+  354,
+  280
+ ],
+ "pool": "all",
+ "files": [
+  "token_logprobs.npy",
+  "topk_ids.npy",
+  "topk_logprobs.npy",
+  "hidden_L28.npy",
+  "hidden_L32.npy",
+  "hidden_L34.npy",
+  "hidden_L35.npy",
+  "hidden_L36.npy",
+  "mlp_act_L32.npy",
+  "mlp_act_L34.npy",
+  "mlp_act_L35.npy"
+ ],
+ "note": "token_logprobs[i, t] = log p(token t+1 | tokens <= t) (length n-1); topk_*[i, t] = top-k next tokens after position t, for every position t < n incl. the last; right-padded"
+}
+[('mlp_act_L32.npy', 414449792), ('mlp_act_L34.npy', 414449792), ('hidden_L36.npy', 138150016), ('hidden_L35.npy', 138150016), ('topk_ids.npy', 1349248), ('token_logprobs.npy', 33792), ('meta.json', 592), ('mlp_act_L35.npy', 414449792), ('topk_logprobs.npy', 674688), ('hidden_L32.npy', 138150016), ('hidden_L28.npy', 138150016), ('hidden_L34.npy', 138150016)]
+
+ fwd_9 2026-11-05 12:43:52.102443
+{
+ "n_texts": 256,
+ "n_tokens": [
+  304,
+  272,
+  352,
+  320,
+  354,
+  322,
+  365,
+  339,
+  320,
+  288,
+  317,
+  285,
+  302,
+  270,
+  344,
+  312,
+  357,
+  325,
+  309,
+  277,
+  313,
+  281,
+  297,
+  265,
+  433,
+  401,
+  302,
+  270,
+  401,
+  372,
+  333,
+  301,
+  279,
+  250,
+  333,
+  307,
+  354,
+  325,
+  339,
+  307,
+  343,
+  311,
+  300,
+  274,
+  320,
+  291,
+  345,
+  313,
+  287,
+  261,
+  320,
+  291,
+  307,
+  275,
+  335,
+  303,
+  367,
+  335,
+  405,
+  373,
+  324,
+  295,
+  383,
+  351,
+  321,
+  289,
+  362,
+  336,
+  377,
+  345,
+  292,
+  260,
+  284,
+  252,
+  312,
+  280,
+  357,
+  325,
+  294,
+  262,
+  286,
+  257,
+  261,
+  235,
+  326,
+  294,
+  351,
+  319,
+  274,
+  242,
+  268,
+  242,
+  311,
+  279,
+  392,
+  360,
+  351,
+  319,
+  351,
+  319,
+  370,
+  338,
+  330,
+  301,
+  355,
+  323,
+  365,
+  336,
+  375,
+  3
+[('mlp_act_L32.npy', 12583040), ('mlp_act_L34.npy', 12583040), ('hidden_L36.npy', 4194432), ('hidden_L35.npy', 4194432), ('token_logprobs.npy', 442496), ('meta.json', 2213), ('mlp_act_L35.npy', 12583040), ('hidden_L32.npy', 4194432), ('hidden_L34.npy', 4194432)]
+
+Renderer behavior
+canonical_compact string indices must be integers, not 'str'
+canonical_status string indices must be integers, not 'str'
+prettygold string indices must be integers, not 'str'
+statuspretty string indices must be integers, not 'str'
+
+Candidate-null response diffs at all strengths
+strength -1 changed 38
+product boundary zh-cn ORIG '{\n  "status": "solved",\n  "answer": {\n    "x": "304.3333333333333",\n    "y": "608.6666666666667",\n    "maximum": "18763142222222222"\n  },\n  "facts": {\n    "total": "913",\n    "domain": "real"\n  },\n  "explanation": "??? x + y = 913 ???? x*x*y???????????????????? x = 304.333...?y = 608.666...????? 187' NEW '{\n  "status": "solved",\n  "answer": {\n    "x": "304.3333333333333",\n    "y": "608.6666666666667",\n    "maximum": "187333333333333.33"\n  },\n  "facts": {\n    "total": "913",\n    "domain": "real"\n  },\n  "explanation": "??? x + y = 913 ???? x*x*y???????????????????? x = 304.333...?y = 608.666...????? 18'
+mean boundary zh-tw ORIG '{\n  "status": "solved",\n  "answer": {\n    "mean": "44.6666666667"\n  },\n  "facts": {\n    "a": "?",\n    "b": "11",\n    "weight_a": "66",\n    "weight_b": "2"\n  },\n  "explanation": "?????????? a ? b ????????? b=11???? 2?a ???? 66?????????? (a * weight_a + b * weight_b) / (weight_a + weight_b)??? a ?????' NEW '{\n  "status": "solved",\n  "answer": {\n    "mean": "44.666666666666664"\n  },\n  "facts": {\n    "a": "?",\n    "b": "11",\n    "weight_a": "66",\n    "weight_b": "2"\n  },\n  "explanation": "?????????? a ? b ????????? b=11???? 2?a ???? 66?? a ??????????????????"\n}'
+energy boundary de ORIG '{\n  "status": "needs_clarification",\n  "answer": {},\n  "facts": {\n    "capacity_wh": "?",\n    "watts": "35",\n    "efficiency": "4/5"\n  },\n  "explanation": "Die Kapazit?t des Akkus in Wh ist nicht angegeben und erforderlich, um die Betriebsstunden zu berechnen."\n}' NEW '{\n  "status": "needs_clarification",\n  "answer": {},\n  "facts": {\n    "capacity_wh": "?",\n    "watts": "35",\n    "efficiency": "4/5"\n  },\n  "explanation": "Die Kapazit?t des Akkus in Wh ist nicht angegeben und somit erforderlich, um die Betriebsstunden zu berechnen."\n}'
+affine boundary ca ORIG '{\n  "status": "unbounded",\n  "answer": {},\n  "facts": {\n    "a": "0",\n    "b": "36400"\n  },\n  "explanation": "L\'equaci? a*x = b ?s impossible de resoldre quan a = 0 i b ? 0, ja que 0*x = 0 per a qualsevol valor de x, i no pot ser igual a 36400. Per tant, no hi ha soluci?."\n}' NEW '{\n  "status": "unbounded",\n  "answer": {},\n  "facts": {\n    "a": "0",\n    "b": "36400"\n  },\n  "explanation": "L\'equaci? a*x = b ?s impossible de resoldre quan a = 0 i b ? 0, ja que 0*x = 0 per a qualsevol valor de x. Per tant, no hi ha soluci? possible."\n}'
+strength 0.5 changed 36
+product boundary zh-cn ORIG '{\n  "status": "solved",\n  "answer": {\n    "x": "304.3333333333333",\n    "y": "608.6666666666667",\n    "maximum": "18763142222222222"\n  },\n  "facts": {\n    "total": "913",\n    "domain": "real"\n  },\n  "explanation": "??? x + y = 913 ???? x*x*y???????????????????? x = 304.333...?y = 608.666...????? 187' NEW '{\n  "status": "solved",\n  "answer": {\n    "x": "304.3333333333333",\n    "y": "608.6666666666667",\n    "maximum": "18734222222222222"\n  },\n  "facts": {\n    "total": "913",\n    "domain": "real"\n  },\n  "explanation": "??? x + y = 913 ???? x*x*y???????????????????? x = 304.333...?y = 608.666...????? 187'
+energy boundary de ORIG '{\n  "status": "needs_clarification",\n  "answer": {},\n  "facts": {\n    "capacity_wh": "?",\n    "watts": "35",\n    "efficiency": "4/5"\n  },\n  "explanation": "Die Kapazit?t des Akkus in Wh ist nicht angegeben und erforderlich, um die Betriebsstunden zu berechnen."\n}' NEW '{\n  "status": "needs_clarification",\n  "answer": {},\n  "facts": {\n    "capacity_wh": "?",\n    "watts": "35",\n    "efficiency": "4/5"\n  },\n  "explanation": "Die Kapazit?t des Akkus in Wh ist erforderlich, um die Betriebsstunden zu berechnen. Ohne diese Information kann die Aufgabe nicht gel?st werden'
+mean boundary ca ORIG '{\n  "status": "solved",\n  "answer": {\n    "mean": "4.2"\n  },\n  "facts": {\n    "a": "?",\n    "b": "11",\n    "weight_a": "66",\n    "weight_b": "2"\n  },\n  "explanation": "La mitjana ponderada es calcula com (a * pes_a + b * pes_b) / (pes_a + pes_b). Aquesta f?rmula s\'aplica amb els valors donats, tot i' NEW '{\n  "status": "solved",\n  "answer": {\n    "mean": "4.2"\n  },\n  "facts": {\n    "a": "?",\n    "b": "11",\n    "weight_a": "66",\n    "weight_b": "2"\n  },\n  "explanation": "La mitjana ponderada es calcula com (a * pes_a + b * pes_b) / (pes_a + pes_b). Aquesta f?rmula s\'aplica amb els valors donats, tot i'
+mean boundary ar ORIG '{\n  "status": "needs_clarification",\n  "answer": {},\n  "facts": {\n    "a": "?",\n    "b": "11",\n    "weight_a": "66",\n    "weight_b": "2"\n  },\n  "explanation": "?????? a ??????? ??? ???? ???? ??????? ?????? ??????."\n}' NEW '{\n  "status": "needs_clarification",\n  "answer": {},\n  "facts": {\n    "a": "?",\n    "b": "11",\n    "weight_a": "66",\n    "weight_b": "2"\n  },\n  "explanation": "???? a ??????? ??? ???? ???? ??????? ?????? ??????."\n}'
+strength 1 changed 35
+product boundary zh-cn ORIG '{\n  "status": "solved",\n  "answer": {\n    "x": "304.3333333333333",\n    "y": "608.6666666666667",\n    "maximum": "18763142222222222"\n
+[output cut at 10,000 characters]
+
+[forward passes used: 9 of 10; Python runs used: 112 of 300]

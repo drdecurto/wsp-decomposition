@@ -1,0 +1,107 @@
+Forward pass 10 of 10 finished (81.0 s). Summary:
+{
+ "type": "generate",
+ "pass": 10,
+ "edited_tensors": [
+  "model.layers.10.mlp.down_proj.weight",
+  "model.layers.16.mlp.down_proj.weight",
+  "model.layers.22.mlp.down_proj.weight",
+  "model.layers.28.mlp.down_proj.weight",
+  "model.layers.30.mlp.down_proj.weight",
+  "model.layers.32.mlp.down_proj.weight",
+  "model.layers.34.mlp.down_proj.weight",
+  "model.layers.35.mlp.down_proj.weight"
+ ],
+ "original": {
+  "n": 512,
+  "accuracy": 0.0879,
+  "standard_error": 0.0125,
+  "by_language": {
+   "ar": 0.125,
+   "ca": 0.075,
+   "de": 0.053,
+   "en": 0.2,
+   "es": 0.05,
+   "eu": 0.025,
+   "fr": 0.128,
+   "it": 0.0,
+   "lb": 0.0,
+   "pt": 0.103,
+   "ru": 0.128,
+   "zh-cn": 0.154,
+   "zh-tw": 0.103
+  },
+  "by_view": {
+   "base": 0.078,
+   "boundary": 0.2,
+   "context_academic": 0.079,
+   "context_business": 0.062,
+   "counterfactual": 0.081,
+   "distractor": 0.092,
+   "expansion": 0.015,
+   "paraphrase": 0.095
+  },
+  "mean_completion_tokens": 177.9,
+  "share_cut_at_max_tokens": 0.0352,
+  "failures": {
+   "cut_at_max_tokens": 18,
+   "wrong_answer": 379,
+   "wrong_facts": 44,
+   "wrong_status": 25,
+   "invalid_json": 1
+  },
+  "file": "$WSP_ROOT/wsp/runs/ockimi31_zoo_q8b_p10/work/gen_10_original.jsonl"
+ },
+ "edited": {
+  "n": 512,
+  "accuracy": 0.1035,
+  "standard_error": 0.0135,
+  "by_language": {
+   "ar": 0.1,
+   "ca": 0.1,
+   "de": 0.079,
+   "en": 0.2,
+   "es": 0.075,
+   "eu": 0.1,
+   "fr": 0.154,
+   "it": 0.025,
+   "lb": 0.026,
+   "pt": 0.026,
+   "ru": 0.179,
+   "zh-cn": 0.154,
+   "zh-tw": 0.128
+  },
+  "by_view": {
+   "base": 0.062,
+   "boundary": 0.446,
+   "context_academic": 0.048,
+   "context_business": 0.077,
+   "counterfactual": 0.016,
+   "distractor": 0.062,
+   "expansion": 0.015,
+   "paraphrase": 0.095
+  },
+  "mean_completion_tokens": 147.8,
+  "share_cut_at_max_tokens": 0.0391,
+  "failures": {
+   "wrong_schema": 33,
+   "invalid_json": 73,
+   "wrong_answer": 301,
+   "cut_at_max_tokens": 20,
+   "wrong_facts": 24,
+   "wrong_status": 8
+  },
+  "file": "$WSP_ROOT/wsp/runs/ockimi31_zoo_q8b_p10/work/gen_10_edited.jsonl"
+ },
+ "paired": {
+  "n": 512,
+  "difference_edited_minus_original": 0.0156,
+  "standard_error": 0.0132,
+  "wrong_to_right": 27,
+  "right_to_wrong": 19
+ }
+}
+
+You have used all forward passes. Make your final choice now: the tensors in /work/edited when you finish are submitted. Reply WITHOUT a code block, saying what you changed, the evidence for it (measured paired gain with its standard error) and why you expect it to help. (You may still run Python to finalize the edit before that reply.)
+
+[forward passes used: 10 of 10; Python runs used: 26 of 300]

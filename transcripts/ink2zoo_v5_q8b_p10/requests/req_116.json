@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Check practice data stats and .kq folder contents\nimport json, os\nP = '$WSP_ROOT/wsp/practice_v2'\nprint(os.listdir(P))\nwith open(P+'/stats.json') as f: stats = json.load(f)\nprint(str(stats)[:2000])\n",
+ "py_run": 115,
+ "turn": 790
+}

@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "gen_6_original (512, 77, {})\ngen_6_edited (512, 78, {})\ngen_8_original (512, 77, {})\ngen_8_edited (512, 77, {})\n",
+ "seconds": 0.6
+}

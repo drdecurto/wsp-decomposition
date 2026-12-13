@@ -1,0 +1,7 @@
+Output of your code (Python run 27 of 300, 0.3 s):
+n 120 answers 88 family Counter({'rate': 55, 'affine': 33})
+tokens {'/': [14], '.': [13], '?': [30], 'null': [2921], 'needs': [55245], 'clarification': [12821, 2404]}
+[{'id': '78fc5b3ad0aabec286c56f9d', 'completion': '{\n  "status": "solved",\n  "answer": {\n    "speed_kmh": "3131'}, {'id': '3511fd0940d2d44968d55dca', 'completion': '{\n  "status": "solved",\n  "answer": {\n    "speed_kmh": "190'}] [{'id': '78fc5b3ad0aabec286c56f9d', 'kind': 'separator', 'family': 'rate', 'language': 'ar', 'gold': '3131/10', 'num': '3131', 'den': '10'}, {'id': '3511fd0940d2d44968d55dca', 'kind': 'separator', 'family': 'rate', 'language': 'ar', 'gold': '190/17', 'num': '190', 'den': '17'}]
+
+
+[forward passes used: 4 of 10; Python runs used: 27 of 300]

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Flag gold answers that are non-terminating rationals; build sweep set (dev half, unused ids) and a fresh confirm set (conf half, not in conf5)\nfrom fractions import Fraction\ndef nonterm(gr):\n    try: a=json.loads(gr)['answer']\n    except Exception: return None\n    if not a: return None\n    for v in a.values():\n        f=Fraction(str(v)); d=f.denominator\n        while d%2==0: d//=2\n        while d%5==0: d//=5\n        if d!=1: return True\n    return False\ngold['nt']=gold.gold_response.map(nonterm)\nprint(gold.groupby('half').nt.value_counts(dropna=False).to_dict())\nused=set(json.load(open(f'{W}/sweep4_ids.json')))|set(json.load(open(f'{W}/conf5_ids.json')))|set(M.id)|set(g1.index if g1.index.dtype==object else [])\nprint(len(used), gold.index[:2].tolist())\n",
+ "py_run": 97,
+ "turn": 105
+}

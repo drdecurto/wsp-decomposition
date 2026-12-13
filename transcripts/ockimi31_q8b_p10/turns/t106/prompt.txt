@@ -1,0 +1,34 @@
+Output of your code (Python run 87 of 300, 0.6 s):
+
+ 0 prompt suffix 'facts: null.\nassistant\n{\n  "status": "needs_clarification",\n  "answer": {},\n  "facts": {\n    "distance_km": "?",\n    "duration_h": "31"\n  },\n  "explanation": "La distanza percorsa dal treno non ? fornita, quindi non ? possibile calcolare la velocit? media."\n}\n'
+hits tail [(128, "' ?.'"), (150, "' ?'"), (202, "' null'"), (235, '\' "?\'')]
+202 '. Missing facts: null.\n'
+235 ' "distance_km": "?",\n    "duration'
+
+ 1 prompt suffix ', duration_h.\nCanonical facts units: km, h, Wh, W. Missing facts: null.\nassistant\n{"answer":{},"explanation":"Una risposta unica richiede l\'informazione o la convenzione mancante.","facts":{"distance_km":null,"duration_h":"31"},"status":"needs_clarification"}\n'
+hits tail [(128, "' ?.'"), (150, "' ?'"), (202, "' null'"), (242, "'null'")]
+202 '. Missing facts: null.\n'
+242 '":{"distance_km":null,"duration_h":"'
+
+ 2 prompt suffix 's units: km, h, Wh, W. Missing facts: null.\nassistant\n{"explanation":"La distanza percorsa dal treno non ? fornita, quindi non ? possibile calcolare la velocit? media.","answer":{},"facts":{"distance_km":null,"duration_h":"31"},"status":"needs_clarification"}\n'
+hits tail [(128, "' ?.'"), (150, "' ?'"), (202, "' null'"), (248, "'null'")]
+202 '. Missing facts: null.\n'
+248 '":{"distance_km":null,"duration_h":"'
+
+ 3 prompt suffix 'b": "33",\n    "c": "14",\n    "convention": "?"\n  },\n  "explanation": "La convenzione per calcolare la varianza (popolazione o campione) non ? specificata. ? necessario chiarire se si intende utilizzare la divisione per n (popolazione) o per n-1 (campione)."\n}\n'
+hits tail [(128, "' ?.'"), (169, "' ?.'"), (231, "' null'"), (290, '\' "?\'')]
+290 ' "convention": "?"\n  },\n '
+
+ 4 prompt suffix 'on.\nCanonical facts units: km, h, Wh, W. Missing facts: null.\nassistant\n{"answer":{},"explanation":"Una risposta unica richiede l\'informazione o la convenzione mancante.","facts":{"a":"1725","b":"33","c":"14","convention":null},"status":"needs_clarification"}\n'
+hits tail [(128, "' ?.'"), (169, "' ?.'"), (231, "' null'"), (288, "'null'")]
+231 '. Missing facts: null.\n'
+288 '","convention":null},"status":"needs'
+
+ 5 prompt suffix 'la varianza (popolazione o campione) non ? specificata. ? necessario chiarire se si intende utilizzare la divisione per n (popolazione) o per n-1 (campione).","answer":{},"facts":{"a":"1725","b":"33","c":"14","convention":null},"status":"needs_clarification"}\n'
+hits tail [(128, "' ?.'"), (169, "' ?.'"), (231, "' null'"), (323, "'null'")]
+323 '","convention":null},"status":"needs'
+row prompt dict_keys(['family', 'group_id', 'id', 'kind', 'language', 'prompt', 'semantic_id', 'source', 'split', 'view', 'world', 'gold_response'])
+gold {"answer":{},"explanation":"Una risposta unica richiede l'informazione o la convenzione mancante.","facts":{"distance_km":null,"duration_h":"31"},"status":"needs_clarification"}
+
+
+[forward passes used: 8 of 10; Python runs used: 87 of 300]

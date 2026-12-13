@@ -1,0 +1,16 @@
+Output of your code (Python run 176 of 300, 1.2 s):
+rate base | resp ['382.3529411764706'] | gold ['6500/17']
+rate base | resp ['592.22'] | gold ['5330/9']
+rate base | resp ['900'] | gold ['2695/3']
+rate base | resp ['352'] | gold ['6335/18']
+rate base | resp [90.9756] | gold ['3730/41']
+rate base | resp ['352.0'] | gold ['6335/18']
+rate base | resp ['236.3157894736842'] | gold ['4490/19']
+rate paraphrase | resp ['997.7777777777777'] | gold ['8980/9']
+rate paraphrase | resp ['12.7272727273'] | gold ['140/11']
+rate paraphrase | resp ['997.7777777777777'] | gold ['8980/9']
+rate paraphrase | resp ['894.285714'] | gold ['6260/7']
+rate paraphrase | resp ['314.86486486486485'] | gold ['11650/37']
+
+
+[forward passes used: 2 of 10; Python runs used: 176 of 300]

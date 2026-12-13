@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Check process limits that might block mmap\nimport resource\nprint(resource.getrlimit(resource.RLIMIT_AS))\nprint(resource.getrlimit(resource.RLIMIT_NOFILE))\nprint(resource.getrlimit(resource.RLIMIT_MEMLOCK))\n",
+ "py_run": 102,
+ "turn": 684
+}

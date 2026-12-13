@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Candidate 3: put all eight edits into the attention read/write matrices that move token facts into the residual stream.\nfor n in edited(): drop_edit(n)\nchosen=[]\nfor l in [32,33,34,35]:\n    for p in ['v_proj','o_proj']:\n        chosen.append(f'model.layers.{l}.self_attn.{p}.weight')\ninfo=[]\nfor name in chosen:\n    orig=load_original(name).float()\n    delta=sum(adapter_delta(a,name).float() for a in ['v2_mined','v2_mined_s1','v2_mined_s2'])/3\n    save_edit(name,orig+delta)\n    sv=torch.linalg.svdvals(delta)\n    info.append((name,int((sv>sv[0]*1e-6).sum()),float(delta.norm()/orig.norm()),float(delta.norm())))\njson.dump(info,open(work+'/candidate3_info.json','w'),indent=2)\nprint(pd.DataFrame(info,columns=['name','rank','rel','norm']).round(6).to_string(index=False))\nwith open(work+'/notes.md','a') as f:\n    f.write('\\nTF4: gold forced logprob far lower than original failing completion (not simply gold preference); top1 at same prompt often changes answer. Original errors mostly semantic arithmetic/decimals.\\n')\n    f.write('Candidate3: layers32-35 v/o projections, v2 mined 3-seed average. Hypothesis fact transport / output assembly, unlike inactive late MLP edits.\\n')\nprint(edited())\n",
+ "py_run": 14,
+ "turn": 20
+}

@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "0 rate eu distractor ans {'speed_kmh': '4550/3'}\n1 product it counterfactual ans {'maximum': '279738112', 'x': '824', 'y': '412'}\n2 affine lb context_academic ans {'x': '38703/13'}\n3 energy eu distractor ans {'hours': '2632/31'}\n4 mean pt paraphrase ans {'mean': '34742/21'}\n5 variance zh-tw base ans {'variance': '1782158/3'}\n6 rate it boundary ans {}\n7 product zh-tw distractor ans {'maximum': '16384', 'x': '32', 'y': '16'}\n8 affine es boundary ans {}\n9 energy zh-cn boundary ans {}\n10 mean it boundary ans {}\n11 variance it boundary ans {}\n' null' [845] ['?null']\n' ?' [937] ['??']\n' \"?\"' [82729] ['?\"?\"']\n'null' [2921] ['null']\n'?' [30] ['?']\n'\"/' [3115] ['\"/']\n' /' [608] ['?/']\n'/' [14] ['/']\nnorm shape torch.Size([4096])\nTraceback (most recent call last):\n  File \"$WSP_ROOT/wsp/h/kernel_server.py\", line 160, in run_cell\n    exec(compile(tree, \"<cell>\", \"exec\"), G)\n  File \"<cell>\", line 10, in <module>\nTypeError: render() takes 1 positional argument but 2 were given\n",
+ "seconds": 0.6
+}

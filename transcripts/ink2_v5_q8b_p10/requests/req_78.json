@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import os, json\nprint(open('notes.md').read())\nprint('---')\nprint(json.load(open('$WSP_ROOT/wsp/practice_v2/stats.json')))\n",
+ "py_run": 76,
+ "turn": 249
+}

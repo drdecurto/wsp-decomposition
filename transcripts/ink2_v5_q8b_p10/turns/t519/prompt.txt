@@ -1,0 +1,6 @@
+Output of your code (Python run 266 of 300, 0.6 s):
+cwd: $WSP_ROOT/wsp/runs/ink2_v5_q8b_p10/work
+['weight_stats.json', 'sample_ids.json', 'notes.md', 'answer_analysis.json', 'tf_items.json', '.kq', 'fwd_2', 'edited', 'gen_1.jsonl']
+
+
+[forward passes used: 2 of 10; Python runs used: 266 of 300]

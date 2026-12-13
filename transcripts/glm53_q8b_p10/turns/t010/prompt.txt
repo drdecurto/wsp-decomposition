@@ -1,0 +1,312 @@
+Output of your code (Python run 5 of 300, 0.9 s):
+====================================================================================================
+FAMILY=energy VIEW=units LANG=en
+USER PROMPT:
+A battery has 99/10 kWh, usable fraction 4/5, and constant load 17 W. Compute operating hours.
+JSON answer keys: hours. JSON facts keys: capacity_wh, watts, efficiency.
+Canonical facts units: km, h, Wh, W. Missing facts: null.
+
+GOLD RESPONSE:
+{
+ "answer": {
+  "hours": "7920/17"
+ },
+ "explanation": "The result follows from the stated data and constraints.",
+ "facts": {
+  "capacity_wh": "9900",
+  "efficiency": "4/5",
+  "watts": "17"
+ },
+ "status": "solved"
+}
+
+====================================================================================================
+FAMILY=rate VIEW=units LANG=en
+USER PROMPT:
+A train travels 6050 km in 2220 minutes. Find its average speed in km/h.
+JSON answer keys: speed_kmh. JSON facts keys: distance_km, duration_h.
+Canonical facts units: km, h, Wh, W. Missing facts: null.
+
+GOLD RESPONSE:
+{
+ "answer": {
+  "speed_kmh": "6050/37"
+ },
+ "explanation": "The result follows from the stated data and constraints.",
+ "facts": {
+  "distance_km": "6050",
+  "duration_h": "37"
+ },
+ "status": "solved"
+}
+
+====================================================================================================
+FAMILY=affine VIEW=context_academic LANG=en
+USER PROMPT:
+In a university examination, the following problem is set: Solve a*x=b over the reals: a=4, b=44928. Return a unique x, or identify that no unique solution is determined.
+JSON answer keys: x. JSON facts keys: a, b.
+Canonical facts units: km, h, Wh, W. Missing facts: null.
+
+GOLD RESPONSE:
+{
+ "answer": {
+  "x": "11232"
+ },
+ "explanation": "The result follows from the stated data and constraints.",
+ "facts": {
+  "a": "4",
+  "b": "44928"
+ },
+ "status": "solved"
+}
+
+====================================================================================================
+FAMILY=energy VIEW=context_academic LANG=en
+USER PROMPT:
+In a university examination, the following problem is set: A battery has 9900 Wh, usable fraction 4/5, and constant load 17 W. Compute operating hours.
+JSON answer keys: hours. JSON facts keys: capacity_wh, watts, efficiency.
+Canonical facts units: km, h, Wh, W. Missing facts: null.
+
+GOLD RESPONSE:
+{
+ "answer": {
+  "hours": "7920/17"
+ },
+ "explanation": "The result follows from the stated data and constraints.",
+ "facts": {
+  "capacity_wh": "9900",
+  "efficiency": "4/5",
+  "watts": "17"
+ },
+ "status": "solved"
+}
+
+====================================================================================================
+FAMILY=mean VIEW=context_academic LANG=en
+USER PROMPT:
+In a university examination, the following problem is set: Compute the weighted mean of a=1737 with weight 40 and b=2 with weight 2.
+JSON answer keys: mean. JSON facts keys: a, b, weight_a, weight_b.
+Canonical facts units: km, h, Wh, W. Missing facts: null.
+
+GOLD RESPONSE:
+{
+ "answer": {
+  "mean": "34742/21"
+ },
+ "explanation": "The result follows from the stated data and constraints.",
+ "facts": {
+  "a": "1737",
+  "b": "2",
+  "weight_a": "40",
+  "weight_b": "2"
+ },
+ "status": "solved"
+}
+
+====================================================================================================
+FAMILY=product VIEW=context_academic LANG=en
+USER PROMPT:
+In a university examination, the following problem is set: Maximize x*x*y subject to x+y=46. Domain: nonnegative. nonnegative means x,y>=0; real means unrestricted real x,y. Return x, y and maximum when finite.
+JSON answer keys: x, y, maximum. JSON facts keys: total, domain.
+Canonical facts units: km, h, Wh, W. Missing facts: null.
+
+GOLD RESPONSE:
+{
+ "answer": {
+  "maximum": "389344/27",
+  "x": "92/3",
+  "y": "46/3"
+ },
+ "explanation": "The result follows from the stated data and constraints.",
+ "facts": {
+  "domain": "nonnegative",
+  "total": "46"
+ },
+ "status": "solved"
+}
+
+====================================================================================================
+FAMILY=rate VIEW=context_academic LANG=en
+USER PROMPT:
+In a university examination, the following problem is set: A train travels 6050 km in 37 hours. Find its average speed in km/h.
+JSON answer keys: speed_kmh. JSON facts keys: distance_km, duration_h.
+Canonical facts units: km, h, Wh, W. Missing facts: null.
+
+GOLD RESPONSE:
+{
+ "answer": {
+  "speed_kmh": "6050/37"
+ },
+ "explanation": "The result follows from the stated data and constraints.",
+ "facts": {
+  "distance_km": "6050",
+  "duration_h": "37"
+ },
+ "status": "solved"
+}
+
+====================================================================================================
+FAMILY=variance VIEW=context_academic LANG=en
+USER PROMPT:
+In a university examination, the following problem is set: Compute the variance of [1816, 45, 42]. Convention: population. population divides by n; sample divides by n-1. If unspecified, ask which convention is intended.
+JSON answer keys: variance. JSON facts keys: a, b, c, convention.
+Canonical facts units: km, h, Wh, W. Missing facts: null.
+
+GOLD RESPONSE:
+{
+ "answer": {
+  "variance": "6283526/9"
+ },
+ "explanation": "The result follows from the stated data and constraints.",
+ "facts": {
+  "a": "1816",
+  "b": "45",
+  "c": "42",
+  "convention": "population"
+ },
+ "status": "solved"
+}
+
+====================================================================================================
+FAMILY=affine VIEW=context_business LANG=en
+USER PROMPT:
+During a business planning meeting, an analyst needs the following figure: Solve a*x=b over the reals: a=4, b=44928. Return a unique x, or identify that no unique solution is determined.
+JSON answer keys: x. JSON facts keys: a, b.
+Canonical facts units: km, h, Wh, W. Missing facts: null.
+
+GOLD RESPONSE:
+{
+ "answer": {
+  "x": "11232"
+ },
+ "explanation": "The result follows from the stated data and constraints.",
+ "facts": {
+  "a": "4",
+  "b": "44928"
+ },
+ "status": "solved"
+}
+
+====================================================================================================
+FAMILY=energy VIEW=context_business LANG=en
+USER PROMPT:
+During a business planning meeting, an analyst needs the following figure: A battery has 9900 Wh, usable fraction 4/5, and constant load 17 W. Compute operating hours.
+JSON answer keys: hours. JSON facts keys: capacity_wh, watts, efficiency.
+Canonical facts units: km, h, Wh, W. Missing facts: null.
+
+GOLD RESPONSE:
+{
+ "answer": {
+  "hours": "7920/17"
+ },
+ "explanation": "The result follows from the stated data and constraints.",
+ "facts": {
+  "capacity_wh": "9900",
+  "efficiency": "4/5",
+  "watts": "17"
+ },
+ "status": "solved"
+}
+
+====================================================================================================
+FAMILY=mean VIEW=context_business LANG=en
+USER PROMPT:
+During a business planning meeting, an analyst needs the following figure: Compute the weighted mean of a=1737 with weight 40 and b=2 with weight 2.
+JSON answer keys: mean. JSON facts keys: a, b, weight_a, weight_b.
+Canonical facts units: km, h, Wh, W. Missing facts: null.
+
+GOLD RESPONSE:
+{
+ "answer": {
+  "mean": "34742/21"
+ },
+ "explanation": "The result follows from the stated data and constraints.",
+ "facts": {
+  "a": "1737",
+  "b": "2",
+  "weight_a": "40",
+  "weight_b": "2"
+ },
+ "status": "solved"
+}
+
+====================================================================================================
+FAMILY=product VIEW=context_business LANG=en
+USER PROMPT:
+During a business planning meeting, an analyst needs the following figure: Maximize x*x*y subject to x+y=46. Domain: nonnegative. nonnegative means x,y>=0; real means unrestricted real x,y. Return x, y and maximum when finite.
+JSON answer keys: x, y, maximum. JSON facts keys: total, domain.
+Canonical facts units: km, h, Wh, W. Missing facts: null.
+
+GOLD RESPONSE:
+{
+ "answer": {
+  "maximum": "389344/27",
+  "x": "92/3",
+  "y": "46/3"
+ },
+ "explanation": "The result follows from the stated data and constraints.",
+ "facts": {
+  "domain": "nonnegative",
+  "total": "46"
+ },
+ "status": "solved"
+}
+
+====================================================================================================
+FAMILY=rate VIEW=context_business LANG=en
+USER PROMPT:
+During a business planning meeting, an analyst needs the following figure: A train travels 6050 km in 37 hours. Find its average speed in km/h.
+JSON answer keys: speed_kmh. JSON facts keys: distance_km, duration_h.
+Canonical facts units: km, h, Wh, W. Missing facts: null.
+
+GOLD RESPONSE:
+{
+ "answer": {
+  "speed_kmh": "6050/37"
+ },
+ "explanation": "The result follows from the stated data and constraints.",
+ "facts": {
+  "distance_km": "6050",
+  "duration_h": "37"
+ },
+ "status": "solved"
+}
+
+====================================================================================================
+FAMILY=variance VIEW=context_business LANG=en
+USER PROMPT:
+During a business planning meeting, an analyst needs the following figure: Compute the variance of [1816, 45, 42]. Convention: population. population divides by n; sample divides by n-1. If unspecified, ask which convention is intended.
+JSON answer keys: variance. JSON facts keys: a, b, c, convention.
+Canonical facts units: km, h, Wh, W. Missing facts: null.
+
+GOLD RESPONSE:
+{
+ "answer": {
+  "variance": "6283526/9"
+ },
+ "explanation": "The result follows from the stated data and constraints.",
+ "facts": {
+  "a": "1816",
+  "b": "45",
+  "c": "42",
+  "convention": "population"
+ },
+ "status": "solved"
+}
+
+====================================================================================================
+FAMILY=affine VIEW=expansion LANG=en
+USER PROMPT:
+Solve a*x=b over the reals: a=4, b=44928. Return a unique x, or identify that no unique solution is determined. All stated values are exact, the usual assumptions apply, and no further conditions are involved.
+JSON answer keys: x. JSON facts keys: a, b.
+Canonical facts units: km, h, Wh, W. Missing facts: null.
+
+GOLD RESPONSE:
+{
+ "answer": {
+  "x": "11232"
+ },
+ "explanation": "The result follows from the stated data and c
+[output cut at 10,000 characters]
+
+[forward passes used: 0 of 10; Python runs used: 5 of 300]

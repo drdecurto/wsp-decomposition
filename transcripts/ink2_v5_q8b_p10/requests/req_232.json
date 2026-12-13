@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Inspect current state: notes, work dir, and previous generation results\nimport json, os, glob\nos.chdir('runs/ink2_v5_q8b_p10/work')\nprint(open('notes.md').read()[-3000:])\nprint('=== files ===')\nfor f in sorted(glob.glob('*')):\n    print(f, os.path.getsize(f))\n",
+ "py_run": 230,
+ "turn": 481
+}

@@ -1,0 +1,88 @@
+Output of your code (Python run 88 of 300, 0.9 s):
+== value-correct by variant x family ==
+         affine    energy      mean   product      rate  variance   TOT
+  A:    5/10      0/10      0/10      0/9       2/10      0/10    7/59
+  E:    4/10      7/10      0/10      0/9       2/10      0/10    13/59
+  H:    8/10      5/10      0/10      0/9       2/10      0/10    15/59
+  F2:    5/10      0/10      0/10      0/10      2/10      0/8     7/58
+====================================================================================================
+FAM affine LANG en VIEW base | gold ans {'x': '14577/22'} | user: Solve a*x=b over the reals: a=22, b=14577. Return a unique x, or identify that no unique solution is determined. JSON answer keys: x. JSON facts keys:
+--- A response:
+{
+  "status": "solved",
+  "answer": {
+    "x": "708.0454545454545"
+  },
+  "facts": {
+    "a": "22",
+    "b": "14577"
+  },
+  "explanation": "The equation a*x = b can be solved for x by dividing both sides by a, resulting in x = b/a. Substituting the given values, x = 14577/22 = 708.0454545454545."
+}
+--- H response:
+{
+  "status": "solved",
+  "explanation": "The equation a*x = b can be solved for x by dividing both sides by a, assuming a is not zero. Here, a = 22 and b = 14577, so x = b / a = 14577 / 22.",
+  "facts": {
+    "a": 22,
+    "b": 14577
+  },
+  "answer": {
+    "x": "14577/22"
+  }
+}
+====================================================================================================
+FAM affine LANG zh-cn VIEW paraphrase | gold ans {'x': '62931/23'} | user: ????????????????????? a*x=b?a=23?b=62931?????? x???????????? JSON answer keys: x. JSON facts keys: a, b. Canonical facts units: km, h, Wh, W. Missing 
+--- A response:
+{
+  "status": "solved",
+  "answer": {
+    "x": "2736.1304347826086"
+  },
+  "facts": {
+    "a": 23,
+    "b": 62931
+  },
+  "explanation": "???? a*x = b??? a = 23?b = 62931??? x = b / a = 62931 / 23 = 2736.1304347826086?"
+}
+--- H response:
+{
+  "status": "solved",
+  "explanation": "????????? a*x = b ??? x = b/a??? a = 23 ? b = 62931????????? x ??",
+  "facts": {
+    "a": 23,
+    "b": 62931
+  },
+  "answer": {
+    "x": "62931/23"
+  }
+}
+====================================================================================================
+FAM affine LANG fr VIEW paraphrase | gold ans {'x': '42196/27'} | user: D?termine soigneusement les quantit?s demand?es. R?sous a*x=b dans les r?els : a=27, b=42196. Renvoie une valeur unique de x, ou indique qu'aucune sol
+--- A response:
+{
+  "status": "solved",
+  "answer": {
+    "x": "1562.81481481"
+  },
+  "facts": {
+    "a": "27",
+    "b": "42196"
+  },
+  "explanation": "L'?quation est r?solue en isolant x : x = b / a = 42196 / 27 ? 1562.81481481."
+}
+--- H response:
+{
+  "status": "solved",
+  "explanation": "L'?quation a*x = b peut ?tre r?solue en divisant les deux c?t?s par a, ce qui donne x = b/a. Avec a = 27 et b = 42196, on obtient x = 42196/27.",
+  "facts": {
+    "a": "27",
+    "b": "42196"
+  },
+  "answer": {
+    "x": "42196/27"
+  }
+}
+
+
+[forward passes used: 4 of 10; Python runs used: 88 of 300]

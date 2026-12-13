@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: the valid last position is n_tokens[i]-1, not the padded -1; inspect top-k there.\nimport numpy as np, json, os\nwork = \"$WSP_ROOT/wsp/runs/ocqwen38max_q8b_p10/work\"\nfwd = os.path.join(work, \"fwd_2\")\nmeta = json.load(open(os.path.join(fwd, \"meta.json\")))\ntopk_ids = np.load(os.path.join(fwd, \"topk_ids.npy\"))\ntopk_lp = np.load(os.path.join(fwd, \"topk_logprobs.npy\"))\nlabels = json.load(open(os.path.join(work, \"tf_labels.json\")))\nn_tokens = meta[\"n_tokens\"]\nprint(\"n_tokens:\", n_tokens)\n\ndef tokstr(tid):\n    return tok.decode([int(tid)])\n\nfor i, lab in enumerate(labels):\n    pos = n_tokens[i] - 1\n    row = topk_ids[i, pos, :]\n    lps = topk_lp[i, pos, :]\n    toks=[]\n    for tid, lp in zip(row, lps):\n        if int(tid) < 0 or np.isnan(lp): continue\n        toks.append((tokstr(int(tid)), float(lp)))\n    print(f\"\\n{lab['group']} {lab['id']} gold={lab['gold_value']}\")\n    print(\"  top10:\", [(repr(t), round(lp,2)) for t,lp in toks[:10]])\n",
+ "py_run": 18,
+ "turn": 21
+}

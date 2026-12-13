@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "s4 decimals: 47 rationals: 13 other: 19\nCounter({'wrong_answer': 39, None: 27, 'invalid_json': 18, 'wrong_facts': 6, 'wrong_status': 5, 'wrong_schema': 3, 'cut_at_max_tokens': 2})\nremaining wrong_answer: 39 of which decimal-approx: 10\n",
+ "seconds": 0.9
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import os\n# create alpha6 snapshot from current saved edit? No: current is alpha6 (edited_alpha4 + 2md). Save snapshot as edited_alpha6.\nimport shutil\nshutil.rmtree('edited_alpha6', ignore_errors=True)\nshutil.copytree('edited', 'edited_alpha6')\nprint(os.listdir('edited_alpha6'))\n",
+ "py_run": 298,
+ "turn": 355
+}

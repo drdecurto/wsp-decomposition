@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Attribute pass-9 gains: per family/view w2r, and fraction use in answers orig vs edited; save best_2\nE={json.loads(l)['id']:json.loads(l) for l in open(f'{W}/gen_9_edited.jsonl')}\nO={json.loads(l)['id']:json.loads(l) for l in open(f'{W}/gen_9_original.jsonl')}\nrows=[]\nfor i in E:\n    fe=bool(re.search(r'\"answer\"\\s*:\\s*\\{[^}]*/',E[i]['response'])); fo=bool(re.search(r'\"answer\"\\s*:\\s*\\{[^}]*/',O[i]['response']))\n    rows.append(dict(id=i,fam=E[i]['family'],view=E[i]['view'],oc=O[i]['correct'],ec=E[i]['correct'],fo=fo,fe=fe,ofail=O[i]['failure']))\nT=pd.DataFrame(rows)\nprint('frac use orig',T.fo.sum(),'edited',T.fe.sum())\nw=T[(~T.oc)&T.ec]; print(w.groupby(['fam','view']).size().to_dict()); print(w.ofail.value_counts().to_dict(), 'frac in edited among w2r', w.fe.sum())\nprint(T.groupby('fam')[['oc','ec']].mean().round(3).to_dict())\nshutil.copytree(_ED, f'{W}/best_2', dirs_exist_ok=True); print(os.listdir(f'{W}/best_2'))\n",
+ "py_run": 107,
+ "turn": 118
+}

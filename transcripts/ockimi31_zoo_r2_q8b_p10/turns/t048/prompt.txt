@@ -1,0 +1,19 @@
+Output of your code (Python run 38 of 300, 2.1 s):
+available confirm rows 2600 groups 24
+never generated candidates 2347
+selected 256 Counter({'base': 39, 'paraphrase': 39, 'distractor': 39, 'counterfactual': 35, 'boundary': 26, 'context_academic': 26, 'context_business': 26, 'expansion': 26}) Counter({'en': 20, 'es': 20, 'ca': 20, 'ar': 20, 'lb': 20, 'eu': 20, 'fr': 20, 'pt': 20, 'it': 20, 'de': 19, 'ru': 19, 'zh-cn': 19, 'zh-tw': 19})
+s2 Counter({('wrong_facts', None): 2, ('wrong_status', None): 2, ('cut_at_max_tokens', None): 1, (None, 'wrong_facts'): 1, (None, 'wrong_answer'): 1})
+s3 Counter({('wrong_facts', None): 4, ('wrong_answer', None): 3, ('wrong_status', None): 3, ('cut_at_max_tokens', None): 1, (None, 'wrong_schema'): 1, (None, 'wrong_answer'): 1})
+s4 Counter({('wrong_facts', None): 5, ('wrong_answer', None): 2, ('wrong_status', None): 2, (None, 'cut_at_max_tokens'): 1, (None, 'wrong_schema'): 1})
+boundary a3 fixes:
+eu rate orig {   "status": "needs_clarification",   "answer": {},   "facts": {     "distance_km": "?",     "duration_h": "17"   },   "explanation": "Falta da distantzia (km) new {"facts":{"distance_km":null,"duration_h":17},"explanation":"distance_km falta da.","status":"needs_clarification","answer":{}}
+ru rate orig {   "status": "needs_clarification",   "answer": {},   "facts": {     "distance_km": "?",     "duration_h": "17"   },   "explanation": "?????????? ??????????, ? new {"facts":{"distance_km":null,"duration_h":"17"},"explanation":"??????????? ???????????? ??????????.","status":"needs_clarification","answer":{}}
+de mean orig {   "status": "needs_clarification",   "answer": {},   "facts": {     "a": "?",     "b": "2",     "weight_a": "40",     "weight_b": "2"   },   "explanation": "D new {"facts":{"a":null,"b":"2","weight_a":"40","weight_b":"2"},"explanation":"a ist nicht bekannt und kann daher nicht berechnet werden.","status":"needs_clarificat
+ru affine orig {   "status": "unbounded",   "answer": {},   "facts": {     "a": "0",     "b": "36400"   },   "explanation": "????????? a*x = b ??? a = 0 ???????????? ? 0*x = 3 new {"facts":{"a":"0","b":"36400"},"explanation":"????????? a*x = b ????? ?????????? ????? ???????, ???? a = 0 ? b ? 0, ??? ??? 0*x = 0 ? 36400 ??? ?????? x. ??????
+ru rate orig {   "status": "needs_clarification",   "answer": {},   "facts": {     "distance_km": "?",     "duration_h": "9"   },   "explanation": "?????????? ??????????, ?? new {"facts":{"distance_km":null,"duration_h":"9"},"explanation":"??????????? ???????????? ?????????? ??? ??????? ??????.","status":"needs_clarification","answer":{
+ru affine orig {   "status": "unbounded",   "answer": {},   "facts": {     "a": "0",     "b": "6321"   },   "explanation": "????????? a*x = b ??? a = 0 ???????????? ? 0*x = 63 new {"facts":{"a":"0","b":"6321"},"explanation":"????????? a*x = b ??? a = 0 ? b = 6321 ?? ????? ???????, ??? ??? 0*x = 0 ? 6321 ??? ?????? x.","status":"infeasible
+en variance orig {   "status": "solved",   "answer": {     "variance": "122500.66666666666"   },   "facts": {     "a": 843,     "b": 43,     "c": 62,     "convention": "populati new {"facts":{"a":"843","b":"43","c":"62","convention":null},"status":"needs_clarification","explanation":"Convention is unspecified; the variance depends on whethe
+a3 saved
+
+
+[forward passes used: 8 of 10; Python runs used: 38 of 300]

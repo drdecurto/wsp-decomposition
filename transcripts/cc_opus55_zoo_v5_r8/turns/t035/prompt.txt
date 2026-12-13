@@ -1,0 +1,6 @@
+Output of your code (Python run 32 of 300, 0.6 s):
+512 ['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens', 'response']
+{'id': '5a51de243c05e6c02e7c80d1', 'group_id': 'ff8d3026e7e4527ff3d345af', 'language': 'ar', 'view': 'base', 'family': 'energy', 'expected_status': 'solved', 'correct': 'False', 'failure': 'wrong_answer', 'finish_reason': 'stop', 'completion_tokens': '135', 'response': '{\n  "status": "solved",\n  "answer": {\n    "hours": "560"\n  },\n  "facts": {\n    "capacity_wh": "3360",\n    "watts": "29",\n    "efficiency": "4/5"\n  },\n'}
+
+
+[forward passes used: 2 of 10; Python runs used: 32 of 300]

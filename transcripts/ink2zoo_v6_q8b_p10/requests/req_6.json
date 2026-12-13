@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import os\nfor p in ['$WSP_ROOT/wsp/ink2zoo_v6_q8b_p10',\n          '$WSP_ROOT/wsp/../ink2zoo_v6_q8b_p10',\n          'runs/ink2zoo_v6_q8b_p10/work']:\n    print(p, os.path.exists(p))\nprint(os.getcwd())\n",
+ "py_run": 6,
+ "turn": 9
+}

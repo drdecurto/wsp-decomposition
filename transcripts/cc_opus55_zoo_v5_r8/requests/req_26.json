@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "print(ti.shape, tl.shape, json.load(open(f'{fd}/meta.json')).keys() if os.path.exists(f'{fd}/meta.json') else None)\n",
+ "py_run": 24,
+ "turn": 26
+}

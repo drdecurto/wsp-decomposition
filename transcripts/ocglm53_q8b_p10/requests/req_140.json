@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Reconstruct: original prompt wording (system+user), key-order mentions, and full taxonomy\nimport json, collections, re\nfrom fractions import Fraction\nW='$WSP_ROOT/wsp/runs/ocglm53_q8b_p10/work'\nP=[json.loads(l) for l in open('$WSP_ROOT/wsp/practice/practice.jsonl')]\nBYID={r['id']:r for r in P}\nprint('rows',len(P))\n# 1) full prompt of one base row and one boundary row\nfor want in [('en','base'),('en','boundary'),('es','boundary')]:\n    for r in P:\n        if r['language']==want[0] and r['view']==want[1]:\n            print('='*30, want, r['family'])\n            for m in r['prompt']:\n                print('---',m['role'],'---'); print(m['content'][:700])\n            print('WORLD:', json.dumps(r['world'])[:300])\n            print('GOLD:', json.dumps(r['gold_response'])[:400])\n            break\n# 2) does any prompt mention key order?\ncnt=0\nfor r in P[:3000]:\n    u=r['prompt'][-1]['content']\n    if 'order' in u.lower(): cnt+=1\nprint('prompts mentioning order (first 3000):',cnt)\n",
+ "py_run": 135,
+ "turn": 152
+}

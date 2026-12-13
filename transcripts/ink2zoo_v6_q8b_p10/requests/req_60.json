@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json\nwork = \"$WSP_ROOT/wsp/runs/ink2zoo_v6_q8b_p10/work\"\nprint(open(work+\"/tensor_names.json\").read()[:2000])\nprint(open(work+\"/sample_ids.json\").read()[:500])\n",
+ "py_run": 59,
+ "turn": 70
+}

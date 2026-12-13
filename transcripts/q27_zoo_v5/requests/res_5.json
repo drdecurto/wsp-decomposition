@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "selected 512\nby lang Counter({'es': 43, 'de': 43, 'ru': 43, 'ar': 41, 'lb': 40, 'fr': 39, 'it': 39, 'zh-tw': 39, 'eu': 38, 'pt': 38, 'zh-cn': 38, 'ca': 37, 'en': 34})\nby view Counter({'units': 96, 'base': 52, 'paraphrase': 52, 'distractor': 52, 'context_academic': 52, 'context_business': 52, 'expansion': 52, 'boundary': 52, 'counterfactual': 52})\nby family Counter({'rate': 134, 'energy': 111, 'affine': 74, 'mean': 69, 'variance': 62, 'product': 62})\nwrote diag1_ids.json 512\n",
+ "seconds": 0.6
+}

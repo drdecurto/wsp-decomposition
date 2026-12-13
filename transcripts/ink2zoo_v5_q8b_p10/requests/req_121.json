@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Review recent exploration code and outputs (around index 105-120)\nimport os\nW = '$WSP_ROOT/wsp/runs/ink2zoo_v5_q8b_p10/work/.kq'\nfor i in range(105, 121):\n    cf, of = f'{W}/code_{i}.py', f'{W}/out_{i}.json'\n    if os.path.exists(cf):\n        print('='*20, 'code', i)\n        print(open(cf).read()[:600])\n        if os.path.exists(of):\n            print('-'*10, 'out', i)\n            print(open(of).read()[:800])\n",
+ "py_run": 120,
+ "turn": 795
+}

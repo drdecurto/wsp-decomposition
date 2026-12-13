@@ -1,0 +1,16 @@
+Output of your code (Python run 74 of 300, 2.7 s):
+A2 n= 512 overlap: 0 fams: {'affine': 88, 'energy': 88, 'mean': 88, 'product': 88, 'rate': 80, 'variance': 80}
+A3 n= 512 overlap: 0 fams: {'affine': 88, 'energy': 88, 'mean': 88, 'product': 88, 'rate': 80, 'variance': 80}
+A2?A3: 18
+a=1 reproduces current edit, maxabs dev = 0.0
+  a=1.5 model.layers.22.mlp.gate_proj.weight relL2=0.00614
+  a=1.5 model.layers.22.mlp.up_proj.weight relL2=0.00488
+  a=1.5 model.layers.23.mlp.up_proj.weight relL2=0.00514
+  a=1.5 model.layers.33.mlp.up_proj.weight relL2=0.00464
+  a=1.5 model.layers.34.mlp.gate_proj.weight relL2=0.00628
+  a=1.5 model.layers.34.mlp.up_proj.weight relL2=0.00578
+  a=1.5 model.layers.35.mlp.gate_proj.weight relL2=0.00678
+  a=1.5 model.layers.35.mlp.up_proj.weight relL2=0.00598
+
+
+[forward passes used: 7 of 10; Python runs used: 74 of 300]

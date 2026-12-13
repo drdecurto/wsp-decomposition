@@ -1,0 +1,240 @@
+Output of your code (Python run 35 of 300, 0.9 s):
+
+===== wrong_facts
+128bb4182171134cbfaa7e02 fam product view base lang en
+ gold ans {'maximum': '4121204000/27', 'x': '2020/3', 'y': '1010/3'} status solved
+ resp ans {'x': '505', 'y': '505', 'maximum': '255025'} status solved
+ fact diffs (key, gold, resp): [('total', '1010', 'x + y = 1010')]
+5e3ccef4b33ef61e2c287aed fam product view base lang ca
+ gold ans {'maximum': '9495710816/27', 'x': '2668/3', 'y': '1334/3'} status solved
+ resp ans {'x': '667', 'y': '667', 'maximum': '444889'} status solved
+ fact diffs (key, gold, resp): [('total', '1334', 'x+y=1334')]
+3712a23609271b62e7443256 fam product view base lang ar
+ gold ans {'maximum': '7534611500/27', 'x': '2470/3', 'y': '1235/3'} status solved
+ resp ans {'x': '411.6666666666667', 'y': '823.3333333333333', 'maximum': '339333333.3333333'} status solved
+ fact diffs (key, gold, resp): [('total', '1235', 'x + y = 1235')]
+3d5a1db5db78ecb74fe782bc fam product view base lang lb
+ gold ans {'maximum': '24796333012/27', 'x': '3674/3', 'y': '1837/3'} status solved
+ resp ans {'x': '612.3333333333333', 'y': '1224.6666666666666', 'maximum': '751641.3333333333'} status solved
+ fact diffs (key, gold, resp): [('domain', 'nonnegative', 'real')]
+770bc5d2944282d04e9e56ba fam product view base lang eu
+ gold ans {'maximum': '158607284', 'x': '682', 'y': '341'} status solved
+ resp ans {'x': 511.5, 'y': 511.5, 'maximum': 261630.375} status solved
+ fact diffs (key, gold, resp): [('total', '1023', '511.5 + 511.5 = 1023')]
+c3856cbf4ecab448191808fc fam product view paraphrase lang ar
+ gold ans {'maximum': '7353062500/27', 'x': '2450/3', 'y': '1225/3'} status solved
+ resp ans {'x': '612.5', 'y': '612.5', 'maximum': '375156.25'} status solved
+ fact diffs (key, gold, resp): [('total', '1225', 'x + y = 1225')]
+049dcdb3253dfa60d001cb9a fam product view paraphrase lang ar
+ gold ans {'maximum': '9410548/27', 'x': '266/3', 'y': '133/3'} status solved
+ resp ans {'x': '66.5', 'y': '66.5', 'maximum': '4422.0625'} status solved
+ fact diffs (key, gold, resp): [('total', '133', 'x + y = 133')]
+02784351baa7075bf519fc55 fam product view paraphrase lang eu
+ gold ans {'maximum': '32969632/27', 'x': '404/3', 'y': '202/3'} status solved
+ resp ans {'x': 101, 'y': 101, 'maximum': 1020101} status solved
+ fact diffs (key, gold, resp): [('total', '202', '101 + 101 = 202')]
+744bf5cfad4ada0c653f0d3c fam product view paraphrase lang ru
+ gold ans {'maximum': '85015732', 'x': '554', 'y': '277'} status solved
+ resp ans {'x': '831', 'y': '0', 'maximum': '690561'} status solved
+ fact diffs (key, gold, resp): [('total', '831', 'x + y = 831')]
+f585bd982cf6ea4e3575ce88 fam product view distractor lang ru
+ gold ans {'maximum': '32969632/27', 'x': '404/3', 'y': '202/3'} status solved
+ resp ans {'x': '101', 'y': '101', 'maximum': '1020101'} status solved
+ fact diffs (key, gold, resp): [('total', '202', '101+101')]
+4129aea52f05072ffac24e69 fam product view counterfactual lang en
+ gold ans {'maximum': '1443776512/27', 'x': '1424/3', 'y': '712/3'} status solved
+ resp ans {'x': '356', 'y': '356', 'maximum': '1267336'} status solved
+ fact diffs (key, gold, resp): [('total', '712', 'x + y = 712')]
+f1e035d5d0d24c8afea1e93b fam product view counterfactual lang lb
+ gold ans {'maximum': '479292628/27', 'x': '986/3', 'y': '493/3'} status solved
+ resp ans {'x': '328.66666666666665', 'y': '164.33333333333334', 'maximum': '108108.88888888888'} status solved
+ fact diffs (key, gold, resp): [('domain', 'nonnegative', 'real'), ('total', '493', '1')]
+
+===== wrong_status
+52592162d7c7b436cd881f8e fam variance view counterfactual lang eu
+ gold ans {'variance': '7092392/9'} status solved
+ resp ans {} status needs_clarification
+ fact diffs (key, gold, resp): [('a', '1913', 1913), ('b', '43', 43), ('c', '17', 17), ('convention', 'population', None)]
+f6788931f85bff43df514c11 fam mean view counterfactual lang eu
+ gold ans {'mean': '59807/34'} status solved
+ resp ans {} status needs_clarification
+ fact diffs (key, gold, resp): [('a', '1812', 1812), ('b', '11', 11), ('weight_a', '66', 66), ('weight_b', '2', 2)]
+3525414d1acc246e4d524e7f fam product view boundary lang es
+ gold ans {} status unbounded
+ resp ans {'x': '568.5', 'y': '568.5', 'maximum': '323282.25'} status solved
+ fact diffs (key, gold, resp): []
+080c15067e3091f08cf84cf3 fam product view boundary lang ca
+ gold ans {} status unbounded
+ resp ans {'x': '101', 'y': '101', 'maximum': '1020101'} status solved
+ fact diffs (key, gold, resp): []
+173fd9e6f9f074a63bae6f74 fam affine view boundary lang ca
+ gold ans {} status infeasible
+ resp ans {} status unbounded
+ fact diffs (key, gold, resp): []
+9a2109af55b45c0d70401a12 fam product view boundary lang ar
+ gold ans {} status unbounded
+ resp ans {'x': '355.5', 'y': '355.5', 'maximum': '126370.5'} status solved
+ fact diffs (key, gold, resp): []
+b29623856feda8b73918e204 fam mean view boundary lang lb
+ gold ans {} status needs_clarification
+ resp ans {'mean': '12'} status solved
+ fact diffs (key, gold, resp): [('a', None, '?')]
+e0127874ae786c58b62d30d2 fam mean view boundary lang eu
+ gold ans {} status needs_clarification
+ resp ans {'mean': 46} status solved
+ fact diffs (key, gold, resp): [('a', None, 46), ('b', '22', 22), ('weight_a', '46', 2), ('weight_b', '2', 2)]
+b4188488a1ef7cb58cfa164c fam affine view boundary lang fr
+ gold ans {} status infeasible
+ resp ans {} status unbounded
+ fact diffs (key, gold, resp): []
+12f5192986f9290921fd00fa fam affine view boundary lang fr
+ gold ans {} status infeasible
+ resp ans {} status unbounded
+ fact diffs (key, gold, resp): []
+1e282cc30d1a15736de503c4 fam affine view boundary lang pt
+ gold ans {} status infeasible
+ resp ans {} status unbounded
+ fact diffs (key, gold, resp): [('a', '0', 0), ('b', '6321', 6321)]
+a95e843bca4fd926c58c9d2e fam mean view boundary lang it
+ gold ans {} status needs_clarification
+ resp ans {'mean': '49.6'} status solved
+ fact diffs (key, gold, resp): [('a', None, '?')]
+
+===== cut_at_max_tokens
+4c66382e02af441278da0e03 unparsable {
+  "status": "solved",
+  "answer": {
+    "hours": "100"
+  },
+  "facts": {
+    "capacity_wh": "8230",
+    "watts": "32",
+    "efficiency": "4/5"
+  },
+  "explanation": "De Batterie huet e Vollelektrizi
+dab1f745ed49c441919abcdb unparsable {
+  "status": "solved",
+  "answer": {
+    "hours": 70
+  },
+  "facts": {
+    "capacity_wh": 6580,
+    "watts": 44,
+    "efficiency": 0.8
+  },
+  "explanation": "A capacidade ?til da bateria ? calculada 
+36ed90e2e8a399e3675cfa8b unparsable {
+  "status": "solved",
+  "answer": {
+    "variance": "33333.33"
+  },
+  "facts": {
+    "a": "552",
+    "b": "9",
+    "c": "75",
+    "convention": "population"
+  },
+  "explanation": "La varianza della 
+4eba230eefb8fd9350ce915e unparsable {
+  "status": "solved",
+  "answer": {
+    "hours": "100"
+  },
+  "facts": {
+    "capacity_wh": "3290",
+    "watts": "31",
+    "efficiency": "4/5"
+  },
+  "explanation": "Die nutzbare Kapazit?t des Akkus
+0d968c51600566e0ca8edf21 unparsable {
+  "status": "solved",
+  "answer": {
+    "mean": "1740"
+  },
+  "facts": {
+    "a": "1740",
+    "b": "4",
+    "weight_a": "80",
+    "weight_b": "2"
+  },
+  "explanation": "De gewiichtete Duerchschn?tt 
+d186b3e0735af3879295b416 unparsable {
+  "status": "solved",
+  "answer": {
+    "hours": "80"
+  },
+  "facts": {
+    "capacity_wh": "15290",
+    "watts": "9",
+    "efficiency": "4/5"
+  },
+  "explanation": "Die nutzbare Kapazit?t des Akkus 
+3bc17433ad8fff7ba65f9c57 unparsable {
+  "status": "solved",
+  "answer": {
+    "hours": 105.5
+  },
+  "facts": {
+    "capacity_wh": 292,
+    "watts": 38,
+    "efficiency": 0.8
+  },
+  "explanation": "Bateria batek 292 Wh ditu, 38 W-eko kar
+ee282d4751e4c7697a5f8a28 unparsable {
+  "status": "solved",
+  "answer": {
+    "hours": "104.5"
+  },
+  "facts": {
+    "capacity_wh": "8650",
+    "watts": "32",
+    "efficiency": "4/5"
+  },
+  "explanation": "????? ????????? ????? ?????? ?
+128e063f7282518c663101ff unparsable {
+  "status": "solved",
+  "answer": {
+    "x": "237",
+    "y": "474",
+    "maximum": "266666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666
+
+===== invalid_json
+85e470acd1bd812a08717644 unparsable {
+  "status": "solved",
+  "answer": {
+    "x": 1927,
+    "y": 0,
+    "maximum": 1927 * 1927 * 0
+  },
+  "facts": {
+    "total": 1927,
+    "domain": "nonnegative"
+  },
+  "explanation": "O objetivo ? max
+bd2710cbc6aabc49f797cd97 unparsable {
+  "status": "solved",
+  "answer": {
+    "x": "415.5",
+    "y": "415.5",
+    "maximum": "172680.75"
+  },
+  "facts": {
+    "total": "831",
+    "domain": "nonnegative"
+  },
+  "explanation": "To maximiz
+86eb9d8c44d79a4b0fc604ab unparsable {
+  "status": "solved",
+  "answer": {
+    "mean": 39.8
+  },
+  "facts": {
+    "a": ?,
+    "b": 46,
+    "weight_a": 41,
+    "weight_b": 2
+  },
+  "explanation": "A m?dia ponderada foi calculada com base 
+
+
+[forward passes used: 1 of 10; Python runs used: 35 of 300]

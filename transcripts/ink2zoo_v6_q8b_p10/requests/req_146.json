@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "for a in ADAPTERS:\n    print(a)\n    print('   ', ZOO_INFO[a].get('description',''))\n",
+ "py_run": 144,
+ "turn": 172
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: wrong_answer dominates; inspect what kind (format of rationals? arithmetic?)\ng=[json.loads(l) for l in open('gen_1.jsonl')]\nprint(g[0].keys())\nbyid=df.set_index('id')\nwa=[x for x in g if 'wrong_answer' in str(x.get('failure',x.get('grade','')))]\nprint(len(wa))\nfor x in wa[:8]:\n    r=byid.loc[x['id']]\n    print(r.family, r.view, r.language,'\\nGEN:',x.get('text',x.get('completion',''))[:350],'\\nGOLD:',r.gold_response[:250],'\\n')\n",
+ "py_run": 6,
+ "turn": 7
+}

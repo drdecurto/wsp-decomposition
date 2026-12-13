@@ -1,0 +1,8 @@
+Output of your code (Python run 15 of 300, 0.3 s):
+meta keys dict_keys(['n_texts', 'n_tokens', 'pool', 'files', 'note'])
+items count None None
+logprobs shape (8, 322)
+no item_ids
+
+
+[forward passes used: 2 of 10; Python runs used: 15 of 300]

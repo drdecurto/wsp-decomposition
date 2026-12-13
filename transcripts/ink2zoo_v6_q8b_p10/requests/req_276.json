@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Select 512 fresh practice ids (excluding ones already used in gen_1/gen_2/sweep/samples) for a paired test\nimport json, random\nused = set()\nfor f in [\"sample_ids.json\",\"sweep_ids.json\",\"sample_A.json\",\"sample_C.json\"]:\n    try:\n        used.update(json.load(open(f)))\n    except Exception as e:\n        print(\"skip\", f, e)\nids = []\npractice_path = \"$WSP_ROOT/wsp/practice_v2/practice.jsonl\"\ngroups = set()\nwith open(practice_path) as fh:\n    for line in fh:\n        d = json.loads(line)\n        if d.get(\"split\") != \"practice\":\n            continue\n        if d[\"id\"] in used:\n            continue\n        ids.append(d[\"id\"])\n        if len(ids) >= 600:\n            break\nprint(\"fresh ids collected\", len(ids))\njson.dump(ids[:512], open(\"fresh_ids.json\",\"w\"))\n",
+ "py_run": 274,
+ "turn": 326
+}

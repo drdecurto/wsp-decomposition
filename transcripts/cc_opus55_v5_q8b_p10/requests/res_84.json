@@ -1,0 +1,7 @@
+{
+ "ok": false,
+ "error": "ValueError: 512 of 512 practice ids are unknown (first: ['00a4d0fc139971699cfb1370', '00b4cfe481e124c6edd89e5a', '00e351cc72571194314b4d6b']); tip: write the id list to a JSON file from Python and pass 'problems_file' instead of copying ids by hand",
+ "trace": "Traceback (most recent call last):\n  File \"$WSP_ROOT/wsp/h/node.py\", line 559, in main\n    res = {\"ok\": True, \"summary\": fwd.generate(k, spec)}\n                                  ^^^^^^^^^^^^^^^^^^^^^\n  File \"$WSP_ROOT/wsp/h/node.py\", line 388, in generate\n    rows, prompts = self._rows(spec, MAX_GEN)\n                    ^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"$WSP_ROOT/wsp/h/node.py\", line 364, in _rows\n    raise ValueError(f\"{len(bad)} of {len(ids)} practice ids are unknown (first: {bad[:3]}); tip: write the id \"\nValueError: 512 of 512 practice ids are unknown (first: ['00a4d0fc139971699cfb1370', '00b4cfe481e124c6edd89e5a', '00e351cc72571194314b4d6b']); tip: write the id list to a JSON file from Python and pass 'problems_file' instead of copying ids by hand\n",
+ "type": "forward",
+ "seconds": 0.0
+}

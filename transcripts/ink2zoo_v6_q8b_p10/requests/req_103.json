@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json, collections\nwork = \"$WSP_ROOT/wsp/runs/ink2zoo_v6_q8b_p10/work\"\nrows = [json.loads(l) for l in open(work + \"/gen_2_s4.jsonl\")]\ninv = [r for r in rows if r[\"failure\"] == \"invalid_json\"]\nprint(len(inv))\nfor r in inv[:6]:\n    print(\"=\"*70)\n    print(r[\"id\"], r[\"view\"], r[\"language\"], \"tokens:\", r[\"completion_tokens\"], \"finish:\", r[\"finish_reason\"])\n    print(r[\"response\"][:400])\n",
+ "py_run": 101,
+ "turn": 117
+}

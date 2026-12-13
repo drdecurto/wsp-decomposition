@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# hypothesis: consensus delta on 8 tensors is too small at a=1 (0.4% rel); a sweep at a=1,2,4 will show whether it carries a real effect\nimport json, random, shutil, os\nids = json.load(open('probe_ids.json'))\nrows = {}\nwith open('$WSP_ROOT/wsp/practice_v2/practice.jsonl') as f:\n    for line in f:\n        r = json.loads(line); rows[r['id']] = r\nrandom.seed(1)\nsw = random.sample(ids, 128)\njson.dump(sw, open('sweep_ids.json','w'))\nos.makedirs('best_2', exist_ok=True)\nfor fn in os.listdir('edited'):\n    shutil.copy(os.path.join('edited', fn), 'best_2')\nwith open('notes.md','a') as f:\n    f.write(\"\\n- run 23: EDIT#2 saved (consensus top-8, rel ~0.40-0.44%, sign-agreement 0.55-0.65); copied to best_2/\\n- plan: PASS2 sweep a in {1,2,4} on sweep_ids.json (128 of probe_ids)\\n\")\nfrom collections import Counter\nCounter((rows[i]['family'], rows[i]['view']) for i in sw).most_common(3), len(sw)\n",
+ "py_run": 24,
+ "turn": 31
+}

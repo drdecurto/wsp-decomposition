@@ -1,0 +1,6 @@
+Output of your code (Python run 214 of 300, 0.3 s):
+Counter({'wrong_answer': 215, 'wrong_facts': 58, None: 47, 'wrong_status': 19, 'cut_at_max_tokens': 9, 'invalid_json': 3})
+correct 47
+
+
+[forward passes used: 2 of 10; Python runs used: 214 of 300]

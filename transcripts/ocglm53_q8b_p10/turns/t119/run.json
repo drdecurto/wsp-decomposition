@@ -1,0 +1,35 @@
+{
+ "programmer": "opencode:glm-5.3",
+ "usage": {
+  "prompt_tokens": 11466,
+  "completion_tokens": 2837,
+  "total_tokens": 14303,
+  "prompt_tokens_details": {
+   "cached_tokens": 10368
+  },
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": null,
+   "reasoning_tokens": 2247,
+   "rejected_prediction_tokens": null
+  },
+  "cost": 0,
+  "opencode": {
+   "billing_source": "go-plus",
+   "list_cost": 0.01671568,
+   "allowance": 0.03343136,
+   "tokens": {
+    "input": 1098,
+    "output": 2837,
+    "reasoning": 2247,
+    "cache_read": 10368,
+    "cache_write_5m": 0,
+    "cache_write_1h": 0
+   }
+  },
+  "reasoning_chars": 8901
+ },
+ "stop_reason": "stop",
+ "seconds": 28.0,
+ "conv": 5,
+ "time": "Wed Nov  4 20:58:25 2026"
+}

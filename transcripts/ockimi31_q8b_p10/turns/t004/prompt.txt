@@ -1,0 +1,52 @@
+Output of your code (Python run 3 of 300, 0.9 s):
+work $WSP_ROOT/wsp/runs/ockimi31_q8b_p10/work
+
+ rate 3978 groups 34
+en base A train travels 6050 km in 37 hours. Find its average speed in km/h.
+JSON answer keys: speed_kmh. JSON facts keys: distance_km, duration_h.
+Canonical facts units: km, h, Wh, W. Mis {'facts': {'distance_km': 6050, 'duration_h': 37}, 'family': 'rate'} {"answer":{"speed_kmh":"6050/37"},"explanation":"The result follows from the stated data and constraints.","facts":{"distance_km":"6050","duration_h":"37"},"status":"solved"}
+es base Un tren recorre 6050 km en 37 horas. Calcula su velocidad media en km/h.
+JSON answer keys: speed_kmh. JSON facts keys: distance_km, duration_h.
+Canonical facts units: km, h, Wh, W. {'facts': {'distance_km': 6050, 'duration_h': 37}, 'family': 'rate'} {"answer":{"speed_kmh":"6050/37"},"explanation":"El resultado se obtiene de los datos y las restricciones indicados.","facts":{"distance_km":"6050","duration_h":"37"},"status":"sol
+
+ affine 3536 groups 34
+en base Solve a*x=b over the reals: a=4, b=44928. Return a unique x, or identify that no unique solution is determined.
+JSON answer keys: x. JSON facts keys: a, b.
+Canonical facts units: k {'facts': {'a': 4, 'b': 44928}, 'family': 'affine'} {"answer":{"x":"11232"},"explanation":"The result follows from the stated data and constraints.","facts":{"a":"4","b":"44928"},"status":"solved"}
+es base Resuelve a*x=b en los reales: a=4, b=44928. Devuelve un valor ?nico de x o indica que no se determina una soluci?n ?nica.
+JSON answer keys: x. JSON facts keys: a, b.
+Canonical fact {'facts': {'a': 4, 'b': 44928}, 'family': 'affine'} {"answer":{"x":"11232"},"explanation":"El resultado se obtiene de los datos y las restricciones indicados.","facts":{"a":"4","b":"44928"},"status":"solved"}
+
+ mean 3432 groups 33
+en base Compute the weighted mean of a=1737 with weight 40 and b=2 with weight 2.
+JSON answer keys: mean. JSON facts keys: a, b, weight_a, weight_b.
+Canonical facts units: km, h, Wh, W. Mi {'facts': {'a': 1737, 'b': 2, 'weight_a': 40, 'weight_b': 2}, 'family': 'mean'} {"answer":{"mean":"34742/21"},"explanation":"The result follows from the stated data and constraints.","facts":{"a":"1737","b":"2","weight_a":"40","weight_b":"2"},"status":"solved"
+es base Calcula la media ponderada de a=1737 con peso 40 y b=2 con peso 2.
+JSON answer keys: mean. JSON facts keys: a, b, weight_a, weight_b.
+Canonical facts units: km, h, Wh, W. Missing f {'facts': {'a': 1737, 'b': 2, 'weight_a': 40, 'weight_b': 2}, 'family': 'mean'} {"answer":{"mean":"34742/21"},"explanation":"El resultado se obtiene de los datos y las restricciones indicados.","facts":{"a":"1737","b":"2","weight_a":"40","weight_b":"2"},"statu
+
+ variance 3432 groups 33
+en base Compute the variance of [1816, 45, 42]. Convention: population. population divides by n; sample divides by n-1. If unspecified, ask which convention is intended.
+JSON answer keys:  {'facts': {'a': 1816, 'b': 45, 'c': 42, 'convention': 'population'}, 'family': 'variance'} {"answer":{"variance":"6283526/9"},"explanation":"The result follows from the stated data and constraints.","facts":{"a":"1816","b":"45","c":"42","convention":"population"},"status
+es base Calcula la varianza de [1816, 45, 42]. Convenci?n: population. population divide entre n; sample entre n-1. Si no se especifica, pregunta qu? convenci?n se desea.
+JSON answer keys: {'facts': {'a': 1816, 'b': 45, 'c': 42, 'convention': 'population'}, 'family': 'variance'} {"answer":{"variance":"6283526/9"},"explanation":"El resultado se obtiene de los datos y las restricciones indicados.","facts":{"a":"1816","b":"45","c":"42","convention":"populatio
+
+ product 3432 groups 33
+en base Maximize x*x*y subject to x+y=46. Domain: nonnegative. nonnegative means x,y>=0; real means unrestricted real x,y. Return x, y and maximum when finite.
+JSON answer keys: x, y, maxi {'facts': {'domain': 'nonnegative', 'total': 46}, 'family': 'product'} {"answer":{"maximum":"389344/27","x":"92/3","y":"46/3"},"explanation":"The result follows from the stated data and constraints.","facts":{"domain":"nonnegative","total":"46"},"stat
+es base Maximiza x*x*y sujeto a x+y=46. Dominio: nonnegative. nonnegative significa x,y>=0; real permite cualquier x,y real. Devuelve x, y y maximum si existe m?ximo finito.
+JSON answer ke {'facts': {'domain': 'nonnegative', 'total': 46}, 'family': 'product'} {"answer":{"maximum":"389344/27","x":"92/3","y":"46/3"},"explanation":"El resultado se obtiene de los datos y las restricciones indicados.","facts":{"domain":"nonnegative","total":
+
+ energy 3861 groups 33
+en base A battery has 9900 Wh, usable fraction 4/5, and constant load 17 W. Compute operating hours.
+JSON answer keys: hours. JSON facts keys: capacity_wh, watts, efficiency.
+Canonical fac {'facts': {'capacity_wh': 9900, 'efficiency': '4/5', 'watts': 17}, 'family': 'energy'} {"answer":{"hours":"7920/17"},"explanation":"The result follows from the stated data and constraints.","facts":{"capacity_wh":"9900","efficiency":"4/5","watts":"17"},"status":"solv
+es base Una bater?a tiene 9900 Wh, fracci?n utilizable 4/5 y carga constante de 17 W. Calcula las horas de funcionamiento.
+JSON answer keys: hours. JSON facts keys: capacity_wh, watts, eff {'facts': {'capacity_wh': 9900, 'efficiency': '4/5', 'watts': 17}, 'family': 'energy'} {"answer":{"hours":"7920/17"},"explanation":"El resultado se obtiene de los datos y las restricciones indicados.","facts":{"capacity_wh":"9900","efficiency":"4/5","watts":"17"},"st
+views Counter({'base': 2600, 'paraphrase': 2600, 'distractor': 2600, 'counterfactual': 2600, 'boundary': 2600, 'context_academic': 2600, 'context_business': 2600, 'expansion': 2600, 'units': 871})
+target groups 100
+diag Counter({('rate', 'context_academic'): 30, ('mean', 'counterfactual'): 26, ('product', 'expansion'): 26, ('rate', 'distractor'): 25, ('rate', 'context_business'): 25, ('mean', 'context_academic'): 24, ('product', 'boundary'): 24, ('product', 'paraphrase'): 24, ('mean', 'boundary'): 23, ('product', 'base'): 22, ('rate', 'counterfactual'): 22, ('mean', 'expansion'): 21, ('mean', 'paraphrase'): 20, ('mean', 'context_business'): 20, ('rate', 'units'): 19, ('product', 'context_business'): 19, ('mean', 'distractor'): 18, ('rate', 'base'): 18, ('product', 'context_academic'): 18, ('rate', 'expansion'): 18, ('rate', 'boundary'): 15, ('rate', 'paraphrase'): 15, ('product', 'distractor'): 15, ('mean', 'base'): 14, ('product', 'counterfactual'): 11})
+edited []
+
+
+[forward passes used: 0 of 10; Python runs used: 3 of 300]

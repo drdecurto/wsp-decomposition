@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Key order of responses and whether correctness correlates with explanation-first\noc=Counter()\nfor x in g:\n    t=x['response']; import re\n    ks=re.findall(r'\"(status|answer|facts|explanation)\"\\s*:',t)\n    oc[(tuple(ks[:4]),x['correct'])]+=1\nprint(oc.most_common(10))\n",
+ "py_run": 11,
+ "turn": 12
+}

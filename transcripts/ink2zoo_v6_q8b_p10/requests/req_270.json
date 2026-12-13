@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Avoid full-file loads: use parameter names list and try load_original once\nimport json\nbase=\"$WSP_ROOT/models/Qwen3-8B\"\nwm=json.load(open(base+\"/model.safetensors.index.json\"))[\"weight_map\"]\nfor name in edited():\n    print(name, \"->\", wm.get(name))\n",
+ "py_run": 268,
+ "turn": 320
+}

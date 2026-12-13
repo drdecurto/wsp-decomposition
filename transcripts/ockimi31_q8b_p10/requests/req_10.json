@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Prepare a dense teacher-forced localization set: gold answers vs observed failure modes, plus answer-token probes.\n# Keep all rows whose group was not used for diagnostic selection where possible.\nfail_by_fam={}\nfor f in sorted(byfam):\n fail_by_fam[f]=[g for g in gen if rowmap[g['id']]['family']==f and not g['correct']]\n# 8 per family gold + observed completion, stratifying major failures\nitems=[]\nfor f,gs in fail_by_fam.items():\n chosen=[]\n for failure in ['wrong_answer','wrong_facts','wrong_status','cut_at_max_tokens']:\n  chosen += [g for g in gs if g['failure']==failure][:3]\n for g in chosen[:10]:\n  r=rowmap[g['id']]\n  items.append({'id':r['id'],'completion':'gold'})\n  items.append({'id':r['id'],'completion':g['response'][:1800]})\nprint('items',len(items))\njson.dump(items,open('tf_items.json','w'))\n# Additional formatted raw texts to inspect last-token representations at semantically important positions\n# tokenize gold snippets for vocabulary IDs\nfor s in ['\"solved\"','\"needs_clarification\"','\"infeasible\"','\"unbounded\"','\"answer\"','\"facts\"','\"explanation\"','null','?','/','34742/21','\"']:\n print(repr(s),tok.encode(s).ids)\nprint('requested bytes approx',len(items)*3000)\n",
+ "py_run": 9,
+ "turn": 10
+}

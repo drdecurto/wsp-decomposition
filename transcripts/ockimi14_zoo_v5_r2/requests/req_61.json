@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: if the unit-strength edit's transfer losses reflect a specific new contract failure rather than noise, the conservative edit should be dropped; otherwise its dense likelihood evidence justifies keeping it.\nfor k in a:\n    ca,cb=a[k]['correct'],b[k]['correct']\n    if ca!=cb:\n        print('\\n',k,a[k]['family'],a[k]['language'],a[k]['view'],'orig',ca,a[k]['failure'],'edit',cb,b[k]['failure'])\n        print('O:',a[k]['response'][-500:].replace('\\n',' '))\n        print('E:',b[k]['response'][-500:].replace('\\n',' '))\nchanged=[k for k in a if a[k]['response']!=b[k]['response']]\nprint('\\nchanged responses',len(changed),'of',len(a))\nfrom collections import Counter\nprint('failure transitions',Counter((a[k]['failure'],b[k]['failure']) for k in changed))\nprint('correct changed',sum(a[k]['correct']!=b[k]['correct'] for k in changed))\nprint('mean tokens orig/edit',np.mean([a[k]['completion_tokens'] for k in a]),np.mean([b[k]['completion_tokens'] for k in a]))\n",
+ "py_run": 49,
+ "turn": 62
+}

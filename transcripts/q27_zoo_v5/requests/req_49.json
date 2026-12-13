@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import os, json, pickle\nWORK=\"$WSP_ROOT/wsp/runs/q27_zoo_v5/work\"\ngold=pickle.load(open(WORK+\"/gold_by_id.pkl\",\"rb\"))\nS3={json.loads(l)['id']:json.loads(l) for l in open(WORK+\"/gen_5_s3.jsonl\")}\ninv=[i for i in S3 if S3[i]['failure']=='invalid_json']\nprint(\"a=3 invalid_json n=\",len(inv))\n# classify: does the response, once cleaned, contain the right answer & parse?\nimport re\ndef try_parse(s):\n    s=s.strip()\n    if s.startswith('",
+ "py_run": 43,
+ "turn": 50
+}

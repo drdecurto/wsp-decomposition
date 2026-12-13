@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import torch, numpy as np, collections, json, os, pickle\nwork = \"runs/ocqwen38max_zoo_q8b_p10/work\"\n\ndef adapter_delta_factors(adapter, name):\n    B,A,s = adapter_factors(adapter, name)\n    return (s*B.float()), A.float()\n\ndef stacked_svd(adapters, name, rank=None):\n    Us, Vs = [], []\n    for a in adapters:\n        B, A = adapter_delta_factors(a, name)\n        Us.append(B); Vs.append(A)\n    U = torch.cat(Us, dim=1)\n    V = torch.cat(Vs, dim=0)\n    Q, R = torch.linalg.qr(U, mode='reduced')\n    C = R @ V\n    Uc, S, Vt = torch.linalg.svd(C, full_matrices=False)\n    if rank is not None:\n        S = S[:rank]; Uc = Uc[:, :rank]; Vt = Vt[:rank]\n    L = Q @ Uc\n    return S, L, Vt\n\nadapters = list(ADAPTERS)\ntens = adapter_tensors(adapters[0])\nres = {}\nfor i, nm in enumerate(tens):\n    S, L, Vt = stacked_svd(adapters, nm, rank=24)\n    Sn = S / S.sum()\n    res[nm] = {\"S\": S[:16].numpy(),\n               \"conc\": float(S[:4].sum()/S.sum()),  # concentration in top4 of cross-adapter sum\n               \"tot\": float(S.sum()),\n               \"L\": L[:, :8], \"Vt\": Vt[:8]}\n    if i % 40 == 0: print(\"done\", i, nm)\nprint(\"finished\", len(res))\npickle.dump(res, open(os.path.join(work, \"consensus_svd.pkl\"), \"wb\"))\n",
+ "py_run": 12,
+ "turn": 13
+}

@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "up39 rank1 0.9151153564453125 0.9937180876731873 0.8318850994110107 rel 0.0037374442908912897 sec 4.226383686065674\nedited ['model.layers.39.mlp.up_proj.weight']\nTraceback (most recent call last):\n  File \"$WSP_ROOT/wsp/h/kernel_server.py\", line 186, in run_cell\n    exec(compile(tree, \"<cell>\", \"exec\"), G)\n  File \"<cell>\", line 15, in <module>\nNameError: name 'x' is not defined\n",
+ "seconds": 7.2
+}

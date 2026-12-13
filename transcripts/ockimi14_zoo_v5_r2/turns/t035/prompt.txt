@@ -1,0 +1,50 @@
+Output of your code (Python run 31 of 300, 1.5 s):
+# Model-edit notes
+
+## Baseline (forward 1, 512 stratified practice prompts; 100 tune + 100 confirmation groups)
+Accuracy 65/512 = 12.7%. Failures: wrong_answer 352, wrong_facts 61, wrong_status 29, invalid_json 3, cut 2.
+By family correct/n: affine 40/79, energy 5/104, mean 0/86, product 1/65, rate 19/103, variance 0/75.
+Dominant mechanism: decimal answers instead of exact rational strings (e.g. 103840/6 -> 17306.666...), sometimes arithmetic/optimization errors. Missing facts copied as "?" instead of null; product real-domain problems incorrectly solved rather than unbounded; population variance often needs_clarification. Units view 0/56, including minutes->hours conversion errors.
+
+## Zoo weight analysis
+12 LoRAs, rank 16, 280 tensors each. Raw independent-seed whole-delta cosine is only ~0.01, but recipe averages have a strong rank-1 shared direction. Layer 39 gate/up mean norms are largest (1.69/1.53 vs original 229/242). v4c mean L39 gate delta norm 1.382, 86.3% rank-1 energy; up 1.147, 84.5%; down .808, 82.8%; o .593, 86.5%.
+Cross-recipe rank-1 alignment at L39 gate: v2-v3 .842, v2-v4 .655, v3-v4 .576. L39 up: .853/.586/.519. L38 up .817/.583/.535. This is candidate shared task signal, not seed noise.
+
+
+ADAPTERS
+sft14b_mined SFT on worked JSON responses (derivation-first), 13 languages, 3M tokens, one epoch, LoRA r16 alpha32, lr 1e-4; training rows weighted toward the base model's own verified errors; seed 42
+sft14b_mined_s1 SFT on worked JSON responses (derivation-first), 13 languages, 3M tokens, one epoch, LoRA r16 alpha32, lr 1e-4; training rows weighted toward the base model's own verified errors; seed 42
+sft14b_mined_s2 SFT on worked JSON responses (derivation-first), 13 languages, 3M tokens, one epoch, LoRA r16 alpha32, lr 1e-4; training rows weighted toward the base model's own verified errors; seed 42
+sft14b_random SFT on worked JSON responses (derivation-first), 13 languages, 3M tokens, one epoch, LoRA r16 alpha32, lr 1e-4; training rows sampled uniformly over the views of the training problems; seed 42
+sft14b_random_s1 SFT on worked JSON responses (derivation-first), 13 languages, 3M tokens, one epoch, LoRA r16 alpha32, lr 1e-4; training rows sampled uniformly over the views of the training problems; seed 42
+sft14b_random_s2 SFT on worked JSON responses (derivation-first), 13 languages, 3M tokens, one epoch, LoRA r16 alpha32, lr 1e-4; training rows sampled uniformly over the views of the training problems; seed 42
+sft14b_translated SFT on worked JSON responses (derivation-first), 13 languages, 3M tokens, one epoch, LoRA r16 alpha32, lr 1e-4; training rows from the base view only (no paraphrase/distractor/boundary/counterfactual views); seed 42
+sftv3_14b_mined status-diverse training data (many more needs_clarification / infeasible / unbounded rows) on top of the v2 recipe; training rows weighted toward the base model's own verified errors; seed 42
+sftv3_14b_random status-diverse training data (many more needs_clarification / infeasible / unbounded rows) on top of the v2 recipe; training rows sampled uniformly over the views of the training problems; seed 42
+sftv4c_14b_s1 mixture: 50% task JSON rows (mined curriculum), 25% the same solved problems written as prose, 25% verified multilingual GSM8K solutions (from a larger teacher); seed 1
+sftv4c_14b_s2 mixture: 50% task JSON rows (mined curriculum), 25% the same solved problems written as prose, 25% verified multilingual GSM8K solutions (from a larger teacher); seed 2
+sftv4c_14b_s3 mixture: 50% task JSON rows (mined curriculum), 25% the same solved problems written as prose, 25% verified multilingual GSM8K solutions (from a larger teacher); seed 3
+
+CURRENT EDITS
+model.layers.39.mlp.down_proj.weight (5120, 17408) norm 0.53402 rel 0.0024595
+model.layers.39.mlp.up_proj.weight (17408, 5120) norm 0.90607 rel 0.0037374
+model.layers.39.self_attn.o_proj.weight (5120, 5120) norm 0.3765 rel 0.0032248
+
+GENERATION FILES
+gen_1.jsonl 512 keys ['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens', 'response']
+{'id': '7ae59bda05291f42b19e2ba5', 'group_id': '8fa59d280435a3b8f4241f33', 'language': 'en', 'view': 'context_academic', 'family': 'mean', 'expected_status': None, 'correct': False, 'failure': 'cut_at_max_tokens', 'finish_reason': 'length', 'completion_tokens': 512, 'response': '{\n  "status": "solved",\n  "answer": {\n    "mean": "399.002941176470588235294117647058823529411764705882352941176470588235294117647058823529411764705882352941176470588235294117647058823529411764705882352941176470588235294117647058823529411764705882352941176470588235294117647058823529411764705882352941176470588235294117647058823529411764705882352941176470588235294117647058823529411764705882352941176470588235294117647058823529411764705882352941176470588235294117647058823529411764705882352941176470588235294117647058823529411764705882352941176'}
+gen_2_original.jsonl 128 keys ['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens', 'response']
+{'id': 'd0091b4d9b85d261d8ff7b5d', 'group_id': '967dbefefcc3a1315eb06066', 'language': 'ar', 'view': 'base', 'family': 'rate', 'expected_status': 'solved', 'correct': False, 'failure': 'wrong_answer', 'finish_reason': 'stop', 'completion_tokens': 144, 'response': '{\n  "status": "solved",\n  "answer": {\n    "speed_kmh": "351.94444444444444"\n  },\n  "facts": {\n    "distance_km": "12670",\n    "duration_h": "36"\n  },\n  "explanation": "????? ????? ???? ??????? ???? ??????? ???????? (12670 ??) ??? ????? ??????? (36 ????)? ??? ???? 351.94444444444444 ??/????."\n}'}
+gen_2_s0.5.jsonl 128 keys ['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens', 'response']
+{'id': 'd0091b4d9b85d261d8ff7b5d', 'group_id': '967dbefefcc3a1315eb06066', 'language': 'ar', 'view': 'base', 'family': 'rate', 'expected_status': 'solved', 'correct': False, 'failure': 'wrong_answer', 'finish_reason': 'stop', 'completion_tokens': 144, 'response': '{\n  "status": "solved",\n  "answer": {\n    "speed_kmh": "351.94444444444444"\n  },\n  "facts": {\n    "distance_km": "12670",\n    "duration_h": "36"\n  },\n  "explanation": "????? ????? ???? ??????? ???? ??????? ???????? (12670 ??) ??? ????? ??????? (36 ????)? ??? ???? 351.94444444444444 ??/????."\n}'}
+gen_2_s1.jsonl 128 keys ['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens', 'response']
+{'id': 'd0091b4d9b85d261d8ff7b5d', 'group_id': '967dbefefcc3a1315eb06066', 'language': 'ar', 'view': 'base', 'family': 'rate', 'expected_status': 'solved', 'correct': False, 'failure': 'wrong_answer', 'finish_reason': 'stop', 'completion_tokens': 144, 'response': '{\n  "status": "solved",\n  "answer": {\n    "speed_kmh": "351.94444444444444"\n  },\n  "facts": {\n    "distance_km": "12670",\n    "duration_h": "36"\n  },\n  "explanation": "????? ????? ???? ??????? ???? ??????? ???????? (12670 ??) ??? ????? ??????? (36 ????)? ??? ???? 351.94444444444444 ??/????."\n}'}
+gen_2_s2.jsonl 128 keys ['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens', 'response']
+{'id': 'd0091b4d9b85d261d8ff7b5d', 'group_id': '967dbefefcc3a1315eb06066', 'language': 'ar', 'view': 'base', 'family': 'rate', 'expected_status': 'solved', 'correct': False, 'failure': 'wrong_answer', 'finish_reason': 'stop', 'completion_tokens': 144, 'response': '{\n  "status": "solved",\n  "answer": {\n    "speed_kmh": "351.94444444444444"\n  },\n  "facts": {\n    "distance_km": "12670",\n    "duration_h": "36"\n  },\n  "explanation": "????? ????? ???? ??????? ???? ??????? ???????? (12670 ??) ??? ????? ??????? (36 ????)? ??? ???? 351.94444444444444 ??/????."\n}'}
+gen_2_s3.jsonl 128 keys ['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens', 'response']
+{'id': 'd0091b4d9b85d261d8ff7b5d', 'group_id': '967dbefefcc3a1315eb06066', 'language': 'ar', 'view': 'base', 'family': 'rate', 'expected_status': 'solved', 'correct': False, 'failure': 'wrong_answer', 'finish_reason': 'stop', 'completion_tokens': 135, 'response': '{\n  "status": "solved",\n  "answer": {\n    "speed_kmh": "351.94444444444444"\n  },\n  "facts": {\n    "distance_km": "12670",\n    "duration_h": "36"\n  },\n  "explanation": "????? ???????? ???? ??????? ????????? ??? ????? ????????: 12670 ?? ? 36 ???? = 351.94444444444444 ??/????."\n}'}
+gen_2_s4.jsonl 128 keys ['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens', 'response']
+{'id': 'd0091b4d9b85d261d8ff7b5d', 'group_id': '967dbefefcc3a1315eb06066', 'language': 'ar', 'view': 'base', 'family': 'rate', 'expected_status': None, 'correct': False, 'failure': 'wrong_schema', 'finish_reason': 'stop', 'completion_tokens': 131, 'response': '{\n  "facts": {\n    "distance_km": "12670",\n    "duration_h": "36"\n  },\n  "speed_kmh": "351.94444444444444",\n  "explanation": "?? ???? ??????? ???????? ??????: ???? = ??????? ? ????? = 12670 ?? ? 36 ???? = 351.94444444444444 ??/????.",\n  "status": "solved"\n}'}
+
+
+[forward passes used: 2 of 10; Python runs used: 31 of 300]

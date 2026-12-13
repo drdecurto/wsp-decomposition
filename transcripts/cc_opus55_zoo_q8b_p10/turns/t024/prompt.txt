@@ -1,0 +1,17 @@
+Output of your code (Python run 21 of 300, 0.3 s):
+response
+{\n  "status"    512
+Name: count, dtype: int64
+response
+{\n  "explanation     341
+"explanation": "      158
+```json\n{\n  "exp     11
+```json\n"explana       2
+Name: count, dtype: int64
+'{\n  "status"' [515, 220, 330, 2829, 1] ['{?', '?', '?"', 'status', '"']
+'{\n  "explanation"' [515, 220, 330, 327, 35890, 1] ['{?', '?', '?"', 'ex', 'planation', '"']
+'"explanation"' [1, 327, 35890, 1] ['"', 'ex', 'planation', '"']
+'{"' [4913] ['{"']
+
+
+[forward passes used: 2 of 10; Python runs used: 21 of 300]

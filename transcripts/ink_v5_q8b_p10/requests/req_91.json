@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import os, json\n# inspect edit info files\nfor f in [\"edit_info.json\",\"edit_info30.json\"]:\n    if os.path.exists(f):\n        with open(f) as fh:\n            print(f, json.load(fh))\n# list all files with \"edit\" or \"gate\"\nallf = [f for f in os.listdir(\".\") if \"edit\" in f or \"gate\" in f or f.endswith(\".pt\") or f.endswith(\".bin\")]\nprint(\"relevant files:\", allf[:30])\n",
+ "py_run": 78,
+ "turn": 101
+}

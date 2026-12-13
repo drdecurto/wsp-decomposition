@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Quantify: in wrong_answer failures, how often answer values are decimals / JSON numbers (format) vs fraction-but-wrong\ndef parse(s):\n    try: return json.loads(s)\n    except: \n        try: return json.loads(s[s.find('{'):s.rfind('}')+1])\n        except: return None\ncnt=collections.Counter()\nfor x in G1:\n    o=parse(x['response']); \n    if not isinstance(o,dict) or not isinstance(o.get('answer'),dict) or not o['answer']: cnt[(x['failure'],'noans')]+=1; continue\n    vals=list(o['answer'].values())\n    typ='num' if any(isinstance(v,(int,float)) for v in vals) else ('dec' if any('.' in str(v) for v in vals) else 'str')\n    cnt[(x['failure'],typ)]+=1\nfor kk,v in sorted(cnt.items(),key=lambda t:-t[1]): print(kk,v)\n",
+ "py_run": 21,
+ "turn": 23
+}

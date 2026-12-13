@@ -1,0 +1,45 @@
+Output of your code (Python run 7 of 300, 0.6 s):
+ADAPTERS: list
+CONFIG: dict
+MODEL: str
+NAMES: list
+PRACTICE: str
+Tokenizer(self, model)  ? A :obj:`Tokenizer` works as a pipeline. It processes some raw text as input
+W: str
+WORK: str
+ZOO: str
+ZOO_INFO: dict
+a: str
+adapter_delta(adapter, name)  ? float32 change scale * B @ A that the adapter applies to tensor `name` (same shape as the tensor)
+adapter_factors(adapter, name)  ? (B, A, scale) as float32 tensors: the adapter changes tensor `name` by scale * B @ A (B: out x r, A: r x in)
+adapter_tensors(adapter)  ? names of the model tensors this adapter changes
+cands: list
+delete_entries(name, mask)  ? deletion-only sessions: set the entries of tensor `name` where boolean `mask` is True to zero (on top of the current edit)
+deleted_total()  ? number of entries currently deleted (zeroed) by your edit, over all tensors
+dns: list
+dp: str
+drop_edit(name)  ? 
+edited()  ? 
+f: str
+fh: TextIOWrapper
+fns: list
+kind: str
+load(name)  ? float32 tensor: your current edit if there is one, else the original
+load_original(name)  ? float32 copy of the original tensor
+n: int
+name: str
+p: str
+root: str
+roots: list
+safe_open(filename, framework, device=Ellipsis, *, backend=Ellipsis)  ? Opens a safetensors lazily and returns tensors as asked
+save_edit(name, t)  ? replace tensor `name` by `t` in your edit (same shape); refused for the embedding, output layer, final norm
+sp: str
+st: dict
+sub: str
+tok: Tokenizer
+*.md -> []
+runs/cc_opus55_zoo_v5_r4/* -> []
+practice_v2/* -> ['$WSP_ROOT/wsp/practice_v2/practice.jsonl', '$WSP_ROOT/wsp/practice_v2/stats.json']
+
+
+[forward passes used: 0 of 10; Python runs used: 7 of 300]

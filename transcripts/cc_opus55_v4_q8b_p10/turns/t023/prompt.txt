@@ -1,0 +1,18 @@
+Output of your code (Python run 19 of 300, 0.6 s):
+4 norm 0.6 hnorm 19.6 d 4.36 AUC 0.453
+8 norm 1.8 hnorm 46.2 d 2.25 AUC 0.352
+12 norm 4.3 hnorm 55.8 d 3.46 AUC 0.48
+14 norm 5.8 hnorm 58.4 d 3.51 AUC 0.492
+16 norm 8.7 hnorm 62.9 d 4.73 AUC 0.498
+18 norm 12.9 hnorm 73.4 d 7.52 AUC 0.55
+20 norm 18.8 hnorm 94.8 d 8.17 AUC 0.429
+22 norm 38.0 hnorm 117.5 d 6.8 AUC 0.546
+24 norm 43.5 hnorm 176.8 d 6.06 AUC 0.481
+26 norm 57.0 hnorm 244.6 d 5.32 AUC 0.448
+28 norm 83.2 hnorm 322.2 d 3.52 AUC 0.465
+30 norm 103.9 hnorm 415.8 d 2.97 AUC 0.535
+32 norm 126.2 hnorm 572.1 d 3.14 AUC 0.519
+36 norm 36.0 hnorm 176.9 d 2.79 AUC 0.463
+
+
+[forward passes used: 2 of 10; Python runs used: 19 of 300]

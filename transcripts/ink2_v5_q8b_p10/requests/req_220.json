@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json, collections\nfrom fractions import Fraction\np='$WSP_ROOT/wsp/runs/ink2_v5_q8b_p10/work/'\nrows={}\nwith open('$WSP_ROOT/wsp/practice_v2/practice.jsonl') as f:\n    for line in f:\n        r=json.loads(line)\n        if r['split']=='practice': rows[r['id']]=r\nlines=[json.loads(l) for l in open(p+'gen_1.jsonl')]\ndef f(s):\n    try: return Fraction(s)\n    except Exception:\n        try: return Fraction(str(float(s)))\n        except Exception: return None\nfor l in lines:\n    if l['failure']!='wrong_answer': continue\n    fam=l['family']\n    if fam in ('mean','variance'):\n        gold=json.loads(rows[l['id']]['gold_response'])\n        ma=json.loads(l['response'])['answer']\n        k=list(gold['answer'])[0]\n        print(fam, l['language'], gold['answer'][k], '|', ma[k])\n",
+ "py_run": 218,
+ "turn": 469
+}

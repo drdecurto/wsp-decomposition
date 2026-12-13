@@ -1,0 +1,28 @@
+Output of your code (Python run 55 of 300, 7.8 s):
+
+ model.layers.1.mlp.up_proj.weight
+torch.float32 cov ov 0.7572797 rel 1.736691 en 0.894196
+torch.float32 sv05_sum ov 0.9999999 rel 1.752387 en 0.910432
+torch.float32 sv1_sum ov 0.6982546 rel 1.765333 en 0.923933
+torch.float32 B_only ov 0.7865368 rel 1.7345 en 0.891941
+torch.float32 B_weighted_norm ov 0.7861073 rel 1.74079 en 0.898422
+torch.float64 cov ov 0.7572799 rel 1.736691 en 0.894196
+torch.float64 sv05_sum ov 1.0000002 rel 1.752387 en 0.910432
+torch.float64 sv1_sum ov 0.6982545 rel 1.765333 en 0.923934
+torch.float64 B_only ov 0.7865368 rel 1.7345 en 0.891941
+torch.float64 B_weighted_norm ov 0.7861073 rel 1.74079 en 0.898422
+
+ model.layers.35.mlp.down_proj.weight
+torch.float32 cov ov 0.7661189 rel 1.16181 en 0.918198
+torch.float32 sv05_sum ov 1.0000001 rel 1.164654 en 0.922698
+torch.float32 sv1_sum ov 0.7810991 rel 1.163842 en 0.921412
+torch.float32 B_only ov 0.9147727 rel 1.164638 en 0.922674
+torch.float32 B_weighted_norm ov 0.93409 rel 1.166111 en 0.925008
+torch.float64 cov ov 0.766119 rel 1.16181 en 0.918198
+torch.float64 sv05_sum ov 1.0000002 rel 1.164654 en 0.922698
+torch.float64 sv1_sum ov 0.781099 rel 1.163842 en 0.921411
+torch.float64 B_only ov 0.9147727 rel 1.164638 en 0.922674
+torch.float64 B_weighted_norm ov 0.93409 rel 1.166111 en 0.925008
+
+
+[forward passes used: 0 of 3; Python runs used: 55 of 300]

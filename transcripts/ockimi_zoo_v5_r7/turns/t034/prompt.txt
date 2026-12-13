@@ -1,0 +1,38 @@
+Output of your code (Python run 17 of 300, 0.6 s):
+stats keys dict_keys(['practice', 'transfer_check', 'test_families_excluded'])
+{'practice': {'rows': 21671, 'families': ['affine', 'energy', 'mean', 'product', 'rate', 'variance'], 'by_view': {'base': 2600, 'paraphrase': 2600, 'distractor': 2600, 'counterfactual': 2600, 'boundary': 2600, 'units': 871, 'context_academic': 2600, 'context_business': 2600, 'expansion': 2600}}, 'transfer_check': {'rows': 4160, 'families': ['rectangle', 'system', 'workrate'], 'by_view': {'base': 520, 'paraphrase': 520, 'distractor': 520, 'counterfactual': 520, 'boundary': 520, 'context_academic': 520, 'context_business': 520, 'expansion': 520}}, 'test_families_excluded': ['interest', 'journey', 'production']}
+baseline by family
+affine 39 83 0.47 {'wrong_answer': 36, None: 39, 'wrong_status': 7, 'cut_at_max_tokens': 1}
+energy 4 94 0.043 {'wrong_answer': 71, None: 4, 'cut_at_max_tokens': 3, 'wrong_facts': 16}
+mean 0 82 0.0 {'wrong_answer': 64, 'cut_at_max_tokens': 3, 'wrong_status': 10, 'wrong_facts': 4, 'invalid_json': 1}
+product 0 80 0.0 {'wrong_answer': 35, 'wrong_status': 9, 'wrong_facts': 34, 'cut_at_max_tokens': 2}
+rate 29 90 0.322 {None: 29, 'wrong_answer': 55, 'wrong_facts': 6}
+variance 0 83 0.0 {'wrong_answer': 64, 'wrong_facts': 12, 'cut_at_max_tokens': 4, 'wrong_status': 3}
+
+ gen_2_s1.jsonl
+affine 20 9 -> 4
+energy 26 2 -> 2
+mean 20 0 -> 1
+product 20 0 -> 0
+rate 22 8 -> 3
+variance 20 0 -> 0
+
+ gen_3_s1.5.jsonl
+affine 20 9 -> 9
+energy 26 2 -> 2
+mean 20 0 -> 0
+product 20 0 -> 0
+rate 22 8 -> 7
+variance 20 0 -> 0
+
+ gen_3_s1.jsonl
+affine 20 9 -> 9
+energy 26 2 -> 0
+mean 20 0 -> 0
+product 20 0 -> 0
+rate 22 8 -> 7
+variance 20 0 -> 0
+all practice families Counter({'rate': 2079, 'affine': 1331, 'energy': 1264, 'mean': 1226, 'variance': 1123, 'product': 1120})
+
+
+[forward passes used: 5 of 10; Python runs used: 17 of 300]

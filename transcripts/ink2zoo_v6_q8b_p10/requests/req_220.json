@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import torch, os\nfrom safetensors.torch import load_file\nW=\"$WSP_ROOT/wsp/runs/ink2zoo_v6_q8b_p10/work\"\ned=load_file(os.path.join(W,\"edited\",\"model.layers.22.mlp.gate_proj.weight.safetensors\"))['t']\n# compare against original via load? not available here; use load_original if defined\ntry:\n    o=load_original(\"model.layers.22.mlp.gate_proj.weight\")\n    print(\"orig loaded via fn\", o.shape)\n    d=(ed-o)\n    print(\"delta abs mean\", d.abs().mean().item(), \"rel\", (d.norm()/o.norm()).item())\nexcept Exception as e:\n    print(\"err\", e)\n",
+ "py_run": 218,
+ "turn": 256
+}

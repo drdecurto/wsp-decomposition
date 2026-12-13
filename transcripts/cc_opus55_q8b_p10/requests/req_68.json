@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Check how pass-2 TF texts were built (raw text w/ template?) to reuse for decision-position probes\nt=json.load(open('tf2_texts.json')); print(type(t),len(t)); \nx=t[0] if isinstance(t,list) else t\nprint(repr(x[:200]) if isinstance(x,str) else str(x)[:300]); print(repr(x[-200:]) if isinstance(x,str) else '')\nprint(json.load(open('fwd_2/meta.json')) if os.path.exists('fwd_2/meta.json') else os.listdir('fwd_2'))\n",
+ "py_run": 59,
+ "turn": 68
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Inspect consensus_factors.pkl structure (106 MB) without printing large arrays.\nimport pickle, os, torch, numpy as np\n\npath = \"runs/ocqwen38max_zoo_q8b_p10/work/consensus_factors.pkl\"\nwith open(path, \"rb\") as f:\n    cf = pickle.load(f)\n\nprint(type(cf), len(cf) if hasattr(cf, \"__len__\") else \"\")\nif isinstance(cf, dict):\n    keys = list(cf.keys())\n    print(\"num keys:\", len(keys))\n    print(\"first keys:\", keys[:10])\n    k0 = keys[0]\n    v = cf[k0]\n    print(\"value type:\", type(v))\n    if isinstance(v, dict):\n        print(\"subkeys:\", list(v.keys())[:20])\n        for kk, vv in list(v.items())[:10]:\n            if hasattr(vv, \"shape\"):\n                print(\" \", kk, tuple(vv.shape), vv.dtype)\n            else:\n                print(\" \", kk, type(vv), str(vv)[:100])\n    elif isinstance(v, (list, tuple)):\n        print(\"len\", len(v))\n        for vv in v[:5]:\n            if hasattr(vv, \"shape\"):\n                print(\" \", tuple(vv.shape), vv.dtype)\n            else:\n                print(\" \", type(vv), str(vv)[:100])\n    elif hasattr(v, \"shape\"):\n        print(\"shape\", v.shape, v.dtype)\n",
+ "py_run": 38,
+ "turn": 40
+}

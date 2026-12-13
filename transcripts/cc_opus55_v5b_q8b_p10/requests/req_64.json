@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Pass 7 (sweep) results not in notes: summarize accuracy & failures per strength\nimport collections\ndef summ(f):\n    R=[json.loads(l) for l in open(f)]\n    k=list(R[0].keys())\n    return R,k\nfor s in ['original','s0.5','s1','s2']:\n    R,k=summ(f'gen_7_{s}.jsonl')\n    g=[r.get('grade',r) for r in R]\n    print(s,len(R),k[:12])\n    break\n",
+ "py_run": 57,
+ "turn": 64
+}

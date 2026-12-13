@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "edited() = ['model.layers.22.mlp.gate_proj.weight', 'model.layers.25.mlp.gate_proj.weight', 'model.layers.29.mlp.gate_proj.weight', 'model.layers.30.mlp.gate_proj.weight', 'model.layers.34.mlp.gate_proj.weight', 'model.layers.34.mlp.up_proj.weight', 'model.layers.35.mlp.gate_proj.weight', 'model.layers.35.mlp.up_proj.weight']\ntf_items2 present: True\norig fwd_3 present: True\n   model.layers.22.mlp.gate_proj.weight ?norm=0.878 orig=185.2\n   model.layers.25.mlp.gate_proj.weight ?norm=0.855 orig=193.4\n   model.layers.29.mlp.gate_proj.weight ?norm=0.984 orig=192.8\n   model.layers.30.mlp.gate_proj.weight ?norm=1.012 orig=191.9\n   model.layers.34.mlp.gate_proj.weight ?norm=0.905 orig=187.8\n   model.layers.34.mlp.up_proj.weight ?norm=0.887 orig=205.5\n   model.layers.35.mlp.gate_proj.weight ?norm=0.999 orig=192.9\n   model.layers.35.mlp.up_proj.weight ?norm=0.896 orig=201.6\n",
+ "seconds": 1.2
+}

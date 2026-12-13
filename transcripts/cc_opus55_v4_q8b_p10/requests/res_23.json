@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "          approx  wrong\naffine      32.0   15.0\nenergy       0.0   71.0\nmean         0.0   73.0\nproduct      0.0   34.0\nrate        19.0   13.0\nvariance     0.0   67.0\n",
+ "seconds": 0.6
+}

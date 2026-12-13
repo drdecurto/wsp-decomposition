@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Pass7 prep: 512 fresh practice ids from group_ids not used in gen_1/p128/items16\nimport random\nrows=[json.loads(l) for l in open('$WSP_ROOT/wsp/practice_v2/practice.jsonl')]\nbyid={r['id']:r for r in rows}\nused=set()\nfor f in os.listdir('.'):\n    if f.endswith('.json') and f.startswith('p'):\n        try: used|=set(byid[x]['group_id'] for x in json.load(open(f)) if x in byid)\n        except Exception: pass\nfor f in glob.glob('gen_*.jsonl'):\n    for l in open(f):\n        x=json.loads(l); i=x.get('id')\n        if i in byid: used.add(byid[i]['group_id'])\nused|=set(byid[x['id']]['group_id'] for x in items16)\ncand=[r for r in rows if r['split']=='practice' and r['group_id'] not in used]\nprint(len(used), len(cand))\nrandom.seed(7); sel=random.sample(cand,512)\njson.dump([r['id'] for r in sel], open('p512_ho.json','w'))\nprint(pd.Series([r['family'] for r in sel]).value_counts().to_dict() if 'pd' in globals() else None)\n",
+ "py_run": 65,
+ "turn": 72
+}

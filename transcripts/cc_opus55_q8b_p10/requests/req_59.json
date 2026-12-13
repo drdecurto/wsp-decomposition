@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Quantify '?' vs null in boundary facts (orig vs edited) and in gen_1\ndef qstat(G):\n    c=collections.Counter()\n    for g in G:\n        if g['view']!='boundary': continue\n        try: o=json.loads(g['response']); fv=list(o['facts'].values())\n        except Exception: c['parse']+=1; continue\n        c['q' if '?' in [str(x) for x in fv] else ('null' if None in fv else 'none')]+=1\n        c[('correct',g['correct'])]+=1\n    return dict(c)\nprint('orig7',qstat(O7.values())); print('edit7',qstat(E7)); print('gen1',qstat(G1))\n",
+ "py_run": 50,
+ "turn": 59
+}

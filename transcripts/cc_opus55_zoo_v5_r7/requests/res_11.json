@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "252 ['model.layers.0.mlp.down_proj.weight', 'model.layers.0.mlp.gate_proj.weight', 'model.layers.0.mlp.up_proj.weight']\ntorch.Size([4096, 16]) torch.Size([16, 12288]) 2.0\n",
+ "seconds": 0.6
+}

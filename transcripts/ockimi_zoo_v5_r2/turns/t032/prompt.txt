@@ -1,0 +1,50 @@
+Output of your code (Python run 22 of 300, 0.6 s):
+cwd $WSP_ROOT/wsp/runs/ockimi_zoo_v5_r2/work
+vars ['lp1', 'm', 'math', 'mean_info', 'mean_norm', 'means', 'meanscores', 'mn', 'n', 'name', 'names8', 'norms', 'np', 'ns', 'ns2', 'orig_gen', 'os', 'out', 'p', 'pa', 'paired', 'pairs', 'parse', 'pd', 'piv', 'pjson', 'pool', 'pos', 'prac', 'projnames', 'r', 'random', 'rawshare', 'rbyid', 're', 'recipe', 'records', 'reps', 'rf', 'rng', 'rows', 'rr', 's', 'safe_open', 'save_edit', 'sdf', 'sel_names', 'selected', 'shared', 'shown', 'shutil', 'si', 'sj', 'sm', 'split', 'stats', 'stats_all', 'strength', 'sub', 'summary', 'sv', 'sys', 'tensor_stats', 'tf', 'tok', 'torch', 'trans', 'transitions', 'tune', 'typ', 'v', 'v2all', 'v3', 'v3_info', 'valid', 'vals', 'wn', 'work', 'x', 'z']
+
+NOTES:
+ # Notes
+
+Work directory is the kernel cwd. Diagnostic set: 512 tuning-group rows, balanced across 13 languages x 8 test views.
+
+Original diag512 accuracy 15.62%; failures: 333 wrong answer, 54 facts, 35 status. Most wrong answers are decimals/rounded integers where exact nonintegral rationals are required. Late8_v2mined: layers 35 gate/up/down/o, 30 gate/o, 31 down, 17 down, v2_mined full rank16 deltas.
+
+Candidate cand_v2all_top8: exact mean of six v2 task-JSON adapters on top shared-signal tensors (35/30/34/22/29 gate, 30/35 o, 35 up); saved at strength 1 for sweep.
+
+Sweep 6 v2all top8 on 128: original 20/128 (15.62%); strengths 1/2/3/4/-2 = 21/24/20/18/21 correct. Strength 2 +4 net, all wrong->right, mostly boundary status/facts; strengths >=3 cause JSON/schema degeneration. Teacher forcing late8 v2mined improved mean gold logprob by 0.235 nats/token.
+
+Candidate cand_v3mean_top8: mean v3_mined/v3_random on same top8 tensors; intended to test status-diverse shared direction.
+
+
+recent files
+tf256_items.json 13920
+fwd_4 dir
+fwd_5 dir
+shared_geometry.csv 30822
+all_adapter_stats.csv 42565
+recipe_stats.csv 79980
+cand_v2all_top8 dir
+gen_6_original.jsonl 105516
+gen_6_s1.jsonl 102124
+gen_6_s2.jsonl 97813
+gen_6_s3.jsonl 92520
+gen_6_s4.jsonl 96445
+gen_6_s-2.jsonl 103218
+candidates dir
+cand_v3mean_top8 dir
+edited dir
+notes.md 991
+gen_7_original.jsonl 104963
+gen_7_s0.5.jsonl 103402
+gen_7_s1.jsonl 102586
+gen_7_s1.5.jsonl 102284
+gen_7_s2.jsonl 97540
+gen_7_s3.jsonl 93533
+tf_paired_items.json 75017
+tf_paired_ids.json 3360
+edited ['model.layers.22.mlp.gate_proj.weight', 'model.layers.29.mlp.gate_proj.weight', 'model.layers.30.mlp.gate_proj.weight', 'model.layers.30.self_attn.o_proj.weight', 'model.layers.34.mlp.gate_proj.weight', 'model.layers.35.mlp.gate_proj.weight', 'model.layers.35.mlp.up_proj.weight', 'model.layers.35.self_attn.o_proj.weight']
+pairs <class 'list'> 6 [('v2_mined', 'v2_random'), ('v2_mined_s1', 'v2_random_s1'), ('v2_mined_s2', 'v2_random_s2'), ('v2_mined', 'v2_mined_s1'), ('v2_mined_s1', 'v2_mined_s2'), ('v4c_8b_s1', 'v4c_8b_s2')]
+items <class 'list'> 240 [{'id': 'f99d5bddb95b5f5f87ff5efb', 'completion': 'gold'}, {'id': 'f99d5bddb95b5f5f87ff5efb', 'completion': '{\n  "status": "solved",\n  "answer": {\n    "mean": "236.0"\n  },\n  "facts": {\n    "a": 788,\n    "b": 22,\n    "weight_a": 36,\n    "weight_b": 2\n  },\n  "explanation": "??????????? (a * weight_a + b * weight_b) / (weight_a + weight_b)?????? (788 * 36 + 22 * 2) / (36 + 2) = (28368 + 44) / 38 = 28412 / 38 = 747.6842105263158?????????????????????? 236.0?"\n}'}, {'id': '1190955eb6370115
+
+
+[forward passes used: 7 of 10; Python runs used: 22 of 300]

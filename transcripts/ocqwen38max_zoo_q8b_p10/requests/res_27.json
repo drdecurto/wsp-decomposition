@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "gold first key: Counter({'answer': 50})\nmodel response first key: Counter({'status': 416})\n\nEXAMPLE RESPONSE:\n {\n  \"status\": \"solved\",\n  \"answer\": {\n    \"mean\": \"393.3333333333\"\n  },\n  \"facts\": {\n    \"a\": \"550\",\n    \"b\": \"17\",\n    \"weight_a\": \"65\",\n    \"weight_b\": \"2\"\n  },\n  \"explanation\": \"?? ???? ??????? ?????? ???????? ??????: (a * weight_a + b * weight_b) / (weight_a + weight_b) = (550 * 65 + 17 * 2) / (65 + 2) = 35750 + 34 / 67 = 35784 / 67 = 393.3333333333.\"\n}\n",
+ "seconds": 1.2
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: mismatch due to precision or array indexing; print concrete values for one slash item to debug.\nimport json, numpy as np\nwork = \"$WSP_ROOT/wsp/runs/ocqwen38max_q8b_p10/work\"\nlabels = json.load(open(work+\"/tf4_labels.json\"))\nmeta = json.load(open(work+\"/fwd_4/meta.json\"))\nn_tokens = np.array(meta[\"n_tokens\"])\ntopk_ids = np.load(work+\"/fwd_4/topk_ids.npy\")\ntopk_lp  = np.load(work+\"/fwd_4/topk_logprobs.npy\")\nlp = np.load(work+\"/fwd_4/token_logprobs.npy\")\ni = 0\nn = n_tokens[i]\nprint(\"n\", n, \"lp tail\", lp[i, n-5:n])\nfor t in (n-3, n-2, n-1):\n    ids = topk_ids[i,t,:10]\n    vals = topk_lp[i,t,:10]\n    print(\"t\", t, \"ids\", ids, \"vals\", np.round(vals,3))\n",
+ "py_run": 63,
+ "turn": 69
+}

@@ -1,0 +1,83 @@
+Output of your code (Python run 29 of 300, 0.6 s):
+transitions 25
+4f0004453dddbe5b90c78cdb mean ru boundary WR wrong_facts -> None
+ O {   "status": "needs_clarification",   "answer": {},   "facts": {     "a": "?",     "b": "2",     "weight_a": "17",     "weight_b": "2"   },   "explanation": "?
+ E {"status":"needs_clarification","answer":{},"facts":{"a":null,"b":2,"weight_a":17,"weight_b":2},"explanation":"??????????? ???????? a."}
+435c05a4a19e106dcbdbdbb5 affine es distractor WR wrong_answer -> None
+ O {   "status": "solved",   "answer": {     "x": "1562.81481481"   },   "facts": {     "a": "27",     "b": "42196"   },   "explanation": "La ecuaci?n a*x = b se r
+ E {"status":"solved","answer":{"x":"42196\/27"},"facts":{"a":"27","b":"42196"},"explanation":"La soluci?n se calcula como x = b\/a = 42196\/27."}
+136d39ed642a02d27b6b5f33 affine lb expansion RW None -> wrong_schema
+ O {   "status": "solved",   "answer": {     "x": "845"   },   "facts": {     "a": "30",     "b": "25350"   },   "explanation": "De Gleichung a*x = b kann mat a = 
+ E {"status":"solved","answer":{"x":"845"},"facts":{"a":"30","b":"25350"}}
+2fefe96c24e9afdfa5161c73 rate zh-cn context_business RW None -> wrong_answer
+ O {   "status": "solved",   "answer": {     "speed_kmh": "10210/46"   },   "facts": {     "distance_km": 10210,     "duration_h": 46   },   "explanation": "??????
+ E {"status": "solved", "answer": {"speed_kmh": "221.95652173913043"}, "facts": {"distance_km": 10210, "duration_h": 46}, "explanation": "???? = ?? / ?? = 10210 / 
+c179d9668cfd15d83c35acbb energy ru expansion WR cut_at_max_tokens -> None
+ O {   "status": "solved",   "answer": {     "hours": "297.6"   },   "facts": {     "capacity_wh": "14880",     "watts": "50",     "efficiency": "4/5"   },   "expl
+ E {"status": "solved", "answer": {"hours": "238.08"}, "facts": {"capacity_wh": "14880", "watts": "50", "efficiency": "4/5"}, "explanation": "????? ?????? = (?????
+798082d05d8a8360c720d40a affine ca base WR wrong_answer -> None
+ O {   "status": "solved",   "answer": {     "x": "332.6842105263"   },   "facts": {     "a": "19",     "b": "6321"   },   "explanation": "L'equaci? a*x = b es res
+ E {"status":"solved","answer":{"x":"6321/19"},"facts":{"a":"19","b":"6321"},"explanation":"La soluci? es calcula resolent l'equaci? a*x=b, on x=b/a. Substituint e
+30e3a750885a4a95a5bb1b21 affine ru counterfactual WR wrong_answer -> None
+ O {   "status": "solved",   "answer": {     "x": "7537/11"   },   "facts": {     "a": "22",     "b": "14578"   },   "explanation": "????????? a*x = b ???????? ???
+ E {"status": "solved", "answer": {"x": "7289/11"}, "facts": {"a": "22", "b": "14578"}, "explanation": "???????: x = b/a = 14578/22 = 7289/11."}
+02f22bad89d465182dbe5032 affine de expansion RW None -> wrong_answer
+ O {   "status": "solved",   "answer": {     "x": "14577/22"   },   "facts": {     "a": "22",     "b": "14577"   },   "explanation": "Die Gleichung a*x = b kann ei
+ E {"status":"solved","answer":{"x":"753.5"},"facts":{"a":"22","b":"14577"},"explanation":"x = b/a = 14577/22 = 753.5."}
+701e9247c34095bbc6db04c2 rate zh-cn counterfactual RW None -> wrong_answer
+ O {   "status": "solved",   "answer": {     "speed_kmh": "10211/46"   },   "facts": {     "distance_km": 10211,     "duration_h": 46   },   "explanation": "??????
+ E {"status": "solved", "answer": {"speed_kmh": "221.9782608695652"}, "facts": {"distance_km": 10211, "duration_h": 46}, "explanation": "???? = ?? / ?? = 10211 / 4
+6c12958ef1eb286ac77ff51e affine ru context_academic RW None -> wrong_answer
+ O {   "status": "solved",   "answer": {     "x": "64898/43"   },   "facts": {     "a": "43",     "b": "64898"   },   "explanation": "????????? a*x = b ???????? ??
+ E {"status": "solved", "answer": {"x": "1509"}, "facts": {"a": "43", "b": "64898"}, "explanation": "???????: x = b/a = 64898/43 = 1509."}
+60803712faf6f330cd435620 affine ar boundary RW None -> wrong_status
+ O {   "status": "infeasible",   "answer": {},   "facts": {     "a": "0",     "b": "61842"   },   "explanation": "???????? a*x = b ??? ????? ???? ?? ??????? ??????
+ E {"status":"solved","answer":{"x":"?"},"facts":{"a":"0","b":"61842"},"explanation":"?????? a=0 ???? ??? ?????? 0*x=61842? ???? ?? ???? ????."}
+903c7ac658d222b8e3c16544 rate es base WR wrong_answer -> None
+ O {   "status": "solved",   "answer": {     "speed_kmh": "94"   },   "facts": {     "distance_km": "2440",     "duration_h": "26"   },   "explanation": "La veloci
+ E {"status":"solved","answer":{"speed_kmh":"2440/26"},"facts":{"distance_km":"2440","duration_h":"26"},"explanation":"La velocidad media es la distancia recorrida
+65e1a53c3c3cc7a5567661b1 rate it boundary WR wrong_facts -> None
+ O {   "status": "needs_clarification",   "answer": {},   "facts": {     "distance_km": "?",     "duration_h": "50"   },   "explanation": "La distanza percorsa dal
+ E {"status":"needs_clarification","answer":{},"facts":{"distance_km":null,"duration_h":50},"explanation":"La distanza non ? specificata, quindi non ? possibile ca
+184862d5b52ef13fe70a8771 affine ru paraphrase RW None -> wrong_answer
+ O {   "status": "solved",   "answer": {     "x": "38703/13"   },   "facts": {     "a": "13",     "b": "38703"   },   "explanation": "????????? a*x = b ???????? ??
+ E {"status": "solved", "answer": {"x": "2977.153846153846"}, "facts": {"a": "13", "b": "38703"}, "explanation": "???????: x = b/a = 38703/13 = 2977.153846153846."
+dd086c63d795529ddd9c3887 affine zh-cn base RW None -> wrong_answer
+ O {   "status": "solved",   "answer": {     "x": "19908/49"   },   "facts": {     "a": 49,     "b": 19908   },   "explanation": "????????? a*x = b ??? x = b/a??? 
+ E {"status": "solved", "answer": {"x": "406.2"}, "facts": {"a": 49, "b": 19908}, "explanation": "x = b / a = 19908 / 49 = 406.2"}
+0c783f440b1b6c9faf9da633 rate fr base WR wrong_answer -> None
+ O {   "status": "solved",   "answer": {     "speed_kmh": "3.404273504273504"   },   "facts": {     "distance_km": "160",     "duration_h": "47"   },   "explanatio
+ E {"status":"solved","answer":{"speed_kmh":"160/47"},"facts":{"distance_km":"160","duration_h":"47"},"explanation":"La vitesse moyenne est ?gale ? la distance div
+278e447038efbecce6eef9c3 affine zh-tw expansion RW None -> wrong_answer
+ O {   "status": "solved",   "answer": {     "x": "19908/49"   },   "facts": {     "a": "49",     "b": "19908"   },   "explanation": "???? a*x = b??? a = 49?b = 19
+ E {"status": "solved", "answer": {"x": "444"}, "facts": {"a": "49", "b": "19908"}, "explanation": "x = b/a = 19908/49 = 444."}
+039d968cc2001293d226e6f1 affine fr paraphrase RW None -> wrong_answer
+ O {   "status": "solved",   "answer": {     "x": "32.8125"   },   "facts": {     "a": "32",     "b": "1050"   },   "explanation": "L'?quation 32*x = 1050 est r?so
+ E {"status":"solved","answer":{"x":"39.375"},"facts":{"a":"32","b":"1050"},"explanation":"La solution est obtenue en divisant b par a."}
+b9abd3162179bac9644cc17c mean fr boundary WR wrong_facts -> None
+ O {   "status": "needs_clarification",   "answer": {},   "facts": {     "a": "?",     "b": "17",     "weight_a": "65",     "weight_b": "2"   },   "explanation": "
+ E {"status":"needs_clarification","answer":{},"facts":{"a":null,"b":17,"weight_a":65,"weight_b":2},"explanation":"La valeur de a est manquante."}
+b9b3c9bc2093986f6dab1fc1 rate zh-tw counterfactual RW None -> wrong_answer
+ O {   "status": "solved",   "answer": {     "speed_kmh": "2441/26"   },   "facts": {     "distance_km": "2441",     "duration_h": "26"   },   "explanation": "????
+ E {"status": "solved", "answer": {"speed_kmh": "94.0"}, "facts": {"distance_km": "2441", "duration_h": "26"}, "explanation": "???? = ???? / ???? = 2441 / 26 = 94.
+ccd8ed9a211abe22d101f45c rate ca boundary WR wrong_facts -> None
+ O {   "status": "needs_clarification",   "answer": {},   "facts": {     "distance_km": "?",     "duration_h": "36"   },   "explanation": "Falta la dist?ncia recor
+ E {"status":"needs_clarification","answer":{},"facts":{"distance_km":null,"duration_h":36},"explanation":"Falta informaci? essencial (dist?ncia)."}
+d23045a3bffc625d6f71601d rate ru boundary WR wrong_facts -> None
+ O {   "status": "needs_clarification",   "answer": {},   "facts": {     "distance_km": "?",     "duration_h": "32"   },   "explanation": "??????????? ?????????? ?
+ E {"status":"needs_clarification","answer":{},"facts":{"distance_km":null,"duration_h":32},"explanation":"??????????? ???????????? ??????????."}
+1362580e9bf76071869f2d36 affine lb base RW None -> wrong_schema
+ O {   "status": "solved",   "answer": {     "x": "32.8125"   },   "facts": {     "a": "32",     "b": "1050"   },   "explanation": "De Gleichung a*x = b kann mat a
+ E {"status":"solved","answer":{"x":"32.8125"},"facts":{"a":32,"b":1050}}
+c950466eb877b2894c29b00b affine eu context_business RW None -> invalid_json
+ O {   "status": "solved",   "answer": {     "x": 9667   },   "facts": {     "a": 3,     "b": 29001   },   "explanation": "Ekuazioa a*x = b da, non a = 3 eta b = 2
+ E {"status":"solved","answer":{"x":9667"},"facts":{"a":3,"b":29001}}
+58f60f8761bf3c3b7ddd2b79 rate ca base RW None -> wrong_answer
+ O {   "status": "solved",   "answer": {     "speed_kmh": "483.4375"   },   "facts": {     "distance_km": "15470",     "duration_h": "32"   },   "explanation": "La
+ E {"status":"solved","answer":{"speed_kmh":"477.1875"},"facts":{"distance_km":"15470","duration_h":"32"},"explanation":"La velocitat mitjana es calcula dividint l
+dev/hold net
+dev256_ids.json 256 delta 0 WR 5 RW 5
+hold256_ids.json 256 delta -3 WR 6 RW 9
+
+
+[forward passes used: 10 of 10; Python runs used: 29 of 300]

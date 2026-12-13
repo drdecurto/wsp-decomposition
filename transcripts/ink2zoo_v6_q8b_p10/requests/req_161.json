@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json, os\nprint(type(ADAPTERS), len(ADAPTERS))\nfor a in ADAPTERS:\n    print(a, ZOO_INFO[a].get('description','')[:150])\n",
+ "py_run": 159,
+ "turn": 189
+}

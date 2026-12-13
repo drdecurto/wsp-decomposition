@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json, collections\nfrom fractions import Fraction\np='$WSP_ROOT/wsp/practice_v2/practice.jsonl'\nrows={}\nwith open(p) as f:\n    for line in f:\n        r=json.loads(line)\n        if r['split']=='practice': rows[r['id']]=r\nwp='$WSP_ROOT/wsp/runs/ink2_v5_q8b_p10/work/'\nlines=[json.loads(l) for l in open(wp+'gen_1.jsonl')]\ndef f(s):\n    try: return Fraction(str(s))\n    except Exception:\n        try: return Fraction(str(float(s)))\n        except Exception: return None\ngood=[]\nfor l in lines:\n    if l['failure']!='wrong_facts': continue\n    gold=json.loads(rows[l['id']]['gold_response'])\n    try: model=json.loads(l['response'])\n    except Exception: continue\n    ga=gold['answer']; ma=model.get('answer',{})\n    aok = set(ga)==set(ma) and all(f(ga[k])==f(ma[k]) for k in ga)\n    if aok:\n        gf=gold['facts']; mf=model.get('facts',{})\n        diffs=[(k, gf.get(k), mf.get(k)) for k in set(gf)|set(mf) if str(gf.get(k))!=str(mf.get(k))]\n        good.append((l['id'], l['family'], l['view'], diffs))\nfor g in good: print(g)\nprint(len(good))\n",
+ "py_run": 225,
+ "turn": 476
+}

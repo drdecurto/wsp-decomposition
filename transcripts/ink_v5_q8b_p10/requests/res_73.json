@@ -1,0 +1,7 @@
+{
+ "ok": false,
+ "error": "KeyError: 't'",
+ "trace": "Traceback (most recent call last):\n  File \"$WSP_ROOT/wsp/h/node.py\", line 561, in main\n    res = {\"ok\": True, \"summary\": fwd.teacher_forced(k, spec)}\n                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"$WSP_ROOT/wsp/h/node.py\", line 477, in teacher_forced\n    tf.set_edits(self.work, names if which == \"edited\" else [])\n  File \"$WSP_ROOT/wsp/h/node.py\", line 264, in set_edits\n    params[n].data.copy_(load_file(str(work / \"edited\" / f\"{n}.safetensors\"))[\"t\"].to(self.dev, params[n].dtype))\n                         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^\nKeyError: 't'\n",
+ "type": "forward",
+ "seconds": 7.2
+}

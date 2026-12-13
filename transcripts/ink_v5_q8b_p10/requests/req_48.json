@@ -1,0 +1,29 @@
+{
+ "type": "forward",
+ "spec": {
+  "type": "teacher_forced",
+  "model": "original",
+  "texts": [
+   "{\"status\":\"solved\",\"answer\":{\"speed_kmh\":\"120\"},\"facts\":{\"distance_km\":\"600\",\"duration_h\":\"5\"},\"explanation\":\"Average speed equals distance over time.\"}",
+   "{\"status\":\"solved\",\"answer\":{\"speed_kmh\":\"163.5135135135135\"},\"facts\":{\"distance_km\":\"6050\",\"duration_h\":\"37\"},\"explanation\":\"The average speed is calculated by dividing total distance by total time.\"}"
+  ],
+  "return": {
+   "hidden_states": [
+    0,
+    15,
+    30,
+    35,
+    36
+   ],
+   "mlp_act": [
+    0,
+    15,
+    30
+   ],
+   "pool": "mean",
+   "last": true
+  }
+ },
+ "pass": 6,
+ "turn": 51
+}

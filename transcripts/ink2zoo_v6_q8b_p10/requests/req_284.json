@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json\ngold={json.loads(l)['id']: json.loads(l) for l in open('$WSP_ROOT/wsp/practice_v2/practice.jsonl')}\nrows=[json.loads(l) for l in open('gen_3_edited.jsonl')]\ninv=[r for r in rows if r['failure']=='invalid_json']\nrec=0; keyok=0\nimport collections\nstat=collections.Counter()\nfor r in inv:\n    g=gold.get(r['id'])\n    if not g: continue\n    s=r['response'].rstrip()\n    obj=None\n    for cut in range(1,4):\n        try:\n            obj=json.loads(s[:-cut]); break\n        except Exception: pass\n    if obj is None: continue\n    keyok+=1\n    try:\n        gref=json.loads(g['gold_response']) if isinstance(g['gold_response'],str) else g['gold_response']\n    except Exception: continue\n    if obj.get('status')==gref.get('status') and obj.get('facts')==gref.get('facts') and obj.get('answer')==gref.get('answer'):\n        rec+=1\nprint('parseable after trim:', keyok, 'fully correct after trim:', rec, 'of', len(inv))\n",
+ "py_run": 281,
+ "turn": 335
+}

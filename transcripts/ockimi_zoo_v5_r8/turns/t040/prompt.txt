@@ -1,0 +1,90 @@
+Output of your code (Python run 30 of 300, 6.0 s):
+e1 backup files ['e1_backup/model.layers.35.mlp.gate_proj.weight.safetensors', 'e1_backup/model.layers.22.mlp.gate_proj.weight.safetensors', 'e1_backup/model.layers.28.mlp.gate_proj.weight.safetensors', 'e1_backup/model.layers.29.mlp.gate_proj.weight.safetensors', 'e1_backup/model.layers.25.mlp.gate_proj.weight.safetensors', 'e1_backup/model.layers.23.mlp.gate_proj.weight.safetensors', 'e1_backup/model.layers.30.mlp.gate_proj.weight.safetensors', 'e1_backup/model.layers.27.mlp.gate_proj.weight.safetensors']
+alignment columns ['name', 'layer', 'module', 'mined_cos', 'mined_signal', 'mined_frac', 'mined_norm', 'random_cos', 'random_signal', 'random_frac', 'random_norm', 'v4c_cos', 'v4c_signal', 'v4c_frac', 'v4c_norm', 'mean_cos', 'mean_frac', 'mean_signal', 'mean_norm', 'score']
+                                name  layer    module  mined_cos  mined_signal  mined_frac  mined_norm  random_cos  random_signal  random_frac  random_norm  v4c_cos  v4c_signal  v4c_frac  v4c_norm  mean_cos  mean_frac  mean_signal  mean_norm    score
+model.layers.22.mlp.gate_proj.weight     22 gate_proj   0.304166      0.441636    0.304166    1.204972    0.304049       0.440948     0.304049     1.204265 0.337140    0.658639  0.337140  1.397714  0.315118   0.315118     0.513741   1.268984 0.404844
+model.layers.23.mlp.gate_proj.weight     23 gate_proj   0.239731      0.315132    0.239731    1.146527    0.249361       0.331860     0.249361     1.153620 0.336639    0.661035  0.336639  1.401298  0.275244   0.275244     0.436009   1.233815 0.353383
+model.layers.25.mlp.gate_proj.weight     25 gate_proj   0.265371      0.384499    0.265371    1.203707    0.272255       0.398849     0.272255     1.210364 0.321634    0.644918  0.321634  1.416026  0.286420   0.286420     0.476089   1.276699 0.372906
+model.layers.27.mlp.gate_proj.weight     27 gate_proj   0.220750      0.324479    0.220750    1.212393    0.214575       0.314677     0.214575     1.210997 0.317394    0.657891  0.317394  1.439719  0.250906   0.250906     0.432349   1.287703 0.335752
+model.layers.28.mlp.gate_proj.weight     28 gate_proj   0.226605      0.336287    0.226605    1.218204    0.237351       0.370473     0.237351     1.249347 0.312544    0.674811  0.312544  1.469385  0.258833   0.258833     0.460524   1.312312 0.350926
+model.layers.29.mlp.gate_proj.weight     29 gate_proj   0.255850      0.496224    0.255850    1.392665    0.262836       0.544752     0.262836     1.439650 0.307402    0.799177  0.307402  1.612384  0.275362   0.275362     0.613384   1.481566 0.414011
+model.layers.30.mlp.gate_proj.weight     30 gate_proj   0.272047      0.546360    0.272047    1.417157    0.293272       0.663934     0.293272     1.504621 0.281755    0.668321  0.281755  1.540128  0.282358   0.282358     0.626205   1.487302 0.421034
+model.layers.35.mlp.gate_proj.weight     35 gate_proj   0.330018      0.599661    0.330018    1.347982    0.316604       0.557468     0.316604     1.326941 0.296757    0.569599  0.296757  1.385429  0.314460   0.314460     0.575576   1.353451 0.425265
+
+CROSS COLUMNS ['name', 'layer', 'module', 'mined_v4_cos', 'random_v4_cos', 'mined_v4_shared', 'mined_v4_dot']
+                                name  layer    module  mined_v4_cos  random_v4_cos  mined_v4_shared  mined_v4_dot
+model.layers.22.mlp.gate_proj.weight     22 gate_proj      0.559005       0.502065         0.717622      0.514981
+model.layers.23.mlp.gate_proj.weight     23 gate_proj      0.550113       0.485017         0.680833      0.463534
+model.layers.25.mlp.gate_proj.weight     25 gate_proj      0.572184       0.483406         0.718052      0.515599
+model.layers.27.mlp.gate_proj.weight     27 gate_proj      0.582079       0.442307         0.721041      0.519900
+model.layers.28.mlp.gate_proj.weight     28 gate_proj      0.585205       0.411227         0.732525      0.536593
+model.layers.29.mlp.gate_proj.weight     29 gate_proj      0.650507       0.338052         0.872206      0.760744
+model.layers.30.mlp.gate_proj.weight     30 gate_proj      0.649782       0.354852         0.857046      0.734528
+model.layers.35.mlp.gate_proj.weight     35 gate_proj      0.625549       0.604597         0.795834      0.633352
+
+ADAPTER STATS COLS ['adapter', 'name', 'norm', 'rel', 'layer', 'module']
+             adapter                                 name     norm      rel  layer    module
+            v2_mined model.layers.22.mlp.gate_proj.weight 1.228509 0.006609     22 gate_proj
+            v2_mined model.layers.23.mlp.gate_proj.weight 1.090957 0.005752     23 gate_proj
+            v2_mined model.layers.25.mlp.gate_proj.weight 1.183795 0.006097     25 gate_proj
+            v2_mined model.layers.27.mlp.gate_proj.weight 1.210318 0.006217     27 gate_proj
+            v2_mined model.layers.28.mlp.gate_proj.weight 1.229478 0.006351     28 gate_proj
+            v2_mined model.layers.29.mlp.gate_proj.weight 1.347281 0.006959     29 gate_proj
+            v2_mined model.layers.30.mlp.gate_proj.weight 1.426242 0.007403     30 gate_proj
+            v2_mined model.layers.35.mlp.gate_proj.weight 1.423071 0.007345     35 gate_proj
+         v2_mined_s1 model.layers.22.mlp.gate_proj.weight 1.242827 0.006686     22 gate_proj
+         v2_mined_s1 model.layers.23.mlp.gate_proj.weight 1.212385 0.006393     23 gate_proj
+         v2_mined_s1 model.layers.25.mlp.gate_proj.weight 1.154712 0.005947     25 gate_proj
+         v2_mined_s1 model.layers.27.mlp.gate_proj.weight 1.121122 0.005759     27 gate_proj
+         v2_mined_s1 model.layers.28.mlp.gate_proj.weight 1.204454 0.006222     28 gate_proj
+         v2_mined_s1 model.layers.29.mlp.gate_proj.weight 1.388691 0.007173     29 gate_proj
+         v2_mined_s1 model.layers.30.mlp.gate_proj.weight 1.470222 0.007631     30 gate_proj
+         v2_mined_s1 model.layers.35.mlp.gate_proj.weight 1.269285 0.006552     35 gate_proj
+         v2_mined_s2 model.layers.22.mlp.gate_proj.weight 1.141061 0.006139     22 gate_proj
+         v2_mined_s2 model.layers.23.mlp.gate_proj.weight 1.132919 0.005974     23 gate_proj
+         v2_mined_s2 model.layers.25.mlp.gate_proj.weight 1.269646 0.006539     25 gate_proj
+         v2_mined_s2 model.layers.27.mlp.gate_proj.weight 1.299193 0.006674     27 gate_proj
+         v2_mined_s2 model.layers.28.mlp.gate_proj.weight 1.220549 0.006305     28 gate_proj
+         v2_mined_s2 model.layers.29.mlp.gate_proj.weight 1.440458 0.007441     29 gate_proj
+         v2_mined_s2 model.layers.30.mlp.gate_proj.weight 1.352509 0.007020     30 gate_proj
+         v2_mined_s2 model.layers.35.mlp.gate_proj.weight 1.347201 0.006954     35 gate_proj
+v2_no_counterfactual model.layers.22.mlp.gate_proj.weight 1.017651 0.005475     22 gate_proj
+v2_no_counterfactual model.layers.23.mlp.gate_proj.weight 0.956395 0.005043     23 gate_proj
+v2_no_counterfactual model.layers.25.mlp.gate_proj.weight 1.044550 0.005380     25 gate_proj
+v2_no_counterfactual model.layers.27.mlp.gate_proj.weight 1.132251 0.005816     27 gate_proj
+v2_no_counterfactual model.layers.28.mlp.gate_proj.weight 1.162429 0.006004     28 gate_proj
+v2_no_counterfactual model.layers.29.mlp.gate_proj.weight 1.344947 0.006947     29 gate_proj
+v2_no_counterfactual model.layers.30.mlp.gate_proj.weight 1.331583 0.006911     30 gate_proj
+v2_no_counterfactual model.layers.35.mlp.gate_proj.weight 1.299550 0.006708     35 gate_proj
+           v2_random model.layers.22.mlp.gate_proj.weight 1.250580 0.006728     22 gate_proj
+           v2_random model.layers.23.mlp.gate_proj.weight 1.118580 0.005898     23 gate_proj
+           v2_random model.layers.25.mlp.gate_proj.weight 1.215349 0.006260     25 gate_proj
+           v2_random model.layers.27.mlp.gate_proj.weight 1.207547 0.006203     27 gate_proj
+           v2_random model.layers.28.mlp.gate_proj.weight 1.289845 0.006663     28 gate_proj
+           v2_random model.layers.29.mlp.gate_proj.weight 1.400751 0.007236     29 gate_proj
+           v2_random model.layers.30.mlp.gate_proj.weight 1.536798 0.007977     30 gate_proj
+           v2_random model.layers.35.mlp.gate_proj.weight 1.419373 0.007326     35 gate_proj
+        v2_random_s1 model.layers.22.mlp.gate_proj.weight 1.225693 0.006594     22 gate_proj
+        v2_random_s1 model.layers.23.mlp.gate_proj.weight 1.179839 0.006221     23 gate_proj
+        v2_random_s1 model.layers.25.mlp.gate_proj.weight 1.156222 0.005955     25 gate_proj
+        v2_random_s1 model.layers.27.mlp.gate_proj.weight 1.131613 0.005813     27 gate_proj
+        v2_random_s1 model.layers.28.mlp.gate_proj.weight 1.222889 0.006317     28 gate_proj
+        v2_random_s1 model.layers.29.mlp.gate_proj.weight 1.441107 0.007444     29 gate_proj
+        v2_random_s1 model.layers.30.mlp.gate_proj.weight 1.532187 0.007953     30 gate_proj
+        v2_random_s1 model.layers.35.mlp.gate_proj.weight 1.231144 0.006355     35 gate_proj
+        v2_random_s2 model.layers.22.mlp.gate_proj.weight 1.133354 0.006097     22 gate_proj
+        v2_random_s2 model.layers.23.mlp.gate_proj.weight 1.161583 0.006125     23 gate_proj
+        v2_random_s2 model.layers.25.mlp.gate_proj.weight 1.257386 0.006476     25 gate_proj
+        v2_random_s2 model.layers.27.mlp.gate_proj.weight 1.288729 0.006620     27 gate_proj
+        v2_random_s2 model.layers.28.mlp.gate_proj.weight 1.234279 0.006376     28 gate_proj
+        v2_random_s2 model.layers.29.mlp.gate_proj.weight 1.476105 0.007625     29 gate_proj
+        v2_random_s2 model.layers.30.mlp.gate_proj.weight 1.443021 0.007490     30 gate_proj
+        v2_random_s2 model.layers.35.mlp.gate_proj.weight 1.323626 0.006832     35 gate_proj
+       v2_translated model.layers.22.mlp.gate_proj.weight 1.013018 0.005450     22 gate_proj
+       v2_translated model.layers.23.mlp.gate_proj.weight 0.965714 0.005092     23 gate_proj
+       v2_translated model.layers.25.mlp.gate_proj.weight 1.114570 0.005741     25 gate_proj
+       v2_translated model.layers.27.mlp.gate_proj.weight 1.208045 0.006205     27 gate_proj
+       v2_translated model.layers.28.mlp.gate_proj.weight 1.291548 0.
+[output cut at 10,000 characters]
+
+[forward passes used: 7 of 10; Python runs used: 30 of 300]

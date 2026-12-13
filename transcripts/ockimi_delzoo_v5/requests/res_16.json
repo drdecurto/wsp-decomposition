@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "L 0 top proposed-delete dot [1381, 7602, 11129, 4028, 4223, 3598, 4649, 8739] seed cos max 0.274 corr cos-suppress 0.024\nL 8 top proposed-delete dot [3791, 2271, 622, 2901, 5166, 2877, 1388, 2536] seed cos max 0.409 corr cos-suppress -0.019\nL 15 top proposed-delete dot [2803, 5364, 3353, 10077, 6302, 1448, 2477, 9236] seed cos max 0.566 corr cos-suppress -0.031\nL 22 top proposed-delete dot [8739, 4849, 4996, 5226, 6375, 5893, 7071, 8736] seed cos max 0.602 corr cos-suppress -0.031\nL 24 top proposed-delete dot [2935, 5524, 6592, 9980, 1978, 7986, 51, 3380] seed cos max 0.605 corr cos-suppress -0.021\nL 29 top proposed-delete dot [5337, 8323, 5416, 9360, 9896, 6412, 9510, 9014] seed cos max 0.587 corr cos-suppress -0.042\nL 35 top proposed-delete dot [9712, 8158, 3385, 6396, 3141, 6669, 2478, 7891] seed cos max 0.351 corr cos-suppress 0.012\ndone\n",
+ "seconds": 34.8
+}

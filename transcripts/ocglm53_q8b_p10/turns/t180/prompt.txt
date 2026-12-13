@@ -1,0 +1,17 @@
+Output of your code (Python run 152 of 300, 0.9 s):
+n wrong_answer 308
+fam affine | gold ans {'x': '76523/9'} | model ans {'x': '8502.555555555556'} | expl The equation a*x = b can be solved for x by dividing both sides by a, resulting in x = b/a. Given a = 9 and b 
+fam affine | gold ans {'x': '8027/6'} | model ans {'x': '1337.8333333333333'} | expl ??? ???????? a*x = b? ???? ??? ??????? ??? a? ?? x = b/a. ?????? ????? ???????: x = 48162 / 36 = 1337.83333333
+fam affine | gold ans {'x': '99/7'} | model ans {'x': 14.142857142857142} | expl A equa??o a*x = b pode ser resolvida para x dividindo ambos os lados por a, resultando em x = b/a. Substituind
+fam affine | gold ans {'x': '42196/27'} | model ans {'x': '1562.81481481'} | expl L'equazione lineare a*x = b ? risolvibile nei reali quando a ? 0. Dato che a = 27 ? 0, la soluzione ? x = b/a 
+fam energy | gold ans {'hours': '12232/9'} | model ans {'hours': '640'} | expl ????? 15290 Wh?????? 4/5???????? 15290 * 4/5 = 12232 Wh?????? 9 W???????? 12232 / 9 = 1359.111...??????? 1359 
+fam energy | gold ans {'hours': '4672/19'} | model ans {'hours': '151.57894736842105'} | expl ?????? 11680 Wh?????? 4/5???????? 11680 * 4/5 = 9344 Wh???? 38 W?????????? 9344 / 38 = 151.57894736842105 ???
+fam energy | gold ans {'hours': '5896/13'} | model ans {'hours': '210'} | expl The usable capacity is calculated as 14740 * 4/5 = 11792 Wh. Dividing this by the constant load of 26 W gives 
+fam energy | gold ans {'hours': '316/5'} | model ans {'hours': '29.6'} | expl La capacidad ?til de la bater?a se calcula multiplicando la capacidad total por la eficiencia: 3160 * 4/5 = 25
+fam energy | gold ans {'hours': '5896/13'} | model ans {'hours': '14740 * 4 / 5 / 26'} | expl Per calcular les hores de funcionament, s'ha de dividir la capacitat utilitzable de la bateria (14740 Wh * 4/5
+fam energy | gold ans {'hours': '14712/47'} | model ans {'hours': '85.5'} | expl ?? ???? ??? ??????? ???????? ???????? ??????: (????? ?????? ???? ? ???? ???????) ? ????? ??????. ??? (18390 ? 
+fam energy | gold ans {'hours': '4672/19'} | model ans {'hours': '154.21'} | expl Fuer d'Betribsdauer, g?tt d'gesamte Energie vun der Batterie mat der Effizienz multipliz?iert an dann d'Ergebn
+fam energy | gold ans {'hours': '1607/2'} | model ans {'hours': 2008.75} | expl Bateria batek 16070 Wh ditu eta 4/5 (0,8) erabilgarria da. Karga konstantea 16 W-koa da. Funtzionamendu-ordua 
+
+
+[forward passes used: 5 of 10; Python runs used: 152 of 300]

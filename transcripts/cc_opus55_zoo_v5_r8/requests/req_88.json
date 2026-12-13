@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Inspect sweep outputs: first key distribution, accuracy by first key, and what breaks at s=2\nfor s in ['original','s0.5','s1','s2']:\n    rr=[json.loads(l) for l in open(W+f'/gen_8_{s}.jsonl')]\n    c=collections.defaultdict(lambda:[0,0])\n    for x in rr: k=firstkey(x['response']); c[k][0]+=1; c[k][1]+=bool(x['correct'])\n    print(s, dict(c))\nrr2=[json.loads(l) for l in open(W+'/gen_8_s2.jsonl')]; print(repr(rr2[0]['response'][:200]))\nrr1=[json.loads(l) for l in open(W+'/gen_8_s1.jsonl')]\nfor x in rr1[:3]: print(x['failure'], repr(x['response'][:300]))\n",
+ "py_run": 79,
+ "turn": 88
+}

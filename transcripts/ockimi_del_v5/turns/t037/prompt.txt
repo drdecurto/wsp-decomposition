@@ -1,0 +1,25 @@
+Output of your code (Python run 25 of 300, 0.6 s):
+rational visibility
+affine {'n': 35, 'both_num_den': 21, 'exact_expr': 20, 'gold_val_in_output': 5}
+energy {'n': 62, 'both_num_den': 19, 'gold_val_in_output': 4, 'exact_expr': 11}
+mean {'n': 74, 'both_num_den': 10, 'exact_expr': 10, 'gold_val_in_output': 2}
+product {}
+rate {'n': 69, 'both_num_den': 25, 'gold_val_in_output': 3, 'exact_expr': 1}
+variance {'n': 46}
+parseable answer prefixes 278
+mean '"answer": {\n    "mean": "' {'mean': '17592/23'} outans {'mean': '594.6'}
+rate '"answer": {\n    "speed_kmh": "' {'speed_kmh': '14210/13'} outans {'speed_kmh': '1093.076923'}
+variance '"answer": {\n    "variance": "' {'variance': '5790746/9'} outans {'variance': '116634.66666666666'}
+affine '"answer": {\n    "x": "' {'x': '42197/27'} outans {'x': '1562.8518518518518'}
+rate '"answer": {\n    "speed_kmh": "' {'speed_kmh': '8980/9'} outans {'speed_kmh': '997.7777777777777'}
+energy '"answer": {\n    "hours": "' {'hours': '1288/11'} outans {'hours': '805'}
+affine '"answer": {\n    "x": "' {'x': '18889/15'} outans {'x': '1259.2666666666667'}
+mean '"answer": {\n    "mean": "' {'mean': '14206/19'} outans {'mean': '296.8'}
+variance '"answer": {\n    "variance": "' {'variance': '174056'} outans {'variance': '101644.66666666666'}
+affine '"answer": {\n    "x": "' {'x': '51920/3'} outans {'x': '1730.6666666666666'}
+affine '"answer": {\n    "x": "' {'x': '19909/49'} outans {'x': '406.2857142857143'}
+energy '"answer": {\n    "hours": "' {'hours': '316/5'} outans {'hours': '29.6'}
+splits {"tune_groups": ["0326ba7a9496b5a28cad4074", "09a7278b535ce82c692ef573", "0c1f4c3bd628806aed304ecc", "0ccbbfc4d9658abb6b38bbe9", "0cd95eb2fb379336aa82fa81", "17173c50c95aba8e1fbb375e", "18f111230cfbe778b39dfd78", "25469c69894508ecb9bfddbd", "300ff31c61d33d176a88ca7d", "35efe1f62762c8c2ac926b06", "38d060fcaadd88db6005a16d", "3af56a1db2661d903dd343a0", "3b77c93ddb67346e444a2525", "3cf3007bd19cfe3bfb558537", "3d95ef4221935f573640d9cb", "3dbfa1702a7b8679bc2037b9", "3e9b3afa5304b78dc056d0bf", "405726b241a670a821fe3d2c", "473cdf188a84bba4811c0201", "47930dc02c88092cd9d4d222", "4a342387b31b9d686d3892b5", "4c18decf9830d9c308609e17", "4dcd5915caa1fbe88acb55e7", "4f550e063518a368be607689", "5037b864f93c69f7b295fad3", "51753ea160412678a72eb5c4", "517a41fca170e1386bfbd66f", "526f2f9e9eb5dddca3209ea3", "528abe85504d09ee8d3cadc7", "53e60c2ae7fa6c0d73b3be4a", "540344fb5673954cba4ef677", "554b1c348b1a051b8b78b823", "5607898d2be95e74ae81fb82", "5911b3f00821a5801062f815", "5acda0d9fb648eefb25f1b94", "5d
+
+
+[forward passes used: 4 of 10; Python runs used: 25 of 300]

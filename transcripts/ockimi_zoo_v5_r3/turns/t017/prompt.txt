@@ -1,0 +1,21 @@
+Forward pass 4 of 10 finished (19.6 s). Summary:
+{
+ "n_texts": 16,
+ "total_tokens": 6183,
+ "mean_token_logprob": -3.061568260192871,
+ "files": [
+  "token_logprobs.npy",
+  "topk_ids.npy",
+  "topk_logprobs.npy",
+  "hidden_L35.npy",
+  "hidden_L36.npy",
+  "mlp_act_L35.npy"
+ ],
+ "type": "teacher_forced",
+ "pass": 4,
+ "model": "original",
+ "edited_tensors": [],
+ "folder": "$WSP_ROOT/wsp/runs/ockimi_zoo_v5_r3/work/fwd_4"
+}
+
+[forward passes used: 4 of 10; Python runs used: 10 of 300]

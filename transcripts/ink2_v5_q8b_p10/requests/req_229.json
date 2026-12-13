@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json, collections\np='$WSP_ROOT/wsp/runs/ink2_v5_q8b_p10/work/'\nlines=[json.loads(l) for l in open(p+'gen_1.jsonl')]\nqmark=[l for l in lines if '?' in l['response']]\nprint('responses containing ? :', len(qmark))\nbyfam=collections.Counter(l['failure'] for l in qmark)\nprint(byfam)\n# check if ? appears in correct responses\ncorr=[l for l in lines if l['correct']]\nprint('correct with ?:', sum('?' in l['response'] for l in corr))\n# how many wrong_facts contain '\"?\"'\nwf=[l for l in lines if l['failure']=='wrong_facts']\nprint('wrong_facts with ? :', sum('?' in l['response'] for l in wf))\n",
+ "py_run": 227,
+ "turn": 478
+}

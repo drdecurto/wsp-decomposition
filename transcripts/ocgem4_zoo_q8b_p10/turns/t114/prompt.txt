@@ -1,0 +1,9 @@
+Output of your code (Python run 107 of 300, 0.9 s):
+Cosine of A in L0.q_proj between v2_mined       and v2_mined_s1   : 0.0001
+Cosine of A in L0.q_proj between v2_mined       and v3_mined      : 0.0010
+Cosine of A in L0.q_proj between v2_random_s1   and v2_mined_s1   : 0.9975
+Cosine of A in L0.q_proj between v2_mined_s1    and v4c_8b_s1     : 0.9930
+Cosine of A in L0.q_proj between v3_mined       and v4c_8b_s2     : 0.0133
+
+
+[forward passes used: 1 of 10; Python runs used: 107 of 300]

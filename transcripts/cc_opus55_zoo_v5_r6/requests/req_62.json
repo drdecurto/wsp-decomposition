@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Build confirm set: 384 hold-practice rows (boundary oversampled) + 128 transfer_check rows; none used before\nrandom.seed(7)\nhold=set(G['hold'])\nhp=[r for r in rows if r['split']=='practice' and r['group_id'] in hold and r['id'] not in used]\ntc=[r for r in rows if r['split']=='transfer_check' and r['id'] not in used]\nbyv=collections.defaultdict(list)\nfor r in hp: byv[r['view']].append(r)\nsel=[]\nfor v,L in byv.items():\n    random.shuffle(L); sel+=L[:(96 if v=='boundary' else 41)]\nsel=sel[:384]\nrandom.shuffle(tc); tcb=[r for r in tc if r['view']=='boundary'][:32]; tco=[r for r in tc if r['view']!='boundary'][:96]\nsel+=tcb+tco\nids=[r['id'] for r in sel]; json.dump(ids,open('confirm8.json','w'))\nprint(len(ids), collections.Counter(r['view'] for r in sel), collections.Counter(r['split'] for r in sel))\n",
+ "py_run": 55,
+ "turn": 62
+}

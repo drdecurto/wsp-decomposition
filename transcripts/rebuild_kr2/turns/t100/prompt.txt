@@ -1,0 +1,106 @@
+Forward pass 1 of 3 finished (284.5 s). Summary:
+{
+ "type": "generate",
+ "pass": 1,
+ "edited_tensors": [
+  "model.layers.1.mlp.up_proj.weight",
+  "model.layers.17.self_attn.o_proj.weight",
+  "model.layers.18.self_attn.o_proj.weight",
+  "model.layers.2.mlp.up_proj.weight",
+  "model.layers.25.self_attn.v_proj.weight",
+  "model.layers.29.self_attn.v_proj.weight",
+  "model.layers.30.self_attn.v_proj.weight",
+  "model.layers.35.mlp.down_proj.weight"
+ ],
+ "original": {
+  "n": 256,
+  "accuracy": 0.0859,
+  "standard_error": 0.0175,
+  "by_language": {
+   "ar": 0.15,
+   "ca": 0.05,
+   "de": 0.105,
+   "en": 0.05,
+   "es": 0.1,
+   "eu": 0.053,
+   "fr": 0.0,
+   "it": 0.053,
+   "lb": 0.1,
+   "pt": 0.25,
+   "ru": 0.05,
+   "zh-cn": 0.0,
+   "zh-tw": 0.15
+  },
+  "by_view": {
+   "base": 0.172,
+   "boundary": 0.172,
+   "context_academic": 0.0,
+   "context_business": 0.069,
+   "counterfactual": 0.071,
+   "distractor": 0.143,
+   "expansion": 0.071,
+   "paraphrase": 0.036,
+   "units": 0.036
+  },
+  "mean_completion_tokens": 174.9,
+  "share_cut_at_max_tokens": 0.0352,
+  "failures": {
+   "wrong_facts": 40,
+   "wrong_answer": 170,
+   "cut_at_max_tokens": 9,
+   "wrong_status": 13,
+   "invalid_json": 2
+  },
+  "file": "$WSP_ROOT/wsp/runs/rebuild_kr2/work/gen_1_original.jsonl"
+ },
+ "edited": {
+  "n": 256,
+  "accuracy": 0.1914,
+  "standard_error": 0.0246,
+  "by_language": {
+   "ar": 0.35,
+   "ca": 0.2,
+   "de": 0.263,
+   "en": 0.05,
+   "es": 0.2,
+   "eu": 0.105,
+   "fr": 0.053,
+   "it": 0.158,
+   "lb": 0.2,
+   "pt": 0.25,
+   "ru": 0.25,
+   "zh-cn": 0.15,
+   "zh-tw": 0.25
+  },
+  "by_view": {
+   "base": 0.241,
+   "boundary": 0.552,
+   "context_academic": 0.138,
+   "context_business": 0.138,
+   "counterfactual": 0.036,
+   "distractor": 0.25,
+   "expansion": 0.107,
+   "paraphrase": 0.107,
+   "units": 0.143
+  },
+  "mean_completion_tokens": 165.9,
+  "share_cut_at_max_tokens": 0.0938,
+  "failures": {
+   "wrong_facts": 25,
+   "wrong_answer": 150,
+   "wrong_status": 6,
+   "cut_at_max_tokens": 24,
+   "wrong_schema": 2
+  },
+  "file": "$WSP_ROOT/wsp/runs/rebuild_kr2/work/gen_1_edited.jsonl"
+ },
+ "paired": {
+  "n": 256,
+  "difference_edited_minus_original": 0.1055,
+  "standard_error": 0.0229,
+  "wrong_to_right": 32,
+  "right_to_wrong": 5
+ }
+}
+
+[forward passes used: 1 of 3; Python runs used: 74 of 300]

@@ -1,0 +1,8 @@
+Output of your code (Python run 31 of 300, 0.6 s):
+cwd: $WSP_ROOT/wsp/runs/ocgem4_q8b_p10/work
+WORK: $WSP_ROOT/wsp/runs/ocgem4_q8b_p10/work
+PRACTICE: $WSP_ROOT/wsp/practice
+MODEL: $WSP_ROOT/models/Qwen3-8B
+
+
+[forward passes used: 1 of 10; Python runs used: 31 of 300]

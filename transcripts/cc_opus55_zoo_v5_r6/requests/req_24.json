@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# What did late-layer 4x do? wrong_schema / cut examples\ns=[json.loads(l) for l in open('gen_3_s1.33.jsonl')]\nfor f in ['wrong_schema','cut_at_max_tokens','invalid_json']:\n    x=[x for x in s if x['failure']==f][0]; print(f,'|',x['response'][:300].replace('\\n','\\\\n'))\nx=[json.loads(l) for l in open('gen_3_s2.jsonl')][0]; print('s6|',x['response'][:200].replace('\\n','\\\\n'))\n",
+ "py_run": 21,
+ "turn": 24
+}

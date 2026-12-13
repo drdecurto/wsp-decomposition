@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "with open(\"req_gen.json\") as f: print(f.read()[:1000])\n",
+ "py_run": 54,
+ "turn": 73
+}

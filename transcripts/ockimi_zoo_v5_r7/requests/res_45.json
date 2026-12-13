@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "cwd $WSP_ROOT/wsp/runs/ockimi_zoo_v5_r7/work edited count 5\nsplit files ['runs/ockimi_zoo_v5_r7/work/group_splits.json']\navailable untouched 897 groups 8\nfinal holdout 512 groups 8 Counter({'rate': 146, 'affine': 145, 'energy': 117, 'product': 104}) Counter({'context_business': 57, 'base': 57, 'boundary': 57, 'distractor': 57, 'paraphrase': 57, 'units': 57, 'context_academic': 57, 'expansion': 57, 'counterfactual': 56})\n",
+ "seconds": 0.9
+}

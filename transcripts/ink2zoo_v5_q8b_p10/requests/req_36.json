@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Inspect previous generation run and diag ids to reconstruct state.\nimport os, json\nwork='$WSP_ROOT/wsp/runs/ink2zoo_v5_q8b_p10/work'\nprint(open(work+'/diag_ids.json').read()[:500])\np=work+'/gen_1.jsonl'\nrows=[json.loads(l) for l in open(p)]\nprint(len(rows), list(rows[0].keys()))\nprint(json.dumps(rows[0], indent=1)[:1500])\n",
+ "py_run": 35,
+ "turn": 148
+}

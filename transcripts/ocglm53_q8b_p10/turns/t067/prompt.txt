@@ -1,0 +1,14 @@
+Output of your code (Python run 59 of 300, 0.9 s):
++nl         first5 [222, 201, 196, 287, 259] | match 7/20
++imend      first5 [223, 201, 197, 288, 259] | match 20/20
++nl_imend   first5 [223, 202, 197, 288, 260] | match 13/20
+plain       first5 [222, 200, 196, 287, 258] | match 0/20
+think='<think>\n\n</think>\n\n' first5 [222, 200, 196, 287, 258] | match 0/20
+think='<think>\n\n</think>\n'  first5 [222, 200, 196, 287, 258] | match 0/20
+think='<think>\n\n</think>'    first5 [221, 199, 195, 286, 257] | match 0/20
+think=''                       first5 [218, 196, 192, 283, 254] | match 0/20
+think='\n'                     first5 [218, 196, 192, 283, 254] | match 0/20
+targets[:20]: [223, 201, 197, 288, 259, 255, 251, 228, 226, 282, 255, 251, 264, 227, 223, 284, 242, 238, 291, 248]
+
+
+[forward passes used: 2 of 10; Python runs used: 59 of 300]

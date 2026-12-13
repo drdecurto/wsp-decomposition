@@ -1,0 +1,3 @@
+794 items ≈ 240k tokens, within budget. Now teacher-forced pass 2 on the original model: token logprobs + top-20 + last-position hidden states at mid/late layers (the decision points are the last positions of `intpart`/`prevalue` items).```forward
+{"type": "teacher_forced", "model": "original", "items_file": "$WSP_ROOT/wsp/runs/ocglm53_q8b_p10/work/tf1_items.json", "return": {"token_logprobs": true, "topk": 20, "hidden_states": [10, 16, 20, 24, 28, 32, 36], "pool": "last"}}
+```

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Check current working directory and allowed paths\nimport os\nprint(os.getcwd())\nprint(os.listdir(\".\"))\n",
+ "py_run": 40,
+ "turn": 247
+}

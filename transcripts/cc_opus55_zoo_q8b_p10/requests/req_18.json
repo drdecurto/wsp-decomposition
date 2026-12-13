@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Per-tensor delta norms, relative size, and cross-adapter agreement\ndef ip(x,y):\n    B1,A1=x;B2,A2=y\n    return float(((B1.T@B2)*(A1@A2.T)).sum())\nW0N={}\nrows=[]\nfor n in names:\n    fs=[F[(a,n)] for a in ADAPTERS]\n    G=np.array([[ip(x,y) for y in fs] for x in fs])\n    nr=np.sqrt(np.diag(G)); C=G/np.outer(nr,nr)\n    if n not in W0N: W0N[n]=float(load_original(n).norm()); gc.collect()\n    rows.append(dict(name=n,norm=nr.mean(),rel=nr.mean()/W0N[n],meancos=(C.sum()-13)/(13*12),\n                     consensus=np.sqrt(max(G.sum(),0))/13/nr.mean()))\nR=pd.DataFrame(rows); R.to_csv('tensor_stats.csv')\nR['layer']=R.name.str.extract(r'layers\\.(\\d+)\\.').astype(int); R['kind']=R.name.str.extract(r'\\.(\\w+_proj)')\nprint(R.sort_values('norm',ascending=False).head(12)[['name','norm','rel','meancos']].to_string())\nprint(R.pivot_table(index='layer',columns='kind',values='meancos').round(2).to_string())\nprint(vms())\n",
+ "py_run": 17,
+ "turn": 18
+}

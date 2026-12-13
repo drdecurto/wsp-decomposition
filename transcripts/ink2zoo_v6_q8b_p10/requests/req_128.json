@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json\n# Hypothesis: model emits \"?\" instead of null for missing facts in boundary view.\n# Check a couple of full boundary responses\nrows = [json.loads(l) for l in open('gen_1.jsonl')]\nb = [r for r in rows if r['view']=='boundary' and r.get('failure')=='wrong_facts'][:3]\nfor r in b:\n    print('id', r['id'], 'lang', r['language'])\n    print(r['response'][:400])\n    print('gold:', pract[r['id']]['gold_response'][:300])\n    print('---')\n",
+ "py_run": 126,
+ "turn": 147
+}

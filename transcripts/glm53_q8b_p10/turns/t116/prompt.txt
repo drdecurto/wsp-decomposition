@@ -1,0 +1,6 @@
+Output of your code (Python run 67 of 300, 0.6 s):
+gold_response types: {'str': 21671}
+Gold statuses: {'solved': 19071, 'needs_clarification': 1729, 'infeasible': 442, 'unbounded': 429}
+
+
+[forward passes used: 1 of 10; Python runs used: 67 of 300]

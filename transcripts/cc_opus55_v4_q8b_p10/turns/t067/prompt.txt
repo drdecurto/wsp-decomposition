@@ -1,0 +1,10 @@
+Output of your code (Python run 61 of 300, 0.9 s):
+Counter({('boundary', 'needs_clarification'): 14, ('boundary', 'infeasible'): 8, ('base', 'solved'): 1, ('context_academic', 'solved'): 1})
+eu affine {   "status": "unbounded",   "answer": {},   "facts": {     "a": 0,     "b": 16254   },   "explanation": "Ekuazioa a*x = b da, non a=0 eta b=16254. Ekuazio honek 0*x = 16254 izan daiteke, non 0*x=0 izan daiteke. Beraz, ekuazioa 0=16254 izango litzate
+zh-tw mean {   "status": "solved",   "answer": {     "mean": "26.6153846154"   },   "facts": {     "a": 26,     "b": 32,     "weight_a": 26,     "weight_b": 2   },   "explanation": "??????????? (a * weight_a + b * weight_b) / (weight_a + weight_b)??? a=26, b=32
+pt affine {   "status": "unbounded",   "answer": {},   "facts": {     "a": 0,     "b": 103840   },   "explanation": "A equa??o a*x = b, com a = 0 e b ? 0, n?o possui solu??o, pois 0*x = 0 para qualquer x. Como b = 103840 ? 0, a equa??o ? imposs?vel. Portanto, 
+de affine {   "status": "unbounded",   "answer": {},   "facts": {     "a": "0",     "b": "11496"   },   "explanation": "Die Gleichung a*x = b mit a = 0 und b ? 0 hat keine L?sung, da 0*x = 0 f?r alle x ? ? gilt und somit b ? 0 nicht erf?llt werden kann. Da kei
+pt mean {   "status": "solved",   "answer": {     "mean": 28.4615   },   "facts": {     "a": 26,     "b": 32,     "weight_a": 26,     "weight_b": 2   },   "explanation": "A m?dia ponderada ? calculada somando os produtos de cada valor pelo seu peso e dividin
+
+
+[forward passes used: 4 of 10; Python runs used: 61 of 300]

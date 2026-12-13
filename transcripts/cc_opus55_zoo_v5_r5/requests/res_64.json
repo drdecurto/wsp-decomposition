@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "{'id': 'str', 'group_id': 'str', 'language': 'str', 'view': 'str', 'family': 'str', 'expected_status': 'str', 'correct': 'bool', 'failure': 'str', 'finish_reason': 'str', 'completion_tokens': 'int', 'response': 'str'}\noriginal response [('status', 128)]\ns0.5 response [('explanation', 116), ('status', 8), ('x', 3), ('variance', 1)]\ns1 response [('explanation', 128)]\ns2 response [('explanation', 128)]\n170\n",
+ "seconds": 0.3
+}

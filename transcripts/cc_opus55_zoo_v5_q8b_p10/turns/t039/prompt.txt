@@ -1,0 +1,22 @@
+Output of your code (Python run 35 of 300, 0.6 s):
+Solve the problem using the stated assumptions. Return only JSON with status, answer, facts, and explanation. Copy the interpreted facts into facts. Use exact rational strings for numbers. If essential information is missing, use needs_clarification; if no feasible solution exists, infeasible; if the objective has no finite maximum, unbounded. Otherwise use solved. Explain briefly in English. Missing fields are shown as ?. For non-solved statuses answer must be {}.
+---USER--- Solve a*x=b over the reals: a=0, b=103840. Return a unique x, or identify that no unique solution is determined.
+JSON answer keys: x. JSON facts keys: a, b.
+Canonical facts units: km, h, Wh, W. Missing facts: null.
+---GOLD--- {"answer":{},"explanation":"The stated constraints admit no feasible solution.","facts":{"a":"0","b":"103840"},"status":"infeasible"}
+---RESP--- {
+  "status": "solved",
+  "answer": {
+    "x": "?"
+  },
+  "facts": {
+    "a": 0,
+    "b": 103840
+  },
+  "explanation": "The equation a*x = b becomes 0*x = 103840. Since 0*x is always 0 for any real x, there is no solution to this equation."
+}
+[(('status', 'answer', 'facts', 'explanation'), 496), (None, 16)]
+[(('answer', 'explanation', 'facts', 'status'), 512)]
+
+
+[forward passes used: 2 of 10; Python runs used: 35 of 300]

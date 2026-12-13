@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Analyze sweep gen_4 (edit A strengths) and check practice_v2 readability\ndef rd(f): return [json.loads(l) for l in open(f)]\nfor s in ['original','s0.5','s1','s2','s3']:\n    R=rd(f'gen_4_{s}.jsonl')\n    k=list(R[0].keys())\n    acc=sum(bool(r.get('correct')) for r in R)/len(R)\n    print(s,len(R),round(acc,3))\nprint(k)\ntry:\n    with open('$WSP_ROOT/wsp/practice_v2/practice.jsonl') as f: print(f.readline()[:300])\nexcept Exception as e: print('ERR',e)\n",
+ "py_run": 59,
+ "turn": 64
+}

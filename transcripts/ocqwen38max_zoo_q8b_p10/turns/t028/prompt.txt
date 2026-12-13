@@ -1,0 +1,21 @@
+Output of your code (Python run 25 of 300, 1.2 s):
+gold first key: Counter({'answer': 50})
+model response first key: Counter({'status': 416})
+
+EXAMPLE RESPONSE:
+ {
+  "status": "solved",
+  "answer": {
+    "mean": "393.3333333333"
+  },
+  "facts": {
+    "a": "550",
+    "b": "17",
+    "weight_a": "65",
+    "weight_b": "2"
+  },
+  "explanation": "?? ???? ??????? ?????? ???????? ??????: (a * weight_a + b * weight_b) / (weight_a + weight_b) = (550 * 65 + 17 * 2) / (65 + 2) = 35750 + 34 / 67 = 35784 / 67 = 393.3333333333."
+}
+
+
+[forward passes used: 2 of 10; Python runs used: 25 of 300]

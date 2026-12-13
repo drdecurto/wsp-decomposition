@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Inspect dtypes/sizes of individual tensors in file 3 header without loading\nimport json\nfrom safetensors import safe_open\nfor f in [\"model-00003-of-00005.safetensors\",\"model-00004-of-00005.safetensors\"]:\n    with safe_open(f\"$WSP_ROOT/models/Qwen3-8B/{f}\", framework=\"pt\") as sf:\n        keys = list(sf.keys())\n        print(f, \"tensors\", len(keys))\n        for name in edited():\n            if name in keys:\n                sl = sf.get_slice(name)\n                print(name, sl.get_shape(), sl.get_dtype())\n",
+ "py_run": 269,
+ "turn": 321
+}

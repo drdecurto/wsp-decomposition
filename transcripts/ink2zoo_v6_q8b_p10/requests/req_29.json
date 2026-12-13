@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Inspect state of work folder and practice data (correct path)\nimport os, json\nW = 'runs/ink2zoo_v6_q8b_p10/work'\nprint('work:', os.listdir(W))\nP = '$WSP_ROOT/wsp/practice_v2'\nprint('practice:', os.listdir(P))\nprint(open(P + '/stats.json').read()[:2000])\n",
+ "py_run": 28,
+ "turn": 36
+}

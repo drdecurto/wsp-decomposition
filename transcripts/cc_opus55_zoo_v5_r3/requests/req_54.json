@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Boundary wrong_status: confusion of gold vs predicted status (s3), by family\ncf=collections.Counter()\nfor x in e3.values():\n    if x['view']=='boundary' and x['failure']=='wrong_status':\n        p=parse(x['response']); cf[(x['family'],x['expected_status'], p.get('status') if p else None)]+=1\nprint(cf.most_common())\nprint(collections.Counter((x['family'],x['expected_status']) for x in e3.values() if x['view']=='boundary'))\n",
+ "py_run": 48,
+ "turn": 54
+}

@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "1.mlp.up_proj.weight B ratio 1.6701 energy 0.829 S8 1.753 S16 1.353\nTraceback (most recent call last):\n  File \"$WSP_ROOT/wsp/h/kernel_server.py\", line 186, in run_cell\n    exec(compile(tree, \"<cell>\", \"exec\"), G)\n  File \"<cell>\", line 15, in <module>\nTypeError: consensus_by_delta() missing 1 required positional argument: 'seeds'\n",
+ "seconds": 0.6
+}

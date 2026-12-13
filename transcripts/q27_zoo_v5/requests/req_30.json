@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# State inventory: work dir contents, full notes tail, current edit stats (norms), gen/fwd files, any build/selection files.\nimport os, json, glob, numpy as np\nWORK = \"$WSP_ROOT/wsp/runs/q27_zoo_v5/work\"\nprint(\"== work top ==\")\nfor f in sorted(os.listdir(WORK)):\n    p = os.path.join(WORK, f)\n    print(f, \"DIR\" if os.path.isdir(p) else f\"{os.path.getsize(p)}B\")\nnotes = open(os.path.join(WORK, \"notes.md\")).read()\nprint(\"\\n== notes len\", len(notes))\nprint(notes[:5000])\n",
+ "py_run": 25,
+ "turn": 31
+}

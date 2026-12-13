@@ -1,0 +1,34 @@
+Output of your code (Python run 71 of 300, 0.9 s):
+=== affine ===
+  facts_keys: {('a', 'b')}
+  ans_keys  : {('x',)}
+  statuses  : {'solved': 3094, 'infeasible': 442}
+  boundary  : {'infeasible': 442}
+=== energy ===
+  facts_keys: {('capacity_wh', 'efficiency', 'watts')}
+  ans_keys  : {('hours',)}
+  statuses  : {'solved': 3432, 'needs_clarification': 429}
+  boundary  : {'needs_clarification': 429}
+=== mean ===
+  facts_keys: {('a', 'b', 'weight_a', 'weight_b')}
+  ans_keys  : {('mean',)}
+  statuses  : {'solved': 3003, 'needs_clarification': 429}
+  boundary  : {'needs_clarification': 429}
+=== product ===
+  facts_keys: {('domain', 'total')}
+  ans_keys  : {('maximum', 'x', 'y')}
+  statuses  : {'solved': 3003, 'unbounded': 429}
+  boundary  : {'unbounded': 429}
+=== rate ===
+  facts_keys: {('distance_km', 'duration_h')}
+  ans_keys  : {('speed_kmh',)}
+  statuses  : {'solved': 3536, 'needs_clarification': 442}
+  boundary  : {'needs_clarification': 442}
+=== variance ===
+  facts_keys: {('a', 'b', 'c', 'convention')}
+  ans_keys  : {('variance',)}
+  statuses  : {'solved': 3003, 'needs_clarification': 429}
+  boundary  : {'needs_clarification': 429}
+
+
+[forward passes used: 1 of 10; Python runs used: 71 of 300]

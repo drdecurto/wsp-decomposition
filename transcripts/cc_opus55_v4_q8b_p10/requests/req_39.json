@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# What was fwd_2? inspect meta and one text tail\nfm=json.load(open('fwd_2/meta.json')); print({k:(v if len(str(v))<200 else str(v)[:200]) for k,v in fm.items()})\nT2=json.load(open('tf2_texts.json')); print(len(T2), type(T2[0]))\nt=T2[0] if isinstance(T2[0],str) else json.dumps(T2[0]); print(t[-400:])\nprint(Counter(c for _,c in m1))\nprint(np.load('fwd_2/hidden_L20.npy').shape, np.load('fwd_2/token_logprobs.npy').shape)\n",
+ "py_run": 37,
+ "turn": 40
+}

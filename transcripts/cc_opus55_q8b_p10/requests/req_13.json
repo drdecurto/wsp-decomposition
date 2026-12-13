@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: decimal-vs-fraction choice varies by language; check frac share among gold-frac items per language.\ngf=gd[gd.gf=='frac']\nprint(pd.crosstab(gf.language, gf.f).to_string())\nprint(pd.crosstab(gf.family, gf.f).to_string())\nprint(gd[gd.correct.astype(str)=='True'].shape)\n",
+ "py_run": 12,
+ "turn": 13
+}

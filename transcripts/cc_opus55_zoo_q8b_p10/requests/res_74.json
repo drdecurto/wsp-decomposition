@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "['Unnamed: 0', 'name', 'norm', 'rel', 'meancos', 'consensus']\n   Unnamed: 0                                 name  ...   meancos  consensus\n0           0  model.layers.0.mlp.down_proj.weight  ...  0.223981   0.528255\n1           1  model.layers.0.mlp.gate_proj.weight  ...  0.207516   0.516302\n2           2    model.layers.0.mlp.up_proj.weight  ...  0.205697   0.515538\n\n[3 rows x 6 columns]\n",
+ "seconds": 0.6
+}

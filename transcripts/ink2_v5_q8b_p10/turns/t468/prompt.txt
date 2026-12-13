@@ -1,0 +1,204 @@
+Output of your code (Python run 216 of 300, 0.6 s):
+================================================================================
+mean base lb failure wrong_answer
+PROMPT USER: Berechent de gewiichteten Duerchschn?tt vun a=817 mam Gewiicht 45 a b=5 mam Gewiicht 2.
+JSON answer keys: mean. JSON facts keys: a, b, weight_a, weight_b.
+Canonical facts units: km, h, Wh, W. Missing facts: null.
+GOLD: {"answer":{"mean":"36775/47"},"explanation":"D'Resultat erg?tt sech aus den uginnene Donn?e?n a Bed?ngungen.","facts":{"a":"817","b":"5","weight_a":"45","weight_b":"2"},"status":"solved"}
+MODEL: {
+  "status": "solved",
+  "answer": {
+    "mean": 815.5
+  },
+  "facts": {
+    "a": 817,
+    "b": 5,
+    "weight_a": 45,
+    "weight_b": 2
+  },
+  "explanation": "De gewiichtete Duerchschn?tt gouf berechnegt mat der Formel: (a * weight_a + b * weight_b) / (weight_a + weight_b). D'Ergebnis ass (817 * 4
+================================================================================
+mean base pt failure wrong_answer
+PROMPT USER: Calcula a m?dia ponderada de a=1978 com peso 46 e b=22 com peso 2.
+JSON answer keys: mean. JSON facts keys: a, b, weight_a, weight_b.
+Canonical facts units: km, h, Wh, W. Missing facts: null.
+GOLD: {"answer":{"mean":"3793/2"},"explanation":"O resultado decorre dos dados e restri??es indicados.","facts":{"a":"1978","b":"22","weight_a":"46","weight_b":"2"},"status":"solved"}
+MODEL: {
+  "status": "solved",
+  "answer": {
+    "mean": 1966.4
+  },
+  "facts": {
+    "a": 1978,
+    "b": 22,
+    "weight_a": 46,
+    "weight_b": 2
+  },
+  "explanation": "A m?dia ponderada ? calculada somando os produtos de cada valor pelo seu peso e dividindo pelo total dos pesos. (1978*46 + 22*2) / (46 +
+================================================================================
+mean base ru failure wrong_answer
+PROMPT USER: ??????? ?????????? ??????? ??? a=817 ? ????? 45 ? b=5 ? ????? 2.
+JSON answer keys: mean. JSON facts keys: a, b, weight_a, weight_b.
+Canonical facts units: km, h, Wh, W. Missing facts: null.
+GOLD: {"answer":{"mean":"36775/47"},"explanation":"????????? ??????? ?? ????????? ?????? ? ???????????.","facts":{"a":"817","b":"5","weight_a":"45","weight_b":"2"},"status":"solved"}
+MODEL: {
+  "status": "solved",
+  "answer": {
+    "mean": "366.5"
+  },
+  "facts": {
+    "a": "817",
+    "b": "5",
+    "weight_a": "45",
+    "weight_b": "2"
+  },
+  "explanation": "?????????? ??????? ??????????? ??? (a * weight_a + b * weight_b) / (weight_a + weight_b). ?????????? ????????, ???????? (817 * 45
+================================================================================
+variance base ar failure wrong_answer
+PROMPT USER: ???? ????? [1739, 8, 49]. ????????: population. population ???? ??? n? ?sample ??? n-1. ??? ?? ????? ???????? ????? ??????.
+JSON answer keys: variance. JSON facts keys: a, b, c, convention.
+Canonical facts units: km, h, Wh, W. Missing facts: null.
+GOLD: {"answer":{"variance":"5854142/9"},"explanation":"???? ??????? ?? ???????? ??????? ????????.","facts":{"a":"1739","b":"8","c":"49","convention":"population"},"status":"solved"}
+MODEL: {
+  "status": "solved",
+  "answer": {
+    "variance": "1166666.6666666666"
+  },
+  "facts": {
+    "a": "1739",
+    "b": "8",
+    "c": "49",
+    "convention": "population"
+  },
+  "explanation": "?? ???? ??????? ???????? ???????? population? ??? ?? ????? ????? ?????? ?????????? ??? ??? ??????? n = 3."
+
+================================================================================
+variance paraphrase lb failure wrong_answer
+PROMPT USER: Best?mmt d?i gefrote Gr?isste suergf?lteg. Berechent d'Varianz vun [1667, 34, 30]. Konventioun: population. population deelt duerch n; sample duerch n-1. Wann n?ischt uginn ass, fro no der gew?nschter Konventioun.
+JSON answer keys: variance. JSON facts keys: a, b, c, convention.
+Canonical facts units: km, h, Wh, W. Missing facts: null.
+GOLD: {"answer":{"variance":"1782158/3"},"explanation":"D'Resultat erg?tt sech aus den uginnene Donn?e?n a Bed?ngungen.","facts":{"a":"1667","b":"34","c":"30","convention":"population"},"status":"solved"}
+MODEL: {
+  "status": "solved",
+  "answer": {
+    "variance": 236111.67
+  },
+  "facts": {
+    "a": "1667",
+    "b": "34",
+    "c": "30",
+    "convention": "population"
+  },
+  "explanation": "D?i Varianz vun der St?ckliste [1667, 34, 30] gouf berechnegt mat der Konventioun vun der Bev?lkerung (divis?iert due
+================================================================================
+variance paraphrase fr failure wrong_answer
+PROMPT USER: D?termine soigneusement les quantit?s demand?es. Calcule la variance de [1816, 45, 42]. Convention : population. population divise par n ; sample divise par n-1. Si elle n'est pas pr?cis?e, demande quelle convention est voulue.
+JSON answer keys: variance. JSON facts keys: a, b, c, convention.
+Canonical facts units: km, h, Wh, W. Missing facts: null.
+GOLD: {"answer":{"variance":"6283526/9"},"explanation":"Le r?sultat d?coule des donn?es et contraintes indiqu?es.","facts":{"a":"1816","b":"45","c":"42","convention":"population"},"status":"solved"}
+MODEL: {
+  "status": "solved",
+  "answer": {
+    "variance": "116666.66666666668"
+  },
+  "facts": {
+    "a": "1816",
+    "b": "45",
+    "c": "42",
+    "convention": "population"
+  },
+  "explanation": "La variance de la population est calcul?e en divisant la somme des carr?s des ?carts par le nombre d'?l?me
+================================================================================
+product base en failure wrong_facts
+PROMPT USER: Maximize x*x*y subject to x+y=1010. Domain: nonnegative. nonnegative means x,y>=0; real means unrestricted real x,y. Return x, y and maximum when finite.
+JSON answer keys: x, y, maximum. JSON facts keys: total, domain.
+Canonical facts units: km, h, Wh, W. Missing facts: null.
+GOLD: {"answer":{"maximum":"4121204000/27","x":"2020/3","y":"1010/3"},"explanation":"The result follows from the stated data and constraints.","facts":{"domain":"nonnegative","total":"1010"},"status":"solved"}
+MODEL: {
+  "status": "solved",
+  "answer": {
+    "x": "505",
+    "y": "505",
+    "maximum": "255025"
+  },
+  "facts": {
+    "total": "x + y = 1010",
+    "domain": "nonnegative"
+  },
+  "explanation": "To maximize the function x*x*y under the constraint x + y = 1010 with x, y ? 0, we substitute y = 1010 - x i
+================================================================================
+product base ca failure wrong_facts
+PROMPT USER: Maximitza x*x*y subjecte a x+y=1334. Domini: nonnegative. nonnegative significa x,y>=0; real permet qualsevol x,y real. Retorna x, y i maximum si existeix un m?xim finit.
+JSON answer keys: x, y, maximum. JSON facts keys: total, domain.
+Canonical facts units: km, h, Wh, W. Missing facts: null.
+GOLD: {"answer":{"maximum":"9495710816/27","x":"2668/3","y":"1334/3"},"explanation":"El resultat s'obt? de les dades i les restriccions indicades.","facts":{"domain":"nonnegative","total":"1334"},"status":"solved"}
+MODEL: {
+  "status": "solved",
+  "answer": {
+    "x": "667",
+    "y": "667",
+    "maximum": "444889"
+  },
+  "facts": {
+    "total": "x+y=1334",
+    "domain": "nonnegative"
+  },
+  "explanation": "Per maximitzar x*x*y amb la restricci? x + y = 1334 i x, y ? 0, es substitueix y = 1334 - x a la funci? objectiu
+================================================================================
+product base ar failure wrong_facts
+PROMPT USER: ???? ?????? ?????? ?? x*x*y ??? ????? x+y=1235. ??????: nonnegative. nonnegative ???? x,y>=0? ?real ???? ??????? ?????? ??? ??? ?????. ??? x ?y ?maximum ??? ???? ?????? ?????? ??????.
+JSON answer keys: x, y, maximum. JSON facts keys: total, domain.
+Canonical facts units: km, h, Wh, W. Missing facts: null.
+GOLD: {"answer":{"maximum":"7534611500/27","x":"2470/3","y":"1235/3"},"explanation":"???? ??????? ?? ???????? ??????? ????????.","facts":{"domain":"nonnegative","total":"1235"},"status":"solved"}
+MODEL: {
+  "status": "solved",
+  "answer": {
+    "x": "411.6666666666667",
+    "y": "823.3333333333333",
+    "maximum": "339333333.3333333"
+  },
+  "facts": {
+    "total": "x + y = 1235",
+    "domain": "nonnegative"
+  },
+  "explanation": "?? ??????? ????? ???????? ?????? ?????? ?????? ?? x*x*y ??? ????? x +
+================================================================================
+energy base en failure wrong_answer
+PROMPT USER: A battery has 6440 Wh, usable fraction 4/5, and constant load 44 W. Compute operating hours.
+JSON answer keys: hours. JSON facts keys: capacity_wh, watts, efficiency.
+Canonical facts units: km, h, Wh, W. Missing facts: null.
+GOLD: {"answer":{"hours":"1288/11"},"explanation":"The result follows from the stated data and constraints.","facts":{"capacity_wh":"6440","efficiency":"4/5","watts":"44"},"status":"solved"}
+MODEL: {
+  "status": "solved",
+  "answer": {
+    "hours": "70"
+  },
+  "facts": {
+    "capacity_wh": "6440",
+    "watts": "44",
+    "efficiency": "4/5"
+  },
+  "explanation": "The usable capacity is calculated as 6440 * 4/5 = 5152 Wh. Dividing this by the constant load of 44 W gives 5152 / 44 = 117.1 hours. 
+================================================================================
+energy base es failure wrong_answer
+PROMPT USER: Una bater?a tiene 6580 Wh, fracci?n utilizable 4/5 y carga constante de 44 W. Calcula las horas de funcionamiento.
+JSON answer keys: hours. JSON facts keys: capacity_wh, watts, efficiency.
+Canonical facts units: km, h, Wh, W. Missing facts: null.
+GOLD: {"answer":{"hours":"1316/11"},"explanation":"El resultado se obtiene de los datos y las restricciones indicados.","facts":{"capacity_wh":"6580","efficiency":"4/5","watts":"44"},"status":"solved"}
+MODEL: {
+  "status": "solved",
+  "answer": {
+    "hours": "70"
+  },
+  "facts": {
+    "capacity_wh": "6580",
+    "watts": "44",
+    "efficiency": "4/5"
+  },
+  "explanation": "La capacidad ?til de la bater?a se calcula multiplicando la capacidad total por la fracci?n utilizable: 6580 * 4/5 = 5264 Wh. Luego, 
+================================================================================
+energy base lb failure cut_at_max_tokens
+PRO
+[output cut at 10,000 characters]
+
+[forward passes used: 2 of 10; Python runs used: 216 of 300]

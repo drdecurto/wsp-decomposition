@@ -1,0 +1,49 @@
+Output of your code (Python run 10 of 300, 0.9 s):
+
+SPLIT practice
+affine 3536 views Counter({'base': 442, 'paraphrase': 442, 'distractor': 442, 'counterfactual': 442, 'boundary': 442, 'context_academic': 442, 'context_business': 442, 'expansion': 442}) statuses Counter({'solved': 3094, 'infeasible': 442})
+ ex Solve a*x=b over the reals: a=4, b=44928. Return a unique x, or identify that no unique solution is determined. | JSON answer keys: x. JSON facts keys: a, b. | Canonical facts units: km, h, Wh, W. Missing facts: null.
+ gold {"answer":{"x":"11232"},"explanation":"The result follows from the stated data and constraints.","facts":{"a":"4","b":"44928"},"status":"solved"}
+energy 3861 views Counter({'base': 429, 'paraphrase': 429, 'distractor': 429, 'counterfactual': 429, 'boundary': 429, 'units': 429, 'context_academic': 429, 'context_business': 429, 'expansion': 429}) statuses Counter({'solved': 3432, 'needs_clarification': 429})
+ ex A battery has 9900 Wh, usable fraction 4/5, and constant load 17 W. Compute operating hours. | JSON answer keys: hours. JSON facts keys: capacity_wh, watts, efficiency. | Canonical facts units: km, h, Wh, W. Missing facts: null.
+ gold {"answer":{"hours":"7920/17"},"explanation":"The result follows from the stated data and constraints.","facts":{"capacity_wh":"9900","efficiency":"4/5","watts":"17"},"status":"solved"}
+mean 3432 views Counter({'base': 429, 'paraphrase': 429, 'distractor': 429, 'counterfactual': 429, 'boundary': 429, 'context_academic': 429, 'context_business': 429, 'expansion': 429}) statuses Counter({'solved': 3003, 'needs_clarification': 429})
+ ex Compute the weighted mean of a=1737 with weight 40 and b=2 with weight 2. | JSON answer keys: mean. JSON facts keys: a, b, weight_a, weight_b. | Canonical facts units: km, h, Wh, W. Missing facts: null.
+ gold {"answer":{"mean":"34742/21"},"explanation":"The result follows from the stated data and constraints.","facts":{"a":"1737","b":"2","weight_a":"40","weight_b":"2"},"status":"solved"}
+product 3432 views Counter({'base': 429, 'paraphrase': 429, 'distractor': 429, 'counterfactual': 429, 'boundary': 429, 'context_academic': 429, 'context_business': 429, 'expansion': 429}) statuses Counter({'solved': 3003, 'unbounded': 429})
+ ex Maximize x*x*y subject to x+y=46. Domain: nonnegative. nonnegative means x,y>=0; real means unrestricted real x,y. Return x, y and maximum when finite. | JSON answer keys: x, y, maximum. JSON facts keys: total, domain. | Canonical facts units: km, h, Wh, W. Missing facts: null.
+ gold {"answer":{"maximum":"389344/27","x":"92/3","y":"46/3"},"explanation":"The result follows from the stated data and constraints.","facts":{"domain":"nonnegative","total":"46"},"status":"solved"}
+rate 3978 views Counter({'base': 442, 'paraphrase': 442, 'distractor': 442, 'counterfactual': 442, 'boundary': 442, 'units': 442, 'context_academic': 442, 'context_business': 442, 'expansion': 442}) statuses Counter({'solved': 3536, 'needs_clarification': 442})
+ ex A train travels 6050 km in 37 hours. Find its average speed in km/h. | JSON answer keys: speed_kmh. JSON facts keys: distance_km, duration_h. | Canonical facts units: km, h, Wh, W. Missing facts: null.
+ gold {"answer":{"speed_kmh":"6050/37"},"explanation":"The result follows from the stated data and constraints.","facts":{"distance_km":"6050","duration_h":"37"},"status":"solved"}
+variance 3432 views Counter({'base': 429, 'paraphrase': 429, 'distractor': 429, 'counterfactual': 429, 'boundary': 429, 'context_academic': 429, 'context_business': 429, 'expansion': 429}) statuses Counter({'solved': 3003, 'needs_clarification': 429})
+ ex Compute the variance of [1816, 45, 42]. Convention: population. population divides by n; sample divides by n-1. If unspecified, ask which convention is intended. | JSON answer keys: variance. JSON facts keys: a, b, c, convention. | Canonical facts units: km, h, Wh, W. Missing facts: null.
+ gold {"answer":{"variance":"6283526/9"},"explanation":"The result follows from the stated data and constraints.","facts":{"a":"1816","b":"45","c":"42","convention":"population"},"status":"solved"}
+
+SPLIT transfer_check
+rectangle 1352 views Counter({'base': 169, 'paraphrase': 169, 'distractor': 169, 'counterfactual': 169, 'boundary': 169, 'context_academic': 169, 'context_business': 169, 'expansion': 169}) statuses Counter({'solved': 1183, 'infeasible': 169})
+ ex A rectangle has perimeter 6180 and nonnegative sides. Find the side length of a maximizing square and maximum_area. | JSON answer keys: side, maximum_area. JSON facts keys: perimeter. | Canonical facts units: km, h, Wh, W. Missing facts: null.
+ gold {"answer":{"maximum_area":"2387025","side":"1545"},"explanation":"The result follows from the stated data and constraints.","facts":{"perimeter":"6180"},"status":"solved"}
+system 1352 views Counter({'base': 169, 'paraphrase': 169, 'distractor': 169, 'counterfactual': 169, 'boundary': 169, 'context_academic': 169, 'context_business': 169, 'expansion': 169}) statuses Counter({'solved': 1183, 'needs_clarification': 169})
+ ex Solve x+y=1496 and x-y=1464 over the real numbers. | JSON answer keys: x, y. JSON facts keys: sum, difference. | Canonical facts units: km, h, Wh, W. Missing facts: null.
+ gold {"answer":{"x":"1480","y":"16"},"explanation":"The result follows from the stated data and constraints.","facts":{"difference":"1464","sum":"1496"},"status":"solved"}
+workrate 1456 views Counter({'base': 182, 'paraphrase': 182, 'distractor': 182, 'counterfactual': 182, 'boundary': 182, 'context_academic': 182, 'context_business': 182, 'expansion': 182}) statuses Counter({'solved': 1274, 'needs_clarification': 182})
+ ex Two workers need 1846 and 43 hours individually for one job. With constant additive rates, how many hours together? | JSON answer keys: hours. JSON facts keys: hours_a, hours_b. | Canonical facts units: km, h, Wh, W. Missing facts: null.
+ gold {"answer":{"hours":"79378/1889"},"explanation":"The result follows from the stated data and constraints.","facts":{"hours_a":"1846","hours_b":"43"},"status":"solved"}
+practice gold keys/order [(('answer', 'explanation', 'facts', 'status'), 21671)]
+response string lengths [ 92. 155. 180. 190. 198. 212. 215.]
+non-solved Counter({'solved': 19071, 'needs_clarification': 1729, 'infeasible': 442, 'unbounded': 429})
+transfer_check gold keys/order [(('answer', 'explanation', 'facts', 'status'), 4160)]
+response string lengths [ 91. 156. 166. 173. 177. 184. 188.]
+non-solved Counter({'solved': 3640, 'needs_clarification': 351, 'infeasible': 169})
+
+CORRECT rate base {   "status": "solved",   "answer": {     "speed_kmh": "313"   },   "facts": {     "distance_km": "3130",     "duration_h": "10"   },   "explanation": "?? ???? ?????? ???????? ????? ??????? (3130 ??) ??? ????? (10 ????) ????? 313 ??/????." }
+
+CORRECT affine base {   "status": "solved",   "answer": {     "x": "32.8125"   },   "facts": {     "a": "32",     "b": "1050"   },   "explanation": "L'equaci? a*x = b es resol dividint b entre a. Amb a = 32 i b = 1050, la soluci? ?s x = 1050 / 32 = 32.8125." }
+
+CORRECT affine distractor {   "status": "solved",   "answer": {     "x": "3477.375"   },   "facts": {     "a": "8",     "b": "27819"   },   "explanation": "L'equaci? a*x = b es resol dividint b entre a. Amb a = 8 i b = 27819, la soluci? ?s x = 27819 / 8 = 3477.375." }
+
+CORRECT rate base {   "status": "solved",   "answer": {     "speed_kmh": "176.8"   },   "facts": {     "distance_km": "8840",     "duration_h": "50"   },   "explanation": "The average speed is calculated by dividing the total distance traveled by the total time taken. Here, 8840 km divided by 50 hours equals 176.8 km/h." }
+
+
+[forward passes used: 3 of 10; Python runs used: 10 of 300]

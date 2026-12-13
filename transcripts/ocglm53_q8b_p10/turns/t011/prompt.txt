@@ -1,0 +1,19 @@
+Output of your code (Python run 8 of 300, 0.9 s):
+N wrong_answer 308 | all failures: {'wrong_answer': 308, None: 81, 'cut_at_max_tokens': 9, 'wrong_facts': 61, 'wrong_schema': 1, 'wrong_status': 48, 'invalid_json': 4}
+same-keys rows: exact=0 value-equal-format-diff=44 diff-keys=0
+FMT-ONLY by fam {'affine': 19, 'rate': 25}
+TRUE-WRONG by fam {'energy': 68, 'mean': 66, 'product': 40, 'rate': 24, 'variance': 59, 'affine': 7}
+MODEL ANSWER STYLE (solved rows) {'nofrac': 370, 'frac': 32}
+WA affine    base   M={"x": "8502.555555555556"} G={"x": "76523/9"}
+WA affine    base   M={"x": "1337.8333333333333"} G={"x": "8027/6"}
+WA affine    base   M={"x": 14.142857142857142} G={"x": "99/7"}
+WA affine    base   M={"x": "1562.81481481"} G={"x": "42196/27"}
+WA energy    base   M={"hours": "640"} G={"hours": "12232/9"}
+WA energy    base   M={"hours": "151.57894736842105"} G={"hours": "4672/19"}
+WA energy    base   M={"hours": "210"} G={"hours": "5896/13"}
+WA energy    base   M={"hours": "29.6"} G={"hours": "316/5"}
+WA energy    base   M={"hours": "14740 * 4 / 5 / 26"} G={"hours": "5896/13"}
+WA energy    base   M={"hours": "85.5"} G={"hours": "14712/47"}
+
+
+[forward passes used: 1 of 10; Python runs used: 8 of 300]

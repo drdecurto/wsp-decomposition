@@ -1,0 +1,17 @@
+Output of your code (Python run 16 of 300, 8.7 s):
+v2_mined VmSize:	201348144 kB
+v2_mined_s1 VmSize:	201524320 kB
+v2_mined_s2 VmSize:	201699472 kB
+v2_no_counterfactual VmSize:	201874628 kB
+v2_random VmSize:	202049780 kB
+v2_random_s1 VmSize:	202224932 kB
+v2_random_s2 VmSize:	202400088 kB
+v2_translated VmSize:	202576264 kB
+v3_mined VmSize:	202751420 kB
+v3_random VmSize:	202926572 kB
+v4c_8b_s1 VmSize:	203101724 kB
+v4c_8b_s2 VmSize:	203276880 kB
+v4c_8b_s3 VmSize:	203453056 kB
+
+
+[forward passes used: 1 of 10; Python runs used: 16 of 300]

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: Look at the remaining 29 examples in `frac_examples` (especially `rate`, `energy`, `product`, `variance`)!\nfor r in frac_examples[10:]:\n    print(f\"  [FRAC | {r['family']} | {r['language']} | {r['view']} | correct={r['correct']}] {r['response'].replace(chr(10), ' ')[:240]}\")\n",
+ "py_run": 24,
+ "turn": 26
+}

@@ -1,0 +1,59 @@
+Output of your code (Python run 79 of 300, 4.5 s):
+=== EDITED FILE KEYS / CURRENT STRENGTH PROXY ===
+model.layers.22.mlp.gate_proj.weight key=t relL2=0.004099 maxabs=0.00113329
+model.layers.22.mlp.up_proj.weight key=t relL2=0.003254 maxabs=0.00087099
+model.layers.23.mlp.up_proj.weight key=t relL2=0.003429 maxabs=0.00097690
+model.layers.33.mlp.up_proj.weight key=t relL2=0.003089 maxabs=0.00123374
+model.layers.34.mlp.gate_proj.weight key=t relL2=0.004193 maxabs=0.00133933
+model.layers.34.mlp.up_proj.weight key=t relL2=0.003855 maxabs=0.00115224
+model.layers.35.mlp.gate_proj.weight key=t relL2=0.004519 maxabs=0.00133177
+model.layers.35.mlp.up_proj.weight key=t relL2=0.003988 maxabs=0.00107034
+
+=== BEST_A1 COMPARISON ===
+model.layers.22.mlp.gate_proj.weight: cur-vs-best_a1 maxabs=0.0000000000 relL2=0.00000000
+model.layers.22.mlp.up_proj.weight: cur-vs-best_a1 maxabs=0.0000000000 relL2=0.00000000
+model.layers.23.mlp.up_proj.weight: cur-vs-best_a1 maxabs=0.0000000000 relL2=0.00000000
+model.layers.33.mlp.up_proj.weight: cur-vs-best_a1 maxabs=0.0000000000 relL2=0.00000000
+model.layers.34.mlp.gate_proj.weight: cur-vs-best_a1 maxabs=0.0000000000 relL2=0.00000000
+model.layers.34.mlp.up_proj.weight: cur-vs-best_a1 maxabs=0.0000000000 relL2=0.00000000
+model.layers.35.mlp.gate_proj.weight: cur-vs-best_a1 maxabs=0.0000000000 relL2=0.00000000
+model.layers.35.mlp.up_proj.weight: cur-vs-best_a1 maxabs=0.0000000000 relL2=0.00000000
+
+=== PASS 8/9/10 LOGS ===
+
+gen_8_original: n=512 fields=['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens', 'response']
+  accuracy=0.1426
+  failures: {'wrong_answer': 328, 'wrong_facts': 68, 'wrong_status': 32, 'cut_at_max_tokens': 6, 'invalid_json': 5}
+
+gen_8_edited: n=512 fields=['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens', 'response']
+  accuracy=0.1445
+  failures: {'wrong_answer': 343, 'cut_at_max_tokens': 14, 'wrong_facts': 38, 'wrong_status': 31, 'invalid_json': 12}
+
+gen_9_original: n=512 fields=['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens', 'response']
+  accuracy=0.3789
+  failures: {'wrong_facts': 55, 'wrong_answer': 218, 'wrong_status': 41, 'cut_at_max_tokens': 4}
+
+gen_9_edited: n=512 fields=['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens', 'response']
+  accuracy=0.4004
+  failures: {'wrong_facts': 37, 'wrong_answer': 220, 'wrong_status': 41, 'cut_at_max_tokens': 8, 'invalid_json': 1}
+
+gen_10_original: n=512 fields=['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens', 'response']
+  accuracy=0.1621
+  failures: {'wrong_answer': 318, 'wrong_status': 25, 'wrong_facts': 68, 'cut_at_max_tokens': 12, 'invalid_json': 6}
+
+gen_10_edited: n=512 fields=['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens', 'response']
+  accuracy=0.1680
+  failures: {'wrong_answer': 320, 'wrong_facts': 67, 'wrong_status': 26, 'cut_at_max_tokens': 8, 'invalid_json': 5}
+
+=== TRANSFER CHECK LOGS ===
+
+gen_transfer-check_original: n=512 fields=['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens', 'response']
+  accuracy=0.4023
+  failures: {'wrong_answer': 211, 'wrong_status': 31, 'cut_at_max_tokens': 8, 'wrong_facts': 54, 'invalid_json': 2}
+
+gen_transfer-check_edited: n=512 fields=['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens', 'response']
+  accuracy=0.4160
+  failures: {'wrong_answer': 224, 'wrong_status': 31, 'wrong_facts': 40, 'cut_at_max_tokens': 3, 'invalid_json': 1}
+
+
+[forward passes used: 10 of 10; Python runs used: 79 of 300]

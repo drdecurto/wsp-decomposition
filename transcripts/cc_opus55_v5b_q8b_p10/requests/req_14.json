@@ -1,0 +1,11 @@
+{
+ "type": "forward",
+ "spec": {
+  "type": "generate",
+  "model": "original",
+  "problems_file": "p2_ids.json",
+  "prompts_file": "p2_prompts.json"
+ },
+ "pass": 2,
+ "turn": 14
+}

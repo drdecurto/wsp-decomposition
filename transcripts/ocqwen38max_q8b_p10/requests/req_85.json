@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: determine exact alignment between tf sequences and topk arrays by matching completion tokens for item 0; this fixes which position is the decision point.\nimport json, numpy as np\nwork = \"$WSP_ROOT/wsp/runs/ocqwen38max_q8b_p10/work\"\nitems = json.load(open(work+\"/tf4_items.json\"))\nmeta = json.load(open(work+\"/fwd_4/meta.json\"))\nn_tokens = np.array(meta[\"n_tokens\"])\ntopk_ids = np.load(work+\"/fwd_4/topk_ids.npy\")\ncomp = items[0][\"completion\"]\nct = tok.encode(comp, add_special_tokens=False).ids\nprint(\"completion tokens:\", [(x, tok.decode([x])) for x in ct])\nn = n_tokens[0]\nprint(\"n_tokens\", n)\n# For each possible offset, check how often top1 at t equals token at t+offset in completion tail\nfor off in range(-3, 4):\n    hits=0; tot=0\n    for j,x in enumerate(ct):\n        t = j - off\n        if 0 <= t < topk_ids.shape[1]:\n            tot+=1\n            if int(topk_ids[0,t,0])==x: hits+=1\n    print(\"offset\", off, \"top1 matches\", hits, \"/\", tot)\n",
+ "py_run": 79,
+ "turn": 85
+}

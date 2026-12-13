@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: adapters' L35 down_proj consensus delta at the first-key slot favors \"answer\" (gold order: answer, explanation, facts, status) not just \"ex\"\ncand={'status':2829,'ex':327,'answer':9217,'facts':68053}\nBc,Ac=mean_delta('model.layers.35.mlp.down_proj.weight')\naO=torch.tensor(O); dres=(Bc@(Ac@aO.T)).T   # (256,4096) change of L35 output at decision slot (linear in measured acts)\nh=torch.tensor(h36[:256]); r=torch.sqrt((h**2).mean(1,keepdim=True))\nfor k,t in cand.items():\n    print(k, 'orig logit~',float(((h/r*nw)@Wu[t]).mean()), 'delta', float(((dres/r*nw)@Wu[t]).mean()))\n# overall top tokens promoted by consensus delta at decision slot\nlgd=((dres.mean(0)/r.mean()*nw)@Wu.T); print('UP',[tok.decode([i]) for i in torch.topk(lgd,12).indices.tolist()]); print('DOWN',[tok.decode([i]) for i in torch.topk(-lgd,12).indices.tolist()])\n# contribution of neuron 2688 column change\nprint('2688 column delta push on status:', float((Bc@Ac[:,2688])@ (Wu[2829]*nw))*O[:,2688].mean()/float(r.mean()))\n",
+ "py_run": 38,
+ "turn": 41
+}

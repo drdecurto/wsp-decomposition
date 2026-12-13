@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Restrict per-token causal localization to 16 representative failed prompts with gold completions.\nsel=[]\nfor f in ['rate','product','affine','energy','mean','variance']:\n gs=[g for g in fail_by_fam[f] if g['failure']=='wrong_answer']\n if gs: sel.append({'id':gs[0]['id'],'completion':'gold'})\nfor f in ['rate','product','affine','energy','mean','variance']:\n gs=[g for g in fail_by_fam[f] if g['failure'] in ('wrong_facts','wrong_status')]\n if gs: sel.append({'id':gs[0]['id'],'completion':'gold'})\nsel=sel[:16]\njson.dump(sel,open('tf16.json','w'))\nprint(len(sel),[(rowmap[x['id']]['family'],rowmap[x['id']]['view']) for x in sel])\n",
+ "py_run": 10,
+ "turn": 12
+}

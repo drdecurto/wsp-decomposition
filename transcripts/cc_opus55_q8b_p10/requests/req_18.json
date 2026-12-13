@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: the hint flips the first answer digit from the quotient's digit to the gold numerator's digit; measure at last position.\nF=f'{W}/fwd_2'\ntl=np.load(f'{F}/token_logprobs.npy') if 'np' in dir() else None\nimport numpy as np\ntl=np.load(f'{F}/token_logprobs.npy'); ti=np.load(f'{F}/topk_ids.npy'); tp=np.load(f'{F}/topk_logprobs.npy')\nprint(tl.shape, ti.shape)\nmeta=json.load(open(f'{F}/meta.json')); print(str(meta)[:300])\n",
+ "py_run": 15,
+ "turn": 18
+}

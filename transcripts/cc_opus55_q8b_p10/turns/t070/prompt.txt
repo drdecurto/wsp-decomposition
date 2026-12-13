@@ -1,0 +1,12 @@
+Output of your code (Python run 60 of 300, 0.6 s):
+dict_keys(['hold', 'dev'])
+'{"answer":{},"explanation":"A unique answer requires the missing information or convention.","facts":{"distance_km":null,"duration_h":"37"},"status":"needs_clarification"}'
+['???', '?"', 'a', '":', '?null', ',?']
+['???', '?"', 'a', '":', '?"?', '",?']
+['???', '?"', 'b', '":', '?', '2', '8', ',?']
+['???', '?"', 'b', '":', '?"', '2', '8', '",?']
+['?', '?"', 'status', '":', '?"', 'needs', '_cl', 'ar', 'ification', '"']
+False
+
+
+[forward passes used: 7 of 10; Python runs used: 60 of 300]

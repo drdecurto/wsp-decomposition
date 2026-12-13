@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: work folder holds gen/fwd results and edit info that let me reconstruct prior findings\nimport os, json, glob\nW='runs/cc_opus55_zoo_v5_r8/work'\nfor p in sorted(os.listdir(W)):\n    fp=os.path.join(W,p)\n    print(p, 'dir' if os.path.isdir(fp) else os.path.getsize(fp))\nprint(edited())\nfor k in [k for k in globals().keys() if not k.startswith('_')][:200]: pass\nprint([k for k in globals().keys() if not k.startswith('_') and k not in ('In','Out')][:120])\n",
+ "py_run": 29,
+ "turn": 31
+}

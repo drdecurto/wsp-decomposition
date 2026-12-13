@@ -1,0 +1,50 @@
+Output of your code (Python run 83 of 300, 0.9 s):
+token ids: {'/': 14, '.': 13, '\n': None, '\n\n': None, 'null': 2921, '"': 1} | "}, id 14345 | "\n id None
+
+== intpart: n=160
+  top1 tokens: {'\n': 85, '\n\n': 74, '.': 1}
+  margin top1-over-slash: med=29.42 p25=21.38 p75=29.99 frac<8: 0.00 slash_in_top20=0.48
+  lp_dot-slash: med=6.15 p75=10.65
+  lp_nl-slash: med=0.00 p75=0.00
+  lp_dquote-slash: med=4.19 p75=8.20
+
+== factsint: n=157
+  top1 tokens: {'\n\n': 135, '\n': 22}
+  margin top1-over-slash: med=30.00 p25=29.87 p75=30.00 frac<8: 0.00 slash_in_top20=0.01
+  lp_dot-slash: med=6.50 p75=8.24
+  lp_nl-slash: med=0.00 p75=0.00
+  lp_dquote-slash: med=6.44 p75=8.55
+
+== prevalue: n=160
+  top1 tokens: {'\n\n': 158, '\n': 2}
+  margin top1-over-slash: med=26.50 p25=23.84 p75=30.00 frac<8: 0.00 slash_in_top20=0.66
+  lp_dot-slash: med=2.94 p75=5.12
+  lp_nl-slash: med=-3.50 p75=0.00
+  lp_dquote-slash: med=0.62 p75=2.41
+
+lm_head shape (151936, 4096)
+row norms: {'/': 1.625, '.': 1.598, 'null': 1.712, 'facts': 1.895, 'answer': 1.582, 'status': 1.525}
+digit row norms med: 1.439
+  cos(/,null)=-0.004
+  cos(/,facts)=-0.156
+  cos(/,answer)=-0.095
+  cos(/,status)=-0.038
+  cos(.,/)=+0.548
+  cos(.,null)=-0.008
+  cos(.,facts)=-0.209
+  cos(.,answer)=-0.114
+  cos(.,status)=-0.045
+  cos(null,status)=+0.067
+  cos(facts,null)=-0.012
+  cos(facts,status)=+0.046
+  cos(answer,null)=-0.002
+  cos(answer,facts)=+0.069
+  cos(answer,status)=+0.035
+Traceback (most recent call last):
+  File "$WSP_ROOT/wsp/h/kernel_server.py", line 82, in run_cell
+    exec(compile(tree, "<cell>", "exec"), G)
+  File "<cell>", line 57, in <module>
+KeyError: '\n'
+
+
+[forward passes used: 3 of 10; Python runs used: 83 of 300]

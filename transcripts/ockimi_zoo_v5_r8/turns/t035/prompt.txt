@@ -1,0 +1,34 @@
+Output of your code (Python run 25 of 300, 0.3 s):
+schema dict_keys(['id', 'group_id', 'language', 'view', 'family', 'expected_status', 'correct', 'failure', 'finish_reason', 'completion_tokens', 'response'])
+{"id": "c65689fceb309505c1e321d3", "group_id": "4bba284bf5cffbd177ce84e6", "language": "it", "view": "base", "family": "mean", "expected_status": "solved", "correct": false, "failure": "wrong_answer", "finish_reason": "stop", "completion_tokens": 153, "response": "{\n  \"status\": \"solved\",\n  \"answer\": {\n    \"mean\": \"286.5\"\n  },\n  \"facts\": {\n    \"a\": \"409\",\n    \"b\": \"25\",\n    \"weight_a\": \"60\",\n    \"weight_b\": \"2\"\n  },\n  \"explanation\": \"La media ponderata si calcola moltiplicando ogni valore per il suo peso, sommando i risultati e dividendo per la somma dei pesi. (409 * 60 + 25 * 2) / (60 + 2) = 25000 / 62 = 286.5.\"\n}"}
+gen_1.jsonl 512 16.8 {'cut_at_max_tokens': 6, 'wrong_answer': 329, 'wrong_facts': 52, 'wrong_status': 37, 'invalid_json': 2}
+gen_3_original.jsonl 128 11.72 {'wrong_answer': 84, 'wrong_facts': 22, 'cut_at_max_tokens': 1, 'wrong_status': 6}
+gen_3_s0.5.jsonl 128 11.72 {'wrong_answer': 83, 'wrong_facts': 24, 'wrong_status': 6}
+gen_3_s1.jsonl 128 11.72 {'wrong_answer': 87, 'wrong_facts': 12, 'cut_at_max_tokens': 4, 'invalid_json': 2, 'wrong_status': 8}
+gen_3_s2.jsonl 128 13.28 {'wrong_answer': 89, 'wrong_facts': 9, 'invalid_json': 3, 'wrong_schema': 1, 'wrong_status': 9}
+gen_3_s4.jsonl 128 16.41 {'wrong_answer': 71, 'invalid_json': 16, 'wrong_status': 5, 'wrong_facts': 15}
+gen_4_original.jsonl 128 11.72 {'wrong_answer': 81, 'wrong_facts': 23, 'invalid_json': 1, 'cut_at_max_tokens': 2, 'wrong_status': 6}
+gen_4_s1.jsonl 128 11.72 {'wrong_answer': 78, 'wrong_facts': 24, 'cut_at_max_tokens': 4, 'wrong_status': 6, 'wrong_schema': 1}
+gen_4_s2.jsonl 128 11.72 {'wrong_answer': 79, 'wrong_facts': 18, 'cut_at_max_tokens': 2, 'wrong_schema': 3, 'wrong_status': 8, 'invalid_json': 3}
+gen_4_s3.jsonl 128 12.5 {'invalid_json': 24, 'wrong_answer': 55, 'wrong_facts': 8, 'wrong_schema': 8, 'wrong_status': 14, 'cut_at_max_tokens': 3}
+gen_4_s4.jsonl 128 11.72 {'wrong_answer': 55, 'cut_at_max_tokens': 16, 'wrong_schema': 11, 'wrong_status': 15, 'invalid_json': 10, 'wrong_facts': 6}
+gen_5_original.jsonl 128 11.72 {'wrong_answer': 84, 'wrong_facts': 22, 'invalid_json': 1, 'wrong_status': 6}
+gen_5_s1.jsonl 128 11.72 {'wrong_answer': 89, 'wrong_facts': 12, 'invalid_json': 2, 'cut_at_max_tokens': 2, 'wrong_status': 8}
+gen_5_s2.jsonl 128 14.84 {'wrong_answer': 69, 'cut_at_max_tokens': 2, 'invalid_json': 25, 'wrong_schema': 3, 'wrong_facts': 6, 'wrong_status': 4}
+gen_5_s3.jsonl 128 14.84 {'invalid_json': 31, 'wrong_answer': 61, 'wrong_schema': 2, 'wrong_facts': 10, 'cut_at_max_tokens': 2, 'wrong_status': 3}
+gen_5_s4.jsonl 128 17.97 {'wrong_answer': 75, 'invalid_json': 14, 'wrong_status': 3, 'wrong_facts': 11, 'wrong_schema': 1, 'cut_at_max_tokens': 1}
+gen_6_original.jsonl 128 11.72 {'wrong_answer': 82, 'wrong_facts': 23, 'invalid_json': 1, 'cut_at_max_tokens': 1, 'wrong_status': 6}
+gen_6_s-2.jsonl 128 11.72 {'wrong_answer': 82, 'wrong_facts': 21, 'cut_at_max_tokens': 3, 'wrong_status': 7}
+gen_6_s2.jsonl 128 11.72 {'wrong_answer': 88, 'wrong_facts': 16, 'cut_at_max_tokens': 3, 'wrong_status': 6}
+gen_6_s3.jsonl 128 12.5 {'wrong_answer': 81, 'wrong_facts': 10, 'invalid_json': 8, 'wrong_schema': 4, 'cut_at_max_tokens': 1, 'wrong_status': 8}
+gen_6_s4.jsonl 128 7.81 {'invalid_json': 66, 'wrong_answer': 25, 'wrong_schema': 8, 'wrong_facts': 12, 'cut_at_max_tokens': 5, 'wrong_status': 2}
+gen_7_original.jsonl 128 11.72 {'wrong_answer': 79, 'wrong_facts': 22, 'invalid_json': 1, 'cut_at_max_tokens': 5, 'wrong_status': 6}
+gen_7_s1.jsonl 128 11.72 {'wrong_answer': 82, 'wrong_facts': 25, 'wrong_status': 5, 'wrong_schema': 1}
+gen_7_s2.jsonl 128 12.5 {'wrong_answer': 49, 'invalid_json': 34, 'wrong_status': 6, 'wrong_schema': 10, 'wrong_facts': 12, 'cut_at_max_tokens': 1}
+gen_7_s3.jsonl 128 9.38 {'wrong_answer': 32, 'wrong_status': 7, 'wrong_schema': 12, 'invalid_json': 52, 'wrong_facts': 13}
+gen_7_s4.jsonl 128 10.16 {'cut_at_max_tokens': 23, 'invalid_json': 36, 'wrong_answer': 30, 'wrong_schema': 14, 'wrong_status': 8, 'wrong_facts': 4}
+dev/conf 512 512
+dev sample ['1138d0aad7dac4457f7dc921', 'eeeb29b6bb85831d0b2b9b0b', '1a1b9d756c3c6a2099037118', '6267a64b050930996b872f5d', '3e572c3c72bf8f2e064e439a', '7470f8548da52271fbaa791f', '56bd9b06e8756c3d78392dda', 'c074bddc1670efdf14a0cfac', 'e4bc121603900f17e559a24c', '7e11e6abcb85c1630d1896c3', 'e70d1b5880f82ec787
+
+
+[forward passes used: 7 of 10; Python runs used: 25 of 300]

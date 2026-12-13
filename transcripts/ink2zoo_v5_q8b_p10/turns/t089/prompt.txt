@@ -1,0 +1,10 @@
+Output of your code (Python run 30 of 300, 0.6 s):
+================================================================================
+rate base en
+GOLD: {"answer":{"speed_kmh":"6050/37"},"explanation":"The result follows from the stated data and constraints.","facts":{"distance_km":"6050","duration_h":"37"},"status":"solved"}
+================================================================================
+rate base es
+GOLD: {"answer":{"speed_kmh":"6050/37"},"explanation":"El resultado se obtiene de los datos y las restricciones indicados.","facts":{"distance_km":"6050","duration_h":"37"},"status":"solved"}
+
+
+[forward passes used: 1 of 10; Python runs used: 30 of 300]

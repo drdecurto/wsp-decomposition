@@ -1,0 +1,38 @@
+Output of your code (Python run 44 of 300, 0.3 s):
+
+item 0 {
+  "status": "needs_clarification",
+  "answer": {},
+  "facts": {
+    "distance_km": "?",
+    "duration_h": "31"
+  },
+  "explanation": "La distanza percorsa dal treno non ? fornita, quindi non ? possibile calcolare la velocit? media."
+}
+tail tokens ['status', '":', '?"', 'needs', '_cl', 'ar', 'ification', '",?', '?', '?"', 'answer', '":', '?{},?', '?', '?"', 'facts', '":', '?{?', '???', '?"', 'distance', '_km', '":', '?"?', '",?', '???', '?"', 'duration', '_h', '":', '?"', '3', '1', '"?', '?', '?},?', '?', '?"', 'ex', 'planation', '":', '?"', 'La', '?dist', 'anza', '?perc', 'ors', 'a', '?dal', '?t', 'reno', '?non', '???', '?forn', 'ita', ',', '?quindi', '?non', '???', '?possibile', '?cal', 'col', 'are', '?la', '?veloc', 'it??', '?media', '."?', '}', '<|im_end|>']
+p 223 ['?"', 'answer', '":', '?{},?'] q 226 top [('":', 0.0), (')":', -25.0), (' ":', -25.88), ('\\":', -27.38), ('?:', -27.62), ('"):', -27.62)] a9840 -9.4
+p 228 ['?"', 'facts', '":', '?{?'] q 231 top [('":', 0.0), ('?:', -30.5), ("':", -30.88), ('"):', -31.62), (' ":', -32.5), ('"]:', -33.0)] a9840 -4.9
+p 232 ['???', '?"', 'distance', '_km'] q 235 top [('distance', 0.0), ('speed', -25.75), (' distance', -28.75), ('??', -30.0), ('duration', -30.5), ('Distance', -32.38)] a9840 0.2
+p 233 ['?"', 'distance', '_km', '":'] q 236 top [('_km', 0.0), (' Km', -19.88), ('_k', -20.88), ('_cm', -24.38), ('_nm', -24.5), ('":', -25.38)] a9840 0.5
+p 234 ['distance', '_km', '":', '?"?'] q 237 top [('":', 0.0), ('?:', -29.88), (' ":', -32.25), ("':", -32.25), (')":', -32.5), ('"):', -33.38)] a9840 -9.4
+p 241 ['duration', '_h', '":', '?"'] q 244 top [('":', 0.0), ('?:', -31.12), ("':", -31.75), (' ":', -33.25), ('"):', -34.0), ('\\":', -34.12)] a9840 -3.8
+p 252 ['ex', 'planation', '":', '?"'] q 255 top [('":', 0.0), ('?:', -28.0), ('"):', -29.12), (' ":', -30.62), (')":', -31.75), ("':", -31.75)] a9840 -7.8
+
+item 3 {
+  "status": "needs_clarification",
+  "answer": {},
+  "facts": {
+    "a": "1725",
+    "b": "33",
+    "c": "14",
+    "convention": "?"
+  },
+  "explanation": "La convenzione per calcolare la varianza (popolazione o campione) non ? specificata. ? necessario chiarire se si intende utilizzare la divisione per n (popolazione) o per n-1 (campione)."
+}
+tail tokens ['con', 'vention', '":', '?"?', '"?', '?', '?},?', '?', '?"', 'ex', 'planation', '":', '?"', 'La', '?conven', 'zione', '?per', '?cal', 'col', 'are', '?la', '?var', 'ian', 'za', '?(', 'pop', 'ol', 'azione', '?o', '?camp', 'ione', ')', '?non', '???', '?specific', 'ata', '.', '???', '?necess', 'ario', '?chiar', 'ire', '?se', '?si', '?int', 'ende', '?util', 'izzare', '?la', '?division', 'e', '?per', '?n', '?(', 'pop', 'ol', 'azione', ')', '?o', '?per', '?n', '-', '1', '?(', 'camp', 'ione', ').', '"?', '}', '<|im_end|>']
+p 298 ['ex', 'planation', '":', '?"'] q 301 top [('":', 0.0), ('?:', -28.5), ('"):', -29.75), (' ":', -31.25), ('":"', -31.88), (')":', -32.12)] a9840 -7.3
+qmark top rows 0 []
+qmark top rows 3 []
+
+
+[forward passes used: 7 of 10; Python runs used: 44 of 300]

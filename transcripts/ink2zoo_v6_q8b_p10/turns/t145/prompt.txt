@@ -1,0 +1,31 @@
+Output of your code (Python run 123 of 300, 0.6 s):
+wrong_facts examples
+id c7f46c9e51c02a679e7f0876 view boundary lang de
+ gold facts {'distance_km': None, 'duration_h': '46'}
+ model facts {'distance_km': '?', 'duration_h': '46'}
+
+id 881ae8d5ec596aa070962f7b view boundary lang ru
+ gold facts {'distance_km': None, 'duration_h': '12'}
+ model facts {'distance_km': '?', 'duration_h': '12'}
+
+id 1f8b952dd67d88b5102b29e6 view boundary lang zh-cn
+ gold facts {'distance_km': None, 'duration_h': '10'}
+ model facts {'distance_km': '?', 'duration_h': '10'}
+
+id 629a3de6e04eb0ffde7f6a91 view boundary lang ru
+ gold facts {'distance_km': None, 'duration_h': '26'}
+ model facts {'distance_km': '?', 'duration_h': '26'}
+
+id 5f39a5caa37140ec13781a86 view boundary lang it
+ gold facts {'a': None, 'b': '2', 'weight_a': '40', 'weight_b': '2'}
+ model facts {'a': '?', 'b': '2', 'weight_a': '40', 'weight_b': '2'}
+
+wrong_status examples
+id 0aa15118ef9530f967aa3465 view boundary gold status infeasible model unbounded
+id 4f27b3feadf74144c51f5fdc view boundary gold status infeasible model unbounded
+id 1fd5f795cded705826f9118a view boundary gold status infeasible model unbounded
+id eb3c8a67767cf4ac575af620 view boundary gold status infeasible model solved
+id 11eda35717871bea5dd7a259 view boundary gold status infeasible model unbounded
+
+
+[forward passes used: 2 of 10; Python runs used: 123 of 300]

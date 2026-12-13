@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "504 torch.Size([16, 12288])\n0.0 s\n",
+ "seconds": 0.3
+}

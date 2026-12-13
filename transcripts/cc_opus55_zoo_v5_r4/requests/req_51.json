@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# hypothesis: under edit#3 some wrong_answer are still decimal/rounding (fixable output-format issue) vs genuine math\nwith open('notes.md','a') as f:\n    f.write(\"- PASS5 sweep HELD-OUT practice (held_sweep_ids.json): orig 0.125; rel1 0.250 (+0.125+-0.035, 19/3); 1.25 0.219; 1.5 0.219 -> keep strength 1 (EDIT#3)\\n\")\ne5=L('gen_5_s1.jsonl')+s1\ncat=Counter(); dec=[]\nfor r in e5:\n    if r['failure']!='wrong_answer': continue\n    g=json.loads(rows[r['id']]['gold_response'])['answer']; p=(pj(r['response']) or {}).get('answer',{})\n    for kk,gv in g.items():\n        pv=p.get(kk) if isinstance(p,dict) else None\n        gf,pf=fr(gv),fr(pv) if pv is not None else None\n        if pv is None: cat['missing']+=1\n        elif pf is None: cat['unparsable']+=1\n        elif pf==gf: cat['eq']+=1\n        elif abs(float(pf)-float(gf))<=1e-3*max(1,abs(float(gf))): cat['rounded']+=1; dec.append((gv,pv))\n        else: cat['wrong']+=1\nprint(cat, dec[:8])\nprint(Counter(r['family'] for r in e5 if r['failure']=='wrong_answer'))\n",
+ "py_run": 42,
+ "turn": 53
+}

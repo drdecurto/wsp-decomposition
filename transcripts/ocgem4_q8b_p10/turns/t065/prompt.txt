@@ -1,0 +1,20 @@
+Output of your code (Python run 59 of 300, 0.6 s):
+Failures: Counter({'wrong_answer': 325, None: 73, 'wrong_facts': 72, 'wrong_status': 33, 'cut_at_max_tokens': 5, 'invalid_json': 4})
+Family affine    :  43/ 96 correct | {'wrong_answer': 43, 'invalid_json': 1, 'wrong_status': 8, 'cut_at_max_tokens': 1}
+Family energy    :   2/ 80 correct | {'wrong_answer': 69, 'cut_at_max_tokens': 1, 'wrong_facts': 8}
+Family mean      :   0/ 80 correct | {'wrong_answer': 65, 'wrong_status': 10, 'wrong_facts': 4, 'invalid_json': 1}
+Family product   :   0/ 88 correct | {'wrong_facts': 43, 'wrong_answer': 30, 'invalid_json': 2, 'cut_at_max_tokens': 2, 'wrong_status': 11}
+Family rate      :  28/ 88 correct | {'wrong_answer': 53, 'wrong_facts': 7}
+Family variance  :   0/ 80 correct | {'wrong_answer': 65, 'wrong_status': 4, 'wrong_facts': 10, 'cut_at_max_tokens': 1}
+View   base            :  12/ 64 correct | {'wrong_answer': 41, 'wrong_facts': 8, 'wrong_status': 2, 'cut_at_max_tokens': 1}
+View   boundary        :  10/ 64 correct | {'wrong_facts': 28, 'wrong_status': 25, 'invalid_json': 1}
+View   context_academic:  11/ 64 correct | {'wrong_answer': 44, 'wrong_facts': 7, 'wrong_status': 1, 'cut_at_max_tokens': 1}
+View   context_business:   8/ 64 correct | {'wrong_answer': 47, 'wrong_facts': 6, 'wrong_status': 2, 'cut_at_max_tokens': 1}
+View   counterfactual  :   8/ 64 correct | {'wrong_answer': 45, 'wrong_facts': 7, 'cut_at_max_tokens': 2, 'wrong_status': 2}
+View   distractor      :   7/ 64 correct | {'wrong_answer': 50, 'wrong_facts': 6, 'wrong_status': 1}
+View   expansion       :   5/ 64 correct | {'wrong_answer': 53, 'wrong_facts': 5, 'invalid_json': 1}
+View   paraphrase      :  12/ 64 correct | {'wrong_answer': 45, 'wrong_facts': 5, 'invalid_json': 2}
+Key orders: Counter({('status', 'answer', 'facts', 'explanation'): 503, ('INVALID_JSON',): 9})
+
+
+[forward passes used: 1 of 10; Python runs used: 59 of 300]

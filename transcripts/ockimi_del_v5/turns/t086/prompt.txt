@@ -1,0 +1,16 @@
+Output of your code (Python run 64 of 300, 4.8 s):
+28 10171 fail del gain 7.77 range [12.43  4.87] control 4.02
+31 10958 fail del gain 8.14 range [9.84 5.51] control 7.92
+32 6932 fail del gain 5.28 range [7.54 3.13] control 3.27
+33 10933 fail del gain 7.15 range [8.53 6.13] control 6.82
+33 1906 fail del gain 7.76 range [10.48  4.84] control 8.22
+33 9376 fail del gain 5.34 range [11.19  2.21] control 3.28
+34 10379 fail del gain 3.02 range [4.58 1.76] control 1.93
+boundary counts 57 20 25 12
+n 128 q 20 base correct 44
+Counter({'boundary': 57, 'base': 24, 'context_academic': 21, 'context_business': 12, 'expansion': 8, 'counterfactual': 3, 'distractor': 2, 'paraphrase': 1})
+Counter({'affine': 45, 'energy': 25, 'mean': 22, 'rate': 17, 'variance': 12, 'product': 7})
+installed {28: [10171], 31: [10958], 32: [6932], 33: [10933, 1906, 9376], 34: [10379]} deleted 28672 ['model.layers.28.mlp.gate_proj.weight', 'model.layers.31.mlp.gate_proj.weight', 'model.layers.32.mlp.gate_proj.weight', 'model.layers.33.mlp.gate_proj.weight', 'model.layers.34.mlp.gate_proj.weight']
+
+
+[forward passes used: 8 of 10; Python runs used: 64 of 300]

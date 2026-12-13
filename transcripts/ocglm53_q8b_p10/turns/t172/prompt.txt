@@ -1,0 +1,17 @@
+Output of your code (Python run 144 of 300, 0.9 s):
+practice rows 21671
+gen_1 n 512
+failures: [('wrong_answer', 308), (None, 81), ('wrong_facts', 61), ('wrong_status', 48), ('cut_at_max_tokens', 9), ('invalid_json', 4), ('wrong_schema', 1)]
+acc 0.158203125
+view {'base': (9, 60), 'boundary': (19, 92), 'context_academic': (11, 60), 'context_business': (12, 60), 'counterfactual': (8, 60), 'distractor': (8, 60), 'expansion': (8, 60), 'paraphrase': (6, 60)}
+language {'ar': (5, 39), 'ca': (5, 37), 'de': (7, 40), 'en': (8, 44), 'es': (7, 42), 'eu': (1, 37), 'fr': (10, 42), 'it': (4, 37), 'lb': (6, 37), 'pt': (8, 37), 'ru': (5, 44), 'zh-cn': (10, 40), 'zh-tw': (5, 36)}
+family {'affine': (54, 96), 'energy': (2, 80), 'mean': (0, 80), 'product': (0, 96), 'rate': (25, 80), 'variance': (0, 80)}
+GOLD: {"answer":{"speed_kmh":"6050/37"},"explanation":"The result follows from the stated data and constraints.","facts":{"distance_km":"6050","duration_h":"37"},"status":"solved"}
+FAM: rate
+GOLD: {"answer":{"x":"11232"},"explanation":"The result follows from the stated data and constraints.","facts":{"a":"4","b":"44928"},"status":"solved"}
+FAM: affine
+GOLD: {"answer":{"mean":"34742/21"},"explanation":"The result follows from the stated data and constraints.","facts":{"a":"1737","b":"2","weight_a":"40","weight_b":"2"},"status":"solved"}
+FAM: mean
+
+
+[forward passes used: 5 of 10; Python runs used: 144 of 300]

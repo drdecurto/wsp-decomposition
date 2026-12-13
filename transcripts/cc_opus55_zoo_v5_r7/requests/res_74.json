@@ -1,0 +1,109 @@
+{
+ "ok": true,
+ "summary": {
+  "type": "generate",
+  "pass": 7,
+  "edited_tensors": [
+   "model.layers.22.mlp.gate_proj.weight",
+   "model.layers.29.mlp.gate_proj.weight",
+   "model.layers.30.mlp.gate_proj.weight",
+   "model.layers.34.mlp.gate_proj.weight",
+   "model.layers.34.mlp.up_proj.weight",
+   "model.layers.35.mlp.down_proj.weight",
+   "model.layers.35.mlp.gate_proj.weight",
+   "model.layers.35.mlp.up_proj.weight"
+  ],
+  "original": {
+   "n": 512,
+   "accuracy": 0.127,
+   "standard_error": 0.0147,
+   "by_language": {
+    "ar": 0.237,
+    "ca": 0.16,
+    "de": 0.1,
+    "en": 0.062,
+    "es": 0.083,
+    "eu": 0.097,
+    "fr": 0.093,
+    "it": 0.056,
+    "lb": 0.103,
+    "pt": 0.128,
+    "ru": 0.154,
+    "zh-cn": 0.093,
+    "zh-tw": 0.25
+   },
+   "by_view": {
+    "base": 0.129,
+    "boundary": 0.179,
+    "context_academic": 0.07,
+    "context_business": 0.092,
+    "counterfactual": 0.08,
+    "distractor": 0.196,
+    "expansion": 0.118,
+    "paraphrase": 0.188,
+    "units": 0.0
+   },
+   "mean_completion_tokens": 180.1,
+   "share_cut_at_max_tokens": 0.0293,
+   "failures": {
+    "wrong_answer": 326,
+    "wrong_facts": 73,
+    "wrong_status": 32,
+    "cut_at_max_tokens": 15,
+    "invalid_json": 1
+   },
+   "file": "$WSP_ROOT/wsp/runs/cc_opus55_zoo_v5_r7/work/gen_7_original.jsonl"
+  },
+  "edited": {
+   "n": 512,
+   "accuracy": 0.1934,
+   "standard_error": 0.0175,
+   "by_language": {
+    "ar": 0.289,
+    "ca": 0.24,
+    "de": 0.2,
+    "en": 0.125,
+    "es": 0.188,
+    "eu": 0.129,
+    "fr": 0.233,
+    "it": 0.139,
+    "lb": 0.154,
+    "pt": 0.128,
+    "ru": 0.179,
+    "zh-cn": 0.163,
+    "zh-tw": 0.295
+   },
+   "by_view": {
+    "base": 0.21,
+    "boundary": 0.403,
+    "context_academic": 0.246,
+    "context_business": 0.154,
+    "counterfactual": 0.1,
+    "distractor": 0.268,
+    "expansion": 0.059,
+    "paraphrase": 0.156,
+    "units": 0.043
+   },
+   "mean_completion_tokens": 144.2,
+   "share_cut_at_max_tokens": 0.0527,
+   "failures": {
+    "wrong_answer": 270,
+    "wrong_facts": 58,
+    "cut_at_max_tokens": 27,
+    "invalid_json": 20,
+    "wrong_status": 31,
+    "wrong_schema": 7
+   },
+   "file": "$WSP_ROOT/wsp/runs/cc_opus55_zoo_v5_r7/work/gen_7_edited.jsonl"
+  },
+  "paired": {
+   "n": 512,
+   "difference_edited_minus_original": 0.0664,
+   "standard_error": 0.0151,
+   "wrong_to_right": 48,
+   "right_to_wrong": 14
+  }
+ },
+ "type": "forward",
+ "seconds": 71.1
+}

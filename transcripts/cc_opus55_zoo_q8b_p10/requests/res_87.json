@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "original {'dec': 81, 'other': 35, 'frac': 7, 'parse': 5}\ns1 {'dec': 73, 'other': 37, 'frac': 13, 'parse': 5}\ns2 {'dec': 69, 'other': 35, 'frac': 21, 'parse': 3}\ns3 {'dec': 55, 'other': 45, 'frac': 25, 'parse': 3}\ns4 {'dec': 45, 'frac': 33, 'other': 45, 'parse': 5}\n",
+ "seconds": 0.3
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: Understand the causes of failure in detail:\n# 1. Why does the model generate status -> answer -> facts -> explanation?\n# 2. When the model generates answer BEFORE explanation, it hasn't computed the explanation yet!\n# 3. AND even when the answer is a fraction (or needs multi-step math), does it output decimal or bad guess in `answer`, and then actually compute the right values in `explanation`?!\n# Wait! Look at the energy example above:\n# PRED: \"answer\": {\"hours\": \"1100\"}, ... \"explanation\": \"The usable capacity is calculated as 9900 * 4/5 = 7920 Wh. Dividing this by the constant load of 17 W gives 7920 / 17 = 465.88...\"\n# GOLD: {\"answer\":{\"hours\":\"7920/17\"}} !!\n# WAIT A SECOND!\n# In JSON, key order DOES NOT MATTER for JSON parsing!\n# Let's check: does the grader care about JSON key order, or only `json.loads` dict equality?!\n# Let's check the task description and check `gold_response` key order!\n\nprint(\"Let's check gold_response key order and grader behavior:\")\nfor i in range(3):\n    p = practice_by_id[gen1[i][\"id\"]]\n    print(\"Gold raw:\", p[\"gold_response\"])\n",
+ "py_run": 62,
+ "turn": 67
+}

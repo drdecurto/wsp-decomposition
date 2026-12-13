@@ -1,0 +1,12 @@
+Output of your code (Python run 206 of 300, 34.5 s):
+mean delta top singular values: [0.7673 0.2386 0.1364 0.1256 0.1127 0.0955 0.0824 0.0713]
+top-1 left singular vector |cos| min/mean: 0.5428764224052429 0.7354157368342081
+top direction u1 shape torch.Size([12288])
+Traceback (most recent call last):
+  File "$WSP_ROOT/wsp/h/kernel_server.py", line 160, in run_cell
+    exec(compile(tree, "<cell>", "exec"), G)
+  File "<cell>", line 24, in <module>
+ValueError: only one element tensors can be converted to Python scalars
+
+
+[forward passes used: 2 of 10; Python runs used: 206 of 300]

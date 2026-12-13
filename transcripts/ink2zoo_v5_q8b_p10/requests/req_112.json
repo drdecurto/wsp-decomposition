@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# List the wsp-based work folder\nimport os\nW = '$WSP_ROOT/wsp/runs/ink2zoo_v5_q8b_p10/work'\nfor f in sorted(os.listdir(W)):\n    p = os.path.join(W,f)\n    print(f, os.path.getsize(p) if os.path.isfile(p) else '<dir>')\n",
+ "py_run": 111,
+ "turn": 786
+}

@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json\nwork = \"$WSP_ROOT/wsp/runs/ink2zoo_v6_q8b_p10/work\"\nrecs = [json.loads(l) for l in open(work+\"/gen_1.jsonl\")]\n# show a few wrong_answer examples\nwa = [r for r in recs if r[\"failure\"]==\"wrong_answer\"][:3]\nfor r in wa:\n    print(\"=\"*80)\n    print(r[\"id\"], r[\"family\"], r[\"view\"], r[\"language\"])\n    print(r[\"response\"][:600])\n",
+ "py_run": 66,
+ "turn": 77
+}

@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "Counter({(('dec',), False): 288, (('int',), False): 82, (('frac',), True): 44, (('frac',), False): 16, (('int',), True): 9, (('dec',), True): 6, (('dec', 'int'), False): 6, (('dec', 'frac'), False): 2})\n",
+ "seconds": 0.6
+}

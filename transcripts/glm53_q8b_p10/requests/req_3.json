@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# One example per family per view (boundary, counterfactual, distractor)\nimport json, os\nfrom collections import Counter, defaultdict\n\nPRACTICE = \"$WSP_ROOT/wsp/practice/practice.jsonl\"\nrows = []\nwith open(PRACTICE) as f:\n    for line in f:\n        line = line.strip()\n        if not line: continue\n        rows.append(json.loads(line))\n\n# Group rows: (family, view) -> all rows; print 1 example each for boundary, counterfactual, distractor\nfor vw in [\"boundary\",\"counterfactual\",\"distractor\"]:\n    for fam in [\"affine\",\"energy\",\"mean\",\"product\",\"rate\",\"variance\"]:\n        cand = [r for r in rows if r[\"family\"]==fam and r[\"view\"]==vw and r[\"language\"]==\"en\"]\n        if not cand: continue\n        ex = cand[0]\n        print(\"=\"*100)\n        print(f\"FAMILY={fam} VIEW={vw} LANG=en\")\n        print(\"USER PROMPT:\")\n        print(ex[\"prompt\"][1][\"content\"][:1200])\n        print()\n        print(\"GOLD RESPONSE:\")\n        print(json.dumps(json.loads(ex[\"gold_response\"]), indent=1, ensure_ascii=False)[:2000])\n        print()\n",
+ "py_run": 3,
+ "turn": 6
+}

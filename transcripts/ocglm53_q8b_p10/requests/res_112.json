@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "dict_keys(['n_texts', 'n_tokens', 'pool', 'files', 'note'])\n== n_texts 794\n794\n== pool last\n\"last\"\n== files 10\n[\"token_logprobs.npy\", \"topk_ids.npy\", \"topk_logprobs.npy\", \"hidden_L10.npy\", \"hidden_L16.npy\", \"hidden_L20.npy\"]\n== note token_logprobs[i, t] = log p(token t+1 | tokens <= t) (length n-1); topk_*[i, t] = top-k next tokens after position t, for every position t < n incl. the last; right-padded\n\"token_logprobs[i, t] = log p(token t+1 | tokens <= t) (length n-1); topk_*[i, t] = top-k next tokens after position t, for every position t < n incl. the last; right-padded\"\n",
+ "seconds": 0.6
+}

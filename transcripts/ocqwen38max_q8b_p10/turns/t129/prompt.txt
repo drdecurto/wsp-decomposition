@@ -1,0 +1,72 @@
+Output of your code (Python run 119 of 300, 0.6 s):
+n 320
+
+ slash example prefix_tail: {"answer":{"hours":"5952 target: '/'
+
+ null example prefix_tail: ?o ou conven??o em falta.","facts":{"a": target: 'null'
+
+ int_quote example prefix_tail: "answer":{"maximum":"279738112","x":"824 target: '"'
+
+ fact_quote example prefix_tail:  a Bed?ngungen.","facts":{"capacity_wh": target: '"'
+A (320, 12288) H (320, 4096)
+
+selector null_top10_raw
+slash mean 1.67 std 3.46 min -4.27 max 10.68
+null mean 34.01 std 6.53 min 9.13 max 47.49
+int_quote mean 0.37 std 2.90 min -4.58 max 8.65
+fact_quote mean 5.48 std 4.79 min -2.60 max 23.24
+normalized null/slash mean=1; others: {'slash': 0.048972584307193756, 'int_quote': 0.01096571795642376, 'fact_quote': 0.16100195050239563}
+
+selector null_top30_raw
+slash mean 1.65 std 3.67 min -8.60 max 8.83
+null mean 51.67 std 7.88 min 24.83 max 69.79
+int_quote mean -0.17 std 3.25 min -6.06 max 9.27
+fact_quote mean 11.44 std 6.59 min -1.49 max 40.71
+normalized null/slash mean=1; others: {'slash': 0.031862251460552216, 'int_quote': -0.0032237388659268618, 'fact_quote': 0.22138461470603943}
+
+selector null_top100_raw
+slash mean 5.50 std 7.01 min -10.97 max 28.24
+null mean 120.64 std 14.51 min 66.94 max 150.08
+int_quote mean 2.96 std 5.40 min -9.29 max 18.09
+fact_quote mean 38.28 std 12.04 min 10.50 max 87.30
+normalized null/slash mean=1; others: {'slash': 0.045580603182315826, 'int_quote': 0.024515625089406967, 'fact_quote': 0.3173186182975769}
+
+selector slash_top10_raw
+slash mean 9.20 std 5.31 min -1.93 max 22.14
+null mean -4.07 std 1.07 min -5.58 max -1.31
+int_quote mean 0.36 std 3.41 min -4.09 max 21.94
+fact_quote mean -4.20 std 0.76 min -5.58 max -1.85
+normalized null/slash mean=1; others: {'null': -0.44261449575424194, 'int_quote': 0.03926975280046463, 'fact_quote': -0.45692864060401917}
+
+selector slash_top30_raw
+slash mean 22.19 std 9.30 min 6.10 max 47.33
+null mean -5.40 std 2.04 min -8.95 max 0.24
+int_quote mean 5.58 std 6.65 min -3.40 max 43.42
+fact_quote mean -5.43 std 1.60 min -8.26 max -1.09
+normalized null/slash mean=1; others: {'null': -0.24338865280151367, 'int_quote': 0.2516604959964752, 'fact_quote': -0.24471502006053925}
+
+selector slash_top100_raw
+slash mean 66.39 std 18.81 min 20.97 max 110.11
+null mean -14.22 std 5.52 min -26.77 max -2.71
+int_quote mean 28.13 std 18.40 min -2.51 max 94.20
+fact_quote mean -15.87 std 4.51 min -23.83 max -4.85
+normalized null/slash mean=1; others: {'null': -0.2141280174255371, 'int_quote': 0.4237646162509918, 'fact_quote': -0.2389957457780838}
+
+neuron 7402 {'slash': 0.8176795840263367, 'null': 7.104052543640137, 'int_quote': -0.19711914658546448, 'fact_quote': 0.27595824003219604}
+
+neuron 12133 {'slash': 0.15257301926612854, 'null': 4.66064453125, 'int_quote': 0.3385879397392273, 'fact_quote': 1.843867540359497}
+
+neuron 11052 {'slash': 0.3010497987270355, 'null': 0.7280517816543579, 'int_quote': 0.33265382051467896, 'fact_quote': 0.4017089903354645}
+
+neuron 10401 {'slash': 1.9416115283966064, 'null': -1.187158226966858, 'int_quote': -0.31013792753219604, 'fact_quote': -1.014685034751892}
+
+neuron 4099 {'slash': 0.664538562297821, 'null': -1.400537133216858, 'int_quote': -0.9578765630722046, 'fact_quote': -1.5405762195587158}
+
+neuron 8364 {'slash': 0.29119569063186646, 'null': 0.01723453961312771, 'int_quote': 0.043504904955625534, 'fact_quote': 0.026135588064789772}
+bg neuron 7402 mean 3.298527240753174 std 6.315511226654053 max 28.375 frac>1 0.46458333333333335
+bg neuron 12133 mean 0.02402966283261776 std 0.4945918321609497 max 1.5546875 frac>1 0.003125
+bg neuron 11052 mean 0.6276337504386902 std 0.7859428524971008 max 2.890625 frac>1 0.30104166666666665
+bg neuron 10401 mean -0.527244508266449 std 0.9520416855812073 max 9.5 frac>1 0.04895833333333333
+
+
+[forward passes used: 5 of 10; Python runs used: 119 of 300]

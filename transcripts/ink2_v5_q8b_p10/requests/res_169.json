@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "nonzero rows layer1 gate: 12288\nexact zero rows g1: 0\nexact zero rows u1: 0\nexact zero cols d1: 0\n",
+ "seconds": 0.6
+}

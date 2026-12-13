@@ -1,0 +1,5 @@
+{
+ "type": "python",
+ "out": "model.layers.1.mlp.up_proj.weight <class 'dict'> ['weight', 'U', 'core']\n  weight Tensor (12288, 4096)\n  U Tensor (12288, 8)\n  core Tensor (8, 4096)\nmodel.layers.2.mlp.up_proj.weight <class 'dict'> ['weight', 'U', 'core']\n  weight Tensor (12288, 4096)\n  U Tensor (12288, 8)\n  core Tensor (8, 4096)\ntorch default dtype torch.float32 threads 4\n",
+ "seconds": 0.9
+}

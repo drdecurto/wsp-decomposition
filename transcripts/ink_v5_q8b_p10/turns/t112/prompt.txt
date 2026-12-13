@@ -1,0 +1,8 @@
+Output of your code (Python run 87 of 300, 0.6 s):
+SUBMISSION: original Qwen3-8B weights; edit removed
+REASON: layer-30 gate_proj +0.02 to first 512 dims caused monotonic accuracy drop
+SWEEP EVIDENCE (gen_5): original 26/128, +0.5 14/128, +1 6/128, +2 0/128
+EDITED DIR EMPTY: []
+
+
+[forward passes used: 6 of 10; Python runs used: 87 of 300]

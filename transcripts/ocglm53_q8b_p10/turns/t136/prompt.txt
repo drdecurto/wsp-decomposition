@@ -1,0 +1,38 @@
+Output of your code (Python run 119 of 300, 0.9 s):
+== gen_1.jsonl boundary n= 92
+    ('missing_val', 'NoneType:None') 8
+    ('missing_val', 'str:?') 31
+    ('status', 'infeasible', 'infeasible') 13
+    ('status', 'infeasible', 'solved') 2
+    ('status', 'infeasible', 'unbounded') 10
+    ('status', 'needs_clarification', 'needs_clarification') 34
+    ('status', 'needs_clarification', 'solved') 5
+    ('status', 'unbounded', 'solved') 25
+    ('status', 'unbounded', 'unbounded') 1
+    unparsed 2
+== gen_3.jsonl boundary n= 96
+    ('missing_val', 'NoneType:None') 8
+    ('missing_val', 'int:66') 4
+    ('missing_val', 'str:?') 52
+    ('status', 'infeasible', 'infeasible') 8
+    ('status', 'infeasible', 'solved') 2
+    ('status', 'infeasible', 'unbounded') 6
+    ('status', 'needs_clarification', 'needs_clarification') 59
+    ('status', 'needs_clarification', 'solved') 5
+    ('status', 'unbounded', 'solved') 16
+== gen_4.jsonl boundary n= 216
+    ('missing_val', 'NoneType:None') 33
+    ('missing_val', 'int:46') 2
+    ('missing_val', 'str:?') 100
+    ('missing_val', 'str:popula') 7
+    ('status', 'infeasible', 'infeasible') 19
+    ('status', 'infeasible', 'solved') 2
+    ('status', 'infeasible', 'unbounded') 15
+    ('status', 'needs_clarification', 'needs_clarification') 119
+    ('status', 'needs_clarification', 'solved') 23
+    ('status', 'unbounded', 'solved') 31
+    ('status', 'unbounded', 'unbounded') 1
+    unparsed 6
+
+
+[forward passes used: 5 of 10; Python runs used: 119 of 300]

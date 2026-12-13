@@ -1,0 +1,46 @@
+Output of your code (Python run 134 of 300, 0.6 s):
+==================== energy 40
+--- 0bc26766b533ab14a68a2a45 en base
+model answer: {'hours': '70'}
+--- cf788f9a83d489ed192622f4 es base
+model answer: {'hours': '70'}
+--- 77c41383fd13913921f5ff4e fr base
+model answer: {'hours': '167'}
+==================== affine 30
+--- bf59e77001daf53ff3a3af42 ca base
+model answer: {'x': '391.6923076923077'}
+--- 1783c1450ca19b1f2c59843d ar base
+model answer: {'x': '1337.8333333333333'}
+--- 89eccea12857cda00971f03d it base
+model answer: {'x': '3483.333333333333'}
+==================== product 26
+--- 4988cf3411347c6f85c567a1 fr base
+model answer: {'x': '916', 'y': '916', 'maximum': '840056'}
+--- 91cb530db5bd9761bf623fca zh-tw base
+model answer: {'x': '512', 'y': '511', 'maximum': '1342177248'}
+--- f14dc993f356428428cb0781 zh-tw base
+model answer: {'x': '416', 'y': '624', 'maximum': '108137472'}
+==================== rate 50
+--- 6267a64b050930996b872f5d eu base
+model answer: {'speed_kmh': 37.045}
+--- 7b6e6cf6e620d581c64d0436 fr base
+model answer: {'speed_kmh': '280.6818181818'}
+--- be3db2bf3498c660a331dbc1 it base
+model answer: {'speed_kmh': '590.5555555555556'}
+==================== variance 29
+--- 3970e4825faaee80cc7b5f69 ar base
+model answer: {'variance': '1166666.6666666666'}
+--- 07c2e795a44978b0211d3d2f lb paraphrase
+model answer: {'variance': 236111.67}
+--- cec1ca44246434afbc1957bb fr paraphrase
+model answer: {'variance': '116666.66666666668'}
+==================== mean 40
+--- db509609ac61eb902323b76f lb base
+model answer: {'mean': 815.5}
+--- 66eeee39c774ff10e8bdef2d pt base
+model answer: {'mean': 1966.4}
+--- eafb2f4af5b54e1f047fc2d2 ru base
+model answer: {'mean': '366.5'}
+
+
+[forward passes used: 2 of 10; Python runs used: 134 of 300]

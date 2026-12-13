@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Boundary view breakdown: failures, status distribution, '?' usage, orig vs edited\nfor name,rows in [('orig',o),('edit',e)]:\n    b=[r for r in rows if r['view']=='boundary']\n    c=collections.Counter(r['failure'] for r in b)\n    q=sum('\"?\"' in r['response'] for r in b)\n    st=collections.Counter()\n    for r in b:\n        try: st[json.loads(r['response'])['status']]+=1\n        except Exception: st['bad']+=1\n    print(name,len(b),dict(c),'?:',q,dict(st))\nb=[r for r in e if r['view']=='boundary' and r['failure']=='wrong_status'][:3]\nfor r in b: print(r['language'],r['response'][:300].replace('\\n',' '))\n",
+ "py_run": 58,
+ "turn": 67
+}

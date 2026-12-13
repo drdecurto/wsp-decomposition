@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json, collections\nrows=[json.loads(l) for l in open('gen_1.jsonl')]\ngold={r['id']: r for r in [json.loads(l) for l in open('$WSP_ROOT/wsp/practice_v2/practice.jsonl')]}\nfails=[r for r in rows if not r['correct']]\nprint(collections.Counter(r['failure'] for r in fails))\nfor r in fails[:6]:\n    g=gold[r['id']]\n    print('----', r['id'], r['family'], r['view'], r['language'], 'expected', r['expected_status'])\n    print('RESP:', r['response'][:400])\n    print('GOLD:', g['gold_response'][:300])\n",
+ "py_run": 12,
+ "turn": 16
+}

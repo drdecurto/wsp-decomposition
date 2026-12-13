@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import os, json\nw = 'runs/ink2zoo_v6_q8b_p10/work'\nprint(sorted(os.listdir(w)))\nprint(sorted(os.listdir(w + '/edited')) if os.path.isdir(w + '/edited') else 'no edited dir')\n",
+ "py_run": 105,
+ "turn": 126
+}

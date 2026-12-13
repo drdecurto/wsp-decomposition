@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Summarize generation passes and practice data structure; inspect last analysis outputs\nimport json, os, collections\nW='$WSP_ROOT/wsp/runs/ocglm53_q8b_p10/work'\nfor f in ['gen_1.jsonl','gen_3.jsonl','gen_4.jsonl']:\n    rows=[json.loads(l) for l in open(os.path.join(W,f))]\n    print('='*15,f,'n=',len(rows))\n    print('keys:',list(rows[0].keys()))\n    c=collections.Counter()\n    for r in rows:\n        g=r.get('grade') or r.get('correct')\n        c[str(g)]+=1\n    print('grade counts:',dict(c))\n    if 'failures' in rows[0]: print('failure keys sample:',rows[0]['failures'])\n    fc=collections.Counter()\n    for r in rows:\n        for k,v in (r.get('failures') or {}).items():\n            if v: fc[k]+=1\n    print('failures:',dict(fc))\n    byv=collections.Counter()\n    for r in rows:\n        byv[(r.get('view'),bool(r.get('grade') if 'grade' in r else r.get('correct')))]+=1\n    print('by view (view,correct):',dict(byv))\n",
+ "py_run": 199,
+ "turn": 232
+}

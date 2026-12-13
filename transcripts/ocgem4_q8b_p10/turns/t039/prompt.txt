@@ -1,0 +1,40 @@
+Output of your code (Python run 34 of 300, 0.6 s):
+Overall accuracy: 0.142578125
+Failures: Counter({'wrong_answer': 325, None: 73, 'wrong_facts': 72, 'wrong_status': 33, 'cut_at_max_tokens': 5, 'invalid_json': 4})
+Finish reasons: Counter({'stop': 507, 'length': 5})
+
+By view:
+  base              : n= 64, acc=0.188, fails={'wrong_answer': 41, 'wrong_facts': 8, 'wrong_status': 2, 'cut_at_max_tokens': 1}
+  boundary          : n= 64, acc=0.156, fails={'wrong_facts': 28, 'wrong_status': 25, 'invalid_json': 1}
+  context_academic  : n= 64, acc=0.172, fails={'wrong_answer': 44, 'wrong_facts': 7, 'wrong_status': 1, 'cut_at_max_tokens': 1}
+  context_business  : n= 64, acc=0.125, fails={'wrong_answer': 47, 'wrong_facts': 6, 'wrong_status': 2, 'cut_at_max_tokens': 1}
+  counterfactual    : n= 64, acc=0.125, fails={'wrong_answer': 45, 'wrong_facts': 7, 'cut_at_max_tokens': 2, 'wrong_status': 2}
+  distractor        : n= 64, acc=0.109, fails={'wrong_answer': 50, 'wrong_facts': 6, 'wrong_status': 1}
+  expansion         : n= 64, acc=0.078, fails={'wrong_answer': 53, 'wrong_facts': 5, 'invalid_json': 1}
+  paraphrase        : n= 64, acc=0.188, fails={'wrong_answer': 45, 'wrong_facts': 5, 'invalid_json': 2}
+
+By family:
+  affine            : n= 96, acc=0.448, fails={'wrong_answer': 43, 'invalid_json': 1, 'wrong_status': 8, 'cut_at_max_tokens': 1}
+  energy            : n= 80, acc=0.025, fails={'wrong_answer': 69, 'cut_at_max_tokens': 1, 'wrong_facts': 8}
+  mean              : n= 80, acc=0.000, fails={'wrong_answer': 65, 'wrong_status': 10, 'wrong_facts': 4, 'invalid_json': 1}
+  product           : n= 88, acc=0.000, fails={'wrong_facts': 43, 'wrong_answer': 30, 'invalid_json': 2, 'cut_at_max_tokens': 2, 'wrong_status': 11}
+  rate              : n= 88, acc=0.318, fails={'wrong_answer': 53, 'wrong_facts': 7}
+  variance          : n= 80, acc=0.000, fails={'wrong_answer': 65, 'wrong_status': 4, 'wrong_facts': 10, 'cut_at_max_tokens': 1}
+
+By language:
+  ar      : n= 40, acc=0.175, fails={'wrong_answer': 25, 'wrong_facts': 7, 'wrong_status': 1}
+  ca      : n= 40, acc=0.150, fails={'wrong_answer': 29, 'wrong_status': 2, 'wrong_facts': 3}
+  de      : n= 40, acc=0.050, fails={'wrong_answer': 25, 'wrong_facts': 10, 'wrong_status': 2, 'cut_at_max_tokens': 1}
+  en      : n= 40, acc=0.100, fails={'wrong_answer': 26, 'wrong_facts': 6, 'invalid_json': 1, 'wrong_status': 3}
+  es      : n= 40, acc=0.125, fails={'wrong_answer': 31, 'wrong_facts': 3, 'wrong_status': 1}
+  eu      : n= 40, acc=0.100, fails={'wrong_answer': 22, 'wrong_status': 10, 'invalid_json': 1, 'wrong_facts': 3}
+  fr      : n= 40, acc=0.100, fails={'wrong_answer': 28, 'wrong_facts': 5, 'invalid_json': 1, 'wrong_status': 2}
+  it      : n= 40, acc=0.125, fails={'wrong_answer': 27, 'wrong_facts': 7, 'wrong_status': 1}
+  lb      : n= 40, acc=0.100, fails={'cut_at_max_tokens': 4, 'wrong_facts': 6, 'wrong_answer': 23, 'wrong_status': 3}
+  pt      : n= 40, acc=0.200, fails={'wrong_answer': 26, 'wrong_facts': 3, 'wrong_status': 2, 'invalid_json': 1}
+  ru      : n= 40, acc=0.200, fails={'wrong_answer': 20, 'wrong_facts': 10, 'wrong_status': 2}
+  zh-cn   : n= 40, acc=0.250, fails={'wrong_answer': 23, 'wrong_facts': 5, 'wrong_status': 2}
+  zh-tw   : n= 32, acc=0.188, fails={'wrong_answer': 20, 'wrong_facts': 4, 'wrong_status': 2}
+
+
+[forward passes used: 1 of 10; Python runs used: 34 of 300]

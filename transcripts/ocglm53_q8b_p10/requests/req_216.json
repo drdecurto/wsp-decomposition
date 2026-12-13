@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Recompute per-variant accuracy from gen_3 (A,B,C,D) and gen_4 (A,E,H,F2), paired by id; also wrong_facts on non-boundary\nimport json, os, collections\nW='$WSP_ROOT/wsp/runs/ocglm53_q8b_p10/work'\nprac={}\nfor l in open('$WSP_ROOT/wsp/practice/practice.jsonl'):\n    r=json.loads(l); prac[r['id']]=r\ndef acc_by_variant(genf, metaf):\n    meta=json.load(open(W+'/'+metaf))\n    rows=[json.loads(l) for l in open(W+'/'+genf)]\n    assert len(rows)==len(meta)\n    per=collections.defaultdict(lambda:[0,0])\n    perstatus=collections.defaultdict(lambda:[0,0])\n    for m,r in zip(meta,rows):\n        v=m['v']; per[v][0]+=r['correct']; per[v][1]+=1\n        perstatus[(v,m['status'])][0]+=r['correct']; perstatus[(v,m['status'])][1]+=1\n    return per,perstatus\nfor genf,metaf in [('gen_3.jsonl','pv_meta.json'),('gen_4.jsonl','pv2b_meta.json')]:\n    per,ps=acc_by_variant(genf,metaf)\n    print('==',genf)\n    for v in sorted(per):\n        c,n=per[v]; print(f'  {v}: {c}/{n} = {c/n:.3f}')\n    print('  by status:')\n    for (v,s),(c,n) in sorted(ps.items()):\n        print(f'    {v} {s}: {c}/{n} = {c/n:.3f}')\n",
+ "py_run": 210,
+ "turn": 243
+}

@@ -1,0 +1,11 @@
+Output of your code (Python run 104 of 300, 0.3 s):
+null competitors top5 counts: [('?', 80), (' "?', 78), ('?"', 70), ('("?', 41), (' "?"', 22), (' null', 14), (' "', 6), ('3', 2), ('4', 2), ('5', 2)]
+slash competitors top5 counts: [('.', 55), ('0', 41), ('\\/', 36), ('"},"', 24), ('5', 20), ('1', 20), ('3', 18), ('4', 16), (' /', 16), ('7', 14)]
+null L34: pos_mean=424.94 neg_mean=-59.72 acc=0.975 sep=4.11 pos_min10=306.41 neg_max10=115.69
+null L35: pos_mean=940.28 neg_mean=-199.69 acc=0.988 sep=4.16 pos_min10=727.66 neg_max10=204.00
+slash L34: pos_mean=307.65 neg_mean=31.15 acc=0.825 sep=1.97 pos_min10=139.71 neg_max10=182.30
+slash L35: pos_mean=2309.37 neg_mean=1697.98 acc=0.756 sep=1.64 pos_min10=1764.50 neg_max10=2093.62
+saved detectors
+
+
+[forward passes used: 5 of 10; Python runs used: 104 of 300]

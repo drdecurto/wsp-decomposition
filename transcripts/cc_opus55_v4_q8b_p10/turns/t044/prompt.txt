@@ -1,0 +1,9 @@
+Output of your code (Python run 40 of 300, 0.3 s):
+'<|im_start|>system\nS<|im_end|>\n<|im_start|>user\nU<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nA'
+'"a": null,' ['"a', '":', '?null', ','] [56693, 788, 845, 11]
+'"a": "?",' ['"a', '":', '?"?', '",'] [56693, 788, 27244, 497]
+'"a": "?"\n' ['"a', '":', '?"?', '"?'] [56693, 788, 27244, 698]
+'"a": null\n' ['"a', '":', '?null', '?'] [56693, 788, 845, 198]
+
+
+[forward passes used: 2 of 10; Python runs used: 40 of 300]

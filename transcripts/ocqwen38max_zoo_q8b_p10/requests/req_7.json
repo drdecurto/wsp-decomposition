@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "import json, collections\n\npath = \"$WSP_ROOT/wsp/runs/ocqwen38max_zoo_q8b_p10/work/gen_1.jsonl\"\nrecs = [json.loads(l) for l in open(path)]\nprint(\"records\", len(recs), \"keys\", list(recs[0].keys()))\nr0 = recs[0]\nfor k,v in r0.items():\n    s = str(v)\n    print(k, \":\", s[:300].replace(\"\\n\",\"\\\\n\"))\n",
+ "py_run": 6,
+ "turn": 7
+}

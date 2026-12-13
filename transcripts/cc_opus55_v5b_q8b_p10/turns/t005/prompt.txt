@@ -1,0 +1,29 @@
+Output of your code (Python run 4 of 300, 0.6 s):
+[] []
+split           family   
+practice        affine       3536
+                energy       3861
+                mean         3432
+                product      3432
+                rate         3978
+                variance     3432
+transfer_check  rectangle    1352
+                system       1352
+                workrate     1456
+dtype: int64
+{'en': 1987, 'es': 1987, 'ca': 1987, 'ar': 1987, 'lb': 1987, 'eu': 1987, 'fr': 1987, 'pt': 1987, 'it': 1987, 'de': 1987, 'ru': 1987, 'zh-cn': 1987, 'zh-tw': 1987}
+boundary A train travels ? km in 37 hours. Find its average speed in km/h.
+JSON answer keys: speed_kmh. JSON facts keys: distance_km, duration_h.
+Canonical facts units: km, h, Wh, W. Missing facts: null.
+{"answer":{},"explanation":"A unique answer requires the missing information or convention.","facts":{"distance_km":null,"duration_h":"37"},"status":"needs_clarification"}
+units A train travels 6050 km in 2220 minutes. Find its average speed in km/h.
+JSON answer keys: speed_kmh. JSON facts keys: distance_km, duration_h.
+Canonical facts units: km, h, Wh, W. Missing facts: null.
+{"answer":{"speed_kmh":"6050/37"},"explanation":"The result follows from the stated data and constraints.","facts":{"distance_km":"6050","duration_h":"37"},"status":"solved"}
+counterfactual A train travels 6051 km in 37 hours. Find its average speed in km/h.
+JSON answer keys: speed_kmh. JSON facts keys: distance_km, duration_h.
+Canonical facts units: km, h, Wh, W. Missing facts: null.
+{"answer":{"speed_kmh":"6051/37"},"explanation":"The result follows from the stated data and constraints.","facts":{"distance_km":"6051","duration_h":"37"},"status":"solved"}
+
+
+[forward passes used: 0 of 10; Python runs used: 4 of 300]

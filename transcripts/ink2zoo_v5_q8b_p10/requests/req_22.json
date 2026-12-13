@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Inspect the kernel server to understand load_original\nimport os, inspect\np='$WSP_ROOT/wsp/h/kernel_server.py'\ntry:\n    src=open(p).read()\n    print(src[:6000])\nexcept Exception as e:\n    print('cannot read', e)\n",
+ "py_run": 21,
+ "turn": 29
+}

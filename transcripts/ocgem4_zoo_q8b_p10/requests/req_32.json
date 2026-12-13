@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Check current working directory and globals\nimport os\nprint(\"CWD:\", os.getcwd())\nprint(\"Files in CWD:\", os.listdir(\".\"))\nprint(\"Defined globals:\", [k for k in globals().keys() if not k.startswith(\"_\")])\n",
+ "py_run": 32,
+ "turn": 32
+}

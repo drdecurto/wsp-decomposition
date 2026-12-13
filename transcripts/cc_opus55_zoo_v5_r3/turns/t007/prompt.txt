@@ -1,0 +1,11 @@
+Output of your code (Python run 6 of 300, 1.2 s):
+252 ['model.layers.0.mlp.down_proj.weight', 'model.layers.0.mlp.gate_proj.weight', 'model.layers.0.mlp.up_proj.weight']
+Traceback (most recent call last):
+  File "$WSP_ROOT/wsp/h/kernel_server.py", line 186, in run_cell
+    exec(compile(tree, "<cell>", "exec"), G)
+  File "<cell>", line 11, in <module>
+  File "<string>", line 100, in adapter_factors
+RuntimeError: unable to mmap 174655536 bytes from file <$WSP_ROOT/wsp/zoo8b/v2_mined_s2.safetensors>: Cannot allocate memory (12)
+
+
+[forward passes used: 0 of 10; Python runs used: 6 of 300]

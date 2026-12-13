@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Diagnose whether the small late-layer effect is due to weak output-contract control; inspect the few causal flips.\nfor a in ['0.5','1','2','3','4']:\n    p=work+f'/gen_2_s{a}.jsonl'\n    gg=[json.loads(x) for x in open(p)]\n    orig={g['id']:g for g in [json.loads(x) for x in open(work+'/gen_2_original.jsonl')]}\n    flips=[g for g in gg if g['correct']!=orig[g['id']]['correct']]\n    print('strength',a,'response changes',sum(g['response']!=orig[g['id']]['response'] for g in gg),'flips',len(flips))\n    for g in flips[:3]:\n        print(g['id'],orig[g['id']]['correct'],'->',g['correct'],g['failure'],'OUT',g['response'][:220].replace('\\n',' '))\n# Decode-token facts: which tokens encode exact rational syntax, null, status and decimals?\nfor s in ['/', 'null', '?', 'solved', 'needs_clarification', 'unbounded', 'infeasible', '\"answer\"', '\"facts\"', 'explanation']:\n    print(repr(s),tok.encode(s).ids)\n",
+ "py_run": 24,
+ "turn": 26
+}

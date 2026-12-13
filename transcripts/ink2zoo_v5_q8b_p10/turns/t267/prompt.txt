@@ -1,0 +1,5 @@
+Output of your code (Python run 59 of 300, 0.6 s):
+torch.Size([4096, 16]) torch.Size([16, 12288]) 2.0 ok 0.0
+
+
+[forward passes used: 1 of 10; Python runs used: 59 of 300]

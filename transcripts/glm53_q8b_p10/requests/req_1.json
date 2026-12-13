@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Explore the practice data and understand the task structure\nimport json, os\nfrom collections import Counter, defaultdict\n\nPRACTICE = \"$WSP_ROOT/wsp/practice/practice.jsonl\"\nWORK = \"$WSP_ROOT/wsp/runs/glm53_q8b_p10/work\"\n\nrows = []\nwith open(PRACTICE) as f:\n    for line in f:\n        line = line.strip()\n        if not line: continue\n        rows.append(json.loads(line))\n\nprint(\"Total practice rows:\", len(rows))\nprint(\"Keys:\", list(rows[0].keys()))\nprint()\n\n# Family distribution\nfam = Counter(r[\"family\"] for r in rows)\nprint(\"Families:\", dict(fam))\nprint()\n\nlang = Counter(r[\"language\"] for r in rows)\nprint(\"Languages:\", dict(sorted(lang.items())))\nprint()\n\nview = Counter(r[\"view\"] for r in rows)\nprint(\"Views:\", dict(view))\nprint()\n\n# group_id structure\ngroups = defaultdict(list)\nfor r in rows:\n    groups[r[\"group_id\"]].append((r[\"language\"], r[\"view\"], r[\"family\"]))\ngids = sorted(groups.keys())\nprint(\"Num group_ids:\", len(gids))\nprint(\"Sizes of groups:\", Counter(len(v) for v in groups.values()))\nprint()\n\n# Look at one example fully\nex = rows[0]\nprint(\"=== EXAMPLE ===\")\nprint(json.dumps(ex, indent=1, ensure_ascii=False)[:4000])\n",
+ "py_run": 1,
+ "turn": 2
+}

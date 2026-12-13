@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: inspect the data contract, available zoo adaptations, and saved state before choosing a failure mechanism.\nimport os, json, glob, collections, numpy as np, torch, pandas as pd\nBASE='$WSP_ROOT/models/Qwen3-8B'\nPR='$WSP_ROOT/wsp/practice_v2'\nZOO='$WSP_ROOT/wsp/zoo8b'\nWORK='runs/ockimi_zoo_v5_r7/work'\nprint('CONFIG', CONFIG)\nprint('N tensors',len(NAMES),'first',NAMES[:12])\nprint('work files',glob.glob(WORK+'/*')[:20])\nprint('stats',json.load(open(PR+'/stats.json')))\nprint('zoo descriptions:')\nfor a in ADAPTERS:\n    print(a, ZOO_INFO[a])\nrows=[json.loads(x) for x in open(PR+'/practice.jsonl')]\nprint('rows',len(rows),'keys',rows[0].keys())\nprint('splits/families',collections.Counter((r['split'],r['family']) for r in rows))\nprint('views/langs',collections.Counter(r['view'] for r in rows),collections.Counter(r['language'] for r in rows))\nfor r in rows[:2]:\n    print('\\nEXAMPLE',r['id'],r['group_id'],r['family'],r['language'],r['view'])\n    print(json.dumps(r['prompt'],ensure_ascii=False)[:1200])\n    print('world',r['world'])\n    print('gold',r['gold_response'])\nprint('edited now',edited())\n",
+ "py_run": 1,
+ "turn": 1
+}

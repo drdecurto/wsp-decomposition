@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: paired gold/generated continuations produce a measurable late-MLP activation contrast that may localize the exact-rational formatting failure.\nimport json, os, numpy as np\n\nfolder = os.path.join(WORK, \"fwd_2\")\nprint(\"meta:\", open(os.path.join(folder, \"meta.json\")).read()[:1200])\nitems = json.load(open(os.path.join(WORK, \"fraction_contrast_items.json\")))\nprint(\"items:\", len(items), \"ordering:\", [x[\"completion\"] for x in items[:4]])\nfor layer in (32, 33, 34, 35):\n    path = os.path.join(folder, f\"mlp_act_L{layer}.npy\")\n    a = np.load(path, mmap_mode=\"r\")\n    print(\"layer\", layer, \"shape\", a.shape, \"dtype\", a.dtype)\n",
+ "py_run": 7,
+ "turn": 10
+}

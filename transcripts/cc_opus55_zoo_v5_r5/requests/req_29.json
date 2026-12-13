@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: consensus L35 down_proj change (rank-8) flips the first key to 'facts' and induces derivation-first; save it and sweep strengths\nDr=(U[:,:8]*Sv[:8])@Vh[:8]\nsave_edit(n35, W35+Dr)\nused=set(ids)\npool=P[~P.id.isin(used)]\nsw=pool.groupby('view').sample(16,random_state=2)\njson.dump(list(sw.id),open('sweep1.json','w'))\nopen('notes.md','w').write(\"\"\"# notes\n- cwd is work dir. splits.json: tune/hold groups.\n- pass1 original 512 (diag1.json, 384 practice tune + 128 transfer): acc 22.9%. failures mostly wrong_answer (298), answer emitted first (status->answer) without derivation.\n- pass2 same prompts + suffix asking explanation-first derivation: 37.7% (+15pt) -> derivation-first helps.\n- pass3 TF: (items get extra end token -> 'last' pool wrong for items; use texts!). All 13 adapters' L35 down_proj delta push first key toward 'facts' (vs 'status') by 11-16 nats at first-key position. Mean delta rank-2 dominated (97% energy in top8), rel norm 0.29%.\n- plain gap facts vs status at first key ~ -29 nats.\n\"\"\")\nprint(edited())\n",
+ "py_run": 26,
+ "turn": 29
+}

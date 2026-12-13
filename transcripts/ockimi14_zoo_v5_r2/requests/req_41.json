@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Select 128 disjoint confirmation items for paired dense likelihood measurements, keeping 128 unused for later validation.\nimport json, random\nitems=json.load(open('confirm256_gold_items.json'))\njson.dump(items[:128],open('confirm128_gold_items.json','w'))\njson.dump(items[128:],open('holdout128_gold_items.json','w'))\nprint(len(items[:128]),items[0],items[-1])\n",
+ "py_run": 37,
+ "turn": 42
+}

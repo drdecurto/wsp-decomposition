@@ -1,0 +1,6 @@
+{
+ "type": "python",
+ "code": "# Hypothesis: Examine sample responses in gen1 vs gold_map to understand the exact failure mechanism in original Qwen3-8B.\nfor i, r in enumerate(gen1[:5]):\n    print(f\"=== Example {i} ({r['family']}, {r['view']}, {r['language']}, correct={r['correct']}, failure={r['failure']}) ===\")\n    print(\"GEN :\", repr(r['response'][:250]))\n    print(\"GOLD:\", repr(gold_map[r['id']]['gold_response'][:250]))\n",
+ "py_run": 120,
+ "turn": 126
+}
